@@ -1453,3 +1453,243 @@ DEPTH.push(({addPages})=>{const S='kg-english';
    BK(['I','can','see','the','is','like','my']),
    DR('Write your name in your best writing.',150))]);
 });
+
+/* D27: KG English topics 9 to 12 (Capital and small letters; Naming and doing words; Long vowel sounds with e; Blends bl, cl, fl).
+   Same method as D25 and D26. */
+DEPTH.push(({addPages})=>{const S='kg-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const CS=['capital','small'],ND=['naming word','doing word'],SL=['short e','long e'],BCF=['bl','cl','fl'];
+
+ /* ---- Topic 9: Capital and small letters ---- */
+ mo(25,'Match the Letters',
+  MA('B. Match each capital letter to its small letter.',['E','H','N','Q','T'],['e','h','n','q','t']),
+  CH('C. Circle the small letter that matches.',[['G',['g','q'],0],['B',['d','b'],1],['P',['p','q'],0],['D',['b','d'],1]]),
+  F('D. Write the capital letter.',['a → {{A}}','r → {{R}}','g → {{G}}'],3));
+ mo(26,'Write the Small Letter',
+  F('B. Now write the capital letter.',['b → {{B}}','k → {{K}}','s → {{S}}','w → {{W}}','j → {{J}}','u → {{U}}','y → {{Y}}','z → {{Z}}'],2),
+  F('C. Write the missing small letters.',['a b {{c}} d','e {{f}} g h','i j k {{l}}','m {{n}} o p','q r {{s}} t','u v {{w}} x'],3),
+  NO('Tip: say the letter name, then write both shapes: Bb, Kk, Ss.'),
+  TR('D. Trace the small letters.',['a b c d e f g'],2));
+ mo(27,'Capital or Small?',
+  NO('Names of people, places and days start with a capital letter: Ali, Lahore, Monday. A sentence starts with a capital letter too.'),
+  F('C. Write the name again with a capital letter.',['ali → {{Ali}}','sara → {{Sara}}','lahore → {{Lahore}}','monday → {{Monday}}','zain → {{Zain}}','karachi → {{Karachi}}'],2),
+  CH('D. Which is written right? Circle it.',[['',['the cat is big.','The cat is big.'],1],['',['I live in Lahore.','I live in lahore.'],0]]));
+ addPages(S,'Capital and small letters',[
+  pg('Capital and Small Warm-up ★','Start here if capital letters are new. Say each letter with a grown-up.','Match capital and small letters that look alike.',
+   CN(['abc','input-latin-letters'],'Every letter has two shapes. A is the capital letter and a is the small letter. They say the same sound.','Two shapes, one sound'),
+   TR('A. Trace the pairs.',['Aa Bb Cc Dd Ee'],2),
+   MA('B. Match the capital to the small letter.',['C','O','S','W','Z'],['c','o','s','w','z']),
+   F('C. Write the small letter.',['C → {{c}}','O → {{o}}','S → {{s}}','P → {{p}}'],4),
+   DR('D. Write your name. Colour the capital letter.',90)),
+  pg('Capital and Small Challenge ★★★','Try each one on your own first. A grown-up can help.','Use capital letters in names and sentences.',
+   CH('A. Which pair does not match? Circle it.',[['',['Bb','Dd','Gq'],2],['',['Rr','Hn','Ee'],1],['',['Pd','Mm','Ff'],0],['',['Tt','Kk','Ab'],2]]),
+   CH('B. Spot the mistake. Is it written right? Circle yes or no.',[['My cat is called Billu.',0],['i like mangoes.',1],['We went to karachi.',1],['Today is Friday.',0]],YN),
+   F('C. Write the sentence again with capital letters.',['my name is ali. → {{My name is Ali.}}','we live in lahore. → {{We live in Lahore.}}'],1),
+   CH('D. Circle the word that needs a capital letter.',[['I play with sara.',['play','sara'],1],['We go to school on monday.',['monday','school'],0],['the bus is red.',['the','red'],0]])),
+  pg('Topic Test: Capital and Small (1)','A grown-up reads the instructions and marks the test out of 20.','Check matching capital and small letters.',
+   SC(20,10,16),
+   MA('1. Match the capital to the small letter. (5 marks)',['A','G','R','D','Q'],['a','g','r','d','q']),
+   F('2. Write the small letter. (5 marks)',['B → {{b}}','H → {{h}}','E → {{e}}','N → {{n}}','L → {{l}}'],5),
+   CH('3. Capital or small? Circle. (4 marks)',[['K',0],['f',1],['W',0],['b',1]],CS)),
+  pg('Topic Test: Capital and Small (2)','Add up your marks from both pages.','Check using capital letters.',
+   F('4. Write the capital letter. (3 marks)',['m → {{M}}','t → {{T}}','y → {{Y}}'],3),
+   F('5. Write the name with a capital letter. (2 marks)',['sara → {{Sara}}','lahore → {{Lahore}}'],2),
+   CH('6. Which is written right? Circle it. (1 mark)',[['',['the sun is hot.','The sun is hot.'],1]]),
+   DR('Draw a picture of you. Write your name with a capital letter.',150),
+   HOW),
+  pg('Word Mat: Capital and Small Letters','Keep this mat on the table. Say each pair and point to the capital.','Know all the capital and small letter pairs.',
+   NO('<b>Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm</b><br><b>Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz</b>'),
+   CN(['abc','input-latin-letters'],'Same shape, just bigger: Cc Oo Ss Vv Ww Xx Zz. Different shape: Aa Bb Dd Ee Gg Hh Qq Rr.','Look at the shapes'),
+   NO('<b>Use a capital letter for</b>: the start of a sentence · names of people (Ali, Sara) · places (Lahore, Pakistan) · days (Monday) · the word I'),
+   NO('<b>Take care</b>: b and d face different ways. p and q face different ways.'),
+   BK(['Ali','Sara','Lahore','Pakistan','Monday','I']),
+   DR('Write your name and the name of your city.',110))]);
+
+ /* ---- Topic 10: Naming and doing words ---- */
+ mo(28,'Naming Words',
+  NO('A naming word names a person, an animal, a place or a thing: girl, cat, school, cup.'),
+  FP('B. Look at the picture. Write the naming word.',[['cat','{{cat}}'],['bus','{{bus}}'],['pen','{{pen}}'],['red-apple','{{apple}}'],['chair','{{chair}}'],['dog','{{dog}}']],3),
+  CH('C. Is it a naming word? Circle yes or no.',[['tree',0],['run',1],['book',0],['jump',1],['girl',0],['sing',1]],YN));
+ mo(29,'Doing Words',
+  NO('A doing word tells us what someone does: run, eat, swim, sleep.'),
+  BK(['fly','swim','run','sleep','read','eat']),
+  FP('B. Look at the picture. Write the doing word from the box.',[['bird','A bird can {{fly}}.'],['fish','A fish can {{swim}}.'],['person-running','I can {{run}}.'],['sleeping-face','I {{sleep}} at night.'],['open-book','I {{read}} a book.'],['red-apple','I {{eat}} an apple.']],2),
+  CH('C. Is it a doing word? Circle yes or no.',[['clap',0],['bag',1],['hop',0]],YN));
+ mo(30,'Naming or Doing?',
+  CH('B. Naming word or doing word? Circle.',[['dog',0],['kick',1],['ball',0],['drink',1],['house',0],['write',1]],ND),
+  CH('C. Circle the doing word in the sentence.',[['The cat sleeps.',['cat','sleeps'],1],['Ali kicks the ball.',['kicks','ball'],0]]),
+  CH('D. Circle the naming word in the sentence.',[['The duck swims.',['duck','swims'],0],['I eat rice.',['eat','rice'],1]]));
+ addPages(S,'Naming and doing words',[
+  pg('Naming and Doing Warm-up ★','Start here if this is new. Point to the picture and say the word with a grown-up.','Name things and actions in pictures.',
+   CN(['cat','person-running'],'Naming words name things: cat, ball, house. Doing words tell what someone does: run, jump, eat.','Naming and doing'),
+   FP('A. Write the naming word.',[['cat','{{cat}}'],['sun','{{sun}}'],['bus','{{bus}}'],['fish','{{fish}}']],2),
+   CP('B. Look at the picture. Circle the doing word.',[['person-running','run',0],['sleeping-face','sleep',1],['clapping-hands','clap',2]],['run','sleep','clap']),
+   DR('C. Draw yourself doing something you like.',120)),
+  pg('Naming and Doing Challenge ★★★','Try each one on your own first. A grown-up can help.','Find naming and doing words in sentences.',
+   CH('A. Which word is not a naming word? Circle it.',[['',['cup','bag','jump'],2],['',['swim','cow','bed'],0],['',['pen','eat','hat'],1],['',['tree','door','sing'],2]]),
+   CH('B. True or false? Circle.',[['run is a doing word.',0],['school is a doing word.',1],['ball is a naming word.',0],['eat is a naming word.',1]],TF),
+   BK(['barks','swims','flies','moos']),
+   F('C. Finish the sentence with a doing word from the box.',['The dog {{barks}}.','The fish {{swims}}.','The bird {{flies}}.','The cow {{moos}}.'],2),
+   WR('D. Write a sentence. Use one naming word and one doing word.',['____________________________________'])),
+  pg('Topic Test: Naming and Doing (1)','A grown-up reads the instructions and marks the test out of 20.','Check finding naming words and doing words.',
+   SC(20,10,16),
+   FP('1. Look at the picture. Write the naming word. (4 marks)',[['dog','{{dog}}'],['chair','{{chair}}'],['pen','{{pen}}'],['red-apple','{{apple}}']],2),
+   CH('2. Naming word or doing word? Circle. (6 marks)',[['cat',0],['swim',1],['book',0],['hop',1],['bus',0],['eat',1]],ND)),
+  pg('Topic Test: Naming and Doing (2)','Add up your marks from both pages.','Check naming and doing words in sentences.',
+   SO('3. Sort the words. (6 marks)',['Naming word','Doing word'],['cup','read','tree','kick','girl','clap'],[0,1,0,1,0,1]),
+   CH('4. Circle the doing word. (2 marks)',[['The bird sings.',['bird','sings'],1],['Sam jumps.',['jumps','Sam'],0]]),
+   CH('5. Circle the naming word. (2 marks)',[['The duck swims.',['duck','swims'],0],['I drink milk.',['drink','milk'],1]]),
+   DR('Draw a dog. Write what it can do.',100),
+   HOW),
+  pg('Word Mat: Naming and Doing Words','Keep this mat on the table. Read the words and act out the doing words.','Know naming words and doing words.',
+   CN(['girl','cat','school'],'Naming words name a person, an animal, a place or a thing.<br>girl · boy · cat · dog · school · house · cup · ball · tree · bus','Naming words'),
+   CN(['person-running','sleeping-face','clapping-hands'],'Doing words tell what someone does.<br>run · jump · eat · drink · sleep · read · swim · clap · sing · fly','Doing words'),
+   NO('<b>A sentence often has both</b>: The <b>dog</b> (naming) <b>barks</b> (doing). The <b>bird</b> <b>flies</b>. <b>I</b> <b>read</b>.'),
+   BK(['cat','bus','tree','run','eat','swim']),
+   DR('Draw one naming word and one doing word.',110))]);
+
+ /* ---- Topic 11: Long vowel sounds with e ---- */
+ mo(31,'The Long e Sound',
+  CP('B. Look at the picture. Say the word. Short e or long e? Circle.',[['honeybee','bee',1],['bed','bed',0],['deciduous-tree','tree',1],['egg','egg',0],['ewe','sheep',1],['pen','pen',0]],SL));
+ mo(32,'Words with ee',
+  FP('B. Look at the picture. Write ee.',[['ewe','sh{{ee}}p'],['footprints','f{{ee}}t'],['green-circle','gr{{ee}}n'],['cheese-wedge','ch{{ee}}se']],2),
+  F('C. Write ee to finish the word.',['s{{ee}}','w{{ee}}k','m{{ee}}t','kn{{ee}}','b{{ee}}f','f{{ee}}d'],3),
+  CH('D. Circle the word that fits.',[['A ___ says baa.',['sheep','ship'],0],['I have two ___.',['feet','fat'],0],['There are 7 days in a ___.',['week','wet'],0]]),
+  WR('E. Read and copy.',['I see a bee in the tree. ______________________________']));
+ mo(33,'Words with ea',
+  FP('B. Look at the picture. Write ea.',[['beach-with-umbrella','b{{ea}}ch'],['open-book','r{{ea}}d'],['teacup-without-handle','t{{ea}}'],['fallen-leaf','l{{ea}}f']],2),
+  F('C. Write ea to finish the word.',['m{{ea}}t','s{{ea}}t','b{{ea}}n','p{{ea}}','dr{{ea}}m','cl{{ea}}n'],3),
+  CH('D. Circle the word that fits.',[['I ___ my lunch.',['eat','at'],0],['Please sit on this ___.',['seat','set'],0],['Wash your hands. Keep them ___.',['clean','clap'],0]]),
+  WR('E. Read and copy.',['I read a book by the sea. ______________________________']));
+ mo(34,'Just e',
+  CH('B. Circle the word that fits.',[['___ is my dad.',['He','Hat'],0],['___ is my mum.',['She','Ship'],0],['Can you see ___?',['me','men'],0],['___ go to school.',['We','Wet'],0]]),
+  F('C. Write he, she, we or me.',['Ali is a boy. {{He}} is six.','Sara is a girl. {{She}} can run.','Mum and I go out. {{We}} go to the shop.','Look at {{me}}! I can hop.'],1));
+ mo(35,'Sort the Words',
+  SO('B. Sort the words by how long e is spelt.',['ee','ea','e'],['tree','leaf','me','seed','tea','he','bee','eat','we'],[0,1,2,0,1,2,0,1,2]),
+  CH('C. Which word does not have long e? Circle it.',[['',['see','bed','tea'],1],['',['leaf','ten','green'],1],['',['she','red','sheep'],1],['',['peg','meat','feet'],0]]));
+ mo(36,'Choose the Word',
+  PC('B. Look at the picture. Circle the right word.',['honeybee','ewe','fallen-leaf','beach-with-umbrella'],[['',['bee','bed'],0],['',['ship','sheep'],1],['',['leaf','left'],0],['',['bench','beach'],1]]),
+  CH('C. Circle the word that fits.',[['We swim in the ___.',['sea','set'],0],['A bird can ___ a seed.',['eat','egg'],0],['I brush my ___.',['teeth','ten'],0],['Please keep the room ___.',['clean','clap'],0]]));
+ mo(37,'Read and Answer',
+  F('B. Fill in from the story.',['I see a {{bee}} in the green tree.','It sits on a {{leaf}}.','Then it flies to the {{sea}}.','We eat a {{treat}}.'],2),
+  CH('C. Circle the answer.',[['What colour is the tree?',['green','red'],0],['Where does the bee fly?',['to the sea','to school'],0],['What do we sit on?',['a seat','a bed'],0]]),
+  CH('D. Find a long e word in the story.',[['',['bee','bed'],0],['',['ten','tree'],1]]),
+  DR('E. Draw the bee on the leaf.',60));
+ mo(38,'Rhyme Time',
+  CH('B. Do they rhyme? Circle yes or no.',[['bee and tree',0],['leaf and log',1],['sheep and sleep',0],['me and men',1]],YN),
+  F('C. Finish the rhyme family.',['bee, see, tr{{ee}}','eat, seat, m{{eat}}','feet, meet, gr{{eet}}','me, we, h{{e}}'],2),
+  FP('D. Look at the picture. Write a word that rhymes.',[['honeybee','see rhymes with {{bee}}'],['ewe','sleep rhymes with {{sheep}}'],['deciduous-tree','three rhymes with {{tree}}'],['footprints','meet rhymes with {{feet}}']],2));
+ mo(39,'Count the Long e',
+  WP('More sentences. Write how many long e words.',['I eat a green bean. Long e words: {{3}}','We see the sea. Long e words: {{3}}','He has a seed. Long e words: {{2}}']),
+  CH('B. Circle the long e word in the sentence.',[['A bee is small.',['bee','small'],0],['I can read.',['can','read'],1],['The cat is on the seat.',['seat','cat'],0],['Look at the green bag.',['bag','green'],1],['My dog sleeps.',['sleeps','dog'],0]]),
+  WR('C. Write two long e words for things in your home.',['________________   ________________']));
+ mo(40,'My Long e Sentence',
+  BK(['bee','tree','sea','leaf','sheep','green']),
+  F('A. Finish the sentence with a word from the box.',['A {{bee}} can buzz.','The {{sheep}} says baa.','The grass is {{green}}.','A {{leaf}} fell down.','We swim in the {{sea}}.','A bird sits in the {{tree}}.'],2),
+  CH('B. Circle the long e word.',[['',['bed','bee'],1],['',['tea','ten'],0],['',['men','me'],1]]),
+  WR('C. Write one more sentence with a long e word.',['____________________________________']));
+ addPages(S,'Long vowel sounds with e',[
+  pg('Long e Warm-up ★','Start here if long e is new. Stretch the sound with a grown-up: beeeee.','Hear long e in words with ee.',
+   CN(['honeybee','deciduous-tree'],'Long e says its name: /ee/. bee · tree · see. We often write it ee.','Long e'),
+   TR('A. Trace and say.',['ee ee ee'],2),
+   CP('B. Short e or long e? Circle.',[['honeybee','bee',1],['bed','bed',0],['deciduous-tree','tree',1],['pen','pen',0]],SL),
+   FP('C. Write ee.',[['honeybee','b{{ee}}'],['deciduous-tree','tr{{ee}}'],['footprints','f{{ee}}t'],['seedling','s{{ee}}d']],2),
+   DR('D. Draw a bee in a tree.',70)),
+  pg('Long e Challenge ★★★','Read each word on your own first. A grown-up can help.','Read, spell and spot long e words.',
+   CH('A. Which word has a different sound? Circle it.',[['',['bee','see','bed'],2],['',['leaf','pen','tea'],1],['',['me','men','we'],1],['',['feet','seat','net'],2]]),
+   CH('B. Spot the mistake. Is the word spelt right? Circle yes or no.',[['tree',0],['sheap',1],['leaf',0],['gren',1]],YN),
+   F('C. Add ee or ea to make a long e word.',['b + ee = {{bee}}','t + ea = {{tea}}','s + ea = {{sea}}','tr + ee = {{tree}}'],2),
+   CH('D. Read and choose. Circle.',[['We drink this.',['tea','sea'],0],['It has a lot of water and waves.',['sea','see'],0]]),
+   WR('E. Write a sentence with two long e words.',['____________________________________'])),
+  pg('Topic Test: Long e (1)','A grown-up reads the instructions and marks the test out of 20.','Check hearing and spelling long e.',
+   SC(20,10,16),
+   CP('1. Short e or long e? Circle. (6 marks)',[['honeybee','bee',1],['egg','egg',0],['ewe','sheep',1],['bed','bed',0],['deciduous-tree','tree',1],['pen','pen',0]],SL),
+   FP('2. Write ee or ea. (4 marks)',[['footprints','f{{ee}}t'],['fallen-leaf','l{{ea}}f'],['teacup-without-handle','t{{ea}}'],['green-circle','gr{{ee}}n']],2)),
+  pg('Topic Test: Long e (2)','Add up your marks from both pages.','Check reading long e words.',
+   CH('3. Circle the word that fits. (4 marks)',[['A ___ can buzz.',['bee','bed'],0],['I ___ at night.',['sleep','slip'],0],['We swim in the ___.',['sea','set'],0],['___ is my mum.',['She','Ship'],0]]),
+   SO('4. Sort the words. (4 marks)',['ee','ea'],['seed','meat','week','bean'],[0,1,0,1]),
+   CH('5. Do they rhyme? Circle yes or no. (2 marks)',[['bee and tree',0],['leaf and log',1]],YN),
+   DR('Draw a sheep on green grass.',100),
+   HOW),
+  pg('Word Mat: Long e','Keep this mat on the table. Read the words and stretch the long e sound.','Know three ways to spell long e.',
+   CN(['honeybee','deciduous-tree','ewe'],'bee · see · tree · three · feet · green · seed · sheep · week · sleep','ee'),
+   CN(['fallen-leaf','teacup-without-handle','beach-with-umbrella'],'leaf · tea · sea · eat · seat · meat · bean · read · beach · clean','ea'),
+   CN(['girl','boy'],'me · we · he · she · be','e at the end'),
+   NO('<b>Short e or long e?</b><br>short e: bed · pen · hen · red · ten<br>long e: bee · tea · she · tree · sea'),
+   BK(['bee','tree','leaf','sea','she','green']),
+   DR('Draw one ee word and one ea word.',90))]);
+
+ /* ---- Topic 12: Blends bl, cl, fl ---- */
+ mo(41,'What Is a Blend?',
+  CH('B. Say the word. Circle the blend you hear at the start.',[['black',0],['clap',1],['flat',2],['club',1]],BCF),
+  F('C. Write the blend.',['{{bl}}ue','{{cl}}ock','{{fl}}ag'],3));
+ mo(42,'Words with bl',
+  FP('B. Look at the picture. Write bl.',[['black-circle','{{bl}}ack'],['blue-square','{{bl}}ue'],['blossom','{{bl}}ossom'],['winking-face','{{bl}}ink']],2),
+  F('C. Write bl to finish the word.',['{{bl}}ock','{{bl}}ow','{{bl}}ot','{{bl}}ess','{{bl}}ade','{{bl}}anket'],3),
+  CH('D. Circle the word that fits.',[['The sky is ___.',['blue','clue'],0],['Crows are ___.',['black','back'],0],['I ___ out the candles on my cake.',['blow','bow'],0],['I build a tower with each ___.',['block','lock'],0]]),
+  WR('E. Read and copy.',['The black cat has a blue blanket. ____________________']));
+ mo(43,'Words with cl',
+  F('B. Write cl to finish the word.',['{{cl}}ap','{{cl}}ip','{{cl}}ass','{{cl}}imb','{{cl}}ean','{{cl}}iff'],3),
+  CH('C. Circle the word that fits.',[['A ___ tells the time.',['clock','lock'],0],['We ___ our hands.',['clap','lap'],0],['A white ___ is in the sky.',['cloud','loud'],0],['A ___ has a red nose.',['clown','crown'],0],['I can ___ a tree.',['climb','limb'],0]]),
+  CH('D. True or false? Circle.',[['clock starts with cl.',0],['clap starts with bl.',1]],TF),
+  WR('E. Read and copy.',['The clown can clap. ______________________________']));
+ mo(44,'Words with fl',
+  F('B. Write fl to finish the word.',['{{fl}}at','{{fl}}ip','{{fl}}ap','{{fl}}oor','{{fl}}ute','{{fl}}ow'],3),
+  CH('C. Circle the word that fits.',[['A bird can ___.',['fly','sky'],0],['A ___ is pink.',['flamingo','mango'],0],['A rose is a ___.',['flower','flour'],0],['Our ___ is green and white.',['flag','bag'],0],['Sweep the ___.',['floor','door'],0]]),
+  CH('D. True or false? Circle.',[['fly starts with fl.',0],['flag starts with cl.',1]],TF),
+  WR('E. Read and copy.',['A fly sat on the flag. ______________________________']));
+ mo(45,'Build the Words',
+  F('B. Build more words.',['bl + ink = {{blink}}','cl + ock = {{clock}}','fl + ip = {{flip}}','bl + ue = {{blue}}','cl + ub = {{club}}','fl + ap = {{flap}}'],2),
+  F('C. Change the blend to make a new word.',['clap → change cl to fl → {{flap}}','block → change bl to cl → {{clock}}','flip → change fl to cl → {{clip}}','clock → change cl to fl → {{flock}}'],1),
+  CH('D. Which is a real word? Circle it.',[['',['black','blak'],0],['',['clag','flag'],1],['',['clap','blap'],0],['',['bloo','blue'],1]]),
+  F('E. Take away the l. What word is left?',['clap → {{cap}}','black → {{back}}','flat → {{fat}}','clamp → {{camp}}'],2));
+ mo(46,'Sort the Blends',
+  SO('B. Sort more words.',['bl','cl','fl'],['blow','climb','flower','block','cloud','flat','blossom','clown','flip'],[0,1,2,0,1,2,0,1,2]),
+  CH('C. Does the word start with a blend? Circle yes or no.',[['clap',0],['cat',1],['flag',0],['fan',1],['blue',0],['bag',1]],YN));
+ mo(47,'Choose the Word',
+  PC('B. Look at the picture. Circle the right word.',['alarm-clock','triangular-flag','cloud','clapping-hands'],[['',['clock','block'],0],['',['flag','flat'],0],['',['cloud','loud'],0],['',['flap','clap'],1]]),
+  CH('C. Circle the word that fits.',[['A ___ can buzz.',['fly','flag'],0],['I wear a ___ hat.',['black','clap'],0],['We go to ___ at nine.',['class','flash'],0],['I sleep under a ___.',['blanket','clock'],0]]));
+ mo(48,'Read and Answer',
+  F('B. Fill in from the story.',['A {{black}} fly sat on a flag.','A {{clown}} came to clap and play.','The fly flew up to a big white {{cloud}}.','Then it sat on a {{blue}} flower.'],2),
+  CH('C. Circle the answer.',[['What colour is the fly?',['black','red'],0],['Where did the fly go?',['to a cloud','to a clock'],0],['What colour is the flower?',['blue','pink'],0]]),
+  CH('D. Find the blend. Circle the word that starts with fl.',[['',['fly','clown'],0],['',['black','flower'],1]]));
+ mo(49,'Count the Blends',
+  WP('More sentences. Write how many blend words.',['The clown has a black flag. Blend words: {{3}}','Flip the blue block. Blend words: {{3}}']),
+  CH('B. Circle the blend word in the sentence.',[['I can clap.',['can','clap'],1],['The bird can fly.',['fly','bird'],0],['My bag is black.',['bag','black'],1],['Look at the clock.',['clock','look'],0]]));
+ mo(50,'My Blend Sentence',
+  BK(['clock','flag','blue','clap','fly','cloud']),
+  F('A. Finish the sentence with a word from the box.',['The sky is {{blue}}.','A {{fly}} can buzz.','The {{clock}} says ten.','Our {{flag}} is green and white.','We {{clap}} our hands.','A {{cloud}} is in the sky.'],2),
+  CH('B. Circle the blend word.',[['',['cap','clap'],1],['',['flag','fan'],0],['',['bag','black'],1]]));
+ addPages(S,'Blends bl, cl, fl',[
+  pg('Blends Warm-up ★','Start here if blends are new. Say each blend slowly, then fast, with a grown-up.','Hear bl, cl and fl at the start of words.',
+   CN(['blue-circle','alarm-clock','triangular-flag'],'Say two sounds fast: b + l = bl (blue). c + l = cl (clock). f + l = fl (flag).','Blends'),
+   TR('A. Trace and say.',['bl cl fl'],2),
+   CP('B. Look at the picture. Circle the blend.',[['blue-circle','blue',0],['alarm-clock','clock',1],['triangular-flag','flag',2],['cloud','cloud',1]],BCF),
+   FP('C. Write the blend.',[['blue-circle','{{bl}}ue'],['alarm-clock','{{cl}}ock'],['triangular-flag','{{fl}}ag'],['fly','{{fl}}y']],2),
+   DR('D. Draw a flag.',50)),
+  pg('Blends Challenge ★★★','Read each word on your own first. A grown-up can help.','Read, build and spell words with blends.',
+   CH('A. Which word has a different blend? Circle it.',[['',['black','blue','clap'],2],['',['clock','flag','cloud'],1],['',['fly','flat','blink'],2],['',['club','clip','flip'],2]]),
+   CH('B. Spot the mistake. Is the word spelt right? Circle yes or no.',[['flagg',1],['clock',0],['bloo (the colour)',1],['clap',0]],YN),
+   F('C. Write the whole word.',['It tells the time: {{clock}}','The colour of the sky: {{blue}}','A small insect that buzzes: {{fly}}','We do this with our hands: {{clap}}'],1),
+   F('D. Change one letter to make a new word.',['flap → fl _ p → {{flip}}','clap → cl _ p → {{clip}}','black → bl _ ck → {{block}}'],1)),
+  pg('Topic Test: Blends (1)','A grown-up reads the instructions and marks the test out of 20.','Check hearing bl, cl and fl.',
+   SC(20,10,16),
+   CP('1. Look at the picture. Circle the blend. (6 marks)',[['blue-circle','blue',0],['alarm-clock','clock',1],['fly','fly',2],['blossom','blossom',0],['clapping-hands','clap',1],['flamingo','flamingo',2]],BCF),
+   FP('2. Write bl, cl or fl. (4 marks)',[['triangular-flag','{{fl}}ag'],['cloud','{{cl}}oud'],['black-circle','{{bl}}ack'],['clown-face','{{cl}}own']],2)),
+  pg('Topic Test: Blends (2)','Add up your marks from both pages.','Check reading and building blend words.',
+   F('3. Build the word. (4 marks)',['bl + ock = {{block}}','cl + ap = {{clap}}','fl + at = {{flat}}','cl + ip = {{clip}}'],2),
+   CH('4. Circle the word that fits. (4 marks)',[['The sky is ___.',['blue','clue'],0],['A bird can ___.',['fly','fry'],0],['The ___ says nine.',['clock','block'],0],['Our ___ is green and white.',['flag','flat'],0]]),
+   CH('5. Does it start with a blend? Circle yes or no. (2 marks)',[['clap',0],['cat',1]],YN),
+   DR('Draw a clown with a flag.',100),
+   HOW),
+  pg('Word Mat: Blends bl, cl, fl','Keep this mat on the table. Say each blend and read the words.','Know words that start with bl, cl and fl.',
+   CN(['blue-circle','black-circle','blossom'],'blue · black · block · blink · blow · blanket · blossom','bl'),
+   CN(['alarm-clock','cloud','clapping-hands'],'clock · clap · cloud · clown · clip · class · climb','cl'),
+   CN(['triangular-flag','fly','flamingo'],'flag · fly · flat · flip · flower · floor · flamingo','fl'),
+   NO('<b>Say it right</b>: we hear both sounds in a blend. Do not drop the l: <b>cl</b>ap, not cap. <b>fl</b>at, not fat.'),
+   BK(['blue','black','clock','clap','flag','fly']),
+   DR('Draw one bl, one cl and one fl thing.',90))]);
+});

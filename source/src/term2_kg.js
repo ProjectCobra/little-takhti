@@ -150,7 +150,7 @@ addPlus("english",{kg:[
   "A blend is two consonant sounds said together quickly, where we can still hear both: bl as in blue, cl as in clock and fl as in flag.",
   ["Say the two sounds slowly, then faster until they blend.","Clap once for the blend and once for the rest of the word.","Point out blends on signs and packets."],
   ["Make a bl, cl, fl word list on the fridge.","Play I spy with blends: I spy a cl... clock!"],
-  "Some children drop the l and say 'fag' for flag or 'cap' for clap. Stretch the l sound to help.",
+  "Some children drop the l and say 'fat' for flat or 'cap' for clap. Stretch the l sound to help.",
   ["The Clown and the Fly","A happy clown had a red flag. A little black fly landed on it. The clown began to clap. Up flew the fly, past the clock, into a fluffy cloud. Ask: What colour was the fly?"])
 ]});
 

@@ -2355,33 +2355,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## kg-english (56 pages)
-- p25 0.30 Capital and small letters / Match the Letters
-- p26 0.19 Capital and small letters / Write the Small Letter
-- p27 0.30 Capital and small letters / Capital or Small?
-- p28 0.20 Naming and doing words / Naming Words
-- p29 0.20 Naming and doing words / Doing Words
-- p30 0.26 Naming and doing words / Naming or Doing?
-- p31 0.47 Long vowel sounds with e / The Long e Sound
-- p32 0.21 Long vowel sounds with e / Words with ee
-- p33 0.21 Long vowel sounds with e / Words with ea
-- p34 0.30 Long vowel sounds with e / Just e
-- p35 0.31 Long vowel sounds with e / Sort the Words
-- p36 0.25 Long vowel sounds with e / Choose the Word
-- p37 0.34 Long vowel sounds with e / Read and Answer
-- p38 0.30 Long vowel sounds with e / Rhyme Time
-- p39 0.23 Long vowel sounds with e / Count the Long e
-- p40 0.32 Long vowel sounds with e / My Long e Sentence
-- p41 0.56 Blends bl, cl, fl / What Is a Blend?
-- p42 0.17 Blends bl, cl, fl / Words with bl
-- p43 0.21 Blends bl, cl, fl / Words with cl
-- p44 0.21 Blends bl, cl, fl / Words with fl
-- p45 0.14 Blends bl, cl, fl / Build the Words
-- p46 0.26 Blends bl, cl, fl / Sort the Blends
-- p47 0.25 Blends bl, cl, fl / Choose the Word
-- p48 0.34 Blends bl, cl, fl / Read and Answer
-- p49 0.32 Blends bl, cl, fl / Count the Blends
-- p50 0.38 Blends bl, cl, fl / My Blend Sentence
+## kg-english (35 pages)
 - p51 0.29 Sentences with I can / I Can!
 - p52 0.40 Sentences with I can / What Can I Do?
 - p53 0.20 Sentences with I can / Capital I
@@ -2412,6 +2386,11 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.20 Reading short stories / How Do They Feel?
 - p79 0.32 Reading short stories / Story Sums
 - p80 0.45 Reading short stories / My Favourite Story
+- p144 0.56 Capital and small letters / Topic Test: Capital and Small (2)
+- p145 0.63 Capital and small letters / Word Mat: Capital and Small Letters
+- p148 0.70 Naming and doing words / Topic Test: Naming and Doing (1)
+- p150 0.66 Naming and doing words / Word Mat: Naming and Doing Words
+- p160 0.69 Blends bl, cl, fl / Word Mat: Blends bl, cl, fl
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

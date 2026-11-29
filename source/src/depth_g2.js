@@ -886,3 +886,259 @@ DEPTH.push(({addPages})=>{const S='g2-maths';
    NO('<b>Maths words</b>: <b>half</b> · <b>halves</b> · <b>quarter</b> · <b>three quarters</b> · <b>whole</b> · <b>equal parts</b> · <b>share</b> · <b>fraction</b> · <b>double</b> · <b>halve</b>'),
    BK(['half','quarter','whole','equal','share','fraction','double','halve']))]);
 });
+
+/* D15: Grade 2 Maths topics 9 to 12 (Pictographs, Sharing and division, Place value to 1000, Adding and subtracting with regrouping).
+   Same method as D13 and D14: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat.
+   The old Tally Marks page drew a group of five as four plain lines; its tallies are now drawn with the fifth line across (TL). */
+DEPTH.push(({addPages})=>{const S='g2-maths';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ /* tally marks: each group of five is four lines with a fifth line across */
+ const TL=n=>{let s='';for(let i=0;i<Math.floor(n/5);i++)s+='<span style="display:inline-block;font-weight:800;letter-spacing:2px;padding:0 3px;margin-right:6px;background:linear-gradient(to top right,transparent 45%,#123B28 45%,#123B28 57%,transparent 57%)">||||</span>';if(n%5)s+='<b style="letter-spacing:2px">'+'|'.repeat(n%5)+'</b>';return s};
+ /* pictograph: rows of [label, picture, how many pictures] */
+ const PGT=(cap,rows)=>NO(`<b>${cap}</b><table style="border-collapse:collapse;margin:6px auto 0;font-size:16px">${rows.map(([l,ic,n])=>`<tr><td style="border:1px solid #9aa;padding:3px 10px;font-weight:700;text-align:left">${l}</td><td style="border:1px solid #9aa;padding:2px 8px;min-width:300px;text-align:left">${Array(n).fill(`<img src="img/${ic}.svg" alt="" style="width:26px;height:26px;vertical-align:middle;margin:1px 2px">`).join('')}</td></tr>`).join('')}</table>`);
+
+ /* ---- Topic 9: Pictographs ---- */
+ mo(25,'Read the Pictograph',
+  CN(['bar-chart','clipboard'],'A pictograph uses pictures to show information. The key tells us what one picture stands for. Count the pictures in each row, then use the key to find the number.','Pictographs'),
+  PGT('B. Favourite fruits in Class 2. Key: each picture = 1 child.',[['Mango','mango',7],['Banana','banana',4],['Apple','red-apple',5],['Grapes','grapes',2]]),
+  F('',['{{7}} children like mangoes best.','The favourite fruit is {{mango}}.','{{3}} more children like mangoes than bananas.','{{18}} children voted altogether.'],2));
+ {const p=PAGES[S][25];if(p&&p.title==='Tally Marks'&&p.blocks[0].t==='fill')p.blocks[0]=F('',[TL(4)+' = {{4}}',TL(6)+' = {{6}}',TL(10)+' = {{10}}',TL(8)+' = {{8}}'],2)}
+ mo(26,'Tally Marks',
+  CN(['clipboard','pencil'],'We use tally marks to count quickly. Draw one line for each thing. The fifth line goes across the first four, so each group shows 5. Count the groups in fives, then add the single lines.','Tally marks'),
+  F('B. Count the tally marks.',[TL(13)+' = {{13}}',TL(17)+' = {{17}}'],2),
+  TB([['Red',TL(9)],['White',TL(12)],['Blue',TL(5)],['Black',TL(7)]],['Cars at the school gate','Tally']),
+  F('C. Use the tally chart.',['There were {{9}} red cars.','There were {{12}} white cars.','The most common colour was {{white}}.','There were {{33}} cars in all.'],2),
+  WR('D. Draw tally marks for each number.',['9: ______________    11: ______________']));
+ mo(27,'Make a Pictograph',
+  CN(['clipboard','bar-chart'],'Ask a question, keep a tally of the answers, choose a picture and a key, then draw one picture for each answer in a neat row.','Making a pictograph'),
+  TB([['Cricket',TL(8),'8'],['Football',TL(5),'5'],['Kite flying',TL(6),'6'],['Hide and seek',TL(3),'3']],['Favourite game','Tally','Total']),
+  WR('B. Draw a ● for each child in the tally chart.',['Cricket: ________________________','Football: ________________________','Kite flying: ________________________','Hide and seek: ________________________']),
+  F('C. Answer from your pictograph.',['The most popular game is {{cricket}}.','{{22}} children were asked.'],2));
+ addPages(S,'Pictographs',[
+  pg('Pictographs Warm-up ★','Start here if pictographs are new. Point to each picture as you count.','Read a simple pictograph and count tally marks.',
+   CN(['bar-chart'],'In a pictograph, each picture stands for something. Count the pictures in a row to find how many. The longest row has the most.','Reading a pictograph'),
+   PGT('A. Pets at home. Key: each picture = 1 pet.',[['Cats','cat',4],['Parrots','parrot',2],['Fish','fish',6],['Rabbits','rabbit',3]]),
+   F('',['There are {{4}} cats.','There are {{6}} fish.','There are {{2}} parrots.','The pet with the most is {{fish}}.'],2),
+   F('B. Count the tally marks.',[TL(3)+' = {{3}}',TL(5)+' = {{5}}',TL(7)+' = {{7}}',TL(10)+' = {{10}}'],2),
+   CH('C. Circle the right word.',[['The longest row shows the',['most','fewest'],0],['A tally group of five has a line going',['across','under'],0]])),
+  pg('Pictographs Challenge ★★★','Think carefully. Show your thinking.','Read pictographs where one picture stands for 2, spot mistakes and solve data puzzles.',
+   PGT('A. Books read in one month. Key: each picture = 2 books.',[['Hira','open-book',6],['Bilal','open-book',4],['Sara','open-book',7],['Zain','open-book',3]]),
+   F('',['Hira read {{12}} books.','Bilal read {{8}} books.','Sara read {{14}} books.','Zain read {{6}} books.','Sara read {{8}} more books than Zain.','They read {{40}} books altogether.'],2),
+   CH('B. True or false? Circle.',[['In this pictograph, 5 pictures stand for 10 books.',0],['Every pictograph has a key of 1.',1],[TL(12)+' shows 12.',0]],TF),
+   F('C. Spot the mistake. Write it right.',['Ali says '+TL(11)+' is 9. It is {{11}}.','Sara says 3 pictures in the book chart mean 3 books. They mean {{6}} books.'],1),
+   WP('D. Think it through.',['Hira wants to show 10 more books in the chart. She needs to draw {{5}} more pictures.'])),
+  pg('Topic Test: Pictographs (1)','Answer every question. Ask a grown-up to mark it out of 28.','Check reading a pictograph and counting and drawing tally marks.',
+   SC(28,14,22),
+   PGT('1. Favourite colours. Key: each picture = 1 child. (6 marks)',[['Red','red-circle',6],['Blue','blue-circle',8],['Green','green-circle',3],['Yellow','yellow-circle',5]]),
+   F('',['{{6}} children like red.','{{8}} children like blue.','{{3}} children like green.','The favourite colour is {{blue}}.','The colour with the fewest votes is {{green}}.','{{22}} children voted.'],2),
+   F('2. Count the tally marks. (4 marks)',[TL(7)+' = {{7}}',TL(11)+' = {{11}}',TL(15)+' = {{15}}',TL(4)+' = {{4}}'],2),
+   WR('3. Draw tally marks. (4 marks: 2 each)',['8: ______________','13: ______________'])),
+  pg('Topic Test: Pictographs (2)','Answer every question. Add up your marks from both pages.','Check pictographs with a key of 2, data facts and word problems.',
+   PGT('4. Mangoes picked. Key: each picture = 2 mangoes. (4 marks)',[['Week 1','mango',4],['Week 2','mango',6]]),
+   F('',['Week 1: {{8}}','Week 2: {{12}}','Both weeks: {{20}}','Week 2 had {{4}} more'],4),
+   CH('5. True or false? Circle. (4 marks)',[['A tally group of five has 4 lines and 1 line across.',0],['The key tells us what one picture stands for.',0],['A short row in a pictograph means the most.',1],['If each picture = 2, then 4 pictures = 6.',1]],TF),
+   WP('6. Word problems. (6 marks: 2 each)',['In a vote, tea got 9 votes and milk got 6. Tea got {{3}} more votes.','A tally chart shows 7 boys and 8 girls. {{15}} children were asked.','Each picture = 2 children. A row has 5 pictures. That is {{10}} children.']),
+   HOW),
+  pg('Word Mat: Pictographs','Keep this mat on the table while you work. Read the words together.','Know tally marks, pictographs and the words for data.',
+   CN(['bar-chart','clipboard'],'Data is information we collect. We ask a question, keep a tally, and then show the answers in a pictograph. The key tells us what one picture stands for.','Data'),
+   TB([['1',TL(1)],['2',TL(2)],['3',TL(3)],['4',TL(4)],['5',TL(5)],['6',TL(6)],['10',TL(10)],['12',TL(12)]],['Number','Tally']),
+   PGT('Example pictograph. Key: each picture = 2 children.',[['Tea','teacup-without-handle',3],['Milk','glass-of-milk',5]]),
+   NO('Tea: 3 pictures × 2 = 6 children. Milk: 5 pictures × 2 = 10 children. Milk got 4 more votes.'),
+   NO('<b>Data words</b>: <b>data</b> · <b>survey</b> · <b>vote</b> · <b>tally</b> · <b>pictograph</b> · <b>key</b> · <b>row</b> · <b>most</b> · <b>fewest</b> · <b>total</b> · <b>how many more</b>'),
+   BK(['tally','pictograph','key','survey','data','most','fewest','total']))]);
+
+ /* ---- Topic 10: Sharing and division ---- */
+ mo(28,'Share Equally',
+  CN(['cookie','child'],'Division means sharing equally. 12 cookies shared equally between 4 children gives 3 each. We write 12 ÷ 4 = 3. The sign ÷ means divided by.','Sharing equally'),
+  FP('B. Share equally. How many each?',[['cookie','12 cookies shared by 4 children: {{3}} each'],['red-apple','15 apples shared by 3 children: {{5}} each'],['candy','18 sweets shared by 2 children: {{9}} each'],['balloon','20 balloons shared by 4 children: {{5}} each']],2),
+  F('C. Write it with ÷.',['12 shared by 4 → 12 ÷ 4 = {{3}}','30 shared by 10 → 30 ÷ 10 = {{3}}','14 shared by 2 → 14 ÷ 2 = {{7}}','25 shared by 5 → 25 ÷ 5 = {{5}}'],2),
+  WP('D. Think it through.',['Ammi shares 16 rotis between 4 plates. Each plate gets {{4}} rotis.']));
+ mo(29,'Groups Of',
+  CN(['egg','package'],'We can also divide by making equal groups. How many 5s are in 15? Count in fives: 5, 10, 15. That is 3 groups, so 15 ÷ 5 = 3.','Grouping'),
+  F('B. How many groups?',['18 socks in pairs: {{9}} pairs','30 crayons in packs of 10: {{3}} packs','24 eggs in trays of 4: {{6}} trays','21 children in teams of 3: {{7}} teams','40 mangoes in boxes of 5: {{8}} boxes','12 wheels on cars with 4 wheels: {{3}} cars'],2),
+  CH('C. Circle the right answer.',[['How many 2s make 14?',['7','12'],0],['How many 10s make 60?',['10','6'],1]]),
+  WP('D. Think it through.',['A bus takes 10 children. {{5}} buses are needed for 50 children.','Sara puts 20 flowers into vases of 5. She fills {{4}} vases.']));
+ mo(30,'Division Facts',
+  CN(['input-numbers'],'Times tables help us divide. 4 × 5 = 20, so 20 ÷ 5 = 4 and 20 ÷ 4 = 5. A multiplication fact and its division facts make a fact family.','Times and divide'),
+  F('B. Divide.',['18 ÷ 2 = {{9}}','40 ÷ 5 = {{8}}','70 ÷ 10 = {{7}}','12 ÷ 3 = {{4}}','24 ÷ 4 = {{6}}','45 ÷ 5 = {{9}}','90 ÷ 10 = {{9}}','15 ÷ 3 = {{5}}','20 ÷ 2 = {{10}}'],3),
+  F('C. Fact families. Fill in.',['3 × 5 = 15, so 15 ÷ 5 = {{3}} and 15 ÷ 3 = {{5}}','6 × 2 = 12, so 12 ÷ 2 = {{6}} and 12 ÷ 6 = {{2}}','4 × 10 = 40, so 40 ÷ 10 = {{4}} and 40 ÷ 4 = {{10}}'],1),
+  WP('D. Think it through.',['There are 32 legs on some chairs. Each chair has 4 legs. There are {{8}} chairs.','A packet has 60 pencils. They are shared by 10 children. Each child gets {{6}}.']));
+ addPages(S,'Sharing and division',[
+  pg('Division Warm-up ★','Start here if dividing is new. Share real things onto plates if you can.','Share small numbers equally and make equal groups.',
+   CN(['cookie','child'],'To share equally, give one to each person, again and again, until none are left. Everyone must get the same.','Fair shares'),
+   FP('A. Share equally. How many each?',[['red-apple','6 apples for 2 children: {{3}} each'],['cookie','8 cookies for 2 children: {{4}} each'],['candy','9 sweets for 3 children: {{3}} each'],['balloon','10 balloons for 5 children: {{2}} each']],2),
+   F('B. How many groups of 2?',['4 shoes make {{2}} pairs','10 socks make {{5}} pairs','6 gloves make {{3}} pairs','12 shoes make {{6}} pairs'],2),
+   CH('C. Is it fair? Circle.',[['Ali gets 3 sweets and Sara gets 3 sweets.',0],['Hira gets 5 grapes and Zain gets 2 grapes.',1],['Each plate has 4 samosas.',0]],YN),
+   DR('D. Draw 12 dots shared equally into 3 circles.',80)),
+  pg('Division Challenge ★★★','Think carefully. Show your thinking.','Reason about division: remainders, missing numbers, mistakes and two-step problems.',
+   CH('A. True or false? Circle.',[['20 ÷ 4 = 5',0],['15 ÷ 5 is the same as 15 ÷ 3.',1],['If 7 × 2 = 14, then 14 ÷ 7 = 2.',0],['30 ÷ 10 = 300',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 18 ÷ 2 = 8. It is {{9}}.','Sara says 40 ÷ 5 = 6. It is {{8}}.'],1),
+   F('C. Find the missing number.',['{{20}} ÷ 5 = 4','{{18}} ÷ 3 = 6','35 ÷ {{5}} = 7','24 ÷ {{4}} = 6','{{60}} ÷ 10 = 6','16 ÷ {{2}} = 8'],3),
+   WP('D. Think it through.',['13 sweets are shared by 2 children. Each gets {{6}} and {{1}} is left over.','Bilal has 20 stickers. He keeps 4 and shares the rest equally with 4 friends. Each friend gets {{4}}.','A van holds 5 people. {{4}} vans are needed for 18 people.'])),
+  pg('Topic Test: Sharing and division (1)','Answer every question. Ask a grown-up to mark it out of 32.','Check sharing, grouping and division facts.',
+   SC(32,16,26),
+   FP('1. Share equally. (4 marks)',[['cookie','20 cookies for 5 children: {{4}} each'],['red-apple','12 apples for 3 children: {{4}} each'],['candy','16 sweets for 2 children: {{8}} each'],['balloon','30 balloons for 10 children: {{3}} each']],2),
+   F('2. Divide. (8 marks)',['10 ÷ 2 = {{5}}','35 ÷ 5 = {{7}}','80 ÷ 10 = {{8}}','9 ÷ 3 = {{3}}','28 ÷ 4 = {{7}}','14 ÷ 2 = {{7}}','50 ÷ 5 = {{10}}','40 ÷ 4 = {{10}}'],4),
+   F('3. How many groups? (4 marks)',['20 shoes in pairs: {{10}} pairs','25 pencils in packs of 5: {{5}} packs','100 sweets in bags of 10: {{10}} bags','12 cakes in boxes of 3: {{4}} boxes'],2),
+   NO('Tip: check each answer with a times table. 20 ÷ 5 = 4 because 4 × 5 = 20.'),
+   DR('Working space',70)),
+  pg('Topic Test: Sharing and division (2)','Answer every question. Add up your marks from both pages.','Check fact families and division word problems.',
+   F('4. Fact families. (4 marks)',['5 × 4 = 20, so 20 ÷ 4 = {{5}}','3 × 10 = 30, so 30 ÷ 10 = {{3}}','8 × 2 = 16, so 16 ÷ 2 = {{8}}','6 × 5 = 30, so 30 ÷ 5 = {{6}}'],2),
+   CH('5. True or false? Circle. (4 marks)',[['Sharing equally means everyone gets the same.',0],['12 ÷ 2 = 5',1],['20 ÷ 10 = 2',0],['A pair is a group of 3.',1]],TF),
+   WP('6. Word problems. (8 marks: 2 each)',['24 children sit at 4 tables equally. {{6}} children sit at each table.','Ammi has 18 eggs. She puts 3 in each bowl. She fills {{6}} bowls.','Rs 70 is shared equally by 7 children. Each gets Rs {{10}}.','A flower has 5 petals. There are 45 petals. There are {{9}} flowers.']),
+   HOW),
+  pg('Word Mat: Sharing and division','Keep this mat on the table while you work. Read the words together.','Know the two ways to divide and the division facts.',
+   CN(['cookie','egg'],'Division is sharing equally (12 shared by 3 is 4 each) or making equal groups (12 in groups of 3 makes 4 groups). Both are written 12 ÷ 3 = 4.','Dividing'),
+   TB([['÷ 2','2 ÷ 2 = 1','10 ÷ 2 = 5','20 ÷ 2 = 10'],['÷ 3','3 ÷ 3 = 1','15 ÷ 3 = 5','30 ÷ 3 = 10'],['÷ 4','4 ÷ 4 = 1','20 ÷ 4 = 5','40 ÷ 4 = 10'],['÷ 5','5 ÷ 5 = 1','25 ÷ 5 = 5','50 ÷ 5 = 10'],['÷ 10','10 ÷ 10 = 1','50 ÷ 10 = 5','100 ÷ 10 = 10']],['Divide by','1 each','5 each','10 each']),
+   NO('<b>Fact family</b>: 3 × 4 = 12 · 4 × 3 = 12 · 12 ÷ 3 = 4 · 12 ÷ 4 = 3'),
+   NO('<b>Tips</b><br>1. Use your times tables to divide.<br>2. Check: 12 ÷ 3 = 4 because 4 × 3 = 12.<br>3. If some are left over, they are the remainder.'),
+   NO('<b>Maths words</b>: <b>share</b> · <b>equal</b> · <b>group</b> · <b>divide</b> · <b>÷</b> · <b>each</b> · <b>pair</b> · <b>left over</b> · <b>fact family</b> · <b>fair</b>'),
+   BK(['share','equal','group','divide','each','pair','left over','fair']))]);
+
+ /* ---- Topic 11: Place value to 1000 ---- */
+ mo(31,'Hundreds, Tens and Ones',
+  F('B. Write the number.',['3 hundreds, 2 tens, 9 ones = {{329}}','5 hundreds, 0 tens, 6 ones = {{506}}','8 hundreds, 4 tens, 0 ones = {{840}}','1 hundred, 9 tens, 9 ones = {{199}}'],2),
+  F('C. Fill in.',['10 ones = {{1}} ten','10 tens = {{1}} hundred','10 hundreds = {{1000}}','In 753 there are {{75}} tens altogether.'],2),
+  WP('D. Think it through.',['A shop has 4 boxes of 100 pencils, 3 packs of 10 and 2 loose pencils. It has {{432}} pencils.']));
+ mo(32,'Build the Number',
+  CN(['abacus'],'Build a number with a flat of 100, a stick of 10 and a cube of 1. 2 flats, 3 sticks and 4 cubes make 234. The order we say the parts in does not change the number.','Building numbers'),
+  F('B. Write the number.',['5 ones + 3 hundreds + 2 tens = {{325}}','9 tens + 4 hundreds = {{490}}','8 ones + 6 hundreds = {{608}}','12 tens = {{120}}'],2),
+  F('C. Write the number in figures.',['four hundred and sixty-two = {{462}}','seven hundred and nine = {{709}}','three hundred and fifty = {{350}}','nine hundred and ninety-one = {{991}}'],1),
+  WP('D. Think it through.',['Hira has 3 flats, 5 sticks and 7 cubes. She adds 1 more stick. Now she has {{367}}.']));
+ mo(33,'Expanded Form',
+  CN(['input-numbers'],'Expanded form shows what each digit is worth. 627 = 600 + 20 + 7. When a digit is 0, we leave that part out: 308 = 300 + 8.','Expanded form'),
+  F('B. Write in expanded form.',['627 = {{600}} + {{20}} + {{7}}','483 = {{400}} + {{80}} + {{3}}','950 = {{900}} + {{50}}','308 = {{300}} + {{8}}'],2),
+  F('C. Write the number.',['600 + 40 + 1 = {{641}}','200 + 9 = {{209}}','70 + 800 + 3 = {{873}}','5 + 300 + 60 = {{365}}','900 + 90 + 9 = {{999}}','400 + 30 = {{430}}'],3),
+  WP('D. Think it through.',['Abbu pays Rs 400 + Rs 50 + Rs 6. He pays Rs {{456}}.','A number is 600 + 7. It has {{0}} tens.']));
+ mo(34,'What Is the Digit Worth?',
+  CN(['abacus'],'The same digit can be worth different amounts. In 444 the first 4 is worth 400, the next is worth 40 and the last is worth 4. The place tells us the value.','Value of a digit'),
+  F('B. What is the digit in bold worth?',['<b>2</b>47: {{200}}','5<b>8</b>1: {{80}}','93<b>6</b>: {{6}}','<b>7</b>05: {{700}}','3<b>0</b>9: {{0}}','61<b>4</b>: {{4}}'],3),
+  F('C. Write the tens digit.',['In 572 the tens digit is {{7}}.','In 806 the tens digit is {{0}}.','In 439 the tens digit is {{3}}.','In 160 the tens digit is {{6}}.'],2),
+  WP('D. Think it through.',['Zara writes 527. The 2 in her number is worth {{20}}.','Sami writes 999. Each 9 is worth {{900}}, {{90}} and {{9}}.']));
+ mo(35,'Compare Numbers',
+  CN(['balance-scale'],'The mouth of < and > opens towards the bigger number. 456 < 465 because they have the same hundreds, but 6 tens is more than 5 tens.','Comparing'),
+  F('B. Write <, > or =.',['287 {{<}} 293','610 {{>}} 601','499 {{<}} 500','730 {{=}} 700 + 30'],2),
+  CH('C. Circle the bigger number.',[['',['418','481'],1],['',['909','990'],1],['',['356','299'],0],['',['700','699'],0]]));
+ mo(36,'In Order',
+  CN(['input-numbers'],'To order numbers, compare the hundreds first. If the hundreds are the same, compare the tens, then the ones.','Ordering'),
+  F('B. Write from largest to smallest.',['512, 215, 521: {{521, 512, 215}}','880, 808, 888: {{888, 880, 808}}','306, 360, 63: {{360, 306, 63}}'],1),
+  F('C. What number comes between?',['299, {{300}}, 301','549, {{550}}, 551','998, {{999}}, 1000','709, {{710}}, 711'],2),
+  WP('D. Think it through.',['Three schools have 345, 354 and 435 children. The biggest school has {{435}} children.','Ali, Sara and Hira scored 120, 102 and 210. The smallest score was {{102}}.']));
+ mo(37,'More and Less',
+  CN(['input-numbers'],'To find 10 more, the tens digit goes up by 1. To find 100 more, the hundreds digit goes up by 1. Take care at 9: 10 more than 395 is 405.','More and less'),
+  F('B. Fill in.',['1 more than 399 is {{400}}.','1 less than 600 is {{599}}.','10 more than 492 is {{502}}.','10 less than 305 is {{295}}.','100 less than 150 is {{50}}.','100 more than 815 is {{915}}.'],2),
+  F('C. Find the missing number.',['{{356}} is 10 more than 346.','{{720}} is 100 less than 820.','{{489}} is 1 less than 490.','{{1000}} is 100 more than 900.'],2),
+  WP('D. Think it through.',['A book costs Rs 450. Next week it will cost Rs 100 more. It will cost Rs {{550}}.','Zain has 238 marbles. He loses 10. He has {{228}} left.']));
+ mo(38,'Rupee Notes',
+  F('B. How much money?',['2 Rs 100 notes and 5 Rs 10 notes = Rs {{250}}','6 Rs 100 notes and 3 Rs 1 coins = Rs {{603}}','4 Rs 100 notes, 8 Rs 10 notes and 2 Rs 1 coins = Rs {{482}}','10 Rs 100 notes = Rs {{1000}}'],1));
+ mo(39,'Number Patterns',
+  CN(['input-numbers'],'In a number pattern, find what is added or taken away each time. That is the rule. 300, 400, 500 has the rule add 100.','Patterns'),
+  F('B. Count back in 100s.',['900, 800, {{700}}, {{600}}','650, 550, {{450}}, {{350}}','415, 315, {{215}}, {{115}}'],1),
+  F('C. What is the rule?',['300, 400, 500: add {{100}}','760, 750, 740: take away {{10}}','105, 205, 305: add {{100}}','50, 100, 150: add {{50}}'],2),
+  WP('D. Think it through.',['Sana saves Rs 100 every week. She has Rs 300 now. In 2 weeks she will have Rs {{500}}.']));
+ mo(40,'Number Puzzles',
+  F('B. Use the digits 4, 7 and 1 once each.',['The biggest number: {{741}}','The smallest number: {{147}}','The number with 7 tens and 1 one: {{471}}','The number with 1 hundred and 4 ones: {{174}}'],2),
+  CH('C. True or false? Circle.',[['999 is the biggest 3-digit number.',0],['In 505 both 5s are worth the same.',1],['100 tens make 1000.',0]],TF));
+ addPages(S,'Place value to 1000',[
+  pg('Place Value Warm-up ★','Start here if 3-digit numbers are new. Use Rs 100, Rs 10 and Rs 1 play money if you can.','Read hundreds, tens and ones and count in hundreds and tens.',
+   CN(['coin','abacus'],'In 253 the 2 means 2 hundreds, the 5 means 5 tens and the 3 means 3 ones. We read it as two hundred and fifty-three.','Hundreds, tens and ones'),
+   BX('A. Count in hundreds.',['100|{{200}}|300|{{400}}|500|{{600}}|700|{{800}}|900|{{1000}}']),
+   F('B. Fill in.',['253 = {{2}} hundreds, {{5}} tens, {{3}} ones','416 = {{4}} hundreds, {{1}} ten, {{6}} ones','730 = {{7}} hundreds, {{3}} tens, {{0}} ones'],1),
+   BX('C. Count in tens.',['120|130|{{140}}|150|{{160}}|170|{{180}}']),
+   CH('D. Circle the bigger number.',[['',['300','200'],0],['',['150','510'],1],['',['99','100'],1]])),
+  pg('Place Value Challenge ★★★','Think carefully. Show your thinking.','Reason about place value: digit puzzles, mistakes and number lines.',
+   CH('A. True or false? Circle.',[['In 370 the 7 is worth 70.',0],['506 is bigger than 560.',1],['10 more than 990 is 1000.',0],['300 + 5 is 350.',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali writes six hundred and four as 6004. It is {{604}}.','Sara says 10 less than 400 is 300. It is {{390}}.'],1),
+   F('C. Digit puzzles.',['I am between 400 and 500. My tens digit is 0 and my ones digit is 9. I am {{409}}.','My digits add up to 6. I have 3 hundreds and no ones. I am {{330}}.','How many 3-digit numbers have the digits 1, 2 and 3 once each? {{6}}','I am 100 more than the smallest 3-digit number. I am {{200}}.'],1),
+   WP('D. Think it through.',['A number line goes from 0 to 1000 in hundreds. 450 is halfway between {{400}} and {{500}}.','Ammi has Rs 1000. She gives away 3 Rs 100 notes. She has Rs {{700}} left.'])),
+  pg('Topic Test: Place value to 1000 (1)','Answer every question. Ask a grown-up to mark it out of 36.','Check hundreds, tens and ones, digit values, expanded form and comparing.',
+   SC(36,18,29),
+   F('1. Fill in. (6 marks)',['In 483 the hundreds digit is {{4}}.','In 483 the tens digit is {{8}}.','In 483 the ones digit is {{3}}.','6 hundreds, 2 tens, 5 ones = {{625}}','9 hundreds and 7 ones = {{907}}','two hundred and eighty = {{280}}'],2),
+   CH('2. What is the 5 worth? Circle. (4 marks)',[['352',['5','50','500'],1],['520',['5','50','500'],2],['105',['5','50','500'],0],['458',['5','50','500'],1]]),
+   F('3. Expanded form. (4 marks)',['746 = {{700}} + 40 + 6','{{319}} = 300 + 10 + 9','208 = 200 + {{8}}','{{560}} = 500 + 60'],2),
+   F('4. Write <, > or =. (4 marks)',['634 {{>}} 436','299 {{<}} 302','800 {{=}} 800','571 {{<}} 715'],2)),
+  pg('Topic Test: Place value to 1000 (2)','Answer every question. Add up your marks from both pages.','Check ordering, 10 and 100 more or less, patterns and word problems.',
+   F('5. Order from smallest to largest. (2 marks)',['453, 345, 534: {{345, 453, 534}}','901, 190, 910: {{190, 901, 910}}'],1),
+   F('6. Fill in. (4 marks)',['10 more than 247 is {{257}}.','100 less than 683 is {{583}}.','10 less than 500 is {{490}}.','100 more than 899 is {{999}}.'],2),
+   F('7. Find the missing numbers. (4 marks)',['420, 430, {{440}}, {{450}}','700, 600, {{500}}, {{400}}'],1),
+   WP('8. Word problems. (8 marks: 2 each)',['Abbu has 5 Rs 100 notes and 2 Rs 10 notes. He has Rs {{520}}.','The biggest number made with 3, 9 and 6 is {{963}}.','A school had 628 children. 10 more joined. Now there are {{638}} children.','A plane has 300 seats. Another has 100 more. It has {{400}} seats.']),
+   HOW),
+  pg('Word Mat: Place value to 1000','Keep this mat on the table while you work. Read the words together.','Know hundreds, tens and ones and how to compare numbers.',
+   CN(['abacus','coin'],'Every digit has a place: hundreds, tens or ones. The place tells us what the digit is worth. 10 ones = 1 ten, 10 tens = 1 hundred, 10 hundreds = 1000.','Place value'),
+   TB([['365','3','6','5','300 + 60 + 5'],['408','4','0','8','400 + 8'],['720','7','2','0','700 + 20']],['Number','Hundreds','Tens','Ones','Expanded form']),
+   NO('<b>Compare</b>: look at the hundreds first, then the tens, then the ones. 456 &lt; 465 · 702 &gt; 699 · 380 = 380<br><b>More and less</b>: 10 more than 395 is 405 · 100 less than 704 is 604'),
+   NO('<b>Rupee model</b>: Rs 100 note = 1 hundred · Rs 10 note = 1 ten · Rs 1 coin = 1 one'),
+   NO('<b>Maths words</b>: <b>digit</b> · <b>hundreds</b> · <b>tens</b> · <b>ones</b> · <b>place value</b> · <b>expanded form</b> · <b>greater than &gt;</b> · <b>less than &lt;</b> · <b>order</b> · <b>pattern</b>'),
+   BK(['digit','hundreds','tens','ones','value','compare','order','pattern']))]);
+
+ /* ---- Topic 12: Adding and subtracting with regrouping ---- */
+ mo(41,'Carrying a Ten',
+  F('B. Add. Carry when you need to.',['28 + 34 = {{62}}','59 + 23 = {{82}}','46 + 46 = {{92}}','37 + 48 = {{85}}','15 + 66 = {{81}}','29 + 57 = {{86}}'],2),
+  WP('C. Think it through.',['Hira has 38 beads. She buys 25 more. She has {{63}} beads.','There are 47 boys and 36 girls in the hall. There are {{83}} children.']),
+  F('D. Double it.',['double 38 = {{76}}','double 45 = {{90}}','double 27 = {{54}}','double 49 = {{98}}'],2));
+ mo(42,'Carrying a Hundred',
+  CN(['abacus'],'185 + 142: the ones make 5 + 2 = 7. The tens make 8 + 4 = 12 tens. Write 2 tens and carry 1 hundred. The hundreds make 1 + 1 + 1 = 3. So 185 + 142 = 327.','Carrying a hundred'),
+  F('B. Add.',['274 + 153 = {{427}}','391 + 226 = {{617}}','165 + 172 = {{337}}','482 + 136 = {{618}}','538 + 284 = {{822}}','647 + 176 = {{823}}'],2),
+  WP('C. Think it through.',['A shop sold 264 eggs on Monday and 158 on Tuesday. It sold {{422}} eggs.','Ali has 375 stickers. He gets 148 more. He has {{523}} stickers.']));
+ mo(43,'Borrowing a Ten',
+  F('B. Subtract. Borrow when you need to.',['50 − 23 = {{27}}','83 − 47 = {{36}}','66 − 38 = {{28}}','91 − 65 = {{26}}','74 − 48 = {{26}}','32 − 15 = {{17}}'],2),
+  WP('C. Think it through.',['There were 62 birds on a tree. 27 flew away. {{35}} birds were left.','Sara has Rs 80. She spends Rs 45. She has Rs {{35}} left.']));
+ mo(44,'Bigger Take-aways',
+  CN(['input-numbers'],'523 − 271: the ones give 3 − 1 = 2. We cannot take 7 tens from 2 tens, so change 1 hundred into 10 tens. Now 12 tens − 7 tens = 5 tens, and 4 hundreds − 2 hundreds = 2 hundreds. So 523 − 271 = 252.','Borrowing a hundred'),
+  F('B. Subtract.',['436 − 152 = {{284}}','642 − 318 = {{324}}','750 − 283 = {{467}}','813 − 547 = {{266}}','500 − 264 = {{236}}','381 − 195 = {{186}}'],2),
+  WP('C. Think it through.',['A train has 450 seats. 286 are taken. {{164}} seats are empty.','Hira\'s book has 312 pages. She has read 145. She has {{167}} pages to go.','A farmer had 600 mangoes. He sold 375. He has {{225}} left.']));
+ mo(45,'Regroup or Not?',
+  CH('B. More sums. Do you need to regroup?',[['56 + 27',0],['41 + 36',1],['75 − 48',0],['98 − 54',1],['325 + 148',0],['642 − 321',1]],YN),
+  F('C. Now work these out.',['56 + 27 = {{83}}','75 − 48 = {{27}}','325 + 148 = {{473}}','642 − 321 = {{321}}'],2));
+ mo(46,'Check It',
+  CN(['check-mark-button'],'Adding and subtracting are opposites. To check a take-away, add the answer to the number you took away. To check an add, take one number away from the answer.','Checking'),
+  F('B. Work out and check.',['73 − 48 = {{25}}. Check: {{25}} + 48 = 73','325 − 167 = {{158}}. Check: 158 + 167 = {{325}}','56 + 29 = {{85}}. Check: 85 − 29 = {{56}}','400 − 236 = {{164}}. Check: 164 + 236 = {{400}}'],1),
+  CH('C. Which sum checks it? Circle.',[['92 − 37 = 55',['55 + 37','55 − 37'],0],['48 + 26 = 74',['74 − 26','74 + 26'],0]]));
+ mo(47,'Shop and School Problems',
+  NO('<b>Price list</b>: school bag Rs 385 · shoes Rs 460 · cap Rs 125 · water bottle Rs 240'),
+  WP('B. Use the price list.',['A school bag and a cap cost Rs {{510}}.','The shoes cost Rs {{75}} more than the bag.','Ammi pays for the water bottle with Rs 500. Her change is Rs {{260}}.','A cap and a water bottle cost Rs {{365}}.']));
+ mo(48,'Missing Digits',
+  CN(['magnifying-glass-tilted-left'],'Work on the ones first. Ask: what digit makes the ones work? Remember any carry or borrow, then check the whole sum.','Finding missing digits'),
+  F('B. Write the missing digit.',['5{{6}} + 27 = 83','{{4}}5 + 38 = 83','7{{2}} − 35 = 37','91 − 4{{6}} = 45','2{{6}}4 + 158 = 422','63{{0}} − 275 = 355'],2),
+  WP('C. Think it through.',['I add 46 to a number and get 91. The number is {{45}}.','I take 128 away from 400. I get {{272}}.','A number plus 37 makes 70. The number is {{33}}.']),
+  NO('Tip: after you find a digit, do the whole sum to check it.'));
+ mo(49,'Spot the Mistake',
+  CH('B. More answers. Right or wrong? Circle.',[['Bilal says 63 − 28 = 45.',['right','wrong'],1],['Hina says 247 + 186 = 433.',['right','wrong'],0],['Daniyal says 300 − 145 = 255.',['right','wrong'],1],['Maryam says 86 + 47 = 133.',['right','wrong'],0]]),
+  WR('Write the right answers for Bilal and Daniyal.',['63 − 28 = ______','300 − 145 = ______']));
+ mo(50,'Number Puzzles',
+  F('B. Make 100 or 1000.',['36 + {{64}} = 100','{{45}} + 55 = 100','100 − 72 = {{28}}','250 + {{750}} = 1000'],2),
+  CH('C. True or false? Circle.',[['A take-away can be checked by adding.',0],['48 + 35 = 73',1]],TF));
+ addPages(S,'Adding and subtracting with regrouping',[
+  pg('Regrouping Warm-up ★','Start here if carrying and borrowing are new. Use bundles of 10 straws if you can.','Add and subtract 2-digit numbers, regrouping a ten.',
+   CN(['abacus','input-numbers'],'10 ones make 1 ten. When the ones add up to 10 or more, swap 10 ones for 1 ten. When you cannot take away the ones, swap 1 ten for 10 ones.','Swapping tens and ones'),
+   F('A. Fill in.',['12 ones = {{1}} ten and {{2}} ones','15 ones = {{1}} ten and {{5}} ones','3 tens and 4 ones = 2 tens and {{14}} ones'],1),
+   F('B. Add.',['18 + 5 = {{23}}','27 + 6 = {{33}}','34 + 18 = {{52}}','45 + 25 = {{70}}'],2),
+   F('C. Subtract.',['22 − 5 = {{17}}','31 − 8 = {{23}}','40 − 16 = {{24}}','53 − 27 = {{26}}'],2),
+   WP('D. Think it through.',['Zain has 26 marbles. He wins 7 more. He has {{33}} marbles.'])),
+  pg('Regrouping Challenge ★★★','Think carefully. Show your thinking.','Reason about adding and subtracting: digit puzzles, mistakes and two-step problems.',
+   CH('A. True or false? Circle.',[['268 + 145 needs carrying in the ones and the tens.',0],['600 − 1 = 599',0],['73 − 28 = 55',1],['The answer to 400 − 199 is 201.',0]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 506 − 128 = 422. It is {{378}}.','Sara says 167 + 258 = 315. It is {{425}}.'],1),
+   F('C. Puzzles.',['Two numbers add to 300. One is 175. The other is {{125}}.','The difference between 820 and 560 is {{260}}.','{{438}} − 200 = 238','265 + 265 = {{530}}'],2),
+   WP('D. Two-step problems.',['Hira had Rs 500. She bought a book for Rs 175 and a pen for Rs 45. She has Rs {{280}} left.','A bus had 48 people. 19 got off and 26 got on. Now there are {{55}} people.'])),
+  pg('Topic Test: Adding and subtracting with regrouping (1)','Answer every question. Ask a grown-up to mark it out of 36.','Check adding and subtracting 2-digit and 3-digit numbers with regrouping.',
+   SC(36,18,29),
+   F('1. Add. (4 marks)',['38 + 45 = {{83}}','67 + 26 = {{93}}','19 + 49 = {{68}}','55 + 35 = {{90}}'],2),
+   F('2. Add. (4 marks)',['247 + 136 = {{383}}','358 + 274 = {{632}}','465 + 192 = {{657}}','189 + 711 = {{900}}'],2),
+   F('3. Subtract. (4 marks)',['62 − 37 = {{25}}','80 − 26 = {{54}}','95 − 58 = {{37}}','41 − 19 = {{22}}'],2),
+   F('4. Subtract. (4 marks)',['563 − 247 = {{316}}','720 − 385 = {{335}}','800 − 452 = {{348}}','634 − 172 = {{462}}'],2),
+   CH('5. Do you need to regroup? Circle. (4 marks)',[['43 + 36',1],['58 + 27',0],['84 − 29',0],['376 − 152',1]],YN)),
+  pg('Topic Test: Adding and subtracting with regrouping (2)','Answer every question. Add up your marks from both pages.','Check regrouping choices, missing digits, mistakes and word problems.',
+   F('6. Write the missing digit. (4 marks)',['3{{7}} + 25 = 62','8{{1}} − 34 = 47','{{2}}46 + 318 = 564','50{{0}} − 125 = 375'],4),
+   CH('7. Right or wrong? Circle. (4 marks)',[['54 − 26 = 32',['right','wrong'],1],['138 + 95 = 233',['right','wrong'],0],['700 − 350 = 450',['right','wrong'],1],['89 + 11 = 100',['right','wrong'],0]]),
+   WP('8. Word problems. (8 marks: 2 each)',['A school has 386 boys and 247 girls. It has {{633}} children.','A shop had 500 balloons. It sold 238. {{262}} balloons were left.','Bilal buys a toy for Rs 275 and a ball for Rs 95. He spends Rs {{370}}.','A road is 900 m long. Workers have built 465 m. {{435}} m is still to build.']),
+   HOW),
+  pg('Word Mat: Adding and subtracting with regrouping','Keep this mat on the table while you work. Read the words together.','Know the steps for carrying and borrowing and how to check.',
+   CN(['abacus','check-mark-button'],'Line up the hundreds, tens and ones. Start with the ones. In adding, if a column makes 10 or more, carry 1 to the next column. In subtracting, if the top digit is too small, borrow 1 from the next column.','Column method'),
+   TB([['Add','268 + 157','8 + 7 = 15: write 5, carry 1','6 + 5 + 1 = 12: write 2, carry 1','2 + 1 + 1 = 4','425'],['Subtract','432 − 175','12 − 5 = 7 (borrow a ten)','12 − 7 = 5 (borrow a hundred)','3 − 1 = 2','257']],['','Sum','Ones','Tens','Hundreds','Answer']),
+   NO('<b>Check it</b>: 432 − 175 = 257, and 257 + 175 = 432 ✓<br><b>Pairs to 100</b>: 10 + 90 · 25 + 75 · 36 + 64 · 45 + 55 · 50 + 50'),
+   NO('<b>Maths words</b>: <b>add</b> · <b>sum</b> · <b>total</b> · <b>altogether</b> · <b>subtract</b> · <b>take away</b> · <b>difference</b> · <b>left</b> · <b>carry</b> · <b>borrow</b> · <b>regroup</b> · <b>check</b>'),
+   BK(['carry','borrow','regroup','column','sum','difference','total','check']))]);
+});

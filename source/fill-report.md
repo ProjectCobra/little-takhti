@@ -2602,39 +2602,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## g2-maths (31 pages)
-- p51 0.30 Multiplying by 3 and 4 / Groups of 3
-- p52 0.24 Multiplying by 3 and 4 / The 3 Times Table
-- p53 0.29 Multiplying by 3 and 4 / Count in 3s and 4s
-- p54 0.33 Multiplying by 3 and 4 / Double, Double
-- p55 0.24 Multiplying by 3 and 4 / The 4 Times Table
-- p56 0.43 Multiplying by 3 and 4 / Picture Groups
-- p57 0.30 Multiplying by 3 and 4 / Turn It Around
-- p58 0.40 Multiplying by 3 and 4 / Shopping in 3s and 4s
-- p59 0.30 Multiplying by 3 and 4 / Right or Wrong?
-- p60 0.30 Multiplying by 3 and 4 / Make Your Own
-- p61 0.45 Fractions of shapes and amounts / Equal Parts
-- p62 0.67 Fractions of shapes and amounts / Name the Fraction
-- p63 0.25 Fractions of shapes and amounts / Halves, Thirds, Quarters
-- p64 0.30 Fractions of shapes and amounts / Half of an Amount
-- p65 0.20 Fractions of shapes and amounts / Quarters and Thirds of Amounts
-- p66 0.32 Fractions of shapes and amounts / Picture Fractions
-- p67 0.30 Fractions of shapes and amounts / Is It Fair?
-- p68 0.28 Fractions of shapes and amounts / Halves Are the Same
-- p69 0.43 Fractions of shapes and amounts / Fraction Stories
-- p70 0.30 Fractions of shapes and amounts / Make Your Own Fractions
-- p71 0.46 Telling time to 5 minutes / Counting in Fives
-- p72 0.53 Telling time to 5 minutes / Read the Clock
-- p73 0.53 Telling time to 5 minutes / More Clocks
-- p74 0.33 Telling time to 5 minutes / Past and To
-- p75 0.30 Telling time to 5 minutes / Match the Times
-- p76 0.55 Telling time to 5 minutes / My Day
-- p77 0.43 Telling time to 5 minutes / How Long?
-- p78 0.14 Telling time to 5 minutes / Before and After
-- p79 0.47 Telling time to 5 minutes / Time Stories
-- p80 0.44 Telling time to 5 minutes / Draw the Hands
-- p90 0.72 Practice paper / Maths Practice Paper (4)
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -2787,4 +2754,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p22 0.13 جملے بنائیں / لفظ جوڑیں
 - p23 0.30 جملے بنائیں / خالی جگہ
 - p24 0.13 جملے بنائیں / اپنا جملہ
+
+## g2-maths (1 pages)
+- p90 0.72 Practice paper / Maths Practice Paper (4)
 

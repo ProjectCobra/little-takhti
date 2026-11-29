@@ -1142,3 +1142,218 @@ DEPTH.push(({addPages})=>{const S='g2-maths';
    NO('<b>Maths words</b>: <b>add</b> · <b>sum</b> · <b>total</b> · <b>altogether</b> · <b>subtract</b> · <b>take away</b> · <b>difference</b> · <b>left</b> · <b>carry</b> · <b>borrow</b> · <b>regroup</b> · <b>check</b>'),
    BK(['carry','borrow','regroup','column','sum','difference','total','check']))]);
 });
+
+/* ---- D16: Grade 2 Maths topics 13 to 15 ---- */
+DEPTH.push(({addPages})=>{const S='g2-maths';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const RW=['right','wrong'];
+
+ /* ---- Topic 13: Multiplying by 3 and 4 ---- */
+ mo(51,'Groups of 3',
+  FP('B. How many in all?',[['lady-beetle','5 leaves with 3 ladybirds on each: 5 × 3 = {{15}}'],['cookie','4 plates with 3 biscuits on each: 4 × 3 = {{12}}'],['egg','6 nests with 3 eggs in each: 6 × 3 = {{18}}'],['balloon','7 children with 3 balloons each: 7 × 3 = {{21}}']],2),
+  F('C. Write it as a multiplication.',['3 + 3 + 3 + 3 = {{4}} × 3 = {{12}}','3 + 3 + 3 + 3 + 3 = {{5}} × 3 = {{15}}','3 + 3 = {{2}} × 3 = {{6}}','3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 = {{8}} × 3 = {{24}}'],2)
+  ,WP('D. Think it through.',['A tricycle has 3 wheels. 6 tricycles have {{18}} wheels.']));
+ mo(52,'The 3 Times Table',
+  CN(['input-numbers','star'],'The 3 times table goes up in threes: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. Look at the ones digits: 3, 6, 9, 2, 5, 8, 1, 4, 7, 0. Every answer is 3 more than the one before.','The 3s pattern'),
+  F('B. Mixed up 3s.',['6 × 3 = {{18}}','9 × 3 = {{27}}','4 × 3 = {{12}}','8 × 3 = {{24}}','3 × 3 = {{9}}','7 × 3 = {{21}}','10 × 3 = {{30}}','5 × 3 = {{15}}','2 × 3 = {{6}}'],3),
+  F('C. Find the missing number.',['{{6}} × 3 = 18','{{9}} × 3 = 27','{{4}} × 3 = 12','{{7}} × 3 = 21','{{10}} × 3 = 30','{{8}} × 3 = 24'],3),
+  CH('D. Is it in the 3 times table? Circle.',[['15',0],['20',1],['27',0]],YN));
+ mo(53,'Count in 3s and 4s',
+  CN(['frog','kangaroo'],'A frog jumps 3 each time: 0, 3, 6, 9. A kangaroo jumps 4 each time: 0, 4, 8, 12. Equal jumps are a times table.','Equal jumps'),
+  F('B. Where does it land?',['The frog makes 5 jumps of 3. It lands on {{15}}.','The kangaroo makes 6 jumps of 4. It lands on {{24}}.','The frog makes 8 jumps of 3. It lands on {{24}}.','The kangaroo makes 9 jumps of 4. It lands on {{36}}.'],1),
+  F('C. Carry on the pattern.',['9, 12, 15, {{18}}, {{21}}, {{24}}','16, 20, 24, {{28}}, {{32}}, {{36}}','27, 24, 21, {{18}}, {{15}}, {{12}}','36, 32, 28, {{24}}, {{20}}, {{16}}'],1));
+ mo(54,'Double, Double',
+  FP('B. Double, double. Each animal has 4 legs.',[['cow','4 cows: double 4 = 8, double again = {{16}} legs'],['goat','6 goats: double 6 = 12, double again = {{24}} legs'],['horse','8 horses: double 8 = {{16}}, double again = {{32}} legs'],['elephant','10 elephants: double 10 = {{20}}, double again = {{40}} legs']],2),
+  F('C. Double, then double again.',['3 × 4: {{6}}, then {{12}}','4 × 4: {{8}}, then {{16}}','6 × 4: {{12}}, then {{24}}','8 × 4: {{16}}, then {{32}}'],2)
+  ,F('D. The 4s are double the 2s.',['2 × 5 = 10, so 4 × 5 = {{20}}','2 × 9 = 18, so 4 × 9 = {{36}}','2 × 6 = 12, so 4 × 6 = {{24}}'],1));
+ mo(55,'The 4 Times Table',
+  CN(['input-numbers','dog'],'The 4 times table goes up in fours: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40. Every answer is an even number, because 4 is even.','The 4s pattern'),
+  F('B. Mixed up 4s.',['7 × 4 = {{28}}','3 × 4 = {{12}}','9 × 4 = {{36}}','5 × 4 = {{20}}','8 × 4 = {{32}}','6 × 4 = {{24}}','2 × 4 = {{8}}','10 × 4 = {{40}}','4 × 4 = {{16}}'],3),
+  F('C. Find the missing number.',['{{5}} × 4 = 20','{{8}} × 4 = 32','{{3}} × 4 = 12','{{9}} × 4 = 36','{{7}} × 4 = 28','{{6}} × 4 = 24'],3),
+  CH('D. Is it in the 4 times table? Circle.',[['18',1],['24',0],['30',1],['36',0]],YN));
+ mo(56,'Picture Groups',
+  CN(['basket','red-apple'],'An array shows things in equal rows. 3 rows of 4 apples is 4 + 4 + 4 = 12, so 3 × 4 = 12. Turn it round and it is 4 rows of 3, still 12.','Arrays'),
+  F('B. Rows of things.',['3 rows of 3 chairs: {{9}} chairs','4 rows of 4 tiles: {{16}} tiles','5 rows of 3 trees: {{15}} trees','6 rows of 4 seats: {{24}} seats'],2),
+  WP('C. Think it through.',['A kite has 4 sides. 7 kites have {{28}} sides.','A clover has 3 leaves. 10 clovers have {{30}} leaves.']));
+ mo(57,'Turn It Around',
+  CN(['repeat-button','basket'],'We can multiply in any order. 3 rows of 5 and 5 rows of 3 both make 15.','Any order'),
+  F('B. Write the turn-around fact.',['4 × 8 = 32, so 8 × 4 = {{32}}','3 × 6 = 18, so 6 × 3 = {{18}}','4 × 10 = 40, so 10 × 4 = {{40}}','3 × 2 = 6, so 2 × 3 = {{6}}'],2),
+  F('C. Fill in both facts.',['4 × 9 = {{36}} and 9 × 4 = {{36}}','3 × 7 = {{21}} and 7 × 3 = {{21}}','4 × 5 = {{20}} and 5 × 4 = {{20}}'],1),
+  CH('D. True or false? Circle.',[['6 × 4 is the same as 4 × 6.',0],['3 × 8 is the same as 8 + 3.',1]],TF));
+ mo(58,'Shopping in 3s and 4s',
+  CN(['party-popper','balloon'],'At the school fair a ride costs 3 tokens and a game costs 4 tokens. 5 rides cost 5 × 3 = 15 tokens. 5 games cost 5 × 4 = 20 tokens.','The school fair'),
+  F('B. How many tokens?',['4 rides: {{12}} tokens','6 games: {{24}} tokens','9 rides: {{27}} tokens','7 games: {{28}} tokens','2 rides and 1 game: {{10}} tokens','1 ride and 2 games: {{11}} tokens'],2),
+  WP('C. Think it through.',['Sana has 20 tokens. She plays 4 games. She has {{4}} tokens left.','Bilal has 30 tokens. He can go on {{10}} rides.']));
+ mo(59,'Right or Wrong?',
+  F('B. Spot the mistake. Write the right answer.',['3 × 7 = 24. It should be {{21}}.','3 × 6 = 16. It should be {{18}}.','3 × 10 = 13. It should be {{30}}.','4 × 6 = 20. It should be {{24}}.'],2),
+  CH('C. Circle >, < or =.',[['3 × 4 ___ 2 × 6',['>','<','='],2],['4 × 5 ___ 3 × 5',['>','<','='],0],['3 × 9 ___ 4 × 7',['>','<','='],1],['4 × 3 ___ 3 × 4',['>','<','='],2]]),
+  WP('D. Who is right?',['Ali says 4 × 8 = 32. Sara says 4 × 8 = 36. {{Ali}} is right.','Zain says 3 × 8 = 24, so 8 × 3 = 24 too. Is he right? {{yes}}']));
+ mo(60,'Make Your Own',
+  CN(['memo','pencil'],'A times story has equal groups and a question: 4 boxes with 3 cakes in each. How many cakes? 4 × 3 = 12.','Writing a times story'),
+  F('B. Finish each story.',['There are 6 vases with 4 flowers in each. There are {{24}} flowers.','There are 9 packets with 3 pens in each. There are {{27}} pens.'],1),
+  F('C. Make it true. Write 3 or 4.',['{{4}} × 6 = 24','8 × {{3}} = 24','{{3}} × 9 = 27','10 × {{4}} = 40'],2),
+  WR('D. Write a story for 7 × 3.',['____________________________________________','____________________________________________']));
+ const T34=[1,2,3,4,5,6,7,8,9,10].map(i=>[`${i} × 3 = ${i*3}`,`${i} × 4 = ${i*4}`]);
+ addPages(S,'Multiplying by 3 and 4',[
+  pg('Multiplying Warm-up ★','Start here if the 3 and 4 times tables are new. Use counters if you like.','Count equal groups of 3 and 4.',
+   CN(['basket','red-apple'],'Equal groups have the same number in each group. 3 groups of 2 is 2 + 2 + 2 = 6. 2 groups of 4 is 4 + 4 = 8.','Equal groups'),
+   FP('A. How many in all?',[['cookie','2 plates of 3 biscuits: {{6}}'],['egg','3 nests of 3 eggs: {{9}}'],['dog','2 dogs, 4 legs each: {{8}} legs'],['automobile','3 cars, 4 wheels each: {{12}} wheels']],2),
+   F('B. Count in 3s and 4s.',['3, 6, {{9}}, {{12}}, 15','4, 8, {{12}}, {{16}}, 20'],1),
+   F('C. Add the equal groups.',['3 + 3 = {{6}}','4 + 4 = {{8}}','3 + 3 + 3 = {{9}}','4 + 4 + 4 = {{12}}'],2),
+   DR('D. Draw 2 groups of 4 stars. How many stars? ____',80)),
+  pg('Multiplying Challenge ★★★','Think carefully. Show your thinking.','Reason about the 3 and 4 times tables: missing numbers, mistakes and puzzles.',
+   CH('A. True or false? Circle.',[['3 × 8 = 4 × 6',0],['Every answer in the 4 times table is even.',0],['Every answer in the 3 times table is odd.',1],['4 × 7 is double 2 × 7.',0]],TF),
+   F('B. Find the missing number.',['3 × {{6}} = 18','{{9}} × 4 = 36','4 × {{8}} = 32','3 × 4 = 2 × {{6}}','4 × 5 = 2 × {{10}}','3 × 6 = 9 × {{2}}'],3),
+   F('C. Spot the mistake. Write it right.',['Bilal says 4 × 9 = 32. It is {{36}}.','Hira says 3 × 7 = 27. It is {{21}}.'],1),
+   WP('D. Puzzles.',['I am in the 3 times table and the 4 times table. I am less than 20. I am {{12}}.','A stool has 3 legs and a chair has 4 legs. 2 stools and 3 chairs have {{18}} legs.','Zain has 5 packs of 4 cards. He gives away 6 cards. He has {{14}} cards left.'])),
+  pg('Topic Test: Multiplying by 3 and 4 (1)','Answer every question. Ask a grown-up to mark it out of 36.','Check the 3 and 4 times tables and counting in 3s and 4s.',
+   SC(36,18,29),
+   F('1. The 3 times table. (6 marks)',['2 × 3 = {{6}}','5 × 3 = {{15}}','7 × 3 = {{21}}','9 × 3 = {{27}}','4 × 3 = {{12}}','8 × 3 = {{24}}'],3),
+   F('2. The 4 times table. (6 marks)',['3 × 4 = {{12}}','6 × 4 = {{24}}','10 × 4 = {{40}}','8 × 4 = {{32}}','5 × 4 = {{20}}','9 × 4 = {{36}}'],3),
+   F('3. Count on. (4 marks)',['12, 15, 18, {{21}}, {{24}}','16, 20, 24, {{28}}, {{32}}'],1),
+   FP('4. Picture groups. (4 marks)',[['dog','6 dogs have {{24}} legs.'],['cookie','4 plates of 3 biscuits: {{12}}'],['automobile','7 cars have {{28}} wheels.'],['egg','5 nests of 3 eggs: {{15}}']],2)),
+  pg('Topic Test: Multiplying by 3 and 4 (2)','Answer every question. Add up your marks from both pages.','Check turn-around facts and word problems.',
+   F('5. Turn it around. (4 marks)',['3 × 9 = 27, so 9 × 3 = {{27}}','4 × 6 = 24, so 6 × 4 = {{24}}','8 × 3 = 24, so 3 × 8 = {{24}}','7 × 4 = 28, so 4 × 7 = {{28}}'],2),
+   CH('6. Right or wrong? Circle. (4 marks)',[['3 × 6 = 18',RW,0],['4 × 4 = 12',RW,1],['3 × 9 = 27',RW,0],['4 × 9 = 32',RW,1]]),
+   WP('7. Word problems. (8 marks: 2 each)',['A tricycle has 3 wheels. 6 tricycles have {{18}} wheels.','Ammi buys 4 packets with 4 juice boxes in each. She has {{16}} juice boxes.','A ride costs 3 tokens. Ali has 4 rides. He uses {{12}} tokens.','A table has 4 legs. 9 tables have {{36}} legs.']),
+   HOW),
+  pg('Word Mat: Multiplying by 3 and 4','Keep this mat on the table while you work. Read the words together.','Know the 3 and 4 times tables and the words for multiplying.',
+   CN(['basket','red-apple'],'Multiplying is adding equal groups. 4 groups of 3 is 3 + 3 + 3 + 3 = 12, written 4 × 3 = 12. We can multiply in any order: 3 × 4 = 12 too.','Multiplying'),
+   TB(T34,['3 times table','4 times table']),
+   NO('<b>Tips</b><br>1. To multiply by 4, double and double again: 6 × 4 → 12 → 24.<br>2. Swap the numbers if it helps: 3 × 8 = 8 × 3.<br>3. All the 4s answers are even.'),
+   NO('<b>Maths words</b>: <b>multiply</b> · <b>×</b> · <b>times</b> · <b>groups of</b> · <b>equal groups</b> · <b>rows</b> · <b>array</b> · <b>double</b> · <b>product</b> · <b>altogether</b>'),
+   BK(['multiply','times','groups of','equal','array','double','row','altogether']))]);
+
+ /* ---- Topic 14: Fractions of shapes and amounts ---- */
+ mo(61,'Equal Parts',
+  FR('B. What fraction is shaded?',[[2,1,'rect'],[4,1,'circle'],[3,1,'rect'],[4,2,'rect']]),
+  CH('C. Are the parts equal? Circle.',[['A square cut corner to corner into 2 triangles',0],['A roti torn into 3 pieces of different sizes',1]],YN));
+ mo(62,'Name the Fraction',
+  F('B. Write the fraction.',['1 out of 4 equal parts = {{1/4}}','3 out of 4 equal parts = {{3/4}}','1 out of 3 equal parts = {{1/3}}','2 out of 3 equal parts = {{2/3}}'],2));
+ mo(63,'Halves, Thirds, Quarters',
+  CN(['pizza','pie'],'The bottom number tells how many equal parts the whole is cut into. The top number tells how many of those parts we mean. In 3/4 the whole has 4 equal parts and we take 3 of them.','Reading a fraction'),
+  FR('B. Name the shaded part.',[[3,1,'circle'],[4,3,'circle'],[3,2,'circle'],[2,1,'rect']]),
+  CH('C. Circle the right word.',[['A pizza cut into 4 equal parts. Each part is a',['half','quarter'],1],['A roti cut into 3 equal parts. Each part is a',['third','quarter'],0]]));
+ mo(64,'Half of an Amount',
+  FP('B. Share into 2 equal groups.',[['red-apple','Half of 12 apples = {{6}}'],['egg','Half of 18 eggs = {{9}}'],['cookie','Half of 24 biscuits = {{12}}'],['balloon','Half of 40 balloons = {{20}}']],2),
+  F('C. Half and double.',['Half of 50 = {{25}}','Half of 100 = {{50}}','Double 9 = {{18}}, so half of 18 = {{9}}','Double 15 = {{30}}, so half of 30 = {{15}}'],2),
+  WP('D. Think it through.',['There are 26 children in a class. Half are girls. There are {{13}} girls.','Abbu bought 24 bananas. Half were eaten. {{12}} are left.']));
+ mo(65,'Quarters and Thirds of Amounts',
+  CN(['cookie','child'],'To find a quarter of 12, share 12 into 4 equal groups: 3 in each, so 1/4 of 12 = 3. To find a third of 12, share it into 3 equal groups: 4 in each, so 1/3 of 12 = 4. A quarter is also half of a half.','Thirds and quarters of amounts'),
+  F('B. Find a quarter.',['1/4 of 4 = {{1}}','1/4 of 16 = {{4}}','1/4 of 24 = {{6}}','1/4 of 40 = {{10}}','1/4 of 28 = {{7}}','1/4 of 36 = {{9}}'],3),
+  F('C. Find a third.',['1/3 of 6 = {{2}}','1/3 of 18 = {{6}}','1/3 of 21 = {{7}}','1/3 of 24 = {{8}}','1/3 of 27 = {{9}}','1/3 of 30 = {{10}}'],3),
+  F('D. Half, then half again.',['1/4 of 20: half is {{10}}, half again is {{5}}','1/4 of 32: half is {{16}}, half again is {{8}}'],1));
+ mo(66,'Picture Fractions',
+  FP('B. More picture fractions.',[['grapes','1/3 of 15 grapes = {{5}}'],['cherries','1/4 of 12 cherries = {{3}}'],['candy','1/2 of 18 sweets = {{9}}'],['pizza','1/4 of 8 pizza slices = {{2}}']],2),
+  CP('C. Is half eaten? Circle.',[['pizza','4 slices, 2 eaten',0],['cookie','6 biscuits, 2 eaten',1],['egg','10 eggs, 5 used',0],['banana','9 bananas, 3 eaten',1]],['half','not half']),
+  DR('D. Draw 12 dots. Ring one quarter of them. How many are in the ring? ____',50));
+ mo(67,'Is It Fair?',
+  CN(['balance-scale','pizza'],'A fair share means every person gets the same amount. If 3 children share 12 sweets fairly, each gets 1/3 of 12, which is 4.','Fair shares'),
+  F('B. Make it fair. How many each?',['2 children share 14 grapes: {{7}} each','3 children share 18 pencils: {{6}} each','4 children share 20 stickers: {{5}} each','4 children share 16 rotis: {{4}} each'],2),
+  WP('C. Fix it.',['Ali has 7 marbles and Omar has 3. To make it fair, Ali gives Omar {{2}} marbles.','Hira has 9 beads and Zara has 5. To make it fair, Hira gives Zara {{2}} beads.']));
+ mo(68,'Halves Are the Same',
+  CN(['chocolate-bar','pizza'],'Fractions can have different names but be the same size. Cut a chocolate bar into 4 equal pieces and take 2: that is 2/4. Cut the same bar into 2 and take 1: that is 1/2. Both are half the bar.','Same size, different names')
+  ,CH('B. True or false? Circle.',[['2/4 is the same as 1/2.',0],['1/4 is bigger than 1/2.',1],['3/3 is one whole.',0],['2/4 of 12 is 6.',0]],TF),
+  F('C. Find both.',['1/2 of 20 = {{10}} and 2/4 of 20 = {{10}}','1/2 of 16 = {{8}} and 2/4 of 16 = {{8}}'],1));
+ mo(69,'Fraction Stories',
+  CN(['memo','pizza'],'To solve a fraction story, find the whole, then share it into the right number of equal parts. Read the question again: does it ask for the part used or the part left?','Solving fraction stories'),
+  WP('B. More stories.',['A box has 16 crayons. A quarter are red. {{4}} are red.','There are 15 mangoes. A third are ripe. {{5}} are ripe and {{10}} are not ripe.','Sara had 20 balloons. Half flew away. She has {{10}} left.']));
+ mo(70,'Make Your Own Fractions',
+  F('B. Make it true.',['Half of {{10}} is 5','A quarter of {{12}} is 3','A third of {{9}} is 3','Half of {{30}} is 15'],2),
+  CH('C. Which is more? Circle.',[['1/2 of 10 or 1/4 of 12',['1/2 of 10','1/4 of 12'],0],['1/3 of 9 or 1/2 of 4',['1/3 of 9','1/2 of 4'],0],['1/4 of 40 or 1/3 of 33',['1/4 of 40','1/3 of 33'],1]]),
+  WR('D. Write a sharing story with a third.',['____________________________________________','____________________________________________']));
+ addPages(S,'Fractions of shapes and amounts',[
+  pg('Fractions Warm-up ★','Start here if fractions are new. Fold paper or share real things.','Know halves and quarters of shapes and find half of small amounts.',
+   CN(['pizza','cookie'],'A half is one of 2 equal parts. A quarter is one of 4 equal parts. The parts must be the same size.','Halves and quarters'),
+   FR('A. Name the shaded part.',[[2,1,'circle'],[4,1,'rect'],[2,1,'rect'],[4,1,'circle']]),
+   FP('B. Find half.',[['red-apple','Half of 4 apples = {{2}}'],['egg','Half of 6 eggs = {{3}}'],['cookie','Half of 10 biscuits = {{5}}'],['candy','Half of 8 sweets = {{4}}']],2),
+   CH('C. Are the parts equal? Circle.',[['A roti cut into 2 same-size pieces',0],['A cake cut into 1 big piece and 2 small pieces',1],['An orange cut into 4 same-size pieces',0]],YN)),
+  pg('Fractions Challenge ★★★','Think carefully. Show your thinking.','Reason about fractions of amounts: compare, find the whole and solve two-step problems.',
+   CH('A. True or false? Circle.',[['1/3 of 12 is more than 1/4 of 12.',0],['Half of 30 is 16.',1],['2/4 of a pizza is the same as 1/2 of it.',0],['A quarter of 20 is 4.',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 1/4 of 16 is 8. It is {{4}}.','Sara says 1/3 of 18 is 9. It is {{6}}.'],1),
+   F('C. Find the whole.',['1/2 of {{18}} = 9','1/4 of {{20}} = 5','1/3 of {{24}} = 8','1/4 of {{36}} = 9'],2),
+   WP('D. Puzzles.',['Hamza had 24 marbles. He gave a quarter to his sister. He has {{18}} left.','There are 30 children. A third walk to school and half come by bus. The rest come by car: {{5}} children.','Rida eats 1/4 of a cake and Omar eats 1/4. There are {{2}} quarters left, which is half the cake.'])),
+  pg('Topic Test: Fractions (1)','Answer every question. Ask a grown-up to mark it out of 31.','Check naming fractions of shapes and finding fractions of amounts.',
+   SC(31,16,25),
+   FR('1. Name the shaded fraction. (4 marks)',[[4,3,'circle'],[3,2,'circle'],[4,1,'circle'],[3,1,'rect']]),
+   F('2. Fraction words. (3 marks)',['1/2 is one {{half}}','1/3 is one {{third}}','1/4 is one {{quarter}}'],3),
+   F('3. Find the fraction of the amount. (6 marks)',['1/2 of 16 = {{8}}','1/2 of 40 = {{20}}','1/4 of 12 = {{3}}','1/4 of 28 = {{7}}','1/3 of 15 = {{5}}','1/3 of 27 = {{9}}'],3),
+   CH('4. Are the parts equal? Circle. (3 marks)',[['A pizza cut into 4 same-size slices',0],['A paratha torn into 2 pieces, one big and one small',1],['A square cut into 2 same-size rectangles',0]],YN)),
+  pg('Topic Test: Fractions (2)','Answer every question. Add up your marks from both pages.','Check fair shares, equal fractions and fraction word problems.',
+   CP('5. Fair share or not? Circle. (4 marks)',[['pizza','2 children, 8 slices: 4 each',0],['cookie','3 children, 9 biscuits: 2, 3 and 4',1],['candy','4 children, 12 sweets: 3 each',0],['red-apple','2 children, 10 apples: 6 and 4',1]],['fair share','not fair']),
+   CH('6. True or false? Circle. (3 marks)',[['2/4 is the same as 1/2.',0],['4 quarters make a whole.',0],['1/4 is bigger than 1/3.',1]],TF),
+   WP('7. Word problems. (8 marks: 2 each)',['There are 18 children. Half are boys. There are {{9}} boys.','A box has 20 crayons. A quarter are blue. {{5}} are blue.','Sana had Rs 30. She spent a third. She spent Rs {{10}}.','A cake has 4 equal pieces. 3 are eaten. {{1}} quarter is left.']),
+   HOW),
+  pg('Word Mat: Fractions','Keep this mat on the table while you work. Read the words together.','Know halves, thirds and quarters of shapes and amounts.',
+   CN(['pizza','pie'],'A fraction is a part of a whole. The whole is cut into equal parts. The bottom number says how many equal parts; the top number says how many we take.','Fractions'),
+   TB([['1/2','one half','1 of 2 equal parts'],['1/3','one third','1 of 3 equal parts'],['2/3','two thirds','2 of 3 equal parts'],['1/4','one quarter','1 of 4 equal parts'],['2/4','two quarters','the same as 1/2'],['3/4','three quarters','3 of 4 equal parts']],['Fraction','We say','It means']),
+   NO('<b>Fractions of amounts</b><br>1/2 of 12: share into 2 groups → 6<br>1/3 of 12: share into 3 groups → 4<br>1/4 of 12: share into 4 groups → 3 (or half, then half again)'),
+   NO('<b>Maths words</b>: <b>fraction</b> · <b>whole</b> · <b>equal parts</b> · <b>half</b> · <b>halves</b> · <b>third</b> · <b>quarter</b> · <b>share</b> · <b>fair</b> · <b>shaded</b>'),
+   BK(['fraction','whole','equal','half','third','quarter','share','fair']))]);
+
+ /* ---- Topic 15: Telling time to 5 minutes ---- */
+ mo(71,'Counting in Fives',
+  F('B. Count round the clock in fives.',['5, 10, 15, {{20}}, {{25}}, {{30}}','35, 40, {{45}}, {{50}}, {{55}}, {{60}}'],1),
+  F('C. How many minutes past?',['Minute hand on 3: {{15}} minutes','Minute hand on 5: {{25}} minutes','Minute hand on 6: {{30}} minutes','Minute hand on 8: {{40}} minutes','Minute hand on 9: {{45}} minutes','Minute hand on 11: {{55}} minutes'],2),
+  NO('There are 60 minutes in 1 hour. Half an hour is 30 minutes. A quarter of an hour is 15 minutes.'));
+ mo(72,'Read the Clock',
+  CL('B. More times to read.',[[4,15],[2,45],[8,30]]),
+  NO('Tip: read the short hour hand first, then count the minutes in fives with the long hand.'));
+ mo(73,'More Clocks',
+  CL('B. Write the time.',[[7,55],[3,40],[9,5]]));
+ mo(74,'Past and To',
+  F('B. Write it in words.',['5:20 is twenty {{past}} five','9:45 is quarter {{to}} ten','2:05 is five past {{two}}','6:55 is five to {{seven}}','10:30 is half past {{ten}}','12:40 is twenty to {{one}}'],2),
+  F('C. Write it in numbers.',['ten past eight = {{8:10}}','twenty-five to six = {{5:35}}','quarter past four = {{4:15}}','ten to eleven = {{10:50}}'],2),
+  CH('D. Past or to? Circle.',[['7:25',['past','to'],0],['3:50',['past','to'],1],['11:10',['past','to'],0],['1:35',['past','to'],1]]));
+ mo(75,'Match the Times',
+  CL('B. Read the clocks.',[[12,15],[5,50],[10,35]]),
+  MA('C. Match again. Write the letter in the box.',['2:25','8:40','11:55','4:20'],['twenty-five past two','twenty to nine','five to twelve','twenty past four']));
+ mo(76,'My Day',
+  F('B. Put the times in order, earliest first.',['7:15, 6:50, 7:05 → {{6:50}}, {{7:05}}, {{7:15}}','3:40, 3:05, 3:25 → {{3:05}}, {{3:25}}, {{3:40}}'],1),
+  WR('C. Write the time you do each thing.',['I eat breakfast at ______.','I do my homework at ______.']));
+ mo(77,'How Long?',
+  F('B. How long?',['From 4:05 to 4:30 is {{25}} minutes.','From 6:20 to 6:55 is {{35}} minutes.','From 10:15 to 10:45 is {{30}} minutes.','From 1:40 to 2:00 is {{20}} minutes.'],2),
+  WP('C. Think it through.',['A cake bakes from 3:10 to 3:50. It bakes for {{40}} minutes.','Break starts at 10:30 and lasts 20 minutes. It ends at {{10:50}}.']));
+ mo(78,'Before and After',
+  CN(['alarm-clock','right-arrow'],'To find a later time, count on in fives round the clock. To find an earlier time, count back. When you go past 12 on the clock, the hour changes: 10 minutes after 3:55 is 4:05.','Later and earlier'),
+  F('B. 5 minutes later.',['3:10 → {{3:15}}','6:25 → {{6:30}}','8:45 → {{8:50}}','11:55 → {{12:00}}'],2),
+  F('C. 10 minutes earlier.',['4:30 → {{4:20}}','7:15 → {{7:05}}','9:05 → {{8:55}}','2:00 → {{1:50}}'],2),
+  F('D. Half an hour later.',['1:00 → {{1:30}}','5:20 → {{5:50}}','6:45 → {{7:15}}','10:40 → {{11:10}}'],2),
+  WP('E. Think it through.',['Maryam\'s lesson ends at 11:20. It started 40 minutes earlier, at {{10:40}}.']));
+ mo(79,'Time Stories',
+  CN(['bus','stopwatch'],'Every time story has a start time, an end time and how long it took. If you know two of them, you can find the third by counting on or back in fives.','Start, end, how long'),
+  WP('B. More stories.',['Ali starts homework at 5:15 and works for 35 minutes. He finishes at {{5:50}}.','The school play ends at 11:00. It lasted 45 minutes. It started at {{10:15}}.']));
+ mo(80,'Draw the Hands',
+  F('B. Where does the minute hand point?',['At 2:10 it points to {{2}}.','At 5:25 it points to {{5}}.','At 8:40 it points to {{8}}.','At 11:55 it points to {{11}}.'],2),
+  CH('C. Where is the hour hand? Circle.',[['At 3:30 the hour hand is',['on 3','halfway between 3 and 4'],1],['At 7:00 the hour hand is',['on 7','on 12'],0],['At 9:50 the hour hand is',['near 9','near 10'],1]]));
+ addPages(S,'Telling time to 5 minutes',[
+  pg('Time Warm-up ★','Start here if telling the time is new. Use a real clock if you can.','Read o\'clock, half past and quarter times and count in fives.',
+   CN(['mantelpiece-clock','alarm-clock'],'The short hand shows the hour. The long hand shows the minutes. When the long hand points to 12 it is o\'clock. When it points to 6 it is half past.','Two hands'),
+   CL('A. Write the time.',[[3,0],[8,30],[2,15]]),
+   F('B. Count in fives.',['5, 10, 15, {{20}}, {{25}}','30, 35, {{40}}, {{45}}, {{50}}'],1),
+   CH('C. Circle the right answer.',[['The long hand shows the',['hours','minutes'],1],['There are ___ minutes in an hour.',['60','100'],0],['Half past 4 is',['4:30','4:50'],0]])),
+  pg('Time Challenge ★★★','Think carefully. Show your thinking.','Reason about time: hour hand position, mistakes, ordering and two-step problems.',
+   CH('A. True or false? Circle.',[['At 6:50 the hour hand is nearly at 7.',0],['Quarter to 3 is 3:45.',1],['45 minutes is three quarters of an hour.',0],['From 2:40 to 3:10 is 30 minutes.',0]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 8:50 is ten to eight. It is ten to {{nine}}.','Sara says 20 minutes after 4:50 is 4:70. It is {{5:10}}.'],1),
+   F('C. Order the times, earliest first.',['quarter past 6, 6:05, twenty to 7 → {{6:05}}, {{6:15}}, {{6:40}}'],1),
+   WP('D. Puzzles.',['A film starts at 4:35 and lasts 1 hour and 15 minutes. It ends at {{5:50}}.','Zara left home at 7:20 and got to school 25 minutes later, at {{7:45}}. School starts at 7:50, so she was {{5}} minutes early.','The minute hand points to 9. The hour hand is between 3 and 4. The time is {{3:45}}.'])),
+  pg('Topic Test: Time (1)','Answer every question. Ask a grown-up to mark it out of 32.','Check reading clocks to 5 minutes and saying past and to.',
+   SC(32,16,26),
+   CL('1. Write the time. (6 marks)',[[4,5],[10,20],[7,35],[1,50],[6,15],[12,40]]),
+   F('2. How many minutes past? (4 marks)',['Minute hand on 2: {{10}} minutes','Minute hand on 5: {{25}} minutes','Minute hand on 8: {{40}} minutes','Minute hand on 11: {{55}} minutes'],2),
+   F('3. Write it in words. (4 marks)',['3:10 is ten {{past}} three','5:45 is quarter {{to}} six','9:35 is twenty-five to {{ten}}','12:20 is twenty past {{twelve}}'],2)),
+  pg('Topic Test: Time (2)','Answer every question. Add up your marks from both pages.','Check times before and after, how long, and time word problems.',
+   F('4. Later and earlier. (6 marks)',['5 minutes after 2:25 = {{2:30}}','10 minutes after 8:55 = {{9:05}}','30 minutes after 6:10 = {{6:40}}','5 minutes before 4:00 = {{3:55}}','15 minutes before 11:30 = {{11:15}}','20 minutes before 1:10 = {{12:50}}'],2),
+   F('5. How long? (4 marks)',['3:00 to 3:25: {{25}} minutes','7:15 to 7:45: {{30}} minutes','9:40 to 10:00: {{20}} minutes','1:05 to 1:50: {{45}} minutes'],2),
+   WP('6. Word problems. (8 marks: 2 each)',['Break starts at 10:15 and lasts 20 minutes. It ends at {{10:35}}.','Abbu walked from 6:30 to 7:05. He walked for {{35}} minutes.','The bus comes at 1:45. Huda waits from 1:30. She waits {{15}} minutes.','The cake goes in at 4:20 and bakes for 40 minutes. It is ready at {{5:00}}.']),
+   HOW),
+  pg('Word Mat: Time','Keep this mat on the table while you work. Read the words together.','Know where the minute hand points and how to say the time.',
+   CN(['mantelpiece-clock','stopwatch'],'The short hand is the hour hand. The long hand is the minute hand. From one number to the next is 5 minutes. On the right side of the clock we say past; on the left side we say to.','Telling the time'),
+   TB([['12',"o'clock",'6','half past'],['1','5 past','7','25 to'],['2','10 past','8','20 to'],['3','quarter past','9','quarter to'],['4','20 past','10','10 to'],['5','25 past','11','5 to']],['Minute hand on','We say','Minute hand on','We say']),
+   NO('<b>Time facts</b>: 60 minutes = 1 hour · 30 minutes = half an hour · 15 minutes = a quarter of an hour · 24 hours = 1 day<br><b>Example</b>: 3:40 is forty minutes past three, or twenty to four.'),
+   NO('<b>Time words</b>: <b>hour hand</b> · <b>minute hand</b> · <b>o\'clock</b> · <b>past</b> · <b>to</b> · <b>half past</b> · <b>quarter past</b> · <b>quarter to</b> · <b>minutes</b> · <b>earlier</b> · <b>later</b> · <b>how long</b>'),
+   BK(['hour','minute','past','to','quarter','half','earlier','later']))]);
+});

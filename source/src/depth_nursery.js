@@ -1309,3 +1309,201 @@ DEPTH.push(({addPages})=>{const S='nursery-english';
    BK(['draw','tell','picture','family','fruit','colour','big','small']),
    DR('Draw a fruit. Tell a grown-up: It is ______.',130))]);
 });
+
+/* D23: Nursery English topics 9 to 12 (Action words; Sounds c, m, d, g; Sounds o, g, u, l; Sounds f, b, e, h).
+   Same method as D21 and D22. */
+DEPTH.push(({addPages})=>{const S='nursery-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const CMDG=['c','m','d','g'],OGUL=['o','g','u','l'],FBEH=['f','b','e','h'];
+
+ /* ---- Topic 9: Action words ---- */
+ mo(25,'Do the Action',
+  PC('Look at the picture. Circle the action word.',['person-running','clapping-hands','waving-hand','sleeping-face','writing-hand','person-walking'],
+   [['',['run','eat'],0],['',['sit','clap'],1],['',['wave','cook'],0],['',['jump','sleep'],1],['',['write','swim'],0],['',['walk','drink'],0]]),
+  CH('Can it do that? True or false? Circle.',[['A fish can swim.',0],['A cat can fly.',1],['A bird can fly.',0],['A dog can read.',1]],TF));
+ mo(26,'What Do We Do?',
+  PC('What do we do with it? Circle.',['soccer-ball','open-book','glass-of-milk','bed','paintbrush','toothbrush'],
+   [['a ball',['kick','read'],0],['a book',['eat','read'],1],['milk',['drink','throw'],0],['a bed',['sleep','cook'],0],['a brush',['paint','swim'],0],['a toothbrush',['brush','kick'],0]]),
+  MA('What do these animals do? Draw a line.',['a fish','a bird','a frog','a dog'],['swims','flies','hops','barks']));
+ PAGES[S][26].blocks[0].boxes[0][1]=190; PAGES[S][29].blocks[0].boxes[0][1]=230;
+ mo(27,'Draw an Action',
+  CH('Finish the sentence. Circle the action word.',[['I ___ my teeth.',['brush','kick'],0],['We ___ a book.',['read','drink'],0],['Birds ___ in the sky.',['fly','swim'],0],['I ___ my milk.',['drink','sleep'],0]]),
+  TR('Trace the action words.',['run','hop','clap'],4));
+ addPages(S,'Action words',[
+  pg('Action Words Warm-up ★','Start here if action words are new. Do each action together first.','Know that action words tell what we do.',
+   CN(['person-running','clapping-hands'],'Action words tell what we do. We run. We clap. We jump.','Action words'),
+   PC('A. Look at the picture. Circle the action.',['person-running','clapping-hands','sleeping-face','waving-hand'],
+    [['',['run','sleep'],0],['',['clap','eat'],0],['',['jump','sleep'],1],['',['wave','sit'],0]]),
+   MA('B. Do the action. Draw a line to the part of the body you used.',['clap','kick','wave','nod'],['hands','foot','hand','head']),
+   DR('C. Draw yourself jumping.',140)),
+  pg('Action Words Challenge ★★★','A grown-up reads each question. Think, then circle.','Spot action words, choose the right action for a sentence and tell what you can do.',
+   CH('A. Which word is not an action word? Circle it.',[['',['run','jump','apple'],2],['',['clap','cat','hop'],1],['',['sing','swim','table'],2]]),
+   CH('B. Choose the action that makes sense. Circle it.',[['The baby ___ in her cot.',['sleeps','flies'],0],['Abbu ___ the car.',['drives','eats'],0],['The fish ___ in the pond.',['swims','reads'],0],['Ammi ___ dinner.',['cooks','barks'],0]]),
+   CH('C. True or false? Circle.',[['A cow can fly.',1],['A frog can hop.',0],['A baby can drive a car.',1],['A bird can sing.',0]],TF),
+   WR('D. Tell a grown-up two things you can do. They write your words.',['I can ________ and ________.'])),
+  pg('Topic Test: Action Words (1)','A grown-up reads each question and marks the test out of 20.','Check naming actions in pictures and who does what.',
+   SC(20,10,16),
+   PC('1. Look at the picture. Circle the action word. (6 marks)',['person-running','clapping-hands','waving-hand','sleeping-face','writing-hand','person-walking'],
+    [['',['run','read'],0],['',['cook','clap'],1],['',['wave','eat'],0],['',['sleep','kick'],0],['',['swim','write'],1],['',['walk','sing'],0]]),
+   MA('2. Who does it? Draw a line. (4 marks)',['a fish','a bird','a dog','a frog'],['swims','flies','barks','hops'])),
+  pg('Topic Test: Action Words (2)','Add up your marks from both pages.','Check action words in sentences and drawing an action.',
+   CH('3. Finish the sentence. Circle the action word. (4 marks)',[['I ___ my hands.',['wash','fly'],0],['We ___ a ball.',['kick','sleep'],0],['A cat ___ milk.',['drinks','drives'],0],['I ___ in my bed.',['sleep','swim'],0]]),
+   CH('4. Is it an action word? Circle yes or no. (4 marks)',[['jump',0],['cup',1],['sing',0],['tree',1]],YN),
+   DR('5. Draw yourself doing your favourite action. Tell a grown-up the action word. (2 marks)',150),
+   HOW),
+  pg('Word Mat: Action Words','Keep this mat on the table. Do each action as you say the word.','Know action words for what we do every day.',
+   CN(['person-running','person-walking'],'We use our legs to run, walk, jump, hop and kick.','Legs'),
+   CN(['clapping-hands','waving-hand','writing-hand'],'We use our hands to clap, wave, write and paint.','Hands'),
+   CN(['glass-of-milk','sleeping-face','open-book'],'Every day we eat, drink, read and sleep.','Every day'),
+   NO('<b>Action words</b><br>run · walk · jump · hop · kick · clap · wave · write · paint · eat · drink · read · sleep · swim · fly · sing'),
+   BK(['run','jump','clap','wave','eat','drink','read','sleep']),
+   NO('<b>Say it</b>: I can run. I can clap. I can jump. What can you do?'),
+   DR('Draw something you can do. Say the action word.',110))]);
+
+ /* ---- Topic 10: Sounds c, m, d, g ---- */
+ mo(28,'Trace c m d g',
+  CP('Say the word. Circle the first sound.',[['cat','cat',0],['mango','mango',1],['dog','dog',2],['goat','goat',3],['carrot','carrot',0],['drum','drum',2]],CMDG));
+ mo(29,'First Sound',
+  FP('Write the first letter.',[['cow','{{c}}ow'],['mouse','{{m}}ouse'],['duck','{{d}}uck'],['grapes','{{g}}rapes']],2),
+  MA('Draw a line from the letter to the word with that first sound.',CMDG,['cup','moon','door','girl']));
+ mo(30,'Sound Hunt',
+  CP('Does it start with m? Circle yes or no.',[['mango','mango',0],['mouse','mouse',0],['dog','dog',1],['mushroom','mushroom',0],['cat','cat',1],['crescent-moon','moon',0]],YN),
+  CH('Which word does not start with the same sound? Circle it.',[['',['cat','cup','dog'],2],['',['map','man','goat'],2],['',['duck','door','milk'],2]]));
+ addPages(S,'Sounds c, m, d, g',[
+  pg('Sounds c m d g Warm-up ★','Start here if these sounds are new. Say each sound with a grown-up.','Hear and trace the sounds c and m.',
+   TR('A. Trace and say the sound.',['c','m'],6),
+   CP('B. Does it start with c? Circle yes or no.',[['cat','cat',0],['cow','cow',0],['mango','mango',1],['carrot','carrot',0]],YN),
+   MA('C. Draw a line from the letter to the picture word.',CMDG,['cat','mouse','dog','goat'])),
+  pg('Sounds c m d g Challenge ★★★','A grown-up reads each word. Listen carefully.','Hear first and last sounds and blend small words.',
+   CH('A. Which word does not start with the same sound? Circle it.',[['',['cot','cup','mat'],2],['',['dig','dot','gum'],2],['',['get','gap','map'],2]]),
+   CH('B. Listen for the last sound. Circle it.',[['mud',['d','m'],0],['bag',['g','c'],0],['jam',['m','d'],0],['red',['g','d'],1]]),
+   FP('C. Write the first letter.',[['camel','{{c}}amel'],['mushroom','{{m}}ushroom'],['doughnut','{{d}}oughnut'],['guitar','{{g}}uitar']],2),
+   CH('D. Make a word. Circle the word you hear.',[['c + a + t',['cat','mat'],0],['d + o + g',['dog','dig'],0],['m + a + p',['cap','map'],1]])),
+  pg('Topic Test: Sounds c m d g (1)','A grown-up reads each word and marks the test out of 20.','Check hearing and writing the sounds c, m, d and g.',
+   SC(20,10,16),
+   PC('1. Say the word. Circle the first sound. (6 marks)',['cat','mouse','dog','goat','cow','drum'],[['cat',['c','d'],0],['mouse',['g','m'],1],['dog',['d','c'],0],['goat',['g','m'],0],['cow',['m','c'],1],['drum',['d','g'],0]]),
+   FP('2. Write the first letter. (4 marks)',[['candle','{{c}}andle'],['mango','{{m}}ango'],['duck','{{d}}uck'],['gloves','{{g}}loves']],2)),
+  pg('Topic Test: Sounds c m d g (2)','Add up your marks from both pages.','Check matching sounds and tracing letters.',
+   CH('3. Same first sound? Circle yes or no. (4 marks)',[['cat, cup',0],['moon, dog',1],['dig, duck',0],['goat, man',1]],YN),
+   MA('4. Draw a line from the letter to the word. (4 marks)',CMDG,['cake','milk','door','girl']),
+   TR('5. Trace the letters. (2 marks)',['m','g'],6),
+   HOW),
+  pg('Word Mat: Sounds c m d g','Keep this mat on the table. Point to each letter and say its sound.','Know a sound and a word for c, m, d and g, and blend them into small words.',
+   CN(['cat','cow','carrot'],'c says c, like a little cough. cat, cow, carrot.','The sound c'),
+   CN(['mango','mouse','mushroom'],'m says mmm, like yummy food. mango, mouse, mushroom.','The sound m'),
+   CN(['dog','duck','drum'],'d as in dog, duck and drum. Tap your tongue: d, d, d.','The sound d'),
+   CN(['goat','girl','grapes'],'g as in goat, girl and grapes.','The sound g'),
+   NO('<span style="font-size:24px"><b>c</b> cat · <b>m</b> mango · <b>d</b> dog · <b>g</b> goat</span><br><b>Put the sounds together</b>: c + a + t = <b>cat</b> · m + a + t = <b>mat</b> · d + o + g = <b>dog</b> · g + o + t = <b>got</b>'),
+   BK(['c','m','d','g','cat','mat','dog','got']))]);
+
+ /* ---- Topic 11: Sounds o, g, u, l ---- */
+ mo(31,'The Sound o',
+  FP('Write the missing o.',[['octopus','{{o}}ctopus'],['ox','{{o}}x'],['dog','d{{o}}g'],['lollipop','l{{o}}llipop']],2),
+  CH('Can you hear o in the middle? Circle yes or no.',[['dog',0],['pot',0],['cat',1],['top',0]],YN));
+ mo(32,'Write o and O',
+  CP('Does it start with o? Circle yes or no.',[['octopus','octopus',0],['ox','ox',0],['egg','egg',1],['ant','ant',1]],YN),
+  CH('Circle the word with o.',[['',['pot','pat'],0],['',['hen','hot'],1],['',['sit','sock'],1]]));
+ mo(33,'The Sound g',
+  CP('Does it start with g? Circle yes or no.',[['goat','goat',0],['guitar','guitar',0],['dog','dog',1],['grapes','grapes',0],['cat','cat',1],['girl','girl',0]],YN));
+ mo(34,'Write g and G',
+  FP('Write the missing g.',[['dog','do{{g}}'],['pig','pi{{g}}'],['bug','bu{{g}}'],['goat','{{g}}oat']],2),
+  CH('Circle the word with g.',[['',['gum','mum'],0],['',['bat','bag'],1],['',['got','hot'],0]]));
+ mo(35,'The Sound u',
+  CP('Can you hear u? Circle yes or no.',[['bus','bus',0],['sun','sun',0],['bug','bug',0],['cat','cat',1],['up-arrow','up',0],['pig','pig',1]],YN),
+  CH('Circle the word with u.',[['',['bus','bat'],0],['',['cap','cup'],1],['',['sun','sit'],0]]));
+ mo(36,'Write u and U',
+  FP('Write the missing u.',[['sun','s{{u}}n'],['bus','b{{u}}s'],['umbrella-with-rain-drops','{{u}}mbrella'],['up-arrow','{{u}}p']],2),
+  CH('Circle the word with u.',[['',['mug','map'],0],['',['pin','pun'],1],['',['tub','tab'],0]]));
+ mo(37,'The Sound l',
+  CP('Does it start with l? Circle yes or no.',[['lion','lion',0],['lemon','lemon',0],['lizard','lizard',0],['dog','dog',1],['leaf-fluttering-in-wind','leaf',0],['fish','fish',1]],YN));
+ mo(38,'Write l and L',
+  FP('Write the first letter.',[['lemon','{{l}}emon'],['lizard','{{l}}izard'],['light-bulb','{{l}}ight'],['locked','{{l}}ock']],2),
+  CH('Circle the word that starts with l.',[['',['lip','tip'],0],['',['bed','leg'],1],['',['log','dog'],0]]));
+ mo(39,'Which Sound?',
+  FP('Write the first letter: o, g, u or l.',[['ox','{{o}}x'],['gloves','{{g}}loves'],['up-arrow','{{u}}p'],['lemon','{{l}}emon']],2),
+  MA('Draw a line from the letter to the word.',OGUL,['octopus','goat','umbrella','lion']));
+ mo(40,'My l Picture',
+  CP('Say the word. Circle the first sound.',[['lollipop','lollipop',3],['octopus','octopus',0],['guitar','guitar',1],['umbrella-with-rain-drops','umbrella',2],['lady-beetle','ladybird',3],['goat','goat',1]],OGUL));
+ addPages(S,'Sounds o, g, u, l',[
+  pg('Sounds o g u l Warm-up ★','Start here if these sounds are new. Say each sound with a grown-up.','Hear and trace the sounds o and u.',
+   TR('A. Trace and say the sound.',['o','u'],6),
+   CP('B. Does it start with l? Circle yes or no.',[['lion','lion',0],['lemon','lemon',0],['cat','cat',1],['leaf-fluttering-in-wind','leaf',0]],YN),
+   MA('C. Draw a line from the letter to the picture word.',OGUL,['ox','goat','up','lion'])),
+  pg('Sounds o g u l Challenge ★★★','A grown-up reads each word. Listen carefully.','Hear first and middle sounds and blend small words.',
+   CH('A. Which word does not start with the same sound? Circle it.',[['',['log','leg','dog'],2],['',['up','us','on'],2],['',['got','gum','lot'],2]]),
+   CH('B. Listen for the middle sound. Circle it.',[['hot',['o','u'],0],['bun',['o','u'],1],['dog',['o','u'],0],['mug',['o','u'],1]]),
+   FP('C. Write the first letter.',[['lollipop','{{l}}ollipop'],['grapes','{{g}}rapes'],['umbrella-with-rain-drops','{{u}}mbrella'],['octopus','{{o}}ctopus']],2),
+   CH('D. Make a word. Circle the word you hear.',[['l + o + g',['log','leg'],0],['g + u + m',['gum','mug'],0],['u + p',['up','on'],0]])),
+  pg('Topic Test: Sounds o g u l (1)','A grown-up reads each word and marks the test out of 20.','Check hearing and writing the sounds o, g, u and l.',
+   SC(20,10,16),
+   PC('1. Say the word. Circle the first sound. (6 marks)',['octopus','goat','umbrella-with-rain-drops','lion','lemon','grapes'],[['octopus',['o','u'],0],['goat',['l','g'],1],['umbrella',['u','o'],0],['lion',['l','g'],0],['lemon',['g','l'],1],['grapes',['g','o'],0]]),
+   FP('2. Write the first letter. (4 marks)',[['ox','{{o}}x'],['gloves','{{g}}loves'],['up-arrow','{{u}}p'],['leaf-fluttering-in-wind','{{l}}eaf']],2)),
+  pg('Topic Test: Sounds o g u l (2)','Add up your marks from both pages.','Check matching sounds and tracing letters.',
+   CH('3. Same first sound? Circle yes or no. (4 marks)',[['lion, leaf',0],['goat, octopus',1],['up, umbrella',0],['log, gum',1]],YN),
+   MA('4. Draw a line from the letter to the word. (4 marks)',OGUL,['ox','girl','up','lemon']),
+   TR('5. Trace the letters. (2 marks)',['g','l'],6),
+   HOW),
+  pg('Word Mat: Sounds o g u l','Keep this mat on the table. Point to each letter and say its sound.','Know a sound and a word for o, g, u and l, and blend them into small words.',
+   CN(['octopus','ox'],'o as in octopus and ox. Open your mouth wide like a big O.','The sound o'),
+   CN(['goat','girl','guitar'],'g as in goat, girl and guitar.','The sound g'),
+   CN(['umbrella-with-rain-drops','up-arrow','bus'],'u as in umbrella, up and bus.','The sound u'),
+   CN(['lion','lemon','leaf-fluttering-in-wind'],'l as in lion, lemon and leaf. Your tongue touches the top of your mouth.','The sound l'),
+   NO('<span style="font-size:24px"><b>o</b> octopus · <b>g</b> goat · <b>u</b> umbrella · <b>l</b> lion</span><br><b>Put the sounds together</b>: l + o + g = <b>log</b> · g + o + t = <b>got</b> · u + p = <b>up</b> · m + u + g = <b>mug</b>'),
+   BK(['o','g','u','l','log','got','up','mug']))]);
+
+ /* ---- Topic 12: Sounds f, b, e, h ---- */
+ mo(41,'The Sound f',
+  CP('Does it start with f? Circle yes or no.',[['fish','fish',0],['fox','fox',0],['fire','fire',0],['bus','bus',1],['feather','feather',0],['egg','egg',1]],YN));
+ mo(42,'Write f and F',
+  CH('Circle the word that starts with f.',[['',['fan','pan'],0],['',['hat','fat'],1],['',['fig','big'],0],['',['ten','fun'],1]]),
+  TR('Trace the f word.',['fan'],4));
+ mo(43,'The Sound b',
+  CP('Does it start with b? Circle yes or no.',[['soccer-ball','ball',0],['bear','bear',0],['cat','cat',1],['balloon','balloon',0],['bell','bell',0],['fish','fish',1]],YN));
+ mo(44,'Write b and B',
+  PC('b or d? Say the word. Circle the first sound.',['bed','dog','bus','duck'],[['bed',['b','d'],0],['dog',['b','d'],1],['bus',['b','d'],0],['duck',['b','d'],1]]),
+  NO('<b>Tip</b>: for <b>b</b>, draw the bat first, then the ball. For <b>d</b>, draw the ball first, then the bat.'));
+ mo(45,'The Sound e',
+  FP('Write the missing e.',[['egg','{{e}}gg'],['elephant','{{e}}lephant'],['bed','b{{e}}d'],['pen','p{{e}}n']],2),
+  CH('Can you hear e in the middle? Circle yes or no.',[['hen',0],['net',0],['cup',1],['leg',0]],YN));
+ mo(46,'Write e and E',
+  CP('Can you hear e? Circle yes or no.',[['envelope','envelope',0],['pen','pen',0],['cat','cat',1],['bed','bed',0],['sun','sun',1],['egg','egg',0]],YN));
+ mo(47,'The Sound h',
+  CP('Does it start with h? Circle yes or no.',[['horse','horse',0],['hut','hut',0],['hammer','hammer',0],['fish','fish',1],['hedgehog','hedgehog',0],['egg','egg',1]],YN));
+ mo(48,'Write h and H',
+  FP('Write the first letter.',[['hammer','{{h}}ammer'],['hedgehog','{{h}}edgehog'],['hamster','{{h}}amster'],['chicken','{{h}}en']],2),
+  CH('Circle the word that starts with h.',[['',['hat','cat'],0],['',['pot','hot'],1],['',['hen','pen'],0]]));
+ mo(49,'Which Sound?',
+  FP('Write the first letter: f, b, e or h.',[['fox','{{f}}ox'],['bear','{{b}}ear'],['envelope','{{e}}nvelope'],['hut','{{h}}ut']],2),
+  MA('Draw a line from the letter to the word.',FBEH,['feather','bell','egg','hat']));
+ mo(50,'My b Picture',
+  CP('Say the word. Circle the first sound.',[['balloon','balloon',1],['fire','fire',0],['elephant','elephant',2],['house','house',3],['bird','bird',1],['feather','feather',0]],FBEH));
+ addPages(S,'Sounds f, b, e, h',[
+  pg('Sounds f b e h Warm-up ★','Start here if these sounds are new. Say each sound with a grown-up.','Hear and trace the sounds f and h.',
+   TR('A. Trace and say the sound.',['f','h'],6),
+   CP('B. Does it start with b? Circle yes or no.',[['banana','banana',0],['bus','bus',0],['egg','egg',1],['bed','bed',0]],YN),
+   MA('C. Draw a line from the letter to the picture word.',FBEH,['fish','bus','egg','horse'])),
+  pg('Sounds f b e h Challenge ★★★','A grown-up reads each word. Listen carefully.','Hear first and middle sounds, tell b from d and blend small words.',
+   CH('A. Which word does not start with the same sound? Circle it.',[['',['fan','fig','hen'],2],['',['bed','bus','fox'],2],['',['hat','hop','egg'],2]]),
+   CH('B. b or d? Listen and circle the first sound.',[['bed',['b','d'],0],['dig',['b','d'],1],['big',['b','d'],0],['den',['b','d'],1]]),
+   CH('C. Listen for the middle sound. Circle it.',[['hen',['e','u'],0],['bed',['e','o'],0],['fun',['e','u'],1],['hot',['e','o'],1]]),
+   CH('D. Make a word. Circle the word you hear.',[['h + e + n',['hen','ten'],0],['b + e + d',['bed','red'],0],['f + a + n',['fan','man'],0]])),
+  pg('Topic Test: Sounds f b e h (1)','A grown-up reads each word and marks the test out of 20.','Check hearing and writing the sounds f, b, e and h.',
+   SC(20,10,16),
+   PC('1. Say the word. Circle the first sound. (6 marks)',['fish','banana','egg','horse','bird','fox'],[['fish',['f','h'],0],['banana',['b','e'],0],['egg',['h','e'],1],['horse',['h','f'],0],['bird',['e','b'],1],['fox',['b','f'],1]]),
+   FP('2. Write the first letter. (4 marks)',[['frog','{{f}}rog'],['bed','{{b}}ed'],['elephant','{{e}}lephant'],['house','{{h}}ouse']],2)),
+  pg('Topic Test: Sounds f b e h (2)','Add up your marks from both pages.','Check matching sounds and tracing letters.',
+   CH('3. Same first sound? Circle yes or no. (4 marks)',[['fish, fox',0],['bed, hat',1],['egg, elephant',0],['hen, bus',1]],YN),
+   MA('4. Draw a line from the letter to the word. (4 marks)',FBEH,['fire','bear','envelope','hammer']),
+   TR('5. Trace the letters. (2 marks)',['b','e'],6),
+   HOW),
+  pg('Word Mat: Sounds f b e h','Keep this mat on the table. Point to each letter and say its sound.','Know a sound and a word for f, b, e and h, and blend them into small words.',
+   CN(['fish','frog','fox'],'f says fff. Put your top teeth on your bottom lip and blow. fish, frog, fox.','The sound f'),
+   CN(['banana','bus','bird'],'b as in banana, bus and bird. Press your lips together, then pop.','The sound b'),
+   CN(['egg','elephant'],'e as in egg and elephant.','The sound e'),
+   CN(['horse','house','hut'],'h is a little puff of air. horse, house, hut.','The sound h'),
+   NO('<span style="font-size:24px"><b>f</b> fish · <b>b</b> bus · <b>e</b> egg · <b>h</b> horse</span><br><b>Put the sounds together</b>: h + e + n = <b>hen</b> · b + e + d = <b>bed</b> · f + a + n = <b>fan</b> · h + o + t = <b>hot</b><br><b>b or d?</b> b: bat, then ball · d: ball, then bat'),
+   BK(['f','b','e','h','hen','bed','fan','hot']))]);
+});

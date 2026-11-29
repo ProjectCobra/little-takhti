@@ -1223,88 +1223,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.36 ننھی نظمیں: بارش اور دھوپ / گنتی
 - p80 0.62 ننھی نظمیں: بارش اور دھوپ / میری تصویر
 
-## kg-english (80 pages)
-- p1 0.25 Short vowel sounds / Short a and e
-- p2 0.14 Short vowel sounds / Short i, o and u
-- p3 0.30 Short vowel sounds / Which Vowel?
-- p4 0.14 CVC words / Blend the Sounds
-- p5 0.30 CVC words / Rhyming Words
-- p6 0.25 CVC words / Read and Choose
-- p7 0.61 Sight words / Trace the Sight Words
-- p8 0.36 Sight words / Fill In the Sight Word
-- p9 0.26 Sight words / Find the Word
-- p10 0.25 Position and comparing / Where Is It?
-- p11 0.36 Position and comparing / Tall, Taller, Tallest
-- p12 0.19 Position and comparing / Days of the Week
-- p13 0.41 Sounds sh, ch, th / sh or ch?
-- p14 0.26 Sounds sh, ch, th / Add the Sound
-- p15 0.30 Sounds sh, ch, th / Read and Match
-- p16 0.44 Rhymes and rhyming words / Hickory Dickory Dock
-- p17 0.26 Rhymes and rhyming words / Rhyme Families
-- p18 0.39 Rhymes and rhyming words / Hot Cross Buns
-- p19 0.29 Read and answer / Sam and the Cat
-- p20 0.34 Read and answer / The Hen
-- p21 0.14 Read and answer / Story Order
-- p22 0.26 Writing words / Missing Letter
-- p23 0.15 Writing words / Copy the Sentence
-- p24 0.41 Writing words / All About Me
-- p25 0.30 Capital and small letters / Match the Letters
-- p26 0.19 Capital and small letters / Write the Small Letter
-- p27 0.30 Capital and small letters / Capital or Small?
-- p28 0.20 Naming and doing words / Naming Words
-- p29 0.20 Naming and doing words / Doing Words
-- p30 0.26 Naming and doing words / Naming or Doing?
-- p31 0.47 Long vowel sounds with e / The Long e Sound
-- p32 0.21 Long vowel sounds with e / Words with ee
-- p33 0.21 Long vowel sounds with e / Words with ea
-- p34 0.30 Long vowel sounds with e / Just e
-- p35 0.31 Long vowel sounds with e / Sort the Words
-- p36 0.25 Long vowel sounds with e / Choose the Word
-- p37 0.34 Long vowel sounds with e / Read and Answer
-- p38 0.30 Long vowel sounds with e / Rhyme Time
-- p39 0.23 Long vowel sounds with e / Count the Long e
-- p40 0.32 Long vowel sounds with e / My Long e Sentence
-- p41 0.56 Blends bl, cl, fl / What Is a Blend?
-- p42 0.17 Blends bl, cl, fl / Words with bl
-- p43 0.21 Blends bl, cl, fl / Words with cl
-- p44 0.21 Blends bl, cl, fl / Words with fl
-- p45 0.14 Blends bl, cl, fl / Build the Words
-- p46 0.26 Blends bl, cl, fl / Sort the Blends
-- p47 0.25 Blends bl, cl, fl / Choose the Word
-- p48 0.34 Blends bl, cl, fl / Read and Answer
-- p49 0.32 Blends bl, cl, fl / Count the Blends
-- p50 0.38 Blends bl, cl, fl / My Blend Sentence
-- p51 0.29 Sentences with I can / I Can!
-- p52 0.40 Sentences with I can / What Can I Do?
-- p53 0.20 Sentences with I can / Capital I
-- p54 0.20 Sentences with I can / Right Order
-- p55 0.47 Sentences with I can / Can or Cannot?
-- p56 0.34 Sentences with I can / Read About Zain
-- p57 0.30 Sentences with I can / Me or Not Me?
-- p58 0.30 Sentences with I can / Finish the Sentence
-- p59 0.32 Sentences with I can / Count the Words
-- p60 0.38 Sentences with I can / My I Can Sentences
-- p61 0.41 Opposites / What Is an Opposite?
-- p62 0.29 Opposites / Picture Opposites
-- p63 0.47 Opposites / Day and Night
-- p64 0.37 Opposites / Trace the Pairs
-- p65 0.24 Opposites / Which Is It?
-- p66 0.26 Opposites / Finish the Sentence
-- p67 0.26 Opposites / Sort the Words
-- p68 0.34 Opposites / Read and Answer
-- p69 0.32 Opposites / Opposite Sums
-- p70 0.45 Opposites / Draw Opposites
-- p71 0.40 Reading short stories / What Is a Story?
-- p72 0.38 Reading short stories / The Red Kite
-- p73 0.26 Reading short stories / Who, Where, What?
-- p74 0.38 Reading short stories / The Lost Shoe
-- p75 0.56 Reading short stories / Story in Order
-- p76 0.29 Reading short stories / Story Words
-- p77 0.42 Reading short stories / The Hen and the Egg
-- p78 0.20 Reading short stories / How Do They Feel?
-- p79 0.32 Reading short stories / Story Sums
-- p80 0.45 Reading short stories / My Favourite Story
-
 ## kg-gk (80 pages)
 - p1 0.25 Seasons and weather / Four Seasons
 - p2 0.26 Seasons and weather / What to Wear?
@@ -2436,6 +2354,76 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p68 0.37 واحد اور جمع / صحیح لفظ چنیں
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
+
+## kg-english (68 pages)
+- p13 0.41 Sounds sh, ch, th / sh or ch?
+- p14 0.26 Sounds sh, ch, th / Add the Sound
+- p15 0.30 Sounds sh, ch, th / Read and Match
+- p16 0.44 Rhymes and rhyming words / Hickory Dickory Dock
+- p17 0.26 Rhymes and rhyming words / Rhyme Families
+- p18 0.39 Rhymes and rhyming words / Hot Cross Buns
+- p19 0.29 Read and answer / Sam and the Cat
+- p20 0.34 Read and answer / The Hen
+- p21 0.14 Read and answer / Story Order
+- p22 0.26 Writing words / Missing Letter
+- p23 0.15 Writing words / Copy the Sentence
+- p24 0.41 Writing words / All About Me
+- p25 0.30 Capital and small letters / Match the Letters
+- p26 0.19 Capital and small letters / Write the Small Letter
+- p27 0.30 Capital and small letters / Capital or Small?
+- p28 0.20 Naming and doing words / Naming Words
+- p29 0.20 Naming and doing words / Doing Words
+- p30 0.26 Naming and doing words / Naming or Doing?
+- p31 0.47 Long vowel sounds with e / The Long e Sound
+- p32 0.21 Long vowel sounds with e / Words with ee
+- p33 0.21 Long vowel sounds with e / Words with ea
+- p34 0.30 Long vowel sounds with e / Just e
+- p35 0.31 Long vowel sounds with e / Sort the Words
+- p36 0.25 Long vowel sounds with e / Choose the Word
+- p37 0.34 Long vowel sounds with e / Read and Answer
+- p38 0.30 Long vowel sounds with e / Rhyme Time
+- p39 0.23 Long vowel sounds with e / Count the Long e
+- p40 0.32 Long vowel sounds with e / My Long e Sentence
+- p41 0.56 Blends bl, cl, fl / What Is a Blend?
+- p42 0.17 Blends bl, cl, fl / Words with bl
+- p43 0.21 Blends bl, cl, fl / Words with cl
+- p44 0.21 Blends bl, cl, fl / Words with fl
+- p45 0.14 Blends bl, cl, fl / Build the Words
+- p46 0.26 Blends bl, cl, fl / Sort the Blends
+- p47 0.25 Blends bl, cl, fl / Choose the Word
+- p48 0.34 Blends bl, cl, fl / Read and Answer
+- p49 0.32 Blends bl, cl, fl / Count the Blends
+- p50 0.38 Blends bl, cl, fl / My Blend Sentence
+- p51 0.29 Sentences with I can / I Can!
+- p52 0.40 Sentences with I can / What Can I Do?
+- p53 0.20 Sentences with I can / Capital I
+- p54 0.20 Sentences with I can / Right Order
+- p55 0.47 Sentences with I can / Can or Cannot?
+- p56 0.34 Sentences with I can / Read About Zain
+- p57 0.30 Sentences with I can / Me or Not Me?
+- p58 0.30 Sentences with I can / Finish the Sentence
+- p59 0.32 Sentences with I can / Count the Words
+- p60 0.38 Sentences with I can / My I Can Sentences
+- p61 0.41 Opposites / What Is an Opposite?
+- p62 0.29 Opposites / Picture Opposites
+- p63 0.47 Opposites / Day and Night
+- p64 0.37 Opposites / Trace the Pairs
+- p65 0.24 Opposites / Which Is It?
+- p66 0.26 Opposites / Finish the Sentence
+- p67 0.26 Opposites / Sort the Words
+- p68 0.34 Opposites / Read and Answer
+- p69 0.32 Opposites / Opposite Sums
+- p70 0.45 Opposites / Draw Opposites
+- p71 0.40 Reading short stories / What Is a Story?
+- p72 0.38 Reading short stories / The Red Kite
+- p73 0.26 Reading short stories / Who, Where, What?
+- p74 0.38 Reading short stories / The Lost Shoe
+- p75 0.56 Reading short stories / Story in Order
+- p76 0.29 Reading short stories / Story Words
+- p77 0.42 Reading short stories / The Hen and the Egg
+- p78 0.20 Reading short stories / How Do They Feel?
+- p79 0.32 Reading short stories / Story Sums
+- p80 0.45 Reading short stories / My Favourite Story
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

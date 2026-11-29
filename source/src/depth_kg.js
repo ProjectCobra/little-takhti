@@ -1094,3 +1094,179 @@ DEPTH.push(({addPages})=>{const S='kg-maths';
    BK(['half','halves','whole','equal','share','fair','middle']),
    DR('Draw something you can cut in half.',80))]);
 });
+
+/* D25: KG English topics 1 to 4 (Short vowel sounds; CVC words; Sight words; Position and comparing).
+   Same method as the Nursery English batches (D21 to D24). */
+DEPTH.push(({addPages})=>{const S='kg-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const CIRC=(h,items,correct)=>({t:'circ',h,items,correct});
+ const AE=['a','e'],IOU=['i','o','u'],V=['a','e','i','o','u'];
+
+ /* ---- Topic 1: Short vowel sounds ---- */
+ mo(1,'Short a and e',
+  CP('B. Say the word. Is the middle sound a or e? Circle.',[['cat','cat',0],['bed','bed',1],['bat','bat',0],['pen','pen',1],['billed-cap','cap',0],['chicken','hen',1]],AE),
+  SO('C. Read the words. Sort them into a words and e words.',['short a','short e'],['man','red','jam','leg','van','web'],[0,1,0,1,0,1]));
+ mo(2,'Short i, o and u',
+  CP('B. Say the word. Circle the middle sound.',[['pig','pig',0],['dog','dog',1],['sun','sun',2],['fox','fox',1],['bus','bus',2],['fish','fish',0]],IOU),
+  SO('C. Read the words. Sort them.',['short i','short o','short u'],['sit','hot','cut','lip','mop','bun'],[0,1,2,0,1,2]),
+  F('D. Write the missing vowel: i, o or u.',['h{{o}}t (not cold)','b{{u}}g (a small insect)','s{{i}}x (the number 6)','m{{o}}p (it cleans the floor)'],2));
+ mo(3,'Which Vowel?',
+  FP('B. Look at the picture. Write the missing vowel.',[['cat','c{{a}}t'],['bed','b{{e}}d'],['pig','p{{i}}g'],['dog','d{{o}}g'],['bus','b{{u}}s'],['fox','f{{o}}x']],3),
+  CH('C. True or false? Circle.',[['You can hear u in sun.',0],['You can hear a in pen.',1],['You can hear o in hot.',0],['You can hear e in pig.',1]],TF));
+ addPages(S,'Short vowel sounds',[
+  pg('Short Vowels Warm-up ★','Start here if vowels are new. Say each vowel sound with a grown-up.','Hear the short a and e sounds in small words.',
+   CN(['red-apple','egg'],'a e i o u are vowels. Every word needs one. a as in apple, e as in egg.','Vowels'),
+   TR('A. Trace and say the vowels.',['a e i o u'],2),
+   CP('B. Say the word. Circle the middle sound.',[['cat','cat',0],['bed','bed',1],['bat','bat',0],['pen','pen',1]],AE),
+   FP('C. Write the missing a.',[['cat','c{{a}}t'],['bat','b{{a}}t'],['ant','{{a}}nt'],['billed-cap','c{{a}}p']],2)),
+  pg('Short Vowels Challenge ★★★','Read each word on your own first. A grown-up can help.','Hear and change the middle vowel to make new words.',
+   CH('A. Which word has a different vowel sound? Circle it.',[['',['hat','map','pen'],2],['',['sun','bus','pig'],2],['',['dog','hot','bed'],2],['',['lip','sit','cup'],2]]),
+   CH('B. Change the vowel. Circle the real word.',[['c _ t',['cut','cet'],0],['b _ d',['bod','bed'],1],['p _ t',['pot','pet'],0],['h _ m',['ham','hum'],0]]),
+   CH('C. Spot the mistake. Is the word spelt right? Circle yes or no.',[['sun',0],['pyg',1],['bed',0],['dogg',1]],YN),
+   F('D. Write a word with each vowel.',['a: {{cat}}','e: {{bed}}','i: {{pig}}','o: {{dog}}','u: {{sun}}'],3)),
+  pg('Topic Test: Short Vowels (1)','A grown-up reads the instructions and marks the test out of 20.','Check hearing the short vowel in a word.',
+   SC(20,10,16),
+   CP('1. Say the word. Circle the middle sound. (6 marks)',[['cat','cat',0],['bed','bed',1],['pig','pig',2],['dog','dog',3],['sun','sun',4],['pen','pen',1]],V),
+   FP('2. Write the missing vowel. (4 marks)',[['bat','b{{a}}t'],['fox','f{{o}}x'],['bus','b{{u}}s'],['fish','f{{i}}sh']],2)),
+  pg('Topic Test: Short Vowels (2)','Add up your marks from both pages.','Check sorting and reading short vowel words.',
+   SO('3. Sort the words. (4 marks)',['short a','short o'],['man','hot','bag','top'],[0,1,0,1]),
+   CH('4. Circle the word that fits. (4 marks)',[['The ___ is hot.',['sun','sin'],0],['I have a red ___.',['bag','big'],0],['A ___ can oink.',['peg','pig'],1],['The ___ can run.',['dog','dig'],0]]),
+   CH('5. Which word has a different vowel sound? (2 marks)',[['',['hen','ten','bus'],2],['',['hut','cup','lid'],2]]),
+   HOW),
+  pg('Word Mat: Short Vowels','Keep this mat on the table. Point to each vowel and say its sound.','Know the five short vowel sounds and a word for each.',
+   CN(['red-apple','cat','bat'],'a as in apple, cat and bat.','Short a'),
+   CN(['egg','bed','pen'],'e as in egg, bed and pen.','Short e'),
+   CN(['pig','fish'],'i as in pig, fish and sit.','Short i'),
+   CN(['octopus','dog','fox'],'o as in octopus, dog and fox.','Short o'),
+   CN(['umbrella-with-rain-drops','sun','bus'],'u as in umbrella, sun and bus.','Short u'),
+   NO('<span style="font-size:22px"><b>a e i o u</b> are vowels. Every word has one.</span><br>Change the vowel, change the word: <b>bag · big · bog · bug</b> &nbsp; <b>pan · pen · pin</b>'))]);
+
+ /* ---- Topic 2: CVC words ---- */
+ mo(4,'Blend the Sounds',
+  FP('B. Look at the picture. Blend and write the word.',[['bat','b – a – t → {{bat}}'],['pen','p – e – n → {{pen}}'],['pig','p – i – g → {{pig}}'],['fox','f – o – x → {{fox}}'],['bus','b – u – s → {{bus}}'],['bug','b – u – g → {{bug}}']],2),
+  PC('C. Look at the picture. Circle the right word.',['sun','dog','cat','bed'],[['',['sun','sit'],0],['',['dig','dog'],1],['',['cat','cut'],0],['',['bad','bed'],1]]));
+ mo(5,'Rhyming Words',
+  CH('B. Which word rhymes? Circle it.',[['cat',['hat','cup'],0],['bed',['red','bus'],0],['pig',['dog','wig'],1],['sun',['run','sit'],0],['hop',['top','hen'],0]]),
+  FP('C. Look at the picture. Write the rhyming word.',[['bat','cat rhymes with {{bat}}'],['dog','log rhymes with {{dog}}'],['sun','bun rhymes with {{sun}}'],['pen','ten rhymes with {{pen}}']],2));
+ mo(6,'Read and Choose',
+  FP('B. Look at the picture. Write the word.',[['cat','The {{cat}} is on the bed.'],['bus','We get on the {{bus}}.'],['sun','The {{sun}} is hot.'],['pig','The {{pig}} is in the mud.']],2),
+  CH('C. Read. True or false? Circle.',[['A pig can fly.',1],['A cat can sit on a mat.',0],['The sun is hot.',0],['A bus can hop.',1]],TF),
+  WR('D. Read and copy the sentence.',['The cat sat on the mat. ______________________________']));
+ addPages(S,'CVC words',[
+  pg('CVC Words Warm-up ★','Start here if blending is new. Say each sound, then say them fast.','Blend three sounds to read a small word.',
+   CN(['cat','sun'],'A CVC word has 3 sounds: c – a – t. Say the sounds, then say them fast: cat!','Blend it'),
+   FP('A. Look at the picture. Blend and write.',[['cat','c – a – t → {{cat}}'],['sun','s – u – n → {{sun}}'],['dog','d – o – g → {{dog}}'],['pig','p – i – g → {{pig}}']],2),
+   PC('B. Look at the picture. Circle the word.',['bat','bus','pen','fox'],[['',['bat','bus'],0],['',['bed','bus'],1],['',['pen','pin'],0],['',['fox','fan'],0]]),
+   CH('C. Which word rhymes? Circle it.',[['cat',['hat','hen'],0],['sun',['run','sit'],0],['dog',['log','dig'],0]])),
+  pg('CVC Words Challenge ★★★','Read each word on your own first. A grown-up can help.','Blend, spell and spot mistakes in CVC words.',
+   CH('A. Spot the mistake. Is the word spelt right? Circle yes or no.',[['A big dgo.',1],['A red hen.',0],['A hot snu.',1],['A wet cat.',0]],YN),
+   F('B. Put the letters in order to make a word.',['t a c → {{cat}}','g i p → {{pig}}','n e p → {{pen}}','s u b → {{bus}}'],2),
+   F('C. Change one letter to make a new word.',['cat → {{h}}at','pen → {{t}}en','dog → {{l}}og','sun → {{r}}un'],2),
+   CH('D. Read. Circle the sentence that makes sense.',[['',['The hen sat on an egg.','The egg sat on a hen.'],0],['',['A dog can dig.','A dog can fly.'],0]]),
+   CH('E. Which word does not rhyme? Circle it.',[['',['cat','hat','dog'],2],['',['pen','ten','sun'],2],['',['pig','wig','bus'],2]])),
+  pg('Topic Test: CVC Words (1)','A grown-up reads the instructions and marks the test out of 20.','Check blending and writing CVC words.',
+   SC(20,10,16),
+   FP('1. Look at the picture. Write the word. (6 marks)',[['cat','{{cat}}'],['dog','{{dog}}'],['sun','{{sun}}'],['pen','{{pen}}'],['pig','{{pig}}'],['bus','{{bus}}']],2),
+   CH('2. Blend the sounds. Circle the word. (4 marks)',[['h + e + n',['hen','hat'],0],['m + o + p',['map','mop'],1],['r + u + g',['rug','rag'],0],['w + i + g',['wag','wig'],1]]),
+   DR('Draw one of the words from question 1. Write the word under it.',100)),
+  pg('Topic Test: CVC Words (2)','Add up your marks from both pages.','Check rhyming and reading CVC words in sentences.',
+   CH('3. Which word rhymes? Circle it. (4 marks)',[['hat',['mat','men'],0],['log',['leg','dog'],1],['fun',['run','fan'],0],['pen',['pin','ten'],1]]),
+   CH('4. Circle the word that fits. (4 marks)',[['I nap on my ___.',['bed','bad'],0],['A ___ can oink.',['pig','peg'],0],['The ___ is hot.',['sun','sit'],0],['I drink from a ___.',['cap','cup'],1]]),
+   WR('5. Read and copy. (2 marks)',['A big red bus. ______________________________']),
+   DR('Draw the big red bus.',110),
+   HOW),
+  pg('Word Mat: CVC Words','Keep this mat on the table. Blend each word: say the sounds, then say them fast.','Read and spell CVC words with every vowel.',
+   CN(['cat','bat','billed-cap'],'cat · bat · cap · map · hat · jam','a words'),
+   CN(['bed','pen','chicken'],'bed · pen · hen · ten · leg · red','e words'),
+   CN(['pig','fish'],'pig · sit · pin · lid · wig · six','i words'),
+   CN(['dog','fox'],'dog · fox · hot · pot · log · mop','o words'),
+   CN(['sun','bus','bug'],'sun · bus · bug · cup · hut · rug','u words'),
+   NO('<b>Rhyming families</b>: cat, hat, mat · pen, ten, hen · pig, wig, big · dog, log, fog · sun, run, bun'))]);
+
+ /* ---- Topic 3: Sight words ---- */
+ mo(7,'Trace the Sight Words',
+  CH('B. Circle the sight word in each line.',[['',['the','cat','sun'],0],['',['pig','and','bed'],1],['',['dog','hat','is'],2],['',['to','fox','bus'],0]]));
+ mo(8,'Fill In the Sight Word',
+  CH('B. Circle the right word.',[['___ like milk.',['I','is'],0],['The dog ___ big.',['is','to'],0],['I go ___ school.',['to','and'],0],['A cat ___ a dog.',['and','the'],0],['I ___ hop.',['can','see'],0]]),
+  WR('C. Use the word in your own sentence.',['can: ________________________________','see: ________________________________']));
+ mo(9,'Find the Word',
+  CIRC('B. Circle every and.',['and','an','and','at','end','and','as','and'],['and']),
+  CIRC('C. Circle every is.',['is','it','is','in','his','is','if','is'],['is']),
+  CH('D. Read. How many times can you see the or The? Circle.',[['The cat and the dog sat on the mat.',['2','3'],1],['I see the sun.',['1','2'],0],['The hen is in the hut.',['2','3'],0]]));
+ addPages(S,'Sight words',[
+  pg('Sight Words Warm-up ★','Start here if sight words are new. Read each word with a grown-up.','Read and write the sight words I, is and the.',
+   CN(['open-book','eye'],'Sight words are words we see a lot. We read them fast, just by looking: I, the, is, and, to.','Sight words'),
+   TR('A. Trace the sight words.',['I','is','the'],4),
+   CIRC('B. Circle every the.',['the','he','the','she','the','then','the','he'],['the']),
+   F('C. Write I or is.',['{{I}} can run.','The sun {{is}} hot.','{{I}} see a cat.','It {{is}} big.'],2)),
+  pg('Sight Words Challenge ★★★','Read each sentence on your own first. A grown-up can help.','Read sight words in sentences and spot mistakes.',
+   CH('A. Spot the mistake. Is the sentence right? Circle yes or no.',[['I can see a dog.',0],['The cat is to big.',1],['I and Ali can run.',0],['Look at and moon.',1]],YN),
+   BK(['the','and','is','to','I','can','see','go']),
+   F('B. Fill in with a word from the box.',['{{I}} {{can}} hop.','We {{go}} {{to}} the park.','{{The}} cat {{is}} on the mat.','I {{see}} a hen {{and}} a dog.'],1),
+   WR('C. Write a sentence with the and is.',['____________________________________']),
+   CIRC('D. Circle every can.',['can','cat','can','man','can','cap','fan','can'],['can'])),
+  pg('Topic Test: Sight Words (1)','A grown-up reads the instructions and marks the test out of 20.','Check finding and reading sight words.',
+   SC(24,12,20),
+   CIRC('1. Circle every and. (4 marks)',['and','an','end','and','at','and','add','and'],['and']),
+   CH('2. Circle the sight word in each line. (4 marks)',[['',['is','pig','sun'],0],['',['hat','to','cat'],1],['',['bed','fox','the'],2],['',['can','dog','bus'],0]]),
+   TR('3. Trace. (2 marks)',['see','and'],3)),
+  pg('Topic Test: Sight Words (2)','Add up your marks from both pages.','Check using sight words in sentences.',
+   BK(['I','is','the','to','can','see']),
+   F('4. Fill in with a word from the box. (6 marks)',['{{I}} like mangoes.','This {{is}} my book.','I {{can}} jump.','I go {{to}} school.','I {{see}} a bird.','Look at {{the}} sun.'],2),
+   CH('5. Circle the right word. (6 marks)',[['A hen ___ a duck.',['and','is'],0],['I ___ a cat.',['see','to'],0],['The bus ___ red.',['is','I'],0],['Go ___ bed.',['to','the'],0],['___ can swim.',['I','is'],0],['We ___ to the park.',['go','see'],0]]),
+   WR('6. Write a sentence that starts with I can. (2 marks)',['I can ______________________________.']),
+   HOW),
+  pg('Word Mat: Sight Words','Keep this mat on the table. Read the words fast, just by looking.','Read the KG sight words quickly.',
+   NO('<div style="font-size:30px;text-align:center;line-height:1.6"><b>I · the · and · is · to</b><br><b>can · see · go · we · my</b><br><b>a · it · in · on · me</b></div>'),
+   CN(['eye','open-book'],'Look at the word. Say it. Spell it. Cover it. Write it. Check it.','How to learn a sight word'),
+   NO('<b>Sentences with sight words</b><br>I can see the sun. · We go to school. · This is my bag. · I see a cat and a dog. · It is in the box.'),
+   BK(['I','the','and','is','to','can','see','go']),
+   DR('Write your favourite sight word big and colour it in.',190))]);
+
+ /* ---- Topic 4: Position and comparing ---- */
+ mo(10,'Where Is It?',
+  BK(['in','on','under','above','next to','behind']),
+  F('B. Fill in with a word from the box.',['The fish swims {{in}} the water.','My cap is {{on}} my head.','The ball rolled {{under}} the bed. I cannot see it.','The plane flies {{above}} the houses.','I sit {{next to}} my friend.','Zain hides {{behind}} the door.'],1),
+  CH('C. True or false? Circle.',[['Shoes go on our feet.',0],['The sky is under the ground.',1],['Eggs can be in a nest.',0]],TF));
+ mo(11,'Tall, Taller, Tallest',
+  CH('B. Circle the right word.',[['A mouse is ___ than a cat.',['smaller','bigger'],0],['A giraffe is ___ than a dog.',['shorter','taller'],1],['A pencil is ___ than a ruler.',['shorter','longer'],0],['An ant is the ___ of all.',['smallest','biggest'],0]]),
+  F('C. Add er and est.',['tall → {{taller}} → {{tallest}}','small → {{smaller}} → {{smallest}}','long → {{longer}} → {{longest}}','short → {{shorter}} → {{shortest}}'],1));
+ mo(12,'Days of the Week',
+  F('B. Write the day.',['The day after Monday is {{Tuesday}}.','The day before Friday is {{Thursday}}.','The day after Saturday is {{Sunday}}.','The day before Tuesday is {{Monday}}.'],1),
+  CH('C. True or false? Circle.',[['There are 7 days in a week.',0],['Friday comes after Saturday.',1],['Sunday comes after Saturday.',0],['Monday comes before Tuesday.',0]],TF),
+  WR('D. Write.',['Today is ______________.','Tomorrow will be ______________.']));
+ addPages(S,'Position and comparing',[
+  pg('Position and Comparing Warm-up ★','Start here if position words are new. Use a toy and a box to act them out.','Use in, on and under, and say which is bigger.',
+   CN(['teddy-bear','package'],'Put a toy in the box, on the box and under the box. Say where it is each time.','In, on, under'),
+   BK(['in','on','under']),
+   F('A. Fill in with a word from the box.',['The milk is {{in}} the glass.','The hat is {{on}} my head.','The cat sleeps {{under}} the table.'],1),
+   PC('B. Look at the picture. Circle the right word.',['elephant','mouse','giraffe','ant'],[['An elephant is ___.',['big','small'],0],['A mouse is ___.',['big','small'],1],['A giraffe is ___.',['tall','short'],0],['An ant is ___.',['big','small'],1]]),
+   CH('C. Circle the bigger one.',[['',['a cat','a cow'],1],['',['a bus','a ball'],0],['',['a house','a cup'],0]])),
+  pg('Position and Comparing Challenge ★★★','Read each question on your own first. A grown-up can help.','Use position words, compare three things and order the days.',
+   CH('A. True or false? Circle.',[['A cat is bigger than an elephant.',1],['A bus is longer than a bicycle.',0],['A worm is the tallest animal.',1],['A giraffe is taller than a goat.',0]],TF),
+   F('B. Think it through.',['Ali is taller than Sara. Sara is taller than Hamza. The tallest is {{Ali}}.','A rope is longer than a pencil. The {{pencil}} is shorter.'],1),
+   F('C. Put the days in order.',['Thursday, Tuesday, Wednesday → {{Tuesday}}, {{Wednesday}}, {{Thursday}}','Sunday, Friday, Saturday → {{Friday}}, {{Saturday}}, {{Sunday}}'],1),
+   F('D. Opposites.',['above and {{under}}','in and {{out}}','tall and {{short}}','big and {{small}}'],2),
+   CH('E. Circle the right word.',[['The moon is ___ the sky.',['in','under'],0],['Socks go ___ our feet.',['on','above'],0],['A roof is ___ a house.',['on','under'],0]])),
+  pg('Topic Test: Position and Comparing (1)','A grown-up reads the instructions and marks the test out of 20.','Check position words and comparing words.',
+   SC(20,10,16),
+   BK(['in','on','under','above','next to']),
+   F('1. Fill in with a word from the box. (5 marks)',['The fish is {{in}} the pond.','The book is {{on}} the desk.','The shoes are {{under}} the bed.','The sun is {{above}} the clouds.','I stand {{next to}} Ammi.'],1),
+   CH('2. Circle the right word. (5 marks)',[['A goat is ___ than a camel.',['shorter','taller'],0],['A lion is ___ than a cat.',['bigger','smaller'],0],['A snake is ___ than a worm.',['longer','shorter'],0],['The elephant is the ___.',['biggest','smallest'],0],['An ant is ___ than a dog.',['smaller','bigger'],0]])),
+  pg('Topic Test: Position and Comparing (2)','Add up your marks from both pages.','Check the days of the week and er and est words.',
+   F('3. Write the missing day. (4 marks)',['Monday, {{Tuesday}}, Wednesday','Thursday, {{Friday}}, Saturday','Saturday, {{Sunday}}, Monday','Tuesday, {{Wednesday}}, Thursday'],1),
+   F('4. Add er and est. (4 marks)',['big → bigger → {{biggest}}','long → {{longer}} → longest','small → {{smaller}} → smallest','tall → taller → {{tallest}}'],1),
+   CH('5. True or false? (2 marks)',[['There are 7 days in a week.',0],['Sunday comes before Saturday.',1]],TF),
+   DR('Draw a ball under a chair.',100),
+   HOW),
+  pg('Word Mat: Position and Comparing','Keep this mat on the table. Act out each position word with a toy.','Know position words, comparing words and the days of the week.',
+   CN(['package','teddy-bear'],'in · on · under · above · next to · behind · in front of','Where is it?'),
+   CN(['giraffe','goat','mouse'],'tall, taller, tallest · big, bigger, biggest · small, smaller, smallest · long, longer, longest','Comparing'),
+   NO('<b>Days of the week</b><br><span style="font-size:22px">Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday</span><br>There are <b>7</b> days in a week. Every day starts with a capital letter.'),
+   NO('<b>Opposites</b>: in and out · above and under · tall and short · big and small · long and short'),
+   BK(['in','on','under','above','taller','tallest','bigger','biggest']),
+   DR('Draw a cup on a table and a cat under the table.',120))]);
+});

@@ -906,3 +906,246 @@ DEPTH.push(({addPages})=>{const S='g3-maths';
    NO('<b>Maths words</b>: <b>add</b> · <b>sum</b> · <b>total</b> · <b>altogether</b> · <b>carry</b> · <b>subtract</b> · <b>difference</b> · <b>left</b> · <b>borrow</b> · <b>estimate</b> · <b>check</b>'),
    BK(['sum','total','carry','difference','borrow','estimate','check','column']))]);
 });
+
+/* ---- D19: Grade 3 Maths topics 9 to 12 ---- */
+DEPTH.push(({addPages})=>{const S='g3-maths';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const AP=['a.m.','p.m.'];
+ const PV=TB([['23','','','2','3'],['23 × 10','','2','3','0'],['23 × 100','2','3','0','0']],['','Th','H','T','O']);
+ const TT=[6,7,8,9].map(n=>['<b>'+n+'</b>',...[1,2,3,4,5,6,7,8,9,10].map(k=>n*k)]);
+
+ /* ---- Topic 9: Time and timetables ---- */
+ mo(25,'a.m. and p.m.',
+  CN(['sunrise','crescent-moon'],'A day has 24 hours, so the hour hand goes round the clock twice. a.m. is for the hours from midnight to midday: the morning. p.m. is for the hours from midday to midnight: the afternoon, evening and night. 12 noon is midday.','a.m. and p.m.'),
+  CH('B. a.m. or p.m.? Circle.',[['lunch at 1:15',1],['waking up at 6:45',0],['the sun sets at 5:30',1],['the news at 9:00 at night',1]],AP),
+  F('C. Time facts.',['1 hour = {{60}} minutes','1 minute = {{60}} seconds','1 day = {{24}} hours','half an hour = {{30}} minutes','a quarter of an hour = {{15}} minutes','1 week = {{7}} days'],2));
+ mo(26,'How Long?',
+  CN(['stopwatch','alarm-clock'],"To find how long something takes, count on from the start time. Count on to the next o'clock, then count the whole hours, then the minutes left. 9:40 to 11:15 is 20 minutes to 10:00, 1 hour to 11:00 and 15 more minutes: 1 hour 35 minutes.",'Count on'),
+  F('B. How long?',['7:30 to 8:10 = {{40}} minutes','11:45 to 12:20 = {{35}} minutes','3:50 to 5:05 = {{1 hour 15}} minutes','9:40 to 11:15 = {{1 hour 35}} minutes','6:20 to 6:55 = {{35}} minutes','1:10 to 4:40 = {{3 hours 30}} minutes'],2),
+  WP('C. Think it through.',['A cricket match starts at 2:30 p.m. and ends at 6:00 p.m. It lasts {{3 hours 30 minutes}}.','Sara starts her homework at 4:45 p.m. She works for 50 minutes. She finishes at {{5:35 p.m.}}']));
+ mo(27,'Train Timetable',
+  TB([['Lahore','8:00 a.m.','2:15 p.m.'],['Faisalabad','9:30 a.m.','3:40 p.m.'],['Khanewal','11:45 a.m.','5:50 p.m.'],['Multan','12:30 p.m.','6:35 p.m.']],['Station','Train A','Train B']),
+  F('B. Use the two-train timetable.',['Train B leaves Lahore at {{2:15 p.m.}}','Train A reaches Khanewal at {{11:45 a.m.}}','Train A takes {{2 hours 15 minutes}} from Faisalabad to Khanewal.','Train B takes {{45}} minutes from Khanewal to Multan.','Train B takes {{4 hours 20 minutes}} from Lahore to Multan.','The faster train from Lahore to Multan is Train {{B}}.'],1),
+  WP('C. Think it through.',['Bilal gets to Faisalabad station at 3:10 p.m. He waits {{30}} minutes for Train B.']));
+ addPages(S,'Time and timetables',[
+  pg('Time Warm-up ★','Start here if telling the time is new. Use a real clock if you can.','Read the time to 5 minutes, use a.m. and p.m. and find simple time intervals.',
+   CN(['mantelpiece-clock'],'The short hand shows the hour. The long hand shows the minutes. For the long hand each number is 5 minutes: 1 is 5 minutes past, 2 is 10 minutes past, 3 is 15 minutes past, and so on.','Reading the minutes'),
+   CL('A. Write the time.',[[5,30],[8,15],[4,10]]),
+   F('B. Count in fives.',['long hand on 4 = {{20}} minutes past','long hand on 7 = {{35}} minutes past','long hand on 9 = {{45}} minutes past','long hand on 11 = {{55}} minutes past'],2),
+   F('C. How long?',['2:00 to 3:00 = {{1}} hour','5:00 to 5:30 = {{30}} minutes','10:15 to 10:45 = {{30}} minutes','7:00 to 9:00 = {{2}} hours'],2)),
+  pg('Time Challenge ★★★','Think carefully. Show your thinking.','Reason about time: spot mistakes, solve puzzles and read a bus timetable.',
+   CH('A. True or false? Circle.',[['12 noon is midday.',0],['There are 100 minutes in an hour.',1],['From 11:30 a.m. to 1:00 p.m. is 1 hour 30 minutes.',0],['A film from 7:50 p.m. to 9:10 p.m. lasts 1 hour 40 minutes.',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 9:45 to 10:15 is 70 minutes. It is {{30}} minutes.','Sara says 40 minutes after 6:30 is 6:70. It is {{7:10}}.','Zain says 3 hours is 180 seconds. It is 180 {{minutes}}.'],1),
+   TB([['School','1:30 p.m.'],['Mall Road','1:50 p.m.'],['Canal Bridge','2:25 p.m.'],['Model Town','3:05 p.m.']],['Bus stop','Time']),
+   WP('C. Use the bus timetable.',['The bus takes {{55}} minutes from School to Canal Bridge.','The whole trip takes {{1 hour 35 minutes}}.','One day the bus is 10 minutes late at every stop. It reaches Model Town at {{3:15 p.m.}}'])),
+  pg('Topic Test: Time and timetables (1)','Answer every question. Ask a grown-up to mark it out of 25.','Check reading clocks, a.m. and p.m. and time facts.',
+   SC(25,13,20),
+   CL('1. Write the time. (3 marks)',[[6,50],[12,5],[3,35]]),
+   CH('2. a.m. or p.m.? Circle. (6 marks)',[['the school bus at 7:10 in the morning',0],['afternoon tea at 4:00',1],['the moon is high at 11:00 at night',1],['the market opens at 9:00 in the morning',0],['lunch at 12:45',1],['the alarm rings at 6:00 to wake you',0]],AP),
+   F('3. Time facts. (6 marks)',['2 hours = {{120}} minutes','3 minutes = {{180}} seconds','2 days = {{48}} hours','1 hour 45 minutes = {{105}} minutes','2 weeks = {{14}} days','half a day = {{12}} hours'],2)),
+  pg('Topic Test: Time and timetables (2)','Answer every question. Add up your marks from both pages.','Check finding how long, reading a timetable and time word problems.',
+   F('4. How long? (4 marks)',['8:15 to 8:50 = {{35}} minutes','10:40 to 11:25 = {{45}} minutes','4:55 to 6:10 = {{1 hour 15}} minutes','9:00 a.m. to 1:00 p.m. = {{4}} hours'],2),
+   TB([['Running race','9:00 a.m.','9:40 a.m.'],['Long jump','9:40 a.m.','10:30 a.m.'],['Break','10:30 a.m.','11:00 a.m.'],['Tug of war','11:00 a.m.','11:45 a.m.'],['Prizes','11:45 a.m.','12:15 p.m.']],['Sports day','Starts','Ends']),
+   F('5. Use the sports day timetable. (4 marks)',['The long jump lasts {{50}} minutes.','Tug of war ends at {{11:45 a.m.}}','Straight after the break comes {{tug of war}}.','Sports day lasts {{3 hours 15 minutes}}.'],2),
+   WP('6. Word problem. (2 marks)',['Hamza sleeps from 9:00 p.m. to 6:30 a.m. He sleeps for {{9 hours 30 minutes}}.']),
+   HOW),
+  pg('Word Mat: Time and timetables','Keep this mat on the table while you work. Read the words together.','Know time facts, a.m. and p.m., and how to find how long and read a timetable.',
+   TB([['1 minute','60 seconds'],['1 hour','60 minutes'],['half an hour','30 minutes'],['a quarter of an hour','15 minutes'],['1 day','24 hours'],['1 week','7 days']],['Time','is the same as']),
+   TB([['Minutes past','5','10','15','20','25','30','35','40','45','50','55','0']],['Long hand on','1','2','3','4','5','6','7','8','9','10','11','12']),
+   CN(['sunrise','crescent-moon'],'a.m. is from midnight to midday. p.m. is from midday to midnight. 12 noon is midday. 12 midnight starts a new day.','a.m. and p.m.'),
+   NO('<b>How long?</b> Count on. 9:40 to 11:15 → 20 minutes to 10:00, 1 hour to 11:00, 15 more minutes = <b>1 hour 35 minutes</b>.<br><b>Timetables</b>: find the row for the place, then read across to the time. Subtract the times to see how long a trip takes.'),
+   NO('<b>Time words</b>: <b>second</b> · <b>minute</b> · <b>hour</b> · <b>a.m.</b> · <b>p.m.</b> · <b>midday</b> · <b>midnight</b> · <b>timetable</b> · <b>starts</b> · <b>ends</b> · <b>how long</b> · <b>late</b> · <b>early</b>'),
+   BK(['minute','hour','a.m.','p.m.','midday','midnight','timetable','how long']))]);
+
+ /* ---- Topic 10: Money and bills ---- */
+ mo(28,'Read the Bill',
+  CN(['receipt','money-bag'],'A bill lists each thing you buy and its price. Multiply when you buy more than one, then add to find the total. To find the change, subtract the total from the money you paid. Rs means rupees.','Bills and change'),
+  TB([['Bread','2','Rs 150'],['Eggs, 1 dozen','1','Rs 360'],['Milk, 1 litre','3','Rs 220'],['Butter','1','Rs 490']],['Item','How many','Price each']),
+  F('B. Use the second bill.',['2 breads cost Rs {{300}}','3 litres of milk cost Rs {{660}}','The total bill is Rs {{1,810}}','Change from Rs 2,000 is Rs {{190}}','Butter costs Rs {{130}} more than eggs.','Without the butter the bill is Rs {{1,320}}'],2));
+ mo(29,'Multiply Money',
+  CN(['coin','shopping-cart'],'When you buy many of the same thing, multiply the price by how many. 4 pens at Rs 35: 30 × 4 = 120 and 5 × 4 = 20, so they cost Rs 140. Always write Rs with your answer.','Multiplying prices'),
+  FP('B. How much?',[['banana','A dozen bananas cost Rs 180. 2 dozen cost Rs {{360}}.'],['notebook','A notebook costs Rs 65. 4 notebooks cost Rs {{260}}.'],['soccer-ball','A football costs Rs 850. 3 footballs cost Rs {{2,550}}.'],['crayon','A box of crayons costs Rs 125. 5 boxes cost Rs {{625}}.'],['glass-of-milk','Milk is Rs 220 a litre. 6 litres cost Rs {{1,320}}.'],['bus','A bus ticket is Rs 75. 8 tickets cost Rs {{600}}.']],2),
+  WP('C. Two steps.',['Zara buys 3 pens at Rs 40 each and a ruler for Rs 55. She pays Rs {{175}}.']));
+ mo(30,'Best Buy',
+  CN(['shopping-bags','balance-scale'],'To find the best buy, work out the price of one. 3 pens for Rs 90 is Rs 30 each. 5 pens for Rs 125 is Rs 25 each. So 5 pens for Rs 125 is the better buy.','Best buy'),
+  F('B. Find the price of one.',['2 mangoes for Rs 160: one costs Rs {{80}}','4 pencils for Rs 100: one costs Rs {{25}}','3 juices for Rs 180: one costs Rs {{60}}','5 erasers for Rs 75: one costs Rs {{15}}','10 eggs for Rs 300: one costs Rs {{30}}','6 buns for Rs 240: one costs Rs {{40}}'],2),
+  CH('C. Which is the better buy? Circle.',[['',['3 pens for Rs 90','5 pens for Rs 125'],1],['',['2 kg rice for Rs 600','5 kg rice for Rs 1,400'],1]]));
+ addPages(S,'Money and bills',[
+  pg('Money Warm-up ★','Start here if bills are new. Use real coins and notes if you can.','Add money, find change from Rs 100 and read a short bill.',
+   CN(['coin','money-bag'],'In Pakistan we use rupees (Rs). Our coins are Rs 1, Rs 2, Rs 5 and Rs 10. Notes we use a lot are Rs 10, Rs 20, Rs 50, Rs 100, Rs 500, Rs 1,000 and Rs 5,000.','Pakistani money'),
+   F('A. Add the money.',['Rs 50 + Rs 20 + Rs 10 = Rs {{80}}','Rs 100 + Rs 100 + Rs 50 = Rs {{250}}','Rs 500 + Rs 100 + Rs 20 = Rs {{620}}','Rs 1,000 + Rs 500 = Rs {{1,500}}'],2),
+   F('B. Find the change from Rs 100.',['spend Rs 70 → Rs {{30}}','spend Rs 45 → Rs {{55}}','spend Rs 85 → Rs {{15}}','spend Rs 20 → Rs {{80}}'],2),
+   TB([['Pencil','Rs 20'],['Eraser','Rs 15'],['Sharpener','Rs 25']],['Item','Price']),
+   F('C. Use the bill.',['The total is Rs {{60}}','Change from Rs 100 is Rs {{40}}','The cheapest thing is the {{eraser}}.'],1),
+   F('D. Double it.',['2 pencils cost Rs {{40}}','2 erasers cost Rs {{30}}'],2)),
+  pg('Money Challenge ★★★','Think carefully. Show your thinking.','Reason about money: spot mistakes, use a menu and solve puzzles.',
+   CH('A. True or false? Circle.',[['5 notebooks at Rs 60 each cost Rs 300.',0],['The change from Rs 1,000 for a Rs 640 bill is Rs 460.',1],['3 for Rs 150 is cheaper each than 4 for Rs 180.',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 4 books at Rs 125 cost Rs 400. They cost Rs {{500}}.','Sara says the change from Rs 500 for Rs 365 is Rs 235. It is Rs {{135}}.','Zain says 6 juices at Rs 45 cost Rs 240. They cost Rs {{270}}.'],1),
+   TB([['Chicken roll','Rs 280'],['Samosa','Rs 60'],['Juice','Rs 90'],['Kheer','Rs 150']],['Canteen menu','Price']),
+   WP('C. Use the menu.',['Hira buys 2 chicken rolls and 2 juices. She pays Rs {{740}}.','Bilal has Rs 500. He buys 3 samosas and a kheer. He has Rs {{170}} left.','Abbu buys 5 samosas and pays with Rs 1,000. His change is Rs {{700}}.','With Rs 400 you can buy {{4}} juices at most.'])),
+  pg('Topic Test: Money and bills (1)','Answer every question. Ask a grown-up to mark it out of 28.','Check reading a bill, multiplying prices and finding change.',
+   SC(28,14,22),
+   TB([['Rice, 1 kg','2','Rs 340'],['Oil, 1 litre','1','Rs 580'],['Sugar, 1 kg','3','Rs 160'],['Tea, 1 packet','1','Rs 450']],['Item','How many','Price each']),
+   F('1. Use the bill. (6 marks)',['2 kg of rice cost Rs {{680}}','3 kg of sugar cost Rs {{480}}','The total is Rs {{2,190}}','Change from Rs 3,000 is Rs {{810}}','The highest price each is for the {{oil}}.','Oil costs Rs {{130}} more than tea.'],2),
+   F('2. Multiply. (6 marks)',['Rs 35 × 4 = Rs {{140}}','Rs 60 × 7 = Rs {{420}}','Rs 125 × 3 = Rs {{375}}','Rs 210 × 5 = Rs {{1,050}}','Rs 48 × 2 = Rs {{96}}','Rs 450 × 4 = Rs {{1,800}}'],2),
+   F('3. Find the change. (4 marks)',['Rs 100 − Rs 64 = Rs {{36}}','Rs 500 − Rs 285 = Rs {{215}}','Rs 1,000 − Rs 455 = Rs {{545}}','Rs 5,000 − Rs 3,250 = Rs {{1,750}}'],2)),
+  pg('Topic Test: Money and bills (2)','Answer every question. Add up your marks from both pages.','Check finding the price of one, the best buy and money word problems.',
+   F('4. Find the price of one. (4 marks)',['3 kites for Rs 270: Rs {{90}} each','5 cups for Rs 400: Rs {{80}} each','4 balls for Rs 360: Rs {{90}} each','8 pens for Rs 200: Rs {{25}} each'],2),
+   CH('5. Which is the better buy? Circle. (4 marks)',[['',['2 soaps for Rs 180','3 soaps for Rs 240'],1],['',['4 kg flour for Rs 520','5 kg flour for Rs 700'],0],['',['6 eggs for Rs 210','10 eggs for Rs 320'],1],['',['2 bottles for Rs 150','3 bottles for Rs 240'],0]]),
+   WP('6. Word problems. (4 marks: 2 each)',['A school bag costs Rs 1,450 and shoes cost Rs 2,350. Together they cost Rs {{3,800}}.','Nani buys 4 kg of mangoes at Rs 275 a kg. She pays Rs {{1,100}}.']),
+   HOW),
+  pg('Word Mat: Money and bills','Keep this mat on the table while you work. Read the words together.','Know how to read a bill, find change, multiply prices and find the best buy.',
+   CN(['coin','money-bag'],'Coins: Rs 1, Rs 2, Rs 5, Rs 10. Notes: Rs 10, Rs 20, Rs 50, Rs 100, Rs 500, Rs 1,000, Rs 5,000.','Pakistani money'),
+   TB([['Juice','2','Rs 90','Rs 180'],['Samosa','3','Rs 60','Rs 180'],['Cake slice','1','Rs 240','Rs 240'],['<b>Total</b>','','','<b>Rs 600</b>']],['Item','How many','Price each','Cost']),
+   NO('<b>Change</b> = money paid − total. Pay Rs 1,000 for a Rs 600 bill: the change is Rs 400. Count up to check: 600 + 400 = 1,000.<br><b>Multiply prices</b>: 4 at Rs 35 → 30 × 4 = 120 and 5 × 4 = 20, so Rs 140.<br><b>Best buy</b>: find the price of one, then compare.'),
+   TB([['3 pens for Rs 90','Rs 30 each'],['5 pens for Rs 125','Rs 25 each: the better buy']],['Offer','Price of one']),
+   NO('<b>Money words</b>: <b>rupees (Rs)</b> · <b>coin</b> · <b>note</b> · <b>price</b> · <b>cost</b> · <b>bill</b> · <b>total</b> · <b>change</b> · <b>each</b> · <b>cheaper</b> · <b>dearer</b> · <b>best buy</b> · <b>save</b> · <b>spend</b>'),
+   BK(['price','cost','bill','total','change','each','cheaper','best buy']))]);
+
+ /* ---- Topic 11: Multiplying 2-digit numbers ---- */
+ mo(31,'Multiplying by 10',
+  PV,
+  F('B. Multiply by 100.',['6 × 100 = {{600}}','18 × 100 = {{1,800}}','40 × 100 = {{4,000}}','{{35}} × 100 = 3,500'],2),
+  F('C. Find the missing number.',['{{10}} × 47 = 470','56 × {{100}} = 5,600','{{9}} × 10 = 90','{{120}} × 10 = 1,200'],2),
+  WP('D. Think it through.',['One sack of rice weighs 25 kg. 100 sacks weigh {{2,500}} kg.']));
+ mo(32,'Multiples of 10',
+  CN(['abacus'],'Use a times table fact and make it ten times bigger. 4 × 7 = 28, so 40 × 7 = 280. It works the other way too: 4 × 70 = 280.','Times table facts help'),
+  F('B. Use the fact.',['3 × 8 = 24, so 30 × 8 = {{240}}','6 × 7 = 42, so 60 × 7 = {{420}}','5 × 9 = 45, so 50 × 9 = {{450}}','8 × 4 = 32, so 8 × 40 = {{320}}','7 × 7 = 49, so 70 × 7 = {{490}}','9 × 6 = 54, so 9 × 60 = {{540}}'],2),
+  F('C. Find the missing number.',['{{30}} × 6 = 180','50 × {{4}} = 200','{{80}} × 3 = 240','{{20}} × 9 = 180'],2),
+  WP('D. Think it through.',['A van carries 40 boxes. 6 vans carry {{240}} boxes.','Each row of the stadium has 90 seats. 5 rows have {{450}} seats.','A book costs Rs 70. 8 books cost Rs {{560}}.']));
+ mo(33,'Split It Up',
+  F('B. Split and multiply.',['53 × 3 = 150 + {{9}} = {{159}}','27 × 4 = 80 + {{28}} = {{108}}','64 × 2 = 120 + {{8}} = {{128}}','36 × 5 = 150 + {{30}} = {{180}}','48 × 3 = {{120}} + 24 = {{144}}','72 × 6 = {{420}} + 12 = {{432}}'],2),
+  F('C. Multiply. Show how you split.',['29 × 3 = {{87}}','45 × 6 = {{270}}','56 × 4 = {{224}}','83 × 5 = {{415}}'],2),
+  WP('D. Think it through.',['A crate has 34 bottles. 4 crates have {{136}} bottles.','A week has 7 days. 15 weeks have {{105}} days.']));
+ mo(34,'The Grid Method',
+  CN(['input-numbers'],'The grid method splits the number into tens and ones. Write them along the top and the other number down the side. Multiply in each box, then add the boxes: 57 × 4 = 200 + 28 = 228.','The grid'),
+  TB([['<b>4</b>','200','28']],['×','50','7']),
+  F('B. Use a grid.',['52 × 3 = {{156}}','74 × 4 = {{296}}','86 × 2 = {{172}}','39 × 6 = {{234}}','67 × 5 = {{335}}','93 × 8 = {{744}}'],2),
+  WP('C. Think it through.',['A bus seats 56 children. 7 buses seat {{392}} children.']));
+ mo(35,'Column Method',
+  TB([['','<small>1</small>',''],['','2','6'],['×','','3'],['','7','8']],['','T','O']),
+  F('B. More column sums. Watch the carrying.',['27 × 4 = {{108}}','63 × 5 = {{315}}','48 × 6 = {{288}}','75 × 7 = {{525}}','89 × 3 = {{267}}','94 × 9 = {{846}}'],2),
+  F('C. Missing digits.',['2□ × 3 = 78. The missing digit is {{6}}.'],1),
+  WP('D. Think it through.',['A packet has 36 biscuits. 6 packets have {{216}} biscuits.']));
+ mo(36,'Two 2-digit Numbers',
+  CN(['input-numbers'],'For 14 × 13, split both numbers: 10 and 4, 10 and 3. Make a grid with four boxes. Multiply in each box, then add all four: 100 + 40 + 30 + 12 = 182.','A grid for two 2-digit numbers'),
+  TB([['<b>10</b>','100','40'],['<b>3</b>','30','12']],['×','10','4']),
+  F('B. Use a grid.',['12 × 12 = {{144}}','13 × 15 = {{195}}','11 × 17 = {{187}}','16 × 14 = {{224}}','22 × 12 = {{264}}','15 × 15 = {{225}}'],2),
+  WP('C. Think it through.',['A hall has 14 rows with 12 chairs in each. It has {{168}} chairs.','A day has 24 hours. 11 days have {{264}} hours.']));
+ mo(37,'Picture Problems',
+  FP('B. More picture problems.',[['bread','A baker puts 24 buns on a tray. 6 trays hold {{144}} buns.'],['soccer-ball','A team has 11 players. 8 teams have {{88}} players.'],['crayon','A box has 12 crayons. 9 boxes have {{108}} crayons.'],['kite','A kite costs Rs 65. 4 kites cost Rs {{260}}.']],2),
+  WP('C. Two steps.',['A box holds 16 mangoes. Abbu buys 4 boxes and the family eats 5 mangoes. {{59}} mangoes are left.','Pens cost Rs 25 each. Hira buys 6 pens and pays with Rs 200. Her change is Rs {{50}}.']));
+ mo(38,'Word Problems',
+  NO('<b>Key words</b>: "each", "every", "times", "rows of" and "groups of" often mean multiply. Underline the numbers, draw a bar model if it helps, and check that your answer makes sense.'),
+  WP('B. Two-step problems.',['A shop has 4 shelves with 28 toys on each. It sells 30 toys. {{82}} toys are left.','A bus ticket costs Rs 45. Ammi buys 3 tickets and pays with Rs 200. Her change is Rs {{65}}.']));
+ mo(39,'Estimate First',
+  F('B. Round to the nearest 10 and estimate.',['38 × 3 is about {{40}} × 3 = {{120}}','62 × 4 is about {{60}} × 4 = {{240}}','47 × 5 is about {{50}} × 5 = {{250}}','71 × 6 is about {{70}} × 6 = {{420}}'],1),
+  CH('C. Is the answer sensible? Use an estimate. Circle.',[['39 × 4 = 156',0],['52 × 3 = 1,560',1],['68 × 2 = 36',1],['81 × 5 = 405',0]],YN),
+  WP('D. Think it through.',['A box has 49 pencils. Zain thinks 6 boxes have about 300 pencils. The real answer is {{294}}.']));
+ mo(40,'Number Detective',
+  F('B. Missing numbers.',['{{23}} × 4 = 92','15 × {{6}} = 90','{{12}} × 8 = 96','34 × {{3}} = 102'],2),
+  F('C. Number puzzles.',['I am a 2-digit number. Times 5 I make 85. I am {{17}}.','Double 46, then double again: {{184}}.','The product of 25 and 4 is {{100}}.'],1),
+  CH('D. True or false? Circle.',[['24 × 5 is the same as 12 × 10.',0],['Any whole number times 10 ends in 0.',0],['45 × 2 = 80',1]],TF));
+ addPages(S,'Multiplying 2-digit numbers',[
+  pg('Multiplying Warm-up ★','Start here if multiplying is new. Use counters if you need them.','Multiply by 10, use repeated adding and split a 2-digit number to multiply.',
+   CN(['abacus'],'Multiplying is a quick way to add equal groups. 3 groups of 12 is 12 + 12 + 12 = 36, so 12 × 3 = 36. Split 12 into 10 and 2 to make it easy: 10 × 3 = 30 and 2 × 3 = 6.','Equal groups'),
+   F('A. Times 10.',['3 × 10 = {{30}}','8 × 10 = {{80}}','12 × 10 = {{120}}','25 × 10 = {{250}}'],2),
+   F('B. Repeated adding.',['11 + 11 + 11 = {{33}}, so 11 × 3 = {{33}}','14 + 14 = {{28}}, so 14 × 2 = {{28}}','20 + 20 + 20 + 20 = {{80}}, so 20 × 4 = {{80}}'],1),
+   F('C. Split and multiply.',['13 × 2: 10 × 2 = {{20}}, 3 × 2 = {{6}}, total {{26}}','21 × 4: 20 × 4 = {{80}}, 1 × 4 = {{4}}, total {{84}}','12 × 5: 10 × 5 = {{50}}, 2 × 5 = {{10}}, total {{60}}'],1),
+   FP('D. Picture problems.',[['egg','A box has 12 eggs. 2 boxes have {{24}} eggs.'],['pencil','A pack has 10 pencils. 6 packs have {{60}} pencils.']],2)),
+  pg('Multiplying Challenge ★★★','Think carefully. Show your thinking.','Reason about multiplication: spot mistakes, solve digit puzzles and multi-step problems.',
+   CH('A. True or false? Circle.',[['16 × 4 is the same as 16 × 2 × 2.',0],['30 × 7 = 21',1],['13 × 12 = 156',0]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 34 × 5 = 150 + 4 = 154. It is {{170}}.','Sara says 47 × 3 = 121. It is {{141}}.','Zain says 25 × 100 = 2,050. It is {{2,500}}.'],1),
+   F('C. Puzzles.',['Use 3, 4 and 5 once each to make a 2-digit × 1-digit sum with the biggest answer: {{43}} × {{5}} = {{215}}','Two numbers multiply to make 96. One is 8. The other is {{12}}.','Which is bigger, 19 × 6 or 23 × 5? {{23 × 5}}']),
+   WP('D. Think it through.',['A school has 8 classes. Each class has 4 rows of 9 desks. The school has {{288}} desks.','Hamza runs 45 m each lap. He runs 12 laps. He runs {{540}} m.','Mangoes cost Rs 85 a kg. Ammi buys 6 kg and pays with Rs 1,000. Her change is Rs {{490}}.'])),
+  pg('Topic Test: Multiplying 2-digit numbers (1)','Answer every question. Ask a grown-up to mark it out of 45.','Check multiplying by 10 and 100, multiples of 10, splitting and the column method.',
+   SC(45,23,36),
+   F('1. Multiply. (9 marks)',['46 × 10 = {{460}}','8 × 100 = {{800}}','30 × 7 = {{210}}','50 × 6 = {{300}}','90 × 4 = {{360}}','72 × 100 = {{7,200}}','64 × 10 = {{640}}','40 × 8 = {{320}}','15 × 100 = {{1,500}}'],3),
+   F('2. Split and multiply. (8 marks)',['24 × 3 = {{72}}','35 × 4 = {{140}}','52 × 5 = {{260}}','43 × 6 = {{258}}','17 × 4 = {{68}}','63 × 3 = {{189}}','26 × 3 = {{78}}','45 × 2 = {{90}}'],2),
+   F('3. Use the column method. (8 marks)',['28 × 3 = {{84}}','47 × 4 = {{188}}','66 × 5 = {{330}}','59 × 7 = {{413}}','84 × 6 = {{504}}','95 × 8 = {{760}}','37 × 6 = {{222}}','78 × 9 = {{702}}'],2)),
+  pg('Topic Test: Multiplying 2-digit numbers (2)','Answer every question. Add up your marks from both pages.','Check the grid method, estimating and word problems.',
+   F('4. Use a grid. (6 marks)',['12 × 14 = {{168}}','13 × 13 = {{169}}','21 × 15 = {{315}}','18 × 11 = {{198}}','14 × 15 = {{210}}','23 × 12 = {{276}}'],2),
+   F('5. Estimate. Round to the nearest 10 first. (6 marks)',['48 × 4 is about {{200}}','61 × 7 is about {{420}}','29 × 9 is about {{270}}','83 × 3 is about {{240}}','52 × 6 is about {{300}}','78 × 4 is about {{320}}'],2),
+   WP('6. Word problems. (8 marks: 2 each)',['A shop sells 26 kites a day. In 7 days it sells {{182}} kites.','A crate holds 36 eggs. 5 crates hold {{180}} eggs.','A train has 9 carriages with 64 seats in each. It has {{576}} seats.','Ali buys 4 books at Rs 115 each. He pays Rs {{460}}.']),
+   HOW),
+  pg('Word Mat: Multiplying 2-digit numbers','Keep this mat on the table while you work. Read the steps together.','Know how to multiply by 10 and 100 and use the grid and column methods.',
+   PV,
+   TB([['<b>4</b>','200','28']],['×','50','7']),
+   TB([['<b>10</b>','100','40'],['<b>3</b>','30','12']],['×','10','4']),
+   NO('<b>Grid</b>: 57 × 4 → 50 × 4 = 200 and 7 × 4 = 28, so 57 × 4 = 228.<br><b>Column</b>: 26 × 3 → 6 × 3 = 18, write 8 and carry 1 ten. 2 tens × 3 = 6 tens, add the 1: 7 tens. Answer 78.<br><b>Two 2-digit numbers</b>: 14 × 13 → 100 + 40 + 30 + 12 = 182.<br><b>Estimate</b>: round to the nearest 10 first. 29 × 4 is about 30 × 4 = 120.'),
+   NO('<b>Maths words</b>: <b>multiply</b> · <b>times</b> · <b>product</b> · <b>groups of</b> · <b>split</b> · <b>grid method</b> · <b>column method</b> · <b>carry</b> · <b>estimate</b> · <b>multiple of 10</b>'),
+   BK(['multiply','product','groups of','split','grid','column','carry','estimate']))]);
+
+ /* ---- Topic 12: Long division basics ---- */
+ mo(41,'Sharing and Grouping',
+  FP('B. Share or group.',[['cookie','15 cookies shared by 3 children: {{5}} each'],['red-apple','24 apples in bags of 4: {{6}} bags'],['pencil','18 pencils shared by 6 children: {{3}} each'],['egg','30 eggs in boxes of 10: {{3}} boxes']],2),
+  F('C. Name the parts of 36 ÷ 4 = 9.',['The dividend is {{36}}.','The divisor is {{4}}.','The quotient is {{9}}.'],3),
+  F('D. Divide.',['48 ÷ 6 = {{8}}','63 ÷ 9 = {{7}}','32 ÷ 4 = {{8}}','49 ÷ 7 = {{7}}'],2));
+ mo(42,'Fact Families',
+  F('B. Write the fact family for 5, 8 and 40.',['5 × 8 = {{40}}','8 × 5 = {{40}}','40 ÷ 5 = {{8}}','40 ÷ 8 = {{5}}'],2),
+  F('C. Write the fact family for 6, 9 and 54.',['6 × 9 = {{54}}','9 × 6 = {{54}}','54 ÷ 6 = {{9}}','54 ÷ 9 = {{6}}'],2),
+  F('D. Use a multiplication fact to divide.',['32 ÷ 4 = {{8}} because 4 × 8 = 32','45 ÷ 5 = {{9}} because 5 × 9 = 45','63 ÷ 7 = {{9}} because 7 × 9 = 63','48 ÷ 8 = {{6}} because 8 × 6 = 48'],1),
+  CH('E. Which fact helps? Circle.',[['56 ÷ 8',['7 × 8 = 56','6 × 8 = 48'],0],['36 ÷ 4',['4 × 8 = 32','4 × 9 = 36'],1]]));
+ mo(43,'Remainders',
+  FP('B. Share and find what is left.',[['candy','23 sweets shared by 4 children: {{5}} each, {{3}} left'],['mango','17 mangoes in bags of 3: {{5}} bags, {{2}} left'],['crayon','29 crayons in boxes of 6: {{4}} boxes, {{5}} left'],['coin','Rs 38 shared by 5 friends: Rs {{7}} each, Rs {{3}} left']],2),
+  F('C. Divide.',['31 ÷ 4 = {{7}} r {{3}}','47 ÷ 6 = {{7}} r {{5}}','58 ÷ 9 = {{6}} r {{4}}','67 ÷ 8 = {{8}} r {{3}}'],2),
+  CH('D. Can this be the remainder? Circle.',[['dividing by 4, remainder 3',0],['dividing by 5, remainder 6',1]],YN));
+ mo(44,'Dividing Tens',
+  CN(['abacus'],'Use a times table fact. 8 ÷ 2 = 4, so 80 ÷ 2 = 40 and 800 ÷ 2 = 400. The answer is ten times bigger because the number we divide is ten times bigger.','Ten times bigger'),
+  F('B. Use the fact.',['6 ÷ 2 = 3, so 60 ÷ 2 = {{30}}','12 ÷ 4 = 3, so 120 ÷ 4 = {{30}}','15 ÷ 3 = 5, so 150 ÷ 3 = {{50}}','28 ÷ 7 = 4, so 280 ÷ 7 = {{40}}','36 ÷ 6 = 6, so 360 ÷ 6 = {{60}}','45 ÷ 9 = 5, so 450 ÷ 9 = {{50}}'],2),
+  F('C. Divide by 10.',['70 ÷ 10 = {{7}}','250 ÷ 10 = {{25}}','600 ÷ 10 = {{60}}','1,000 ÷ 10 = {{100}}'],2),
+  WP('D. Think it through.',['Rs 240 is shared by 6 children. Each gets Rs {{40}}.','320 bricks are put in 8 equal piles. Each pile has {{40}} bricks.']));
+ mo(45,'Split It Up',
+  F('B. Split and divide. Split into numbers you can divide easily.',['69 ÷ 3: 60 ÷ 3 = {{20}}, 9 ÷ 3 = {{3}}, answer {{23}}','88 ÷ 4: 80 ÷ 4 = {{20}}, 8 ÷ 4 = {{2}}, answer {{22}}','72 ÷ 6: 60 ÷ 6 = {{10}}, 12 ÷ 6 = {{2}}, answer {{12}}','91 ÷ 7: 70 ÷ 7 = {{10}}, 21 ÷ 7 = {{3}}, answer {{13}}'],1),
+  F('C. Divide. Show how you split.',['46 ÷ 2 = {{23}}','55 ÷ 5 = {{11}}','64 ÷ 4 = {{16}}','78 ÷ 6 = {{13}}'],2),
+  WP('D. Think it through.',['84 pencils are packed in 4 equal boxes. Each box has {{21}} pencils.']));
+ mo(46,'Short Division',
+  F('B. Short division with remainders.',['53 ÷ 4 = {{13}} r {{1}}','79 ÷ 6 = {{13}} r {{1}}','87 ÷ 5 = {{17}} r {{2}}','95 ÷ 8 = {{11}} r {{7}}'],2),
+  F('C. Bigger numbers.',['168 ÷ 4 = {{42}}','255 ÷ 5 = {{51}}','396 ÷ 3 = {{132}}','248 ÷ 8 = {{31}}'],2),
+  WP('D. Think it through.',['96 sweets are shared by 8 children. Each gets {{12}} sweets.']));
+ mo(47,'Picture Problems',
+  FP('B. More picture problems.',[['bread','48 buns go on trays of 6. That fills {{8}} trays.'],['books','63 books go on 7 shelves equally. Each shelf has {{9}} books.'],['balloon','52 balloons are shared by 4 classes. Each class gets {{13}}.'],['soccer-ball','33 players make teams of 11. There are {{3}} teams.']],2),
+  WP('C. Two steps.',['A box has 72 crayons. They are shared by 6 children. Each child gives 2 away. Each has {{10}} left.']));
+ mo(48,'Word Problems',
+  WP('B. Round up or down?',['45 children sit 6 to a table. They need {{8}} tables.','Rs 250 buys notebooks at Rs 40 each. You can buy {{6}} notebooks.','58 eggs are packed in boxes of 6. That makes {{9}} full boxes.','A lift takes 9 people. 30 people need {{4}} trips.']));
+ mo(49,'Check by Multiplying',
+  CH('B. Check by multiplying. Is it right? Circle.',[['84 ÷ 7 = 12',0],['76 ÷ 4 = 18',1],['90 ÷ 6 = 15',0],['72 ÷ 3 = 26',1]],YN),
+  F('C. Check a remainder: multiply, then add the remainder.',['29 ÷ 4 = 7 r 1. Check: 7 × 4 + 1 = {{29}}','47 ÷ 5 = 9 r 2. Check: 9 × 5 + 2 = {{47}}','65 ÷ 8 = 8 r 1. Check: 8 × 8 + 1 = {{65}}'],1),
+  F('D. Divide, then check.',['78 ÷ 6 = {{13}} Check: 13 × 6 = {{78}}','92 ÷ 4 = {{23}} Check: 23 × 4 = {{92}}'],1));
+ mo(50,'Number Detective',
+  F('B. Missing numbers.',['{{72}} ÷ 8 = 9','56 ÷ {{7}} = 8','{{60}} ÷ 5 = 12','91 ÷ {{7}} = 13'],2),
+  F('C. Puzzles.',['I am between 20 and 30. Divided by 4 I leave 1. Divided by 5 I leave 0. I am {{25}}.','Half of 96 is {{48}}. A quarter of 96 is {{24}}.','There are {{12}} sevens in 84.'],1),
+  CH('D. True or false? Circle.',[['20 ÷ 4 is the same as 10 ÷ 2.',0],['48 ÷ 6 = 9',1]],TF));
+ addPages(S,'Long division basics',[
+  pg('Division Warm-up ★','Start here if dividing is new. Share real things if you can.','Share fairly and use times tables to divide.',
+   CN(['cookie','child'],'Sharing means giving things out one at a time until they are all gone. 12 cookies shared by 3 children: each child gets 4. We write 12 ÷ 3 = 4.','Sharing fairly'),
+   FP('A. Share fairly.',[['cookie','10 cookies for 2 children: {{5}} each'],['red-apple','12 apples for 4 children: {{3}} each'],['candy','15 sweets for 5 children: {{3}} each'],['balloon','8 balloons for 2 children: {{4}} each']],2),
+   F('B. Divide.',['6 ÷ 2 = {{3}}','20 ÷ 5 = {{4}}','18 ÷ 3 = {{6}}','40 ÷ 10 = {{4}}','16 ÷ 4 = {{4}}','14 ÷ 2 = {{7}}'],3),
+   F('C. Use the times table.',['2 × 6 = 12, so 12 ÷ 2 = {{6}}','5 × 7 = 35, so 35 ÷ 5 = {{7}}','10 × 3 = 30, so 30 ÷ 10 = {{3}}'],1),
+   WP('D. Think it through.',['20 children make 4 equal lines. Each line has {{5}} children.'])),
+  pg('Division Challenge ★★★','Think carefully. Show your thinking.','Reason about division: remainders, mistakes, puzzles and two-step problems.',
+   CH('A. True or false? Circle.',[['37 ÷ 5 = 7 r 2',0],['A remainder can be bigger than the divisor.',1],['50 children in vans of 8 need 6 vans.',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 84 ÷ 4 = 12. It is {{21}}.','Sara says 43 ÷ 6 = 6 r 7. It is {{7}} r {{1}}.','Zain says 150 ÷ 5 = 3. It is {{30}}.'],1),
+   F('C. Puzzles.',['I am divided by 6 and the answer is 14. I am {{84}}.','The biggest remainder you can get when you divide by 9 is {{8}}.','A number divided by 4 is 18 r 3. The number is {{75}}.']),
+   WP('D. Two-step problems.',['Ammi has 96 samosas. She puts them in boxes of 8 and gives 3 boxes away. She has {{9}} boxes left.','Rs 500 is shared by 4 children. Each spends Rs 60. Each has Rs {{65}} left.','A rope 85 m long is cut into 6 m pieces. There are {{14}} pieces and {{1}} m left over.'])),
+  pg('Topic Test: Long division basics (1)','Answer every question. Ask a grown-up to mark it out of 45.','Check division facts, fact families and remainders.',
+   SC(45,23,36),
+   F('1. Divide. (9 marks)',['36 ÷ 4 = {{9}}','42 ÷ 7 = {{6}}','72 ÷ 9 = {{8}}','90 ÷ 3 = {{30}}','160 ÷ 4 = {{40}}','350 ÷ 5 = {{70}}','54 ÷ 6 = {{9}}','80 ÷ 2 = {{40}}','63 ÷ 7 = {{9}}'],3),
+   F('2. Write the fact families for 6, 7 and 42 and for 8, 9 and 72. (8 marks)',['6 × 7 = {{42}}','7 × 6 = {{42}}','42 ÷ 6 = {{7}}','42 ÷ 7 = {{6}}','8 × 9 = {{72}}','9 × 8 = {{72}}','72 ÷ 8 = {{9}}','72 ÷ 9 = {{8}}'],2),
+   F('3. Divide and write the remainder. (10 marks)',['26 ÷ 3 = {{8}} r {{2}}','39 ÷ 5 = {{7}} r {{4}}','50 ÷ 7 = {{7}} r {{1}}','45 ÷ 8 = {{5}} r {{5}}','61 ÷ 9 = {{6}} r {{7}}'],1)),
+  pg('Topic Test: Long division basics (2)','Answer every question. Add up your marks from both pages.','Check short division, word problems and checking by multiplying.',
+   F('4. Short division. (8 marks)',['56 ÷ 4 = {{14}}','75 ÷ 3 = {{25}}','96 ÷ 6 = {{16}}','98 ÷ 7 = {{14}}','85 ÷ 5 = {{17}}','72 ÷ 4 = {{18}}','91 ÷ 7 = {{13}}','84 ÷ 3 = {{28}}'],2),
+   WP('5. Word problems. (8 marks: 2 each)',['A book has 96 pages. Hira reads 8 pages a day. She finishes in {{12}} days.','60 pencils are shared by 5 children. Each gets {{12}} pencils.','34 children go in cars of 4. They need {{9}} cars.','Rs 200 buys juice boxes at Rs 30 each. You can buy {{6}} juice boxes.']),
+   F('6. Check by multiplying. (2 marks)',['68 ÷ 4 = 17. Check: 17 × 4 = {{68}}','81 ÷ 3 = 27. Check: 27 × 3 = {{81}}'],1),
+   HOW),
+  pg('Word Mat: Long division basics','Keep this mat on the table while you work. Read the words together.','Know the words for division, short division, remainders and how to check.',
+   NO('<b>36 ÷ 4 = 9</b> &nbsp; 36 is the <b>dividend</b>, 4 is the <b>divisor</b> and 9 is the <b>quotient</b>.'),
+   CN(['cookie','package'],'Sharing: 12 shared by 3 is 4 each. Grouping: 12 in groups of 3 makes 4 groups. Both are 12 ÷ 3 = 4.','Sharing and grouping'),
+   TB(TT,['×','1','2','3','4','5','6','7','8','9','10']),
+   NO('<b>Short division</b>: 72 ÷ 3 → 3 into 7 goes 2 with 1 left. Carry the 1 to make 12. 3 into 12 goes 4. Answer 24.<br><b>Remainders</b>: 17 ÷ 5 = 3 r 2. The remainder is always smaller than the divisor.<br><b>Check</b>: quotient × divisor + remainder = dividend. 3 × 5 + 2 = 17.<br><b>Round up or down</b>: 50 children, 8 in a van → 6 r 2, so they need 7 vans.'),
+   NO('<b>Maths words</b>: <b>divide</b> · <b>share</b> · <b>group</b> · <b>dividend</b> · <b>divisor</b> · <b>quotient</b> · <b>remainder</b> · <b>fact family</b> · <b>inverse</b> · <b>round up</b> · <b>round down</b>'),
+   BK(['divide','share','group','divisor','quotient','remainder','inverse','check']))]);
+});

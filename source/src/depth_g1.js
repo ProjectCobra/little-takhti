@@ -2024,3 +2024,189 @@ DEPTH.push(({addPages})=>{const S='g1-english';
    BK(['I','he','she','it','we','they','am','is','are']),
    DR('Draw a friend. Write a sentence that starts with He or She.',100))]);
 });
+
+/* D30: Grade 1 English topics 5 to 8 (Blends and long vowels; Poems about the world; Reading for meaning; My day and speech bubbles).
+   Same method as D29. Poems quoted are public domain (Stevenson, Rossetti) or written for this site. */
+DEPTH.push(({addPages})=>{const S='g1-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const FO=['Fact','Opinion'];
+
+ /* ---- Topic 5: Blends and long vowels ---- */
+ mo(13,'Blends',
+  CN(['frog','star','spoon'],'A blend is two consonants side by side. Say both sounds quickly: f + r = <b>fr</b> (frog), s + t = <b>st</b> (star), s + p = <b>sp</b> (spoon).','Blends'),
+  FP('B. Look at the picture. Write the blend.',[['frog','{{fr}}og'],['drum','{{dr}}um'],['grapes','{{gr}}apes'],['snake','{{sn}}ake'],['swan','{{sw}}an'],['alarm-clock','{{cl}}ock']],3),
+  CH('C. Circle the word that starts with a blend.',[['',['frog','fog'],0],['',['top','stop'],1],['',['plan','pan'],0],['',['sell','smell'],1]]));
+ mo(14,'Long Vowel Teams',
+  CN(['locomotive','deciduous-tree','sailboat'],'Two vowels make one long sound: <b>ai</b> says a (rain), <b>ee</b> says e (tree), <b>oa</b> says o (boat).','Vowel teams'),
+  FP('B. Look at the picture. Write ai, ee or oa.',[['snail','sn{{ai}}l'],['ewe','sh{{ee}}p'],['goat','g{{oa}}t'],['cloud-with-rain','r{{ai}}n'],['honeybee','b{{ee}}'],['soap','s{{oa}}p']],3),
+  CH('C. Circle the word that is spelt correctly.',[['',['trane','train'],1],['',['tree','trea'],0],['',['bote','boat'],1]]));
+ mo(15,'Y at the End',
+  CN(['sun','baby'],'In a short word, <b>y</b> at the end says i: sky, fly. In a longer word it says ee: baby, happy.','Two sounds of y'),
+  FP('B. Look at the picture. Write the word. Each word ends in y.',[['baby','a {{baby}}'],['fly','a {{fly}}'],['candy','some {{candy}}']],3),
+  NO('<b>Say them aloud</b>: my (i) · sunny (ee) · shy (i) · pony (ee) · try (i) · windy (ee)'));
+ addPages(S,'Blends and long vowels',[
+  pg('Blends and Vowel Teams Warm-up ★','Start here if blends are new. Say each sound, then say them fast.','Read simple blends and ai, ee, oa words with pictures.',
+   CN(['triangular-flag','star'],'Two sounds blend together: f-l → <b>fl</b>ag, s-t → <b>st</b>ar.','Blending'),
+   FP('A. Look at the picture. Write the first two letters.',[['triangular-flag','{{fl}}ag'],['star','{{st}}ar'],['frog','{{fr}}og'],['drum','{{dr}}um']],2),
+   CN(['snail','honeybee','goat'],'ai says a in sn<b>ai</b>l · ee says e in b<b>ee</b> · oa says o in g<b>oa</b>t','Vowel teams'),
+   PC('B. Look at the picture. Circle the right word.',['locomotive','deciduous-tree','sailboat','ewe'],[['',['train','tran'],0],['',['tre','tree'],1],['',['boat','bot'],0],['',['shep','sheep'],1]]),
+   TR('C. Trace the words.',['rain  tree  boat'],2)),
+  pg('Blends and Vowel Teams Challenge ★★★','Read each question on your own first. A grown-up can help.','Spot spelling mistakes and tricky words.',
+   CH('A. True or false? Circle.',[['"stop" starts with a blend.',0],['In "seed", ee says e.',0],['In "sky", y says ee.',1],['"boat" and "coat" rhyme.',0],['"snail" has the oa sound.',1]],TF),
+   F('B. Spot the mistake. Write the word correctly.',['I saw a grean frog. → {{green}}','The trane was late. → {{train}}','The goat is in the bote. → {{boat}}','The bebee is happy. → {{baby}}'],2),
+   CH('C. Which word does not belong? Circle it.',[['',['rain','paint','feet'],2],['',['coat','road','seen'],2],['',['fly','dry','happy'],2]]),
+   F('D. Change one letter to make a new word.',['boat → c{{oat}}','rain → p{{ain}}','feet → m{{eet}}','fly → {{s}}ly'],2),
+   CN(['bread'],'Some words do not follow the rule. In <b>bread</b> and <b>head</b>, ea says e as in bed. Learn these as tricky words.','Tricky words')),
+  pg('Topic Test: Blends and Vowel Teams (1)','A grown-up reads the instructions and marks the test out of 20.','Check blends and the vowel teams ai, ee, oa.',
+   SC(20,10,16),
+   FP('1. Look at the picture. Write the blend. (6 marks)',[['crown','{{cr}}own'],['snake','{{sn}}ake'],['grapes','{{gr}}apes'],['alarm-clock','{{cl}}ock'],['spider','{{sp}}ider'],['swan','{{sw}}an']],3),
+   SO('2. Sort the words. (6 marks)',['ai','ee','oa'],['tail','week','toast','wait','sleep','road'],[0,1,2,0,1,2]),
+   DR('Draw a goat in a boat.',110)),
+  pg('Topic Test: Blends and Vowel Teams (2)','Add up your marks from both pages.','Check the two sounds of y and using the words.',
+   CH('3. Does y say i or ee? Circle. (4 marks)',[['cry',0],['puppy',1],['my',0],['funny',1]],['i','ee']),
+   F('4. Fill in the word. (2 marks)',['A {{bee}} can sting.','I wear a {{coat}} in winter.'],1),
+   WR('5. Write a sentence with a word that has ee. (2 marks)',['______________________________________']),
+   DR('Draw your sentence.',155),
+   HOW),
+  pg('Word Mat: Blends and Vowel Teams','Keep this mat on the table. Read the words and say the sounds.','Know common blends, ai, ee, oa and the two sounds of y.',
+   CN(['frog','star','alarm-clock'],'<b>bl</b> blue · <b>cl</b> clock · <b>fl</b> flag · <b>pl</b> plug · <b>sl</b> sled<br><b>br</b> bread · <b>cr</b> crown · <b>dr</b> drum · <b>fr</b> frog · <b>gr</b> grapes · <b>tr</b> tree<br><b>sn</b> snake · <b>sp</b> spoon · <b>st</b> star · <b>sw</b> swan','Blends'),
+   CN(['snail','honeybee','goat'],'<b>ai</b>: rain · train · snail · paint · tail<br><b>ee</b>: tree · bee · sheep · green · feet<br><b>oa</b>: boat · goat · soap · road · coat','Vowel teams'),
+   CN(['sun','baby'],'y says i: sky · fly · my · cry · dry<br>y says ee: baby · happy · puppy · candy · sunny','Two sounds of y'),
+   NO('<b>Remember</b>: when two vowels go walking, the first one does the talking. Tricky words: bread · head'),
+   BK(['blend','vowel team','ai','ee','oa','long sound']),
+   WR('Write three words with a vowel team.',['__________   __________   __________']))]);
+
+ /* ---- Topic 6: Poems about the world ---- */
+ mo(16,'My Shadow',
+  CN(['sun','person-walking'],'A shadow is made when something blocks the light. In the morning and evening your shadow is long. At midday it is short.','Shadows'),
+  CH('B. True or false? Circle.',[['The shadow is like the child from heels to head.',0],['The shadow jumps into bed before the child.',0],['We need light to make a shadow.',0]],TF),
+  F('C. Find the rhyming word in the poem.',['me rhymes with {{see}}','head rhymes with {{bed}}'],2));
+ mo(17,'What Is Pink?',
+  MA('B. Match the colour to the thing in the poem.',['pink','red','blue'],['a rose','a poppy','the sky']),
+  CH('C. Circle the word that rhymes.',[['pink',['brink','rose'],0],['red',['bed','blue'],0],['blue',['through','sky'],0]]));
+ mo(18,'Write a Colour Poem',
+  CN(['leafy-green','snowflake'],'Here is a colour poem:<br><i>What is green? The grass is green,<br>The softest bed I have ever seen.<br>What is white? The snow is white,<br>It falls so softly in the night.</i>','A poem to copy the idea from'),
+  CH('B. Circle the word that rhymes.',[['green',['seen','grass'],0],['white',['night','snow'],0],['yellow',['mellow','sun'],0],['red',['bed','rose'],0]]),
+  F('C. Write a rhyming word.',['cat → {{hat}}','sun → {{fun}}','tree → {{bee}}','sky → {{fly}}','night → {{light}}','boat → {{coat}}'],3));
+ addPages(S,'Poems about the world',[
+  pg('Poems Warm-up ★','Start here if poems are new. Read the poem aloud and clap the beat.','Read a short poem and find words that rhyme.',
+   CN(['musical-note','speech-balloon'],'A poem often has lines that <b>rhyme</b>. Rhyming words end with the same sound: cat, hat, mat.','Rhyme'),
+   PA('The Sun\nThe sun is up, the sky is blue,\nThe birds are singing, "How are you?"\nThe sun goes down, the moon is bright,\nIt is time to say, "Good night!"\n\n(written for Little Takhti)'),
+   CH('A. Answer about the poem.',[['What colour is the sky?',['blue','red'],0],['Who is singing?',['the birds','the cats'],0],['What is bright at night?',['the moon','the sun'],0]]),
+   F('B. Find the rhyming word.',['blue rhymes with {{you}}','bright rhymes with {{night}}'],2),
+   PC('C. Look at the picture. Circle the word that rhymes.',['cat','sun'],[['cat',['hat','dog'],0],['sun',['bun','moon'],0]])),
+  pg('Poems Challenge ★★★','Read each question on your own first. A grown-up can help.','Find rhymes, describing words and the beat in a poem.',
+   PA('Rain\nPitter patter on the roof,\nRain is falling, here is proof:\nPuddles shining in the street,\nSplashing under muddy feet.\n\n(written for Little Takhti)'),
+   CH('A. True or false? Circle.',[['The rain falls on the roof.',0],['The puddles are in the street.',0],['The feet are clean.',1],['"roof" rhymes with "proof".',0]],TF),
+   F('B. Find the rhyming pairs.',['street rhymes with {{feet}}','roof rhymes with {{proof}}'],2),
+   F('C. Finish the lines so they rhyme.',['The cat sat on a {{mat}},','She wore a funny {{hat}}.'],1),
+   WR('D. Write a line about the wind.',['______________________________________'])),
+  pg('Topic Test: Poems (1)','A grown-up reads the instructions and marks the test out of 20.','Check reading a poem and answering questions.',
+   SC(20,10,16),
+   PA('Snow\nWhite snow, soft snow,\nFalling from the sky,\nOn the hills and on the trees,\nSnowflakes floating by.\n\n(written for Little Takhti)'),
+   CH('1. Answer about the poem. (4 marks)',[['What colour is the snow?',['white','grey'],0],['Where does it fall from?',['the sky','the trees'],0],['Is the snow hard or soft?',['soft','hard'],0],['Which word rhymes with sky?',['by','trees'],0]]),
+   F('2. Write a rhyming word. (6 marks)',['bed → {{red}}','pink → {{drink}}','blue → {{shoe}}','light → {{kite}}','fun → {{run}}','tree → {{see}}'],3),
+   DR('Draw the snowy hills.',100)),
+  pg('Topic Test: Poems (2)','Add up your marks from both pages.','Check rhyming pairs and writing a poem line.',
+   CH('3. Do the words rhyme? Circle yes or no. (4 marks)',[['pink and drink',0],['red and blue',1],['sky and fly',0],['sun and moon',1]],YN),
+   MA('4. Match the colour to the thing. (4 marks)',['yellow','green','white','red'],['a banana','grass','milk','a tomato']),
+   WR('5. Finish the poem line. (2 marks)',['What is yellow? ______________________']),
+   DR('Draw your line.',90),
+   HOW),
+  pg('Word Mat: Poems','Keep this mat on the table. Use it when you read or write a poem.','Know poem words, rhyming families and colour words.',
+   CN(['open-book','musical-notes'],'A <b>poem</b> is written in <b>lines</b>. Some lines <b>rhyme</b>. A poem has a <b>beat</b> we can clap. The <b>poet</b> is the person who wrote it.','Poem words'),
+   CN(['cat','sun','star'],'-at: cat · hat · mat · bat<br>-un: sun · fun · run · bun<br>-ar: star · car · jar · far<br>-ight: night · light · bright · kite (sounds the same)<br>-ee: tree · bee · see · me','Rhyming families'),
+   CN(['rose','leafy-green','snowflake'],'pink rose · red poppy · blue sky · green grass · white snow · yellow sun · orange orange','Colour words'),
+   NO('<b>Poems we read</b>: My Shadow (Robert Louis Stevenson) · What Is Pink? (Christina Rossetti)<br><b>Read a poem well</b>: read slowly, clap the beat, make your voice go up and down.'),
+   BK(['poem','line','rhyme','beat','poet','verse']))]);
+
+ /* ---- Topic 7: Reading for meaning ---- */
+ mo(19,"Eid at Nani's House",
+  CH('B. True or false? Circle.',[['Zara wore a new red kurta.',1],['Nani made sheer khurma.',0],['The cousins played football.',1]],TF),
+  F('C. Find a word in the passage that means:',['money given to children at Eid → {{Eidi}}','an open space in a house → {{courtyard}}','people in your family who are your age, like an aunt\'s children → {{cousins}}'],1));
+ mo(20,'Fact or Opinion?',
+  CN(['check-mark-button','thinking-face'],'A <b>fact</b> can be checked. It is true for everyone: <i>A cat has four legs.</i><br>An <b>opinion</b> is what someone thinks or feels: <i>Cats are the best pets.</i> Words like best, nicest and fun often show an opinion.','Fact or opinion'),
+  CH('B. More sentences. Fact or opinion? Circle.',[['Karachi is next to the sea.',0],['Mangoes are the tastiest fruit.',1],['A spider has eight legs.',0],['Rainy days are lovely.',1]],FO),
+  WR('C. Write one fact and one opinion about your school.',['Fact: ______________________________','Opinion: ______________________________']));
+ mo(21,'What Happens Next?',
+  PA('Ayan put his ice cream on the bench. He ran to see a puppy. The sun was very hot. When he came back, he saw a pink puddle on the bench.'),
+  CH('B. What happened to the ice cream?',[['',['It melted.','It grew bigger.','It flew away.'],0]]));
+ addPages(S,'Reading for meaning',[
+  pg('Reading Warm-up ★','Start here if reading questions are new. Read the story with a grown-up first.','Read a short story and find answers in it.',
+   CN(['magnifying-glass-tilted-left','open-book'],'Read the question. Look back in the story to find the answer. Underline it.','Find the answer'),
+   PA('The Red Ball\nSami has a red ball. He kicks it in the garden. The ball goes over the wall! His friend Ali throws it back. "Thank you!" says Sami.'),
+   CH('A. Answer about the story.',[['What colour is the ball?',['red','blue'],0],['Where does Sami kick it?',['in the garden','in the kitchen'],0],['Who throws it back?',['Ali','Sami'],0]]),
+   F('B. Fill in from the story.',['Sami has a {{red}} ball.','The ball goes over the {{wall}}.','Sami says, "{{Thank you}}!"'],1),
+   DR('C. Draw the ball going over the wall.',110)),
+  pg('Reading Challenge ★★★','Read the story on your own. Answer in full sentences.','Answer why questions, find facts and opinions and predict.',
+   PA('The School Garden\nClass 1 has a small garden behind the school. Every Monday, the children water the plants. In winter they planted carrots and peas. Hiba thinks the peas look like tiny green beads. One morning, the children saw that birds had eaten some peas. Miss Rubina had an idea. "Let us make a scarecrow," she said.'),
+   F('A. Answer in full sentences.',['When do the children water the plants? {{They water the plants every Monday.}}','What did they plant in winter? {{They planted carrots and peas.}}','What ate some peas? {{Birds ate some peas.}}'],1),
+   CH('B. Fact or opinion? Circle.',[['The garden is behind the school.',0],['Peas look like tiny green beads.',1],['They planted carrots.',0]],FO),
+   WR('C. Why do you think Miss Rubina wants a scarecrow?',['______________________________________']),
+   WR('D. What will happen next?',['______________________________________'])),
+  pg('Topic Test: Reading (1)','A grown-up reads the instructions and marks the test out of 20.','Check reading a passage and answering questions.',
+   SC(20,10,16),
+   PA('The Rainy Day\nOn Saturday it rained all day. Omar could not go out to play. He was bored. His sister Maha had an idea. They built a tent with sheets and chairs in the living room. Ammi gave them hot pakoras. Omar said, "This is the best rainy day!"'),
+   F('1. Answer in full sentences. (6 marks)',['When did it rain? {{It rained on Saturday.}}','What did they build? {{They built a tent.}}','What did Ammi give them? {{Ammi gave them hot pakoras.}}'],1),
+   CH('2. True or false? Circle. (4 marks)',[['Omar went out to play.',1],['Maha had an idea.',0],['The tent was in the garden.',1],['Omar was happy at the end.',0]],TF),
+   DR('Draw the tent in the living room.',90)),
+  pg('Topic Test: Reading (2)','Add up your marks from both pages.','Check facts, opinions and predictions.',
+   CH('3. Fact or opinion? Circle. (4 marks)',[['A week has seven days.',0],['Pakoras are yummy.',1],['Rain is water.',0],['Saturday is the best day.',1]],FO),
+   CH('4. What will happen next? Circle. (4 marks)',[['Dark clouds fill the sky.',['It may rain.','It will be sunny.'],0],['Ali forgets to close the gate.',['The goat may get out.','The goat will read a book.'],0],['The kettle is on the stove.',['The water will get hot.','The water will freeze.'],0],['It is very late at night.',['We will go to bed.','We will go to school.'],0]]),
+   WR('5. Write one opinion about rainy days. (2 marks)',['______________________________________']),
+   HOW),
+  pg('Word Mat: Reading for Meaning','Keep this mat on the table when you read.','Know question words and how to answer, facts and opinions, and predicting.',
+   CN(['red-question-mark','magnifying-glass-tilted-left'],'<b>Who?</b> a person · <b>What?</b> a thing · <b>Where?</b> a place · <b>When?</b> a time · <b>Why?</b> a reason · <b>How?</b> the way','Question words'),
+   CN(['writing-hand'],'Use the question words in your answer.<br>Where does Nani live? → <b>Nani lives</b> in Lahore.','Answer in a full sentence'),
+   CN(['check-mark-button','thinking-face'],'<b>Fact</b>: true for everyone, it can be checked. &nbsp; <b>Opinion</b>: what someone thinks. Clue words: best · nicest · fun · lovely · yummy','Fact or opinion'),
+   CN(['crystal-ball'],'Use clues in the story and what you know. Dark clouds → it may rain. Say: I think ___ because ___.','Predict'),
+   BK(['passage','question','answer','fact','opinion','predict','clue']),
+   WR('Write one fact about your home.',['______________________________________']))]);
+
+ /* ---- Topic 8: My day and speech bubbles ---- */
+ mo(22,'Order Words',
+  CY('B. How a seed grows. Write First, Then, Next or Finally.',[['seedling','{{First}}, plant a seed.'],['droplet','{{Then}}, water it.'],['potted-plant','{{Next}}, it grows leaves.'],['sunflower','{{Finally}}, a flower opens.']]),
+  F('C. Put the steps in order. Write 1, 2, 3 and 4.',['{{3}} Put on your shoes.','{{1}} Wake up.','{{4}} Go to school.','{{2}} Brush your teeth.'],2),
+  WR('D. Write the steps for washing your hands.',['First, ______________________________.','Finally, ______________________________.']));
+ mo(23,'My Morning',
+  CY('A. A morning. Fill in the words.',[['alarm-clock','I {{wake}} up.'],['toothbrush','I {{brush}} my teeth.'],['bowl-with-spoon','I eat {{breakfast}}.'],['bus','I go to {{school}}.']]),
+  CH('B. Morning or night? Circle.',[['I eat breakfast.',0],['I put on my pyjamas.',1],['The sun comes up.',0],['I go to bed.',1]],['morning','night']));
+ mo(24,'Speech Bubbles',
+  CN(['speech-balloon','speaking-head'],'A <b>speech bubble</b> shows the words someone says. In a story we can use speech marks: Ali said, <b>"</b>Hello!<b>"</b>','Speech bubbles'),
+  F('B. More people. What do they say?',['A friend shares a sweet. You say, "{{Thank you!}}"','You meet your teacher in the morning. You say, "{{Good morning!}}"','A friend is sad. You say, "{{Are you okay?}}"','It is your friend\'s birthday. You say, "{{Happy birthday!}}"'],1),
+  CH('C. Which words are said? Circle.',[['Sana said, "I like kites."',['I like kites.','Sana said'],0],['"Come here!" called Abbu.',['called Abbu','Come here!'],1]]),
+  DR('D. Draw two friends meeting. Write what they say in speech bubbles.',110));
+ addPages(S,'My day and speech bubbles',[
+  pg('My Day Warm-up ★','Start here if order words are new. Act out the steps first.','Use first, then and next, and write what people say.',
+   CN(['sunrise','sunset'],'Order words tell us what comes first and what comes after: <b>First · Then · Next · Finally</b>','Order words'),
+   CY('A. Getting ready. Fill in the words.',[['shower','First, I {{wash}}.'],['t-shirt','Then, I get {{dressed}}.'],['bread','Next, I eat {{breakfast}}.']]),
+   CH('B. What do you say? Circle.',[['You get a gift.',['Thank you!','Go away!'],0],['You bump into someone.',['Sorry!','Yummy!'],0],['You go to bed.',['Good night!','Good morning!'],0]]),
+   TR('C. Trace.',['First  Then','Next  Finally'],1)),
+  pg('My Day Challenge ★★★','Read each question on your own first. A grown-up can help.','Order a recount and use speech marks correctly.',
+   F('A. Put the sentences in order. Write 1 to 5.',['{{4}} Next, we ate lunch at the zoo.','{{1}} On Sunday, we went to the zoo.','{{5}} Finally, we went home tired and happy.','{{2}} First, we saw the lions.','{{3}} Then, we fed the ducks.'],1),
+   CH('B. True or false? Circle.',[['"Finally" goes at the end.',0],['"First" goes in the middle.',1],['Speech marks go around the words someone says.',0]],TF),
+   F('C. Write the spoken words.',['Hira said, "{{Look at the rainbow!}}" (She saw a rainbow.)','Dada said, "{{Be careful!}}" (He saw the road was busy.)'],1),
+   WR('D. Write about your Sunday. Use three order words.',['______________________________________','______________________________________','______________________________________'])),
+  pg('Topic Test: My Day (1)','A grown-up reads the instructions and marks the test out of 20.','Check order words and writing steps.',
+   SC(20,10,16),
+   BK(['First','Then','Next','Finally']),
+   F('1. Making a sandwich. Write the order words. (4 marks)',['{{First}}, take two slices of bread.','{{Then}}, spread some butter.','{{Next}}, add cheese.','{{Finally}}, put the bread on top.'],1),
+   F('2. Put the steps in order. Write 1 to 4. (4 marks)',['{{2}} Fill the bottle with water.','{{4}} Drink the water.','{{1}} Get a bottle.','{{3}} Put the lid on.'],2),
+   WR('3. Write two things you do after school. Use order words. (2 marks)',['First, ______________________________.','Then, ______________________________.']),
+   DR('Draw what you do after school.',90)),
+  pg('Topic Test: My Day (2)','Add up your marks from both pages.','Check what people say in speech bubbles.',
+   F('4. What do they say? (4 marks)',['You get a present. "{{Thank you!}}"','You step on a foot. "{{Sorry!}}"','You meet a friend. "{{Hello!}}"','A guest leaves. "{{Goodbye!}}"'],1),
+   CH('5. Circle the words that are said. (4 marks)',[['Ammi said, "Lunch is ready."',['Lunch is ready.','Ammi said'],0],['"I can swim," said Ali.',['said Ali','I can swim,'],1],['Sara asked, "Where is my bag?"',['Where is my bag?','Sara asked'],0],['"Run!" shouted Bilal.',['shouted Bilal','Run!'],1]]),
+   WR('6. Write what your teacher says in the morning. (2 marks)',['My teacher says, "______________________________"']),
+   DR('Draw your teacher with a speech bubble.',90),
+   HOW),
+  pg('Word Mat: My Day and Speech Bubbles','Keep this mat on the table. Use these words when you write about your day.','Know order words, time words and how to show speech.',
+   CN(['sunrise','sun','sunset'],'<b>First · Then · Next · After that · Finally</b><br>Put a comma after the order word: First, I wake up.','Order words'),
+   CN(['alarm-clock','calendar'],'morning · afternoon · evening · night · today · yesterday · on Sunday','Time words'),
+   CN(['toothbrush','bowl-with-spoon','backpack'],'wake up · brush my teeth · wash · get dressed · eat breakfast · go to school · do homework · go to bed','My day'),
+   CN(['speech-balloon','speaking-head'],'A speech bubble holds the words someone says. In a sentence: Ali said, "Hello!"<br>Kind words: Please · Thank you · Sorry · Excuse me · Good morning','Speech'),
+   BK(['first','then','next','finally','said','asked']))]);
+});

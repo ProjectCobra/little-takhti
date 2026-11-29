@@ -883,88 +883,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p80 0.40 Being a good neighbour / My Neighbour Plan
 - p84 0.68 Practice paper / Social Studies Practice Paper (4)
 
-## g1-english (80 pages)
-- p13 0.21 Blends and long vowels / Blends
-- p14 0.30 Blends and long vowels / Long Vowel Teams
-- p15 0.41 Blends and long vowels / Y at the End
-- p16 0.45 Poems about the world / My Shadow
-- p17 0.52 Poems about the world / What Is Pink?
-- p18 0.26 Poems about the world / Write a Colour Poem
-- p19 0.44 Reading for meaning / Eid at Nani's House
-- p20 0.30 Reading for meaning / Fact or Opinion?
-- p21 0.46 Reading for meaning / What Happens Next?
-- p22 0.30 My day and speech bubbles / Order Words
-- p23 0.28 My day and speech bubbles / My Morning
-- p24 0.19 My day and speech bubbles / Speech Bubbles
-- p25 0.30 Synonyms and compound words / Same Meaning
-- p26 0.14 Synonyms and compound words / Compound Words
-- p27 0.15 Synonyms and compound words / Better Words
-- p28 0.19 Writing a letter / Parts of a Letter
-- p29 0.26 Writing a letter / Fill the Letter
-- p30 0.25 Writing a letter / My Letter
-- p31 0.36 What is happening? (is + -ing) / Is it Happening Now?
-- p32 0.25 What is happening? (is + -ing) / Is or Are?
-- p33 0.29 What is happening? (is + -ing) / Add -ing
-- p34 0.31 What is happening? (is + -ing) / Am, Is or Are?
-- p35 0.21 What is happening? (is + -ing) / What Are They Doing?
-- p36 0.30 What is happening? (is + -ing) / Drop the e
-- p37 0.30 What is happening? (is + -ing) / Double It
-- p38 0.36 What is happening? (is + -ing) / Picture Story
-- p39 0.25 What is happening? (is + -ing) / Fix It
-- p40 0.23 What is happening? (is + -ing) / My Family Now
-- p41 0.40 Alphabetical order / The Alphabet
-- p42 0.29 Alphabetical order / Letter Detective
-- p43 0.14 Alphabetical order / Before, After, Between
-- p44 0.24 Alphabetical order / Jumbled Letters
-- p45 0.25 Alphabetical order / First Letters
-- p46 0.36 Alphabetical order / Order the Words
-- p47 0.31 Alphabetical order / Flower Shop
-- p48 0.30 Alphabetical order / Class List
-- p49 0.14 Alphabetical order / Missing Letters
-- p50 0.20 Alphabetical order / My ABC Words
-- p51 0.40 Capital letters, full stops and question marks / Sentence Rules
-- p52 0.19 Capital letters, full stops and question marks / Capital Starts
-- p53 0.30 Capital letters, full stops and question marks / Full Stop or Question Mark?
-- p54 0.24 Capital letters, full stops and question marks / Names Need Capitals
-- p55 0.19 Capital letters, full stops and question marks / I Is Always Big
-- p56 0.31 Capital letters, full stops and question marks / Asking Sentences
-- p57 0.20 Capital letters, full stops and question marks / About the Rabbit
-- p58 0.25 Capital letters, full stops and question marks / Fix the Sentences
-- p59 0.25 Capital letters, full stops and question marks / Telling or Asking?
-- p60 0.20 Capital letters, full stops and question marks / Write Your Own
-- p61 0.30 Ending sounds d, m and n / Listen to the End
-- p62 0.31 Ending sounds d, m and n / Ends With d
-- p63 0.31 Ending sounds d, m and n / Ends With m
-- p64 0.31 Ending sounds d, m and n / Ends With n
-- p65 0.41 Ending sounds d, m and n / m or n?
-- p66 0.30 Ending sounds d, m and n / d or m?
-- p67 0.26 Ending sounds d, m and n / Sort the Words
-- p68 0.24 Ending sounds d, m and n / Change the End
-- p69 0.21 Ending sounds d, m and n / Picture Words
-- p70 0.24 Ending sounds d, m and n / Write Your Own
-- p71 0.30 Tanka poems / What Is a Tanka?
-- p72 0.23 Tanka poems / Clap the Syllables
-- p73 0.25 Tanka poems / The Tanka Pattern
-- p74 0.39 Tanka poems / A Flower Tanka
-- p75 0.39 Tanka poems / A Winter Tanka
-- p76 0.25 Tanka poems / Season Words
-- p77 0.31 Tanka poems / Describing Words
-- p78 0.27 Tanka poems / Finish the Tanka
-- p79 0.29 Tanka poems / My Tanka
-- p80 0.36 Tanka poems / Draw Your Poem
-- p81 0.38 Writing a story / Every Story Has Three Parts
-- p82 0.20 Writing a story / Story Starters
-- p83 0.36 Writing a story / Who, Where, What
-- p84 0.19 Writing a story / Order the Story
-- p85 0.26 Writing a story / Joining Words
-- p86 0.20 Writing a story / Feelings in Stories
-- p87 0.25 Writing a story / Using the Senses
-- p88 0.20 Writing a story / Plan Your Story
-- p89 0.29 Writing a story / Write Your Story
-- p90 0.45 Writing a story / Check and Draw
-- p116 0.69 Writing practice / Story: The Thirsty Crow
-- p117 0.69 Writing practice / Story: A Trip to the Zoo
-
 ## science (80 pages)
 - p1 0.53 Energy / We Need Energy
 - p2 0.66 Energy / Energy From Food
@@ -2342,6 +2260,76 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p68 0.37 واحد اور جمع / صحیح لفظ چنیں
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
+
+## g1-english (68 pages)
+- p25 0.30 Synonyms and compound words / Same Meaning
+- p26 0.14 Synonyms and compound words / Compound Words
+- p27 0.15 Synonyms and compound words / Better Words
+- p28 0.19 Writing a letter / Parts of a Letter
+- p29 0.26 Writing a letter / Fill the Letter
+- p30 0.25 Writing a letter / My Letter
+- p31 0.36 What is happening? (is + -ing) / Is it Happening Now?
+- p32 0.25 What is happening? (is + -ing) / Is or Are?
+- p33 0.29 What is happening? (is + -ing) / Add -ing
+- p34 0.31 What is happening? (is + -ing) / Am, Is or Are?
+- p35 0.21 What is happening? (is + -ing) / What Are They Doing?
+- p36 0.30 What is happening? (is + -ing) / Drop the e
+- p37 0.30 What is happening? (is + -ing) / Double It
+- p38 0.36 What is happening? (is + -ing) / Picture Story
+- p39 0.25 What is happening? (is + -ing) / Fix It
+- p40 0.23 What is happening? (is + -ing) / My Family Now
+- p41 0.40 Alphabetical order / The Alphabet
+- p42 0.29 Alphabetical order / Letter Detective
+- p43 0.14 Alphabetical order / Before, After, Between
+- p44 0.24 Alphabetical order / Jumbled Letters
+- p45 0.25 Alphabetical order / First Letters
+- p46 0.36 Alphabetical order / Order the Words
+- p47 0.31 Alphabetical order / Flower Shop
+- p48 0.30 Alphabetical order / Class List
+- p49 0.14 Alphabetical order / Missing Letters
+- p50 0.20 Alphabetical order / My ABC Words
+- p51 0.40 Capital letters, full stops and question marks / Sentence Rules
+- p52 0.19 Capital letters, full stops and question marks / Capital Starts
+- p53 0.30 Capital letters, full stops and question marks / Full Stop or Question Mark?
+- p54 0.24 Capital letters, full stops and question marks / Names Need Capitals
+- p55 0.19 Capital letters, full stops and question marks / I Is Always Big
+- p56 0.31 Capital letters, full stops and question marks / Asking Sentences
+- p57 0.20 Capital letters, full stops and question marks / About the Rabbit
+- p58 0.25 Capital letters, full stops and question marks / Fix the Sentences
+- p59 0.25 Capital letters, full stops and question marks / Telling or Asking?
+- p60 0.20 Capital letters, full stops and question marks / Write Your Own
+- p61 0.30 Ending sounds d, m and n / Listen to the End
+- p62 0.31 Ending sounds d, m and n / Ends With d
+- p63 0.31 Ending sounds d, m and n / Ends With m
+- p64 0.31 Ending sounds d, m and n / Ends With n
+- p65 0.41 Ending sounds d, m and n / m or n?
+- p66 0.30 Ending sounds d, m and n / d or m?
+- p67 0.26 Ending sounds d, m and n / Sort the Words
+- p68 0.24 Ending sounds d, m and n / Change the End
+- p69 0.21 Ending sounds d, m and n / Picture Words
+- p70 0.24 Ending sounds d, m and n / Write Your Own
+- p71 0.30 Tanka poems / What Is a Tanka?
+- p72 0.23 Tanka poems / Clap the Syllables
+- p73 0.25 Tanka poems / The Tanka Pattern
+- p74 0.39 Tanka poems / A Flower Tanka
+- p75 0.39 Tanka poems / A Winter Tanka
+- p76 0.25 Tanka poems / Season Words
+- p77 0.31 Tanka poems / Describing Words
+- p78 0.27 Tanka poems / Finish the Tanka
+- p79 0.29 Tanka poems / My Tanka
+- p80 0.36 Tanka poems / Draw Your Poem
+- p81 0.38 Writing a story / Every Story Has Three Parts
+- p82 0.20 Writing a story / Story Starters
+- p83 0.36 Writing a story / Who, Where, What
+- p84 0.19 Writing a story / Order the Story
+- p85 0.26 Writing a story / Joining Words
+- p86 0.20 Writing a story / Feelings in Stories
+- p87 0.25 Writing a story / Using the Senses
+- p88 0.20 Writing a story / Plan Your Story
+- p89 0.29 Writing a story / Write Your Story
+- p90 0.45 Writing a story / Check and Draw
+- p116 0.69 Writing practice / Story: The Thirsty Crow
+- p117 0.69 Writing practice / Story: A Trip to the Zoo
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

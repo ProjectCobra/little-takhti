@@ -679,3 +679,230 @@ DEPTH.push(({addPages})=>{const S='g3-maths';
    NO('<b>Maths words</b>: <b>length</b> · <b>height</b> · <b>mass</b> · <b>capacity</b> · <b>millimetre</b> · <b>centimetre</b> · <b>metre</b> · <b>kilometre</b> · <b>gram</b> · <b>kilogram</b> · <b>millilitre</b> · <b>litre</b> · <b>convert</b>'),
    BK(['length','mass','capacity','metre','kilogram','litre','convert','unit']))]);
 });
+
+/* D18: Grade 3 Maths topics 5 to 8 (Data handling, Angles and perimeter, Place value to 10,000, Adding and subtracting big numbers).
+   Same method as D17: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat.
+   Small inline drawings (bar graphs, angles, lines, shapes with side lengths) are plain SVG inside notes. */
+DEPTH.push(({addPages})=>{const S='g3-maths';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const AS=['add','subtract'];
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const TL=n=>{let s='';for(let i=0;i<Math.floor(n/5);i++)s+='<span style="display:inline-block;font-weight:800;letter-spacing:2px;padding:0 3px;margin-right:6px;background:linear-gradient(to top right,transparent 45%,#123B28 45%,#123B28 57%,transparent 57%)">||||</span>';if(n%5)s+='<b style="letter-spacing:2px">'+'|'.repeat(n%5)+'</b>';return s};
+ const PGT=(cap,rows)=>NO(`<b>${cap}</b><table style="border-collapse:collapse;margin:6px auto 0;font-size:16px">${rows.map(([l,ic,n])=>`<tr><td style="border:1px solid #9aa;padding:3px 10px;font-weight:700;text-align:left">${l}</td><td style="border:1px solid #9aa;padding:2px 8px;min-width:300px;text-align:left">${Array(n).fill(`<img src="img/${ic}.svg" alt="" style="width:26px;height:26px;vertical-align:middle;margin:1px">`).join('')}</td></tr>`).join('')}</table>`);
+ /* bar graph: rows of [label, value]; scale 0 to max in steps */
+ const BG=(cap,rows,max,step)=>{const W=480,H=176,L=40,T=10,B=28,ph=H-T-B,sw=(W-L-10)/rows.length;let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="display:block;margin:4px auto;font-family:Lexend,sans-serif">`;
+  for(let v=0;v<=max;v+=step){const y=T+ph*(1-v/max);s+=`<line x1="${L}" y1="${y}" x2="${W-10}" y2="${y}" stroke="#cfd8d3" stroke-width="1"/><text x="${L-6}" y="${y+4}" font-size="12" text-anchor="end" fill="#123B28">${v}</text>`}
+  rows.forEach(([l,v],i)=>{const x=L+sw*i+sw*0.2,w=sw*0.6,h=ph*v/max;s+=`<rect x="${x}" y="${T+ph-h}" width="${w}" height="${h}" fill="#1F7A4C" rx="2"/><text x="${x+w/2}" y="${H-10}" font-size="13" text-anchor="middle" fill="#123B28">${l}</text>`});
+  s+=`<line x1="${L}" y1="${T}" x2="${L}" y2="${T+ph}" stroke="#123B28" stroke-width="2"/><line x1="${L}" y1="${T+ph}" x2="${W-10}" y2="${T+ph}" stroke="#123B28" stroke-width="2"/></svg>`;return NO(`<b>${cap}</b>${s}`)};
+ /* angles: [degrees, label] */
+ const AG1=(d,l)=>{const r=d*Math.PI/180,vx=d>90?50:14,x=vx+52*Math.cos(r),y=62-52*Math.sin(r);let s=`<svg viewBox="0 0 104 84" width="104" height="84"><line x1="${vx}" y1="62" x2="${vx+50}" y2="62" stroke="#123B28" stroke-width="3" stroke-linecap="round"/><line x1="${vx}" y1="62" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#123B28" stroke-width="3" stroke-linecap="round"/>`;if(d===90)s+=`<path d="M${vx} 50 h12 v12" fill="none" stroke="#1F7A4C" stroke-width="2"/>`;return s+`<text x="52" y="80" font-size="14" font-weight="700" text-anchor="middle" fill="#123B28">${l}</text></svg>`};
+ const AG=(cap,list)=>NO(`<b>${cap}</b><div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">${list.map(([d,l])=>AG1(d,l)).join('')}</div>`);
+ /* line pairs: kind p parallel, x perpendicular, i intersecting, v vertical, h horizontal */
+ const LP1=(k,l)=>{const ln=(a,b,c,d)=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="#123B28" stroke-width="3" stroke-linecap="round"/>`;let s='<svg viewBox="0 0 104 84" width="104" height="84">';
+  if(k==='p')s+=ln(12,22,92,22)+ln(12,48,92,48);if(k==='x')s+=ln(12,35,92,35)+ln(52,6,52,64)+'<path d="M52 23 h12 v12" fill="none" stroke="#1F7A4C" stroke-width="2"/>';if(k==='i')s+=ln(12,60,92,10)+ln(12,14,92,56);if(k==='v')s+=ln(52,6,52,64);if(k==='h')s+=ln(12,35,92,35);if(k==='q')s+=ln(20,62,44,6)+ln(56,62,80,6);
+  return s+`<text x="52" y="80" font-size="14" font-weight="700" text-anchor="middle" fill="#123B28">${l}</text></svg>`};
+ const LP=(cap,list)=>NO(`<b>${cap}</b><div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">${list.map(([k,l])=>LP1(k,l)).join('')}</div>`);
+ /* shapes with side lengths: ['r',w,h,unit,label] rectangle, ['t',a,b,c,unit,label] triangle, ['h',side,unit,label] hexagon */
+ const SH1=s=>{const t=(x,y,v)=>`<text x="${x}" y="${y}" font-size="13" text-anchor="middle" fill="#123B28">${v}</text>`;let o='<svg viewBox="0 0 130 112" width="130" height="112">',lab;
+  if(s[0]==='r'){const [,w,h,u,l]=s,W=Math.min(96,24+w*8),Hh=Math.min(64,16+h*8),x=42,y=18;o='<svg viewBox="0 0 150 112" width="150" height="112">'+`<rect x="${x}" y="${y}" width="${W}" height="${Hh}" fill="#FFF3D1" stroke="#123B28" stroke-width="2.5"/>`+t(x+W/2,y-4,w+' '+u)+`<text x="${x-4}" y="${y+Hh/2+4}" font-size="13" text-anchor="end" fill="#123B28">${h} ${u}</text>`;lab=l;return o+`<text x="${x+W/2}" y="108" font-size="14" font-weight="700" text-anchor="middle" fill="#123B28">${lab}</text></svg>`}
+  if(s[0]==='t'){const [,a,b,c,u,l]=s;o+=`<polygon points="65,10 112,80 18,80" fill="#FFF3D1" stroke="#123B28" stroke-width="2.5"/>`+`<text x="34" y="44" font-size="13" text-anchor="end" fill="#123B28">${a} ${u}</text><text x="96" y="44" font-size="13" text-anchor="start" fill="#123B28">${b} ${u}</text>`+t(65,94,c+' '+u).replace('y="94"','y="94"');lab=l}
+  if(s[0]==='h'){const [,a,u,l]=s,pts=[0,1,2,3,4,5].map(i=>{const r=Math.PI/3*i;return (65+34*Math.cos(r)).toFixed(1)+','+(48+34*Math.sin(r)).toFixed(1)}).join(' ');o+=`<polygon points="${pts}" fill="#FFF3D1" stroke="#123B28" stroke-width="2.5"/>`+`<text x="65" y="12" font-size="13" text-anchor="middle" fill="#123B28">each side ${a} ${u}</text>`;lab=l}
+  return o+`<text x="65" y="108" font-size="14" font-weight="700" text-anchor="middle" fill="#123B28">${lab}</text></svg>`};
+ const SH=(cap,list)=>NO(`<b>${cap}</b><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">${list.map(SH1).join('')}</div>`);
+
+ /* ---- Topic 5: Data handling ---- */
+ mo(13,'Pictograph',
+  CN(['bar-chart','clipboard'],'A pictograph shows data with pictures or symbols. Always read the key first. If one symbol stands for 2, multiply the number of symbols by 2. If one symbol stands for 10, multiply by 10.','Read the key first'),
+  PGT('B. Cricket balls sold in a week. Key: each picture = 10 balls.',[['Monday','cricket-game',4],['Tuesday','cricket-game',6],['Wednesday','cricket-game',3],['Thursday','cricket-game',5]]),
+  F('',['Monday: {{40}} balls','Tuesday: {{60}} balls','Wednesday: {{30}} balls','The best day was {{Tuesday}}.','{{30}} more were sold on Tuesday than Wednesday.','{{180}} balls were sold in the four days.'],2));
+ mo(14,'Tally Marks',
+  CN(['clipboard','pencil'],'Each line stands for 1. The fifth line goes across the first four to make a group of 5. Count in fives, then add the lines left over.','Tally charts'),
+  TB([['Cricket',TL(14),''],['Hockey',TL(8),''],['Football',TL(11),''],['Badminton',TL(6),'']],['Favourite sport','Tally','Total']),
+  F('B. Use the tally chart.',['Cricket: {{14}}','Hockey: {{8}}','Football: {{11}}','The favourite sport is {{cricket}}.','{{39}} children were asked.','{{8}} more chose cricket than badminton.'],2));
+ mo(15,'Bar Graph Questions',
+  CN(['bar-chart'],'A bar graph has a title, labels and a scale. Read the top of each bar across to the scale. Longer bars show more. Count the steps on the scale carefully: here each line is 2.','Reading a bar graph'),
+  BG('B. Kites sold in one week',[['Mon',12],['Tue',8],['Wed',16],['Thu',10],['Fri',14]],18,2),
+  F('',['Monday: {{12}} kites','Thursday: {{10}} kites','Most kites were sold on {{Wednesday}}.','Fewest kites were sold on {{Tuesday}}.','Wednesday sold {{8}} more than Tuesday.','{{60}} kites were sold in the week.'],2));
+ addPages(S,'Data handling',[
+  pg('Data Handling Warm-up ★','Start here if charts are new. Point and count each picture.','Read a pictograph with a key of 1 and count tally marks.',
+   CN(['bird'],'In this pictograph one picture stands for one bird. Count the pictures in each row. The longest row shows the most.','One picture, one bird'),
+   PGT('A. Birds seen in the garden. Key: each picture = 1 bird.',[['Sparrows','bird',7],['Parrots','parrot',3],['Doves','dove',6],['Ducks','duck',4]]),
+   F('',['Sparrows: {{7}}','Parrots: {{3}}','Doves: {{6}}','Ducks: {{4}}','The most were {{sparrows}}.','The fewest were {{parrots}}.','{{20}} birds were seen.','{{4}} more sparrows than parrots.'],2),
+   F('B. Count the tally marks.',[TL(6)+' = {{6}}',TL(9)+' = {{9}}',TL(12)+' = {{12}}',TL(15)+' = {{15}}'],2),
+   CH('C. Circle the right word.',[['The longest row shows the',['most','fewest'],0],['The key tells us what one',['picture stands for','row is called'],0]])),
+  pg('Data Handling Challenge ★★★','Think carefully. Show your thinking.','Read a pictograph with a key of 4 and a bar graph in fives, spot mistakes and solve data puzzles.',
+   PGT('A. Favourite games. Key: each picture = 4 children.',[['Cricket','cricket-game',7],['Football','soccer-ball',5],['Basketball','basketball',3],['Kite flying','kite',2]]),
+   F('',['Cricket: {{28}}','Football: {{20}}','Basketball: {{12}}','Kite flying: {{8}}','{{68}} children voted.','Cricket had {{16}} more votes than basketball.'],2),
+   BG('B. Visitors to a museum',[['Mon',25],['Tue',40],['Wed',15],['Thu',35]],45,5),
+   F('',['Tuesday had {{40}} visitors.','Wednesday had {{15}} visitors.','{{115}} visitors came in the four days.','Thursday had {{20}} more than Wednesday.'],2),
+   F('C. Spot the mistake.',['Ali says 5 football pictures mean 5 children. They mean {{20}}.'],1)),
+  pg('Topic Test: Data handling (1)','Answer every question. Ask a grown-up to mark it out of 24.','Check reading pictographs and tally charts.',
+   SC(24,12,19),
+   PGT('1. Mangoes picked. Key: each picture = 2 mangoes. (6 marks)',[['Ali','mango',6],['Sara','mango',8],['Hamza','mango',3],['Hira','mango',5]]),
+   F('',['Ali: {{12}}','Sara: {{16}}','Hamza: {{6}}','Hira: {{10}}','Most: {{Sara}}','Total: {{44}}'],3),
+   TB([['Red',TL(13)],['Blue',TL(9)],['Green',TL(16)],['Yellow',TL(7)]],['Favourite colour','Tally']),
+   F('2. Use the tally chart. (4 marks)',['Red: {{13}}','Green: {{16}}','Blue and yellow together: {{16}}','Total: {{45}}'],2),
+   WR('3. Draw tally marks. (4 marks: 2 each)',['14: ______________________','21: ______________________'])),
+  pg('Topic Test: Data handling (2)','Answer every question. Add up your marks from both pages.','Check reading a bar graph and data word problems.',
+   BG('4. Books read by Grade 3 in a month',[['Ali',6],['Sara',10],['Hamza',4],['Zara',8],['Bilal',12]],12,2),
+   F('(6 marks)',['Sara read {{10}} books.','Zara read {{8}} books.','{{Bilal}} read the most.','{{Hamza}} read the fewest.','Bilal read {{8}} more than Hamza.','They read {{40}} books in all.'],3),
+   CH('5. True or false? Circle. (4 marks)',[['Every pictograph needs a key.',0],['A tally group of five has 5 straight lines side by side.',1],['The scale on a bar graph can go up in 2s, 5s or 10s.',0],['The shortest bar shows the most.',1]],TF),
+   HOW),
+  pg('Word Mat: Data handling','Keep this mat on the table while you work. Read the words together.','Know tally charts, pictographs, bar graphs and the words for data.',
+   CN(['bar-chart','clipboard'],'Data is information we collect. Ask a question, keep a tally, then show the answers in a pictograph or a bar graph. Read the key or the scale before you count.','Collecting data'),
+   TB([['1',TL(1)],['4',TL(4)],['5',TL(5)],['7',TL(7)],['10',TL(10)],['13',TL(13)]],['Number','Tally']),
+   BG('Example bar graph: pets at home',[['Cats',6],['Dogs',4],['Fish',8]],10,2),
+   NO('<b>Data words</b>: <b>data</b> · <b>survey</b> · <b>tally</b> · <b>pictograph</b> · <b>key</b> · <b>bar graph</b> · <b>scale</b> · <b>title</b> · <b>most</b> · <b>fewest</b> · <b>total</b> · <b>difference</b>'),
+   BK(['tally','pictograph','key','bar graph','scale','survey','data','total']))]);
+
+ /* ---- Topic 6: Angles and perimeter ---- */
+ mo(16,'Right Angles',
+  CN(['triangular-ruler'],'An angle is the amount of turn between two lines that meet. A right angle is a square corner, like the corner of a book. An acute angle is smaller than a right angle. An obtuse angle is bigger than a right angle.','Kinds of angle'),
+  AG('B. Look at each angle.',[[90,'A'],[40,'B'],[130,'C'],[60,'D'],[150,'E'],[90,'F']]),
+  F('',['A is a {{right}} angle.','B is an {{acute}} angle.','C is an {{obtuse}} angle.','D is an {{acute}} angle.','E is an {{obtuse}} angle.','F is a {{right}} angle.'],2),
+  F('C. Turns and right angles.',['A half turn is {{2}} right angles.','A full turn is {{4}} right angles.'],2));
+ mo(17,'Perimeter',
+  CN(['straight-ruler'],'Perimeter is the distance all the way around a shape. Add the lengths of all the sides. A rectangle has two long sides and two short sides, so its perimeter is long + short + long + short.','Perimeter'),
+  SH('B. Find the perimeter of each shape.',[['r',7,4,'cm','A'],['r',5,5,'cm','B'],['t',6,5,7,'cm','C'],['h',3,'cm','D']]),
+  F('',['A: {{22}} cm','B: {{20}} cm','C: {{18}} cm','D: {{18}} cm'],4),
+  F('C. Find the missing side.',['A square has a perimeter of 36 cm. Each side is {{9}} cm.','A rectangle is 6 cm long. Its perimeter is 20 cm. It is {{4}} cm wide.'],1),
+  WP('D. Think it through.',['A garden is 12 m long and 8 m wide. A fence around it is {{40}} m long.']));
+ mo(18,'Lines',
+  CN(['straight-ruler'],'Horizontal lines go across, like the horizon. Vertical lines go straight up and down. Parallel lines stay the same distance apart and never meet, like railway tracks. Perpendicular lines meet at a right angle, like the corner of a window.','Kinds of line'),
+  LP('B. Name each line or pair of lines.',[['h','A'],['v','B'],['p','C'],['x','D'],['q','E']]),
+  F('',['A is {{horizontal}}.','B is {{vertical}}.','C shows {{parallel}} lines.','D shows {{perpendicular}} lines.','E shows {{parallel}} lines.'],2),
+  CH('C. True or false? Circle.',[['The letter H has two parallel lines.',0],['Parallel lines meet at a corner.',1]],TF));
+ addPages(S,'Angles and perimeter',[
+  pg('Angles and Perimeter Warm-up ★','Start here if angles are new. Use the corner of a page to check.','Find right angles and add the sides of simple shapes.',
+   CN(['triangular-ruler'],'Fold a piece of paper twice to make a right angle checker. Put its corner in the angle. If it fits exactly, it is a right angle.','Right angle checker'),
+   AG('A. Is it a right angle?',[[90,'A'],[45,'B'],[90,'C'],[120,'D']]),
+   CH('',[['A',0],['B',1],['C',0],['D',1]],YN),
+   SH('B. Add the sides.',[['r',4,2,'cm','A'],['r',3,3,'cm','B'],['t',4,4,4,'cm','C']]),
+   F('',['A: 4 + 2 + 4 + 2 = {{12}} cm','B: 3 + 3 + 3 + 3 = {{12}} cm','C: 4 + 4 + 4 = {{12}} cm'],1)),
+  pg('Angles and Perimeter Challenge ★★★','Think carefully. Show your thinking.','Reason about angles, lines and perimeter: spot mistakes and solve puzzles.',
+   CH('A. True or false? Circle.',[['An obtuse angle is smaller than a right angle.',1],['A rectangle has 4 right angles.',0],['Two rectangles can have the same perimeter but different shapes.',0],['A triangle can have 2 right angles.',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says a rectangle 8 cm by 3 cm has a perimeter of 11 cm. It is {{22}} cm.','Sara says a half turn is 1 right angle. It is {{2}} right angles.','Zain says a square with a perimeter of 20 cm has sides of 4 cm. They are {{5}} cm.'],1),
+   F('C. Puzzles.',['A rectangle has a perimeter of 18 cm. It is 5 cm long. It is {{4}} cm wide.','Two squares with sides of 3 cm are put side by side to make a rectangle. Its perimeter is {{18}} cm.','A regular hexagon has a perimeter of 42 cm. Each side is {{7}} cm.']),
+   WP('D. Think it through.',['A field is 50 m long and 30 m wide. Hamza runs round it twice. He runs {{320}} m.','Wire costs Rs 10 a metre. A square pen has sides of 6 m. The wire costs Rs {{240}}.'])),
+  pg('Topic Test: Angles and perimeter (1)','Answer every question. Ask a grown-up to mark it out of 32.','Check naming angles, lines and turns.',
+   SC(32,16,26),
+   AG('1. Name each angle: right, acute or obtuse. (5 marks)',[[90,'A'],[30,'B'],[140,'C'],[70,'D'],[110,'E']]),
+   F('',['A: {{right}}','B: {{acute}}','C: {{obtuse}}','D: {{acute}}','E: {{obtuse}}'],3),
+   LP('2. Name the lines. (4 marks)',[['p','A'],['x','B'],['v','C'],['h','D']]),
+   F('',['A: {{parallel}}','B: {{perpendicular}}','C: {{vertical}}','D: {{horizontal}}'],2),
+   F('3. Turns. (4 marks)',['A quarter turn = {{1}} right angle','A half turn = {{2}} right angles','Three quarter turns = {{3}} right angles','A full turn = {{4}} right angles'],2)),
+  pg('Topic Test: Angles and perimeter (2)','Answer every question. Add up your marks from both pages.','Check finding perimeters, missing sides and word problems.',
+   SH('4. Find the perimeter. (4 marks)',[['r',9,3,'cm','A'],['r',6,6,'cm','B'],['t',5,8,9,'cm','C'],['h',4,'cm','D']]),
+   F('',['A: {{24}} cm','B: {{24}} cm','C: {{22}} cm','D: {{24}} cm'],4),
+   F('5. Find the missing side. (6 marks: 2 each)',['A square has a perimeter of 28 cm. Each side is {{7}} cm.','A rectangle is 10 cm long. Its perimeter is 30 cm. It is {{5}} cm wide.','A triangle has sides of 6 cm and 6 cm. Its perimeter is 20 cm. The third side is {{8}} cm.'],1),
+   WP('6. Word problems. (9 marks: 3 each)',['A playground is 40 m long and 25 m wide. Its perimeter is {{130}} m.','Ammi sews lace round a square cushion with sides of 45 cm. She needs {{180}} cm of lace.','A rectangle and a square both have a perimeter of 16 cm. The square has sides of {{4}} cm.']),
+   HOW),
+  pg('Word Mat: Angles and perimeter','Keep this mat on the table while you work. Read the words together.','Know the kinds of angles and lines and how to find a perimeter.',
+   AG('Angles',[[40,'acute'],[90,'right'],[130,'obtuse']]),
+   LP('Lines',[['h','horizontal'],['v','vertical'],['p','parallel'],['x','perpendicular']]),
+   SH('Perimeter: add all the sides',[['r',6,3,'cm','6+3+6+3 = 18 cm'],['r',4,4,'cm','4 × 4 = 16 cm']]),
+   NO('<b>Tips</b><br>1. A right angle is a square corner. Acute is smaller. Obtuse is bigger.<br>2. A quarter turn is 1 right angle. A full turn is 4 right angles.<br>3. Perimeter of a square = side × 4.<br>4. Perimeter of a rectangle = long + short + long + short.<br>5. Write the unit (cm or m) with your answer.'),
+   NO('<b>Maths words</b>: <b>angle</b> · <b>right angle</b> · <b>acute</b> · <b>obtuse</b> · <b>turn</b> · <b>horizontal</b> · <b>vertical</b> · <b>parallel</b> · <b>perpendicular</b> · <b>perimeter</b> · <b>side</b>'),
+   BK(['angle','right angle','acute','obtuse','parallel','perpendicular','perimeter','side']))]);
+
+ /* ---- Topic 7: Place value to 10,000 ---- */
+ mo(19,'Thousands, Hundreds, Tens, Ones',
+  CN(['abacus','input-numbers'],'In a 4-digit number each digit has a place. In 3,582 the 3 is 3 thousands (3,000), the 5 is 5 hundreds (500), the 8 is 8 tens (80) and the 2 is 2 ones. A zero holds a place when there is nothing there.','Place value'),
+  TB([['3','5','8','2'],['6','0','4','7'],['9','2','0','5']],['Thousands','Hundreds','Tens','Ones']),
+  F('B. Write the numbers from the chart.',['Row 1: {{3,582}}','Row 2: {{6,047}}','Row 3: {{9,205}}'],3),
+  F('C. Split the number.',['6,384 = 6,000 + {{300}} + {{80}} + 4','9,027 = 9,000 + {{20}} + {{7}}','4,510 = {{4,000}} + 500 + {{10}}','8,203 = {{8,000}} + {{200}} + 3'],2),
+  F('D. What is the digit worth?',['In 7,512 the 7 is worth {{7,000}}.','In 2,946 the 9 is worth {{900}}.','In 5,138 the 3 is worth {{30}}.'],3),
+  F('E. 1,000 or 100 more or less.',['1,000 more than 4,250 = {{5,250}}','100 less than 3,040 = {{2,940}}'],2));
+ mo(20,'Number Words',
+  CN(['open-book'],'Read a 4-digit number in two parts: the thousands, then the rest. 4,312 is four thousand, three hundred and twelve. When there are no hundreds, say the thousands and then the tens and ones: 7,009 is seven thousand and nine.','Reading big numbers'),
+  F('B. Write in numbers.',['four thousand three hundred and twelve = {{4,312}}','seven thousand and nine = {{7,009}}','two thousand five hundred and eighty = {{2,580}}','five thousand and forty-four = {{5,044}}'],1),
+  CH('C. Circle the number.',[['three thousand and sixty',['3,600','3,060','3,006'],1],['six thousand two hundred and five',['6,205','6,250','6,025'],0],['nine thousand and ninety',['9,900','9,009','9,090'],2]]),
+  FP('D. Write the number in words.',[['stadium','The stadium has 5,000 seats: {{five thousand}}']],1));
+ mo(21,'Compare and Order',
+  CN(['balance-scale'],'Compare 4-digit numbers from the left: thousands first, then hundreds, tens and ones. > means greater than and < means less than.','Compare from the left'),
+  F('B. Write > or <.',['6,099 {{<}} 6,909','4,750 {{>}} 4,705','3,001 {{>}} 2,999','8,420 {{<}} 8,442','5,600 {{>}} 5,060','7,315 {{<}} 7,351'],3),
+  F('C. Order from smallest to greatest.',['3,450, 3,045, 3,504 → {{3,045, 3,450, 3,504}}','7,820, 8,720, 7,280 → {{7,280, 7,820, 8,720}}'],1),
+  F('D. Round to the nearest 1,000.',['3,800 → {{4,000}}','6,200 → {{6,000}}','4,500 → {{5,000}}','8,950 → {{9,000}}'],4),
+  WP('E. Think it through.',['On Saturday 4,256 people came to the match and on Sunday 4,652. More came on {{Sunday}}.']));
+ addPages(S,'Place value to 10,000',[
+  pg('Place Value Warm-up ★','Start here if 4-digit numbers are new. Use a place value chart.','Read and write 4-digit numbers using thousands, hundreds, tens and ones.',
+   CN(['abacus'],'10 ones make 1 ten. 10 tens make 1 hundred. 10 hundreds make 1 thousand. So 1,000 is the same as ten hundreds.','Ten makes the next place'),
+   TB([['2','4','1','6'],['5','3','0','8']],['Thousands','Hundreds','Tens','Ones']),
+   F('A. Write the numbers from the chart.',['Row 1: {{2,416}}','Row 2: {{5,308}}'],2),
+   F('B. Fill in.',['3,000 + 200 + 50 + 1 = {{3,251}}','1,000 + 400 + 6 = {{1,406}}','6,000 + 700 + 20 = {{6,720}}','4,000 + 90 + 3 = {{4,093}}'],2),
+   BX('C. Count in thousands.',['1,000|2,000|{{3,000}}|4,000|{{5,000}}|6,000|{{7,000}}|8,000|{{9,000}}|10,000']),
+   BX('D. Count in hundreds.',['3,100|3,200|{{3,300}}|3,400|{{3,500}}|{{3,600}}']),
+   CH('E. Circle the bigger number.',[['',['2,500','5,200'],1],['',['4,090','4,900'],1]])),
+  pg('Place Value Challenge ★★★','Think carefully. Show your thinking.','Reason about 4-digit numbers: spot mistakes, round and solve number puzzles.',
+   CH('A. True or false? Circle.',[['In 4,072 the 0 is worth nothing, so 4,072 is the same as 472.',1],['10 hundreds make 1,000.',0],['6,500 rounded to the nearest 1,000 is 7,000.',0],['9,999 is the largest 4-digit number.',0]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali writes six thousand and five as 6,500. It is {{6,005}}.','Sara says 100 more than 3,950 is 3,960. It is {{4,050}}.','Zain says 5,089 > 5,098. It should be {{<}}.'],1),
+   F('C. Number puzzles.',['I have 5 thousands, 0 hundreds, 3 tens and 7 ones. I am {{5,037}}.','The largest number with the digits 3, 8, 1 and 6 is {{8,631}}.','The smallest number with the digits 3, 8, 1 and 6 is {{1,368}}.','I am 1,000 less than 10,000. I am {{9,000}}.']),
+   WP('D. Think it through.',['A school has 2,486 books. It gets 100 more each month. After 3 months it has {{2,786}} books.','A car has gone 6,480 km. Rounded to the nearest 1,000 that is {{6,000}} km.'])),
+  pg('Topic Test: Place value to 10,000 (1)','Answer every question. Ask a grown-up to mark it out of 34.','Check place value, number words and splitting numbers.',
+   SC(34,17,27),
+   F('1. What is the digit 6 worth? (4 marks)',['6,124: {{6,000}}','3,647: {{600}}','8,065: {{60}}','2,316: {{6}}'],4),
+   F('2. Write in numbers. (6 marks)',['three thousand four hundred and twenty = {{3,420}}','nine thousand and seven = {{9,007}}','five thousand six hundred and eleven = {{5,611}}','two thousand and eighty = {{2,080}}','one thousand three hundred = {{1,300}}','seven thousand seven hundred and seventy = {{7,770}}'],1),
+   F('3. Split the number. (4 marks)',['7,253 = 7,000 + {{200}} + 50 + 3','4,608 = 4,000 + 600 + {{8}}','9,340 = {{9,000}} + 300 + 40','1,075 = 1,000 + {{70}} + 5'],2),
+   F('4. More or less. (4 marks)',['1,000 more than 3,600 = {{4,600}}','100 less than 5,000 = {{4,900}}','10 more than 2,995 = {{3,005}}','1,000 less than 7,450 = {{6,450}}'],2)),
+  pg('Topic Test: Place value to 10,000 (2)','Answer every question. Add up your marks from both pages.','Check comparing, ordering and rounding 4-digit numbers.',
+   F('5. Write > or <. (4 marks)',['5,410 {{>}} 5,140','2,999 {{<}} 3,000','8,067 {{<}} 8,076','6,300 {{>}} 6,030'],2),
+   F('6. Order from smallest to greatest. (4 marks: 2 each)',['4,620, 4,260, 4,602 → {{4,260, 4,602, 4,620}}','9,010, 9,100, 9,001 → {{9,001, 9,010, 9,100}}'],1),
+   F('7. Round to the nearest 1,000. (4 marks)',['2,300 → {{2,000}}','5,700 → {{6,000}}','7,500 → {{8,000}}','3,499 → {{3,000}}'],4),
+   WP('8. Word problems. (4 marks: 2 each)',['A shop sold 3,250 eggs in May and 3,520 in June. More were sold in {{June}}.','A number has 8 thousands, 4 hundreds, no tens and 6 ones. It is {{8,406}}.']),
+   HOW),
+  pg('Word Mat: Place value to 10,000','Keep this mat on the table while you work. Read the numbers out loud.','Know the value of each digit in a 4-digit number and how to compare and round.',
+   TB([['<b>4</b>','<b>7</b>','<b>0</b>','<b>5</b>'],['4,000','700','0','5']],['Thousands','Hundreds','Tens','Ones']),
+   NO('<b>4,705</b> = 4,000 + 700 + 5 = four thousand, seven hundred and five.<br>The zero shows there are no tens.'),
+   CN(['abacus'],'10 ones = 1 ten · 10 tens = 1 hundred · 10 hundreds = 1 thousand · 10 thousands = 10,000','The places'),
+   NO('<b>Compare</b>: start from the left. 5,<b>3</b>20 &gt; 5,<b>2</b>90 because 3 hundreds is more than 2 hundreds.<br><b>Round to the nearest 1,000</b>: look at the hundreds digit. 0 to 4 round down, 5 to 9 round up. 3,<b>4</b>00 → 3,000 · 3,<b>6</b>00 → 4,000'),
+   NO('<b>Maths words</b>: <b>digit</b> · <b>place value</b> · <b>thousands</b> · <b>hundreds</b> · <b>tens</b> · <b>ones</b> · <b>greater than</b> · <b>less than</b> · <b>order</b> · <b>round</b> · <b>nearest</b>'),
+   BK(['digit','place value','thousands','hundreds','greater than','less than','round','order']))]);
+
+ /* ---- Topic 8: Adding and subtracting big numbers ---- */
+ mo(22,'Add with Carrying',
+  CN(['abacus'],'Line up the digits: ones under ones, tens under tens. Add the ones first. If they make 10 or more, carry 1 ten to the tens column. Do the same for the tens and the hundreds.','Column adding'),
+  F('B. Add. Use columns if you need to.',['2,345 + 1,232 = {{3,577}}','4,678 + 2,145 = {{6,823}}','3,906 + 1,587 = {{5,493}}','5,555 + 2,445 = {{8,000}}','1,789 + 2,456 = {{4,245}}','6,038 + 2,974 = {{9,012}}'],2),
+  F('C. Add in your head.',['3,400 + 2,000 = {{5,400}}','4,500 + 600 = {{5,100}}','2,990 + 10 = {{3,000}}','7,250 + 250 = {{7,500}}'],2),
+  F('D. Estimate first. Round to the nearest 1,000.',['2,890 + 3,120 is about {{3,000}} + {{3,000}} = {{6,000}}','4,150 + 1,960 is about {{4,000}} + {{2,000}} = {{6,000}}'],1));
+ mo(23,'Subtract with Borrowing',
+  CN(['abacus'],'Line up the digits. Start with the ones. If the top digit is smaller, borrow 1 ten from the next column: the ten becomes 10 ones. To borrow across a zero, go to the next column that has something to give.','Column subtracting'),
+  F('B. Subtract.',['5,876 − 2,354 = {{3,522}}','6,432 − 2,718 = {{3,714}}','4,005 − 1,678 = {{2,327}}','8,000 − 3,456 = {{4,544}}','7,215 − 4,890 = {{2,325}}','9,100 − 5,275 = {{3,825}}'],2),
+  F('C. Check by adding back.',['3,714 + 2,718 = {{6,432}}','2,327 + 1,678 = {{4,005}}'],2),
+  F('D. Subtract in your head.',['6,500 − 3,000 = {{3,500}}','5,000 − 1 = {{4,999}}','4,200 − 300 = {{3,900}}','8,050 − 50 = {{8,000}}'],2),
+  WP('E. Think it through.',['A shop had 3,000 pencils. It sold 1,465. It has {{1,535}} left.']));
+ mo(24,'Word Problems',
+  NO('<b>Add or subtract?</b> Add to find a total or "how many altogether". Subtract to find what is left, the difference, or "how many more". Draw a bar model if you are not sure.'),
+  WP('B. More problems.',['A library had 3,450 books. It bought 1,275 more. Now it has {{4,725}} books.','A farmer picked 2,640 mangoes and sold 1,895. He has {{745}} left.','4,250 people came on Saturday and 3,875 on Sunday. {{8,125}} came in all, and {{375}} more came on Saturday.']),
+  CH('C. Add or subtract? Circle.',[['A plane flies 1,350 km, then 2,400 km. How far in all?',0],['A tank holds 5,000 litres. 1,250 litres are used. How much is left?',1]],AS));
+ addPages(S,'Adding and subtracting big numbers',[
+  pg('Adding and Subtracting Warm-up ★','Start here if big sums are new. Line up the digits carefully.','Add and subtract 3-digit and 4-digit numbers with little or no carrying.',
+   CN(['abacus'],'Write the numbers in columns: thousands, hundreds, tens, ones. Add or subtract the ones first, then the tens, then the hundreds, then the thousands.','Columns'),
+   F('A. Add. No carrying.',['1,234 + 2,345 = {{3,579}}','4,102 + 3,050 = {{7,152}}','2,500 + 1,400 = {{3,900}}','6,021 + 1,300 = {{7,321}}'],2),
+   F('B. Subtract. No borrowing.',['5,678 − 2,345 = {{3,333}}','7,950 − 4,200 = {{3,750}}','3,486 − 1,040 = {{2,446}}','9,999 − 5,555 = {{4,444}}'],2),
+   F('C. Add or take away thousands.',['3,000 + 4,000 = {{7,000}}','8,000 − 5,000 = {{3,000}}','2,600 + 1,000 = {{3,600}}','6,400 − 2,000 = {{4,400}}'],2),
+   WP('D. Think it through.',['A shop has 1,200 red pens and 1,500 blue pens. It has {{2,700}} pens.','A wall has 2,500 bricks. 1,000 fall down. {{1,500}} bricks are left.'])),
+  pg('Adding and Subtracting Challenge ★★★','Think carefully. Show your thinking.','Reason about adding and subtracting: missing digits, mistakes and two-step problems.',
+   CH('A. True or false? Circle.',[['3,999 + 1 = 4,000',0],['5,000 − 2,345 = 3,345',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 2,768 + 1,456 = 3,114. It is {{4,224}}.','Sara says 6,000 − 1,234 = 5,234. It is {{4,766}}.','Zain says 4,507 − 2,390 = 2,217. It is {{2,117}}.'],1),
+   F('C. Find the missing number.',['{{2,500}} + 3,500 = 6,000','7,300 − {{2,800}} = 4,500','4,250 + {{750}} = 5,000','{{9,000}} − 4,125 = 4,875']),
+   WP('D. Two-step problems.',['A train had 1,250 passengers. At the first station 375 got off and 640 got on. Now it has {{1,515}} passengers.','Hira has Rs 5,000. She buys a school bag for Rs 1,850 and shoes for Rs 2,375. She has Rs {{775}} left.','Two numbers add up to 8,000. One is 3,650. The other is {{4,350}}.'])),
+  pg('Topic Test: Adding and subtracting (1)','Answer every question. Ask a grown-up to mark it out of 36.','Check adding and subtracting 4-digit numbers.',
+   SC(36,18,29),
+   F('1. Add. (8 marks)',['2,468 + 3,579 = {{6,047}}','4,444 + 4,556 = {{9,000}}','3,456 + 2,123 = {{5,579}}','2,785 + 1,346 = {{4,131}}','4,609 + 3,592 = {{8,201}}','1,999 + 2,001 = {{4,000}}','5,370 + 2,840 = {{8,210}}','678 + 2,455 = {{3,133}}'],2),
+   F('2. Subtract. (8 marks)',['9,000 − 4,567 = {{4,433}}','6,123 − 3,987 = {{2,136}}','6,789 − 3,456 = {{3,333}}','5,312 − 2,647 = {{2,665}}','7,000 − 2,481 = {{4,519}}','4,050 − 1,275 = {{2,775}}','8,604 − 3,750 = {{4,854}}','3,000 − 999 = {{2,001}}'],2),
+   F('3. In your head. (6 marks)',['3,250 + 750 = {{4,000}}','6,000 − 1,500 = {{4,500}}','5,600 + 400 = {{6,000}}','7,000 − 300 = {{6,700}}','2,450 + 1,000 = {{3,450}}','9,010 − 20 = {{8,990}}'],2)),
+  pg('Topic Test: Adding and subtracting (2)','Answer every question. Add up your marks from both pages.','Check estimating, checking and word problems.',
+   F('4. Estimate. Round to the nearest 1,000, then add. (2 marks)',['3,860 + 2,190 is about {{6,000}}','5,120 + 2,940 is about {{8,000}}'],2),
+   F('5. Check by adding back. (2 marks)',['5,000 − 1,850 = 3,150. Check: 3,150 + 1,850 = {{5,000}}','6,420 − 2,780 = 3,640. Check: 3,640 + 2,780 = {{6,420}}'],1),
+   WP('6. Word problems. (10 marks: 2 each)',['A school has 1,245 boys and 1,318 girls. It has {{2,563}} children.','A road is 3,500 m long. 1,750 m is built. {{1,750}} m is left.','Ali has 2,600 stamps. Sara has 1,980. Ali has {{620}} more.','A shop sold 2,350 apples on Monday and 1,875 on Tuesday. It sold {{4,225}} apples.','A tank had 4,000 litres. 1,350 litres were used, then 900 litres were added. It has {{3,550}} litres.']),
+   HOW),
+  pg('Word Mat: Adding and subtracting big numbers','Keep this mat on the table while you work. Read the steps together.','Know the column method for adding and subtracting and how to check your answer.',
+   TB([['','<small>1</small>','','<small>1</small>',''],['','2','7','5','8'],['+','1','4','3','6'],['','4','1','9','4']],['','Th','H','T','O']),
+   NO('<b>Adding</b>: 8 + 6 = 14. Write 4, carry 1 ten. 5 + 3 + 1 = 9 tens. 7 + 4 = 11 hundreds: write 1, carry 1 thousand. 2 + 1 + 1 = 4 thousands. So 2,758 + 1,436 = 4,194.'),
+   NO('<b>Subtracting</b>: 5,000 − 1,236. Borrow across the zeros: 5,000 is 4 thousands, 9 hundreds, 9 tens and 10 ones. 10 − 6 = 4, 9 − 3 = 6, 9 − 2 = 7, 4 − 1 = 3. So 5,000 − 1,236 = 3,764.<br><b>Check</b>: 3,764 + 1,236 = 5,000.'),
+   NO('<b>Tips</b><br>1. Line up ones under ones.<br>2. Estimate first so you know about how big the answer should be.<br>3. Check a subtraction by adding back.<br>4. Add for a total. Subtract for what is left or the difference.'),
+   NO('<b>Maths words</b>: <b>add</b> · <b>sum</b> · <b>total</b> · <b>altogether</b> · <b>carry</b> · <b>subtract</b> · <b>difference</b> · <b>left</b> · <b>borrow</b> · <b>estimate</b> · <b>check</b>'),
+   BK(['sum','total','carry','difference','borrow','estimate','check','column']))]);
+});

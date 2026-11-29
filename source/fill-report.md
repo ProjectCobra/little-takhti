@@ -2520,19 +2520,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## g3-maths (68 pages)
-- p13 0.37 Data handling / Pictograph
-- p14 0.34 Data handling / Tally Marks
-- p15 0.25 Data handling / Bar Graph Questions
-- p16 0.25 Angles and perimeter / Right Angles
-- p17 0.19 Angles and perimeter / Perimeter
-- p18 0.30 Angles and perimeter / Lines
-- p19 0.14 Place value to 10,000 / Thousands, Hundreds, Tens, Ones
-- p20 0.14 Place value to 10,000 / Number Words
-- p21 0.24 Place value to 10,000 / Compare and Order
-- p22 0.09 Adding and subtracting big numbers / Add with Carrying
-- p23 0.09 Adding and subtracting big numbers / Subtract with Borrowing
-- p24 0.14 Adding and subtracting big numbers / Word Problems
+## g3-maths (56 pages)
 - p25 0.20 Time and timetables / a.m. and p.m.
 - p26 0.19 Time and timetables / How Long?
 - p27 0.20 Time and timetables / Train Timetable

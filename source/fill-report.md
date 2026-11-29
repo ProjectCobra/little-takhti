@@ -2355,19 +2355,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## kg-english (68 pages)
-- p13 0.41 Sounds sh, ch, th / sh or ch?
-- p14 0.26 Sounds sh, ch, th / Add the Sound
-- p15 0.30 Sounds sh, ch, th / Read and Match
-- p16 0.44 Rhymes and rhyming words / Hickory Dickory Dock
-- p17 0.26 Rhymes and rhyming words / Rhyme Families
-- p18 0.39 Rhymes and rhyming words / Hot Cross Buns
-- p19 0.29 Read and answer / Sam and the Cat
-- p20 0.34 Read and answer / The Hen
-- p21 0.14 Read and answer / Story Order
-- p22 0.26 Writing words / Missing Letter
-- p23 0.15 Writing words / Copy the Sentence
-- p24 0.41 Writing words / All About Me
+## kg-english (56 pages)
 - p25 0.30 Capital and small letters / Match the Letters
 - p26 0.19 Capital and small letters / Write the Small Letter
 - p27 0.30 Capital and small letters / Capital or Small?

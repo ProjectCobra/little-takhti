@@ -1270,3 +1270,186 @@ DEPTH.push(({addPages})=>{const S='kg-english';
    BK(['in','on','under','above','taller','tallest','bigger','biggest']),
    DR('Draw a cup on a table and a cat under the table.',120))]);
 });
+
+/* D26: KG English topics 5 to 8 (Sounds sh, ch, th; Rhymes and rhyming words; Read and answer; Writing words).
+   Same method as D25. */
+DEPTH.push(({addPages})=>{const S='kg-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const SCT=['sh','ch','th'];
+
+ /* ---- Topic 5: Sounds sh, ch, th ---- */
+ mo(13,'sh or ch?',
+  CP('B. Look at the picture. Say the word. Circle the first sound.',[['spiral-shell','shell',0],['thumbs-up','thumb',2],['cherries','cherries',1],['shark','shark',0]],SCT),
+  CH('C. Say the word. Is the sound at the end sh or ch? Circle.',[['fish',0],['lunch',1],['much',1]],['sh','ch']));
+ mo(14,'Add the Sound',
+  FP('B. Look at the picture. Write sh, ch or th.',[['ship','{{sh}}ip'],['fish','fi{{sh}}'],['chair','{{ch}}air'],['cheese-wedge','{{ch}}eese'],['thumbs-up','{{th}}umb'],['bathtub','ba{{th}}'],['tooth','too{{th}}'],['hatching-chick','{{ch}}ick']],2),
+  F('C. Write sh, ch or th to finish the word.',['A {{sh}}ark can swim fast.','I eat my lun{{ch}} at school.','I brush my tee{{th}}.','Please {{sh}}ut the door.','{{Th}}is is my bag.','The hen has a little {{ch}}ick.'],2));
+ mo(15,'Read and Match',
+  PC('B. Look at the picture. Circle the right word.',['ship','chair','bathtub','shark'],[['',['ship','chip'],0],['',['share','chair'],1],['',['bath','bat'],0],['',['shark','sharp'],0]]),
+  CH('C. Read. True or false? Circle.',[['We sit on a chair.',0],['A ship can fly.',1],['A chick is bigger than a cow.',1]],TF),
+  WR('D. Read and copy.',['The fish is in the dish. ______________________________']));
+ addPages(S,'Sounds sh, ch, th',[
+  pg('sh, ch, th Warm-up ★','Start here if these sounds are new. Say each sound with a grown-up.','Hear sh, ch and th at the start of words.',
+   CN(['ship','chair','thumbs-up'],'Two letters can make one sound. s and h make sh as in ship. c and h make ch as in chair. t and h make th as in thumb.','Two letters, one sound'),
+   TR('A. Trace and say.',['sh ch th'],2),
+   CP('B. Look at the picture. Circle the first sound.',[['ship','ship',0],['chair','chair',1],['thumbs-up','thumb',2],['shark','shark',0]],SCT),
+   FP('C. Write sh.',[['ship','{{sh}}ip'],['fish','fi{{sh}}'],['shark','{{sh}}ark'],['running-shoe','{{sh}}oe']],2)),
+  pg('sh, ch, th Challenge ★★★','Read each word on your own first. A grown-up can help.','Hear, spell and change sh, ch and th in words.',
+   CH('A. Which word has a different sound? Circle it.',[['',['ship','shop','chin'],2],['',['chair','chick','thin'],2],['',['bath','moth','dish'],2],['',['lunch','much','fish'],2]]),
+   CH('B. Spot the mistake. Is the sentence spelt right? Circle yes or no.',[['A big fich swims.',1],['I sit on a chair.',0],['I brush my teef.',1],['A ship is on the sea.',0]],YN),
+   F('C. Change the first sound to make a new word.',['ship → {{ch}}ip','shop → {{ch}}op','chin → {{th}}in','chat → {{th}}at'],2),
+   CH('D. Circle the word that fits.',[['A baby hen is a ___.',['chick','ship'],0],['I wash in the ___.',['bath','shop'],0],['We buy food at the ___.',['shop','moth'],0],['I have one ___ on each hand.',['thumb','chin'],0]])),
+  pg('Topic Test: sh, ch, th (1)','A grown-up reads the instructions and marks the test out of 20.','Check hearing sh, ch and th in words.',
+   SC(20,10,16),
+   CP('1. Look at the picture. Circle the first sound. (6 marks)',[['ship','ship',0],['cheese-wedge','cheese',1],['thumbs-up','thumb',2],['spiral-shell','shell',0],['chair','chair',1],['shark','shark',0]],SCT),
+   FP('2. Write sh, ch or th. (4 marks)',[['fish','fi{{sh}}'],['chair','{{ch}}air'],['bathtub','ba{{th}}'],['tooth','too{{th}}']],2)),
+  pg('Topic Test: sh, ch, th (2)','Add up your marks from both pages.','Check reading sh, ch and th words.',
+   CH('3. Circle the word that fits. (4 marks)',[['I eat ___ at school.',['lunch','ship'],0],['A ___ swims in the sea.',['shark','chair'],0],['I sit on a ___.',['chair','bath'],0],['I brush my ___.',['teeth','shop'],0]]),
+   MA('4. Match the word to its meaning. Write the letter in the box. (4 marks)',['shop','teeth','chick','ship'],['we buy things here','we brush them','a baby hen','it sails on the sea']),
+   CH('5. Which word has a different sound? Circle it. (2 marks)',[['',['shell','shut','chop'],2],['',['thin','thumb','chin'],2]]),
+   HOW),
+  pg('Word Mat: sh, ch, th','Keep this mat on the table. Say each sound and read the words.','Know the sounds sh, ch and th and words that use them.',
+   CN(['ship','fish','spiral-shell'],'ship · shop · shell · fish · dish · wash','sh'),
+   CN(['chair','cheese-wedge','hatching-chick'],'chair · chick · cheese · chop · lunch · much','ch'),
+   CN(['thumbs-up','bathtub','tooth'],'thumb · thin · this · that · bath · tooth','th'),
+   NO('<b>Say it right</b><br>sh is the quiet sound: put a finger on your lips, shh.<br>ch is the train sound: ch, ch, ch.<br>th: put your tongue between your teeth.'),
+   BK(['ship','shop','fish','chair','chick','lunch','thumb','bath']),
+   DR('Draw a fish and a ship. Write sh under them.',100))]);
+
+ /* ---- Topic 6: Rhymes and rhyming words ---- */
+ mo(16,'Hickory Dickory Dock',
+  CH('B. Which word rhymes? Circle it.',[['dock',['sock','duck'],0],['one',['sun','mouse'],0],['clock',['lock','click'],0]]),
+  FP('C. Look at the picture. Write the word that rhymes.',[['mouse','house rhymes with {{mouse}}'],['cat','hat rhymes with {{cat}}'],['dog','log rhymes with {{dog}}'],['sun','run rhymes with {{sun}}']],2));
+ mo(17,'Rhyme Families',
+  CH('B. Which word does not rhyme? Circle it.',[['',['cat','mat','pin'],2],['',['top','mop','bed'],2],['',['fin','tin','hop'],2],['',['hen','pen','bus'],2]]),
+  FP('C. Look at the picture. Finish the rhyme family.',[['bat','cat, hat, {{bat}}'],['pen','hen, ten, {{pen}}'],['pig','big, wig, {{pig}}'],['dog','log, fog, {{dog}}'],['bug','mug, rug, {{bug}}'],['sun','bun, fun, {{sun}}']],2));
+ mo(18,'Hot Cross Buns',
+  CH('B. Read the rhyme again. Circle the answer.',[['What are hot?',['buns','cups'],0],['How much is one bun?',['a penny','ten rupees'],0],['Which word rhymes with buns?',['runs','bins'],0]]),
+  CH('C. Do they rhyme? Circle yes or no.',[['bun and sun',0],['hot and pot',0],['cross and cup',1],['two and cat',1]],YN));
+ addPages(S,'Rhymes and rhyming words',[
+  pg('Rhymes Warm-up ★','Start here if rhyming is new. Say each pair out loud with a grown-up.','Hear when two words rhyme.',
+   CN(['cat','bat'],'Rhyming words end with the same sound: cat, hat, bat, mat.','Rhymes'),
+   CH('A. Do they rhyme? Circle yes or no.',[['cat and hat',0],['sun and run',0],['dog and pen',1],['pig and wig',0]],YN),
+   PC('B. Look at the picture. Circle the word that rhymes.',['cat','sun','dog','pen'],[['',['hat','hen'],0],['',['bun','bed'],0],['',['log','leg'],0],['',['ten','tin'],0]]),
+   F('C. Finish the rhyme.',['I see a cat. It sat on a m{{at}}.','The sun is fun. Let us r{{un}}.'],1)),
+  pg('Rhymes Challenge ★★★','Read each one on your own first. A grown-up can help.','Find, finish and make rhymes.',
+   CH('A. Which word does not rhyme? Circle it.',[['',['moon','spoon','star'],2],['',['cake','lake','kite'],2],['',['bell','shell','ball'],2],['',['coat','boat','book'],2]]),
+   BK(['log','bed','car','tree']),
+   F('B. Finish the rhyme with a word from the box.',['The frog sat on a {{log}}.','I see a bee in a {{tree}}.','Ted went to {{bed}}.','A star is far from my {{car}}.'],1),
+   CH('C. True or false? Circle.',[['Rhyming words end with the same sound.',0],['cat and cup rhyme.',1],['clock and dock rhyme.',0],['moon and spoon rhyme.',0]],TF),
+   WR('D. Write three words that rhyme with pig.',['pig, ________, ________, ________'])),
+  pg('Topic Test: Rhymes (1)','A grown-up reads the instructions and marks the test out of 20.','Check hearing rhyming words.',
+   SC(20,10,16),
+   CH('1. Do they rhyme? Circle yes or no. (6 marks)',[['hat and mat',0],['pen and pig',1],['log and dog',0],['sun and bun',0],['cup and cat',1],['bed and red',0]],YN),
+   PC('2. Look at the picture. Circle the word that rhymes. (4 marks)',['cat','fox','bed','bug'],[['',['bat','bed'],0],['',['box','bus'],0],['',['red','rat'],0],['',['mug','map'],0]]),
+   DR('Draw a cat in a hat.',80)),
+  pg('Topic Test: Rhymes (2)','Add up your marks from both pages.','Check rhyme families and rhymes we know.',
+   SO('3. Sort into rhyme families. (6 marks)',['cat','hen'],['hat','pen','mat','ten','bat','men'],[0,1,0,1,0,1]),
+   CH('4. Which word does not rhyme? Circle it. (2 marks)',[['',['top','hop','sun'],2],['',['wig','dig','cup'],2]]),
+   F('5. Finish the rhyme. (2 marks)',['Hickory, dickory, dock, the mouse ran up the {{clock}}.','Hot cross buns! One a penny, two a penny, hot cross {{buns}}!'],1),
+   DR('Draw the mouse and the clock.',90),
+   HOW),
+  pg('Word Mat: Rhymes','Keep this mat on the table. Read each family and add your own rhymes.','Know rhyme families and the rhymes we learnt.',
+   CN(['cat','bat'],'cat · hat · bat · mat · sat · rat','The at family'),
+   CN(['pen'],'pen · hen · ten · men · den','The en family'),
+   CN(['pig'],'pig · wig · big · dig · fig','The ig family'),
+   CN(['dog'],'dog · log · fog · frog · jog','The og family'),
+   CN(['sun'],'sun · run · bun · fun · one','The un family'),
+   NO('<b>Rhyming words</b> end with the same sound.<br><b>Rhymes we know</b>: Hickory Dickory Dock (dock, clock) · Hot Cross Buns (buns, one, penny)'))]);
+
+ /* ---- Topic 7: Read and answer ---- */
+ mo(19,'Sam and the Cat',
+  CH('B. Read the story again. True or false? Circle.',[['Sam has a red cap.',0],['The cap is on the bed.',1],['The cat is fat.',0],['The cat sits on Sam.',1]],TF),
+  F('C. Fill in from the story.',['Sam has a red {{cap}}.','A fat {{cat}} sits on the cap.','Sam is {{sad}}.','The cat runs {{off}}.'],2),
+  DR('D. Draw the fat cat on the red cap.',90));
+ mo(20,'The Hen',
+  F('B. Fill in from the story.',['Ben has a {{hen}}.','The hen is in a {{pen}}.','The hen has {{ten}} eggs.','Ben gets the eggs for {{Mum}}.'],2),
+  CH('C. Circle the answer.',[['How many eggs?',['ten','two'],0],['Where is the hen?',['in a pen','on a bus'],0],['Who gets the eggs?',['Ben','the hen'],0]]),
+  CH('D. Find the rhymes in the story.',[['hen rhymes with',['pen','pig'],0]]),
+  WR('E. Read and copy.',['The hen has ten eggs. ____________________']));
+ mo(21,'Story Order',
+  CY('B. Pip the Pup: read the story in order.',[['dog','Pip digs in the {{mud}}.'],['bathtub','Pip gets a big {{bath}}.'],['sparkles','Now Pip is {{fresh}} and fit.']]),
+  F('C. Number the sentences 1, 2, 3 in order.',['The hen sits on her eggs. {{2}}','A chick hops out of an egg. {{3}}','The hen makes a nest. {{1}}'],1),
+  BK(['First','Next','Last']),
+  F('D. Fill in with a word from the box.',['{{First}} I get up.','{{Next}} I eat my egg.','{{Last}} I go to school.'],1));
+ addPages(S,'Read and answer',[
+  pg('Read and Answer Warm-up ★','Start here if reading stories is new. Read the story with a grown-up.','Read three short sentences and answer questions.',
+   CN(['open-book','eye'],'Read the story. Point to each word. Read the question. Look back in the story to find the answer.','How to answer'),
+   PA('Tom has a dog. The dog is big. The dog can run.'),
+   CH('A. Circle the answer.',[['Who has a dog?',['Tom','Sam'],0],['Is the dog big or small?',['big','small'],0],['What can the dog do?',['run','fly'],0]]),
+   CH('B. Yes or no? Circle.',[['Tom has a cat.',1],['The dog can run.',0]],YN),
+   DR('C. Draw Tom and his big dog.',120)),
+  pg('Read and Answer Challenge ★★★','Read the story on your own first. A grown-up can help.','Answer questions, order events and say why.',
+   PA('Meena has a big red box. In the box is a hat, a cup and a pen. Meena puts on the hat. She drinks milk from the cup. Then she writes her name with the pen. "This is the best box!" said Meena.'),
+   CH('A. Circle the answer.',[['What colour is the box?',['red','tan'],0],['What is NOT in the box?',['a hat','a bag'],1],['What does Meena drink?',['milk','tea'],0],['What does she do with the pen?',['writes her name','draws a cat'],0]]),
+   F('B. Number the sentences 1, 2, 3 in order.',['She drinks milk. {{2}}','She writes her name. {{3}}','She puts on the hat. {{1}}'],1),
+   CH('C. Why is Meena happy? Circle.',[['',['She likes the things in the box.','The box is empty.'],0]]),
+   WR('D. What would you put in a box?',['I would put ____________________ in my box.'])),
+  pg('Topic Test: Read and Answer (1)','A grown-up reads the instructions and marks the test out of 20.','Check reading a short story and answering questions.',
+   SC(20,10,16),
+   PA('Ali has a fan. The fan is red. It is a hot day. Ali sits by the fan. Now Ali is not hot.'),
+   CH('1. Circle the answer. (4 marks)',[['What does Ali have?',['a fan','a cat'],0],['What colour is the fan?',['red','blue'],0],['Is it a hot day or a cold day?',['hot','cold'],0],['Where does Ali sit?',['by the fan','on a bus'],0]]),
+   CH('2. True or false? Circle. (4 marks)',[['The fan is red.',0],['It is a cold day.',1],['Ali sits by the fan.',0],['Ali is hot at the end.',1]],TF),
+   F('3. Fill in from the story. (2 marks)',['Ali has a {{fan}}.','Now Ali is not {{hot}}.'],2)),
+  pg('Topic Test: Read and Answer (2)','Add up your marks from both pages.','Check story order and finding facts.',
+   PA('A pig sat in the mud. A dog ran up. "Can I sit in the mud?" said the dog. "Yes," said the pig. The pig and the dog sat in the mud. They had fun.'),
+   CH('4. Circle the answer. (4 marks)',[['Where did the pig sit?',['in the mud','on a mat'],0],['Who ran up?',['a dog','a cat'],0],['What did the pig say?',['Yes','No'],0],['Did they have fun?',['yes','no'],0]]),
+   F('5. Number the sentences 1, 2, 3 in order. (3 marks)',['The dog and the pig sat in the mud. {{3}}','A pig sat in the mud. {{1}}','A dog ran up. {{2}}'],1),
+   CH('6. Yes or no? Circle. (3 marks)',[['The dog ran up.',0],['The pig said no.',1],['They sat in the mud.',0]],YN),
+   HOW),
+  pg('Word Mat: Read and Answer','Keep this mat on the table. Use it when you read a story.','Know question words and story order words.',
+   CN(['open-book','eye'],'1. Read the story. 2. Read the question. 3. Look back in the story. 4. Circle or write the answer.','How to answer'),
+   NO('<b>Question words</b><br><b>Who?</b> a person or animal · <b>What?</b> a thing · <b>Where?</b> a place<br><b>When?</b> a time · <b>How many?</b> a number · <b>Why?</b> a reason'),
+   CY('Story order',[['egg','First, an egg.'],['hatching-chick','Next, a chick.'],['chicken','Last, a hen.']]),
+   NO('<b>Story order words</b>: first · next · then · last'),
+   BK(['who','what','where','when','first','next','last']),
+   DR('Draw your favourite story character.',90))]);
+
+ /* ---- Topic 8: Writing words ---- */
+ mo(22,'Missing Letter',
+  FP('B. Look at the picture. Write the missing letter.',[['cat','{{c}}at'],['dog','do{{g}}'],['sun','s{{u}}n'],['pig','{{p}}ig'],['bed','be{{d}}'],['fox','f{{o}}x'],['bus','bu{{s}}'],['pen','{{p}}en']],2),
+  F('C. Write the missing vowel in the sentence.',['I have a b{{a}}g.','The h{{e}}n is red.','A fr{{o}}g can hop.','My c{{u}}p is full.'],2));
+ mo(23,'Copy the Sentence',
+  NO('Remember: a capital letter at the start · a finger space between words · a full stop at the end.'),
+  CH('B. Is the sentence written right? Circle yes or no.',[['the dog is big.',1],['Ilikemilk.',1],['The sun is hot',1]],YN),
+  FP('C. Look at the picture. Finish the sentence.',[['cat','The {{cat}} sat.'],['pig','I see a {{pig}}.'],['bus','The {{bus}} is red.'],['sun','The {{sun}} is hot.']],2),
+  WR('D. Write it again with a capital letter and a full stop.',['the hen is in the pen  ______________________________','i like jam  ______________________________']));
+ mo(24,'All About Me',
+  WR('B. Write more about you.',['My best friend is ______________.','My favourite colour is ______________.','I can ______________.','I live in ______________.','There are ______ people in my family.','My favourite food is ______________.']));
+ addPages(S,'Writing words',[
+  pg('Writing Words Warm-up ★','Start here if writing words is new. Say each word slowly with a grown-up.','Write the sounds you hear in small words.',
+   CN(['pencil','writing-hand'],'Say the word slowly: c-a-t. Write one letter for each sound you hear.','Sound it out'),
+   FP('A. Look at the picture. Write the first letter.',[['cat','{{c}}at'],['sun','{{s}}un'],['dog','{{d}}og'],['pig','{{p}}ig']],2),
+   TR('B. Trace the sentence.',['I can see a cat.'],2),
+   F('C. Write the missing vowel.',['h{{a}}t','p{{e}}n','s{{i}}t','m{{u}}g'],4),
+   WR('D. Copy the sentence.',['I can see a cat. ______________________________']),
+   DR('E. Draw the cat.',80)),
+  pg('Writing Words Challenge ★★★','Try each one on your own first. A grown-up can help.','Spell whole words and write a correct sentence.',
+   FP('A. Look at the picture. Write the whole word.',[['cat','{{cat}}'],['dog','{{dog}}'],['bus','{{bus}}'],['fox','{{fox}}'],['pen','{{pen}}'],['bed','{{bed}}']],3),
+   CH('B. Spot the spelling mistake. Is the word right? Circle yes or no.',[['pyg',1],['hen',0],['sunn',1],['cup',0]],YN),
+   F('C. Put the words in order to make a sentence.',['sat. / cat / The → {{The cat sat.}}','hot. / is / sun / The → {{The sun is hot.}}'],1),
+   WR('D. Write your own sentence about a pet. Use a capital letter and a full stop.',['____________________________________']),
+   CH('E. Which sentence is written right? Circle it.',[['',['the dog can run.','The dog can run.'],1],['',['I like jam.','i like jam'],0]])),
+  pg('Topic Test: Writing Words (1)','A grown-up reads the instructions and marks the test out of 24.','Check spelling short words.',
+   SC(24,12,20),
+   FP('1. Look at the picture. Write the word. (6 marks)',[['cat','{{cat}}'],['pig','{{pig}}'],['sun','{{sun}}'],['bed','{{bed}}'],['fox','{{fox}}'],['bus','{{bus}}']],3),
+   F('2. Write the missing vowel. (4 marks)',['c{{u}}p','h{{e}}n','l{{o}}g','b{{a}}g'],4),
+   F('3. Put the letters in order to make a word. (4 marks)',['g o d → {{dog}}','n u s → {{sun}}','t a h → {{hat}}','n e h → {{hen}}'],2),
+   DR('Draw one word from question 3. Write the word under it.',140)),
+  pg('Topic Test: Writing Words (2)','Add up your marks from both pages.','Check writing sentences with capitals, spaces and full stops.',
+   CH('4. Is the sentence written right? Circle yes or no. (4 marks)',[['I see a dog.',0],['the cat is fat.',1],['Ihaveabag.',1],['The bus is red.',0]],YN),
+   WR('5. Copy the sentence neatly. (2 marks)',['I can see a red bus. ______________________________']),
+   WR('6. Write a sentence about you. Start with I. (4 marks: capital, spaces, full stop, makes sense)',['____________________________________','____________________________________']),
+   DR('Draw a picture for your sentence.',120),
+   HOW),
+  pg('Word Mat: Writing Words','Keep this mat on the table. Use it when you write.','Know how to write a word and a good sentence.',
+   CN(['pencil','writing-hand'],'1. Say the word slowly. 2. Hear each sound. 3. Write one letter for each sound. 4. Read it back.','Writing a word'),
+   NO('<b>A good sentence</b> has: a capital letter at the start · finger spaces between words · a full stop at the end.<br>Example: <b>I can see a cat.</b>'),
+   CN(['cat','dog','sun'],'cat · dog · sun · pen · pig · bus · hen · bed · cup · fox','Words I can write'),
+   NO('<b>Words about me</b>: my name · I am · I like · I can · my family · my school'),
+   BK(['I','can','see','the','is','like','my']),
+   DR('Write your name in your best writing.',150))]);
+});

@@ -1507,3 +1507,203 @@ DEPTH.push(({addPages})=>{const S='nursery-english';
    NO('<span style="font-size:24px"><b>f</b> fish · <b>b</b> bus · <b>e</b> egg · <b>h</b> horse</span><br><b>Put the sounds together</b>: h + e + n = <b>hen</b> · b + e + d = <b>bed</b> · f + a + n = <b>fan</b> · h + o + t = <b>hot</b><br><b>b or d?</b> b: bat, then ball · d: ball, then bat'),
    BK(['f','b','e','h','hen','bed','fan','hot']))]);
 });
+
+/* D24: Nursery English topics 13 to 15 (Big and small letters; Picture words and labels; Rhymes and songs about winter).
+   Same method as D21 to D23. */
+DEPTH.push(({addPages})=>{const S='nursery-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const dh=(n,i,h)=>{const b=PAGES[S][n-1].blocks[i];if(b&&b.t==='draw')b.boxes[0][1]=h;else console.warn('depth: draw mismatch',S,n,i)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const CIRC=(h,items,correct)=>({t:'circ',h,items,correct});
+
+ /* ---- Topic 13: Big and small letters ---- */
+ mo(51,'Two Ways to Write',
+  MA('Draw a line from the big letter to its small letter.',['E','F','G','H'],['h','e','g','f']),
+  CH('Circle the small letter partner.',[['I',['i','l'],0],['J',['g','j'],1],['K',['k','h'],0],['M',['n','m'],1]]));
+ mo(52,'Trace Aa, Bb, Cc',
+  TR('Now trace these. Say the sound each time.',['Dd','Ee'],4),
+  CH('Circle the small letter partner.',[['A',['a','o'],0],['B',['d','b'],1],['C',['c','e'],0],['D',['b','d'],1]]));
+ mo(53,'Find the Partner',
+  MA('Draw a line from the big letter to its small letter.',['M','N','P','R','T'],['r','t','m','p','n']),
+  CH('Circle the big letter partner.',[['b',['B','D'],0],['d',['P','D'],1],['q',['Q','G'],0],['y',['V','Y'],1]]));
+ mo(54,'Same Shape, Bigger',
+  CH('Do the big and small letter look the same? Circle yes or no.',[['O o',0],['A a',1],['S s',0],['G g',1],['W w',0],['B b',1]],YN),
+  CH('Circle the small letter partner.',[['C',['c','e'],0],['U',['n','u'],1],['Z',['z','s'],0]]));
+ mo(55,'First Letter',
+  FP('Say the picture name. Write its big letter.',[['dog','{{D}} d  dog'],['egg','{{E}} e  egg'],['goat','{{G}} g  goat'],['lion','{{L}} l  lion']],2),
+  CP('Circle the big letter for the first sound.',[['cat','cat',0],['sun','sun',1],['mango','mango',2],['rabbit','rabbit',3]],['C','S','M','R']));
+ mo(56,'Names Start Big',
+  CH('Circle the name that is written the right way.',[['',['hina','Hina'],1],['',['Omar','omar'],0],['',['ahmed','Ahmed'],1],['',['Maryam','maryam'],0]]),
+  CH('True or false? Circle.',[['Ali starts with a big letter.',0],['We write names with a small first letter.',1]],TF),
+  WR('Ask a grown-up to help you write your name. Start with a big letter.',['My name is ______________________.']));
+ mo(57,'Spot the Big Letters',
+  CIRC('Now circle every small letter.',['m','N','o','P','q','R','s','T','u','V','w','X'],['m','o','q','s','u','w']),
+  SO('Write each letter under big or small.',['big','small'],['D','e','F','g','H','i'],[0,1,0,1,0,1]),
+  MA('Draw a line from the big letter to its small letter.',['N','P','R','T'],['t','n','r','p']));
+ mo(58,'Big or Small?',
+  SO('Sort these letters too.',['big','small'],['A','b','K','d','L','e'],[0,1,0,1,0,1]),
+  CH('Is it a big letter? Circle yes or no.',[['B',0],['h',1],['Z',0],['q',1],['F',0],['m',1]],YN));
+ mo(59,'Count Them',
+  WP('Count the big letters. Write the number.',['Bilal has {{1}} big letter.','Hina and Omar have {{2}} big letters.','Big Red Bus has {{3}} big letters.','Baby Bear has {{2}} big letters.']),
+  F('Write the big letter.',['a {{A}}','b {{B}}','d {{D}}','e {{E}}','g {{G}}','h {{H}}'],3));
+ dh(60,0,100); dh(60,1,120);
+ mo(60,'My Name',
+  TR('Trace the big and small letters.',['Aa','Mm','Ss'],5),
+  CH('Circle the small letter partner.',[['N',['n','m'],0],['R',['p','r'],1],['T',['t','f'],0]]));
+ addPages(S,'Big and small letters',[
+  pg('Big and Small Letters Warm-up ★','Start here if big and small letters are new. Trace with your finger first.','Know that a letter has a big and a small shape.',
+   CN(['input-latin-letters'],'A big letter and a small letter make the same sound. Big A, small a. Big B, small b.','Two shapes'),
+   TR('A. Trace and say.',['Aa','Bb'],5),
+   MA('B. Draw a line from the big letter to its small letter.',['A','B','C','D'],['c','a','d','b']),
+   CH('C. Circle the big letter.',[['',['A','a'],0],['',['b','B'],1],['',['C','c'],0]])),
+  pg('Big and Small Letters Challenge ★★★','A grown-up reads each question. Look carefully.','Match tricky pairs, spot mistakes in names and sort letters.',
+   CH('A. Tricky pairs. Circle the small letter partner.',[['G',['g','q'],0],['Q',['p','q'],1],['B',['d','b'],1],['D',['b','d'],1]]),
+   CH('B. Spot the mistake. Is the name written the right way? Circle yes or no.',[['Ali',0],['sara',1],['Bilal',0],['zoya',1]],YN),
+   SO('C. Sort the letters.',['big','small'],['Q','g','J','y','E','r','N','b'],[0,1,0,1,0,1,0,1])),
+  pg('Topic Test: Big and Small Letters (1)','A grown-up reads each question and marks the test out of 20.','Check matching big and small letters.',
+   SC(20,10,16),
+   CH('1. Circle the small letter partner. (8 marks)',[['A',['a','e'],0],['D',['b','d'],1],['F',['f','t'],0],['G',['q','g'],1],['M',['m','n'],0],['L',['i','l'],1],['R',['r','n'],0],['Q',['p','q'],1]]),
+   MA('2. Draw a line from the big letter to its small letter. (4 marks)',['H','P','S','T'],['s','h','t','p'])),
+  pg('Topic Test: Big and Small Letters (2)','Add up your marks from both pages.','Check big letters in names and sorting letters.',
+   CH('3. Circle the name that is written the right way. (4 marks)',[['',['omar','Omar'],1],['',['Hina','hina'],0],['',['ali','Ali'],1],['',['Sara','sara'],0]]),
+   SO('4. Write each letter under big or small. (2 marks)',['big','small'],['K','e'],[0,1]),
+   TR('5. Trace the letters. (2 marks)',['Bb','Gg'],5),
+   HOW),
+  pg('Word Mat: Big and Small Letters','Keep this mat on the table. Point to each pair and say the sound.','Know the big and small shape of every letter.',
+   CN(['input-latin-letters'],'Every letter has a big (capital) shape and a small shape. They make the same sound.','Big and small'),
+   NO('<span style="font-size:26px;letter-spacing:2px">Aa Bb Cc Dd Ee Ff Gg Hh Ii<br>Jj Kk Ll Mm Nn Oo Pp Qq Rr<br>Ss Tt Uu Vv Ww Xx Yy Zz</span>'),
+   NO('<b>Look the same, only bigger</b>: Cc · Oo · Ss · Uu · Vv · Ww · Xx · Zz<br><b>Look different</b>: Aa · Bb · Dd · Ee · Gg · Hh · Qq · Rr'),
+   CN(['boy','girl'],'Names start with a big letter: Ali, Sara, Bilal, Hina.','Names'),
+   BK(['A a','B b','D d','G g','H h','Q q','R r']),
+   DR('Write the first letter of your name, big and small.',100))]);
+
+ /* ---- Topic 14: Picture words and labels ---- */
+ mo(61,'Words Tell Us',
+  BK(['ant','cow','fox','pig']),
+  FP('Write the label from the box.',[['cow','{{cow}}'],['pig','{{pig}}'],['fox','{{fox}}'],['ant','{{ant}}']],2),
+  CH('True or false? Circle.',[['A label is a word that names a picture.',0],['Under a dog we write the word cat.',1],['Labels help us read.',0]],TF));
+ mo(62,'Read the Labels',
+  PC('Circle the right label.',['cat','dog','sun','bus'],[['',['cat','cup'],0],['',['dig','dog'],1],['',['sun','sit'],0],['',['bed','bus'],1]]),
+  MA('Draw a line from the word to what it is.',['cat','sun','bus'],['it shines in the sky','it says meow','we ride in it']));
+ mo(63,'Write the Label',
+  BK(['pig','fox','key','ant']),
+  FP('Write the label from the box.',[['pig','{{pig}}'],['fox','{{fox}}'],['key','{{key}}'],['ant','{{ant}}']],2),
+  PC('Circle the right label.',['egg','pen'],[['',['egg','leg'],0],['',['pin','pen'],1]]));
+ mo(64,'First Sound',
+  BK(['b','k','s','d']),
+  FP('Write the first letter.',[['bus','{{b}}us'],['kite','{{k}}ite'],['sun','{{s}}un'],['duck','{{d}}uck']],2),
+  CP('Say the word. Circle the first sound.',[['cat','cat',0],['pig','pig',1],['tooth','tooth',2]],['c','p','t']));
+ mo(65,'Which Label?',
+  PC('Look at each picture. Circle the right word.',['cow','pig','egg','bed','pen','key'],[['',['cow','cup'],0],['',['peg','pig'],1],['',['egg','ant'],0],['',['bed','bus'],0],['',['hen','pen'],1],['',['key','kite'],0]]),
+  CH('True or false? Circle.',[['The word under a fish says fish.',0],['A label can help us learn to read.',0]],TF));
+ mo(66,'Labels at Home',
+  BK(['door','window','clock','cup']),
+  FP('Write the label from the box.',[['door','{{door}}'],['window','{{window}}'],['mantelpiece-clock','{{clock}}'],['cup-with-straw','{{cup}}']],2),
+  CH('Where will you stick this label? Circle.',[['bed',['bedroom','kitchen'],0],['pot',['bathroom','kitchen'],1],['soap',['bathroom','bedroom'],0]]));
+ mo(67,'Find the Word',
+  CIRC('Circle every word dog.',['dog','dig','dog','log','dog','dot','fog','dog','hog','dog'],['dog']),
+  CIRC('Circle every word sun.',['sun','son','sun','run','bun','sun','sit','sun','fun','sun'],['sun']),
+  CH('Which word is the same? Circle it.',[['bus',['bud','bus','bun'],1],['pen',['pen','pin','hen'],0],['cup',['cap','cut','cup'],2]]));
+ mo(68,'Label the Face',
+  BK(['tooth','tongue','hand']),
+  FP('Write the label from the box.',[['tooth','{{tooth}}'],['tongue','{{tongue}}'],['hand-with-fingers-splayed','{{hand}}']],3),
+  MA('What do we do with it? Draw a line.',['eye','ear','nose','tongue'],['smell','see','taste','hear']),
+  WP('Count and write.',['I have {{2}} eyes.','I have {{2}} ears.']));
+ mo(69,'Count the Labels',
+  WP('Listen and count. Write the answer.',['Omar labels a cup, a pen and a bed. He writes {{3}} labels.','Hina has 5 picture cards. She reads 3. {{2}} cards are left.','There are 2 cats and 2 dogs. That is {{4}} animals.','Ammi writes door and window. She writes {{2}} words.']),
+  PC('Circle the right label.',['fish','kite'],[['',['fish','dish'],0],['',['bite','kite'],1]]));
+ dh(70,0,230);
+ mo(70,'My Labelled Picture',
+  BK(['bed','door','window','television']),
+  FP('Label the things in a room.',[['bed','{{bed}}'],['door','{{door}}'],['window','{{window}}'],['television','{{television}}']],2),
+  CH('Circle the right label.',[['a thing we sleep on',['bed','bus'],0],['a thing we watch',['television','telephone'],0]]));
+ addPages(S,'Picture words and labels',[
+  pg('Picture Words Warm-up ★','Start here if labels are new. Say each picture name first.','Know that a word can name a picture.',
+   CN(['label','cat'],'A label is a word next to a picture. It tells us the name. cat, dog, sun.','Labels'),
+   TR('A. Trace the labels.',['cat','dog','sun'],4),
+   PC('B. Circle the right label.',['cat','dog','sun','bus'],[['',['cat','dog'],0],['',['sun','dog'],1],['',['sun','bus'],0],['',['cat','bus'],1]])),
+  pg('Picture Words Challenge ★★★','A grown-up reads each question. Look at the letters carefully.','Read and write labels, spot wrong labels and hear first sounds.',
+   CH('A. Spot the mistake. Is the label right? Circle yes or no.',[['A picture of a dog says dog.',0],['A picture of a sun says bus.',1],['A picture of a cup says cap.',1],['A picture of a pen says pen.',0]],YN),
+   FP('B. Write the label. Say each sound as you write.',[['cat','{{c}}{{a}}{{t}}'],['sun','{{s}}{{u}}{{n}}'],['pig','{{p}}{{i}}{{g}}'],['bed','{{b}}{{e}}{{d}}']],2),
+   CH('C. Which word does not start with the same sound? Circle it.',[['',['bus','bed','cat'],2],['',['pen','pig','sun'],2],['',['dog','duck','fox'],2]]),
+   CH('D. Which word is the same? Circle it.',[['fish',['fish','dish','fist'],0],['kite',['bite','kit','kite'],2]])),
+  pg('Topic Test: Picture Words (1)','A grown-up reads each question and marks the test out of 20.','Check reading labels for pictures.',
+   SC(20,10,16),
+   PC('1. Circle the right label. (6 marks)',['cat','bus','fish','egg','pen','sun'],[['',['cat','cot'],0],['',['bed','bus'],1],['',['fish','fan'],0],['',['ant','egg'],1],['',['pen','pin'],0],['',['six','sun'],1]]),
+   MA('2. Draw a line from the word to what it is. (4 marks)',['bed','cup','door','sun'],['it shines in the sky','we open it to go out','we sleep on it','we drink from it'])),
+  pg('Topic Test: Picture Words (2)','Add up your marks from both pages.','Check writing labels and first sounds.',
+   FP('3. Write the label. Use dog, cow, key, pig. (4 marks)',[['dog','{{dog}}'],['cow','{{cow}}'],['key','{{key}}'],['pig','{{pig}}']],2),
+   FP('4. Write the first letter. (4 marks)',[['fish','{{f}}ish'],['house','{{h}}ouse'],['mango','{{m}}ango'],['rabbit','{{r}}abbit']],2),
+   TR('5. Trace the labels. (2 marks)',['cup','bed'],3),
+   HOW),
+  pg('Word Mat: Picture Words','Keep this mat on the table. Point to each picture and read its label.','Read short picture words and labels.',
+   CN(['label','cat','dog'],'A label is a word next to a picture. It tells us the name of the thing.','Labels'),
+   FP('Animals',[['cat','cat'],['dog','dog'],['pig','pig'],['cow','cow']],4),
+   FP('Things',[['cup-with-straw','cup'],['bed','bed'],['pen','pen'],['bus','bus']],4),
+   FP('My face',[['eye','eye'],['ear','ear'],['nose','nose'],['tooth','tooth']],4),
+   NO('<b>Labels at home</b>: door · window · bed · cup · clock · television<br><b>Say it</b>: This is a cat. The label says <b>cat</b>.'),
+   DR('Draw something. Ask a grown-up to help you write its label.',100))]);
+
+ /* ---- Topic 15: Rhymes and songs about winter ---- */
+ mo(71,'Words That Rhyme',
+  CH('Do they rhyme? Circle yes or no.',[['fun and run',0],['pig and wig',0],['hat and hen',1],['cot and pot',0]],YN),
+  MA('Draw a line to the word that rhymes.',['cat','sun','bed','snow'],['red','go','hat','fun']));
+ mo(72,'Snow Is Falling',
+  CH('Circle the word that rhymes.',[['slow rhymes with ...',['go','hat'],0],['toe rhymes with ...',['cup','snow'],1]]),
+  TR('Trace the rhyming words from the rhyme.',['snow','go'],4));
+ mo(73,'Which Word Rhymes?',
+  PC('Say the picture name. Circle the word that rhymes.',['pig','fox','dog','coat'],[['pig rhymes with ...',['wig','cat'],0],['fox rhymes with ...',['sun','box'],1],['dog rhymes with ...',['log','bed'],0],['coat rhymes with ...',['hat','boat'],1]]),
+  CH('Circle the word that rhymes.',[['mat rhymes with ...',['bat','bus'],0],['hen rhymes with ...',['pig','ten'],1],['cup rhymes with ...',['pup','pen'],0]]));
+ mo(74,'Trace the Rhymes',
+  CH('Do they rhyme? Circle yes or no.',[['hat and mat',0],['sun and cat',1]],YN));
+ mo(75,'Hot Tea Song',
+  CH('Do they rhyme? Circle yes or no.',[['cup and up',0],['feet and sweet',0],['cup and feet',1]],YN),
+  MA('Draw a line to the word that rhymes.',['cup','feet','hot'],['pot','up','sweet']));
+ mo(76,'Find the Rhymes',
+  CIRC('Circle every word that rhymes with cat.',['hat','dog','mat','sun','bat','pen','sat','cup','fat','rat'],['hat','mat','bat','sat','fat','rat']),
+  CH('Circle the word that rhymes.',[['go rhymes with ...',['snow','sun'],0],['bed rhymes with ...',['red','bus'],0],['pin rhymes with ...',['pot','tin'],1]]),
+  MA('Draw a line to the word that rhymes.',['fox','pig','hen'],['ten','box','wig']));
+ mo(77,'Odd One Out',
+  CH('Say the words. Circle the one that does not rhyme.',[['sun, fun, cat',['sun','fun','cat'],2],['bed, red, pot',['bed','red','pot'],2],['go, snow, hat',['go','snow','hat'],2],['cup, pup, pen',['cup','pup','pen'],2]]),
+  MA('Draw a line to the word that rhymes.',['cap','hen','box','wig'],['fox','pig','map','ten']),
+  CH('Do they rhyme? Circle yes or no.',[['map and cap',0],['fox and dog',1]],YN));
+ mo(78,'Getting Ready Song',
+  CP('Do we wear it on a cold day? Circle yes or no.',[['coat','a coat',0],['shorts','shorts',1],['scarf','a scarf',0],['sunglasses','sunglasses',1]],YN),
+  CH('What comes first? Circle.',[['Put on your coat or go out to play?',['coat','play'],0]]));
+ mo(79,'Snowflake Count',
+  WP('Listen to the rhyme. Write the answer.',['2 pairs of gloves, then 2 more. Now there are {{4}} by the door.','5 snowflakes fall. 1 melts away. Now {{4}} snowflakes stay.','3 warm socks, 1 more, oh no! Now there are {{4}} in a row.']),
+  CH('Circle the bigger number.',[['3 or 5 snowmen',['3','5'],1],['4 or 2 hats',['4','2'],0],['1 or 6 cups',['1','6'],1]]));
+ dh(80,0,190);
+ mo(80,'My Winter Rhyme',
+  CH('Circle the word that rhymes.',[['snow rhymes with ...',['go','hat'],0],['slow rhymes with ...',['toe','cup'],0]]),
+  MA('Draw a line to the word that rhymes.',['coat','hat','tea'],['cat','me','boat']));
+ addPages(S,'Rhymes and songs about winter',[
+  pg('Winter Rhymes Warm-up ★','Start here if rhymes are new. Say each pair slowly with a grown-up.','Hear words that sound the same at the end.',
+   CN(['cat','billed-cap'],'Rhyming words sound the same at the end. cat, hat, mat all end in at.','Rhymes'),
+   CH('A. Do they rhyme? Circle yes or no.',[['cat and hat',0],['sun and fun',0],['cat and dog',1],['snow and go',0]],YN),
+   MA('B. Draw a line to the word that rhymes.',['cat','sun','bed'],['fun','red','hat']),
+   TR('C. Trace the rhyming words.',['cat','hat'],4)),
+  pg('Winter Rhymes Challenge ★★★','A grown-up reads each question. Listen to the ends of the words.','Find rhymes, spot the odd one out and finish a rhyme.',
+   CH('A. Circle the one that does not rhyme.',[['',['coat','boat','cup'],2],['',['snow','go','sun'],2],['',['hat','bat','mat','pen'],3]]),
+   PA('Cold wind blows,\nOn my nose.\nHat on my head,\nThen into ___!'),
+   CH('B. Finish the rhyme. Circle the word.',[['Hat on my head, then into ...',['bed','cup'],0],['Cold wind blows, on my ...',['nose','hand'],0]]),
+   CH('C. Circle the word that rhymes.',[['sock rhymes with ...',['rock','sun','hat'],0],['tea rhymes with ...',['cup','me','hot'],1]]),
+   WR('D. Say a word that rhymes with cat. A grown-up writes it.',['cat rhymes with ________.'])),
+  pg('Topic Test: Winter Rhymes (1)','A grown-up reads each question and marks the test out of 20.','Check hearing rhyming words.',
+   SC(20,10,16),
+   CH('1. Do they rhyme? Circle yes or no. (8 marks)',[['hat and mat',0],['sun and bed',1],['snow and go',0],['fox and box',0],['cup and pig',1],['ten and hen',0],['bed and red',0],['go and hat',1]],YN),
+   MA('2. Draw a line to the word that rhymes. (4 marks)',['cat','sun','bed','pig'],['wig','red','fun','hat'])),
+  pg('Topic Test: Winter Rhymes (2)','Add up your marks from both pages.','Check the odd one out and remembering a rhyme.',
+   CH('3. Circle the one that does not rhyme. (2 marks)',[['',['cap','map','dog'],2],['',['sun','run','hat'],2]]),
+   CH('4. Think of our Snow rhyme. Circle the word. (4 marks)',[['Snow, snow, falling ...',['slow','fast'],0],['On my hat and on my ...',['toe','nose'],0],['slow rhymes with ...',['snow','sun'],0],['toe rhymes with ...',['go','cat'],0]]),
+   TR('5. Trace the rhyming words. (2 marks)',['snow','go'],4),
+   HOW),
+  pg('Word Mat: Winter Rhymes','Keep this mat on the table. Say each family of rhyming words.','Know rhyming word families and our winter rhymes.',
+   CN(['cat','billed-cap'],'Rhyming words sound the same at the end.','Rhymes'),
+   NO('<span style="font-size:22px"><b>at</b>: cat · hat · mat · bat<br><b>un</b>: sun · fun · run · bun<br><b>snow</b>: snow · go · slow · toe<br><b>ed</b>: bed · red · fed<br><b>up</b>: cup · up · pup<br><b>ox</b>: fox · box</span>'),
+   CN(['snowman','snowflake','hot-beverage'],'Our winter rhymes: Snow Is Falling, Hot Tea Song, Getting Ready Song.','Rhymes we know'),
+   CN(['coat','scarf','gloves','socks'],'Winter words: coat, scarf, gloves, hat, socks, snow, tea.','Winter words'),
+   BK(['cat','hat','snow','go','cup','up','bed','red']))]);
+});

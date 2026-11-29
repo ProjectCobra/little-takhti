@@ -2437,40 +2437,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## nursery-english (32 pages)
-- p51 0.41 Big and small letters / Two Ways to Write
-- p52 0.37 Big and small letters / Trace Aa, Bb, Cc
-- p53 0.30 Big and small letters / Find the Partner
-- p54 0.37 Big and small letters / Same Shape, Bigger
-- p55 0.29 Big and small letters / First Letter
-- p56 0.37 Big and small letters / Names Start Big
-- p57 0.16 Big and small letters / Spot the Big Letters
-- p58 0.26 Big and small letters / Big or Small?
-- p59 0.32 Big and small letters / Count Them
-- p60 0.52 Big and small letters / My Name
-- p61 0.41 Picture words and labels / Words Tell Us
-- p62 0.49 Picture words and labels / Read the Labels
-- p63 0.29 Picture words and labels / Write the Label
-- p64 0.29 Picture words and labels / First Sound
-- p65 0.37 Picture words and labels / Which Label?
-- p66 0.41 Picture words and labels / Labels at Home
-- p67 0.16 Picture words and labels / Find the Word
-- p68 0.17 Picture words and labels / Label the Face
-- p69 0.32 Picture words and labels / Count the Labels
-- p70 0.50 Picture words and labels / My Labelled Picture
-- p71 0.42 Rhymes and songs about winter / Words That Rhyme
-- p72 0.42 Rhymes and songs about winter / Snow Is Falling
-- p73 0.24 Rhymes and songs about winter / Which Word Rhymes?
-- p74 0.74 Rhymes and songs about winter / Trace the Rhymes
-- p75 0.48 Rhymes and songs about winter / Hot Tea Song
-- p76 0.16 Rhymes and songs about winter / Find the Rhymes
-- p77 0.20 Rhymes and songs about winter / Odd One Out
-- p78 0.60 Rhymes and songs about winter / Getting Ready Song
-- p79 0.32 Rhymes and songs about winter / Snowflake Count
-- p80 0.58 Rhymes and songs about winter / My Winter Rhyme
-- p86 0.61 Writing practice / Capital Letter Z and My Name
-- p90 0.65 Writing practice / Story: My Cat
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -2623,6 +2589,10 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p22 0.13 جملے بنائیں / لفظ جوڑیں
 - p23 0.30 جملے بنائیں / خالی جگہ
 - p24 0.13 جملے بنائیں / اپنا جملہ
+
+## nursery-english (2 pages)
+- p86 0.61 Writing practice / Capital Letter Z and My Name
+- p90 0.65 Writing practice / Story: My Cat
 
 ## g2-maths (1 pages)
 - p90 0.72 Practice paper / Maths Practice Paper (4)

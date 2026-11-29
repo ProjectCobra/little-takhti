@@ -1144,3 +1144,168 @@ DEPTH.push(({addPages})=>{const S='nursery-english';
    BK(['big','small','bigger','in','on','under','please','thank you','sorry']),
    DR('Put a toy in, on or under a box. Draw where it is.',140))]);
 });
+
+/* D22: Nursery English topics 5 to 8 (First sounds s a t p; Nursery rhymes; Listen and answer; Draw and tell).
+   Same method as D21. Rhymes are traditional (public domain). */
+DEPTH.push(({addPages})=>{const S='nursery-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const SATP=['s','a','t','p'],RH=['Rhyme','No rhyme'];
+
+ /* ---- Topic 5: First sounds s a t p ---- */
+ mo(13,'Trace s a t p',
+  CP('Say the word. Circle the first sound.',[['sun','sun',0],['red-apple','apple',1],['tomato','tomato',2],['pig','pig',3],['snake','snake',0],['ant','ant',1]],SATP));
+ mo(14,'Which Sound First?',
+  FP('Write the first letter.',[['socks','{{s}}ocks'],['ant','{{a}}nt'],['turtle','{{t}}urtle'],['pen','{{p}}en']],2),
+  MA('Draw a line from the letter to the word with that first sound.',['s','a','t','p'],['spoon','apple','tiger','pizza']));
+ mo(15,'Same Sound?',
+  CP('Does it start with p? Circle yes or no.',[['pig','pig',0],['penguin','penguin',0],['sun','sun',1],['pizza','pizza',0],['tomato','tomato',1],['pen','pen',0]],YN),
+  CH('Which word does not start with the same sound? Circle it.',[['',['sun','sock','pan'],2],['',['tap','top','ant'],2],['',['apple','ant','pig'],2]]));
+ addPages(S,'First sounds s a t p',[
+  pg('First Sounds s a t p Warm-up ★','Start here if these sounds are new. Say each sound with a grown-up.','Hear and trace the sounds s and a.',
+   TR('A. Trace and say the sound.',['s','a'],6),
+   CP('B. Does it start with s? Circle yes or no.',[['sun','sun',0],['socks','socks',0],['ant','ant',1],['snake','snake',0]],YN),
+   MA('C. Draw a line from the letter to the picture word.',['s','a','t','p'],['sun','ant','tomato','pen'])),
+  pg('First Sounds s a t p Challenge ★★★','A grown-up reads each word. Listen carefully.','Hear first and last sounds and spot the odd one out.',
+   CH('A. Which word does not start with the same sound? Circle it.',[['',['sit','sun','tap'],2],['',['pot','pan','sock'],2],['',['top','tin','ant'],2]]),
+   CH('B. Listen for the last sound. Circle it.',[['cat',['t','s'],0],['bus',['p','s'],1],['cap',['p','t'],0],['hat',['a','t'],1]]),
+   FP('C. Write the first letter.',[['spider','{{s}}pider'],['pizza','{{p}}izza'],['tomato','{{t}}omato'],['ant','{{a}}nt']],2),
+   CH('D. Make a word. Circle the word you hear.',[['s + a + t',['sat','pat'],0],['p + a + t',['tap','pat'],1],['t + a + p',['tap','sap'],0]])),
+  pg('Topic Test: First Sounds s a t p (1)','A grown-up reads each word and marks the test out of 20.','Check hearing and writing the sounds s, a, t and p.',
+   SC(20,10,16),
+   {t:'choice',h:'1. Say the word. Circle the first sound. (6 marks)',img:['sun','ant','tomato','pig','snake','pen'],items:[['sun',['s','t'],0],['ant',['p','a'],1],['tomato',['t','s'],0],['pig',['a','p'],1],['snake',['s','p'],0],['pen',['t','p'],1]]},
+   FP('2. Write the first letter. (4 marks)',[['socks','{{s}}ocks'],['red-apple','{{a}}pple'],['turtle','{{t}}urtle'],['penguin','{{p}}enguin']],2)),
+  pg('Topic Test: First Sounds s a t p (2)','Add up your marks from both pages.','Check matching sounds and tracing letters.',
+   CH('3. Same first sound? Circle yes or no. (4 marks)',[['sun, sock',0],['pen, pot',0],['tap, ant',1],['sit, pig',1]],YN),
+   MA('4. Draw a line from the letter to the picture word. (4 marks)',['s','a','t','p'],['star','apple','tomato','pizza']),
+   TR('5. Trace the letters. (2 marks)',['t','p'],6),
+   HOW),
+  pg('Word Mat: First Sounds s a t p','Keep this mat on the table. Point to each letter and say its sound.','Know a sound and a word for s, a, t and p, and blend them into small words.',
+   CN(['sun','snake','socks'],'s says sss, like a snake. sun, snake, socks.','The sound s'),
+   CN(['red-apple','ant'],'a as in apple and ant.','The sound a'),
+   CN(['tomato','turtle'],'t as in tomato and turtle. Say it short: t, not tuh.','The sound t'),
+   CN(['pig','pen','pizza'],'p as in pig, pen and pizza.','The sound p'),
+   NO('<span style="font-size:24px"><b>s</b> sun · <b>a</b> ant · <b>t</b> tomato · <b>p</b> pig</span><br><b>Put the sounds together</b>: a + t = <b>at</b> · s + a + t = <b>sat</b> · p + a + t = <b>pat</b> · t + a + p = <b>tap</b>'),
+   BK(['s','a','t','p','at','sat','pat','tap']),
+   NO('<b>Say it</b>: s s s sun · a a a ant · t t t tomato · p p p pig'))]);
+
+ /* ---- Topic 6: Nursery rhymes ---- */
+ mo(16,'Twinkle, Twinkle',
+  CH('Listen to the rhyme again. Circle the answer.',[['What is little?',['a star','a cat'],0],['Where is the star?',['up high','under a bed'],0],['The star is like a ...',['diamond','shoe'],0]]),
+  CP('Can you see it in the sky? Circle yes or no.',[['star','a star',0],['sun','the sun',0],['crescent-moon','the moon',0],['dog','a dog',1]],YN));
+ mo(17,'Humpty Dumpty',
+  CH('Which word rhymes? Circle it.',[['wall',['fall','cup'],0],['men',['ten','bus'],0],['king',['ring','hat'],0]]),
+  CP('Humpty was an egg. Which things can break? Circle yes or no.',[['egg','an egg',0],['teddy-bear','a teddy',1],['glass-of-milk','a glass',0],['soccer-ball','a ball',1]],YN));
+ mo(18,'Rhyme Time',
+  MA('Draw a line to the word that rhymes.',['cake','moon','frog','mouse'],['snake','spoon','dog','house']));
+ addPages(S,'Nursery rhymes',[
+  pg('Nursery Rhymes Warm-up ★','Start here if rhymes are new. Say the rhyme together many times.','Say a short rhyme and hear two words that rhyme.',
+   PA('Baa, baa, black sheep,\nHave you any wool?\nYes sir, yes sir,\nThree bags full.'),
+   CH('A. Listen. Circle the answer.',[['What colour is the sheep?',['black','pink'],0],['How many bags?',['three','ten'],0]]),
+   CP('B. Do they rhyme? Circle.',[['cat','cat, hat',0],['star','star, car',0],['dog','dog, cup',1],['honeybee','bee, tree',0]],RH),
+   DR('C. Draw the black sheep.',150)),
+  pg('Nursery Rhymes Challenge ★★★','A grown-up reads each rhyme. Listen carefully.','Finish a rhyme, spot the odd one out and make your own rhymes.',
+   PA('Jack and Jill went up the hill\nTo fetch a pail of water.\nJack fell down and broke his crown,\nAnd Jill came tumbling after.'),
+   CH('A. Listen. Circle the answer.',[['Where did Jack and Jill go?',['up the hill','to the shop'],0],['What did they fetch?',['water','milk'],0],['Who fell down first?',['Jack','Jill'],0]]),
+   CH('B. Which word does not rhyme? Circle it.',[['',['hill','Jill','cup'],2],['',['cat','hat','sun'],2],['',['bee','tree','fish'],2]]),
+   CH('C. Finish the rhyme. Circle the word.',[['A fat cat sat on a ...',['mat','cup'],0],['I see a bee in the ...',['tree','box'],0],['The sun is hot. Look at the ...',['pot','dog'],0]]),
+   WR('D. Say a word that rhymes with man. A grown-up writes it.',['man, ______'])),
+  pg('Topic Test: Nursery Rhymes (1)','A grown-up reads each question and marks the test out of 19.','Check hearing rhyming words and answering questions about a rhyme.',
+   SC(19,10,15),
+   CH('1. Which word rhymes? Circle it. (6 marks)',[['star',['car','pen'],0],['wall',['bed','ball'],1],['cat',['hat','cup'],0],['bee',['dog','tree'],1],['moon',['spoon','fish'],0],['frog',['sun','dog'],1]]),
+   PA('Hickory, dickory, dock,\nThe mouse ran up the clock.\nThe clock struck one,\nThe mouse ran down,\nHickory, dickory, dock.'),
+   CH('2. Listen to the rhyme. Circle the answer. (3 marks)',[['Who ran up the clock?',['a mouse','a cat'],0],['The clock struck ...',['one','ten'],0],['Then the mouse ran ...',['down','away to sea'],0]])),
+  pg('Topic Test: Nursery Rhymes (2)','Add up your marks from both pages.','Check matching rhyming words.',
+   CP('3. Do they rhyme? Circle. (4 marks)',[['sun','sun, bun',0],['cake','cake, snake',0],['fish','fish, pig',1],['mouse','mouse, house',0]],RH),
+   MA('4. Draw a line to the word that rhymes. (4 marks)',['hat','goat','king','dock'],['bat','boat','ring','clock']),
+   DR('5. Draw the little star in the sky. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Nursery Rhymes','Keep this mat on the table. Say the rhyming pairs and clap the beat.','Know what rhyming words are and say some favourite rhymes.',
+   CN(['cat','top-hat'],'Rhyming words sound the same at the end. cat, hat.','Rhyme'),
+   CN(['star','automobile'],'star and car rhyme. Twinkle, twinkle, little star.','Rhyme'),
+   CN(['mouse','house'],'mouse and house rhyme. The mouse ran up the clock.','Rhyme'),
+   NO('<b>Rhyming pairs</b><br>cat, hat · sun, bun · bee, tree · moon, spoon · frog, dog · cake, snake · wall, fall · hill, Jill'),
+   NO('<b>Rhymes we know</b><br>Twinkle, Twinkle, Little Star · Humpty Dumpty · Baa, Baa, Black Sheep · Jack and Jill · Hickory, Dickory, Dock'),
+   BK(['rhyme','star','wall','sheep','hill','clock','mouse','moon']),
+   DR('Draw two things that rhyme, like a cat and a hat.',120))]);
+
+ /* ---- Topic 7: Listen and answer ---- */
+ mo(19,"Moti's Bone",
+  CH('True or false? Circle.',[['Moti is a cat.',1],['Moti hides the bone.',0],['Moti goes to sleep.',0],['The bone is small.',1]],TF),
+  DR('Draw Moti hiding his bone.',150));
+ mo(20,'Rain, Rain',
+  CH('True or false? Circle.',[['It is sunny.',1],['Hina jumps in a puddle.',0],['Her book gets wet.',1],['Ammi laughs.',0]],TF),
+  CP('What do we use when it rains? Circle yes or no.',[['umbrella-with-rain-drops','umbrella',0],['coat','raincoat',0],['sunglasses','sunglasses',1],['hiking-boot','boots',0]],YN));
+ mo(21,'What Comes First?',
+  CH('Listen. Circle what happens last.',[['Eat lunch or wash your hands?',['eat lunch','wash your hands'],0],['Open the door or go out?',['open the door','go out'],1],['Fill the glass or drink the milk?',['fill the glass','drink the milk'],1]]),
+  CY('Look at the pictures. Say first, next, last.',[['seedling','First: a little plant'],['potted-plant','Next: it grows'],['sunflower','Last: a flower']]),
+  CY('Say first, next, last.',[['egg','First: an egg'],['hatching-chick','Next: it hatches'],['chicken','Last: a hen']]));
+ addPages(S,'Listen and answer',[
+  pg('Listen and Answer Warm-up ★','Start here if listening to stories is new. Read the story twice and point to the pictures.','Answer who and what questions about a very short story.',
+   CN(['cat'],'This is Billu. Billu is a cat.','Who?'),
+   PA('Billu is a white cat. Billu drinks milk. Then Billu sleeps on the mat.'),
+   CH('A. Listen. Circle the answer.',[['Who is in the story?',['Billu','Moti'],0],['What colour is Billu?',['white','red'],0],['What does Billu drink?',['milk','tea'],0],['Where does Billu sleep?',['on the mat','in a tree'],0]]),
+   DR('B. Draw Billu on the mat.',150),
+   MA('C. Draw a line to the answer.',['Who?','What?','Where?'],['Billu','milk','on the mat'])),
+  pg('Listen and Answer Challenge ★★★','A grown-up reads the story. Listen carefully, then answer.','Answer who, what, where and why questions and put events in order.',
+   PA('Dada and Bilal go to the park. Bilal takes his kite. The wind is strong, so the kite goes up, up, up! Then it starts to rain. Dada and Bilal run home and drink hot tea.'),
+   CH('A. Listen. Circle the answer.',[['Where do they go?',['to the park','to the shop'],0],['What does Bilal take?',['a kite','a bat'],0],['Why does the kite go up?',['the wind is strong','it is hot'],0],['Why do they run home?',['it rains','they are hungry'],0]]),
+   CH('B. True or false? Circle.',[['Dada goes to the park.',0],['They drink cold juice.',1],['The kite goes up high.',0]],TF),
+   CH('C. What happens first? Circle.',[['They go to the park, or it rains?',['they go to the park','it rains'],0],['They run home, or they drink tea?',['they run home','they drink tea'],0]])),
+  pg('Topic Test: Listen and Answer (1)','A grown-up reads each story and marks the test out of 18.','Check answering questions about a story read aloud.',
+   SC(18,9,14),
+   PA('Tota the parrot is green. He lives in a big tree. Every morning he eats a red chilli and says, "Hello!"'),
+   CH('1. Listen. Circle the answer. (4 marks)',[['Who is Tota?',['a parrot','a dog'],0],['What colour is Tota?',['green','blue'],0],['Where does Tota live?',['in a tree','in a box'],0],['What does Tota eat?',['a chilli','a cake'],0]]),
+   PA('Nani makes rotis. Hina helps her. They put the hot rotis in a basket. Then they eat with Abbu.'),
+   CH('2. Listen. Circle the answer. (4 marks)',[['Who makes rotis?',['Nani','Abbu'],0],['Who helps her?',['Hina','Moti'],0],['Where do the rotis go?',['in a basket','in a bag'],0],['Who do they eat with?',['Abbu','the cat'],0]])),
+  pg('Topic Test: Listen and Answer (2)','Add up your marks from both pages.','Check putting events in order and remembering a story.',
+   CH('3. What happens first? Circle. (4 marks)',[['Put on shoes or go out?',['put on shoes','go out'],0],['Cut the cake or eat it?',['cut the cake','eat it'],0],['Wake up or brush your teeth?',['wake up','brush your teeth'],0],['Fall asleep or get into bed?',['fall asleep','get into bed'],1]]),
+   CH('4. Think about Tota. True or false? Circle. (4 marks)',[['Tota is a parrot.',0],['Tota lives in a house.',1],['Tota says "Hello!"',0],['Tota eats a cake.',1]],TF),
+   DR('5. Draw Tota in his tree. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Listen and Answer','Keep this mat on the table. Use these question words when you share a story.','Know the question words we use to talk about a story.',
+   CN(['ear','speaking-head'],'Good listeners look at the speaker, keep still and think about the words.','Good listening'),
+   NO('<b>Question words</b><br><b>Who?</b> a person or animal: Moti, Hina, Tota<br><b>What?</b> a thing or what happens: a bone, a kite<br><b>Where?</b> a place: in the garden, in a tree<br><b>Why?</b> the reason: because it rains'),
+   CY('<b>Order words</b>',[['sunrise','first'],['sun','next'],['sunset','last']]),
+   NO('<b>Story words</b><br><b>story</b>: a tale with a start, a middle and an end · <b>character</b>: who the story is about · <b>listen</b>: use your ears and think'),
+   BK(['who','what','where','why','first','next','last','listen']))]);
+
+ /* ---- Topic 8: Draw and tell ---- */
+ mo(22,'My Favourite Fruit',
+  CP('Which ones are fruits? Circle yes or no.',[['banana','banana',0],['mango','mango',0],['carrot','carrot',1],['grapes','grapes',0],['red-apple','apple',0],['potato','potato',1]],YN));
+ mo(23,'Trace and Say',
+  FP('Write the missing letter. Then say the word.',[['ant','{{a}}nt'],['pen','{{p}}en'],['sun','{{s}}un'],['tomato','{{t}}omato']],2),
+  DR('Draw something that starts with s. Tell a grown-up what it is.',140));
+ mo(24,'My Family',
+  MA('Draw a line. Who is who?',['Ammi','Abbu','Dadi','Dada'],['mother','father','grandmother','grandfather']),
+  NO('Tell a grown-up: This is my ______. He likes ______. She likes ______.'),
+  CH('True or false? Circle.',[['A family helps each other.',0],['A baby can cook dinner.',1],['Dadi is Abbu\'s mother.',0]],TF));
+ addPages(S,'Draw and tell',[
+  pg('Draw and Tell Warm-up ★','Start here if drawing to tell is new. Talk about each picture first.','Name what is in a picture and draw a simple thing.',
+   CP('A. Look and say. What is it? Circle.',[['sun','sun or moon?',0],['cat','cat or cow?',0],['house','house or car?',0],['red-apple','apple or egg?',0]],['first word','second word']),
+   CN(['sun','house','deciduous-tree'],'We can draw a picture to tell what we see: a sun, a house and a tree.','Pictures tell'),
+   DR('B. Draw a big yellow sun.',140),
+   DR('C. Draw a ball. Tell a grown-up its colour.',140)),
+  pg('Draw and Tell Challenge ★★★','Think first, then draw. Tell a grown-up about your picture.','Draw a picture with three things in it and tell about it in a sentence.',
+   CH('A. Which sentence tells about the picture? Circle.',[['🐱 on a 🛏️',['The cat is on the bed.','The dog is in the car.'],0],['☀️ and 🌳',['It is night.','The sun is up.'],1],['🍎🍎🍎',['three apples','one banana'],0]]),
+   DR('B. Draw a garden with a tree, a flower and a bird.',190),
+   WR('C. Tell a grown-up about your garden. They write your words.',['In my garden I see ____________________.']),
+   CH('D. Good drawing and telling. True or false?',[['We can tell a story with a picture.',0],['Every picture must be neat.',1],['We can say what our picture shows.',0]],TF)),
+  pg('Topic Test: Draw and Tell (1)','A grown-up reads each question and marks the test out of 18.','Check naming things in pictures and first sounds.',
+   SC(18,9,14),
+   CP('1. Which ones are fruits? Circle yes or no. (6 marks)',[['mango','mango',0],['carrot','carrot',1],['banana','banana',0],['grapes','grapes',0],['onion','onion',1],['watermelon','watermelon',0]],YN),
+   FP('2. Write the missing letter. Say the word. (4 marks)',[['socks','{{s}}ocks'],['ant','{{a}}nt'],['turtle','{{t}}urtle'],['pig','{{p}}ig']],2)),
+  pg('Topic Test: Draw and Tell (2)','Add up your marks from both pages.','Check tracing words, family words and drawing to tell.',
+   TR('3. Trace the words. (2 marks)',['sat','tap'],4),
+   MA('4. Draw a line. Who is who? (4 marks)',['Ammi','Abbu','Nani','Nana'],['mother','father','grandmother','grandfather']),
+   DR('5. Draw your home. Tell a grown-up one thing about it. (2 marks)',150),
+   HOW),
+  pg('Word Mat: Draw and Tell','Keep this mat on the table. Use these words to talk about your pictures.','Know words for family, fruit and colours to use when we draw and tell.',
+   CN(['mango','banana','grapes','red-apple'],'Fruits: mango, banana, grapes, apple. Which one do you like best?','Fruits'),
+   CN(['old-woman','man','woman','baby'],'A family can be big or small. Families love and help each other.','My family'),
+   NO('<b>Family words</b><br><b>Ammi</b> mother · <b>Abbu</b> father · <b>Dadi, Nani</b> grandmother · <b>Dada, Nana</b> grandfather · <b>brother</b> · <b>sister</b> · <b>baby</b>'),
+   NO('<b>Telling words</b><br>This is my ______. · I can see a ______. · It is big. It is small. · It is red, yellow, green or blue.'),
+   BK(['draw','tell','picture','family','fruit','colour','big','small']),
+   DR('Draw a fruit. Tell a grown-up: It is ______.',130))]);
+});

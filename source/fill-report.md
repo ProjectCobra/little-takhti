@@ -2437,19 +2437,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## nursery-english (70 pages)
-- p13 0.49 First sounds s a t p / Trace s a t p
-- p14 0.30 First sounds s a t p / Which Sound First?
-- p15 0.30 First sounds s a t p / Same Sound?
-- p16 0.40 Nursery rhymes / Twinkle, Twinkle
-- p17 0.37 Nursery rhymes / Humpty Dumpty
-- p18 0.50 Nursery rhymes / Rhyme Time
-- p19 0.34 Listen and answer / Moti's Bone
-- p20 0.34 Listen and answer / Rain, Rain
-- p21 0.20 Listen and answer / What Comes First?
-- p22 0.38 Draw and tell / My Favourite Fruit
-- p23 0.49 Draw and tell / Trace and Say
-- p24 0.36 Draw and tell / My Family
+## nursery-english (58 pages)
 - p25 0.25 Action words / Do the Action
 - p26 0.25 Action words / What Do We Do?
 - p27 0.36 Action words / Draw an Action

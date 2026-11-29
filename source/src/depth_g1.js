@@ -2457,3 +2457,317 @@ DEPTH.push(({addPages})=>{const S='g1-english';
    BK(['alphabet','letter','first','last','before','after','between','ABC order']),
    WR('Write your name and your best friend\'s name in ABC order.',['______________   ______________']))]);
 });
+
+/* D32: Grade 1 English topics 13 to 16 (Capital letters, full stops and question marks; Ending sounds d, m and n; Tanka poems; Writing a story).
+   Same method as D29 to D31. Tanka lines are written for the site and their beats were counted by hand. Names are general names. */
+DEPTH.push(({addPages})=>{const S='g1-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const DS=['.','?'], TA=['telling','asking'], YNT=['yes','not yet'];
+
+ /* ---- Topic 13: Capital letters, full stops and question marks ---- */
+ mo(51,'Sentence Rules',
+  CH('B. Circle the right mark for the end.',[['The dog is brown',0],['Can you hop',1],['Where is Abbu',1],['I have a red kite',0]],DS),
+  F('C. Write the sentence correctly.',['the bus is late → {{The bus is late.}}','is it hot today → {{Is it hot today?}}'],1),
+  NO('<b>Remember</b>: a capital letter at the start · spaces between words · a full stop or a question mark at the end'));
+ mo(52,'Capital Starts',
+  CN(['input-latin-letters'],'The first word of every sentence starts with a capital letter: <b>T</b>he cat sat. Small t, capital <b>T</b>.','Capital starts'),
+  F('B. Write the capital letter.',['a → {{A}}','t → {{T}}','m → {{M}}','w → {{W}}','s → {{S}}','i → {{I}}'],3),
+  CH('C. Does the sentence start with a capital letter? Circle yes or no.',[['The kite is high.',0],['my ball is red.',1],['we like rice.',1],['Birds can sing.',0]],YN),
+  F('D. Write each sentence with a capital letter at the start.',['the milk is cold. → {{The milk is cold.}}','it is a sunny day. → {{It is a sunny day.}}'],1));
+ mo(53,'Full Stop or Question Mark?',
+  CN(['red-question-mark'],'A <b>telling</b> sentence tells us something and ends with a full stop (.). An <b>asking</b> sentence asks something and ends with a question mark (?).','Full stop or question mark'),
+  F('B. Write . or ? at the end.',['Is the shop open{{?}}','The cat is asleep{{.}}','What time is it{{?}}','We have a new car{{.}}','Can you see the moon{{?}}','I like apples{{.}}'],2),
+  WR('C. Write one asking sentence about a cat.',['______________________________________']));
+ mo(54,'Names Need Capitals',
+  CN(['busts-in-silhouette','house'],'Names of people, places, days and months start with a capital letter: <b>A</b>li lives in <b>K</b>arachi. School starts on <b>M</b>onday.','Names need capitals'),
+  F('B. More names. Write them with a capital letter.',['karachi → {{Karachi}}','friday → {{Friday}}','omar → {{Omar}}','june → {{June}}','quetta → {{Quetta}}','hamza → {{Hamza}}'],3),
+  CH('C. Is the name written correctly? Circle yes or no.',[['Islamabad',0],['sunday',1],['Bilal',0],['peshawar',1]],YN),
+  F('D. Fix the names. Write the sentence again.',['my friend sana lives in multan. → {{My friend Sana lives in Multan.}}'],1));
+ mo(55,'I Is Always Big',
+  CN(['raised-hand'],'When we talk about ourselves we write <b>I</b>. It is always a capital letter, even in the middle of a sentence.','Capital I'),
+  CH('B. Is I written correctly? Circle yes or no.',[['Can I have a pen?',0],['Today i went to school.',1],['Zain and I play cricket.',0],['i like mangoes.',1]],YN),
+  F('C. Fix the sentence. Write it again.',['i am six. → {{I am six.}}','may i go out? → {{May I go out?}}'],1),
+  WR('D. Write two sentences about you. Start with I.',['______________________________________','______________________________________']));
+ mo(56,'Asking Sentences',
+  CN(['red-question-mark','thinking-face'],'Questions often start with <b>What, Where, Who, When, Why</b> or <b>How</b>. They end with a question mark.','Question words'),
+  CH('B. Circle the best question word.',[['___ is the sun hot?',['Why','Who'],0],['___ is in the box?',['When','What'],1],['___ do you live?',['Where','Who'],0],['___ many legs does a spider have?',['Where','How'],1]]),
+  WR('C. Write a question to ask your teacher.',['______________________________________?']));
+ mo(57,'About the Rabbit',
+  CN(['rabbit','carrot'],'A rabbit has soft fur, long ears and a short fluffy tail. It eats grass and carrots. Wild rabbits live in burrows under the ground.','Rabbits'),
+  CH('B. True or false? Circle.',[['A rabbit has long ears.',0],['A wild rabbit lives in a nest in a tree.',1],['A rabbit eats grass.',0],['A rabbit has a long tail.',1]],TF),
+  F('C. Write each sentence correctly.',['the rabbit eats grass → {{The rabbit eats grass.}}','can a rabbit hop → {{Can a rabbit hop?}}','my rabbit is called snowy → {{My rabbit is called Snowy.}}'],1),
+  WR('D. Write a question to ask about rabbits.',['______________________________________']));
+ mo(58,'Fix the Sentences',
+  NO('<b>Check</b>: ☐ a capital letter at the start &nbsp; ☐ capitals for names and I &nbsp; ☐ . or ? at the end'),
+  CH('B. Circle the correct sentence.',[['',['where is ammi?','Where is Ammi?'],1],['',['I like to paint.','i like to paint'],0],['',['hira has a cat.','Hira has a cat.'],1],['',['Can you swim?','Can you swim.'],0]]),
+  F('C. Each sentence has two mistakes. Write it correctly.',['the bird can fly → {{The bird can fly.}}','is ali at home. → {{Is Ali at home?}}','we went to lahore → {{We went to Lahore.}}','i have a pet fish → {{I have a pet fish.}}'],1));
+ mo(59,'Telling or Asking?',
+  CN(['speech-balloon','red-question-mark'],'Telling: The bus is here. Asking: Is the bus here? Move the words around to change a telling sentence into an asking sentence.','Telling or asking'),
+  F('B. Change the telling sentence into an asking sentence.',['The cat is black. → {{Is the cat black?}}','It is cold. → {{Is it cold?}}','You can run. → {{Can you run?}}'],1),
+  CH('C. More sentences. Circle telling or asking.',[['Where do you live?',1],['I live in Lahore.',0],['How old is Nana?',1],['Nana is seventy.',0]],TA));
+ mo(60,'Write Your Own',
+  CN(['writing-hand'],'Telling: I have a red bag. Asking: Do you have a pen? Use a capital letter at the start and . or ? at the end.','Examples'),
+  BK(['What','Where','Can','Do','Is']),
+  WR('B. Write two more questions. Start each one with a word from the box.',['______________________________________?','______________________________________?']),
+  NO('<b>Check your sentences</b>: ☐ capital letter &nbsp; ☐ . or ? &nbsp; ☐ capital I and names &nbsp; ☐ spaces between words'),
+  DR('C. Draw a picture for one of your sentences.',120));
+ addPages(S,'Capital letters, full stops and question marks',[
+  pg('Capitals and Full Stops Warm-up ★','Start here if sentence rules are new. Read each sentence aloud with a grown-up.','Spot capital letters, full stops and question marks.',
+   CN(['writing-hand'],'Start with a <b>capital letter</b>. End with a <b>full stop</b> (.) or a <b>question mark</b> (?).','Sentence rules'),
+   F('A. Write the capital letter.',['c → {{C}}','d → {{D}}','h → {{H}}','b → {{B}}','r → {{R}}','p → {{P}}'],3),
+   CH('B. Circle the right mark.',[['I can hop',0],['Can you hop',1],['The sky is blue',0],['Is the sky blue',1]],DS),
+   TR('C. Trace.',['The cat is big.','Is the cat big?'],1),
+   F('D. Write I.',['{{I}} can jump.','Can {{I}} go?'],2)),
+  pg('Capitals and Full Stops Challenge ★★★','Read each question on your own first. A grown-up can help.','Find every mistake and write correct sentences.',
+   CH('A. True or false? Circle.',[['Every sentence starts with a capital letter.',0],['A question ends with a full stop.',1],['We write I as a small letter.',1],['Names of cities need a capital letter.',0],['"Where is my hat?" is an asking sentence.',0]],TF),
+   PA('my friend omar lives in quetta. he has a dog called max. do you have a pet'),
+   F('B. Write the passage correctly. There are 7 mistakes.',['{{My friend Omar lives in Quetta.}}','{{He has a dog called Max.}}','{{Do you have a pet?}}'],1),
+   WR('C. Answer the question "Do you have a pet?" in a full sentence.',['______________________________________']),
+   WR('D. Write two questions you would ask a new friend.',['______________________________________?','______________________________________?'])),
+  pg('Topic Test: Capitals and Full Stops (1)','A grown-up reads the instructions and marks the test out of 20.','Check full stops, question marks and capitals for names.',
+   SC(20,10,16),
+   CH('1. Circle . or ? (4 marks)',[['What is your name',1],['My name is Sara',0],['Where is the park',1],['The park is big',0]],DS),
+   F('2. Write the names with a capital letter. (4 marks)',['ahmed → {{Ahmed}}','lahore → {{Lahore}}','tuesday → {{Tuesday}}','pakistan → {{Pakistan}}'],2),
+   CH('3. Circle telling or asking. (2 marks)',[['Can a fish swim?',1],['A fish can swim.',0]],TA),
+   DR('Draw a fish swimming.',100)),
+  pg('Topic Test: Capitals and Full Stops (2)','Add up your marks from both pages.','Check writing correct sentences and questions.',
+   F('4. Write each sentence correctly. (2 marks each, 6 marks)',['the sun is hot → {{The sun is hot.}}','is it time for lunch → {{Is it time for lunch?}}','i live in karachi → {{I live in Karachi.}}'],1),
+   BK(['Who','Where','What']),
+   F('5. Write a question word. (3 marks)',['{{Where}} is my shoe?','{{Who}} is at the door?','{{What}} is in the bag?'],1),
+   WR('6. Write one asking sentence of your own. (1 mark)',['______________________________________']),
+   DR('Draw your sentence.',150),
+   HOW),
+  pg('Word Mat: Capitals and Full Stops','Keep this mat on the table. Use it every time you write.','Know the sentence rules, when to use capitals and asking words.',
+   CN(['writing-hand'],'1. Start with a capital letter.<br>2. Leave spaces between words.<br>3. End a telling sentence with a full stop (.).<br>4. End an asking sentence with a question mark (?).','Sentence rules'),
+   CN(['busts-in-silhouette','house','calendar'],'people: Ali, Sara, Nani · places: Lahore, Pakistan · days: Monday, Friday · months: June, December · and always <b>I</b>','Capital letters for'),
+   CN(['red-question-mark','thinking-face'],'What? · Where? · Who? · When? · Why? · How? · Can? · Is? · Do?','Asking words'),
+   NO('Telling: The bus is red<b>.</b> &nbsp; Asking: Is the bus red<b>?</b>'),
+   BK(['capital letter','full stop','question mark','telling','asking','name','sentence']),
+   WR('Write one telling and one asking sentence.',['______________________________________','______________________________________']))]);
+
+ /* ---- Topic 14: Ending sounds d, m and n ---- */
+ mo(61,'Listen to the End',
+  FP('B. Look at the picture. Write the last letter.',[['bed','be{{d}}'],['drum','dru{{m}}'],['sun','su{{n}}'],['bread','brea{{d}}'],['pen','pe{{n}}'],['broom','broo{{m}}']],3),
+  CH('C. Which sound do you hear at the end? Circle.',[['hand',['d','n'],0],['ham',['n','m'],1],['bin',['m','n'],1],['lid',['d','m'],0]]),
+  NO('Say the word slowly. Stretch the last sound: be-<b>d</b>, dru-<b>m</b>, su-<b>n</b>.'));
+ mo(62,'Ends With d',
+  FP('B. Look at the picture. Finish the d word.',[['bed','b e {{d}}'],['bird','b i r {{d}}'],['bread','b r e a {{d}}'],['hand-with-fingers-splayed','h a n {{d}}']],2),
+  CH('C. Does the word end in d? Circle yes or no.',[['lid',0],['cup',1],['road',0],['pig',1]],YN));
+ mo(63,'Ends With m',
+  FP('B. Look at the picture. Finish the m word.',[['drum','d r u {{m}}'],['broom','b r o o {{m}}'],['gem-stone','g e {{m}}'],['soft-ice-cream','ice c r e a {{m}}']],2),
+  CH('C. Does the word end in m? Circle yes or no.',[['ham',0],['hat',1],['swim',0],['bed',1]],YN));
+ mo(64,'Ends With n',
+  FP('B. Look at the picture. Finish the n word.',[['pen','p e {{n}}'],['spoon','s p o o {{n}}'],['crescent-moon','m o o {{n}}'],['chicken','h e {{n}}']],2),
+  CH('C. Does the word end in n? Circle yes or no.',[['fan',0],['fat',1],['ten',0],['tap',1]],YN));
+ mo(65,'m or n?',
+  NO('<b>Tip</b>: for <b>m</b> your lips close: mmm. For <b>n</b> your lips stay open and your tongue goes up: nnn.'),
+  FP('B. Look at the picture. Write m or n.',[['drum','dru{{m}}'],['sun','su{{n}}'],['spoon','spoo{{n}}'],['broom','broo{{m}}']],2),
+  F('C. Write m or n to finish the word.',['ja{{m}} on toast','a te{{n}} rupee note','swi{{m}} in the sea','the gree{{n}} grass'],2));
+ mo(66,'d or m?',
+  FP('B. Look at the picture. Write d or m.',[['bed','be{{d}}'],['drum','dru{{m}}'],['bird','bir{{d}}'],['broom','broo{{m}}']],2),
+  F('C. Write d or m to finish the word.',['The roa{{d}} is long.','My ar{{m}} is strong.','Close the li{{d}}.','We sat in the roo{{m}}.'],2),
+  CH('D. Make a word. Circle d or m.',[['I ha_ a cat.',['d','m'],0],['Give it to hi_.',['d','m'],1]]));
+ mo(67,'Sort the Words',
+  SO('B. Sort more words.',['ends in d','ends in m','ends in n'],['kid','room','pin','sad','arm','tin','road','swim','green'],[0,1,2,0,1,2,0,1,2]),
+  FP('C. Look at the picture. Write the word.',[['hand-with-fingers-splayed','han{{d}}'],['sun','su{{n}}'],['broom','broo{{m}}'],['bird','bir{{d}}']],2),
+  WR('D. Write one more word for each box.',['d: ____________   m: ____________   n: ____________']));
+ mo(68,'Change the End',
+  CN(['repeat-button'],'Change the last letter and you get a new word: pa<b>d</b> → pa<b>n</b>, hi<b>d</b> → hi<b>m</b>, ra<b>m</b> → ra<b>n</b>.','Change the end'),
+  F('B. Change the last letter. Make a new word.',['ma_ (ends in d): {{mad}}','ma_ (ends in n): {{man}}','ha_ (ends in m): {{ham}}','ha_ (ends in d): {{had}}','pa_ (ends in d): {{pad}}','pa_ (ends in n): {{pan}}'],2),
+  CH('C. Is it a real word? Circle yes or no.',[['gum',0],['gud',1],['red',0],['rem',1],['fan',0],['fam',1]],YN));
+ mo(69,'Picture Words',
+  FP('B. More pictures. Write the whole word.',[['drum','{{drum}}'],['bed','{{bed}}'],['pen','{{pen}}'],['bird','{{bird}}'],['broom','{{broom}}'],['spoon','{{spoon}}']],3),
+  PC('C. Look at the picture. Circle the right word.',['sun','drum','bed'],[['',['sun','sum'],0],['',['drun','drum'],1],['',['bed','ben'],0]]),
+  WR('D. Write a sentence with two words from this page.',['______________________________________']));
+ mo(70,'Write Your Own',
+  CN(['speech-balloon'],'d words: bed, red, mud, sad, hand<br>m words: jam, drum, arm, swim, room<br>n words: sun, pen, hen, ten, fan','Ideas'),
+  WR('B. Write a silly sentence with a d word, an m word and an n word.',['______________________________________']),
+  DR('C. Draw your silly sentence.',70),
+  CH('D. Circle the word that ends in m.',[['',['jam','jet'],0],['',['sun','swim'],1],['',['arm','ant'],0]]));
+ addPages(S,'Ending sounds d, m and n',[
+  pg('Ending Sounds Warm-up ★','Start here if ending sounds are new. Say each word slowly with a grown-up.','Hear and write d, m and n at the end of words.',
+   CN(['speech-balloon'],'Listen for the <b>last</b> sound in a word: be<b>d</b> · dru<b>m</b> · su<b>n</b>','Ending sounds'),
+   FP('A. Look at the picture. Write the last letter.',[['bed','be{{d}}'],['sun','su{{n}}'],['drum','dru{{m}}'],['pen','pe{{n}}']],2),
+   CH('B. Which sound is at the end? Circle.',[['mud',['d','n'],0],['jam',['d','m'],1],['ten',['m','n'],1],['red',['d','m'],0]]),
+   BK(['bed','sun','jam']),
+   F('C. Fill in.',['The {{sun}} is hot.','I sleep in my {{bed}}.','I like {{jam}}.'],1)),
+  pg('Ending Sounds Challenge ★★★','Read each question on your own first. A grown-up can help.','Spot ending sounds, odd ones out and solve riddles.',
+   CH('A. True or false? Circle.',[['"drum" ends in m.',0],['"moon" ends in m.',1],['"bread" ends in d.',0],['"swim" ends in n.',1],['"green" ends in n.',0]],TF),
+   CH('B. Which word does not belong? Circle it.',[['',['bed','mud','sun'],2],['',['jam','arm','pen'],2],['',['ten','fan','kid'],2]]),
+   F('C. Riddles. Write a word that ends in d, m or n.',['You sleep in it. {{bed}}','You bang it. {{drum}}','It shines in the day. {{sun}}','You write with it. {{pen}}','It is the colour of a tomato. {{red}}','You spread it on bread. {{jam}}'],2),
+   WR('D. Write a sentence with three words that end in d, m or n.',['______________________________________'])),
+  pg('Topic Test: Ending Sounds (1)','A grown-up reads the instructions and marks the test out of 20.','Check hearing and writing ending sounds.',
+   SC(20,10,16),
+   FP('1. Look at the picture. Write the last letter. (6 marks)',[['bed','be{{d}}'],['drum','dru{{m}}'],['sun','su{{n}}'],['bird','bir{{d}}'],['broom','broo{{m}}'],['spoon','spoo{{n}}']],3),
+   CH('2. Circle the ending sound. (4 marks)',[['ham',0],['fan',1],['gum',0],['run',1]],['m','n']),
+   DR('Draw something that ends in n.',110)),
+  pg('Topic Test: Ending Sounds (2)','Add up your marks from both pages.','Check sorting and spelling d, m and n words.',
+   SO('3. Sort the words. (6 marks)',['ends in d','ends in m','ends in n'],['red','swim','hen','mud','arm','bun'],[0,1,2,0,1,2]),
+   BK(['bed','jam','ten']),
+   F('4. Fill in the word. (3 marks)',['I have {{ten}} toes.','Go to {{bed}} at night.','{{Jam}} is sweet.'],1),
+   WR('5. Write a word that ends in m. (1 mark)',['______________']),
+   DR('Draw your m word.',150),
+   HOW),
+  pg('Word Mat: Ending Sounds d, m and n','Keep this mat on the table. Use it when you spell.','Know words that end in d, m and n.',
+   CN(['bed','bird','bread'],'bed · red · mud · sad · dad · kid · lid · hand · bird · bread · road','Ends in d'),
+   CN(['drum','broom'],'jam · drum · arm · gum · swim · ham · room · broom · cream','Ends in m'),
+   CN(['sun','pen','spoon'],'sun · pen · hen · ten · fan · bun · pan · van · moon · spoon · green','Ends in n'),
+   NO('<b>m or n?</b> For m your lips close: mmm. For n your lips stay open: nnn.'),
+   BK(['beginning sound','ending sound','last letter','listen','stretch']),
+   CH('Circle the ending sound.',[['bread',0],['gum',1],['moon',2]],['d','m','n']),
+   WR('Write your own word for each ending.',['d: ____________   m: ____________   n: ____________']))]);
+
+ /* ---- Topic 15: Tanka poems ---- */
+ mo(71,'What Is a Tanka?',
+  CN(['blossom','fallen-leaf','snowflake'],'Tanka poems describe nature and feelings. They do not need to rhyme. Each line has a set number of beats (syllables).','About tanka'),
+  CH('B. True or false? Circle.',[['A tanka has 5 lines.',0],['A tanka must rhyme.',1],['Tanka poems are often about nature.',0],['A tanka is a long story.',1]],TF),
+  CH('C. Which is a good topic for a tanka? Circle.',[['',['falling snow','a shopping list'],0],['',['times tables','a summer garden'],1],['',['the full moon','a bus ticket'],0]]));
+ mo(72,'Clap the Syllables',
+  CN(['clapping-hands'],'Say the word and clap each beat: <b>cat</b> (1) · <b>mon-key</b> (2) · <b>el-e-phant</b> (3)','Clap the beats'),
+  FP('B. Look at the picture. Clap and write the number of beats.',[['sun','sun: {{1}}'],['rabbit','rab-bit: {{2}}'],['butterfly','but-ter-fly: {{3}}'],['tulip','tu-lip: {{2}}'],['kite','kite: {{1}}'],['elephant','el-e-phant: {{3}}']],3),
+  SO('C. Sort the words by beats.',['1 beat','2 beats','3 beats'],['moon','flower','banana','tree','snowman','umbrella'],[0,1,2,0,1,2]));
+ mo(73,'The Tanka Pattern',
+  CN(['scroll'],'5 · 7 · 5 · 7 · 7<br>That is 31 beats in all.','The tanka pattern'),
+  F('B. Clap each line of this tanka. Write the number of beats.',['The wind blows softly. {{5}}','Green leaves dance up in the trees. {{7}}','Birds sing a sweet song. {{5}}','The sky is blue and shining. {{7}}','I sit on the grass and smile. {{7}}'],1),
+  CH('C. Does this line have 5 beats? Circle yes or no.',[['Rain falls on the roof.',0],['The moon is bright.',1],['Cold wind in the night.',0]],YN));
+ mo(74,'A Flower Tanka',
+  CH('B. True or false? Circle.',[['The petals face the moon.',1],['Bees come to the garden.',0],['The poem has 5 lines.',0],['The flowers are all blue.',1]],TF),
+  F('C. Write the four colour words from the poem.',['{{red}}, {{yellow}}, {{pink}} and {{purple}}'],1),
+  WR('D. What would you see in a garden? Write two things.',['______________   ______________']));
+ mo(75,'A Winter Tanka',
+  CH('B. True or false? Circle.',[['The snow is hard and heavy.',1],['The snow makes my hands cold.',0],['The children build a snowman.',0],['The children are sad.',1]],TF),
+  F('C. Find a word in the poem.',['not hard: {{soft}}','not hot: {{cold}}','the colour of snow: {{white}}'],1),
+  WR('D. What do you like to do in winter?',['______________________________________']));
+ mo(76,'Season Words',
+  CN(['snowflake','sun','fallen-leaf','blossom'],'Winter: cold, fog, shawls, hot soup<br>Summer: hot sun, mangoes, fans<br>Autumn: falling leaves, cool wind<br>Spring: flowers, blossom, green leaves','Seasons in Pakistan'),
+  FP('B. Look at the picture. Write the season.',[['snowman','{{winter}}'],['mango','{{summer}}'],['fallen-leaf','{{autumn}}'],['blossom','{{spring}}']],2),
+  WR('C. Which season do you like best? Why?',['______________________________________']));
+ mo(77,'Describing Words',
+  CN(['sparkles'],'Describing words help us see, hear and feel a poem: <b>soft</b> snow, <b>crunchy</b> leaves, <b>golden</b> sun.','Describing words'),
+  CH('B. Circle the describing word that fits best.',[['___ snow',['fluffy','loud'],0],['the ___ sun',['sleepy','golden'],1],['___ rain',['pitter-patter','spicy'],0],['a ___ wind',['sweet','chilly'],1]]),
+  WR('C. Write a describing word for each.',['the ______________ moon','______________ flowers','a ______________ river']));
+ mo(78,'Finish the Tanka',
+  NO('<b>Ideas</b>: puddles on the road · frogs jump and play · the air smells fresh · I splash in my boots'),
+  WR('B. Finish this moon tanka.',['The moon shines at night. (5 beats)','Stars twinkle all around it. (7 beats)','________________________ (5 beats)','________________________ (7 beats)','________________________ (7 beats)']),
+  CH('C. Which line has 5 beats? Circle.',[['',['Frogs jump in the pond.','Frogs jump.'],0],['',['Wet boots.','I splash in puddles.'],1]]));
+ mo(79,'My Tanka',
+  CN(['memo','clapping-hands'],'1. Choose a season or a thing in nature.<br>2. List words for what you see, hear and feel.<br>3. Write five lines.<br>4. Clap each line: 5, 7, 5, 7, 7.','How to write a tanka'),
+  WR('B. Plan your tanka first.',['I see: ______________________','I hear: ______________________','I feel: ______________________']),
+  NO('<b>Check</b>: ☐ 5 lines &nbsp; ☐ 5, 7, 5, 7, 7 beats &nbsp; ☐ describing words &nbsp; ☐ a title'));
+ {const p=PAGES[S][79];if(p&&p.title==='Draw Your Poem')p.blocks.forEach(b=>{if(b.t==='draw')b.boxes[0][1]=255});}
+ mo(80,'Draw Your Poem',
+  NO('Read your tanka aloud to someone at home. Ask them what they can see in their mind.'),
+  WR('B. Copy your best line here in your neatest handwriting.',['______________________________________']),
+  CH('C. Check your poem. Circle yes or not yet.',[['My poem has 5 lines.',0],['I counted the beats.',0],['I used describing words.',0],['My picture matches my poem.',0]],YNT));
+ addPages(S,'Tanka poems',[
+  pg('Tanka Warm-up ★','Start here if tanka poems are new. Clap the words with a grown-up.','Clap beats and know the tanka facts.',
+   CN(['clapping-hands'],'A tanka has 5 lines. Clap the beats in each word: sun (1), gar-den (2).','Tanka'),
+   FP('A. Clap and write the beats.',[['cat','cat: {{1}}'],['rabbit','rab-bit: {{2}}'],['sun','sun: {{1}}'],['butterfly','but-ter-fly: {{3}}']],2),
+   F('B. Fill in.',['A tanka has {{5}} lines.','Tanka poems came from {{Japan}}.'],1),
+   SO('C. Sort the words.',['1 beat','2 beats'],['rain','snowman','leaf','flower'],[0,1,0,1]),
+   TR('D. Trace the tanka pattern.',['5  7  5  7  7'],2)),
+  pg('Tanka Challenge ★★★','Read each question on your own first. A grown-up can help.','Count beats, choose lines and write a tanka.',
+   CH('A. True or false? Circle.',[['A tanka has 31 beats in all.',0],['Line 2 of a tanka has 5 beats.',1],['"butterfly" has 3 beats.',0],['A tanka has 3 lines.',1]],TF),
+   F('B. Count the beats.',['Sunlight on the lake. {{5}}','Ducks glide slowly through the reeds. {{7}}'],1),
+   CH('C. Which line fits as line 1 (5 beats)? Circle.',[['',['Snow falls on the hills.','Snow falls.'],0],['',['Leaves.','Red leaves fall and spin.'],1]]),
+   WR('D. Write a tanka about the sea or the sky.',['(5) ______________________________','(7) ______________________________','(5) ______________________________','(7) ______________________________','(7) ______________________________'])),
+  pg('Topic Test: Tanka Poems (1)','A grown-up reads the instructions and marks the test out of 20.','Check tanka facts and counting beats.',
+   SC(20,10,16),
+   FP('1. Clap and write the beats. (6 marks)',[['kite','kite: {{1}}'],['tulip','tu-lip: {{2}}'],['elephant','el-e-phant: {{3}}'],['snowman','snow-man: {{2}}'],['banana','ba-na-na: {{3}}'],['fish','fish: {{1}}']],3),
+   PA('Sunrise in Lahore.\nBirds wake up and start to sing.\nThe sky turns golden.\nA cool breeze blows through the trees.\nA new day is here at last.'),
+   CH('2. Answer about the tanka. (4 marks)',[['Which city is in the poem?',['Lahore','Karachi'],0],['What do the birds do?',['sleep','sing'],1],['What colour does the sky turn?',['golden','grey'],0],['What blows through the trees?',['rain','a breeze'],1]])),
+  pg('Topic Test: Tanka Poems (2)','Add up your marks from both pages.','Check reading a tanka, describing words and season words.',
+   F('3. Fill in. (4 marks)',['A tanka has {{5}} lines.','It came from {{Japan}}.','Line 1 has {{5}} beats.','Line 5 has {{7}} beats.'],1),
+   F('4. Find the describing word in the tanka on page 1. (2 marks)',['the sky turns {{golden}}','a {{cool}} breeze'],1),
+   CH('5. Is it a winter word? Circle yes or no. (3 marks)',[['fog',0],['mangoes',1],['shawl',0]],YN),
+   WR('6. Write one line about the moon. (1 mark)',['______________________________________']),
+   DR('Draw the moon.',100),
+   HOW),
+  pg('Word Mat: Tanka Poems','Keep this mat on the table when you write a poem.','Know the tanka pattern, season words and describing words.',
+   CN(['scroll','clapping-hands'],'5 lines · 5, 7, 5, 7, 7 beats · 31 beats in all · often about nature · no need to rhyme','A tanka'),
+   CN(['snowflake','sun','fallen-leaf','blossom'],'Winter: fog, frost, shawl, soft snow<br>Summer: hot sun, mangoes, fans<br>Autumn: crunchy leaves, cool wind<br>Spring: blossom, buds, green grass','Season words'),
+   CN(['sparkles'],'soft · bright · golden · gentle · chilly · crunchy · sparkling · fluffy · fresh · sweet','Describing words'),
+   NO('<b>Clap it</b>: sun (1) · gar-den (2) · but-ter-fly (3) · wa-ter-mel-on (4)'),
+   BK(['tanka','line','beat','syllable','nature','season','describe']),
+   WR('Write one 5-beat line about rain.',['______________________________________']))]);
+
+ /* ---- Topic 16: Writing a story ---- */
+ mo(81,'Every Story Has Three Parts',
+  CY('B. Read the story strip.',[['house','Beginning: Sara and her cat live in a little house.'],['cat','Middle: One day the cat is lost.'],['smiling-face','End: Sara finds the cat in the garden.']]),
+  CH('C. Which part of the story is it? Circle.',[['The cat is lost.',1],['Sara finds the cat.',2],['Sara and her cat live in a house.',0]],['beginning','middle','end']));
+ mo(82,'Story Starters',
+  CN(['open-book','sparkles'],'A good start tells us <b>when</b>: One day · Once upon a time · Last summer · Early one morning · Long ago','Story starters'),
+  CH('B. Circle a good way to end a story.',[['',['In the end, everyone was happy.','Once upon a time,'],0],['',['One day,','At last, they went home.'],1],['',['From that day on, they were friends.','First,'],0]]),
+  WR('C. Use a story starter. Write the first sentence of a story.',['Once upon a time, ______________________________','Early one morning, ______________________________','Last summer, ______________________________']));
+ mo(83,'Who, Where, What',
+  CN(['bust-in-silhouette','house','red-question-mark'],'<b>Characters</b>: who is in the story. <b>Setting</b>: where and when it happens. <b>Problem</b>: what goes wrong.','Story words'),
+  PA('Last winter, Bilal and his sister went to the hills. They built a big snowman. Then the wind blew its hat away! They ran after it and found it in the snow. They laughed all the way home.'),
+  CH('B. Answer about the story.',[['Who went to the hills?',['Bilal and his sister','Bilal and Abbu'],0],['When was it?',['last summer','last winter'],1],['What was the problem?',['the hat blew away','the snowman fell'],0]]));
+ mo(84,'Order the Story',
+  CN(['input-numbers'],'Stories happen in order. Look for clue words: <b>first, next, then, after that, at last</b>.','Story order'),
+  CY('B. Read the picture story in order.',[['seedling','First, I planted a seed.'],['droplet','Next, I watered it every day.'],['sunflower','At last, a tall sunflower grew.']]),
+  F('C. Number the sentences 1 to 4.',['At last, the roti was ready to eat. {{4}}','First, Ammi got flour and water. {{1}}','Then she cooked it on the hot tawa. {{3}}','Next, she mixed the dough. {{2}}'],1));
+ mo(85,'Joining Words',
+  CN(['link'],'Join two ideas with <b>and</b>, <b>but</b>, <b>so</b> or <b>because</b>: I was hungry <b>so</b> I ate a mango.','More joining words'),
+  BK(['and','but','so','because']),
+  F('B. Join the ideas with a word from the box.',['I ran fast {{but}} I did not win.','It was raining {{so}} we stayed inside.','I like cats {{and}} dogs.','She was sad {{because}} her toy broke.'],1),
+  CH('C. Circle the time word that fits.',[['___, put on your socks. Then put on your shoes.',['First','Finally'],0],['We ate lunch. ___, we had a rest.',['First','After that'],1]]));
+ mo(86,'Feelings in Stories',
+  CN(['smiling-face','crying-face','pensive-face'],'Characters have feelings: happy, sad, scared, cross, excited, proud. Feelings make a story fun to read.','Feelings'),
+  BK(['happy','sad','cross','sleepy','proud','scared']),
+  FP('B. Look at the face. Write the feeling.',[['smiling-face','{{happy}}'],['crying-face','{{sad}}'],['pouting-face','{{cross}}'],['sleeping-face','{{sleepy}}']],2),
+  F('C. Finish the sentence with a feeling word.',['Zain won a prize. He felt {{proud}}.','The thunder was loud. Hira felt {{scared}}.'],1),
+  WR('D. Write about a time you felt excited.',['I felt excited when ______________________________']));
+ mo(87,'Using the Senses',
+  CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'see · hear · smell · taste · touch. Sense words help the reader feel they are in the story.','Five senses'),
+  MA('B. Match the sense to the sentence.',['see','hear','smell','taste','touch'],['a bright rainbow','a loud drum','hot pakoras frying','a sour lemon','soft fur']),
+  WR('C. At the beach. Write a sentence for two senses.',['I see ______________________________','I hear ______________________________']));
+ mo(88,'Plan Your Story',
+  CN(['memo'],'A plan helps you remember your ideas. Write words, not long sentences. You can draw too.','Planning'),
+  NO('<b>Ideas</b>: a lost puppy · a trip to the zoo · a magic pencil · a rainy day · a surprise party'),
+  WR('B. Plan the three parts.',['Beginning (who, where): ______________________','Middle (the problem): ______________________','End (how it is fixed): ______________________']),
+  WR('C. Words I will use.',['feeling word: __________  sense word: __________  joining word: __________']),
+  DR('D. Draw your main character.',60));
+ mo(89,'Write Your Story',
+  NO('<b>Remember</b>: a story starter · who and where · a problem · how it ends · joining words · feelings'),
+  BK(['One day','First','Then','But','So','At last','In the end']),
+  WR('Keep writing your story here.',['____________________________________________','____________________________________________','____________________________________________','____________________________________________','____________________________________________']));
+ mo(90,'Check and Draw',
+  CH('More checks. Did I...',[['use a feeling word?',0],['use a sense word?',0],['give my story a title?',0]],YNT),
+  WR('Ask a grown-up to read your story. Write one thing they liked.',['______________________________________']));
+ addPages(S,'Writing a story',[
+  pg('Story Warm-up ★','Start here if story writing is new. Tell the story aloud first.','Know the beginning, middle and end of a story.',
+   CN(['open-book'],'A story has a <b>beginning</b>, a <b>middle</b> and an <b>end</b>.','Story parts'),
+   CY('A. Read the story strip.',[['nest-with-eggs','First, there was an egg in the nest.'],['hatching-chick','Then the egg cracked open.'],['bird','At last, the baby bird learned to fly.']]),
+   CH('B. Which part is it? Circle.',[['The baby bird learned to fly.',2],['There was an egg in the nest.',0],['The egg cracked open.',1]],['beginning','middle','end']),
+   BK(['First','Then','At last']),
+   F('C. Fill in.',['{{First}}, I woke up.','{{Then}} I had breakfast.','{{At last}}, I went to school.'],1)),
+  pg('Story Challenge ★★★','Read each question on your own first. A grown-up can help.','Find story parts and write a new ending.',
+   PA('One sunny day, Omar took his new red ball to the park. He kicked it high into the air. Oh no! It landed in the pond. A kind old man used a long stick to pull it out. Omar said thank you and went home smiling.'),
+   CH('A. Answer about the story.',[['Who is the main character?',['Omar','the old man'],0],['What was the problem?',['the ball fell in the pond','Omar was hungry'],0],['How was it fixed?',['a duck pushed it','a man used a stick'],1],['How did Omar feel at the end?',['happy','scared'],0]]),
+   F('B. Find in the story.',['the story starter: {{One sunny day}}','the setting: the {{park}}','a colour word: {{red}}'],1),
+   WR('C. Write a new ending. What if the ball floated away?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Writing a Story (1)','A grown-up reads the instructions and marks the test out of 20.','Check reading a story and finding its parts.',
+   SC(20,10,16),
+   PA('Early one morning, Sana and her brother went to the zoo. They saw a tall giraffe and a big elephant. Then Sana dropped her ice cream! Her brother shared his with her. At last, they went home tired but happy.'),
+   CH('1. Answer about the story. (4 marks)',[['Where did they go?',['the zoo','the beach'],0],['Which animal was tall?',['the elephant','the giraffe'],1],['What was the problem?',['Sana dropped her ice cream','the zoo was closed'],0],['How did they feel at the end?',['cross','tired but happy'],1]]),
+   F('2. Find in the story. (4 marks)',['starter: {{Early one morning}}','characters: {{Sana}} and her brother','setting: the {{zoo}}','ending words: {{At last}}'],2),
+   CH('3. Circle the feeling. (2 marks)',[['Sana dropped her ice cream.',1],['Her brother shared his ice cream.',0]],['happy','sad'])),
+  pg('Topic Test: Writing a Story (2)','Add up your marks from both pages.','Check story order, joining words and writing a beginning.',
+   F('4. Number the sentences 1 to 4. (4 marks)',['Then it started to rain. {{2}}','We ran home and got wet. {{3}}','One day we went for a picnic. {{1}}','At last we had hot tea by the fire. {{4}}'],1),
+   BK(['and','but','because']),
+   F('5. Fill in a joining word. (3 marks)',['I like rice {{and}} daal.','I was tired {{but}} I kept walking.','He smiled {{because}} he won.'],1),
+   WR('6. Write a beginning for a story about a lost kitten. (3 marks)',['______________________________________','______________________________________']),
+   DR('Draw the kitten.',120),
+   HOW),
+  pg('Word Mat: Writing a Story','Keep this mat on the table when you write a story.','Know story parts, story words, feelings and senses.',
+   CN(['open-book'],'<b>Beginning</b>: who and where · <b>Middle</b>: the problem · <b>End</b>: how it is fixed','Story parts'),
+   CN(['sparkles'],'Starters: Once upon a time · One day · Early one morning · Last summer<br>Middle: Then · Next · Suddenly · Oh no!<br>Endings: At last · In the end · From that day on','Story words'),
+   CN(['smiling-face','crying-face','pouting-face'],'happy · sad · scared · cross · excited · proud · surprised · tired','Feeling words'),
+   CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'I see · I hear · I smell · I taste · I feel','Senses'),
+   BK(['character','setting','problem','beginning','middle','end','title']),
+   WR('Write a story starter of your own.',['______________________________________']))]);
+});

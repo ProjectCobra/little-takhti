@@ -1840,3 +1840,187 @@ DEPTH.push(({addPages})=>{const S='maths';
    BK(['before','after','between','order','smallest','biggest','count on','count back']),
    DR('Write the numbers in your house, phone or street, smallest first.',70))]);
 });
+
+/* D29: Grade 1 English topics 1 to 4 (Nouns and verbs; Adjectives; Sentences and punctuation; Pronouns, is/am/are and past tense).
+   Same method as the KG English batches (D25 to D28), at Grade 1 English level (one level up). */
+DEPTH.push(({addPages})=>{const S='g1-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const NV=['noun','verb'];
+
+ /* ---- Topic 1: Nouns and verbs ---- */
+ mo(1,'Naming Words',
+  FP('B. Look at the picture. Write the noun.',[['woman-teacher','a {{teacher}}'],['school','a {{school}}'],['kite','a {{kite}}'],['farmer','a {{farmer}}'],['house','a {{house}}'],['pencil','a {{pencil}}']],3),
+  CH('C. Circle the noun in each sentence.',[['The parrot sings.',['parrot','sings'],0],['We play in the park.',['play','park'],1],['My bag is heavy.',['bag','heavy'],0],['Ammi bakes a cake.',['bakes','cake'],1]]));
+ mo(2,'Action Words',
+  FP('B. Look at the picture. Write the action word.',[['person-running','He {{runs}}.'],['cook','She {{cooks}}.'],['writing-hand','I {{write}}.'],['sleeping-face','The baby {{sleeps}}.'],['bird','Birds {{fly}}.'],['person-walking','We {{walk}}.']],3),
+  BK(['swims','eats','reads','climbs']),
+  F('C. Fill in with a verb from the box.',['The fish {{swims}} in the pond.','The monkey {{climbs}} the tree.','Dada {{reads}} the newspaper.','The goat {{eats}} grass.'],2),
+  CH('D. Circle the action word.',[['',['clap','cup'],0],['',['sofa','sing'],1],['',['kick','kite'],0]]));
+ mo(3,'Noun or Verb?',
+  SO('B. Sort the words into nouns and verbs.',['noun','verb'],['mango','clap','door','drink','tree','kick'],[0,1,0,1,0,1]),
+  CH('C. Read the sentence. Is the word in bold a noun or a verb? Circle.',[['The <b>dog</b> barks.',0],['The dog <b>barks</b>.',1],['Sara <b>paints</b> a flower.',1]],NV));
+ addPages(S,'Nouns and verbs',[
+  pg('Nouns and Verbs Warm-up ★','Start here if nouns and verbs are new. Point to things in the room and act out verbs.','Find naming words and action words with pictures.',
+   CN(['cat','person-running'],'A noun is a naming word: cat, school, Ali. A verb is an action word: run, eat, jump.','Nouns and verbs'),
+   FP('A. Look at the picture. Write the noun.',[['cat','a {{cat}}'],['bus','a {{bus}}'],['red-apple','an {{apple}}'],['soccer-ball','a {{ball}}']],2),
+   FP('B. Look at the picture. Write the verb.',[['person-running','to {{run}}'],['sleeping-face','to {{sleep}}'],['writing-hand','to {{write}}'],['person-walking','to {{walk}}']],2),
+   CH('C. Circle the action word.',[['',['jump','cup'],0],['',['bed','eat'],1],['',['sing','pen'],0],['',['hat','swim'],1]])),
+  pg('Nouns and Verbs Challenge ★★★','Read each question on your own first. A grown-up can help.','Find nouns and verbs in sentences and spot mistakes.',
+   CH('A. True or false? Circle.',[['"school" is a noun.',0],['"jump" is a noun.',1],['"Lahore" is a noun.',0],['"eat" is a verb.',0],['"happy" is a verb.',1]],TF),
+   CH('B. Which word is not a noun? Circle it.',[['',['teacher','park','runs'],2],['',['kite','sings','chair'],1],['',['swim','river','boat'],0]]),
+   F('C. Find the noun and the verb.',['The baby cries. noun: {{baby}} verb: {{cries}}','Birds sing. noun: {{Birds}} verb: {{sing}}','The horse gallops. noun: {{horse}} verb: {{gallops}}'],1),
+   CH('D. Spot the mistake. Does the sentence make sense? Circle yes or no.',[['The cat chair on the mat.',1],['The cat sits on the mat.',0]],YN)),
+  pg('Topic Test: Nouns and Verbs (1)','A grown-up reads the instructions and marks the test out of 20.','Check sorting nouns and finding verbs.',
+   SC(20,10,16),
+   SO('1. Sort the nouns. (6 marks)',['Person','Place','Thing'],['doctor','school','cup','baker','mosque','spoon'],[0,1,2,0,1,2]),
+   CH('2. Circle the verb in each sentence. (4 marks)',[['The girl skips.',['girl','skips'],1],['Cows eat grass.',['eat','grass'],0],['Abbu drives the car.',['drives','car'],0],['The frog jumps.',['frog','jumps'],1]]),
+   DR('Draw a person doing an action. Write the verb under it.',125)),
+  pg('Topic Test: Nouns and Verbs (2)','Add up your marks from both pages.','Check telling nouns and verbs apart and using them.',
+   CH('3. Noun or verb? Circle. (4 marks)',[['pencil',0],['clap',1],['garden',0],['drink',1]],NV),
+   BK(['barks','flies','grows','rings']),
+   F('4. Fill in with a verb from the box. (4 marks)',['The kite {{flies}} high.','The dog {{barks}} at night.','The bell {{rings}} at break.','The plant {{grows}} in the sun.'],1),
+   WR('5. Write a sentence. Use the noun "ball" and a verb. (2 marks)',['______________________________________']),
+   DR('Draw your sentence.',70),
+   HOW),
+  pg('Word Mat: Nouns and Verbs','Keep this mat on the table. Read the words and act out the verbs.','Know what nouns and verbs are, with examples.',
+   CN(['woman-teacher','school','pencil'],'A noun names a person, a place or a thing.<br>person: teacher, baker, Ali · place: school, park, Lahore · thing: pencil, kite, cup','Nouns'),
+   CN(['person-running','fish','writing-hand'],'A verb is an action word. It tells what someone does.<br>run · swim · write · eat · sleep · jump · read · sing','Verbs'),
+   NO('<b>In a sentence</b><br><span style="font-size:20px">The <b>dog</b> (noun) <b>barks</b> (verb). · <b>Birds</b> (noun) <b>fly</b> (verb).</span><br>Ask: who or what? That is the noun. What do they do? That is the verb.'),
+   BK(['noun','verb','person','place','thing','action']),
+   DR('Draw your favourite thing. Write the noun and one verb for it.',150))]);
+
+ /* ---- Topic 2: Adjectives ---- */
+ mo(4,'Describing Words',
+  PC('B. Look at the picture. Circle the best describing word.',['sun','snowflake','elephant','ant'],[['The sun is ___.',['hot','cold'],0],['Snow is ___.',['cold','hot'],0],['An elephant is ___.',['huge','tiny'],0],['An ant is ___.',['tiny','huge'],0]]),
+  F('C. Write a colour adjective.',['a {{yellow}} banana','a {{green}} leaf','a {{red}} tomato','a {{white}} cloud','a {{black}} crow','a {{blue}} sky'],2));
+ mo(5,'Add an Adjective',
+  SO('B. Sort the adjectives.',['size','colour','feeling'],['big','red','happy','small','blue','sad','tall','pink','angry'],[0,1,2,0,1,2,0,1,2]),
+  CH('C. Circle the adjective that fits best.',[['A lemon tastes ___.',['sour','loud'],0],['A rabbit has ___ fur.',['soft','sharp'],0],['The night sky is ___.',['dark','sweet'],0]]));
+ mo(6,'Describe It',
+  CN(['red-apple','sun','teddy-bear'],'Adjectives tell us more about a noun: its size, colour, shape, taste or feel. A <b>shiny red</b> apple. A <b>hot</b> sun. A <b>soft</b> teddy.','Describing words'),
+  FP('B. Look at the picture. Write an adjective.',[['lemon','a {{sour}} lemon'],['snowman','a {{cold}} snowman'],['giraffe','a {{tall}} giraffe'],['feather','a {{light}} feather']],2),
+  WR('C. Write a sentence about your bag. Use two adjectives.',['______________________________________']),
+  DR('D. Draw a monster. Write three adjectives about it.',90));
+ addPages(S,'Adjectives',[
+  pg('Adjectives Warm-up ★','Start here if adjectives are new. Hold a toy and ask "what is it like?"','Find and use simple describing words.',
+   CN(['soccer-ball','elephant'],'An adjective is a describing word. It tells us what something is like: big, small, red, soft.','Adjectives'),
+   PC('A. Look at the picture. Circle the describing word.',['elephant','mouse','sun','snowflake'],[['',['big','small'],0],['',['big','small'],1],['',['hot','cold'],0],['',['hot','cold'],1]]),
+   CH('B. Circle the adjective.',[['a fat cat',['fat','cat'],0],['a red bus',['bus','red'],1],['a long snake',['long','snake'],0],['a sad boy',['boy','sad'],1]]),
+   F('C. Write big or small.',['A lion is {{big}}.','An ant is {{small}}.','A whale is {{big}}.'],1)),
+  pg('Adjectives Challenge ★★★','Read each question on your own first. A grown-up can help.','Choose interesting adjectives and spot the odd one out.',
+   CH('A. Which word is not an adjective? Circle it.',[['',['soft','jump','pink'],1],['',['tall','sweet','table'],2],['',['kite','cold','happy'],0]]),
+   F('B. Write the opposite adjective.',['hot → {{cold}}','big → {{small}}','happy → {{sad}}','long → {{short}}','heavy → {{light}}','fast → {{slow}}'],3),
+   CH('C. Circle the better word to make the sentence more interesting.',[['It was a ___ day.',['nice','sunny'],1],['The mango was ___.',['good','juicy'],1],['The lion gave a ___ roar.',['loud','nice'],0]]),
+   F('D. Add two adjectives.',['a {{big}}, {{red}} ball','a {{tiny}}, {{brown}} mouse'],1),
+   WR('E. Describe the moon in one sentence.',['______________________________________'])),
+  pg('Topic Test: Adjectives (1)','A grown-up reads the instructions and marks the test out of 20.','Check finding and sorting adjectives.',
+   SC(20,10,16),
+   CH('1. Circle the adjective. (6 marks)',[['a green frog',['green','frog'],0],['a loud drum',['drum','loud'],1],['a sweet cake',['sweet','cake'],0],['a cold drink',['drink','cold'],1],['a tall man',['tall','man'],0],['a busy road',['road','busy'],1]]),
+   SO('2. Sort the adjectives. (4 marks)',['colour','size'],['blue','huge','orange','tiny'],[0,1,0,1]),
+   DR('Draw a tall tree and a tiny ant.',100)),
+  pg('Topic Test: Adjectives (2)','Add up your marks from both pages.','Check using adjectives in sentences.',
+   BK(['soft','sour','bright','heavy']),
+   F('3. Fill in with an adjective from the box. (4 marks)',['The pillow is {{soft}}.','The lemon is {{sour}}.','The box of books is {{heavy}}.','The sun is {{bright}}.'],1),
+   F('4. Write the opposite. (4 marks)',['tall → {{short}}','fast → {{slow}}','old → {{new}}','wet → {{dry}}'],2),
+   WR('5. Write a sentence about a cat. Use two adjectives. (2 marks)',['______________________________________']),
+   DR('Draw your cat.',110),
+   HOW),
+  pg('Word Mat: Adjectives','Keep this mat on the table. Use these words to make your writing more interesting.','Know adjectives for size, colour, feeling, taste and touch.',
+   CN(['elephant','mouse'],'big · small · huge · tiny · tall · short · long · fat · thin','Size'),
+   CN(['artist-palette','rainbow'],'red · blue · green · yellow · orange · pink · purple · brown · black · white','Colour'),
+   CN(['smiling-face','crying-face'],'happy · sad · angry · scared · excited · tired · proud','Feelings'),
+   CN(['lemon','teddy-bear'],'taste: sweet · sour · salty · spicy &nbsp; touch: soft · hard · rough · smooth · sticky','Taste and touch'),
+   NO('<b>Better words</b>: instead of <i>nice</i> try lovely, bright, juicy, cosy · instead of <i>big</i> try huge, giant, enormous<br><b>Opposites</b>: hot and cold · big and small · happy and sad · fast and slow · heavy and light'))]);
+
+ /* ---- Topic 3: Sentences and punctuation ---- */
+ mo(7,'Capitals and Full Stops',
+  CN(['pencil','open-book'],'A sentence starts with a <b>capital letter</b> and ends with a <b>full stop</b>. Names of people, places and days start with a capital too: Ali, Karachi, Monday.','Sentence rules'),
+  F('B. Write each sentence correctly.',['sara likes rice → {{Sara likes rice.}}','it is hot today → {{It is hot today.}}','we went to karachi → {{We went to Karachi.}}'],1),
+  CH('C. Is the sentence written correctly? Circle yes or no.',[['The sun is hot.',0],['my dog is brown.',1],['I live in Lahore.',0],['We play on sunday.',1],['Ali has a kite',1]],YN));
+ mo(8,'Asking or Telling?',
+  CH('B. More sentences. Choose a full stop or a question mark.',[['How old are you',1],['My shoes are new',0],['Who is at the door',1],['Dada reads the paper',0]],['.','?']),
+  BK(['What','Where','Who','When']),
+  F('C. Begin each question with a word from the box.',['{{Where}} is my pencil?','{{Who}} is your teacher?','{{What}} is your name?','{{When}} is your birthday?'],1));
+ mo(9,'Build a Sentence',
+  F('B. More words to put in order.',['the / sleeps / cat → {{The cat sleeps.}}','school / to / go / we → {{We go to school.}}','is / my / red / bag → {{My bag is red.}}'],1),
+  CH('C. Is it a sentence? Circle yes or no.',[['The bird sings.',0],['under the table',1],['I like apples.',0],['a big red',1]],YN),
+  WR('D. Write a sentence about the picture.',['______________________________________']),
+  DR('A family eating dinner',70));
+ addPages(S,'Sentences and punctuation',[
+  pg('Sentences Warm-up ★','Start here if sentences are new. Read each one aloud with a grown-up.','Use a capital letter and a full stop in a sentence.',
+   CN(['pencil','red-circle'],'A sentence starts with a capital letter and ends with a full stop.<br><span style="font-size:20px"><b>T</b>he cat is black<b>.</b></span>','A sentence'),
+   F('A. Write the capital letter.',['{{T}}he sun is hot.','{{M}}y bag is red.','{{W}}e like mangoes.','{{I}} can run.'],2),
+   CH('B. Does it need a full stop or a question mark? Circle.',[['I am six',0],['Can you hop',1],['The bus is big',0]],['.','?']),
+   TR('C. Trace the sentence.',['I can read.'],2),
+   WR('D. Copy the sentence. Start with a capital letter and end with a full stop.',['The dog is big. ______________________________'])),
+  pg('Sentences Challenge ★★★','Read each question on your own first. A grown-up can help.','Fix mistakes in sentences and use question words.',
+   F('A. Find two mistakes in each sentence. Write it correctly.',['ali lives in quetta → {{Ali lives in Quetta.}}','where is my hat. → {{Where is my hat?}}','we play on friday → {{We play on Friday.}}'],1),
+   CH('B. True or false? Circle.',[['Every sentence starts with a capital letter.',0],['A question ends with a full stop.',1],['Names of cities need a capital letter.',0],['"run fast the" is a sentence.',1]],TF),
+   F('C. Put the words in order. Add the right mark at the end.',['you / are / how → {{How are you?}}','is / where / Ammi → {{Where is Ammi?}}','rain / it / will → {{It will rain.}}'],1),
+   WR('D. Write a question you could ask your teacher.',['______________________________________?']),
+   CH('E. Is it a sentence? Circle yes or no.',[['The moon is bright.',0],['on the big',1],['Birds can fly.',0]],YN)),
+  pg('Topic Test: Sentences (1)','A grown-up reads the instructions and marks the test out of 20.','Check capital letters, full stops and question marks.',
+   SC(20,10,16),
+   F('1. Write each sentence correctly. (6 marks)',['my name is zain → {{My name is Zain.}}','the bird is in the nest → {{The bird is in the nest.}}','we went to islamabad → {{We went to Islamabad.}}'],1),
+   CH('2. Full stop or question mark? Circle. (4 marks)',[['What time is it',1],['I like milk',0],['Is it raining',1],['The door is open',0]],['.','?']),
+   DR('Draw a bird in its nest. Write a sentence about it with a capital letter and a full stop.',170)),
+  pg('Topic Test: Sentences (2)','Add up your marks from both pages.','Check putting words in order and writing sentences.',
+   F('3. Put the words in order. (4 marks)',['blue / is / sky / the → {{The sky is blue.}}','can / I / swim → {{I can swim.}}'],1),
+   CH('4. Is it a sentence? Circle yes or no. (4 marks)',[['The baby is asleep.',0],['in the box',1],['We play cricket.',0],['a tall tree',1]],YN),
+   WR('5. Write one asking sentence. (2 marks)',['______________________________________?']),
+   DR('Draw something you see from your window.',150),
+   HOW),
+  pg('Word Mat: Sentences','Keep this mat on the table. Check every sentence you write.','Know the rules for writing a sentence.',
+   CN(['pencil','check-mark-button'],'1. Start with a capital letter.<br>2. Leave finger spaces between words.<br>3. End with a full stop . or a question mark ?<br>4. Check it makes sense.','My sentence checklist'),
+   CN(['red-question-mark','speech-balloon'],'Questions ask something and end with ? <br>Question words: <b>What · Where · Who · When · Why · How</b>','Asking sentences'),
+   NO('<b>Telling</b>: The bus is late<b>.</b> &nbsp; <b>Asking</b>: Is the bus late<b>?</b><br><b>Capitals</b> for: the first word · I · names of people (Ali) · places (Lahore) · days (Monday) · months (May)'),
+   BK(['capital letter','full stop','question mark','sentence','telling','asking']),
+   WR('Write two sentences about yourself. Tick the checklist.',['______________________________________','______________________________________']))]);
+
+ /* ---- Topic 4: Pronouns, is/am/are and past tense ---- */
+ mo(10,'Am, Is, Are',
+  CH('B. Choose the pronoun. Circle.',[['Ali is tall. ___ is tall.',['He','She'],0],['Sara can sing. ___ can sing.',['He','She'],1],['The ball is red. ___ is red.',['It','They'],0],['Ali and I play. ___ play.',['We','They'],0],['The birds fly. ___ fly.',['It','They'],1]]),
+  F('C. Write am, is or are.',['The mangoes {{are}} sweet.','I {{am}} hungry.','My mother {{is}} a doctor.','You {{are}} my friend.'],2));
+ mo(11,'Yesterday',
+  CH('B. Which sentence is about yesterday? Circle.',[['',['I play cricket.','I played cricket.'],1],['',['She jumped high.','She jumps high.'],0],['',['We walk home.','We walked home.'],1]]),
+  F('C. Write the past.',['help → {{helped}}','open → {{opened}}','kick → {{kicked}}','look → {{looked}}','wash → {{washed}}','call → {{called}}'],3),
+  WR('D. Write two things you did yesterday. Use -ed words.',['Yesterday I ______________________________.','Yesterday I ______________________________.']));
+ mo(12,'And, But, Because',
+  CN(['link','thinking-face'],'<b>and</b> adds more · <b>but</b> shows something different · <b>because</b> gives a reason.','Joining words'),
+  CH('B. More sentences. Circle the joining word.',[['I am hungry ___ I did not eat lunch.',['because','and'],0],['The sun is hot ___ bright.',['and','but'],0],['I can read ___ I cannot write in Urdu yet.',['but','because'],0]]),
+  F('C. Finish the sentence.',['I wear a coat because {{it is cold}}.','I like mangoes and {{bananas}}.','I wanted to swim but {{the pool was closed}}.'],1));
+ addPages(S,'Pronouns, is/am/are and past tense',[
+  pg('Pronouns and Past Tense Warm-up ★','Start here if this is new. Read the box first with a grown-up.','Use I, he, she, it and am, is, are, and add -ed.',
+   NO('<span style="font-size:22px"><b>I</b> am · <b>he</b> is · <b>she</b> is · <b>it</b> is · <b>we</b> are · <b>you</b> are · <b>they</b> are</span>'),
+   PC('A. Look at the picture. Circle he, she or it.',['boy','girl','cat','man'],[['',['he','she','it'],0],['',['he','she','it'],1],['',['he','she','it'],2],['',['he','she','it'],0]]),
+   F('B. Write am, is or are.',['I {{am}} happy.','She {{is}} kind.','We {{are}} ready.'],1),
+   F('C. Add -ed.',['jump → {{jumped}}','play → {{played}}','cook → {{cooked}}'],3),
+   DR('Draw yourself. Write: I am ________.',110)),
+  pg('Pronouns and Past Tense Challenge ★★★','Read each question on your own first. A grown-up can help.','Fix verb mistakes and use tricky past tense words.',
+   CH('A. Spot the mistake. Is the sentence right? Circle yes or no.',[['They is in the park.',1],['I am seven.',0],['She are my sister.',1],['We are friends.',0]],YN),
+   CN(['thinking-face'],'Some verbs do not use -ed. go → <b>went</b> · eat → <b>ate</b> · see → <b>saw</b> · run → <b>ran</b> · sit → <b>sat</b>','Tricky past words'),
+   F('B. Write the past.',['Today I go. Yesterday I {{went}}.','Today I eat. Yesterday I {{ate}}.','Today I see. Yesterday I {{saw}}.','Today I run. Yesterday I {{ran}}.'],1),
+   F('C. Change the words in bold to a pronoun.',['<b>Sara and Ali</b> are at school. {{They}} are at school.','<b>The kite</b> is high. {{It}} is high.','<b>My brother</b> is ten. {{He}} is ten.'],1),
+   CH('D. Circle the best joining word.',[['I stayed home ___ I was ill.',['because','and'],0],['It is small ___ it is strong.',['but','because'],0]])),
+  pg('Topic Test: Pronouns and Past Tense (1)','A grown-up reads the instructions and marks the test out of 20.','Check pronouns and am, is and are.',
+   SC(20,10,16),
+   F('1. Write am, is or are. (6 marks)',['I {{am}} in Grade 1.','The cat {{is}} asleep.','They {{are}} at home.','He {{is}} my uncle.','We {{are}} late.','You {{are}} tall.'],2),
+   CH('2. Choose the pronoun. (4 marks)',[['Nani is kind. ___ is kind.',['He','She'],1],['Dada is old. ___ is old.',['He','She'],0],['The car is fast. ___ is fast.',['It','They'],0],['The boys run. ___ run.',['It','They'],1]]),
+   DR('Draw your family. Write he, she or they next to them.',170)),
+  pg('Topic Test: Pronouns and Past Tense (2)','Add up your marks from both pages.','Check past tense and joining words.',
+   F('3. Write the past. (4 marks)',['walk → {{walked}}','clean → {{cleaned}}','paint → {{painted}}','jump → {{jumped}}'],2),
+   CH('4. Circle and, but or because. (4 marks)',[['I like milk ___ biscuits.',['and','but'],0],['I ran fast ___ I missed the bus.',['but','because'],0],['She smiled ___ she was happy.',['because','but'],0],['We sang ___ danced.',['and','because'],0]]),
+   WR('5. Write what you did yesterday. Use a past word. (2 marks)',['Yesterday I ______________________________.']),
+   DR('Draw what you did yesterday.',150),
+   HOW),
+  pg('Word Mat: Pronouns and Past Tense','Keep this mat on the table. Check your verbs when you write.','Know pronouns, am, is and are, past words and joining words.',
+   CN(['boy','girl','cat'],'Pronouns take the place of a noun: <b>I · you · he · she · it · we · they</b><br>Ali → he · Sara → she · the ball → it · Ali and Sara → they','Pronouns'),
+   NO('<span style="font-size:20px"><b>I am</b> · <b>he is · she is · it is</b> · <b>we are · you are · they are</b></span>'),
+   CN(['calendar','hourglass-done'],'Add <b>-ed</b> for yesterday: play → played · walk → walked · jump → jumped<br>Tricky ones: go → went · eat → ate · see → saw · run → ran · sit → sat','Past tense'),
+   CN(['link'],'<b>and</b> adds more · <b>but</b> shows something different · <b>because</b> gives a reason','Joining words'),
+   BK(['I','he','she','it','we','they','am','is','are']),
+   DR('Draw a friend. Write a sentence that starts with He or She.',100))]);
+});

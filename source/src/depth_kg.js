@@ -1693,3 +1693,238 @@ DEPTH.push(({addPages})=>{const S='kg-english';
    BK(['blue','black','clock','clap','flag','fly']),
    DR('Draw one bl, one cl and one fl thing.',90))]);
 });
+
+/* D28: KG English topics 13 to 15 (Sentences with I can; Opposites; Reading short stories).
+   Same method as D25 to D27. The drawing boxes on p60, p70 and p80 are made shorter so the new work fits.
+   Also tops up the D27 word mats (p145, p150, p160). */
+DEPTH.push(({addPages})=>{const S='kg-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const dh=(n,i,h)=>{const b=PAGES[S][n-1].blocks[i];if(b&&b.t==='draw')b.boxes[0][1]=h;else console.warn('depth: draw mismatch',S,n,i)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const CC=['can','cannot'],ICC=['I can','I cannot'],FNL=['first','next','last'];
+
+ /* ---- Topic 13: Sentences with I can ---- */
+ mo(51,'I Can!',
+  FP('B. More actions. Look at the picture. Write the doing word.',[['person-walking','I can {{walk}}.'],['open-book','I can {{read}}.'],['writing-hand','I can {{write}}.'],['soccer-ball','I can {{kick}}.']],2),
+  CH('C. Is it a sentence? Circle yes or no.',[['I can run.',0],['can run',1],['I can hop.',0],['run hop',1]],YN));
+ mo(52,'What Can I Do?',
+  CH('B. Circle the word that fits.',[['I can ___ a song.',['sing','sit'],0],['I can ___ my milk.',['drink','dog'],0],['I can ___ in the pool.',['swim','sun'],0],['I can ___ my teeth.',['brush','bus'],0]]),
+  WR('C. Copy the sentence.',['I can paint a picture. ______________________________']));
+ mo(53,'Capital I',
+  NO('Remember: the word I is always a capital letter. A sentence ends with a full stop.'),
+  F('B. Write the sentence again the right way.',['i can run. → {{I can run.}}','I can sit → {{I can sit.}}','i can clap → {{I can clap.}}'],1),
+  CH('C. Spot the mistake. Is it written right? Circle yes or no.',[['I can read.',0],['i can skip.',1],['I can draw',1],['I can eat.',0],['I can Swim.',1]],YN),
+  TR('D. Trace.',['I can'],2));
+ mo(54,'Right Order',
+  F('B. Put the words in order. Write the sentence.',['run. / I / can → {{I can run.}}','can / I / hop. → {{I can hop.}}','I / sing. / can → {{I can sing.}}','a / I / can / ball. / kick → {{I can kick a ball.}}'],1),
+  CH('C. Which word comes first in the sentence? Circle it.',[['can · I · jump.',['I','can'],0],['read. · I · can',['read.','I'],1],['hop. · can · I',['hop.','I'],1]]),
+  WR('D. Copy the sentence.',['I can ride a bike. ______________________________']),
+  NO('Tip: a sentence about you starts with I. The doing word comes after can.'));
+ mo(55,'Can or Cannot?',
+  CH('B. True or false? Circle.',[['A duck can swim.',0],['A dog can fly.',1],['A horse can run.',0],['A fish can climb a tree.',1]],TF),
+  F('C. Write can or cannot.',['A bird {{can}} fly.','A cat {{cannot}} talk.','A rabbit {{can}} hop.'],1));
+ mo(56,'Read About Zain',
+  F('B. Fill in from the story.',['Zain can run {{fast}}.','Zain can kick a {{ball}}.','He reads a book with {{Ammi}}.','His {{kite}} can fly.'],2),
+  CH('C. Circle the answer.',[['Who is the story about?',['Zain','Ali'],0],['What can Zain not do?',['fly like a bird','run fast'],0],['Who reads with Zain?',['Ammi','Abbu'],0]]),
+  DR('D. Draw Zain and his kite.',70));
+ mo(57,'Me or Not Me?',
+  CP('B. Look at the picture. Can you do it? Circle I can or I cannot.',[['person-walking','walk to the door',0],['bird','fly in the sky',1],['clapping-hands','clap my hands',0],['fish','breathe under water',1],['toothbrush','brush my teeth',0],['elephant','lift an elephant',1]],ICC),
+  WR('C. Write one thing you can do and one thing you cannot do.',['I can ________________________.','I cannot ______________________.']));
+ mo(58,'Finish the Sentence',
+  BK(['song','cake','kite','bike','book']),
+  F('B. Finish the sentence with a word from the box.',['I can sing a {{song}}.','I can eat a {{cake}}.','I can fly a {{kite}}.','I can ride a {{bike}}.','I can read a {{book}}.'],1),
+  CH('C. Circle the best ending.',[['I can drink',['my milk.','my shoe.'],0],['I can wear',['my cap.','my apple.'],0],['I can brush',['my hair.','my bus.'],0]]));
+ mo(59,'Count the Words',
+  NO('Clap once for each word. <b>I can hop.</b> has 3 words: I · can · hop.'),
+  WP('B. More sentences. Count the words.',['I can run fast. Words: {{4}}','I can eat. Words: {{3}}','I can ride my bike. Words: {{5}}','I can fly a red kite. Words: {{6}}']),
+  CH('C. Which sentence is longer? Circle it.',[['',['I can sit.','I can sit on a chair.'],1],['',['I can draw a big cat.','I can draw.'],0]]));
+ dh(60,1,180);
+ mo(60,'My I Can Sentences',
+  BK(['run','jump','read','swim','sing','draw']),
+  WR('More sentences. Use a word from the box.',['I can ________________________.','I can ________________________.']),
+  NO('<b>Check your sentences</b>: ☐ a capital I at the start &nbsp; ☐ a doing word &nbsp; ☐ a full stop at the end'),
+  CH('Circle the sentence written the right way.',[['',['i can run','I can run.'],1],['',['I can sing.','I Can sing'],0]]));
+ addPages(S,'Sentences with I can',[
+  pg('I Can Warm-up ★','Start here if sentences are new. Act out each action, then say the sentence with a grown-up.','Say and write I can sentences.',
+   CN(['person-running','clapping-hands'],'I can run. I can clap. A sentence starts with a capital letter and ends with a full stop.','I can'),
+   TR('A. Trace the sentences.',['I can run.','I can clap.'],2),
+   CP('B. Look at the picture. Circle the doing word.',[['person-running','I can ___.',0],['clapping-hands','I can ___.',1],['person-walking','I can ___.',2]],['run','clap','walk']),
+   FP('C. Write the doing word.',[['open-book','I can {{read}}.'],['soccer-ball','I can {{kick}}.']],2),
+   DR('D. Draw yourself. Say: I can ...',70)),
+  pg('I Can Challenge ★★★','Try each one on your own first. A grown-up can help.','Write, order and check I can sentences.',
+   CH('A. Spot the mistake. Is it written right? Circle yes or no.',[['I can jump.',0],['i can run.',1],['I can sing',1],['I can draw a cat.',0]],YN),
+   F('B. Put the words in order.',['ball. / I / kick / can / a → {{I can kick a ball.}}','my / can / I / name. / write → {{I can write my name.}}'],1),
+   CH('C. Circle can or cannot.',[['A snail ___ run fast.',CC,1],['A frog ___ jump.',CC,0],['A cow ___ fly.',CC,1],['A fish ___ swim.',CC,0]]),
+   WP('D. Count the words.',['I can swim in the sea. Words: {{6}}','I cannot fly. Words: {{3}}']),
+   WR('E. Write a sentence with cannot.',['I cannot ________________________.'])),
+  pg('Topic Test: I Can (1)','A grown-up reads the instructions and marks the test out of 20.','Check writing I can sentences.',
+   SC(20,10,16),
+   FP('1. Look at the picture. Write the doing word. (4 marks)',[['person-running','I can {{run}}.'],['clapping-hands','I can {{clap}}.'],['open-book','I can {{read}}.'],['kite','I can {{fly}} a kite.']],2),
+   CH('2. Circle the sentence written the right way. (3 marks)',[['',['i can hop.','I can hop.'],1],['',['I can sing.','I can sing'],0],['',['I can swim.','i can swim'],0]]),
+   CH('3. Circle can or cannot. (3 marks)',[['A fish ___ swim.',CC,0],['A cow ___ fly.',CC,1],['A bird ___ fly.',CC,0]])),
+  pg('Topic Test: I Can (2)','Add up your marks from both pages.','Check word order and counting words.',
+   F('4. Put the words in order. (2 marks)',['run. / I / can → {{I can run.}}','I / a / can / book. / read → {{I can read a book.}}'],1),
+   MA('5. Match the start to the end. (3 marks)',['I can kick','I can drink','I can brush'],['a ball.','my milk.','my teeth.']),
+   WP('6. Count the words. (2 marks)',['I can jump. Words: {{3}}','I can ride a bike. Words: {{5}}']),
+   WR('7. Write your own I can sentence. One mark each for a capital I, a doing word and a full stop. (3 marks)',['____________________________________']),
+   DR('Draw your sentence.',90),
+   HOW),
+  pg('Word Mat: Sentences with I Can','Keep this mat on the table. Read the sentences and act them out.','Know how to write an I can sentence.',
+   CN(['person-running','writing-hand'],'A sentence tells a whole idea. It starts with a capital letter and ends with a full stop. The word I is always a capital letter.','A sentence'),
+   NO('<b>I can</b> + a doing word + a full stop.<br>I can <b>run</b>. &nbsp; I can <b>read</b> a book. &nbsp; I can <b>kick</b> a ball. &nbsp; I can <b>fly</b> a kite.'),
+   CN(['fish','bird','cow'],'A fish can swim. A bird can fly. A cow cannot fly. We say can when something is possible and cannot when it is not.','can and cannot'),
+   BK(['run','jump','hop','clap','read','write','sing','swim','kick','fly']),
+   NO('<b>Check</b>: ☐ capital I &nbsp; ☐ a doing word &nbsp; ☐ a full stop .'),
+   DR('Draw something you can do. Write: I can ...',130))]);
+
+ /* ---- Topic 14: Opposites ---- */
+ mo(61,'What Is an Opposite?',
+  CH('B. Circle the opposite.',[['big',['small','tall'],0],['hot',['warm','cold'],1],['up',['down','top'],0],['happy',['glad','sad'],1],['fast',['slow','quick'],0]]),
+  F('C. Write the opposite.',['big → {{small}}','hot → {{cold}}','up → {{down}}'],3));
+ mo(62,'Picture Opposites',
+  BK(['big','small','tall','happy','sad']),
+  FP('B. Look at the picture. Write the word from the box.',[['elephant','An elephant is {{big}}.'],['mouse','A mouse is {{small}}.'],['giraffe','A giraffe is {{tall}}.'],['smiling-face','This face is {{happy}}.'],['crying-face','This face is {{sad}}.']],3),
+  CH('C. True or false? Circle.',[['Ice is hot.',1],['A rabbit is fast.',0],['A snail is fast.',1],['Fire is hot.',0]],TF));
+ mo(63,'Day and Night',
+  CP('B. Look at the picture. Day or night? Circle.',[['sun','The sun shines.',0],['crescent-moon','The moon is out.',1],['sleeping-face','We sleep.',1],['school','We go to school.',0]],['day','night']),
+  F('C. Write the opposite.',['open → {{shut}}','full → {{empty}}','wet → {{dry}}','in → {{out}}'],2));
+ mo(64,'Trace the Pairs',
+  TR('More pairs to trace.',['day night','fast slow'],4),
+  MA('B. Match the opposites.',['day','fast','open','full'],['night','slow','shut','empty']));
+ mo(65,'Which Is It?',
+  PC('B. Look at the picture. Circle the right word.',['turtle','rabbit','ice','fire'],[['A turtle is ...',['fast','slow'],1],['A rabbit is ...',['fast','slow'],0],['Ice is ...',['hot','cold'],1],['Fire is ...',['hot','cold'],0]]),
+  CH('C. Circle the word that fits.',[['An elephant is ___ and a mouse is small.',['big','tall'],0],['The sun is out in the ___.',['night','day'],1],['My glass is empty. Please make it ___.',['full','dry'],0],['I go up the stairs and then ___.',['down','in'],0]]));
+ mo(66,'Finish the Sentence',
+  BK(['cold','slow','down','small','shut']),
+  F('B. Write the opposite of the word in bold.',['Tea is <b>hot</b>. Ice cream is {{cold}}.','A rabbit is <b>fast</b>. A snail is {{slow}}.','The kite goes <b>up</b>. The rain comes {{down}}.','A cow is <b>big</b>. A kitten is {{small}}.','The door is <b>open</b>. Now it is {{shut}}.'],1),
+  WR('C. Copy the sentence.',['A big dog and a small cat. ______________________________']),
+  CH('D. Circle the opposite.',[['wet',['dry','cold'],0],['full',['empty','big'],0]]));
+ mo(67,'Sort the Words',
+  SO('B. Sort more words.',['hot things','cold things'],['fire','ice','sun','snowman','tea','ice cream'],[0,1,0,1,0,1]),
+  CH('C. Are they opposites? Circle yes or no.',[['big and small',0],['hot and cold',0],['up and fast',1],['day and night',0],['wet and happy',1],['open and shut',0]],YN));
+ mo(68,'Read and Answer',
+  F('B. Find the opposite in the story.',['big and {{small}}','fast and {{slow}}','day and {{night}}'],3),
+  CH('C. Circle the answer.',[['Who has a big dog?',['Sam','Zoya'],0],['Which pet is slow?',['the cat','the dog'],0],['When do they play?',['in the day','at night'],0]]),
+  DR('D. Draw the big dog and the small cat.',90));
+ mo(69,'Opposite Sums',
+  WP('More. Read and solve.',['There are 6 hot cups and 3 cold cups. That is {{9}} cups.','7 lights are on. 2 go off. {{5}} lights are still on.','A box has 4 big buttons and 4 small buttons. That is {{8}} buttons.']),
+  CH('B. Circle the answer.',[['5 cups are full and 5 are empty. How many cups?',['10','5'],0],['3 doors are open. 1 shuts. How many are open now?',['2','4'],0]]));
+ dh(70,0,140);dh(70,1,140);
+ mo(70,'Draw Opposites',
+  F('A. Write the opposite.',['tall → {{short}}','fast → {{slow}}','day → {{night}}','happy → {{sad}}'],2),
+  WR('B. Write a sentence with a pair of opposites.',['____________________________________']),
+  CH('C. Circle the opposite.',[['tall',['short','big'],0],['in',['out','on'],0],['old',['new','big'],0]]));
+ addPages(S,'Opposites',[
+  pg('Opposites Warm-up ★','Start here if opposites are new. Show big and small with your arms.','Know big and small, hot and cold.',
+   CN(['elephant','mouse'],'An elephant is big. A mouse is small. Big and small are opposites.','Opposites'),
+   TR('A. Trace and say.',['big small'],2),
+   CP('B. Big or small? Circle.',[['elephant','elephant',0],['mouse','mouse',1],['ant','ant',1],['spouting-whale','whale',0]],['big','small']),
+   CP('C. Hot or cold? Circle.',[['fire','fire',0],['ice','ice',1],['sun','sun',0],['snowman','snowman',1]],['hot','cold']),
+   DR('D. Draw a big ball and a small ball.',45)),
+  pg('Opposites Challenge ★★★','Try each one on your own first. A grown-up can help.','Find, check and write opposites.',
+   CH('A. Which is not an opposite pair? Circle it.',[['',['big, small','hot, cold','up, sun'],2],['',['day, night','fast, tall','open, shut'],1],['',['wet, dry','full, empty','happy, run'],2]]),
+   CH('B. Spot the mistake. True or false? Circle.',[['The opposite of hot is cold.',0],['The opposite of up is top.',1],['The opposite of fast is slow.',0],['The opposite of full is big.',1]],TF),
+   F('C. Write the opposite.',['tall → {{short}}','day → {{night}}','wet → {{dry}}','in → {{out}}','open → {{shut}}','old → {{new}}'],3),
+   F('D. Finish with an opposite.',['A lion is big but an ant is {{small}}.','Summer is hot but winter is {{cold}}.'],1),
+   WR('E. Write two opposite words of your own.',['____________ and ____________'])),
+  pg('Topic Test: Opposites (1)','A grown-up reads the instructions and marks the test out of 20.','Check matching and finding opposites.',
+   SC(20,10,16),
+   MA('1. Match the opposites. (5 marks)',['big','hot','up','day','fast'],['small','cold','down','night','slow']),
+   PC('2. Look at the picture. Circle the word. (5 marks)',['giraffe','mouse','fire','ice','turtle'],[['A giraffe is ...',['tall','short'],0],['A mouse is ...',['big','small'],1],['Fire is ...',['hot','cold'],0],['Ice is ...',['hot','cold'],1],['A turtle is ...',['fast','slow'],1]])),
+  pg('Topic Test: Opposites (2)','Add up your marks from both pages.','Check writing and using opposites.',
+   F('3. Write the opposite. (4 marks)',['open → {{shut}}','full → {{empty}}','wet → {{dry}}','happy → {{sad}}'],2),
+   CH('4. Are they opposites? Circle yes or no. (4 marks)',[['in and out',0],['big and tall',1],['day and night',0],['hot and fun',1]],YN),
+   F('5. Finish the sentence. (2 marks)',['The sun is out in the day. The moon is out at {{night}}.','A rabbit is fast. A snail is {{slow}}.'],1),
+   DR('Draw something hot and something cold.',120),
+   HOW),
+  pg('Word Mat: Opposites','Keep this mat on the table. Say a word, then say its opposite.','Know pairs of opposite words.',
+   CN(['elephant','mouse'],'Opposites are words that mean very different things. An elephant is big. A mouse is small.','Opposites'),
+   NO('<b>big</b> · small &nbsp; <b>hot</b> · cold &nbsp; <b>up</b> · down &nbsp; <b>fast</b> · slow<br><b>day</b> · night &nbsp; <b>open</b> · shut &nbsp; <b>full</b> · empty &nbsp; <b>wet</b> · dry<br><b>happy</b> · sad &nbsp; <b>tall</b> · short &nbsp; <b>in</b> · out &nbsp; <b>old</b> · new'),
+   CN(['fire','ice'],'Fire is hot. Ice is cold.','hot and cold'),
+   CN(['rabbit','snail'],'A rabbit is fast. A snail is slow.','fast and slow'),
+   NO('<b>Take care</b>: short can be the opposite of tall (a short tree) or of long (a short rope).'),
+   DR('Draw a pair of opposites.',120))]);
+
+ /* ---- Topic 15: Reading short stories ---- */
+ mo(71,'What Is a Story?',
+  MA('B. Match the word to what it means.',['characters','beginning','end'],['the people or animals in a story','how a story starts','how a story finishes']),
+  CH('C. Circle the answer.',[['A story is about a cat and a dog. Who are the characters?',['the cat and the dog','the house'],0],['Which part comes first in a story?',['the beginning','the end'],0],['Which part comes last in a story?',['the middle','the end'],1]]));
+ mo(72,'The Red Kite',
+  F('B. Fill in from the story.',['Ali had a {{red}} kite.','He ran up the {{hill}}.','The {{wind}} was strong.','The kite got stuck in a {{tree}}.'],2),
+  CH('C. Circle the answer.',[['How did Ali feel at the end?',['happy','sad'],0],['Who helped Ali?',['Abbu','Sara'],0]]),
+  DR('D. Draw the red kite stuck in the tree.',80));
+ mo(73,'Who, Where, What?',
+  NO('<b>Who</b> is in the story? <b>Where</b> does it happen? <b>What</b> goes wrong?'),
+  MA('B. Match the question to the answer from The Red Kite.',['Who is the story about?','Where did he fly the kite?','What went wrong?','Who helped?'],['Ali','on a hill','the kite got stuck','Abbu']),
+  CH('C. Does it tell us who or where? Circle.',[['Ali',['who','where'],0],['on a hill',['who','where'],1],['in a tree',['who','where'],1],['Abbu',['who','where'],0]]),
+  DR('D. Draw the hill and the tree from the story.',60));
+ mo(74,'The Lost Shoe',
+  F('B. Fill in from the story.',['Sara could not find her {{shoe}}.','She looked under the {{bed}}.','She looked in the {{box}}.','The {{puppy}} had the shoe.'],2),
+  CH('C. True or false? Circle.',[['The shoe was under the bed.',1],['The puppy had the shoe in his mouth.',0],['Sara was angry at the end.',1]],TF),
+  DR('D. Draw the puppy with the shoe.',70));
+ mo(75,'Story in Order',
+  F('B. The Lost Shoe. Write first, next or last.',['Sara sees the puppy with her shoe. → {{last}}','Sara cannot find her shoe. → {{first}}','She looks under the bed and in the box. → {{next}}'],1));
+ mo(76,'Story Words',
+  BK(['hen','egg','chick','hill','wind']),
+  FP('B. More story words. Look at the picture. Write the word.',[['chicken','a little {{hen}}'],['egg','an {{egg}}'],['hatching-chick','a yellow {{chick}}'],['mountain','up the {{hill}}'],['wind-face','a strong {{wind}}']],3),
+  CH('C. Which story is it from? Circle.',[['a kite',['The Red Kite','The Lost Shoe'],0],['a puppy',['The Red Kite','The Lost Shoe'],1],['a chick',['The Hen and the Egg','The Red Kite'],0],['a shoe',['The Lost Shoe','The Hen and the Egg'],0]]));
+ mo(77,'The Hen and the Egg',
+  BK(['egg','days','cracks','chick']),
+  CY('B. Put the story in order. Fill in the words.',[['chicken','The hen sits on her {{egg}}'],['hourglass-done','She sits for many {{days}}'],['egg','Tap, tap! The egg {{cracks}}'],['hatching-chick','Out comes a {{chick}}']]));
+ mo(78,'How Do They Feel?',
+  CN(['smiling-face','crying-face','thinking-face'],'Characters have feelings. They can feel happy, sad, worried or surprised. Look for clues in the story.','Feelings'),
+  CP('B. Look at the face. How does it feel? Circle.',[['smiling-face','This face is ...',0],['crying-face','This face is ...',1],['sleeping-face','This face is ...',2],['hugging-face','This face is ...',0]],['happy','sad','sleepy']),
+  CH('C. How would you feel? Circle.',[['You lose your favourite toy.',['happy','sad'],1],['You get a new kite.',['happy','sad'],0],['Your friend helps you.',['happy','sad'],0]]));
+ mo(79,'Story Sums',
+  WP('More. Read and solve.',['Ali flies 1 kite. Hamza flies 2 kites. {{3}} kites fly in the sky.','The puppy has 4 shoes. Sara takes 2 back. The puppy has {{2}} shoes left.']),
+  CH('B. Circle the answer.',[['1 hen and 4 chicks. How many birds?',['5','4'],0],['5 kites. 2 get stuck in a tree. How many still fly?',['3','7'],0],['The hen has 2 eggs. She lays 1 more. How many eggs?',['3','1'],0]]));
+ dh(80,0,190);
+ mo(80,'My Favourite Story',
+  MA('A. Match the story to its character.',['The Red Kite','The Lost Shoe','The Hen and the Egg'],['Ali','Sara','the hen']),
+  WR('B. Tell one story in three sentences.',['First ________________________________.','Next ________________________________.','Last ________________________________.']));
+ addPages(S,'Reading short stories',[
+  pg('Stories Warm-up ★','Start here if reading stories is new. A grown-up reads the story first, then you read it.','Read a very short story and answer questions.',
+   CN(['open-book','child'],'A story has a beginning, a middle and an end: first, next, last.','Stories'),
+   PA('Tom has a ball. The ball rolls away. Tom looks and looks. He finds it under a chair. Tom is happy.'),
+   CH('A. Circle the answer.',[['Who has a ball?',['Tom','Sara'],0],['What goes wrong?',['the ball rolls away','the ball pops'],0],['How does Tom feel at the end?',['happy','sad'],0]]),
+   BK(['ball','chair','happy']),
+   CY('B. Put the story in order. Fill in the words.',[['soccer-ball','Tom has a {{ball}}'],['chair','He finds it under a {{chair}}'],['smiling-face','Tom is {{happy}}']]),
+   DR('C. Draw Tom and his ball.',60)),
+  pg('Stories Challenge ★★★','Read the story on your own first. A grown-up can help.','Find the character, the order and the feelings in a story.',
+   PA('Hina planted a seed in a pot. Every day she gave it water. One day she saw a small green shoot. Then the plant grew a yellow flower. Hina gave the flower to her Nani. Nani gave Hina a big smile.'),
+   CH('A. Circle the answer.',[['Who planted the seed?',['Hina','Nani'],0],['What did Hina give the seed every day?',['water','milk'],0],['What colour was the flower?',['yellow','red'],0]]),
+   F('B. Write first, next or last.',['Hina gave the flower to Nani. → {{last}}','Hina planted a seed. → {{first}}','A green shoot came up. → {{next}}'],1),
+   CH('C. Spot the mistake. True or false? Circle.',[['Hina gave the seed water every day.',0],['The flower was blue.',1],['Hina kept the flower.',1]],TF),
+   WR('D. How do you think Nani felt? Why?',['Nani felt ________ because ____________________.'])),
+  pg('Topic Test: Stories (1)','A grown-up reads the instructions and marks the test out of 20. The child reads the story.','Check reading a story and finding facts.',
+   SC(20,10,16),
+   PA('Bilal has a little cat called Pip. One day Pip climbed up a tall tree. Pip could not get down. Bilal was worried. Dada got a ladder and helped Pip down. Bilal gave Pip a big hug.'),
+   CH('1. Circle yes or no. (4 marks)',[['Pip is a dog.',1],['Pip climbed a tree.',0],['Bilal was worried.',0],['Ammi helped Pip down.',1]],YN),
+   F('2. Fill in from the story. (4 marks)',['The cat is called {{Pip}}.','Pip climbed a tall {{tree}}.','{{Dada}} got a ladder.','Bilal gave Pip a big {{hug}}.'],2),
+   CH('3. Circle the answer. (2 marks)',[['Who is the story about?',['Bilal and Pip','Sara and her puppy'],0],['Where did Pip go?',['up a tree','under the bed'],0]])),
+  pg('Topic Test: Stories (2)','Add up your marks from both pages. Read the story about Pip again.','Check story order, feelings and story words.',
+   F('4. Write first, next or last. (3 marks)',['Bilal gave Pip a big hug. → {{last}}','Pip climbed up a tall tree. → {{first}}','Dada got a ladder. → {{next}}'],1),
+   CH('5. How did they feel? Circle. (3 marks)',[['Bilal, when Pip was stuck',['worried','happy'],0],['Bilal, at the end',['sad','happy'],1],['Pip, up the tall tree',['scared','happy'],0]]),
+   MA('6. Match the story word to what it means. (2 marks)',['characters','end'],['the people or animals in a story','how a story finishes']),
+   WR('7. Write one sentence about what Pip did. (2 marks)',['____________________________________']),
+   DR('Draw Pip in the tree.',90),
+   HOW),
+  pg('Word Mat: Reading Stories','Keep this mat on the table. Use it when you read a story.','Know story words and the questions to ask.',
+   CN(['open-book','child'],'A story has characters, a place, a problem and an end. It goes in order: beginning, middle, end.','A story'),
+   NO('<b>Story words</b>: character · beginning · middle · end · first · next · last · problem'),
+   NO('<b>Ask</b>: <b>Who</b> is in the story? <b>Where</b> is it? <b>What</b> goes wrong? <b>How</b> is it fixed? <b>How</b> do they feel?'),
+   CN(['smiling-face','crying-face','thinking-face'],'happy · sad · worried · surprised · scared','Feelings words'),
+   CN(['kite','running-shoe','hatching-chick'],'The Red Kite · The Lost Shoe · The Hen and the Egg','Our stories'),
+   DR('Draw your favourite character.',130))]);
+
+ /* ---- D27 word mats: small top-ups ---- */
+ mo(145,'Word Mat: Capital and Small Letters',
+  NO('<b>Sentences with capital letters</b>: My name is Sara. I live in Pakistan. Today is Monday.'),
+  TR('Trace the pairs.',['Aa Bb Dd Ee Gg'],2));
+ mo(150,'Word Mat: Naming and Doing Words',
+  CN(['school','house'],'Places are naming words too: school · house · park · shop · zoo','Places'));
+ mo(160,'Word Mat: Blends bl, cl, fl',
+  NO('<b>Blend sentences</b>: The clown can clap. A fly sat on the blue flag. The black clock is on the wall.'));
+});

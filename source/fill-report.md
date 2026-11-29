@@ -2355,43 +2355,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## kg-english (35 pages)
-- p51 0.29 Sentences with I can / I Can!
-- p52 0.40 Sentences with I can / What Can I Do?
-- p53 0.20 Sentences with I can / Capital I
-- p54 0.20 Sentences with I can / Right Order
-- p55 0.47 Sentences with I can / Can or Cannot?
-- p56 0.34 Sentences with I can / Read About Zain
-- p57 0.30 Sentences with I can / Me or Not Me?
-- p58 0.30 Sentences with I can / Finish the Sentence
-- p59 0.32 Sentences with I can / Count the Words
-- p60 0.38 Sentences with I can / My I Can Sentences
-- p61 0.41 Opposites / What Is an Opposite?
-- p62 0.29 Opposites / Picture Opposites
-- p63 0.47 Opposites / Day and Night
-- p64 0.37 Opposites / Trace the Pairs
-- p65 0.24 Opposites / Which Is It?
-- p66 0.26 Opposites / Finish the Sentence
-- p67 0.26 Opposites / Sort the Words
-- p68 0.34 Opposites / Read and Answer
-- p69 0.32 Opposites / Opposite Sums
-- p70 0.45 Opposites / Draw Opposites
-- p71 0.40 Reading short stories / What Is a Story?
-- p72 0.38 Reading short stories / The Red Kite
-- p73 0.26 Reading short stories / Who, Where, What?
-- p74 0.38 Reading short stories / The Lost Shoe
-- p75 0.56 Reading short stories / Story in Order
-- p76 0.29 Reading short stories / Story Words
-- p77 0.42 Reading short stories / The Hen and the Egg
-- p78 0.20 Reading short stories / How Do They Feel?
-- p79 0.32 Reading short stories / Story Sums
-- p80 0.45 Reading short stories / My Favourite Story
-- p144 0.56 Capital and small letters / Topic Test: Capital and Small (2)
-- p145 0.63 Capital and small letters / Word Mat: Capital and Small Letters
-- p148 0.70 Naming and doing words / Topic Test: Naming and Doing (1)
-- p150 0.66 Naming and doing words / Word Mat: Naming and Doing Words
-- p160 0.69 Blends bl, cl, fl / Word Mat: Blends bl, cl, fl
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -2548,6 +2511,10 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 ## nursery-english (2 pages)
 - p86 0.61 Writing practice / Capital Letter Z and My Name
 - p90 0.65 Writing practice / Story: My Cat
+
+## kg-english (2 pages)
+- p144 0.56 Capital and small letters / Topic Test: Capital and Small (2)
+- p148 0.70 Naming and doing words / Topic Test: Naming and Doing (1)
 
 ## g2-maths (1 pages)
 - p90 0.72 Practice paper / Maths Practice Paper (4)

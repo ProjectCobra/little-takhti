@@ -495,3 +495,187 @@ DEPTH.push(({addPaper})=>{
    WR(...HOWU))
  ],1);
 });
+
+/* D17: Grade 3 Maths topics 1 to 4 (Multiplication and division, Fractions, Bar models, Measurement).
+   Same method as depth_g2.js D13 to D16: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat. */
+DEPTH.push(({addPages})=>{const S='g3-maths';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const MD=['multiply','divide'],AS=['add','subtract'];
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+
+ /* ---- Topic 1: Multiplication and division ---- */
+ mo(1,'Times Tables 3 and 4',
+  CN(['abacus'],'The 3 times table counts in threes: 3, 6, 9, 12. The 4 times table is double the 2 times table: 2 × 6 = 12, so 4 × 6 = 24. Double the 3s to get the 6s, and double the 4s to get the 8s.','Tables that are linked'),
+  BX('B. Count in threes and in fours.',['3|6|{{9}}|12|{{15}}|18|{{21}}|24|{{27}}|30','4|8|{{12}}|16|{{20}}|24|{{28}}|32|{{36}}|40']),
+  F('C. Missing numbers.',['{{7}} × 4 = 28','3 × {{8}} = 24','{{11}} × 3 = 33','4 × {{12}} = 48','{{6}} × 3 = 18','4 × {{9}} = 36'],3),
+  F('D. Double to find the 6s and 8s.',['3 × 7 = 21, so 6 × 7 = {{42}}','4 × 6 = 24, so 8 × 6 = {{48}}','3 × 9 = 27, so 6 × 9 = {{54}}','4 × 8 = 32, so 8 × 8 = {{64}}'],2));
+ mo(2,'Sharing Equally',
+  CN(['cookie'],'Dividing is the opposite of multiplying. If 4 × 6 = 24, then 24 ÷ 4 = 6 and 24 ÷ 6 = 4. Dividing can mean sharing into equal groups, or finding how many groups there are.','Divide with your tables'),
+  FP('C. Share equally. Fill in.',[['cookie','27 biscuits shared by 3 children: {{9}} each'],['red-apple','36 apples in bags of 4: {{9}} bags'],['pencil','21 pencils in 3 pots: {{7}} in each pot'],['egg','40 eggs in boxes of 4: {{10}} boxes']],2),
+  F('D. Write the fact family.',['3 × 8 = 24, 8 × 3 = {{24}}, 24 ÷ 3 = {{8}}, 24 ÷ 8 = {{3}}','4 × 9 = 36, 9 × 4 = {{36}}, 36 ÷ 4 = {{9}}, 36 ÷ 9 = {{4}}'],1),
+  F('E. Missing numbers.',['{{33}} ÷ 3 = 11','{{44}} ÷ 4 = 11','16 ÷ {{4}} = 4','27 ÷ {{3}} = 9'],2));
+ mo(3,'Word Problems',
+  NO('<b>Multiply or divide?</b> Multiply when you know how many groups and how many are in each group. Divide when you know the total and need to find how many in each group, or how many groups.'),
+  WP('B. More problems.',['A cricket team has 11 players. 3 teams have {{33}} players.','A van carries 4 boxes of mangoes on each trip. It makes 7 trips. It carries {{28}} boxes.','36 children sit at tables of 4. They need {{9}} tables.','A pack of 3 juice boxes costs Rs 90. One juice box costs Rs {{30}}.']),
+  CH('C. Multiply or divide? Circle.',[['There are 8 bags of 4 oranges. How many oranges?',0],['30 cards are shared by 3 friends. How many each?',1]],MD));
+ addPages(S,'Multiplication and division',[
+  pg('Multiplication and Division Warm-up ★','Start here if the 3 and 4 times tables are new. Use counters or beans.','Count in 3s and 4s and find totals of equal groups.',
+   CN(['egg'],'Equal groups have the same number in each group. 3 groups of 4 is 4 + 4 + 4 = 12, so 3 × 4 = 12. Sharing 12 into 3 equal groups gives 4 in each group, so 12 ÷ 3 = 4.','Equal groups'),
+   FP('A. Count the groups.',[['red-apple','3 bags of 3 apples: 3 + 3 + 3 = {{9}}'],['bicycle','A tricycle has 3 wheels. 4 tricycles have {{12}} wheels.'],['cat','A cat has 4 legs. 2 cats have {{8}} legs.'],['cookie','5 plates of 4 biscuits: {{20}} biscuits']],2),
+   BX('B. Count on.',['3|6|{{9}}|12|{{15}}','4|8|{{12}}|16|{{20}}']),
+   F('C. Times facts.',['3 × 3 = {{9}}','5 × 4 = {{20}}','10 × 4 = {{40}}'],3),
+   F('D. Share equally.',['6 sweets for 3 children: {{2}} each','12 sweets for 4 children: {{3}} each','15 sweets for 3 children: {{5}} each','20 sweets for 4 children: {{5}} each'],2)),
+  pg('Multiplication and Division Challenge ★★★','Think carefully. Show your thinking.','Reason about multiplying and dividing: spot mistakes, solve puzzles and explain.',
+   CH('A. True or false? Circle.',[['7 × 4 = 28',0],['9 × 3 = 24',1],['4 × 6 is the same as 6 × 4.',0],['36 ÷ 4 = 8',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 8 × 3 = 21. It is {{24}}.','Sara says 32 ÷ 4 = 9. It is {{8}}.','Zain says 6 × 4 = 6 + 4 = 10. It is {{24}}.'],1),
+   F('C. Puzzles.',['I am in the 3 and the 4 times tables. I am less than 20. I am {{12}}.','Divide me by 4 and you get 7. I am {{28}}.','{{6}} × 4 = 8 × 3','3 × {{8}} = 4 × 6 = {{24}}']),
+   WP('D. Think it through.',['Hira has 30 stickers. She puts 4 on each page. She fills {{7}} pages and has {{2}} left over.','Bilal buys 4 pencils at Rs 15 each and 3 erasers at Rs 10 each. He pays Rs {{90}}.'])),
+  pg('Topic Test: Multiplication and division (1)','Answer every question. Ask a grown-up to mark it out of 44.','Check times facts, division facts, missing numbers and fact families.',
+   SC(44,22,34),
+   F('1. Times facts. (8 marks)',['6 × 3 = {{18}}','7 × 4 = {{28}}','9 × 3 = {{27}}','8 × 4 = {{32}}','4 × 3 = {{12}}','12 × 4 = {{48}}','11 × 3 = {{33}}','6 × 4 = {{24}}'],4),
+   F('2. Divide. (6 marks)',['21 ÷ 3 = {{7}}','36 ÷ 4 = {{9}}','24 ÷ 3 = {{8}}','16 ÷ 4 = {{4}}','30 ÷ 3 = {{10}}','40 ÷ 4 = {{10}}'],3),
+   F('3. Missing numbers. (4 marks)',['{{9}} × 4 = 36','3 × {{5}} = 15','{{28}} ÷ 4 = 7','27 ÷ {{3}} = 9'],2),
+   F('4. Write the fact family. (6 marks: 1 for each box)',['3 × 6 = 18, 6 × 3 = {{18}}, 18 ÷ 3 = {{6}}, 18 ÷ 6 = {{3}}','4 × 7 = 28, 7 × 4 = {{28}}, 28 ÷ 4 = {{7}}, 28 ÷ 7 = {{4}}'],1),
+   BX('5. Count on. (4 marks)',['12|15|18|{{21}}|{{24}}','20|24|28|{{32}}|{{36}}'])),
+  pg('Topic Test: Multiplication and division (2)','Answer every question. Add up your marks from both pages.','Check choosing multiply or divide, word problems and spotting mistakes.',
+   CH('6. Multiply or divide? Circle. (4 marks)',[['6 boxes of 4 cakes. How many cakes?',0],['24 pens shared by 3 children. How many each?',1],['How many groups of 4 in 32?',1],['A triangle has 3 sides. How many sides on 7 triangles?',0]],MD),
+   WP('7. Word problems. (8 marks: 2 each)',['A flower has 4 petals. 8 flowers have {{32}} petals.','27 children make teams of 3. There are {{9}} teams.','Ammi buys 3 dozen eggs. A dozen is 12. She buys {{36}} eggs.','Rs 40 is shared by 4 children. Each gets Rs {{10}}.']),
+   F('8. Spot the mistake. Write the right answer. (4 marks: 2 each)',['Hina says 7 × 3 = 24. It is {{21}}.','Ali says 36 ÷ 3 = 11. It is {{12}}.'],1),
+   HOW),
+  pg('Word Mat: Multiplication and division','Keep this mat on the table while you work. Say the tables out loud.','Know the 3, 4, 6 and 8 times tables and the words for multiplying and dividing.',
+   TB([1,2,3,4,5,6,7,8,9,10].map(n=>[`${n} × 3 = <b>${n*3}</b>`,`${n} × 4 = <b>${n*4}</b>`,`${n} × 6 = <b>${n*6}</b>`,`${n} × 8 = <b>${n*8}</b>`]),['3 times table','4 times table','6 times table','8 times table']),
+   NO('<b>Fact family</b>: 3 × 4 = 12 &nbsp;·&nbsp; 4 × 3 = 12 &nbsp;·&nbsp; 12 ÷ 3 = 4 &nbsp;·&nbsp; 12 ÷ 4 = 3'),
+   NO('<b>Tips</b><br>1. Turn it around: 3 × 8 = 8 × 3.<br>2. The 6s are double the 3s. The 8s are double the 4s.<br>3. Check a division by multiplying: 28 ÷ 4 = 7 because 7 × 4 = 28.<br>4. Divide means share equally or make equal groups.'),
+   NO('<b>Maths words</b>: <b>multiply</b> · <b>times</b> · <b>product</b> · <b>groups of</b> · <b>divide</b> · <b>share</b> · <b>equal groups</b> · <b>fact family</b> · <b>inverse</b> · <b>left over</b>'),
+   BK(['multiply','product','divide','share','equal','fact family','inverse','left over']))]);
+
+ /* ---- Topic 2: Fractions ---- */
+ mo(4,'Halves, Thirds, Quarters',
+  CN(['pizza'],'A fraction is an equal part of a whole. The bottom number (the denominator) tells how many equal parts. The top number (the numerator) tells how many parts we take. ¾ means 3 of 4 equal parts.','Equal parts'),
+  F('B. Fill in.',['In ¾ the numerator is {{3}} and the denominator is {{4}}.','A shape cut into 5 equal parts: each part is one {{fifth}}.','{{2}} quarters make one half.','{{3}} thirds make one whole.'],1));
+ mo(5,'Fraction of a Number',
+  CN(['cookie'],'To find a unit fraction of a number, divide by the bottom number: ¼ of 20 = 20 ÷ 4 = 5. To find ¾ of 20, find ¼ first, then multiply by 3: 5 × 3 = 15.','Fractions of amounts'),
+  F('B. Find the fraction.',['⅕ of 25 = {{5}}','⅒ of 50 = {{5}}','⅙ of 18 = {{3}}','⅛ of 32 = {{4}}','⅓ of 30 = {{10}}','¼ of 36 = {{9}}'],3),
+  F('C. Find more than one part.',['¾ of 12 = {{9}}','⅔ of 15 = {{10}}','¾ of 40 = {{30}}','⅖ of 20 = {{8}}'],2),
+  FP('D. Look and solve.',[['red-apple','¼ of 16 apples are red: {{4}}'],['cookie','⅓ of 24 biscuits are eaten: {{8}}'],['balloon','½ of 18 balloons pop: {{9}}'],['pencil','⅕ of 30 pencils are blue: {{6}}']],2));
+ mo(6,'Compare Fractions',
+  CN(['pizza'],'When the top numbers are the same, the fraction with the smaller bottom number is bigger: ½ is bigger than ¼ because halves are bigger pieces. When the bottom numbers are the same, compare the top numbers: ¾ is bigger than ¼.','Comparing fractions'),
+  F('C. Write > or <.',['⅕ {{<}} ⅓','⅝ {{>}} ⅜','½ {{>}} ⅙','⅖ {{<}} ⅘','¼ {{<}} ½','⅞ {{>}} ⅛'],3),
+  F('D. Order from smallest to greatest.',['½, ¼, ⅓ → {{¼, ⅓, ½}}','⅗, ⅕, ⅘ → {{⅕, ⅗, ⅘}}'],1));
+ addPages(S,'Fractions',[
+  pg('Fractions Warm-up ★','Start here if fractions are new. Fold a sheet of paper to help you.','Name halves, thirds and quarters and find half and a quarter of small numbers.',
+   CN(['flatbread'],'Cut a roti into 2 equal parts: each part is a half (½). 3 equal parts: each is a third (⅓). 4 equal parts: each is a quarter (¼). The parts must be the same size.','Halves, thirds and quarters'),
+   FR('A. Write the fraction that is shaded.',[[2,1,'rect'],[4,1,'circle'],[3,1,'circle'],[4,3,'rect']]),
+   F('B. Half of the number.',['½ of 4 = {{2}}','½ of 8 = {{4}}','½ of 10 = {{5}}','½ of 14 = {{7}}','½ of 20 = {{10}}','½ of 6 = {{3}}'],3),
+   F('C. A quarter of the number.',['¼ of 4 = {{1}}','¼ of 8 = {{2}}','¼ of 12 = {{3}}','¼ of 16 = {{4}}'],2),
+   CH('D. Circle the bigger part.',[['',['½','¼'],0],['',['⅓','½'],1]])),
+  pg('Fractions Challenge ★★★','Think carefully. Show your thinking.','Reason about fractions: spot mistakes, compare and solve puzzles.',
+   CH('A. True or false? Circle.',[['¼ is bigger than ⅓.',1],['¾ of 8 is 6.',0],['Two halves make one whole.',0],['⅕ of 20 is 5.',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says ⅓ of 21 is 3. It is {{7}}.','Sara says ⅛ is bigger than ½ because 8 is bigger than 2. The bigger fraction is {{½}}.','Zain says ¾ of 16 is 4. It is {{12}}.'],1),
+   F('C. Puzzles.',['¼ of me is 6. I am {{24}}.','⅓ of me is 5. I am {{15}}.','½ of 30 = ⅓ of {{45}}','¼ of 20 = ½ of {{10}}']),
+   WP('D. Think it through.',['Hamza has 24 marbles. He gives ¼ to Ali and ⅓ to Sara. He gives away {{14}} marbles and keeps {{10}}.','A ribbon is 40 cm long. Hina uses ⅗ of it. She uses {{24}} cm.'])),
+  pg('Topic Test: Fractions (1)','Answer every question. Ask a grown-up to mark it out of 34.','Check naming fractions, the parts of a fraction and fractions of numbers.',
+   SC(34,17,27),
+   FR('1. Write the fraction that is shaded. (4 marks)',[[3,2,'rect'],[8,5,'circle'],[6,4,'rect'],[5,3,'circle']]),
+   F('2. Fill in. (4 marks)',['In ⅝ the denominator is {{8}}.','In ⅗ the numerator is {{3}}.','{{4}} quarters make one whole.','{{2}} halves make one whole.'],2),
+   F('3. Find the fraction. (6 marks)',['½ of 18 = {{9}}','⅓ of 27 = {{9}}','¼ of 28 = {{7}}','⅕ of 35 = {{7}}','⅒ of 90 = {{9}}','⅙ of 24 = {{4}}'],3),
+   F('4. Find more than one part. (4 marks)',['¾ of 16 = {{12}}','⅔ of 21 = {{14}}','⅖ of 15 = {{6}}','¾ of 100 = {{75}}'],2)),
+  pg('Topic Test: Fractions (2)','Answer every question. Add up your marks from both pages.','Check comparing and ordering fractions and fraction word problems.',
+   F('5. Write > or <. (4 marks)',['⅓ {{>}} ¼','⅖ {{<}} ⅗','⅙ {{<}} ½','⅞ {{>}} ⅝'],2),
+   F('6. Order from smallest to greatest. (2 marks)',['⅓, ⅛, ½ → {{⅛, ⅓, ½}}','¾, ¼, ½ → {{¼, ½, ¾}}'],1),
+   WP('7. Word problems. (8 marks: 2 each)',['A bag has 20 sweets. ¼ of them are red. {{5}} sweets are red.','A pizza has 8 slices. Ali eats 3 slices. He eats {{⅜}} of the pizza.','There are 30 children. ⅔ of them like cricket. {{20}} children like cricket.','Abbu has Rs 900. He saves ⅓ of it. He saves Rs {{300}}.']),
+   CH('8. Circle the right answer. (2 marks)',[['Which is the biggest?',['⅕','½','⅛'],1],['Which is equal to one whole?',['⅔','⅗','4/4'],2]]),
+   HOW),
+  pg('Word Mat: Fractions','Keep this mat on the table while you work. Read the words together.','Know fraction names and how to find a fraction of a number.',
+   CN(['pizza'],'A fraction is an equal part of a whole. ¾ means the whole is cut into 4 equal parts and we take 3 of them. The top number is the numerator. The bottom number is the denominator.','What a fraction means'),
+   TB([['½','one half','2'],['⅓','one third','3'],['¼','one quarter','4'],['⅕','one fifth','5'],['⅙','one sixth','6'],['⅛','one eighth','8'],['⅒','one tenth','10']],['fraction','we say','equal parts in the whole']),
+   NO('<b>Example</b>: ¾ of 20. First find ¼: 20 ÷ 4 = 5. Then take 3 quarters: 5 × 3 = 15. So ¾ of 20 = 15.'),
+   NO('<b>Tips</b><br>1. The parts must be equal.<br>2. Same top number: the smaller bottom number is the bigger fraction (½ &gt; ¼).<br>3. Same bottom number: the bigger top number is the bigger fraction (¾ &gt; ¼).'),
+   NO('<b>Maths words</b>: <b>fraction</b> · <b>whole</b> · <b>equal parts</b> · <b>half</b> · <b>third</b> · <b>quarter</b> · <b>numerator</b> · <b>denominator</b> · <b>compare</b> · <b>order</b>'),
+   BK(['fraction','whole','equal parts','half','third','quarter','numerator','denominator']))]);
+
+ /* ---- Topic 3: Bar models ---- */
+ mo(7,'Part-Whole Bar Models',
+  CN(['abacus'],'A bar model shows the whole and its parts. Whole = part + part. If the whole is missing, add the parts. If a part is missing, take the other part away from the whole.','Parts and the whole'),
+  WP('B. Draw a bar model, then solve.',['A school has 236 boys and 258 girls. There are {{494}} children.','A tank holds 600 litres. 245 litres are used. {{355}} litres are left.']));
+ mo(8,'Comparison Problems',
+  CN(['straight-ruler'],'In a comparison bar model we draw two bars, one under the other. The extra bit on the longer bar is the difference: bigger − smaller.','Comparing with bars'),
+  WP('B. More problems.',['Hamza scored 68 runs. Ali scored 29 fewer. Ali scored {{39}} runs.','A pencil costs Rs 45. A pen costs Rs 30 more. The pen costs Rs {{75}}.','Zara has 125 stickers. Hira has 160. Hira has {{35}} more.']),
+  CH('C. Add or subtract? Circle.',[['Sara has 40 beads. Hina has 15 more. How many does Hina have?',0],['A blue bag costs Rs 300. A red bag costs Rs 80 less. How much is the red bag?',1],['Ali is 132 cm tall. Bilal is 118 cm. How much taller is Ali?',1]],AS));
+ mo(9,'Two-Step Problems',
+  NO('<b>Two steps</b>: first find the number you need, then use it to answer the question. Draw a bar model for each step.'),
+  WP('B. More problems.',['A farmer has 120 sheep and 85 goats. He sells 60 animals. He has {{145}} animals left.','Ali has Rs 500. He buys a book for Rs 180 and a pen for Rs 95. He has Rs {{225}} left.','4 boxes have 25 apples each. 18 apples are bad. {{82}} apples are good.','A bus has 45 seats. 28 people get on, then 9 more. {{8}} seats are empty.']));
+ addPages(S,'Bar models',[
+  pg('Bar Models Warm-up ★','Start here if bar models are new. Use two strips of paper to help you.','Find the whole or a missing part with small numbers.',
+   CN(['abacus'],'The long bar is the whole. It is split into parts. 6 and 4 are the parts and 10 is the whole: 6 + 4 = 10, 10 − 4 = 6 and 10 − 6 = 4.','Whole and parts'),
+   BR('A. Find the missing number.',[[6,4,10,2],[12,8,20,1],[15,5,20,0],[30,20,50,2]]),
+   F('B. Fill in.',['Parts 7 and 3. Whole: {{10}}','Parts 25 and 25. Whole: {{50}}','Whole 15, one part 9. Other part: {{6}}','Whole 40, one part 10. Other part: {{30}}'],2),
+   WP('C. Think it through.',['Ali has 8 red cars and 6 blue cars. He has {{14}} cars.'])),
+  pg('Bar Models Challenge ★★★','Think carefully. Draw a bar model for every question.','Solve harder bar model problems with more than one step.',
+   CH('A. True or false? Circle.',[['If the whole is 80 and one part is 35, the other part is 45.',0],['The difference between 150 and 90 is 70.',1],['Whole = part + part.',0]],TF),
+   WP('B. Think it through.',['Sara and Hina have 90 stickers in all. Sara has 20 more than Hina. Hina has {{35}} stickers and Sara has {{55}}.','A red ribbon is 3 times as long as a blue ribbon. The blue ribbon is 15 cm. The red ribbon is {{45}} cm.','A book costs Rs 250. A bag costs Rs 150 more than the book. Together they cost Rs {{650}}.','Ali had some marbles. He won 24 and lost 9. Now he has 50. He started with {{35}}.']),
+   F('C. Spot the mistake. Write it right.',['Zain: "Whole 300, part 120, so the other part is 420." It is {{180}}.','Hira: "Ali has 40, Bilal has 15 fewer, so Bilal has 55." It is {{25}}.'],1)),
+  pg('Topic Test: Bar models (1)','Answer every question. Ask a grown-up to mark it out of 32.','Check finding the whole, a missing part and the difference.',
+   SC(32,16,25),
+   BR('1. Find the missing number. (3 marks)',[[340,160,500,2],[275,125,400,0],[150,450,600,1]]),
+   F('2. Write the number sentence. (4 marks: 2 each)',['Parts 340 and 160: 340 + 160 = {{500}}','Whole 400, one part 125: 400 − 125 = {{275}}'],1),
+   WP('3. Find the difference. Draw a bar model to help. (9 marks: 3 each)',['Ali has 95 cards and Sara has 60. Ali has {{35}} more.','A tree is 450 cm. A pole is 300 cm. The tree is {{150}} cm taller.','Hamza scored 72 runs and Zain scored 48. The difference is {{24}} runs.'])),
+  pg('Topic Test: Bar models (2)','Answer every question. Add up your marks from both pages.','Check comparison and two-step problems.',
+   CH('4. Add or subtract? Circle. (4 marks)',[['Hira has 30 beads. Sara has 12 more. How many does Sara have?',0],['A pen is Rs 60. A pencil is Rs 25 less. How much is the pencil?',1],['How many more is 85 than 50?',1],['A bus has 26 boys and 19 girls. How many children?',0]],AS),
+   WP('5. Two-step problems. (12 marks: 3 each)',['A shop had 200 eggs. It sold 75 in the morning and 60 in the afternoon. {{65}} eggs are left.','Ali buys 2 books at Rs 120 each. He pays with Rs 500. His change is Rs {{260}}.','There are 6 rows of 8 chairs. 13 chairs are empty. {{35}} people are sitting.','Sara has 45 stickers. Hina has 15 more than Sara. Together they have {{105}} stickers.']),
+   HOW),
+  pg('Word Mat: Bar models','Keep this mat on the table while you work. Read the words together.','Know the two kinds of bar model and the words that go with them.',
+   CN(['abacus'],'Part-whole: one long bar is the whole, split into parts. Whole = part + part. Comparison: two bars, one under the other. The extra bit on the longer bar is the difference.','Two kinds of bar model'),
+   NO('<b>Part-whole example</b>: 400 + 300 = 700, so 700 − 400 = 300 and 700 − 300 = 400.<br><b>Comparison example</b>: Ali has 85 and Sara has 60. The difference is 85 − 60 = 25. Ali has 25 more and Sara has 25 fewer.'),
+   NO('<b>Steps</b><br>1. Read the problem twice.<br>2. Draw the bars. Write the numbers you know.<br>3. Put a ? on the part you need to find.<br>4. Add to find a whole. Subtract to find a part or a difference.<br>5. Check that your answer makes sense.'),
+   NO('<b>Maths words</b>: <b>bar model</b> · <b>whole</b> · <b>part</b> · <b>total</b> · <b>difference</b> · <b>more than</b> · <b>fewer than</b> · <b>compare</b> · <b>two-step</b> · <b>check</b>'),
+   BK(['bar model','whole','part','total','difference','more than','fewer than','two-step']),
+   DR('Draw a bar model for 300 + 200 = 500. Mark the whole and the parts.',90))]);
+
+ /* ---- Topic 4: Measurement ---- */
+ mo(10,'Units of Length',
+  CN(['straight-ruler'],'We measure short things in millimetres (mm) and centimetres (cm), and longer things in metres (m). Long journeys are in kilometres (km). 10 mm = 1 cm.','Units of length'),
+  F('B. Convert.',['4 cm = {{40}} mm','60 mm = {{6}} cm','1 m 50 cm = {{150}} cm','250 cm = {{2}} m {{50}} cm','2 km 500 m = {{2500}} m','4500 m = {{4}} km {{500}} m'],2),
+  CH('C. Which unit would you use? Circle.',[['the length of an ant',['mm','km'],0],['the height of a door',['m','km'],0],['Lahore to Karachi',['m','km'],1],['the length of a pencil',['cm','km'],0]]),
+  F('D. Write >, < or =.',['1 m {{=}} 100 cm','3 km {{>}} 300 m','45 mm {{<}} 5 cm','120 cm {{<}} 2 m'],2));
+ mo(11,'Mass and Capacity',
+  CN(['balance-scale','droplet'],'Mass is how heavy something is: grams (g) and kilograms (kg). Capacity is how much a container holds: millilitres (ml) and litres.','Mass and capacity'),
+  F('B. Convert.',['1 kg 250 g = {{1250}} g','3500 g = {{3}} kg {{500}} g','2 litres 300 ml = {{2300}} ml','1750 ml = {{1}} litre {{750}} ml','a quarter of a kilogram = {{250}} g','6 kg = {{6000}} g'],2),
+  CP('C. Grams or kilograms? Circle.',[['banana','a banana',0],['watermelon','a watermelon',1],['pencil','a pencil',0],['elephant','a baby elephant',1]],['g','kg']));
+ mo(12,'Measurement Problems',
+  NO('<b>Same units first.</b> Before you add or subtract measures, change them to the same unit. 1 m + 40 cm = 100 cm + 40 cm = 140 cm.'),
+  WP('B. More problems.',['A ribbon is 2 m long. Sara cuts off 75 cm. {{125}} cm is left.','A bag of flour has a mass of 5 kg. Ammi uses 1500 g. {{3500}} g is left.','A bottle holds 1 litre. Ali pours out 4 glasses of 200 ml. {{200}} ml is left.','School is 1 km 200 m from Hina\'s home. She walks there and back. She walks {{2400}} m.']),
+  F('C. Add or subtract the measures.',['3 kg 400 g + 2 kg 300 g = {{5}} kg {{700}} g','5 m 80 cm − 2 m 30 cm = {{3}} m {{50}} cm','1 litre 500 ml + 750 ml = {{2}} litres {{250}} ml'],1));
+ addPages(S,'Measurement',[
+  pg('Measurement Warm-up ★','Start here if units are new. Look at a ruler, a scale and a jug.','Know the units and change whole metres, kilograms and litres.',
+   CN(['straight-ruler','balance-scale','droplet'],'Length: cm and m. Mass: g and kg. Capacity: ml and litres. 100 cm = 1 m, 1000 g = 1 kg and 1000 ml = 1 litre.','Units we use'),
+   F('A. Convert.',['1 m = {{100}} cm','2 m = {{200}} cm','1 kg = {{1000}} g','2 kg = {{2000}} g','1 litre = {{1000}} ml','3 litres = {{3000}} ml'],3),
+   CP('B. Which unit? Circle.',[['pencil','length of a pencil',0],['watermelon','mass of a watermelon',1],['bucket','water in a bucket',2],['bed','length of a bed',3]],['cm','kg','litres','m']),
+   F('C. Add.',['20 cm + 30 cm = {{50}} cm','2 kg + 3 kg = {{5}} kg','500 ml + 500 ml = {{1000}} ml','1 m + 1 m = {{2}} m'],2),
+   WP('D. Think it through.',['Ali is 120 cm tall. His sister is 10 cm shorter. She is {{110}} cm tall.'])),
+  pg('Measurement Challenge ★★★','Think carefully. Change to the same unit first.','Reason about measures: compare, convert and solve harder problems.',
+   CH('A. True or false? Circle.',[['1 km is longer than 900 m.',0],['2500 g is less than 2 kg.',1],['Half a litre is 500 ml.',0],['15 mm is longer than 2 cm.',1]],TF),
+   F('B. Order from smallest to largest.',['1 m, 90 cm, 150 cm → {{90 cm, 1 m, 150 cm}}','2 kg, 1500 g, 2500 g → {{1500 g, 2 kg, 2500 g}}'],1),
+   F('C. Spot the mistake. Write it right.',['Sara says 3 m 5 cm = 35 cm. It is {{305}} cm.','Ali says 4 kg 50 g = 4500 g. It is {{4050}} g.'],1),
+   WP('D. Think it through.',['A jug holds 2 litres. A glass holds 250 ml. The jug fills {{8}} glasses.','A box has a mass of 1 kg 200 g. 3 boxes have a mass of {{3}} kg {{600}} g.','A race is 1 km. Hamza has run 650 m. He has {{350}} m to go.']),
+   WR('E. Explain. How do you change 3 km 40 m into metres?',['______________________________________________________'])),
+  pg('Topic Test: Measurement (1)','Answer every question. Ask a grown-up to mark it out of 34.','Check converting units of length, mass and capacity.',
+   SC(34,17,27),
+   F('1. Convert length. (6 marks)',['5 cm = {{50}} mm','3 m = {{300}} cm','2 m 45 cm = {{245}} cm','6 km = {{6000}} m','80 mm = {{8}} cm','1 km 300 m = {{1300}} m'],3),
+   F('2. Convert mass and capacity. (6 marks)',['4 kg = {{4000}} g','2 kg 600 g = {{2600}} g','7000 g = {{7}} kg','5 litres = {{5000}} ml','1 litre 250 ml = {{1250}} ml','half a litre = {{500}} ml'],3),
+   CH('3. Which unit would you use? Circle. (4 marks)',[['the mass of a bag of rice',['g','kg'],1],['the water in a cup',['ml','litres'],0],['the length of a ladybird',['mm','m'],0],['Islamabad to Lahore',['m','km'],1]])),
+  pg('Topic Test: Measurement (2)','Answer every question. Add up your marks from both pages.','Check comparing measures and measurement word problems.',
+   F('4. Write >, < or =. (4 marks)',['250 cm {{>}} 2 m','1 kg {{=}} 1000 g','800 ml {{<}} 1 litre','35 mm {{<}} 4 cm'],2),
+   WP('5. Word problems. (10 marks: 2 each)',['A rope is 5 m long. 1 m 60 cm is cut off. {{340}} cm is left.','Ammi buys 2 kg of rice and 750 g of lentils. Together they weigh {{2750}} g.','A bottle has 1500 ml of juice. 3 glasses of 300 ml are poured. {{600}} ml is left.','Bilal cycles 2 km 300 m in the morning and 1 km 700 m in the evening. He cycles {{4}} km.','A bag of sugar is 1 kg. Ammi shares it into 4 equal bags. Each bag is {{250}} g.']),
+   F('6. Spot the mistake. (4 marks: 2 each)',['Ali says 2 m 8 cm = 280 cm. It is {{208}} cm.','Hina says 3 litres 50 ml = 350 ml. It is {{3050}} ml.'],1),
+   HOW),
+  pg('Word Mat: Measurement','Keep this mat on the table while you work. Read the words together.','Know the units of length, mass and capacity and how to change them.',
+   CN(['straight-ruler','balance-scale','droplet'],'Length tells how long or tall. Mass tells how heavy. Capacity tells how much a container holds. Change to the same unit before you add, subtract or compare.','Measures'),
+   TB([['length','mm, cm, m, km','10 mm = 1 cm · 100 cm = 1 m · 1000 m = 1 km'],['mass','g, kg','1000 g = 1 kg · 500 g = half a kilogram'],['capacity','ml, litres','1000 ml = 1 litre · 500 ml = half a litre']],['measure','units','facts']),
+   NO('<b>Example</b>: 2 m 35 cm = 200 cm + 35 cm = 235 cm.<br><b>Example</b>: 3250 g = 3000 g + 250 g = 3 kg 250 g.'),
+   NO('<b>Tips</b><br>1. Kilo means 1000: 1 kilogram = 1000 grams, 1 kilometre = 1000 metres.<br>2. Milli means a thousandth: 1000 ml = 1 litre.<br>3. A zero holds a place: 2 m 5 cm is 205 cm, not 25 cm.<br>4. Read the scale carefully and write the unit with your answer.'),
+   NO('<b>Maths words</b>: <b>length</b> · <b>height</b> · <b>mass</b> · <b>capacity</b> · <b>millimetre</b> · <b>centimetre</b> · <b>metre</b> · <b>kilometre</b> · <b>gram</b> · <b>kilogram</b> · <b>millilitre</b> · <b>litre</b> · <b>convert</b>'),
+   BK(['length','mass','capacity','metre','kilogram','litre','convert','unit']))]);
+});

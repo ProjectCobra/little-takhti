@@ -1716,88 +1716,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p80 0.37 Using a tablet camera safely / My Photo Rules
 - p84 0.65 Practice paper / ICT Practice Paper (4)
 
-## g3-maths (80 pages)
-- p1 0.14 Multiplication and division / Times Tables 3 and 4
-- p2 0.23 Multiplication and division / Sharing Equally
-- p3 0.22 Multiplication and division / Word Problems
-- p4 0.46 Fractions / Halves, Thirds, Quarters
-- p5 0.14 Fractions / Fraction of a Number
-- p6 0.34 Fractions / Compare Fractions
-- p7 0.52 Bar models / Part-Whole Bar Models
-- p8 0.24 Bar models / Comparison Problems
-- p9 0.24 Bar models / Two-Step Problems
-- p10 0.20 Measurement / Units of Length
-- p11 0.20 Measurement / Mass and Capacity
-- p12 0.19 Measurement / Measurement Problems
-- p13 0.37 Data handling / Pictograph
-- p14 0.34 Data handling / Tally Marks
-- p15 0.25 Data handling / Bar Graph Questions
-- p16 0.25 Angles and perimeter / Right Angles
-- p17 0.19 Angles and perimeter / Perimeter
-- p18 0.30 Angles and perimeter / Lines
-- p19 0.14 Place value to 10,000 / Thousands, Hundreds, Tens, Ones
-- p20 0.14 Place value to 10,000 / Number Words
-- p21 0.24 Place value to 10,000 / Compare and Order
-- p22 0.09 Adding and subtracting big numbers / Add with Carrying
-- p23 0.09 Adding and subtracting big numbers / Subtract with Borrowing
-- p24 0.14 Adding and subtracting big numbers / Word Problems
-- p25 0.20 Time and timetables / a.m. and p.m.
-- p26 0.19 Time and timetables / How Long?
-- p27 0.20 Time and timetables / Train Timetable
-- p28 0.20 Money and bills / Read the Bill
-- p29 0.14 Money and bills / Multiply Money
-- p30 0.10 Money and bills / Best Buy
-- p31 0.33 Multiplying 2-digit numbers / Multiplying by 10
-- p32 0.20 Multiplying 2-digit numbers / Multiples of 10
-- p33 0.25 Multiplying 2-digit numbers / Split It Up
-- p34 0.25 Multiplying 2-digit numbers / The Grid Method
-- p35 0.33 Multiplying 2-digit numbers / Column Method
-- p36 0.28 Multiplying 2-digit numbers / Two 2-digit Numbers
-- p37 0.39 Multiplying 2-digit numbers / Picture Problems
-- p38 0.47 Multiplying 2-digit numbers / Word Problems
-- p39 0.28 Multiplying 2-digit numbers / Estimate First
-- p40 0.39 Multiplying 2-digit numbers / Number Detective
-- p41 0.36 Long division basics / Sharing and Grouping
-- p42 0.25 Long division basics / Fact Families
-- p43 0.33 Long division basics / Remainders
-- p44 0.20 Long division basics / Dividing Tens
-- p45 0.25 Long division basics / Split It Up
-- p46 0.36 Long division basics / Short Division
-- p47 0.42 Long division basics / Picture Problems
-- p48 0.52 Long division basics / Word Problems
-- p49 0.28 Long division basics / Check by Multiplying
-- p50 0.39 Long division basics / Number Detective
-- p51 0.43 Equivalent fractions / Fractions Are Equal Parts
-- p52 0.33 Equivalent fractions / Same Amount, Different Names
-- p53 0.40 Equivalent fractions / The Fraction Wall
-- p54 0.26 Equivalent fractions / Multiply Top and Bottom
-- p55 0.26 Equivalent fractions / Simplify It
-- p56 0.36 Equivalent fractions / Picture Fractions
-- p57 0.30 Equivalent fractions / Fractions of Amounts
-- p58 0.35 Equivalent fractions / Compare Fractions
-- p59 0.43 Equivalent fractions / Word Problems
-- p60 0.51 Equivalent fractions / Fraction Challenge
-- p61 0.41 Area and perimeter / What Is Perimeter?
-- p62 0.23 Area and perimeter / Add the Sides
-- p63 0.41 Area and perimeter / What Is Area?
-- p64 0.26 Area and perimeter / Rows Times Columns
-- p65 0.37 Area and perimeter / Area or Perimeter?
-- p66 0.42 Area and perimeter / Real-Life Measuring
-- p67 0.36 Area and perimeter / Find the Missing Side
-- p68 0.51 Area and perimeter / Same Area, Different Shape
-- p69 0.47 Area and perimeter / Word Problems
-- p70 0.46 Area and perimeter / Design a Garden
-- p71 0.39 Roman numerals / Numbers from Rome
-- p72 0.31 Roman numerals / Adding Letters
-- p73 0.28 Roman numerals / Taking Away
-- p74 0.53 Roman numerals / Roman Rules
-- p75 0.33 Roman numerals / Write in Roman Numerals
-- p76 0.36 Roman numerals / Roman Numerals Around Us
-- p77 0.30 Roman numerals / Which Is Bigger?
-- p78 0.36 Roman numerals / Spot the Mistake
-- p79 0.47 Roman numerals / Word Problems
-- p80 0.42 Roman numerals / My Roman Numerals
-
 ## g3-social (80 pages)
 - p1 0.30 Our government / What Does Government Do?
 - p2 0.31 Our government / Levels of Government
@@ -2601,6 +2519,76 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p68 0.37 واحد اور جمع / صحیح لفظ چنیں
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
+
+## g3-maths (68 pages)
+- p13 0.37 Data handling / Pictograph
+- p14 0.34 Data handling / Tally Marks
+- p15 0.25 Data handling / Bar Graph Questions
+- p16 0.25 Angles and perimeter / Right Angles
+- p17 0.19 Angles and perimeter / Perimeter
+- p18 0.30 Angles and perimeter / Lines
+- p19 0.14 Place value to 10,000 / Thousands, Hundreds, Tens, Ones
+- p20 0.14 Place value to 10,000 / Number Words
+- p21 0.24 Place value to 10,000 / Compare and Order
+- p22 0.09 Adding and subtracting big numbers / Add with Carrying
+- p23 0.09 Adding and subtracting big numbers / Subtract with Borrowing
+- p24 0.14 Adding and subtracting big numbers / Word Problems
+- p25 0.20 Time and timetables / a.m. and p.m.
+- p26 0.19 Time and timetables / How Long?
+- p27 0.20 Time and timetables / Train Timetable
+- p28 0.20 Money and bills / Read the Bill
+- p29 0.14 Money and bills / Multiply Money
+- p30 0.10 Money and bills / Best Buy
+- p31 0.33 Multiplying 2-digit numbers / Multiplying by 10
+- p32 0.20 Multiplying 2-digit numbers / Multiples of 10
+- p33 0.25 Multiplying 2-digit numbers / Split It Up
+- p34 0.25 Multiplying 2-digit numbers / The Grid Method
+- p35 0.33 Multiplying 2-digit numbers / Column Method
+- p36 0.28 Multiplying 2-digit numbers / Two 2-digit Numbers
+- p37 0.39 Multiplying 2-digit numbers / Picture Problems
+- p38 0.47 Multiplying 2-digit numbers / Word Problems
+- p39 0.28 Multiplying 2-digit numbers / Estimate First
+- p40 0.39 Multiplying 2-digit numbers / Number Detective
+- p41 0.36 Long division basics / Sharing and Grouping
+- p42 0.25 Long division basics / Fact Families
+- p43 0.33 Long division basics / Remainders
+- p44 0.20 Long division basics / Dividing Tens
+- p45 0.25 Long division basics / Split It Up
+- p46 0.36 Long division basics / Short Division
+- p47 0.42 Long division basics / Picture Problems
+- p48 0.52 Long division basics / Word Problems
+- p49 0.28 Long division basics / Check by Multiplying
+- p50 0.39 Long division basics / Number Detective
+- p51 0.43 Equivalent fractions / Fractions Are Equal Parts
+- p52 0.33 Equivalent fractions / Same Amount, Different Names
+- p53 0.40 Equivalent fractions / The Fraction Wall
+- p54 0.26 Equivalent fractions / Multiply Top and Bottom
+- p55 0.26 Equivalent fractions / Simplify It
+- p56 0.36 Equivalent fractions / Picture Fractions
+- p57 0.30 Equivalent fractions / Fractions of Amounts
+- p58 0.35 Equivalent fractions / Compare Fractions
+- p59 0.43 Equivalent fractions / Word Problems
+- p60 0.51 Equivalent fractions / Fraction Challenge
+- p61 0.41 Area and perimeter / What Is Perimeter?
+- p62 0.23 Area and perimeter / Add the Sides
+- p63 0.41 Area and perimeter / What Is Area?
+- p64 0.26 Area and perimeter / Rows Times Columns
+- p65 0.37 Area and perimeter / Area or Perimeter?
+- p66 0.42 Area and perimeter / Real-Life Measuring
+- p67 0.36 Area and perimeter / Find the Missing Side
+- p68 0.51 Area and perimeter / Same Area, Different Shape
+- p69 0.47 Area and perimeter / Word Problems
+- p70 0.46 Area and perimeter / Design a Garden
+- p71 0.39 Roman numerals / Numbers from Rome
+- p72 0.31 Roman numerals / Adding Letters
+- p73 0.28 Roman numerals / Taking Away
+- p74 0.53 Roman numerals / Roman Rules
+- p75 0.33 Roman numerals / Write in Roman Numerals
+- p76 0.36 Roman numerals / Roman Numerals Around Us
+- p77 0.30 Roman numerals / Which Is Bigger?
+- p78 0.36 Roman numerals / Spot the Mistake
+- p79 0.47 Roman numerals / Word Problems
+- p80 0.42 Roman numerals / My Roman Numerals
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

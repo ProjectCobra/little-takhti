@@ -998,3 +998,149 @@ DEPTH.push(({addPages})=>{const S='nursery-maths';
    {t:'numline'},
    BK(['sixteen','seventeen','eighteen','nineteen','twenty','ten','one more','one less']))]);
 });
+
+/* D21: Nursery English topics 1 to 4 (Pencil control; Letter sounds a to m; Letter sounds n to z; Talking words).
+   Same method as D1: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat. */
+DEPTH.push(({addPages})=>{const S='nursery-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const BS=['big','small'],IOU=['in','on','under'];
+
+ /* ---- Topic 1: Pencil control ---- */
+ mo(1,'Lines Left to Right',
+  LN('Now trace these on your own. Do not lift your pencil.',['straight','slant','steps']));
+ mo(2,'Waves and Zigzags',
+  LN('Trace again. Go slowly like a little boat on the waves.',['wave','zigzag','bumps']));
+ mo(3,'Loops and Circles',
+  LN('Keep going round and round. Start at the green dot.',['circles','loops','circles','loops']));
+ addPages(S,'Pencil control',[
+  pg('Pencil Control Warm-up ★','Start here if holding a pencil is new. Trace with a finger first, then a crayon.','Trace big, simple lines and shapes with lots of help.',
+   LN('A. Trace the straight lines.',['straight','straight','straight']),
+   TS('B. Trace around the shapes.',['circle','square','circle']),
+   CO('C. Colour each shape. Try to stay inside the lines.',[['circle','red'],['square','blue'],['heart','pink']])),
+  pg('Pencil Control Challenge ★★★','Trace each line in one go, without lifting your pencil.','Trace mixed lines and shapes with a steady hand, then draw them on your own.',
+   LN('A. Trace the tricky lines.',['zigzag','loops','bumps']),
+   TS('B. Trace the shapes. Start at the top.',['tri','star','heart']),
+   {t:'draw',boxes:[['C. Draw a wave on your own.',110],['D. Draw a zigzag on your own.',110]]}),
+  pg('Topic Test: Pencil Control (1)','A grown-up watches and gives 1 mark for each line traced from the dot to the star.','Check tracing straight, slanting, wavy and looped lines.',
+   SC(14,7,11),
+   LN('1. Trace the straight and slanting lines. (2 marks)',['straight','slant']),
+   LN('2. Trace the waves and zigzags. (2 marks)',['wave','zigzag']),
+   LN('3. Trace the loops and circles. (2 marks)',['loops','circles'])),
+  pg('Topic Test: Pencil Control (2)','Add up your marks from both pages.','Check tracing shapes, colouring neatly and drawing lines.',
+   TS('4. Trace the shapes. (3 marks)',['circle','square','tri']),
+   CO('5. Colour each shape. Stay inside the lines. (3 marks)',[['circle','yellow'],['square','green'],['star','blue']]),
+   DR('6. Draw a big circle and a zigzag line. (2 marks)',150),
+   HOW),
+  pg('Word Mat: Pencil Control','Keep this mat on the table. Trace each line with a finger and say its name.','Know the names of the lines we trace and how to hold a pencil.',
+   NO('<b>Hold your pencil like this</b><br>Pinch it near the tip with your thumb and pointing finger. Rest it on your middle finger. Sit up straight and hold the paper with your other hand.'),
+   NO('<b>Line words</b><br><b>straight</b> ── &nbsp; <b>slanting</b> ╲ &nbsp; <b>wave</b> 〰 &nbsp; <b>zigzag</b> /\\/\\ &nbsp; <b>loop</b> ➰ &nbsp; <b>circle</b> ○<br><b>left to right</b>: start at the green dot and go to the star'),
+   LN('Trace and say the names.',['straight','wave','zigzag','loops','circles']),
+   BK(['straight','slanting','wave','zigzag','loop','circle','left','right']))]);
+
+ /* ---- Topic 2: Letter sounds a to m ---- */
+ mo(4,'Trace a b c d',
+  CP('Say the word. Circle the first sound.',[['red-apple','apple',0],['soccer-ball','ball',1],['cat','cat',2],['dog','dog',3],['ant','ant',0],['bus','bus',1]],['a','b','c','d']));
+ mo(5,'Trace e f g h i',
+  CP('Say the word. Circle the first sound.',[['egg','egg',0],['fish','fish',1],['goat','goat',2],['horse','horse',3],['elephant','elephant',0]],['e','f','g','h']));
+ addPages(S,'Letter sounds a to m',[
+  pg('Letter Sounds a to m Warm-up ★','Start here if letter sounds are new. Say each sound with a grown-up.','Hear and trace the sounds a, b and c.',
+   TR('A. Trace and say the sound.',['a','b','c'],6),
+   CP('B. Does it start with a? Circle yes or no.',[['red-apple','apple',0],['ant','ant',0],['dog','dog',1],['cat','cat',1]],YN),
+   MA('C. Draw a line from the letter to the picture word.',['a','b','c'],['apple','ball','cat'])),
+  pg('Letter Sounds a to m Challenge ★★★','A grown-up reads each word. Listen carefully.','Hear first sounds, spot the odd one out and tell b from d.',
+   CH('A. Which word does not start with the same sound? Circle it.',[['',['bus','bed','cat'],2],['',['mango','kite','mouse'],1],['',['fish','fox','goat'],2]]),
+   CH('B. b or d? Circle the first sound.',[['bed',['b','d'],0],['dog',['b','d'],1],['banana',['b','d'],0],['duck',['b','d'],1]]),
+   FP('C. Write the first letter.',[['dog','{{d}}og'],['fish','{{f}}ish'],['kite','{{k}}ite'],['mango','{{m}}ango']],2),
+   CH('D. Same first sound? Circle yes or no.',[['cat, cow',0],['jam, jug',0],['goat, lion',1]],YN)),
+  pg('Topic Test: Letter Sounds a to m (1)','A grown-up reads each word and marks the test out of 20.','Check hearing and writing the sounds a to m.',
+   SC(20,10,16),
+   {t:'choice',h:'1. Say the word. Circle the first sound. (6 marks)',img:['red-apple','soccer-ball','cat','dog','fish','goat'],items:[['apple',['a','e'],0],['ball',['d','b'],1],['cat',['c','k'],0],['dog',['b','d'],1],['fish',['f','h'],0],['goat',['j','g'],1]]},
+   FP('2. Write the first letter. (4 marks)',[['horse','{{h}}orse'],['kite','{{k}}ite'],['lion','{{l}}ion'],['mango','{{m}}ango']],2)),
+  pg('Topic Test: Letter Sounds a to m (2)','Add up your marks from both pages.','Check matching sounds and tracing letters.',
+   CH('3. Same first sound? Circle yes or no. (4 marks)',[['bat, bus',0],['milk, moon',0],['egg, fan',1],['jug, hen',1]],YN),
+   MA('4. Draw a line from the letter to the picture word. (4 marks)',['b','e','g','j'],['bus','egg','goat','jeans']),
+   TR('5. Trace the letters. (2 marks)',['b','d'],6),
+   HOW),
+  pg('Word Mat: Letter Sounds a to m','Keep this mat on the table. Point to each letter and say its sound.','Know a sound and a word for each letter from a to m.',
+   CN(['red-apple','soccer-ball','cat','dog'],'Every letter makes a sound. a as in apple, b as in ball, c as in cat, d as in dog.','Letter sounds'),
+   CN(['egg','fish','goat','horse'],'e as in egg, f as in fish, g as in goat, h as in horse.','More sounds'),
+   CN(['jeans','kite','lion','mango'],'j as in jeans, k as in kite, l as in lion, m as in mango.','More sounds'),
+   NO('<span style="font-size:24px"><b>a</b> apple · <b>b</b> ball · <b>c</b> cat · <b>d</b> dog · <b>e</b> egg · <b>f</b> fish · <b>g</b> goat<br><b>h</b> horse · <b>i</b> insect · <b>j</b> jeans · <b>k</b> kite · <b>l</b> lion · <b>m</b> mango</span>'),
+   NO('<b>Sound words</b><br><b>sound</b>: what a letter says · <b>first sound</b>: the sound at the start of a word<br><b>b</b> and <b>d</b>: b is a bat then a ball, d is a drum then a stick'),
+   BK(['a','b','c','d','e','f','g','h','i','j','k','l','m']))]);
+
+ /* ---- Topic 3: Letter sounds n to z ---- */
+ mo(7,'Trace n o p q r',
+  CP('Say the word. Circle the first sound.',[['nest-with-eggs','nest',0],['octopus','octopus',1],['pig','pig',2],['rabbit','rabbit',3],['pen','pen',2]],['n','o','p','r']));
+ mo(8,'Trace s t u v w',
+  CP('Say the word. Circle the first sound.',[['sun','sun',0],['tomato','tomato',1],['umbrella-with-rain-drops','umbrella',2],['violin','violin',3],['window','window',4]],['s','t','u','v','w']));
+ mo(9,'Trace x y z',
+  CH('Listen again. Circle the first sound.',[['zip',['z','s'],0],['yak',['y','u'],0],['zoo',['s','z'],1],['yo-yo',['w','y'],1]]),
+  NO('<b>Did you know?</b> x is often at the end of a word: fo<b>x</b>, bo<b>x</b>, si<b>x</b>.'));
+ addPages(S,'Letter sounds n to z',[
+  pg('Letter Sounds n to z Warm-up ★','Start here if these sounds are new. Say each sound with a grown-up.','Hear and trace the sounds s, t and p.',
+   TR('A. Trace and say the sound.',['s','t','p'],6),
+   CP('B. Does it start with s? Circle yes or no.',[['sun','sun',0],['snake','snake',0],['pig','pig',1],['socks','socks',0]],YN),
+   MA('C. Draw a line from the letter to the picture word.',['s','t','p'],['sun','tomato','pen'])),
+  pg('Letter Sounds n to z Challenge ★★★','A grown-up reads each word. Listen carefully.','Hear first sounds, spot the odd one out and tell p from q.',
+   CH('A. Which word does not start with the same sound? Circle it.',[['',['sun','sock','rose'],2],['',['pen','pig','tap'],2],['',['rabbit','robot','window'],2]]),
+   CH('B. p or q? Circle the letter.',[['pig',['p','q'],0],['queen',['p','q'],1],['pen',['p','q'],0],['quilt',['p','q'],1]]),
+   FP('C. Write the first letter.',[['rabbit','{{r}}abbit'],['sun','{{s}}un'],['turtle','{{t}}urtle'],['worm','{{w}}orm']],2),
+   CH('D. Same first sound? Circle yes or no.',[['net, nose',0],['van, vet',0],['zip, yak',1]],YN)),
+  pg('Topic Test: Letter Sounds n to z (1)','A grown-up reads each word and marks the test out of 20.','Check hearing and writing the sounds n to z.',
+   SC(20,10,16),
+   {t:'choice',h:'1. Say the word. Circle the first sound. (6 marks)',img:['nest-with-eggs','octopus','pig','rabbit','sun','tomato'],items:[['nest',['n','m'],0],['octopus',['a','o'],1],['pig',['p','q'],0],['rabbit',['n','r'],1],['sun',['s','z'],0],['tomato',['f','t'],1]]},
+   FP('2. Write the first letter. (4 marks)',[['umbrella-with-rain-drops','{{u}}mbrella'],['violin','{{v}}iolin'],['window','{{w}}indow'],['snake','{{s}}nake']],2)),
+  pg('Topic Test: Letter Sounds n to z (2)','Add up your marks from both pages.','Check matching sounds and tracing letters.',
+   CH('3. Same first sound? Circle yes or no. (4 marks)',[['pen, pig',0],['rose, sun',1],['tap, toy',0],['van, web',1]],YN),
+   MA('4. Draw a line from the letter to the picture word. (4 marks)',['n','r','t','w'],['nose','robot','turtle','watermelon']),
+   TR('5. Trace the letters. (2 marks)',['p','q'],6),
+   HOW),
+  pg('Word Mat: Letter Sounds n to z','Keep this mat on the table. Point to each letter and say its sound.','Know a sound and a word for each letter from n to z.',
+   CN(['nest-with-eggs','octopus','pig','rabbit'],'Every letter makes a sound. n as in nest, o as in octopus, p as in pig, r as in rabbit.','Letter sounds'),
+   CN(['sun','tomato','umbrella-with-rain-drops','violin'],'s as in sun, t as in tomato, u as in umbrella, v as in violin.','More sounds'),
+   CN(['window','fox'],'w as in window. x is at the end of fox and box.','More sounds'),
+   NO('<span style="font-size:24px"><b>n</b> nest · <b>o</b> octopus · <b>p</b> pig · <b>q</b> queen · <b>r</b> rabbit · <b>s</b> sun · <b>t</b> tomato<br><b>u</b> umbrella · <b>v</b> van · <b>w</b> window · <b>x</b> box · <b>y</b> yak · <b>z</b> zip</span>'),
+   NO('<b>Sound words</b><br><b>sound</b>: what a letter says · <b>first sound</b>: the sound at the start of a word<br><b>x</b> is often at the end: fox, box, six · <b>p</b> and <b>q</b> look alike: p has its tail on the left'),
+   BK(['n','o','p','q','r','s','t','u','v','w','x','y','z']))]);
+
+ /* ---- Topic 4: Talking words ---- */
+ mo(10,'Big and Small',
+  CP('Look at the picture. Circle big or small.',[['giraffe','a giraffe',0],['lady-beetle','a ladybird',1],['house','a house',0],['cherries','cherries',1]],BS),
+  CH('Which one is bigger? Circle.',[['',['a cat','a cow'],1],['',['a bus','a car'],0],['',['a mouse','a horse'],1]]));
+ mo(11,'In, On, Under',
+  CH('Listen. Where is it? Circle in, on or under.',[['The fish is in the bowl.',0],['The hat is on Abu\'s head.',1],['The dog is under the table.',2],['The milk is in the cup.',0],['The book is on the desk.',1],['The cat is under the bed.',2]],IOU),
+  DR('Draw a ball under a chair.',170));
+ mo(12,'Magic Words',
+  CH('What do we say? Circle the magic word.',[['Nano gives you a sweet.',['Thank you','Sorry'],0],['You want to play with a toy.',['Please','Allah Hafiz'],0],['You step on a friend\'s foot.',['Thank you','Sorry'],1],['You go home after school.',['Allah Hafiz','Please'],0],['You meet your teacher.',['Sorry','Assalam o Alaikum'],1]]),
+  DR('Draw yourself saying thank you to someone.',170));
+ addPages(S,'Talking words',[
+  pg('Talking Words Warm-up ★','Start here if these words are new. Show each word with real toys first.','Use big and small, in and on, and please and thank you with help.',
+   CP('A. Circle big or small.',[['elephant','an elephant',0],['ant','an ant',1],['spouting-whale','a whale',0],['mouse','a mouse',1]],BS),
+   CH('B. Listen. Circle in or on.',[['The ball is in the box.',0],['The cup is on the table.',1],['The pen is in the bag.',0],['The hat is on my head.',1],['The fish is in the water.',0]],['in','on']),
+   MA('C. What do we say? Draw a line.',['You want water.','You get a gift.','You bump into a friend.'],['Please','Thank you','Sorry']),
+   DR('D. Draw a big ball and a small ball.',100)),
+  pg('Talking Words Challenge ★★★','A grown-up reads each question. Think carefully.','Compare sizes, use in, on and under, and choose the right polite words.',
+   CH('A. True or false? Circle.',[['An ant is bigger than a cat.',1],['A bus is bigger than a ball.',0],['A mountain is small.',1],['A button is small.',0]],TF),
+   CH('B. Where is it? Circle in, on or under.',[['The bird sits ... its nest.',0],['The shoes are ... the bed.',2],['The clock is ... the wall.',1],['The book is ... the bag.',0]],IOU),
+   CH('C. Which is the kind thing to say? Circle.',[['A friend falls down.',['Are you OK?','Ha ha!'],0],['You want a turn on the swing.',['Move!','May I have a turn, please?'],1],['Dadi brings you food.',['Thank you, Dadi.','I do not want it.'],0]]),
+   DR('D. Draw a big tree and a small flower.',140)),
+  pg('Topic Test: Talking Words (1)','A grown-up reads each question and marks the test out of 19.','Check big and small, and in, on and under.',
+   SC(19,10,15),
+   CP('1. Circle big or small. (6 marks)',[['elephant','an elephant',0],['ant','an ant',1],['mountain','a mountain',0],['mouse','a mouse',1],['bus','a bus',0],['cherries','cherries',1]],BS),
+   CH('2. Listen. Circle in, on or under. (4 marks)',[['The cat is under the table.',2],['The bird is on the roof.',1],['The toys are in the box.',0],['The ball is under the bed.',2]],IOU)),
+  pg('Topic Test: Talking Words (2)','Add up your marks from both pages.','Check magic words and comparing sizes.',
+   MA('3. What do we say? Draw a line. (4 marks)',['You want a biscuit.','Ammi gives you juice.','You drop your friend\'s book.','You meet your teacher.'],['Please','Thank you','Sorry','Assalam o Alaikum']),
+   CH('4. Which one is bigger? Circle. (3 marks)',[['',['a cat','a cow'],1],['',['an elephant','a duck'],0],['',['a pen','a bus'],1]]),
+   DR('5. Draw a ball in a box. (2 marks)',150),
+   HOW),
+  pg('Word Mat: Talking Words','Keep this mat on the table. Point, say the word and show it with a toy.','Know size words, position words and magic words.',
+   CN(['elephant','ant'],'An elephant is big. An ant is small.','Big and small'),
+   CN(['wrapped-gift','hugging-face'],'When someone gives us a gift, we smile and say thank you.','Magic words'),
+   NO('<b>Where is it?</b><br><b>in</b>: inside, like a fish in a bowl · <b>on</b>: on top, like a cup on a table · <b>under</b>: below, like a cat under a bed'),
+   NO('<b>Magic words</b><br><b>Please</b> when we ask · <b>Thank you</b> when we get something · <b>Sorry</b> when we hurt someone<br><b>Assalam o Alaikum</b> when we meet · <b>Allah Hafiz</b> when we leave'),
+   BK(['big','small','bigger','in','on','under','please','thank you','sorry']),
+   DR('Put a toy in, on or under a box. Draw where it is.',140))]);
+});

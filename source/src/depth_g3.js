@@ -1149,3 +1149,231 @@ DEPTH.push(({addPages})=>{const S='g3-maths';
    NO('<b>Maths words</b>: <b>divide</b> · <b>share</b> · <b>group</b> · <b>dividend</b> · <b>divisor</b> · <b>quotient</b> · <b>remainder</b> · <b>fact family</b> · <b>inverse</b> · <b>round up</b> · <b>round down</b>'),
    BK(['divide','share','group','divisor','quotient','remainder','inverse','check']))]);
 });
+
+/* ---- D20: Grade 3 Maths topics 13 to 15 ---- */
+DEPTH.push(({addPages})=>{const S='g3-maths';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const AO=['area','perimeter'];
+ const ROW=(cap,svgs)=>NO(`${cap?'<b>'+cap+'</b>':''}<div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;align-items:flex-end">${svgs.join('')}</div>`);
+ /* fraction wall: one whole per row */
+ const FW=rows=>{const W=560,h=30,C=['#FFF3D1','#FFD93B','#BDE8CC','#FFE7A3','#D8F0E0','#FFF8D6','#CDEBD9'];let s=`<svg viewBox="0 0 ${W+20} ${rows.length*h+10}" width="${W+20}" height="${rows.length*h+10}" style="display:block;margin:4px auto;font-family:Lexend,sans-serif">`;
+  rows.forEach((n,j)=>{const w=W/n;for(let i=0;i<n;i++)s+=`<rect x="${(10+i*w).toFixed(1)}" y="${5+j*h}" width="${w.toFixed(1)}" height="${h}" fill="${C[j%7]}" stroke="#123B28" stroke-width="1.5"/><text x="${(10+i*w+w/2).toFixed(1)}" y="${5+j*h+20}" font-size="14" text-anchor="middle" fill="#123B28">${n===1?'1 whole':'1/'+n}</text>`});return NO(s+'</svg>')};
+ /* area grids: '#' is a 1 sq cm square, rows split by '/' */
+ const R=(w,h)=>Array(h).fill('#'.repeat(w)).join('/');
+ const AR1=([pat,l])=>{const c=18,rows=pat.split('/'),W=Math.max(...rows.map(r=>r.length))*c,H=rows.length*c,SW=Math.max(W+4,150),ox=(SW-W)/2;let s=`<svg viewBox="0 0 ${SW} ${H+26}" width="${SW}" height="${H+26}">`;
+  rows.forEach((r,j)=>[...r].forEach((ch,i)=>{if(ch==='#')s+=`<rect x="${ox+i*c}" y="${2+j*c}" width="${c}" height="${c}" fill="#BDE8CC" stroke="#123B28" stroke-width="1.5"/>`}));
+  return s+`<text x="${SW/2}" y="${H+20}" font-size="14" font-weight="700" text-anchor="middle" fill="#123B28" font-family="Lexend,sans-serif">${l}</text></svg>`};
+ const AR=(cap,list)=>ROW(cap,list.map(AR1));
+ /* rectangle with side labels */
+ const RS1=([w,h,l,sw,sh])=>{const W=sw||100,Hh=sh||56,x=(200-W)/2+14,y=20,t=(a,b,v,an)=>`<text x="${a}" y="${b}" font-size="13" text-anchor="${an||'middle'}" fill="#123B28" font-family="Lexend,sans-serif">${v}</text>`;
+  return `<svg viewBox="0 0 200 ${Hh+52}" width="200" height="${Hh+52}"><rect x="${x}" y="${y}" width="${W}" height="${Hh}" fill="#FFF3D1" stroke="#123B28" stroke-width="2.5"/>${t(x+W/2,y-6,w)}${t(x-5,y+Hh/2+4,h,'end')}<text x="100" y="${y+Hh+26}" font-size="14" font-weight="700" text-anchor="middle" fill="#123B28" font-family="Lexend,sans-serif">${l}</text></svg>`};
+ const RS=(cap,list)=>ROW(cap,list.map(RS1));
+ /* clock face with Roman numerals */
+ const RN=['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'];
+ const RC1=([h,m,l])=>{let s='<svg viewBox="0 0 130 150" width="124" height="143"><circle cx="65" cy="65" r="60" fill="#FFFBEA" stroke="#123B28" stroke-width="3"/>';
+  RN.forEach((t,i)=>{const a=i*Math.PI/6-Math.PI/2;s+=`<text x="${(65+47*Math.cos(a)).toFixed(1)}" y="${(65+47*Math.sin(a)+4).toFixed(1)}" font-size="${t.length>3?9:11}" font-weight="700" text-anchor="middle" fill="#123B28" font-family="Georgia,serif">${t}</text>`});
+  if(h!=null){const ha=((h%12)+m/60)*Math.PI/6-Math.PI/2,ma=m*Math.PI/30-Math.PI/2;s+=`<line x1="65" y1="65" x2="${(65+24*Math.cos(ha)).toFixed(1)}" y2="${(65+24*Math.sin(ha)).toFixed(1)}" stroke="#123B28" stroke-width="5" stroke-linecap="round"/><line x1="65" y1="65" x2="${(65+36*Math.cos(ma)).toFixed(1)}" y2="${(65+36*Math.sin(ma)).toFixed(1)}" stroke="#1F7A4C" stroke-width="3" stroke-linecap="round"/>`}
+  return s+`<circle cx="65" cy="65" r="4" fill="#123B28"/><text x="65" y="145" font-size="14" font-weight="700" text-anchor="middle" fill="#123B28" font-family="Lexend,sans-serif">${l}</text></svg>`};
+ const RC=(cap,list)=>ROW(cap,list.map(RC1));
+
+ /* ---- Topic 13: Equivalent fractions ---- */
+ mo(51,'Fractions Are Equal Parts',
+  FR('B. Write the fraction that is shaded.',[[4,3,'circle'],[6,2,'rect'],[8,5,'circle'],[5,4,'rect']]),
+  F('C. Fill in the blanks.',['In 7/9 the denominator is {{9}}.','In 4/10 the numerator is {{4}}.','A whole cut into 6 equal parts: each part is {{1/6}}.','3/3 of a cake is the {{whole}} cake.',],2));
+ mo(52,'Same Amount, Different Names',
+  FR('B. Write each fraction. They all show the same amount.',[[2,1,'rect'],[4,2,'rect'],[6,3,'rect'],[8,4,'rect']]),
+  F('C. Make them equal.',['1/3 = {{3}}/9','1/4 = {{3}}/12','3/4 = {{6}}/8','2/5 = {{4}}/10','1/2 = {{6}}/12'],2));
+ mo(53,'The Fraction Wall',
+  FW([1,2,3,4,6,8]),
+  F('B. Use the fraction wall.',['1/2 = {{2}}/4 = {{4}}/8','1/3 = {{2}}/6','2/3 = {{4}}/6','1/4 = {{2}}/8','3/4 = {{6}}/8','4/4 = 1 {{whole}}'],2));
+ mo(54,'Multiply Top and Bottom',
+  CN(['pizza','light-bulb'],'Multiplying the top and bottom by the same number is like cutting every slice into smaller equal slices. Take 1/2 of a pizza. Cut each half into 3 and you have 3/6. The amount of pizza stays the same.','Why it works'),
+  F('B. Multiply top and bottom by 2.',['1/5 = {{2}}/10','3/8 = {{6}}/16','2/7 = {{4}}/14','5/6 = {{10}}/12'],2),
+  F('C. Make more equivalent fractions.',['1/2 = 2/4 = 3/{{6}} = 4/{{8}}','1/3 = 2/{{6}} = 3/{{9}} = 4/{{12}}','1/5 = 2/{{10}} = 3/{{15}} = 4/{{20}}'],1),
+  WP('D. Think it through.',['Hira says 2/3 = 4/5 because she added 2 to the top and the bottom. Multiply instead: 2/3 = 4/{{6}}.']));
+ mo(55,'Simplify It',
+  CN(['chocolate-bar','check-mark-button'],'A fraction is in its simplest form when no number except 1 divides both the top and the bottom. 3/4 is in its simplest form. 4/6 is not, because 2 divides both: 4/6 = 2/3.','Simplest form'),
+  F('B. Simplify.',['2/4 = {{1}}/2','9/12 = {{3}}/4','4/10 = {{2}}/5','10/12 = {{5}}/6','2/8 = {{1}}/4','6/12 = {{1}}/2'],2),
+  CH('C. Is it in its simplest form? Circle.',[['2/3',0],['4/8',1],['5/6',0],['6/9',1],],YN));
+ mo(56,'Picture Fractions',
+  FR('B. Write the fraction that is shaded.',[[8,4,'circle'],[6,2,'circle'],[4,2,'rect'],[10,5,'rect']]),
+  F('C. Now simplify each fraction in B.',['1. 4/8 = {{1/2}}','2. 2/6 = {{1/3}}','3. 2/4 = {{1/2}}','4. 5/10 = {{1/2}}'],2));
+ mo(57,'Fractions of Amounts',
+  FP('B. Work it out.',[['red-apple','1/5 of 25 apples = {{5}} apples'],['cookie','3/5 of 25 cookies = {{15}} cookies'],['mango','1/6 of 18 mangoes = {{3}} mangoes'],['coin','2/3 of Rs 60 = Rs {{40}}'],['flatbread','3/4 of 12 rotis = {{9}} rotis'],['notebook','5/8 of 16 notebooks = {{10}} notebooks']],2),
+  WP('C. Think it through.',['A class has 30 children. 2/5 of them like cricket best. {{12}} children like cricket best.','Abbu has Rs 500. He spends 1/4 of it. He spends Rs {{125}}.']));
+ mo(58,'Compare Fractions',
+  CN(['balance-scale','pizza'],'Same denominators: the bigger numerator is the bigger fraction, so 5/8 > 3/8. Numerators both 1: the smaller denominator is the bigger fraction, so 1/3 > 1/5, because the whole is cut into fewer, bigger parts.','Two quick rules'),
+  F('B. Write >, < or =.',['3/8 {{<}} 5/8','1/3 {{>}} 1/5','2/4 {{=}} 1/2','4/6 {{>}} 1/2','3/10 {{<}} 2/5','6/8 {{=}} 3/4'],2),
+  F('C. Order from smallest to biggest.',['1/2, 1/8, 1/4 → {{1/8, 1/4, 1/2}}','3/6, 1/6, 5/6 → {{1/6, 3/6, 5/6}}'],1));
+ mo(59,'Word Problems',
+  WP('More problems.',['Zain cut a cake into 12 pieces and gave away 6. In simplest form he gave away {{1/2}} of the cake.','A jug holds 20 glasses of juice. 3/4 of it is drunk. {{15}} glasses are drunk.','Bilal ran 4/8 of a track. Sara ran 3/4 of it. {{Sara}} ran further.','A box has 18 eggs. 1/3 of them are brown. {{12}} eggs are not brown.']));
+ mo(60,'Fraction Challenge',
+  CH('True or false? Circle.',[['1/8 is bigger than 1/4.',1],['2/5 = 4/10',0],['To make equal fractions, add the same number to the top and bottom.',1]],TF),
+  F('Fill in the missing numbers.',['{{3}}/4 = 9/12','2/{{5}} = 8/20','{{1}}/3 = 4/12','5/{{10}} = 1/2'],2));
+ addPages(S,'Equivalent fractions',[
+  pg('Fractions Warm-up ★','Start here if fractions are new. Fold a paper strip to help.','Name halves, quarters and thirds and see when two fractions are the same amount.',
+   CN(['pizza'],'A fraction shows equal parts of a whole. 1/2 means 1 of 2 equal parts. 1/4 means 1 of 4 equal parts. Two fractions are equal when they cover the same amount.','Halves and quarters'),
+   FR('A. Write the fraction that is shaded.',[[2,1,'circle'],[4,2,'circle'],[4,1,'rect'],[3,1,'rect']]),
+   F('B. Fill in.',['2 halves make {{1}} whole.','4 quarters make {{1}} whole.','2 quarters are the same as 1 {{half}}.','1/2 of 10 = {{5}}','1/4 of 8 = {{2}}','1/2 of 20 = {{10}}'],2),
+   CH('C. Do they show the same amount? Circle.',[['1/2 and 2/4',0],['1/2 and 1/4',1],['2/2 and 1 whole',0]],YN)),
+  pg('Fractions Challenge ★★★','Think carefully. Show your thinking.','Reason about equivalent fractions: spot mistakes and solve puzzles.',
+   CH('A. True or false? Circle.',[['5/10, 4/8 and 3/6 are all equal to 1/2.',0],['2/3 is smaller than 3/6.',1],['12/16 in its simplest form is 3/4.',0],['3/5 of 20 is 15.',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says 1/6 > 1/3. It is 1/6 {{<}} 1/3.','Sara says 3/4 = 4/5. It is 3/4 = {{6}}/8.','Zain says 8/12 in its simplest form is 4/6. It is {{2/3}}.'],1),
+   WP('C. Puzzles.',['I am equal to 1/2. My denominator is 14. My numerator is {{7}}.','I am equal to 3/4. My numerator is 15. My denominator is {{20}}.','Mariam ate 2/8 of a pizza and Hamza ate 1/4. Together they ate {{1/2}} of the pizza.','Hira has 24 sweets. She gives 1/3 to Ali and 1/4 to Sara. She has {{10}} sweets left.'])),
+  pg('Topic Test: Equivalent fractions (1)','Answer every question. Ask a grown-up to mark it out of 28.','Check naming, making and simplifying equivalent fractions.',
+   SC(28,14,22),
+   FR('1. Write the fraction that is shaded. (4 marks)',[[3,2,'circle'],[8,3,'rect'],[6,5,'circle'],[4,1,'rect']]),
+   F('2. Make equivalent fractions. (6 marks)',['1/2 = {{3}}/6','1/3 = {{4}}/12','3/4 = {{9}}/12','2/5 = {{6}}/15','1/4 = {{5}}/20','2/3 = {{10}}/15'],2),
+   F('3. Simplify. (6 marks)',['5/10 = {{1/2}}','4/12 = {{1/3}}','6/8 = {{3/4}}','9/12 = {{3/4}}','8/10 = {{4/5}}','3/9 = {{1/3}}'],2)),
+  pg('Topic Test: Equivalent fractions (2)','Answer every question. Add up your marks from both pages.','Check comparing fractions, fractions of amounts and word problems.',
+   F('4. Write >, < or =. (4 marks)',['2/5 {{<}} 4/5','1/4 {{>}} 1/6','3/6 {{=}} 1/2','5/8 {{<}} 3/4'],2),
+   F('5. Find the amount. (4 marks)',['1/3 of 27 = {{9}}','3/4 of 20 = {{15}}','2/5 of 35 = {{14}}','5/6 of 12 = {{10}}'],2),
+   WP('6. Word problems. (4 marks)',['A rope is 60 cm long. 2/3 of it is used. {{40}} cm is used.','Hamza read 6/12 of a book. Nida read 1/2 of the same book. They read {{the same}} amount.','There are 28 children. 1/4 of them bring lunch from home. {{21}} children do not.','A cake is cut into 8 slices and 6 are eaten. In simplest form, {{3/4}} of the cake is eaten.']),
+   HOW),
+  pg('Word Mat: Equivalent fractions','Keep this mat on the table while you work. Read the words together.','Know the fraction wall, equivalent fractions, simplest form and fractions of amounts.',
+   FW([1,2,3,4,6,8]),
+   TB([['1/2','2/4','3/6','4/8','5/10'],['1/3','2/6','3/9','4/12','5/15'],['1/4','2/8','3/12','4/16','5/20']],['Fraction','top and bottom × 2','× 3','× 4','× 5']),
+   CN(['chocolate-bar','balance-scale'],'Equivalent fractions show the same amount. Multiply or divide the top and the bottom by the same number. Never add!','Remember'),
+   NO('<b>Simplest form</b>: divide the top and bottom by the same number until only 1 divides both. 8/12 → 4/6 → 2/3.<br><b>Fraction of an amount</b>: divide by the bottom, then multiply by the top. 3/4 of 20 → 20 ÷ 4 = 5 → 5 × 3 = 15.'),
+   NO('<b>Fraction words</b>: <b>numerator</b> · <b>denominator</b> · <b>equivalent</b> · <b>simplify</b> · <b>simplest form</b> · <b>fraction wall</b> · <b>half</b> · <b>third</b> · <b>quarter</b> · <b>whole</b>'),
+   BK(['numerator','denominator','equivalent','simplify','simplest form','whole','half','quarter']))]);
+
+ /* ---- Topic 14: Area and perimeter ---- */
+ mo(61,'What Is Perimeter?',
+  RS('B. Find the perimeter of each shape.',[['6 cm','2 cm','A'],['4 cm','4 cm','B',64,64],['8 cm','3 cm','C',120,50]]),
+  F('',['A = {{16}} cm','B = {{16}} cm','C = {{22}} cm'],2),
+  F('C. Fill in.',['A square with 10 cm sides has a perimeter of {{40}} cm.','A triangle with sides of 3 cm, 4 cm and 5 cm has a perimeter of {{12}} cm.'],1));
+ mo(62,'Add the Sides',
+  CN(['triangular-ruler','straight-ruler'],'A quick way for a rectangle: add one long side and one short side, then double it. A rectangle 7 cm by 3 cm: 7 + 3 = 10, and 10 × 2 = 20 cm.','Add and double'),
+  RS('B. Find the perimeter.',[['9 cm','2 cm','A',120,40],['5 cm','5 cm','B',64,64],['12 m','6 m','C']]),
+  F('',['A = {{22}} cm','B = {{20}} cm','C = {{36}} m'],2),
+  WP('C. Think it through.',['A square table has sides of 2 m. Its perimeter is {{8}} m.','A rectangle is 15 cm by 5 cm. Its perimeter is {{40}} cm.']));
+ mo(63,'What Is Area?',
+  AR('B. Count the squares. Each square is 1 sq cm.',[[R(3,2),'A'],[R(4,3),'B'],['###/#../#..','C'],['####/####/##..','D']]),
+  F('',['A = {{6}} sq cm','B = {{12}} sq cm','C = {{5}} sq cm','D = {{10}} sq cm'],2),
+  CH('C. Which has the bigger area? Circle.',[['Bigger area:',['A','C'],0],['Bigger area:',['B','D'],0]]));
+ mo(64,'Rows Times Columns',
+  AR('B. Count the rows and columns. Then multiply.',[[R(5,2),'A'],[R(3,3),'B'],[R(6,4),'C']]),
+  F('',['A: {{2}} rows of 5 = {{10}} sq cm','B: 3 rows of 3 = {{9}} sq cm','C: 4 rows of {{6}} = {{24}} sq cm'],1),
+  WP('C. Think it through.',['A chessboard has 8 rows of 8 squares. It has {{64}} squares.','A wall has 9 rows of 7 tiles. It has {{63}} tiles.','A garden bed is 9 m by 4 m. Its area is {{36}} sq m.']));
+ mo(65,'Area or Perimeter?',
+  CN(['green-square','straight-ruler'],'Perimeter is the edge: fences, frames, borders, lace and running around. Area is the inside: carpets, tiles, paint, grass and covers. Perimeter is in cm or m. Area is in sq cm or sq m.','Edge or inside?'),
+  CH('B. Area or perimeter? Circle.',[['a border around a notice board',1],['a carpet for the room',0],['lights around a window frame',1],['paint for a door',0],['grass for a cricket pitch',0],['a wall around a school',1]],AO));
+ mo(66,'Real-Life Measuring',
+  WP('B. Think it through.',['A cushion cover is 40 cm by 40 cm. Its area is {{1,600}} sq cm.','A playground is 60 m by 40 m. A fence around it is {{200}} m long.','A door is 2 m by 1 m. Abbu paints both sides. He paints {{4}} sq m.','A mat is 3 m by 2 m. Ammi sews lace around it. She needs {{10}} m of lace.']));
+ mo(67,'Find the Missing Side',
+  RS('B. Find the missing side.',[['? cm','4 cm','A: area 32 sq cm',120,48],['8 m','? m','B: perimeter 22 m',100,40],['? cm','? cm','C: square, area 49 sq cm',60,60]]),
+  F('',['A: missing side = {{8}} cm','B: missing side = {{3}} m','C: each side = {{7}} cm'],1),
+  F('C. More missing sides.',['Area 45 sq cm, width 5 cm. Length = {{9}} cm','Perimeter 30 cm, length 10 cm. Width = {{5}} cm','Square, area 64 sq m. Side = {{8}} m','Square, perimeter 48 cm. Side = {{12}} cm'],1));
+ mo(68,'Same Area, Different Shape',
+  AR('B. Each shape has an area of 12 sq cm.',[[R(12,1),'A'],[R(6,2),'B'],[R(4,3),'C']]),
+  F('',['A: 12 cm by 1 cm, perimeter = {{26}} cm','B: 6 cm by 2 cm, perimeter = {{16}} cm','C: 4 cm by 3 cm, perimeter = {{14}} cm','The longest perimeter is shape {{A}}.'],1));
+ mo(69,'Word Problems',
+  WP('More problems.',['A square garden has sides of 9 m. Fencing costs Rs 200 a metre. The fence costs Rs {{7,200}}.','A room is 6 m by 5 m. One box of tiles covers 3 sq m. Abbu needs {{10}} boxes.','A photo is 15 cm by 10 cm. A frame goes around it. The frame is {{50}} cm long.']));
+ mo(70,'Design a Garden',
+  CN(['seedling','deciduous-tree'],"Here is Zara's plan. Her garden is 7 m long and 4 m wide. Area = 7 × 4 = 28 sq m. Perimeter = 7 + 4 + 7 + 4 = 22 m, so she needs 22 m of fence.",'An example plan'),
+  F('Check her plan.',['If Zara makes the garden 8 m long instead, the area is {{32}} sq m.','The fence would then be {{24}} m long.'],1));
+ addPages(S,'Area and perimeter',[
+  pg('Area and Perimeter Warm-up ★','Start here if area and perimeter are new. Use squared paper to help.','Count squares for area and add the sides for perimeter.',
+   CN(['green-square','straight-ruler'],'Perimeter is the distance around the edge of a shape: add all the sides. Area is the space inside a shape: count the squares.','Two ideas'),
+   AR('A. Count the squares to find the area.',[[R(2,2),'A'],[R(3,1),'B'],[R(4,2),'C']]),
+   F('',['A = {{4}} squares','B = {{3}} squares','C = {{8}} squares'],2),
+   RS('B. Add the sides to find the perimeter.',[['3 cm','1 cm','D',96,32],['2 cm','2 cm','E',60,60]]),
+   F('',['D: 3 + 1 + 3 + 1 = {{8}} cm','E: 2 + 2 + 2 + 2 = {{8}} cm'],1),
+   CH('C. Area or perimeter? Circle.',[['a fence around a field',1],['a carpet on the floor',0],['a frame around a photo',1]],AO)),
+  pg('Area and Perimeter Challenge ★★★','Think carefully. Show your thinking.','Reason about area and perimeter: spot mistakes, split shapes and solve puzzles.',
+   CH('A. True or false? Circle.',[['A square with 4 cm sides has the same number for its area and its perimeter.',0],['Two rectangles with the same perimeter always have the same area.',1],['If you double the sides of a square, its area doubles too.',1]],TF),
+   F('B. Spot the mistake. Write it right.',['Ali says a 6 cm by 4 cm rectangle has a perimeter of 24 cm. It is {{20}} cm.','Sara says a 7 m by 3 m room has an area of 20 sq m. It is {{21}} sq m.','Zain says area is measured in cm. It is measured in {{sq cm}}.'],1),
+   AR('C. Find the area of this L shape. Split it into two rectangles.',[['###/###/######/######','L shape']]),
+   F('',['Top part: 3 × 2 = {{6}} sq cm','Bottom part: 6 × 2 = {{12}} sq cm','Total area = {{18}} sq cm'],1)),
+  pg('Topic Test: Area and perimeter (1)','Answer every question. Ask a grown-up to mark it out of 24.','Check finding perimeter and area.',
+   SC(24,12,19),
+   RS('1. Find the perimeter. (3 marks)',[['10 cm','3 cm','A',120,40],['6 m','6 m','B',64,64],['15 cm','5 cm','C',120,44]]),
+   F('',['A = {{26}} cm','B = {{24}} m','C = {{40}} cm'],2),
+   AR('2. Find the area. Each square is 1 sq cm. (3 marks)',[[R(5,3),'D'],[R(7,2),'E'],['####/####/##..','F']]),
+   F('',['D = {{15}} sq cm','E = {{14}} sq cm','F = {{10}} sq cm'],2),
+   F('3. Use length × width. (6 marks)',['3 cm by 9 cm = {{27}} sq cm','6 m by 7 m = {{42}} sq m','8 cm by 5 cm = {{40}} sq cm','10 m by 10 m = {{100}} sq m','4 cm by 12 cm = {{48}} sq cm','9 m by 6 m = {{54}} sq m'],2)),
+  pg('Topic Test: Area and perimeter (2)','Answer every question. Add up your marks from both pages.','Check choosing area or perimeter, missing sides and word problems.',
+   CH('4. Area or perimeter? Circle. (4 marks)',[['tiles for a kitchen floor',0],['a ribbon around a gift box lid',1],['paint for a wall',0],['a hedge around a park',1]],AO),
+   F('5. Find the missing side. (4 marks)',['Area 28 sq cm, length 7 cm. Width = {{4}} cm','Square, perimeter 32 m. Side = {{8}} m','Perimeter 26 cm, length 9 cm. Width = {{4}} cm','Area 54 sq m, width 6 m. Length = {{9}} m'],1),
+   WP('6. Word problems. (4 marks)',['A field is 40 m by 25 m. A fence around it is {{130}} m long.','A classroom floor is 9 m by 6 m. Its area is {{54}} sq m.','A rug is 4 m by 3 m. It costs Rs 500 a sq m. The rug costs Rs {{6,000}}.','A square card has 11 cm sides. Its perimeter is {{44}} cm.']),
+   HOW),
+  pg('Word Mat: Area and perimeter','Keep this mat on the table while you work. Read the words together.','Know what area and perimeter mean, how to find them and their units.',
+   ROW('',[RS1(['8 cm','3 cm','Perimeter: 8 + 3 + 8 + 3 = 22 cm',128,48]),AR1([R(8,3),'Area: 8 × 3 = 24 sq cm'])]),
+   TB([['Perimeter','the distance around the edge','add all the sides','cm, m'],['Area','the space inside','length × width','sq cm, sq m']],['Word','What it means','How to find it','Units']),
+   CN(['green-square','straight-ruler'],'Square: perimeter = side × 4, area = side × side. Rectangle: perimeter = (length + width) × 2, area = length × width. Missing side: divide the area by the side you know.','Quick rules'),
+   NO('<b>Area or perimeter?</b> Edge jobs (fence, frame, border, lace, running round) use perimeter. Inside jobs (carpet, tiles, paint, grass) use area.'),
+   NO('<b>Words</b>: <b>perimeter</b> · <b>area</b> · <b>length</b> · <b>width</b> · <b>side</b> · <b>square centimetre (sq cm)</b> · <b>square metre (sq m)</b> · <b>rectangle</b> · <b>square</b>'),
+   BK(['perimeter','area','length','width','side','sq cm','sq m','rectangle']))]);
+
+ /* ---- Topic 15: Roman numerals ---- */
+ mo(71,'Numbers from Rome',
+  RC('B. Roman numerals on a clock. Write the time.',[[3,0,'A'],[9,0,'B'],[6,30,'C'],[11,0,'D']]),
+  F('',["A: {{3}} o'clock","B: {{9}} o'clock","C: half past {{6}}","D: {{11}} o'clock"],2),
+  F('C. Write the Roman numeral.',['1 = {{I}}','5 = {{V}}','10 = {{X}}','50 = {{L}}','100 = {{C}}','2 = {{II}}'],2));
+ mo(72,'Adding Letters',
+  CN(['classical-building','light-bulb'],'Read Roman numerals from left to right and add as you go. LXVII: L is 50, X is 10, V is 5, I is 1 and I is 1. 50 + 10 + 5 + 1 + 1 = 67.','Read and add'),
+  F('B. Write as a Roman numeral.',['6 = {{VI}}','13 = {{XIII}}','21 = {{XXI}}','35 = {{XXXV}}','52 = {{LII}}','61 = {{LXI}}','75 = {{LXXV}}','120 = {{CXX}}'],2));
+ mo(73,'Taking Away',
+  CN(['scroll','thinking-face'],'Up to 100 there are four take-away pairs: IV = 4, IX = 9, XL = 40 and XC = 90. Look for a small letter just in front of a bigger one. 94 = 90 + 4 = XC + IV = XCIV.','The take-away pairs'),
+  F('B. Write as a Roman numeral.',['24 = {{XXIV}}','29 = {{XXIX}}','39 = {{XXXIX}}','41 = {{XLI}}','49 = {{XLIX}}','94 = {{XCIV}}'],2),
+  CH('C. Which one means the number? Circle.',[['4',['IV','VI'],0],['9',['XI','IX'],1],['40',['XL','LX'],0],['90',['CX','XC'],1]]));
+ mo(74,'Roman Rules',
+  F('More practice. Write it the Roman way.',['3 = {{III}}','8 = {{VIII}}','30 = {{XXX}}','80 = {{LXXX}}'],2),
+  CH('True or false? Circle.',[['LL is a correct way to write 100.',1],['VIII means 8.',0],['IC is the right way to write 99.',1]],TF));
+ mo(75,'Write in Roman Numerals',
+  TB([['10','X','1','I'],['20','XX','2','II'],['30','XXX','3','III'],['40','XL','4','IV'],['50','L','5','V'],['60','LX','6','VI'],['70','LXX','7','VII'],['80','LXXX','8','VIII'],['90','XC','9','IX']],['Tens','Roman','Ones','Roman']),
+  F('More numbers. Use the table.',['53 = {{LIII}}','77 = {{LXXVII}}','91 = {{XCI}}','38 = {{XXXVIII}}'],2));
+ mo(76,'Roman Numerals Around Us',
+  RC('More Roman clocks. Write the time.',[[2,0,'A'],[7,30,'B'],[10,0,'C'],[4,30,'D']]),
+  F('',["A: {{2}} o'clock","B: half past {{7}}","C: {{10}} o'clock","D: half past {{4}}"],2),
+  F('Write the Roman numeral for each hour.',['3 → {{III}}','8 → {{VIII}}','11 → {{XI}}','12 → {{XII}}'],2));
+ mo(77,'Which Is Bigger?',
+  F('Write >, < or =.',['XIV {{<}} XVI','XL {{=}} 40','LXX {{>}} LV','XCIX {{<}} C','XIX {{>}} XVIII','XXX {{<}} XXXV'],2),
+  F('Order from smallest to biggest.',['X, V, L, I → {{I, V, X, L}}','XL, XC, L → {{XL, L, XC}}'],1),
+  CH('Circle the biggest.',[['Biggest:',['XXV','XIX','XXI'],0],['Biggest:',['LX','XL','XC'],2],['Biggest:',['IX','XI','VIII'],1]]));
+ mo(78,'Spot the Mistake',
+  CH('Is it written correctly? Circle.',[['XXIX = 29',0],['VX = 5',1],['XLV = 45',0],['IIX = 8',1],['LXL = 90',1],['XCV = 95',0]],YN),
+  F('Write it correctly.',['8 written as IIX should be {{VIII}}','90 written as LXL should be {{XC}}'],1));
+ mo(79,'Word Problems',
+  WP('More problems.',['A film comes in Part III. The next part is Part {{IV}}.','Sara is IX years old. Her brother is VI years older. He is {{15}}.','A clock face shows the numbers I to XII. The biggest is {{12}}.']));
+ mo(80,'My Roman Numerals',
+  F('Count in tens the Roman way.',['10 = {{X}}','20 = {{XX}}','30 = {{XXX}}','40 = {{XL}}','50 = {{L}}','60 = {{LX}}','70 = {{LXX}}','80 = {{LXXX}}','90 = {{XC}}','100 = {{C}}'],2),
+  F('Write the next Roman numeral.',['XVIII, XIX, {{XX}}','XXXVIII, XXXIX, {{XL}}','LXXXVIII, LXXXIX, {{XC}}','XCVIII, XCIX, {{C}}'],2));
+ addPages(S,'Roman numerals',[
+  pg('Roman Numerals Warm-up ★','Start here if Roman numerals are new. Say each one aloud.','Read and write Roman numerals from 1 to 12.',
+   CN(['mantelpiece-clock'],'The Romans used letters for numbers. I is 1, V is 5 and X is 10. II is 1 + 1 = 2. VI is 5 + 1 = 6. A small I in front of V or X takes 1 away: IV is 4 and IX is 9.','I, V and X'),
+   TB([['I','II','III','IV','V','VI','VII','VIII','IX','X'],['1','2','3','4','5','6','7','8','9','10']]),
+   F('A. Write the number.',['II = {{2}}','V = {{5}}','VII = {{7}}','X = {{10}}','III = {{3}}','VI = {{6}}'],2),
+   F('B. Write the Roman numeral.',['1 = {{I}}','4 = {{IV}}','8 = {{VIII}}','9 = {{IX}}'],2),
+   RC('C. Write the hour.',[[5,0,'A'],[12,0,'B']]),
+   F('',["A: {{5}} o'clock","B: {{12}} o'clock"],2)),
+  pg('Roman Numerals Challenge ★★★','Think carefully. Show your thinking.','Reason about Roman numerals: work out sums, spot mistakes and solve puzzles.',
+   CH('A. True or false? Circle.',[['XC is bigger than LXXX.',0],['XLIX + I = L',0],['88 written as LXXXVIII has 4 letters.',1],['The Romans wrote zero as O.',1]],TF),
+   F('B. Work it out. Write the answer in Roman numerals.',['X + V = {{XV}}','XX + IX = {{XXIX}}','L − X = {{XL}}','XXV + XXV = {{L}}','C − I = {{XCIX}}','XII × II = {{XXIV}}'],2),
+   WP('C. Puzzles.',['I have three letters that are all the same. I am more than 20 and less than 100. I am {{XXX}}.','Use X, V and I once each to make the biggest number you can: {{XVI}}.','Hamza is XI. His grandfather is LXX. His grandfather is {{59}} years older.'])),
+  pg('Topic Test: Roman numerals (1)','Answer every question. Ask a grown-up to mark it out of 33.','Check reading and writing Roman numerals to 100.',
+   SC(33,17,26),
+   F('1. Write the number. (8 marks)',['VIII = {{8}}','XIV = {{14}}','XIX = {{19}}','XXXVI = {{36}}','XLII = {{42}}','LXV = {{65}}','LXXXIX = {{89}}','XCVII = {{97}}'],2),
+   F('2. Write in Roman numerals. (6 marks)',['7 = {{VII}}','16 = {{XVI}}','24 = {{XXIV}}','45 = {{XLV}}','70 = {{LXX}}','99 = {{XCIX}}'],2),
+   F('3. What comes next? Write in Roman numerals. (4 marks)',['VIII, IX, {{X}}','XIII, XIV, {{XV}}','XXXVIII, XXXIX, {{XL}}','LXXXVIII, LXXXIX, {{XC}}'],2),
+   CH('4. Circle the correct Roman numeral. (4 marks)',[['14',['XIV','XIIII'],0],['40',['XXXX','XL'],1],['90',['XC','LXXXX'],0],['9',['VIIII','IX'],1]])),
+  pg('Topic Test: Roman numerals (2)','Answer every question. Add up your marks from both pages.','Check Roman clocks, comparing, fixing mistakes and word problems.',
+   RC('5. Write the time. (2 marks)',[[8,0,'A'],[1,30,'B']]),
+   F('',["A: {{8}} o'clock","B: half past {{1}}"],2),
+   F('6. Write >, < or =. (4 marks)',['XV {{>}} XI','XL {{<}} LX','XC {{=}} 90','LIX {{<}} LXI'],2),
+   F('7. Fix the mistake. (2 marks)',['4 written as IIII should be {{IV}}','40 written as XXXX should be {{XL}}'],1),
+   WP('8. Word problems. (3 marks)',['A book has XXX pages of stories and XX pages of puzzles. It has {{50}} pages in all.','Ali is in Class III. In two years he will be in Class {{V}}.','A king ruled for XLV years. That is {{45}} years.']),
+   HOW),
+  pg('Word Mat: Roman numerals','Keep this mat on the table while you work. Read the words together.','Know the Roman numeral letters, the rules and the numbers to 100.',
+   TB([['Letter','I','V','X','L','C'],['Number','1','5','10','50','100']]),
+   TB([['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'],['1','2','3','4','5','6','7','8','9','10','11','12']]),
+   TB([['X','XX','XXX','XL','L','LX','LXX','LXXX','XC','C'],['10','20','30','40','50','60','70','80','90','100']]),
+   CN(['scroll','classical-building'],'Add when a letter is the same as or smaller than the one before it: VI = 6, XV = 15. Take away when a smaller letter comes just before a bigger one: IV = 4, IX = 9, XL = 40, XC = 90. Never write the same letter more than three times in a row.','The rules'),
+   RC('',[[null,0,'Clock face']]),
+   NO('<b>Roman numeral words</b>: <b>Roman numeral</b> · <b>Ancient Rome</b> · <b>letter</b> · <b>add</b> · <b>take away</b> · <b>tens</b> · <b>ones</b> · <b>clock face</b> · <b>chapter</b>'),
+   BK(['I','V','X','L','C','IV','IX','XL','XC']))]);
+});

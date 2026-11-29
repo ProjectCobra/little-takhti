@@ -2210,3 +2210,250 @@ DEPTH.push(({addPages})=>{const S='g1-english';
    CN(['speech-balloon','speaking-head'],'A speech bubble holds the words someone says. In a sentence: Ali said, "Hello!"<br>Kind words: Please · Thank you · Sorry · Excuse me · Good morning','Speech'),
    BK(['first','then','next','finally','said','asked']))]);
 });
+
+/* D31: Grade 1 English topics 9 to 12 (Synonyms and compound words; Writing a letter; What is happening? (is + -ing); Alphabetical order).
+   Same method as D29 and D30. Names used are general names, not from class worksheets. */
+DEPTH.push(({addPages})=>{const S='g1-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PC=(h,img,items)=>({t:'choice',h,img,items});
+ const AIA=['am','is','are'], IA=['is','are'];
+
+ /* ---- Topic 9: Synonyms and compound words ---- */
+ mo(25,'Same Meaning',
+  CH('B. Circle the word that means the same.',[['small',['tiny','tall'],0],['angry',['kind','cross'],1],['begin',['start','stop'],0],['shut',['open','close'],1]]),
+  BK(['scared','tired','gift','chilly']),
+  F('C. Write a synonym from the box for the word in brackets.',['The cat was (afraid) {{scared}} of the dog.','After the race I was (sleepy) {{tired}}.','Nani gave me a (present) {{gift}}.','The wind is (cold) {{chilly}} today.'],1));
+ mo(26,'Compound Words',
+  FP('B. Look at the picture. Join the two words.',[['snowman','snow + man = {{snowman}}'],['butterfly','butter + fly = {{butterfly}}'],['sunglasses','sun + glasses = {{sunglasses}}'],['watermelon','water + melon = {{watermelon}}']],2),
+  MA('C. Match the two parts to make a compound word.',['pan','star','foot','cup','rain'],['cake','fish','print','board','coat']),
+  CH('D. Is it a compound word? Circle yes or no.',[['bedroom',0],['table',1],['sunshine',0],['garden',1]],YN));
+ mo(27,'Better Words',
+  CH('B. Choose a better word. Circle.',[['a good boy',['helpful','muddy'],0],['a good cake',['sharp','tasty'],1],['a big elephant',['wet','huge'],1],['a big house',['enormous','sleepy'],0],['a good book',['exciting','hungry'],0]]),
+  BK(['shouted','whispered','asked','laughed']),
+  F('C. Use a better word for "said".',['"Where is my bag?" {{asked}} Hira.','"Fire!" {{shouted}} the man.','"Shh, the baby is asleep," {{whispered}} Ammi.','"That is so funny!" {{laughed}} Zain.'],1),
+  WR('D. Make the sentence better. Change the word nice.',['The flower is nice. → The flower is ______________.','We had a nice day. → We had a ______________ day.']));
+ addPages(S,'Synonyms and compound words',[
+  pg('Synonyms and Compound Words Warm-up ★','Start here if these words are new. Say the words aloud with a grown-up.','Match words that mean the same and join two words into one.',
+   CN(['thumbs-up','smiling-face'],'Synonyms mean the same: <b>big</b> and <b>large</b>, <b>happy</b> and <b>glad</b>.','Same meaning'),
+   MA('A. Match the words that mean the same.',['big','glad','small','fast'],['large','happy','little','quick']),
+   CN(['sunflower'],'Two small words join to make one <b>compound word</b>: sun + flower = sunflower.','Compound words'),
+   FP('B. Look at the picture. Join the two words.',[['rainbow','rain + bow = {{rainbow}}'],['snowman','snow + man = {{snowman}}'],['soccer-ball','foot + ball = {{football}}'],['butterfly','butter + fly = {{butterfly}}']],2),
+   TR('C. Trace.',['sunflower  rainbow'],2)),
+  pg('Synonyms and Compound Words Challenge ★★★','Read each question on your own first. A grown-up can help.','Spot synonyms, odd ones out and build compound words.',
+   CH('A. True or false? Circle.',[['"tiny" and "small" are synonyms.',0],['"hot" and "cold" are synonyms.',1],['"bedroom" is a compound word.',0],['"happy" is a compound word.',1],['"shout" and "yell" mean the same.',0]],TF),
+   CH('B. Which word does not belong? Circle it.',[['',['big','huge','tiny'],2],['',['quick','slow','fast'],1],['',['glad','happy','sad'],2]]),
+   BK(['coat','print','room','set']),
+   F('C. Use a word from the box to make a compound word.',['sun{{set}}','rain{{coat}}','foot{{print}}','bed{{room}}'],2),
+   WR('D. Write a sentence with a synonym for "happy".',['______________________________________'])),
+  pg('Topic Test: Synonyms and Compound Words (1)','A grown-up reads the instructions and marks the test out of 20.','Check synonyms and compound words.',
+   SC(20,10,16),
+   MA('1. Match the synonyms. (5 marks)',['big','shut','begin','cold','sad'],['large','close','start','chilly','unhappy']),
+   FP('2. Look at the picture. Write the compound word. (6 marks)',[['lady-beetle','lady + bird = {{ladybird}}'],['fireworks','fire + works = {{fireworks}}'],['snowflake','snow + flake = {{snowflake}}'],['newspaper','news + paper = {{newspaper}}'],['toothbrush','tooth + brush = {{toothbrush}}'],['bathtub','bath + tub = {{bathtub}}']],2),
+   CH('3. Circle the better word. (2 marks)',[['a nice cake',['tasty','loud'],0],['a big whale',['thin','huge'],1]])),
+  pg('Topic Test: Synonyms and Compound Words (2)','Add up your marks from both pages.','Check using better words in sentences.',
+   CH('4. Is it a compound word? Circle yes or no. (4 marks)',[['classroom',0],['pencil',1],['sunshine',0],['window',1]],YN),
+   F('5. Write a synonym. (2 marks)',['quick → {{fast}}','little → {{small}}'],2),
+   WR('6. Write a sentence with a compound word. (1 mark)',['______________________________________']),
+   DR('Draw your sentence.',190),
+   HOW),
+  pg('Word Mat: Synonyms and Compound Words','Keep this mat on the table. Use it when you write.','Know common synonyms, compound words and better words.',
+   CN(['thumbs-up','smiling-face'],'big · large · huge<br>small · little · tiny<br>happy · glad · cheerful<br>sad · unhappy<br>fast · quick<br>said · shouted · whispered · asked','Synonyms'),
+   CN(['sunflower','rainbow','snowman'],'sunflower · rainbow · snowman · football · bedroom · classroom · toothbrush · butterfly · sunglasses · watermelon · ladybird · notebook','Compound words'),
+   CN(['sparkles'],'Instead of <b>nice</b>: lovely · kind · tasty · sunny<br>Instead of <b>good</b>: great · helpful · exciting<br>Instead of <b>big</b>: huge · enormous · tall','Better words'),
+   NO('<b>Remember</b>: a synonym means the same. A compound word is two words joined together with no space.'),
+   BK(['synonym','compound word','same meaning','join','better word']),
+   WR('Write two synonyms for "big".',['__________   __________']))]);
+
+ /* ---- Topic 10: Writing a letter ---- */
+ mo(28,'Parts of a Letter',
+  PA('House 12, Garden Town, Lahore\n5 December 2026\n\nDear Nani,\nThank you for the storybook. I read it every night. My favourite part is when the little fox finds his way home. Please come and visit us soon.\n\nLove from,\nSara'),
+  CH('B. Answer about the letter.',[['Who wrote the letter?',['Sara','Nani'],0],['Who is it for?',['Ammi','Nani'],1],['What is the greeting?',['Dear Nani,','Love from,'],0],['What did Nani send?',['a toy','a storybook'],1]]),
+  NO('<b>Parts</b>: address and date · greeting · message · ending and name'));
+ mo(29,'Fill the Letter',
+  NO('Put a comma after the greeting (Dear Dadi<b>,</b>) and after the ending (Love from<b>,</b>).'),
+  BK(['party','cake','games','Thank','friend']),
+  F('B. Fill in this thank you letter.',['Dear Hamza,','{{Thank}} you for inviting me to your birthday {{party}}.','The chocolate {{cake}} was yummy.','I liked the {{games}} best.','Your {{friend}},','Omar'],1),
+  CH('C. Is the comma in the right place? Circle yes or no.',[['Dear Nani,',0],['Dear, Nani',1],['Love from,',0],['Your, friend',1]],YN));
+ mo(30,'My Letter',
+  CN(['memo','post-office'],'Plan before you write. Who is it for? Why are you writing? What will you tell them? Then write the name and address on the envelope and post it.','Plan your letter'),
+  WR('B. Plan your next letter.',['Who is my letter for? ______________________','Why am I writing? ______________________','Two things I will say: ______________________']),
+  NO('<b>Check your letter</b>: ☐ the date &nbsp; ☐ Dear ______, &nbsp; ☐ capital letters and full stops &nbsp; ☐ an ending &nbsp; ☐ my name'),
+  DR('C. Draw the envelope. Write the name and address on it.',95));
+ addPages(S,'Writing a letter',[
+  pg('Writing a Letter Warm-up ★','Start here if letters are new. Read the letter with a grown-up.','Read a short letter and fill in the greeting and ending.',
+   CN(['envelope','writing-hand'],'We write a letter to share news, say thank you or invite someone. Start with <b>Dear</b> and end with <b>Love from</b> or <b>Your friend</b>.','Letters'),
+   PA('Dear Dada,\nThank you for the kite. It is red and blue. I fly it in the park.\nLove from,\nZain'),
+   CH('A. Answer about the letter.',[['Who is the letter to?',['Dada','Zain'],0],['What did Dada give?',['a ball','a kite'],1],['Where does Zain fly it?',['in the park','at school'],0]]),
+   BK(['Dear','Love']),
+   F('B. Fill in.',['{{Dear}} Nani,','I miss you.','{{Love}} from, Hira'],1)),
+  pg('Writing a Letter Challenge ★★★','Read each question on your own first. A grown-up can help.','Fix a letter and write an invitation.',
+   PA('dear ali\nthank you for the book. i like the pictures.\nyour friend\nomar'),
+   F('A. This letter has no capital letters or commas. Write it correctly.',['{{Dear Ali,}}','{{Thank you for the book. I like the pictures.}}','{{Your friend,}}','{{Omar}}'],1),
+   CH('B. True or false? Circle.',[['The greeting goes at the end.',1],['We put a comma after Dear Nani.',0],['The date goes at the top.',0],['We write our name at the end.',0]],TF),
+   WR('C. Write an invitation to your birthday party. Say when and where.',['Dear ______________,','______________________________________','From ______________'])),
+  pg('Topic Test: Writing a Letter (1)','A grown-up reads the instructions and marks the test out of 20.','Check reading a letter and finding its parts.',
+   SC(20,10,16),
+   PA('12 Canal Road, Faisalabad\n10 December 2026\n\nDear Phuppo,\nWe had a sports day at school. I ran in the sack race and came second! Abbu clapped very loudly. I wish you were there.\n\nLove from,\nBilal'),
+   CH('1. Answer about the letter. (4 marks)',[['Who wrote the letter?',['Bilal','Phuppo'],0],['What race did Bilal run?',['the spoon race','the sack race'],1],['Where did he come?',['second','first'],0],['Who clapped loudly?',['Ammi','Abbu'],1]]),
+   F('2. Find the parts of the letter. (4 marks)',['The date: {{10 December 2026}}','The greeting: {{Dear Phuppo,}}','The ending: {{Love from,}}','The name: {{Bilal}}'],1)),
+  pg('Topic Test: Writing a Letter (2)','Add up your marks from both pages.','Check the order of a letter, commas and writing a letter.',
+   F('3. Put the parts in order. Write 1 to 4. (4 marks)',['{{3}} I hope you can come.','{{1}} Dear Sana,','{{4}} Your friend, Hira','{{2}} Please come to my party on Sunday.'],1),
+   CH('4. Is the comma in the right place? Circle yes or no. (4 marks)',[['Dear Ahmed,',0],['Love, from',1],['Your friend,',0],['Dear, Mamu',1]],YN),
+   WR('5. Write a short letter to say thank you. (4 marks)',['Dear ______________,','______________________________________','______________________________________','From ______________']),
+   HOW),
+  pg('Word Mat: Writing a Letter','Keep this mat on the table when you write a letter.','Know the parts of a letter, greetings, endings and why we write.',
+   CN(['envelope','writing-hand'],'<b>1</b> address and date (top) · <b>2</b> greeting: Dear Nani, · <b>3</b> message · <b>4</b> ending: Love from, · <b>5</b> your name','Parts of a letter'),
+   CN(['red-heart','handshake'],'Family: Love from, · With love,<br>Friends: Your friend, · See you soon,<br>Teacher: From, · Thank you,','Endings'),
+   CN(['wrapped-gift','party-popper','newspaper'],'say <b>thank you</b> · <b>invite</b> someone · share <b>news</b> · say <b>sorry</b> · ask how someone is','Why we write letters'),
+   NO('<b>Remember</b>: a comma after the greeting and the ending · capital letters for names and places · full stops in the message'),
+   BK(['letter','address','date','greeting','message','ending','envelope']),
+   WR('Write a greeting for a letter to your friend.',['______________________']))]);
+
+ /* ---- Topic 11: What is happening? (is + -ing) ---- */
+ mo(31,'Is it Happening Now?',
+  CN(['person-running','mantelpiece-clock'],'Happening <b>now</b>: am, is or are + <b>-ing</b>. The boy <b>is reading</b>.','Happening now'),
+  FP('B. Look at the picture. What is happening?',[['person-running','He is {{running}}.'],['sleeping-face','She is {{sleeping}}.'],['writing-hand','I am {{writing}}.'],['cook','He is {{cooking}}.']],2),
+  CH('C. Is it happening now? Circle yes or no.',[['The cat is drinking milk.',0],['The cat drank milk.',1]],YN));
+ mo(32,'Is or Are?',
+  CN(['cat','paw-prints'],'One person or thing → <b>is</b>: The cat is sleeping.<br>More than one → <b>are</b>: The cats are sleeping.','Is or are?'),
+  CH('B. More sentences. Circle is or are.',[['The ducks ___ swimming.',1],['Dadi ___ knitting.',0],['My friends ___ laughing.',1],['The sun ___ shining.',0],['The boys ___ running.',1]],IA),
+  F('C. Write is or are.',['The girls {{are}} skipping.','The phone {{is}} ringing.','Ali and Zain {{are}} playing cricket.','The baby {{is}} crying.'],2));
+ mo(33,'Add -ing',
+  FP('B. Look at the picture. Add -ing.',[['open-book','read → {{reading}}'],['microphone','sing → {{singing}}'],['cup-with-straw','drink → {{drinking}}'],['soccer-ball','kick → {{kicking}}'],['broom','sweep → {{sweeping}}'],['paintbrush','paint → {{painting}}']],3),
+  CH('C. Circle the word that is spelt correctly.',[['',['playing','playeing'],0],['',['eatting','eating'],1],['',['reading','readding'],0],['',['jumpping','jumping'],1]]),
+  WR('D. Write two -ing words for things you do at school.',['______________   ______________']));
+ mo(34,'Am, Is or Are?',
+  CN(['raised-hand','busts-in-silhouette'],'<b>I</b> → am &nbsp; · &nbsp; <b>he, she, it</b> or one name → is &nbsp; · &nbsp; <b>we, you, they</b> or two names → are','Am, is or are'),
+  CH('B. Circle am, is or are.',[['They ___ dancing.',2],['I ___ drawing a cat.',0],['He ___ riding a bike.',1],['It ___ snowing.',1]],AIA),
+  F('C. Change the sentence. Use the new word.',['I am singing. → She {{is}} singing.','He is eating. → They {{are}} eating.','We are running. → I {{am}} running.'],1));
+ mo(35,'What Are They Doing?',
+  FP('B. More pictures. What are they doing?',[['person-walking','The man is {{walking}}.'],['crying-face','The baby is {{crying}}.'],['clapping-hands','We are {{clapping}}.'],['waving-hand','He is {{waving}}.'],['artist','She is {{painting}}.'],['open-book','I am {{reading}}.']],3),
+  PC('C. Look at the picture. Circle the right sentence.',['dog','bird','frog'],[['',['The dog is barking.','The dog is flying.'],0],['',['The bird is swimming.','The bird is singing.'],1],['',['The frog is jumping.','The frog is reading.'],0]]));
+ mo(36,'Drop the e',
+  FP('B. Look at the picture. Drop the e and add -ing.',[['bicycle','ride → {{riding}}'],['birthday-cake','bake → {{baking}}'],['smiling-face','smile → {{smiling}}'],['ice-skate','skate → {{skating}}'],['camera','take → {{taking}}'],['handshake','shake → {{shaking}}']],3),
+  F('C. Finish the sentence. Use the -ing word.',['(come) My cousins are {{coming}} today.','(hide) The cat is {{hiding}} under the bed.','(make) Ammi is {{making}} tea.','(dance) The girls are {{dancing}}.'],1),
+  CH('D. Circle the right spelling.',[['',['rideing','riding'],1],['',['making','makeing'],0]]));
+ mo(37,'Double It',
+  FP('B. Look at the picture. Double the last letter and add -ing.',[['scissors','cut → {{cutting}}'],['clapping-hands','clap → {{clapping}}'],['stop-sign','stop → {{stopping}}'],['trophy','win → {{winning}}'],['hugging-face','hug → {{hugging}}'],['pick','dig → {{digging}}']],3),
+  SO('C. Sort the words. Do you double the last letter?',['double it','just add -ing'],['sit','read','get','play','put','sing'],[0,1,0,1,0,1]),
+  F('D. Finish the sentence.',['(swim) The fish are {{swimming}}.'],1));
+ mo(38,'Picture Story',
+  CH('B. True or false? Circle.',[['Dadi is knitting a blue scarf.',1],['Abbu is washing the car.',0],['Ammi is making parathas.',0],['The cat is playing.',1]],TF),
+  WR('C. Write about your family on a Sunday. Use is + -ing.',['______________ is ______________.','______________ is ______________.']),
+  DR('D. Draw your family on a Sunday.',110));
+ mo(39,'Fix It',
+  CN(['check-mark-button','cross-mark'],'Do not forget the helper word! She running ✗ → She <b>is</b> running ✓. Use <b>is</b> for one and <b>are</b> for more than one.','Check it'),
+  F('B. Fix the mistake. Write the sentence correctly.',['He is sing. → {{He is singing.}}','We is playing. → {{We are playing.}}','The cats is sleeping. → {{The cats are sleeping.}}','I are reading. → {{I am reading.}}'],1),
+  CH('C. Circle the sentence that is correct.',[['',['The girls are dancing.','The girls is dancing.'],0],['',['I am makeing tea.','I am making tea.'],1],['',['It is raining.','It are raining.'],0]]));
+ mo(40,'My Family Now',
+  CN(['house','busts-in-silhouette'],'Look around your home right now. What is each person doing? Write <b>is</b> or <b>are</b> + an <b>-ing</b> word.','Right now'),
+  WR('B. Write about your friends at playtime.',['My friend ______________ is ______________.','My friends are ______________.','We are ______________.']),
+  DR('C. Draw your family right now. Label what each person is doing.',130));
+ addPages(S,'What is happening? (is + -ing)',[
+  pg('Happening Now Warm-up ★','Start here if is + -ing is new. Act out each word first.','Say what is happening now with is, are and -ing.',
+   CN(['person-running'],'<b>is</b> + an <b>-ing</b> word tells what is happening now: He <b>is running</b>.','Happening now'),
+   FP('A. Look at the picture. Write the -ing word.',[['person-walking','He is {{walking}}.'],['sleeping-face','She is {{sleeping}}.'],['bird','The bird is {{flying}}.'],['fish','The fish is {{swimming}}.']],2),
+   CH('B. Circle is or are.',[['The cat ___ eating.',0],['The boys ___ playing.',1],['Ammi ___ cooking.',0],['The ducks ___ swimming.',1]],IA),
+   TR('C. Trace.',['is jumping','are singing'],1)),
+  pg('Happening Now Challenge ★★★','Read each question on your own first. A grown-up can help.','Spot mistakes and sort -ing spellings.',
+   CH('A. True or false? Circle.',[['"I is reading" is correct.',1],['run + ing = running',0],['make + ing = makeing',1],['We use are for more than one.',0],['"The birds are singing" is correct.',0]],TF),
+   F('B. Spot the mistake. Write the sentence correctly.',['They is jumping. → {{They are jumping.}}','He is swiming. → {{He is swimming.}}','I am rideing. → {{I am riding.}}'],1),
+   SO('C. Sort the -ing words.',['just add -ing','drop the e','double the letter'],['reading','smiling','sitting','eating','baking','hopping'],[0,1,2,0,1,2]),
+   WR('D. Write three sentences about a busy park. Use is and are.',['______________________________________','______________________________________','______________________________________'])),
+  pg('Topic Test: Happening Now (1)','A grown-up reads the instructions and marks the test out of 20.','Check is + -ing with pictures and am, is or are.',
+   SC(20,10,16),
+   FP('1. Look at the picture. What is happening? (6 marks)',[['person-running','He is {{running}}.'],['cook','She is {{cooking}}.'],['crying-face','The baby is {{crying}}.'],['clapping-hands','We are {{clapping}}.'],['writing-hand','I am {{writing}}.'],['waving-hand','He is {{waving}}.']],3),
+   CH('2. Circle am, is or are. (4 marks)',[['I ___ drawing.',0],['They ___ singing.',2],['She ___ reading.',1],['We ___ dancing.',2]],AIA),
+   DR('Draw someone who is jumping.',90)),
+  pg('Topic Test: Happening Now (2)','Add up your marks from both pages.','Check -ing spellings and writing sentences.',
+   F('3. Add -ing. (6 marks)',['play → {{playing}}','ride → {{riding}}','swim → {{swimming}}','eat → {{eating}}','bake → {{baking}}','sit → {{sitting}}'],3),
+   CH('4. Circle the correct sentence. (2 marks)',[['',['She is singing.','She singing.'],0],['',['The dogs is barking.','The dogs are barking.'],1]]),
+   WR('5. Write what you are doing now. (2 marks)',['I am ______________________________.']),
+   DR('Draw yourself doing it.',195),
+   HOW),
+  pg('Word Mat: Happening Now','Keep this mat on the table. Use it when you write about now.','Know am, is, are + -ing and the three -ing spelling rules.',
+   CN(['person-running','mantelpiece-clock'],'am / is / are + verb + <b>-ing</b> = happening now<br>I <b>am</b> reading. · She <b>is</b> reading. · They <b>are</b> reading.','Happening now'),
+   CN(['raised-hand','busts-in-silhouette'],'I → am · he, she, it → is · we, you, they → are','Am, is or are'),
+   CN(['writing-hand'],'Just add -ing: read → reading · play → playing · eat → eating<br>Drop the e: make → making · ride → riding · smile → smiling<br>Double the last letter: run → running · sit → sitting · swim → swimming','Spelling -ing'),
+   CN(['open-book','soccer-ball','microphone'],'walking · talking · jumping · singing · cooking · sleeping · writing · dancing · clapping · shopping','-ing words'),
+   BK(['am','is','are','-ing','now','verb']),
+   WR('Write three -ing words of your own.',['______________   ______________   ______________']))]);
+
+ /* ---- Topic 12: Alphabetical order ---- */
+ mo(41,'The Alphabet',
+  TR('B. Trace the alphabet.',['a b c d e f g h i j k l m','n o p q r s t u v w x y z'],1),
+  F('C. Write the capital letter.',['a → {{A}}','g → {{G}}','m → {{M}}','r → {{R}}','b → {{B}}','q → {{Q}}'],3),
+  NO('<b>Vowels</b>: a e i o u &nbsp; The other 21 letters are <b>consonants</b>.'));
+ mo(42,'Letter Detective',
+  F('B. More clues.',['The letter after d is {{e}}.','The letter before t is {{s}}.','The letter between p and r is {{q}}.','The second letter is {{b}}.','The letter after y is {{z}}.','The letter before b is {{a}}.'],2),
+  CH('C. Which letter comes first in the alphabet? Circle.',[['',['k','f'],1],['',['b','w'],0],['',['t','r'],1],['',['h','m'],0]]));
+ mo(43,'Before, After, Between',
+  CN(['input-latin-letters','left-arrow','right-arrow'],'<b>Before</b> means just in front: _ c → b. <b>After</b> means the next letter: c _ → d. <b>Between</b> means in the middle: b _ d → c.','Before, after, between'),
+  F('B. Write the letter before.',['_ d → {{c}}','_ k → {{j}}','_ o → {{n}}','_ u → {{t}}','_ h → {{g}}','_ z → {{y}}'],2),
+  F('C. Write the letter after.',['f _ → {{g}}','l _ → {{m}}','s _ → {{t}}','w _ → {{x}}','a _ → {{b}}','p _ → {{q}}'],2),
+  F('D. Write the letter between.',['a _ c → {{b}}','h _ j → {{i}}','m _ o → {{n}}','t _ v → {{u}}'],2));
+ mo(44,'Jumbled Letters',
+  F('B. Put the letters in ABC order.',['h g i → {{g h i}}','k j l → {{j k l}}','q p r → {{p q r}}','w u v → {{u v w}}','c e d → {{c d e}}','b d a c → {{a b c d}}'],2),
+  CH('C. Are these letters in ABC order? Circle yes or no.',[['a b c',0],['d f e',1],['l m n',0],['s r t',1]],YN),
+  F('D. Write the next three letters.',['a b c → {{d e f}}','m n o → {{p q r}}','t u v → {{w x y}}'],1));
+ mo(45,'First Letters',
+  CN(['abc','magnifying-glass-tilted-left'],'To put words in ABC order, look at the <b>first letter</b> of each word. The word whose first letter comes first in the alphabet goes first: <b>a</b>nt, <b>b</b>ee, <b>c</b>at.','Look at the first letter'),
+  CH('B. Circle the word that comes first in ABC order.',[['',['mango','grapes'],1],['',['kite','lamp'],0],['',['van','bus'],1],['',['ink','jug'],0]]),
+  F('C. Write the first letter of each word.',['parrot → {{p}}','tiger → {{t}}','umbrella → {{u}}','window → {{w}}'],2));
+ mo(46,'Order the Words',
+  F('Set C',['sun {{2}}','rat {{1}}','tap {{3}}']),
+  F('Set D',['pen {{2}}','nut {{1}}','van {{4}}','rug {{3}}']),
+  F('E. Write these words in ABC order.',['hen, cat, owl, fox → {{cat, fox, hen, owl}}'],1));
+ mo(47,'Flower Shop',
+  CN(['red-apple','banana','mango'],'Shops, libraries and dictionaries put things in ABC order so we can find them fast.','Why ABC order?'),
+  BK(['mango','apple','plum','banana','kiwi']),
+  F('B. Fruit shop. Put the fruit in ABC order.',['1st: {{apple}}','2nd: {{banana}}','3rd: {{kiwi}}','4th: {{mango}}','5th: {{plum}}']),
+  F('C. Toy shop. Number the toys 1 to 4 in ABC order.',['teddy {{3}}','ball {{1}}','kite {{2}}','yo-yo {{4}}'],2));
+ mo(48,'Class List',
+  CN(['clipboard','busts-in-silhouette'],'A teacher keeps the class list in ABC order. Names always start with a capital letter.','Class lists'),
+  NO('More names: Usman, Farah, Danish, Kiran, Imran'),
+  F('B. Write the names in ABC order.',['1. {{Danish}}','2. {{Farah}}','3. {{Imran}}','4. {{Kiran}}','5. {{Usman}}']),
+  WR('C. Write four friends\' names in ABC order.',['1. ______________   2. ______________','3. ______________   4. ______________']));
+ mo(49,'Missing Letters',
+  F('B. Fill in the missing letters.',['a b {{c}} d {{e}} f','g {{h}} i j {{k}}','l m {{n}} o {{p}}','q {{r}} s {{t}} u','v w {{x}} y {{z}}'],1),
+  F('C. Capital letters. Fill in the missing letters.',['A {{B}} C {{D}} E','F G {{H}} I {{J}}','K {{L}} M N {{O}}','P Q {{R}} S {{T}}','U {{V}} W {{X}} Y Z'],1),
+  CH('D. Which letter is missing? Circle.',[['j k _ m',['l','n'],0],['r _ t',['u','s'],1],['_ b c',['a','d'],0]]));
+ mo(50,'My ABC Words',
+  WR('B. Keep going.',['m: ________  n: ________  o: ________','p: ________  q: ________  r: ________','s: ________  t: ________  u: ________','v: ________  w: ________  x: ________','y: ________  z: ________']),
+  FP('C. Look at the picture. Write the first letter.',[['red-apple','{{a}}pple'],['umbrella-with-rain-drops','{{u}}mbrella'],['kite','{{k}}ite'],['owl','{{o}}wl'],['violin','{{v}}iolin'],['jeans','{{j}}eans']],3));
+ addPages(S,'Alphabetical order',[
+  pg('ABC Order Warm-up ★','Start here if ABC order is new. Sing the alphabet song first.','Find missing letters and put two words in ABC order.',
+   CN(['abc'],'The alphabet goes a b c d e ... x y z. Sing the ABC song to help you remember the order.','The alphabet'),
+   F('A. Fill in the missing letter.',['a {{b}} c','d e {{f}}','{{g}} h i','l {{m}} n','r s {{t}}','x {{y}} z'],3),
+   CH('B. Which word comes first in ABC order? Circle.',[['',['ant','bat'],0],['',['egg','dog'],1],['',['cat','fan'],0],['',['sun','moon'],1]]),
+   TR('C. Trace.',['a b c d e f g'],2),
+   F('D. Write the letter that comes next.',['a → {{b}}','c → {{d}}','p → {{q}}'],3)),
+  pg('ABC Order Challenge ★★★','Read each question on your own first. A grown-up can help.','Order words that start with the same letter and spot mistakes.',
+   CH('A. True or false? Circle.',[['There are 26 letters in the alphabet.',0],['m comes after n.',1],['"apple" comes before "ant" in ABC order.',1],['The last letter is z.',0],['"cat" comes before "dog".',0]],TF),
+   CN(['magnifying-glass-tilted-left'],'If two words start with the same letter, look at the <b>second letter</b>: b<b>a</b>t comes before b<b>e</b>d because a comes before e.','Same first letter'),
+   F('B. Same first letter. Number the words 1 to 3.',['bed {{2}}','bat {{1}}','bus {{3}}','sun {{3}}','sad {{1}}','sit {{2}}'],3),
+   F('C. Spot the mistake. Write the list in ABC order.',['dog, cat, egg → {{cat, dog, egg}}','pen, map, owl → {{map, owl, pen}}'],1),
+   WR('D. Write the names of three animals in ABC order.',['______________   ______________   ______________'])),
+  pg('Topic Test: ABC Order (1)','A grown-up reads the instructions and marks the test out of 20.','Check the alphabet, letters before and after, and first letters.',
+   SC(20,10,16),
+   F('1. Fill in the missing letters. (6 marks)',['a b {{c}} d','h {{i}} j k','{{o}} p q','s t {{u}}','v {{w}} x','{{l}} m n'],3),
+   F('2. Write the letter before and after. (4 marks)',['_ e _ → {{d}} e {{f}}','_ r _ → {{q}} r {{s}}'],1),
+   CH('3. Circle the word that comes first in ABC order. (4 marks)',[['',['tiger','lion'],1],['',['hat','kite'],0],['',['rose','pink'],1],['',['drum','fan'],0]]),
+   DR('Draw something that starts with the letter a.',130)),
+  pg('Topic Test: ABC Order (2)','Add up your marks from both pages.','Check putting words in ABC order.',
+   NO('<b>Tip</b>: look at the first letter of each word. If two words start with the same letter, look at the second letter.'),
+   F('4. Number the words 1 to 4 in ABC order. (4 marks)',['jam {{2}}','fig {{1}}','pea {{4}}','nut {{3}}'],2),
+   F('5. Write the words in ABC order. (2 marks)',['cow, ant, bee → {{ant, bee, cow}}','sun, moon, kite → {{kite, moon, sun}}'],1),
+   DR('Draw the three animals from question 5 in ABC order.',200),
+   WR('Bonus (no marks): write your name and a friend\'s name in ABC order.',['______________   ______________']),
+   HOW),
+  pg('Word Mat: ABC Order','Keep this mat on the table. Use it to put words in order.','Know the alphabet and how to put words in ABC order.',
+   CN(['input-latin-letters'],'a b c d e f g h i j k l m<br>n o p q r s t u v w x y z<br>A B C D E F G H I J K L M<br>N O P Q R S T U V W X Y Z','The alphabet'),
+   CN(['abc','magnifying-glass-tilted-left'],'1. Look at the first letter of each word.<br>2. Find which comes first in the alphabet.<br>3. Same first letter? Look at the second letter: bat, bed, bus.','How to put words in ABC order'),
+   CN(['open-book','books','clipboard'],'dictionaries · class lists · library shelves · word lists · contact lists on a phone','Where we use ABC order'),
+   NO('<b>Vowels</b>: a e i o u · <b>Consonants</b>: all the other letters · <b>Before</b>: just in front · <b>After</b>: next · <b>Between</b>: in the middle'),
+   BK(['alphabet','letter','first','last','before','after','between','ABC order']),
+   WR('Write your name and your best friend\'s name in ABC order.',['______________   ______________']))]);
+});

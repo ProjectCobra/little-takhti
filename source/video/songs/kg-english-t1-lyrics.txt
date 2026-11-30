@@ -1,0 +1,96 @@
+# Short Vowel Sounds Song (Little Takhti), KG English, topic kg-english-t1
+# Lyrics draft for Google Flow Music. Facts match the worksheets and word mat: a e i o u are vowels and every word has one; short a as in apple, cat, hat, map; short e as in egg, bed, pen, hen; short i as in pig, fish, sit, lid; short o as in octopus, dog, fox, pot; short u as in umbrella, sun, bus, cup; change the vowel, change the word (bag, big, bug; pan, pen, pin); the odd one out from the topic test (hen, ten, bus).
+# KG level: short lines, lots of repetition, each sound said three times before its word so children hear the short sound (a-a-apple, not the letter name).
+# Suggested setting: a bright classroom (new bg-classroom, soft 3D cartoon style like bg-garden; no rays or fireflies). Previous settings: garden, playroom, mesopotamia, park.
+# SOUND prompt (same as the approved Parts of a Plant song):
+# upbeat cheerful kids educational pop, acoustic guitar, ukulele, handclaps, bouncy bass, warm female lead with a light South Asian accent, small children choir on chorus, clear diction, extended song structure, spacious 7-second instrumental tick-tock clock percussion timer breaks before every answer, 120 bpm
+# Quiz: after each question there must be a 7-second instrumental tick-tock break with NO singing, then the answer.
+
+[Intro]
+Hello friends, it's learning time!
+Let's sing the short vowel sounds!
+Ready? Let's go!
+
+[Verse 1]
+a, a, a, apple, take a bite,
+a in cat and a in hat, that's right!
+e, e, e, egg, so round and white,
+e in bed and e in pen, sleep tight!
+
+[Verse 2]
+i, i, i, pig, a little pink pig,
+i in fish and i in sit, dance a jig!
+o, o, o, octopus in the sea,
+o in dog and o in fox, one, two, three!
+
+[Verse 3]
+u, u, u, umbrella in the rain,
+u in sun and u in bus, again, again!
+Five little vowels, let's all sing,
+Every word needs one, that's the thing!
+
+[Chorus]
+a e i o u, a e i o u,
+Five short vowels, sing them through!
+Apple, egg, and pig and dog,
+Umbrella, sun, hop like a frog!
+a e i o u, a e i o u,
+Every word has a vowel too!
+
+[Verse 4]
+Change the vowel, change the word,
+bag, big, bug, have you heard?
+pan, pen, pin, listen in,
+Swap the middle, let the fun begin!
+
+[Chorus]
+a e i o u, a e i o u,
+Five short vowels, sing them through!
+Apple, egg, and pig and dog,
+Umbrella, sun, hop like a frog!
+a e i o u, a e i o u,
+Every word has a vowel too!
+
+[Bridge]
+Say it slowly, c, a, t,
+Which sound is in the middle? Listen with me!
+a in the middle, cat, cat, cat,
+Now you know your vowels, give yourself a pat!
+
+[Quiz intro]
+Quiz time! Can you guess? Shout it out loud!
+
+[Question 1]
+What vowel sound is in the middle of cat?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 1]
+a! a, a, cat! The middle sound is a!
+
+[Question 2]
+What vowel sound is in the middle of dog?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 2]
+o! o, o, dog! The middle sound is o!
+
+[Question 3]
+Hen, ten, bus. Which one sounds different?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 3]
+Bus! Bus has u, hen and ten have e!
+
+[Final chorus]
+a e i o u, a e i o u,
+Five short vowels, sing them through!
+Apple, egg, and pig and dog,
+Umbrella, sun, hop like a frog!
+a e i o u, a e i o u,
+Every word has a vowel too!
+
+[Outro]
+Find more fun worksheets and games, on the website and the app! Bye bye, friends!

@@ -2094,32 +2094,8 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## g3-english (62 pages)
-- p25 0.43 Reading: sequencing and summarising / How Mangoes Reach Us
-- p26 0.26 Reading: sequencing and summarising / Put It in Order
-- p27 0.42 Reading: sequencing and summarising / Summarise It
-- p28 0.30 Letters and emails / Parts of a Letter
-- p29 0.30 Letters and emails / Formal or Informal?
-- p30 0.36 Letters and emails / Write an Email
-- p31 0.45 Adverbs and adverbials / Adverbs Add Detail
-- p32 0.56 Adverbs and adverbials / How, When, Where, How Often
-- p33 0.59 Adverbs and adverbials / Adverbial Phrases
-- p34 0.60 Adverbs and adverbials / Fronted Adverbials
-- p35 0.35 Adverbs and adverbials / Move the Adverbial
-- p36 0.46 Adverbs and adverbials / Adverbs of Degree
-- p37 0.43 Adverbs and adverbials / Comparing Adverbs
-- p38 0.46 Adverbs and adverbials / Pick the Best Adverb
-- p39 0.45 Adverbs and adverbials / Adverbials in a Story
-- p40 0.48 Adverbs and adverbials / Write with Adverbials
-- p41 0.48 Figurative language / Words That Paint Pictures
-- p42 0.44 Figurative language / Similes and Metaphors
-- p43 0.55 Figurative language / Finish the Simile
-- p44 0.45 Figurative language / Personification
-- p45 0.62 Figurative language / Sound Words and Same Sounds
-- p46 0.50 Figurative language / Hyperbole
-- p47 0.45 Figurative language / Idioms
-- p48 0.59 Figurative language / Name the Device
-- p49 0.65 Figurative language / Figurative Language in a Poem
+## g3-english (41 pages)
+- p40 0.68 Adverbs and adverbials / Write with Adverbials
 - p50 0.48 Figurative language / Write with Figurative Language
 - p51 0.48 Persuasive writing / What Is Persuasive Writing?
 - p52 0.46 Persuasive writing / Opinion and Reasons
@@ -2157,6 +2133,9 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p129 0.70 Apostrophes and commas / Topic Test: Apostrophes and Commas (2)
 - p134 0.70 Direct speech / Topic Test: Direct Speech (2)
 - p139 0.65 Synonyms, antonyms and homophones / Topic Test: Word Pairs (2)
+- p154 0.65 Adverbs and adverbials / Topic Test: Adverbs and Adverbials (2)
+- p159 0.74 Figurative language / Topic Test: Figurative Language (2)
+- p160 0.72 Figurative language / Word Mat: Figurative Language
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

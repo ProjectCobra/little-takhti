@@ -1761,3 +1761,218 @@ DEPTH.push(({addPages})=>{const S='g3-english';
    BK(['synonym','antonym','homophone','prefix','opposite']),
    WR('Write a sentence with their and there.',[L]))]);
 });
+
+/* ---- D39: Grade 3 English topics 9 to 12 ---- */
+DEPTH.push(({addPages})=>{const S='g3-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const DV=['simile','metaphor','personification','hyperbole'];
+
+ /* ---- Topic 9: Reading: sequencing and summarising ---- */
+ mo(25,'How Mangoes Reach Us',
+  NO('<b>Order words</b> show the steps: first, second, next, then, after that, later, finally, in the end.'),
+  F('B. Write the order word from the passage.',['Step 1 starts with {{First}}.','Step 2 starts with {{Next}}.','Step 3 starts with {{Then}}.','Step 4 starts with {{Finally}}.'],2),
+  WR('C. What do you think happens after a family buys the mangoes? Write one sentence.',[L]));
+ mo(26,'Put It in Order',
+  F('B. Number the steps for making chai from 1 to 5.',['{{4}} Add milk and sugar.','{{1}} Boil water in a pan.','{{2}} Add the tea leaves.','{{5}} Pour the chai into cups.','{{3}} Let it boil for two minutes.'],1),
+  CH('C. Which happens first? Circle.',[['',['The egg hatches.','The hen lays an egg.'],1],['',['We eat dinner.','Ammi cooks dinner.'],1],['',['The plane lands.','The plane takes off.'],1]]));
+ mo(27,'Summarise It',
+  NO('A good <b>summary</b> is short (one or two sentences), tells who, what happened and how it ended, uses your own words and leaves out small details.'),
+  CH('Big idea or small detail in the story about Hira? Circle.',[['Hira baked a cake for Nani.',0],['She mixed flour, eggs and sugar.',1],['The cake was a little burnt.',1],['Nani loved the cake.',0]],['big idea','small detail']));
+
+ addPages(S,'Reading: sequencing and summarising',[
+  pg('Sequencing Warm-up ★','Start here if order words are new. Act out each step.','Put simple steps in order with order words.',
+   CN(['seedling','sunflower'],'<b>First</b> we plant a seed. <b>Next</b> we water it. <b>Then</b> the sun shines on it. <b>Finally</b> a flower grows.','Order words'),
+   BK(['First','Next','Then','Finally']),
+   CY('A. How a plant grows. Fill in the order words.',[['seedling','{{First}}, plant a seed.'],['droplet','{{Next}}, water it.'],['sun','{{Then}}, it gets sunlight.'],['sunflower','{{Finally}}, a flower grows.']]),
+   CH('B. Which comes first? Circle.',[['',['wake up','eat breakfast'],0],['',['put on shoes','put on socks'],1],['',['open the book','read the story'],0],['',['eat the banana','peel the banana'],1]]),
+   F('C. Number the morning in order, 1 to 4.',['{{3}} I walk to school.','{{1}} I wake up.','{{4}} The school bell rings.','{{2}} I eat breakfast.'],2)),
+  pg('Sequencing Challenge ★★★','Read the story on your own first. A grown-up can help.','Sequence events in a story and write a summary.',
+   PA('The Market Trip\nEarly on Saturday, Rayan and his Abbu took a rickshaw to the fruit market. First, they bought a dozen bananas. After that, they stopped at a stall full of oranges from Sargodha, and Abbu picked the juiciest ones. Rayan begged for a melon, but it was too heavy to carry. On the way home the rickshaw got a flat tyre, so they walked the last part, laughing and sharing an orange.'),
+   F('A. Number the events in order, 1 to 5.',['{{3}} They bought oranges.','{{1}} They took a rickshaw.','{{5}} They walked home.','{{2}} They bought bananas.','{{4}} The rickshaw got a flat tyre.'],2),
+   F('B. Answer.',['Why did they not buy a melon? {{It was too heavy to carry.}}','Where were the oranges from? {{Sargodha}}'],1),
+   CH('C. True or false? Circle.',[['"After that" is an order word.',0],['A summary tells every small detail.',1],['A summary uses your own words.',0]],TF),
+   WR('D. Summarise the story in one sentence.',[L])),
+  pg('Topic Test: Sequencing and Summarising (1)','A grown-up reads the instructions and marks the test out of 20.','Check putting steps in order.',
+   SC(20,10,16),
+   F('1. Number the steps for planting a fruit tree, 1 to 6. (6 marks)',['{{2}} Put the young plant in the hole.','{{1}} Dig a hole.','{{4}} Water the plant.','{{3}} Fill the hole with soil.','{{6}} Years later, pick fruit from the tree.','{{5}} Keep watering it every week.'],1),
+   F('2. Write an order word to begin each step. (4 marks)',['{{First}}, wet your hands.','{{Next}}, rub them with soap.','{{Then}}, rinse off the soap.','{{Finally}}, dry your hands.'],2),
+   NO('Tip: look for what must happen before something else can happen.'),
+   DR('Draw the four steps of washing your hands in four boxes.',150)),
+  pg('Topic Test: Sequencing and Summarising (2)','Add up your marks from both pages.','Check reading for order and summarising.',
+   PA('The Kite\nMehak made a red kite with her Dada. On the day of the contest the wind was strong. Her kite flew higher than all the others, but then the string snapped. The kite landed in a tree. Dada fetched it with a long stick and said that next year they would use a stronger string.'),
+   F('3. Number the events in order, 1 to 4. (4 marks)',['{{3}} The string snapped.','{{1}} Mehak made a kite.','{{4}} Dada fetched the kite.','{{2}} The kite flew high.'],2),
+   CH('4. Circle the best answer. (4 marks)',[['What colour was the kite?',['red','green'],0],['What was the weather like?',['windy','rainy'],0],['Where did the kite land?',['in a tree','on a roof'],0],['What will they change next year?',['the string','the colour'],0]]),
+   WR('5. Write a one-sentence summary of The Kite. (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Sequencing and Summarising','Keep this mat on the table. Use it when you read and write.','Know order words and how to write a summary.',
+   TB([['beginning','first, to begin with, at first, one day'],['middle','next, then, after that, later, meanwhile'],['end','finally, at last, in the end, lastly']],['part','order words']),
+   CN(['memo','pencil'],'A <b>summary</b> is a short retelling in your own words. Keep the big ideas. Leave out the small details.','Summary'),
+   TB([['Who?','the main character'],['What happened?','the most important event'],['How did it end?','the ending']],['ask','to find']),
+   NO('Time words help too: in the morning, at lunchtime, later that day, the next day, a week later.'),
+   BK(['sequence','order','summary','big idea','detail','retell']),
+   WR('Write three order words in the order you would use them.',[L]))]);
+
+ /* ---- Topic 10: Letters and emails ---- */
+ mo(28,'Parts of a Letter',
+  PA('12 Canal Road, Faisalabad\n5 December 2026\nDear Khala Sana,\nThank you so much for the storybook you sent for my birthday. I have already read three stories! My favourite is about a clever fox. I hope you can visit us in the winter holidays.\nWith love,\nOmer'),
+  F('B. Find each part in the letter.',['The greeting: {{Dear Khala Sana,}}','The closing: {{With love,}}','The signature: {{Omer}}','The date: {{5 December 2026}}'],2));
+ mo(29,'Formal or Informal?',
+  TB([['Dear Sir, Dear Madam, Dear Mrs Khan,','Dear Ali, Hi Nani!'],['full words: I am, do not',"short forms: I'm, don't"],['polite, serious words','friendly, chatty words'],['Yours faithfully, Yours sincerely,','Love, Best wishes, See you soon,']],['formal','informal']),
+  F('B. Write formal or informal.',['a letter to the principal: {{formal}}','an email to your cousin: {{informal}}','a letter to a newspaper: {{formal}}','a card to your grandmother: {{informal}}','an email to a shop about a broken toy: {{formal}}','a note to your best friend: {{informal}}'],2));
+ mo(30,'Write an Email',
+  CN(['envelope','laptop'],'An email has: <b>To</b> (the email address) · <b>Subject</b> (a few words that say what it is about) · a greeting · the message · a closing and your name.','Parts of an email'),
+  CH('B. Circle the best subject line.',[['inviting a friend to a party',['Hi','Party at my house on Saturday'],1],['asking a teacher about homework',['Question about maths homework','Hello!!!'],0],['thanking Nani for a gift',['Thank you for the lovely gift','Stuff'],0]]));
+
+ addPages(S,'Letters and emails',[
+  pg('Letters Warm-up ★','Start here if letters are new. Read the parts aloud.','Know the main parts of a letter with support.',
+   CN(['envelope','writing-hand'],'Every letter has: <b>a greeting</b> (Dear Nani,) · <b>a body</b> (your message) · <b>a closing</b> (With love,) · <b>your name</b>','Letter parts'),
+   CH('A. Greeting or closing? Circle.',[['Dear Ali,',0],['Love from,',1],['Dear Sir,',0],['Yours sincerely,',1],['Hi Sara,',0],['Best wishes,',1]],['greeting','closing']),
+   BK(['Dear','Thank you','Love']),
+   F('B. Fill in the letter.',['{{Dear}} Nani,','{{Thank you}} for the sweets. They were yummy!','{{Love}} from,','Hamid'],1)),
+  pg('Letters Challenge ★★★','Read the letter on your own first. A grown-up can help.','Spot and fix mistakes in a formal letter.',
+   PA('Dear Sir,\nI am writing to ask if our class can visit the city library on Friday. we are learning about books and authors, and a visit would help us a lot. Hey, can we borrow some books too?\nLove,\nClass 3'),
+   F('A. The letter has three mistakes. Write each part correctly.',['we are learning → {{We are learning}}','Hey, can we borrow some books too? → {{Could we also borrow some books, please?}}','Love, → {{Yours faithfully,}}'],1),
+   CH('B. True or false? Circle.',[['A formal letter uses friendly slang.',1],['"Yours faithfully" goes with "Dear Sir" or "Dear Madam".',0],['A subject line tells what an email is about.',0]],TF),
+   WR('C. Write the first two sentences of a letter to your principal asking for a school garden.',[L])),
+  pg('Topic Test: Letters and Emails (1)','A grown-up reads the instructions and marks the test out of 20.','Check formal and informal writing and the parts of a letter.',
+   SC(20,10,16),
+   CH('1. Formal or informal? Circle. (6 marks)',[['Dear Madam,',0],['Hi Hamza!',1],['Yours sincerely,',0],['See you soon!',1],['I am writing to complain about the noise.',0],["You won't believe what I saw!",1]],['formal','informal']),
+   F('2. Number the parts of the letter, 1 to 4. (4 marks)',['{{3}} With love,','{{1}} Dear Mamoo,','{{4}} Saad','{{2}} Thank you for the cricket bat.'],2),
+   NO('Tip: greeting at the start, closing and name at the end.'),
+   DR('Draw an envelope. Write a name and an address on it.',150)),
+  pg('Topic Test: Letters and Emails (2)','Add up your marks from both pages.','Check emails and formal words.',
+   CH('3. Circle the best subject line. (4 marks)',[['asking for a library card',['Library card please','Yo'],0],['telling your class about a trip',['Class trip on Monday','Something'],0],['wishing a friend happy birthday',['Happy birthday, Zoya!','Message'],0],['asking for a lost bag',['?????','Lost blue school bag'],1]]),
+   F('4. Write it in a formal way. (4 marks)',['Hi → {{Dear Sir,}}','Thanks a lot → {{Thank you very much}}',"I can't → {{I cannot}}",'Bye! → {{Yours sincerely,}}'],2),
+   WR('5. Write a short thank-you email. (2 marks)',['Subject: ____________________','Dear ____________________,',L,'From, ____________________']),
+   HOW),
+  pg('Word Mat: Letters and Emails','Keep this mat on the table. Use it when you write.','Know the layout of letters and emails and formal and informal words.',
+   TB([['1','your address and the date'],['2','greeting: Dear ______,'],['3','body: the message in short paragraphs'],['4','closing: With love, / Yours sincerely,'],['5','your name']],['part','what to write']),
+   TB([['Dear Sir, Dear Madam,','Yours faithfully,'],['Dear Mrs Malik,','Yours sincerely,'],['Dear Nani, Hi Ali!','Love, Best wishes, See you soon,']],['greeting','closing']),
+   CN(['envelope','laptop'],'<b>To:</b> the email address · <b>Subject:</b> a few words about the message · then greeting, message, closing and name','Email'),
+   BK(['formal','informal','greeting','closing','subject','signature']),
+   WR('Write a subject line for an email to your teacher.',[L]))]);
+
+ /* ---- Topic 11: Adverbs and adverbials ---- */
+ mo(31,'Adverbs Add Detail',
+  NO('Making adverbs: most words add <b>ly</b> (quick → quickly) · y becomes <b>ily</b> (happy → happily) · le becomes <b>ly</b> (gentle → gently).'),
+  F('B. Make adverbs.',['quick → {{quickly}}','soft → {{softly}}','happy → {{happily}}','gentle → {{gently}}','careful → {{carefully}}','easy → {{easily}}'],3),
+  WR('C. Write a sentence about how you eat your lunch. Use an adverb.',[L]));
+ mo(32,'How, When, Where, How Often',
+  CH('C. What does the underlined adverb tell us? Circle.',[['She sings <u>beautifully</u>.',0],['We will leave <u>tomorrow</u>.',1],['The cat is hiding <u>outside</u>.',2],['I <u>sometimes</u> read before bed.',3]],['how','when','where','how often']),
+  NO('How often: never → rarely → sometimes → often → usually → always'));
+ mo(33,'Adverbial Phrases',
+  CH('B. What does the adverbial tell us? Circle.',[['in the garden',1],['after lunch',0],['with a big smile',2],['before sunset',0],['across the road',1]],['when','where','how']));
+ mo(34,'Fronted Adverbials',
+  CH('B. Is the comma in the right place? Circle.',[['After dinner, we went for a walk.',0],['In the, morning the birds sang.',1],['Slowly, the snail climbed the wall.',0],['At the end of the day we, went home.',1]],['correct','wrong']),
+  NO('Story starters: Once upon a time, · Suddenly, · Later that day, · Without warning, · As the sun rose,'));
+ mo(35,'Move the Adverbial',
+  F('B. Move the adverbial to the front. Write the new sentence.',['I read a story before bed. → {{Before bed, I read a story.}}','The farmer worked in the hot sun. → {{In the hot sun, the farmer worked.}}','We played cricket after lunch. → {{After lunch, we played cricket.}}'],1),
+  CH('C. Circle the sentence with the comma in the right place.',[['',['Every morning, Dada walks in the park.','Every, morning Dada walks in the park.'],0],['',['With a smile Nani, opened the gift.','With a smile, Nani opened the gift.'],1]]));
+ mo(36,'Adverbs of Degree',
+  CH('B. Which is stronger? Circle.',[['',['quite cold','extremely cold'],1],['',['very tired','a bit tired'],0],['',['rather hot','too hot'],1],['',['fairly good','really good'],1]]),
+  F('C. too or very? Write.',['This box is {{too}} heavy for me to lift.','The film was {{very}} funny.','The shoes are {{too}} small, so I cannot wear them.','The mountains are {{very}} beautiful.'],1));
+ mo(37,'Comparing Adverbs',
+  CH('B. Circle the right word.',[['Ali runs ___ than Bilal.',['fast','faster'],1],['Of all the birds, the eagle flies ___.',['highest','higher'],0],['Sara writes ___ than her brother.',['more neatly','neatlier'],0],['I did ___ in this test than the last one.',['better','gooder'],0],['The cheetah runs ___ of all animals.',['fastest','most fast'],0]]),
+  F('C. Write the missing adverb.',['A car goes {{faster}} than a bicycle. (fast)','The tortoise moved {{more slowly}} than the rabbit. (slowly)','Hina sang the {{most sweetly}} of all. (sweetly)'],1));
+ mo(38,'Pick the Best Adverb',
+  CH('B. Circle the adverb that fits better.',[['The cat crept ___ towards the bird.',['silently','loudly'],0],['The happy children laughed ___.',['sadly','cheerfully'],1],['Ammi drove ___ in the heavy rain.',['carefully','carelessly'],0],['The lion roared ___.',['fiercely','gently'],0]]),
+  WR('C. Write an adverb for each verb. Then use one in a sentence.',['whisper ________  run ________  shout ________  write ________',L]));
+ mo(39,'Adverbials in a Story',
+  CH('B. True or false? Circle.',[['Zain went down the stairs noisily.',1],['The kitten was behind the fridge.',0],['The family named the kitten the next morning.',0]],TF),
+  F('C. Find an adverbial in the story that tells us:',['when: {{The next morning}}','where: {{In the kitchen}}','how: {{carefully}}'],1),
+  WR('D. Add a sentence to the story. Start it with a fronted adverbial.',[L]));
+ mo(40,'Write with Adverbials',
+  NO('Adverbial bank: In the morning, · Suddenly, · All day long, · Outside, · heavily · quietly · later · soon · always'),
+  NO('Checklist: ☐ an adverb of how &nbsp; ☐ an adverb of when &nbsp; ☐ a fronted adverbial with a comma &nbsp; ☐ capital letters and full stops'));
+
+ addPages(S,'Adverbs and adverbials',[
+  pg('Adverbs Warm-up ★','Start here if adverbs are new. Act out each adverb.','Find and make simple adverbs with support.',
+   CN(['snail','person-running'],'The snail moves <b>slowly</b>. The boy runs <b>quickly</b>. Many adverbs end in <b>-ly</b> and tell us <b>how</b>.','Adverbs tell how'),
+   CP('A. Look at the picture. Circle the adverb that fits.',[['snail','The snail moves ...',0],['person-running','The boy runs ...',1],['sleeping-face','The baby sleeps ...',2]],['slowly','quickly','quietly']),
+   F('B. Add -ly.',['slow → {{slowly}}','loud → {{loudly}}','sad → {{sadly}}','neat → {{neatly}}'],2),
+   CH('C. Circle the adverb.',[['She smiled sweetly.',['smiled','sweetly'],1],['We will go tomorrow.',['tomorrow','go'],0],['The dog barked loudly.',['dog','loudly'],1],['Please wait here.',['here','wait'],0]])),
+  pg('Adverbs Challenge ★★★','Read the text on your own first. A grown-up can help.','Find and use adverbs and adverbials in a text.',
+   PA('The Storm\nLate last night, the wind howled fiercely around our house. Rain beat heavily on the windows. Suddenly, the lights went out. Without a word, Abbu found a torch in the drawer. We sat together quietly and waited. Soon, the lights came back on and we cheered loudly.'),
+   F('A. Find in the text.',['two fronted adverbials: {{Late last night}}, {{Without a word}}','two adverbs of how: {{fiercely}}, {{heavily}}','an adverb of when: {{Soon}}'],1),
+   F('B. Write the comparing form.',['Abbu drove {{more carefully}} than usual. (carefully)','The wind blew {{harder}} than yesterday. (hard)'],1),
+   CH('C. True or false? Circle.',[['"Very" is an adverb of degree.',0],['A fronted adverbial has a comma after it.',0],['We should say "She sings good."',1]],TF),
+   WR('D. Write a sentence with a fronted adverbial and an adverb of degree.',[L])),
+  pg('Topic Test: Adverbs and Adverbials (1)','A grown-up reads the instructions and marks the test out of 20.','Check kinds of adverbs.',
+   SC(20,10,16),
+   SO('1. Sort the adverbs. (6 marks)',['how','when','where'],['bravely','yesterday','upstairs','softly','later','everywhere'],[0,1,2,0,1,2]),
+   CH('2. Circle the adverb. (4 marks)',[['The baby slept peacefully.',['baby','peacefully'],1],['We often visit the zoo.',['often','zoo'],0],['The rain fell heavily.',['heavily','rain'],0],['I will phone you later.',['phone','later'],1]]),
+   NO('Tip: ask how? when? where? or how often? about the verb.'),
+   DR('Draw an animal. Write a sentence that says how it moves.',140)),
+  pg('Topic Test: Adverbs and Adverbials (2)','Add up your marks from both pages.','Check fronted adverbials and comparing adverbs.',
+   F('3. Add the comma after the fronted adverbial. (4 marks)',['After lunch{{,}} we read.','In the park{{,}} we saw ducks.','Slowly{{,}} the sun rose.','Every Friday{{,}} we visit Nani.'],2),
+   F('4. Write the missing form. (4 marks)',['fast, {{faster}}, fastest','well, better, {{best}}','carefully, {{more carefully}}, most carefully','badly, {{worse}}, worst'],2),
+   WR('5. Write a sentence with an adverb of how often. (2 marks)',[L]),
+   DR('Draw a race. Write who ran fastest.',120),
+   HOW),
+  pg('Word Mat: Adverbs and Adverbials','Keep this mat on the table. Use it when you write.','Know kinds of adverbs, fronted adverbials and comparing adverbs.',
+   TB([['how','slowly, bravely, neatly, loudly'],['when','now, soon, later, yesterday'],['where','here, outside, nearby, upstairs'],['how often','never, rarely, sometimes, always'],['how much','very, quite, too, almost, extremely']],['tells us','adverbs']),
+   TB([['fast','faster','fastest'],['hard','harder','hardest'],['carefully','more carefully','most carefully'],['well','better','best'],['badly','worse','worst']],['adverb','comparing two','comparing many']),
+   CN(['owl','crescent-moon'],'<b>In the middle of the night,</b> the owl hooted. A fronted adverbial comes first and has a <b>comma</b> after it.','Fronted adverbials'),
+   BK(['adverb','adverbial','fronted','degree','comma']),
+   WR('Write a sentence that starts with a fronted adverbial.',[L]))]);
+
+ /* ---- Topic 12: Figurative language ---- */
+ mo(41,'Words That Paint Pictures',
+  MA('B. Match the figurative sentence to what it really means.',['The classroom was a zoo.','My feet are killing me!','The wind whispered.','Time flies.'],['The classroom was very noisy.','My feet hurt a lot.','The wind blew softly.','Time passes quickly.']),
+  WR('C. Write a figurative sentence about the rain.',[L]));
+ mo(42,'Similes and Metaphors',
+  CH('B. Simile or metaphor? Circle.',[['The baby was as good as gold.',0],['Dada is a walking dictionary.',1],['The lake was like a mirror.',0],['My brother is a couch potato.',1],['She swims like a fish.',0],['The stars were diamonds in the sky.',1]],['simile','metaphor']),
+  F('C. Turn the simile into a metaphor.',['The snow was like a blanket. → The snow was {{a blanket}}.','He is as busy as a bee. → He is {{a busy bee}}.'],1));
+ mo(43,'Finish the Simile',
+  MA('B. Match to make a simile.',['as busy as','as strong as','as sweet as','as white as'],['a bee','an ox','honey','snow']),
+  NO('Good writers invent new similes: the road was as hot as a tawa · the kite danced like a bird with a long tail.'));
+ mo(44,'Personification',
+  BK(['nodded','smiled','groaned','tapped']),
+  F('B. Finish with a human action from the box.',['The flowers {{nodded}} in the wind.','The sun {{smiled}} down on the fields.','The old car {{groaned}} up the hill.','The rain {{tapped}} on the window.'],2),
+  WR('C. Write a sentence that makes the moon act like a person.',[L]));
+ mo(45,'Sound Words and Same Sounds',
+  CH('B. Onomatopoeia or alliteration? Circle.',[['Crash! The plate broke.',0],['Big brown bears bounce.',1],['The bees buzzed.',0],['Happy Hina hops home.',1]],['onomatopoeia','alliteration']));
+ mo(46,'Hyperbole',
+  MA('B. Match the hyperbole to what it really means.',['I am so hungry I could eat a horse.','This bag weighs a ton.','I have a million things to do.','I waited forever.'],['I am very hungry.','This bag is very heavy.','I have a lot to do.','I waited a long time.']),
+  WR('C. Write your own hyperbole about a very hot day.',[L]));
+ mo(47,'Idioms',
+  CH('B. What does the idiom mean? Circle.',[['Hold your horses!',['wait a moment','ride a horse'],0],['It costs an arm and a leg.',['it is very expensive','it hurts'],0],['Let the cat out of the bag.',['tell a secret','open a bag'],0],['You are pulling my leg.',['you are joking','you are hurting me'],0]]),
+  F('C. Use an idiom from part A.',['The maths test was easy. It was {{a piece of cake}}.','I won a gold medal, so I am {{over the moon}}.'],1));
+ mo(48,'Name the Device',
+  F('B. Write your own example of each.',['simile: {{as bright as the sun}}','metaphor: {{the moon is a lamp}}','personification: {{the trees waved}}'],1));
+ mo(49,'Figurative Language in a Poem',
+  CH('True or false? Circle.',[['The poem is about summer.',1],['The boots make a crunching sound.',0],["Ammi's chai is cold.",1]],TF));
+ /* p50 (Write with Figurative Language): its answer key is already full, so it is left as it is. */
+
+ addPages(S,'Figurative language',[
+  pg('Figurative Language Warm-up ★','Start here if similes are new. Say each one aloud.','Know similes, metaphors and sound words with support.',
+   CN(['lion','star'],'<b>Simile</b> uses like or as: as brave as a lion · <b>Metaphor</b> says it IS something: her eyes were stars · <b>Personification</b>: things act like people: the sun smiled','Word pictures'),
+   FP('A. Finish the simile.',[['lion','as brave as a {{lion}}'],['honeybee','as busy as a {{bee}}'],['snowflake','as white as {{snow}}'],['feather','as light as a {{feather}}']],2),
+   CH('B. Is it a simile? Circle.',[['as cold as ice',0],['The sky is blue.',1],['He runs like a cheetah.',0],['I like mangoes.',1]],YN),
+   MA('C. Match the sound word to the thing.',['buzz','moo','tick tock','splash'],['a bee','a cow','a clock','water'])),
+  pg('Figurative Language Challenge ★★★','Read the text on your own first. A grown-up can help.','Find and name figurative language in a text.',
+   PA("Morning in the Village\nThe rooster was an alarm clock that never slept late. The sun peeped over the fields, and the sleepy river yawned and stretched. Tring, tring! went the milkman's bicycle bell. The tea was as sweet as honey, and I was so hungry I could have eaten a mountain of parathas."),
+   BK(['simile','metaphor','personification','onomatopoeia','hyperbole']),
+   F('A. Name each device.',['The rooster was an alarm clock: {{metaphor}}','the sleepy river yawned: {{personification}}','Tring, tring!: {{onomatopoeia}}','as sweet as honey: {{simile}}','eaten a mountain of parathas: {{hyperbole}}'],1),
+   CH('B. True or false? Circle.',[['A metaphor uses like or as.',1],['Idioms should not be read word for word.',0],['"Silly snakes slither" is alliteration.',0]],TF),
+   WR('C. Write a metaphor about your school.',[L])),
+  pg('Topic Test: Figurative Language (1)','A grown-up reads the instructions and marks the test out of 20.','Check similes, metaphors, personification, hyperbole and idioms.',
+   SC(20,10,16),
+   CH('1. Name the device. Circle. (6 marks)',[['The trees danced in the wind.',2],['He is as strong as an ox.',0],['The road was a river of cars.',1],['I have walked a thousand miles today.',3],['She sings like a bird.',0],['The clouds cried all day.',2]],DV),
+   F('2. What does the idiom mean? (4 marks)',['a piece of cake: {{very easy}}','under the weather: {{feeling ill}}','over the moon: {{very happy}}','hit the books: {{study hard}}'],2)),
+  pg('Topic Test: Figurative Language (2)','Add up your marks from both pages.','Check making and using figurative language.',
+   F('3. Finish the simile. (4 marks)',['as slow as a {{snail}}','as quiet as a {{mouse}}','as cold as {{ice}}','as wise as an {{owl}}'],2),
+   CH('4. Onomatopoeia or alliteration? Circle. (4 marks)',[['Sizzle! went the pakoras.',0],['Six silly sheep sat still.',1],['Bang! The door shut.',0],['Tiny Tariq took ten toffees.',1]],['onomatopoeia','alliteration']),
+   WR('5. Write a sentence with personification about the wind. (2 marks)',[L]),
+   DR('Draw the wind as if it were a person.',128),
+   HOW),
+  pg('Word Mat: Figurative Language','Keep this mat on the table. Use it when you write.','Know the main kinds of figurative language.',
+   TB([['simile','compares using like or as','as brave as a lion'],['metaphor','says one thing is another','the moon was a silver coin'],['personification','gives human actions to things','the wind howled'],['onomatopoeia','a word that sounds like its noise','buzz, crash, sizzle'],['alliteration','nearby words start with the same sound','seven silly snakes'],['hyperbole','a huge exaggeration','I waited forever']],['device','what it does','example']),
+   TB([['a piece of cake','very easy'],['raining cats and dogs','raining very hard'],['over the moon','very happy'],['break the ice','start a friendly chat']],['idiom','meaning']),
+   BK(['figurative','literal','simile','metaphor','idiom']),
+   WR('Write your favourite simile.',[L]))]);
+});

@@ -550,90 +550,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p91 0.40 Saving water and electricity / Brushing the Saving Way
 - p92 0.43 Saving water and electricity / My Saving Promise
 
-## g3-english (82 pages)
-- p1 0.30 Kinds of nouns / Common, Proper or Collective?
-- p2 0.30 Kinds of nouns / Collective Nouns
-- p3 0.50 Kinds of nouns / Abstract Nouns
-- p4 0.29 Tenses / Simple Past
-- p5 0.30 Tenses / Present Continuous
-- p6 0.69 Tenses / Which Tense?
-- p7 0.26 Subject and verb agreement / Is, Are, Was, Were
-- p8 0.30 Subject and verb agreement / Has or Have, Do or Does
-- p9 0.29 Subject and verb agreement / Adding -s or -es
-- p10 0.14 Comparing adjectives / -er and -est
-- p11 0.25 Comparing adjectives / More and Most
-- p12 0.36 Comparing adjectives / Good, Better, Best
-- p13 0.31 Prepositions and conjunctions / Prepositions
-- p14 0.39 Prepositions and conjunctions / Joining Words
-- p15 0.28 Prepositions and conjunctions / Join the Sentences
-- p16 0.14 Apostrophes and commas / Short Forms
-- p17 0.25 Apostrophes and commas / Belonging
-- p18 0.39 Apostrophes and commas / Commas in Lists
-- p19 0.39 Direct speech / Speech Marks
-- p20 0.26 Direct speech / Said, Asked, Shouted
-- p21 0.31 Direct speech / Who Is Speaking?
-- p22 0.30 Synonyms, antonyms and homophones / Homophones
-- p23 0.30 Synonyms, antonyms and homophones / Synonyms
-- p24 0.30 Synonyms, antonyms and homophones / Antonyms
-- p25 0.43 Reading: sequencing and summarising / How Mangoes Reach Us
-- p26 0.26 Reading: sequencing and summarising / Put It in Order
-- p27 0.42 Reading: sequencing and summarising / Summarise It
-- p28 0.30 Letters and emails / Parts of a Letter
-- p29 0.30 Letters and emails / Formal or Informal?
-- p30 0.36 Letters and emails / Write an Email
-- p31 0.45 Adverbs and adverbials / Adverbs Add Detail
-- p32 0.56 Adverbs and adverbials / How, When, Where, How Often
-- p33 0.59 Adverbs and adverbials / Adverbial Phrases
-- p34 0.60 Adverbs and adverbials / Fronted Adverbials
-- p35 0.35 Adverbs and adverbials / Move the Adverbial
-- p36 0.46 Adverbs and adverbials / Adverbs of Degree
-- p37 0.43 Adverbs and adverbials / Comparing Adverbs
-- p38 0.46 Adverbs and adverbials / Pick the Best Adverb
-- p39 0.45 Adverbs and adverbials / Adverbials in a Story
-- p40 0.48 Adverbs and adverbials / Write with Adverbials
-- p41 0.48 Figurative language / Words That Paint Pictures
-- p42 0.44 Figurative language / Similes and Metaphors
-- p43 0.55 Figurative language / Finish the Simile
-- p44 0.45 Figurative language / Personification
-- p45 0.62 Figurative language / Sound Words and Same Sounds
-- p46 0.50 Figurative language / Hyperbole
-- p47 0.45 Figurative language / Idioms
-- p48 0.59 Figurative language / Name the Device
-- p49 0.65 Figurative language / Figurative Language in a Poem
-- p50 0.48 Figurative language / Write with Figurative Language
-- p51 0.48 Persuasive writing / What Is Persuasive Writing?
-- p52 0.46 Persuasive writing / Opinion and Reasons
-- p53 0.40 Persuasive writing / Fact or Opinion?
-- p54 0.53 Persuasive writing / Power Words
-- p55 0.49 Persuasive writing / Persuasive Tricks
-- p56 0.41 Persuasive writing / Linking Words
-- p57 0.66 Persuasive writing / Read and Spot
-- p58 0.46 Persuasive writing / Advert Detective
-- p59 0.38 Persuasive writing / Plan an Argument
-- p60 0.47 Persuasive writing / Write a Persuasive Poster
-- p61 0.48 Poetry: rhyme and rhythm / What Makes a Poem?
-- p62 0.40 Poetry: rhyme and rhythm / Rhyming Words
-- p63 0.54 Poetry: rhyme and rhythm / Rhyme Patterns
-- p64 0.49 Poetry: rhyme and rhythm / Finish the Rhyme
-- p65 0.39 Poetry: rhyme and rhythm / Feel the Rhythm
-- p66 0.45 Poetry: rhyme and rhythm / Sound Words
-- p67 0.49 Poetry: rhyme and rhythm / Repetition and Alliteration
-- p68 0.57 Poetry: rhyme and rhythm / Read and Respond
-- p69 0.37 Poetry: rhyme and rhythm / Rhyme or No Rhyme?
-- p70 0.50 Poetry: rhyme and rhythm / Write Your Own Poem
-- p71 0.51 Reading comprehension: non-fiction / Fiction or Non-fiction?
-- p72 0.56 Reading comprehension: non-fiction / Features of Non-fiction
-- p73 0.70 Reading comprehension: non-fiction / Read and Find
-- p74 0.69 Reading comprehension: non-fiction / Main Idea and Details
-- p75 0.61 Reading comprehension: non-fiction / Using a Contents Page
-- p76 0.59 Reading comprehension: non-fiction / Which Heading Fits?
-- p77 0.46 Reading comprehension: non-fiction / Glossary Words
-- p78 0.69 Reading comprehension: non-fiction / Read a Table
-- p79 0.68 Reading comprehension: non-fiction / Look Closer
-- p80 0.43 Reading comprehension: non-fiction / Make a Fact File
-- p85 0.73 Writing practice / Story: The Honest Woodcutter
-- p86 0.73 Writing practice / Story: The Ant and the Grasshopper
-
 ## g2-science (81 pages)
 - p1 0.31 Living and non-living / Living or Non-living?
 - p2 0.30 Living and non-living / Signs of Life
@@ -2177,6 +2093,78 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p68 0.37 واحد اور جمع / صحیح لفظ چنیں
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
+
+## g3-english (70 pages)
+- p13 0.31 Prepositions and conjunctions / Prepositions
+- p14 0.39 Prepositions and conjunctions / Joining Words
+- p15 0.28 Prepositions and conjunctions / Join the Sentences
+- p16 0.14 Apostrophes and commas / Short Forms
+- p17 0.25 Apostrophes and commas / Belonging
+- p18 0.39 Apostrophes and commas / Commas in Lists
+- p19 0.39 Direct speech / Speech Marks
+- p20 0.26 Direct speech / Said, Asked, Shouted
+- p21 0.31 Direct speech / Who Is Speaking?
+- p22 0.30 Synonyms, antonyms and homophones / Homophones
+- p23 0.30 Synonyms, antonyms and homophones / Synonyms
+- p24 0.30 Synonyms, antonyms and homophones / Antonyms
+- p25 0.43 Reading: sequencing and summarising / How Mangoes Reach Us
+- p26 0.26 Reading: sequencing and summarising / Put It in Order
+- p27 0.42 Reading: sequencing and summarising / Summarise It
+- p28 0.30 Letters and emails / Parts of a Letter
+- p29 0.30 Letters and emails / Formal or Informal?
+- p30 0.36 Letters and emails / Write an Email
+- p31 0.45 Adverbs and adverbials / Adverbs Add Detail
+- p32 0.56 Adverbs and adverbials / How, When, Where, How Often
+- p33 0.59 Adverbs and adverbials / Adverbial Phrases
+- p34 0.60 Adverbs and adverbials / Fronted Adverbials
+- p35 0.35 Adverbs and adverbials / Move the Adverbial
+- p36 0.46 Adverbs and adverbials / Adverbs of Degree
+- p37 0.43 Adverbs and adverbials / Comparing Adverbs
+- p38 0.46 Adverbs and adverbials / Pick the Best Adverb
+- p39 0.45 Adverbs and adverbials / Adverbials in a Story
+- p40 0.48 Adverbs and adverbials / Write with Adverbials
+- p41 0.48 Figurative language / Words That Paint Pictures
+- p42 0.44 Figurative language / Similes and Metaphors
+- p43 0.55 Figurative language / Finish the Simile
+- p44 0.45 Figurative language / Personification
+- p45 0.62 Figurative language / Sound Words and Same Sounds
+- p46 0.50 Figurative language / Hyperbole
+- p47 0.45 Figurative language / Idioms
+- p48 0.59 Figurative language / Name the Device
+- p49 0.65 Figurative language / Figurative Language in a Poem
+- p50 0.48 Figurative language / Write with Figurative Language
+- p51 0.48 Persuasive writing / What Is Persuasive Writing?
+- p52 0.46 Persuasive writing / Opinion and Reasons
+- p53 0.40 Persuasive writing / Fact or Opinion?
+- p54 0.53 Persuasive writing / Power Words
+- p55 0.49 Persuasive writing / Persuasive Tricks
+- p56 0.41 Persuasive writing / Linking Words
+- p57 0.66 Persuasive writing / Read and Spot
+- p58 0.46 Persuasive writing / Advert Detective
+- p59 0.38 Persuasive writing / Plan an Argument
+- p60 0.47 Persuasive writing / Write a Persuasive Poster
+- p61 0.48 Poetry: rhyme and rhythm / What Makes a Poem?
+- p62 0.40 Poetry: rhyme and rhythm / Rhyming Words
+- p63 0.54 Poetry: rhyme and rhythm / Rhyme Patterns
+- p64 0.49 Poetry: rhyme and rhythm / Finish the Rhyme
+- p65 0.39 Poetry: rhyme and rhythm / Feel the Rhythm
+- p66 0.45 Poetry: rhyme and rhythm / Sound Words
+- p67 0.49 Poetry: rhyme and rhythm / Repetition and Alliteration
+- p68 0.57 Poetry: rhyme and rhythm / Read and Respond
+- p69 0.37 Poetry: rhyme and rhythm / Rhyme or No Rhyme?
+- p70 0.50 Poetry: rhyme and rhythm / Write Your Own Poem
+- p71 0.51 Reading comprehension: non-fiction / Fiction or Non-fiction?
+- p72 0.56 Reading comprehension: non-fiction / Features of Non-fiction
+- p73 0.70 Reading comprehension: non-fiction / Read and Find
+- p74 0.69 Reading comprehension: non-fiction / Main Idea and Details
+- p75 0.61 Reading comprehension: non-fiction / Using a Contents Page
+- p76 0.59 Reading comprehension: non-fiction / Which Heading Fits?
+- p77 0.46 Reading comprehension: non-fiction / Glossary Words
+- p78 0.69 Reading comprehension: non-fiction / Read a Table
+- p79 0.68 Reading comprehension: non-fiction / Look Closer
+- p80 0.43 Reading comprehension: non-fiction / Make a Fact File
+- p85 0.73 Writing practice / Story: The Honest Woodcutter
+- p86 0.73 Writing practice / Story: The Ant and the Grasshopper
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

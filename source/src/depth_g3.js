@@ -1377,3 +1377,196 @@ DEPTH.push(({addPages})=>{const S='g3-maths';
    NO('<b>Roman numeral words</b>: <b>Roman numeral</b> · <b>Ancient Rome</b> · <b>letter</b> · <b>add</b> · <b>take away</b> · <b>tens</b> · <b>ones</b> · <b>clock face</b> · <b>chapter</b>'),
    BK(['I','V','X','L','C','IV','IX','XL','XC']))]);
 });
+
+/* ---- D37: Grade 3 English topics 1 to 4 (Kinds of nouns; Tenses; Subject and verb agreement; Comparing adjectives).
+   Same method as the Grade 2 English batches (D33 to D36). Written at Grade 4 level. All passages written for the site. ---- */
+DEPTH.push(({addPages})=>{const S='g3-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const FL=t=>t+L.slice(0,46-t.length);
+ const NK=['common','proper','collective','abstract'];
+ const TN=['present','continuous','past','future'];
+
+ /* ---- Topic 1: Kinds of nouns ---- */
+ mo(1,'Common, Proper or Collective?',
+  CN(['books','round-pushpin'],'A <b>common noun</b> names any person, place or thing: girl, city. A <b>proper noun</b> is a special name and starts with a capital: Hina, Quetta. A <b>collective noun</b> names a group: a team, a crowd.','Kinds of nouns'),
+  CH('B. What kind of noun is the underlined word? Circle.',[['The <u>crowd</u> cheered loudly.',2],['We flew to <u>Gilgit</u> in June.',1],['My <u>uncle</u> grows oranges.',0],['A <u>flock</u> of sheep crossed the road.',2],],['common','proper','collective']),
+  F('C. Write a proper noun for each common noun.',['a city: {{Lahore}}','a river: {{Ravi}}','a month: {{March}}','a mountain: {{K2}}'],2));
+ mo(2,'Collective Nouns',
+  FP('B. Look at the picture. Write the collective noun.',[['ewe','a {{flock}} of sheep'],['lion','a {{pride}} of lions'],['books','a {{pile}} of books'],['honeybee','a {{swarm}} of bees']],2),
+  BK(['fleet','band','crowd','team']),
+  F('C. Use a collective noun from the box.',['A {{fleet}} of ships sailed into Karachi harbour.','The {{band}} played music at the wedding.','A {{crowd}} waited outside the stadium.','The cricket {{team}} has eleven players.'],1));
+ mo(3,'Abstract Nouns',
+  NO('<b>Abstract nouns</b> name feelings, ideas and qualities. You cannot see, touch, hear, smell or taste them: love, anger, truth, patience, sleep, fear.'),
+  F('B. Underline the abstract noun. Write it.',['Hamza showed great courage in the race. {{courage}}','Her kindness made everyone smile. {{kindness}}','We felt joy when it rained. {{joy}}','Always tell the truth. {{truth}}'],1),
+  WR('C. Write a sentence about a friend. Use an abstract noun.',[L]));
+ addPages(S,'Kinds of nouns',[
+  pg('Kinds of Nouns Warm-up ★','Start here if kinds of nouns are new. Say each word aloud first.','Tell common, proper and collective nouns apart with support.',
+   CN(['house','round-pushpin','busts-in-silhouette'],'<b>common</b>: any thing (dog, city) · <b>proper</b>: a special name with a capital (Karachi) · <b>collective</b>: a group (team) · <b>abstract</b>: a feeling or idea (joy)','Four kinds of nouns'),
+   CP('A. Look at the picture. Circle the kind of noun.',[['dog','dog',0],['mosque','Faisal Mosque',1],['busts-in-silhouette','crowd',2],['red-heart','love',3]],NK),
+   CH('B. Circle the proper noun.',[['',['city','Multan'],1],['',['Sunday','day'],0],['',['river','Jhelum'],1]]),
+   F('C. Add the capital letters.',['{{Q}}uetta','{{M}}onday','{{N}}anga {{P}}arbat'],3)),
+  pg('Kinds of Nouns Challenge ★★★','Read each question on your own first. A grown-up can help.','Find and explain all four kinds of nouns.',
+   PA('A Day at Clifton Beach\nOn Saturday my family drove to Clifton Beach in Karachi. A crowd of people was already there. A herd of camels walked along the sand. My little sister squealed with delight when a wave touched her feet. Dada told us that patience is needed to build a good sandcastle.'),
+   F('A. Find in the text.',['two proper nouns: {{Saturday}}, {{Karachi}}','three collective nouns: {{family}}, {{crowd}}, {{herd}}','two abstract nouns: {{delight}}, {{patience}}','two common nouns: {{sand}}, {{wave}}'],1),
+   CH('B. True or false? Circle.',[['Every proper noun starts with a capital letter.',0],['"Happiness" is a common noun.',1],['Abstract nouns name things you can touch.',1]],TF),
+   F('C. Spot the mistake. Write the sentence correctly.',['we visited lahore fort in april. → {{We visited Lahore Fort in April.}}','A flock of cows ate the grass. → {{A herd of cows ate the grass.}}'],1),
+   F('D. Make the abstract noun.',['wise → {{wisdom}}','strong → {{strength}}','sad → {{sadness}}','proud → {{pride}}'],2)),
+  pg('Topic Test: Kinds of Nouns (1)','A grown-up reads the instructions and marks the test out of 20.','Check common, proper and collective nouns.',
+   SC(20,10,16),
+   SO('1. Sort the nouns. (6 marks)',['common','proper','collective'],['teacher','Peshawar','herd','window','Ramzan','team'],[0,1,2,0,1,2]),
+   F('2. Write the collective noun. (4 marks)',['a {{pride}} of lions','a {{swarm}} of bees','a {{school}} of fish','a {{bunch}} of keys'],2),
+   NO('Tip: a proper noun is a special name, so it always starts with a capital letter.'),
+   DR('Draw a group of animals. Write its collective noun under it.',150)),
+  pg('Topic Test: Kinds of Nouns (2)','Add up your marks from both pages.','Check abstract nouns and using nouns in writing.',
+   CH('3. Concrete or abstract? Circle. (4 marks)',[['honesty',1],['bottle',0],['fear',1],['garden',0]],['concrete','abstract']),
+   F('4. Make the abstract noun. (4 marks)',['happy → {{happiness}}','free → {{freedom}}','friend → {{friendship}}','brave → {{bravery}}'],2),
+   WR('5. Write a sentence with a proper noun and an abstract noun. (2 marks)',[L]),
+   DR('Draw a picture of kindness. Write one sentence about it.',140),
+   HOW),
+  pg('Word Mat: Kinds of Nouns','Keep this mat on the table. Use it when you read and write.','Know the four kinds of nouns with examples.',
+   TB([['common','any person, place or thing','boy, city, river'],['proper','a special name, starts with a capital','Hina, Lahore, Ravi'],['collective','a name for a group','team, crowd, herd'],['abstract','a feeling, idea or quality','joy, truth, courage']],['kind','meaning','examples']),
+   TB([['a herd of','cows, goats, deer'],['a flock of','sheep, birds'],['a pride of','lions'],['a swarm of','bees'],['a school of','fish'],['a bunch of','grapes, keys, flowers'],['a fleet of','ships, buses']],['collective noun','for']),
+   CN(['red-heart','light-bulb'],'kind → kindness · brave → bravery · free → freedom · wise → wisdom · child → childhood · friend → friendship','Making abstract nouns'),
+   BK(['noun','common','proper','collective','abstract','capital']),
+   WR('Write one noun of each kind.',[FL('common: '),FL('proper: ')]))]);
+
+ /* ---- Topic 2: Tenses ---- */
+ mo(4,'Simple Past',
+  NO('Most verbs add <b>-ed</b> for the past: walk → walked. <b>Irregular</b> verbs change: go → went, eat → ate, run → ran, buy → bought.'),
+  F('B. Write the past tense.',['eat → {{ate}}','run → {{ran}}','sing → {{sang}}','bring → {{brought}}','catch → {{caught}}','fly → {{flew}}'],3),
+  CH('C. Circle the correct past tense.',[['Last week we ___ a kite.',['flew','flyed'],0],['Abbu ___ a new bag for me.',['buyed','bought'],1],['She ___ the answer.',['knew','knowed'],0],['The baby ___ all night.',['slept','sleeped'],0]]));
+ mo(5,'Present Continuous',
+  F('B. Write the -ing word. Watch the spelling.',['run → {{running}}','make → {{making}}','swim → {{swimming}}','write → {{writing}}','sit → {{sitting}}','smile → {{smiling}}'],3),
+  FP('C. What is happening? Finish the sentence.',[['person-running','He {{is running}} fast.'],['writing-hand','She {{is writing}} a letter.'],['bird','The birds {{are flying}}.'],['yawning-face','The baby {{is yawning}}.']],2),
+  WR('D. What are people in your home doing right now? Write two sentences.',[L,L]));
+ mo(6,'Which Tense?',
+  F('B. Change the sentence to the tense shown.',['I play hockey. (past) {{I played hockey.}}','She walks to school. (future) {{She will walk to school.}}','We ate lunch. (continuous) {{We are eating lunch.}}'],1));
+ addPages(S,'Tenses',[
+  pg('Tenses Warm-up ★','Start here if tenses are new. Look for the time clue in each sentence.','Use past, present and future with support.',
+   CN(['spiral-calendar','alarm-clock'],'<b>Yesterday</b> (past): I played. · <b>Every day</b> (present): I play. · <b>Now</b> (continuous): I am playing. · <b>Tomorrow</b> (future): I will play.','When does it happen?'),
+   CH('A. Find the time clue. When does it happen? Circle.',[['Yesterday I cooked rice.',2],['Tomorrow I will cook rice.',3],['I cook rice every Sunday.',0],['Look! I am cooking rice.',1]],TN),
+   MA('B. Match the verb to its past tense.',['go','see','eat'],['went','saw','ate']),
+   F('C. Finish with will.',['Tomorrow I {{will}} visit Nani.','Next week we {{will}} have a test.'],1)),
+  pg('Tenses Challenge ★★★','Read each question on your own first. A grown-up can help.','Use tenses correctly in a text and fix tense mistakes.',
+   PA('The Science Fair\nLast month our school held a science fair. Saad built a model of a windmill. Right now he is writing a report about it. Next year he will make a solar oven. His teacher says he works very hard.'),
+   F('A. Find a verb in each tense.',['past: {{held}}','present continuous: {{is writing}}','future: {{will make}}','simple present: {{works}}'],2),
+   F('B. Spot the mistake. Write the sentence correctly.',['Yesterday I goed to the park. → {{Yesterday I went to the park.}}','Tomorrow we visited the zoo. → {{Tomorrow we will visit the zoo.}}','Look! The cat is climb the tree. → {{Look! The cat is climbing the tree.}}'],1),
+   CH('C. True or false? Circle.',[['"Will" shows the future.',0],['"Swimed" is the correct past of swim.',1],['"Every day" is a clue for the present tense.',0]],TF),
+   WR('D. Write two sentences about cricket: one past and one future.',[L,L])),
+  pg('Topic Test: Tenses (1)','A grown-up reads the instructions and marks the test out of 20.','Check irregular past verbs and the present continuous.',
+   SC(20,10,16),
+   F('1. Write the past tense. (6 marks)',['go → {{went}}','see → {{saw}}','write → {{wrote}}','buy → {{bought}}','take → {{took}}','swim → {{swam}}'],3),
+   F('2. Write the present continuous. (4 marks)',['Look! The baby {{is sleeping}}. (sleep)','We {{are waiting}} for Abbu. (wait)','I {{am drawing}} a map. (draw)','The boys {{are running}} home. (run)'],1),
+   NO('Tip: for something happening now, use am, is or are with an -ing verb.'),
+   DR('Draw someone in your family doing something right now. Write an -ing sentence about it.',170)),
+  pg('Topic Test: Tenses (2)','Add up your marks from both pages.','Check naming and changing tenses.',
+   CH('3. Which tense? Circle. (4 marks)',[['She will bake a cake.',3],['He reads every night.',0],['They are playing outside.',1],['We visited Murree.',2]],TN),
+   F('4. Change to the past tense. (4 marks)',['I eat a mango. → {{I ate a mango.}}','She sings a song. → {{She sang a song.}}'],1),
+   WR('5. Write one sentence about tomorrow. (2 marks)',[L]),
+   DR('Draw what you did last weekend. Write a past tense sentence.',80),
+   HOW),
+  pg('Word Mat: Tenses','Keep this mat on the table. Use it when you write.','Know the four tenses, time clues and tricky past verbs.',
+   TB([['simple present','every day, always','I play.'],['present continuous','now, look!, listen!','I am playing.'],['simple past','yesterday, last week','I played.'],['simple future','tomorrow, next year','I will play.']],['tense','time clues','example']),
+   TB([['go','went','see','saw'],['eat','ate','write','wrote'],['buy','bought','bring','brought'],['run','ran','swim','swam'],['take','took','think','thought']],['now','past','now','past']),
+   CN(['writing-hand','pencil'],'run → running · sit → sitting · make → making · write → writing · play → playing','-ing spelling'),
+   BK(['tense','past','present','future','verb','irregular']),
+   WR('Write one sentence about yesterday.',[L]))]);
+
+ /* ---- Topic 3: Subject and verb agreement ---- */
+ mo(7,'Is, Are, Was, Were',
+  NO('One (singular): <b>is</b> now, <b>was</b> in the past. Many (plural): <b>are</b> now, <b>were</b> in the past. With <b>I</b>: am, was. With <b>you</b>: are, were.'),
+  CH('B. Circle the right word.',[['The mangoes ___ ripe now.',['is','are'],1],['I ___ tired last night.',['was','were'],0],['You ___ my best friend.',['is','are'],1],['The children ___ in the garden yesterday.',['was','were'],1],['My bag ___ very heavy today.',['is','are'],0],['Dada and Dadi ___ at home last week.',['was','were'],1]]),
+  F('C. Write is, are, was or were.',['There {{are}} thirty children in my class.','Last year the river {{was}} full of water.','The shops {{were}} closed on Eid.','My sister {{is}} eight years old.'],1));
+ mo(8,'Has or Have, Do or Does',
+  NO('He, she, it or one name: <b>has</b>, <b>does</b>. I, you, we, they or many: <b>have</b>, <b>do</b>.'),
+  F('B. Write has or have.',['I {{have}} a red bicycle.','The cat {{has}} green eyes.','We {{have}} maths on Monday.','Saad {{has}} a cold today.'],2),
+  F('C. Write do or does.',['{{Does}} Abbu drink tea?','{{Do}} you like cricket?','She {{does}} her homework at six.','They {{do}} not live in Lahore.'],2),
+  WR('D. Write a question with does.',[L]));
+ mo(9,'Adding -s or -es',
+  NO('With he, she or it, add <b>-s</b>: runs. After s, sh, ch, x or o add <b>-es</b>: washes, goes. Consonant + y: change y to <b>-ies</b>: cry → cries.'),
+  SO('B. Sort the verbs by their ending with he or she.',['-s','-es','-ies'],['play','wash','carry','sing','mix','study','jump','go','fly'],[0,1,2,0,1,2,0,1,2]),
+  CH('C. Circle the right verb.',[['The baby ___ at night.',['cry','cries'],1],['My friends ___ to school by bus.',['go','goes'],0],['Ammi ___ the clothes on Sunday.',['wash','washes'],1],['The dogs ___ loudly.',['bark','barks'],0]]));
+ addPages(S,'Subject and verb agreement',[
+  pg('Agreement Warm-up ★','Start here if agreement is new. Ask: one or many?','Match verbs to one or many with support.',
+   CN(['bust-in-silhouette','busts-in-silhouette'],'<b>One</b>: The boy runs. The boy is happy. The boy has a ball.<br><b>Many</b>: The boys run. The boys are happy. The boys have a ball.','One or many?'),
+   CP('A. Look at the picture. One or many? Circle.',[['cat','The cat ___ milk.',0],['grapes','The grapes ___ sweet.',1],['dog','The dog ___ a bone.',0],['busts-in-silhouette','The men ___ here.',1]],['one','many']),
+   CH('B. Circle the right word.',[['The bird ___ singing.',['is','are'],0],['The birds ___ singing.',['is','are'],1],['Bilal ___ a pet.',['has','have'],0],['We ___ a pet.',['has','have'],1]]),
+   F('C. Add -s.',['He {{runs}}. (run)','She {{eats}}. (eat)','It {{jumps}}. (jump)'],3)),
+  pg('Agreement Challenge ★★★','Read each question on your own first. A grown-up can help.','Find and fix agreement mistakes and explain the rule.',
+   PA('Our Street\nThere is a small bakery at the end of our street. The baker wakes up at four every morning. His two sons helps him. They carries the trays to the shop. The bread smell wonderful, and the customers is always happy.'),
+   F('A. The text has four mistakes. Write each one correctly.',['helps → {{help}}','carries → {{carry}}','smell → {{smells}}','is → {{are}}'],2),
+   CH('B. True or false? Circle.',[['"The team are" and "the team is" can both be heard, but we use "is" for one team.',0],['We say "I has a book."',1],['"Everyone" takes a singular verb: everyone is here.',0]],TF),
+   F('C. Find the subject, then write the verb.',['The box of pencils {{is}} on the desk. (is / are)','The girls in my class {{play}} netball. (play / plays)','Each child {{has}} a book. (has / have)'],1),
+   WR('D. Explain: why do we say "she watches" and not "she watchs"?',[L])),
+  pg('Topic Test: Agreement (1)','A grown-up reads the instructions and marks the test out of 20.','Check is, are, was, were, has and have.',
+   SC(20,10,16),
+   F('1. Write is, are, was or were. (6 marks)',['The sky {{is}} blue today.','The roads {{were}} wet last night.','I {{was}} late yesterday.','You {{are}} very kind.','The flowers {{are}} lovely now.','The match {{was}} exciting last week.'],1),
+   CH('2. Circle has or have. (4 marks)',[['My aunt ___ three cats.',['has','have'],0],['They ___ a big garden.',['has','have'],1],['I ___ a new pencil box.',['has','have'],1],['The tree ___ many leaves.',['has','have'],0]]),
+   NO('Tip: find the subject first. One thing takes is, was and has. Many things take are, were and have.'),
+   DR('Draw your classroom. Write one sentence with was and one with were.',120)),
+  pg('Topic Test: Agreement (2)','Add up your marks from both pages.','Check -s and -es endings and fixing mistakes.',
+   F('3. Write the verb with he or she. (4 marks)',['catch → she {{catches}}','try → he {{tries}}','fix → she {{fixes}}','sing → he {{sings}}'],2),
+   F('4. Fix the mistake. (4 marks)',['The boys is late. → {{The boys are late.}}','She have a doll. → {{She has a doll.}}'],1),
+   NO('Remember: he, she and it verbs end in -s, -es or -ies: plays, watches, flies.'),
+   WR('5. Write a sentence about your best friend. Use has. (2 marks)',[L]),
+   DR('Draw your family. Write one sentence with are.',175),
+   HOW),
+  pg('Word Mat: Subject and Verb Agreement','Keep this mat on the table. Use it when you write.','Know which verbs go with one and with many.',
+   TB([['I','am','was','have','do'],['he, she, it, one name','is','was','has','does'],['we, you, they, many','are','were','have','do']],['subject','now','past','have','do']),
+   CN(['writing-hand','magnifying-glass-tilted-left'],'Add <b>-s</b>: runs, plays · after s, sh, ch, x, o add <b>-es</b>: misses, washes, catches, fixes, goes · consonant + y → <b>-ies</b>: cries, flies','He, she, it verbs'),
+   NO('<b>Find the subject first.</b> Who or what is doing the action? One or many? Then choose the verb.'),
+   TB([['The dog barks.','The dogs bark.'],['The girl is happy.','The girls are happy.'],['He has a kite.','They have kites.'],['She does her work.','They do their work.']],['one','many']),
+   BK(['subject','verb','singular','plural','agree']),
+   WR('Write one sentence with is and one with are.',[L,L]))]);
+
+ /* ---- Topic 4: Comparing adjectives ---- */
+ mo(10,'-er and -est',
+  CN(['mountain','trophy'],'Use <b>-er</b> to compare two things: Lahore is bigger than Sialkot.<br>Use <b>-est</b> for three or more: Karachi is the biggest city in Pakistan.','Comparing'),
+  NO('<b>Spelling rules</b>: big → bigger (double the last letter after a short vowel) · happy → happier (y → i) · nice → nicer (just add -r)'),
+  CH('B. Circle the right word.',[['A cheetah is ___ than a horse.',['faster','fastest'],0],['This is the ___ day of the year.',['hotter','hottest'],1],['My bag is ___ than yours.',['heavier','heaviest'],0],['K2 is the ___ mountain in Pakistan.',['higher','highest'],1],['A mouse is ___ than a cat.',['smaller','smallest'],0],['Who is the ___ in your family?',['taller','tallest'],1]]),
+  F('C. Write both forms.',['thin → {{thinner}} → {{thinnest}}','easy → {{easier}} → {{easiest}}','wide → {{wider}} → {{widest}}','loud → {{louder}} → {{loudest}}'],2));
+ mo(11,'More and Most',
+  NO('Long adjectives (three or more beats) use <b>more</b> and <b>most</b>: beautiful, more beautiful, most beautiful. Never use both: not "more taller".'),
+  F('B. Write more or most.',['This puzzle is {{more}} difficult than that one.','She is the {{most}} helpful girl in our class.','Cricket is {{more}} popular than hockey here.','That was the {{most}} exciting match ever.'],1),
+  SO('C. Which way do they compare?',['-er and -est','more and most'],['strong','dangerous','cold','famous','quick','wonderful'],[0,1,0,1,0,1]));
+ mo(12,'Good, Better, Best',
+  TB([['good','better','best'],['bad','worse','worst'],['many','more','most'],['little','less','least'],['far','farther','farthest']],['one','two','three or more']),
+  CH('B. Circle the right word.',[['My handwriting is ___ than last year.',['gooder','better'],1],['That was the ___ cold I have had.',['worst','baddest'],0],['I have ___ sweets than you.',['less','least'],0]]),
+  WR('C. Write a sentence with best.',[L]));
+ addPages(S,'Comparing adjectives',[
+  pg('Comparing Warm-up ★','Start here if comparing is new. Line up three things and compare them.','Use -er and -est with support.',
+   CN(['ant','dog','elephant'],'An ant is <b>small</b>. A dog is <b>bigger</b>. An elephant is the <b>biggest</b>.','Big, bigger, biggest'),
+   F('A. Add -er and -est.',['tall → {{taller}} → {{tallest}}','long → {{longer}} → {{longest}}','fast → {{faster}} → {{fastest}}','old → {{older}} → {{oldest}}'],2),
+   CP('B. Look at the picture. Circle the right word.',[['turtle','A turtle is ___ than a horse.',0],['rocket','A rocket is the ___.',1]],['slower','fastest']),
+   CH('C. Two things or more than two? Circle.',[['Ali is taller than Saad.',['two','more than two'],0],['Hina is the tallest in the class.',['two','more than two'],1],['Tea is hotter than milk.',['two','more than two'],0]]),
+   MA('D. Match.',['good','bad','many'],['better','worse','more'])),
+  pg('Comparing Challenge ★★★','Read each question on your own first. A grown-up can help.','Read facts, compare carefully and fix comparing mistakes.',
+   TB([['Ravi','720 km'],['Jhelum','725 km'],['Chenab','960 km'],['Indus','3,180 km']],['river','length (about)']),
+   F('A. Use the table.',['The Chenab is {{longer}} than the Ravi.','The {{Indus}} is the longest river.','The {{Ravi}} is the shortest river in the table.','The Jhelum is a little {{longer}} than the Ravi.'],1),
+   F('B. Spot the mistake. Write it correctly.',['This is the more tallest tree. → {{This is the tallest tree.}}','My kite is gooder than yours. → {{My kite is better than yours.}}','She is the most fastest runner. → {{She is the fastest runner.}}'],1),
+   CH('C. True or false? Circle.',[['We use -est to compare two things.',1],['"Beautiful" uses more and most.',0],['The superlative of bad is worst.',0]],TF),
+   WR('D. Compare two animals in one sentence.',[L])),
+  pg('Topic Test: Comparing Adjectives (1)','A grown-up reads the instructions and marks the test out of 20.','Check -er, -est, more and most.',
+   SC(20,10,16),
+   F('1. Fill in the missing words. (6 marks)',['big → {{bigger}} → biggest','happy → happier → {{happiest}}','hot → {{hotter}} → hottest','wet → wetter → {{wettest}}','funny → {{funnier}} → funniest','safe → safer → {{safest}}'],2),
+   CH('2. Circle the right words. (4 marks)',[['This story is ___ than that one.',['more interesting','interestinger'],0],['She is the ___ person I know.',['most careful','carefullest'],0],['Today is ___ than yesterday.',['colder','more colder'],0],['It is the ___ painting here.',['most beautiful','beautifullest'],0]]),
+   NO('Tip: use -er or more to compare two things. Use -est or most for three or more.'),
+   DR('Draw three pencils: long, longer and longest. Label them.',150)),
+  pg('Topic Test: Comparing Adjectives (2)','Add up your marks from both pages.','Check irregular comparisons and writing.',
+   F('3. Write the missing word. (4 marks)',['good → better → {{best}}','bad → {{worse}} → worst','many → {{more}} → most','little → less → {{least}}'],2),
+   F('4. Fix the mistake. (4 marks)',['He is more taller than me. → {{He is taller than me.}}','This is the baddest day. → {{This is the worst day.}}'],1),
+   NO('Remember: never use more and -er together. Say taller, not more taller.'),
+   WR('5. Compare two cities in Pakistan. (2 marks)',[L]),
+   DR('Draw three things from small to biggest. Label them.',175),
+   HOW),
+  pg('Word Mat: Comparing Adjectives','Keep this mat on the table. Use it when you write.','Know how to compare with -er, -est, more, most and irregular words.',
+   TB([['short words','-er, -est','fast, faster, fastest'],['short vowel + one consonant','double it','big, bigger, biggest'],['ending in y','y → i','happy, happier, happiest'],['ending in e','add -r, -st','nice, nicer, nicest'],['long words','more, most','careful, more careful, most careful']],['rule','what to do','example']),
+   TB([['good','better','best'],['bad','worse','worst'],['many','more','most'],['little','less','least']],['adjective','two','three or more']),
+   NO('<b>Two things</b>: -er or more ... than. <b>Three or more</b>: the -est or the most. Never use both together.'),
+   BK(['adjective','compare','comparative','superlative','than']),
+   WR('Write a sentence about the tallest person you know.',[L,L]))]);
+});

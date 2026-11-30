@@ -178,6 +178,7 @@ Earlier note: Next in sequence if the Classroom task stays paused: Maths Week 15
 - 30 Nov 2026: depth batch D50. Grade 1 Urdu topics 5 to 8 (مد، تشدید اور ہمزہ؛ ی، ے اور و کی آوازیں؛ میں اور میرا گھر؛ میرا اسکول اور اچھی باتیں): the 12 old pages (g1-urdu p13 to p24) topped up to 0.75 full or more (madd picture words, shadd and hamza picture words, choti and bari yay, yay in the middle, wao picture words, passage questions, rooms and things at home, a drawing box, school things with pictures, more good habits). Each topic also got a Warm-up ★, a Challenge ★★★ (two with new short passages), a 2-page Topic Test (20, 20, 19 and 19 marks) with star bands and a Word Mat (20 new pages, g1-urdu p120 to p139, at the end so no page numbers moved). All exercises original, names only ones already on the site (علی، حسن، حمزہ). check (no overflow, answer keys included), fill (all batch pages 0.75+), check_overlap, g1-urdu PDFs, test_site ALL OK. File: depth_g1.js.
 - 30 Nov 2026: depth batch D51. Grade 1 Urdu topics 9 to 12 (کہانی: شیر آیا شیر آیا؛ سبزیاں، پھل اور بارش؛ سردی کے الفاظ؛ ہفتے کے دن): all 26 old pages topped up to 0.75 or more, plus a Warm-up ★, Challenge ★★★, 2-page Topic Test (marked, star bands) and Word Mat for each topic (20 new pages). All original; check, fill, overlap and site tests pass.
 - 30 Nov 2026: depth batch D52. Grade 1 Urdu topics 13 and 14 (الٹ الفاظ؛ واحد اور جمع): all 20 old pages topped up to 0.75 or more, plus a Warm-up ★, Challenge ★★★, 2-page Topic Test (marked, star bands) and Word Mat for each topic (10 new pages, p160 to p169). All original; check, fill, overlap and site tests pass.
+- 30 Nov 2026: depth batch D53. Grade 2 Urdu topics 1 to 4 (واحد جمع؛ مذکر مؤنث؛ متضاد الفاظ؛ فہمِ عبارت): the 12 old pages (g2-urdu p1 to p12) topped up to 0.75 full or more (plural rules box, plurals and singulars with pictures, singular or plural picture choice, masculine and feminine with pictures and verb endings, opposites with pictures, verb opposites, opposites in sentences, more Eid passage questions, word meanings, story order, an Eid drawing box). Each topic also got a Warm-up ★, a Challenge ★★★, a 2-page Topic Test (20, 20, 17 and 20 marks) with star bands and a Word Mat (20 new pages, g2-urdu p95 to p114, at the end so no page numbers moved). All exercises and passages written for the site. check (no overflow, answer keys included), fill (all batch pages 0.75+), check_overlap, g2-urdu PDFs, test_site ALL OK. File: depth_g2.js.
 
 ## Status
 - 21 Nov 2026: term plan finished (all batches ticked). Sumbul has been told. The content builder could not switch itself to weekly (changing a scheduled task needs Sumbul's approval in a live chat), so it may still fire every 2 hours; weekly-mode runs simply stop when every subject already has topics up to (current week + 2).
@@ -252,7 +253,7 @@ Depth batches. For each topic: fill every existing page to 0.75 or more (fill-re
 - [x] D50. Grade 1 Urdu (`g1-urdu`), topics 5 to 8
 - [x] D51. Grade 1 Urdu (`g1-urdu`), topics 9 to 12
 - [x] D52. Grade 1 Urdu (`g1-urdu`), topics 13 to 14
-- [ ] D53. Grade 2 Urdu (`g2-urdu`), topics 1 to 4
+- [x] D53. Grade 2 Urdu (`g2-urdu`), topics 1 to 4
 - [ ] D54. Grade 2 Urdu (`g2-urdu`), topics 5 to 8
 - [ ] D55. Grade 2 Urdu (`g2-urdu`), topics 9 to 12
 - [ ] D56. Grade 2 Urdu (`g2-urdu`), topics 13 to 15

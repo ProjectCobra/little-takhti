@@ -1723,3 +1723,235 @@ DEPTH.push(({addPages})=>{const S='g2-english';
    NO('<b>Checklist</b>: capital letters · full stops · the right order · all the details'),
    WR('Write one instruction for washing your hands. Start with a bossy verb.',[L]))]);
 });
+
+/* ---- D35: Grade 2 English topics 9 to 12 (Punctuation; Story writing; Adverbs; Similes).
+   Same method as D33 and D34. All passages, poems and stories are written for the site. ---- */
+DEPTH.push(({addPages})=>{const S='g2-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const HWW=['how','when','where'];
+
+ /* ---- Topic 9: Punctuation ---- */
+ mo(25,'Commas in Lists',
+  NO('<b>Rule</b>: put a comma between the things in a list. Before the last thing, write <b>and</b> with no comma: eggs, milk, bread and jam.'),
+  F('B. Add the commas.',['Pakistan has mountains rivers deserts and beaches. → {{Pakistan has mountains, rivers, deserts and beaches.}}','I packed a pencil a ruler a sharpener and a rubber. → {{I packed a pencil, a ruler, a sharpener and a rubber.}}','Monday Tuesday and Wednesday were rainy. → {{Monday, Tuesday and Wednesday were rainy.}}','Hira Saad Omar and Zoya came to tea. → {{Hira, Saad, Omar and Zoya came to tea.}}'],1),
+  CH('C. Circle the sentence with the correct commas.',[['Fruit chaat',['We added apples, guavas, bananas and oranges.','We added apples guavas, bananas, and, oranges.'],0],['At the zoo',['We saw lions, tigers and, bears.','We saw lions, tigers and bears.'],1]]));
+ mo(26,'Speech Marks',
+  CN(['speech-balloon','writing-hand'],'<b>Speech marks</b> " " go around the exact words someone says.<br>The spoken words start with a <b>capital letter</b>. The comma, ? or ! goes <b>inside</b> the closing marks.<br>"It is raining," said Dada.','Speech marks'),
+  F('B. Add the speech marks.',['Let\'s go to the park, said Omar. → {{"Let\'s go to the park," said Omar.}}','What time is it? asked Hira. → {{"What time is it?" asked Hira.}}','Ammi said, Wash your hands. → {{Ammi said, "Wash your hands."}}','Watch out! shouted the guard. → {{"Watch out!" shouted the guard.}}'],1),
+  WR('C. Write what your friend said to you today. Use speech marks.',[L]));
+ mo(27,'Apostrophes',
+  NO('<b>Two jobs</b>: an apostrophe shows missing letters (do not → don\'t) or belonging (the bag of Ali → Ali\'s bag).'),
+  SO('B. Why is the apostrophe there? Sort.',['short form','belonging'],['can\'t','Hina\'s pen','we\'re','the dog\'s bone'],[0,1,0,1]),
+  F('C. Write it with \'s.',['the hat of Bilal → {{Bilal\'s hat}}','the tail of the cat → {{the cat\'s tail}}','the car of my uncle → {{my uncle\'s car}}','the toy of the baby → {{the baby\'s toy}}'],2),
+  CH('D. Circle it\'s (it is) or its (belonging).',[['___ very hot today.',['It\'s','Its'],0],['The bird flapped ___ wings.',['it\'s','its'],1],]));
+ addPages(S,'Punctuation',[
+  pg('Punctuation Warm-up ★','Start here if punctuation is new. Point to each mark and say its name.','Use commas, speech marks and apostrophes with support.',
+   CN(['memo','speech-balloon'],'<b>comma</b> , splits a list · <b>speech marks</b> " " hold spoken words · <b>apostrophe</b> \' shows missing letters or belonging','Three marks'),
+   F('A. Add one comma to each list.',['red blue and green → {{red, blue and green}}','cats dogs and fish → {{cats, dogs and fish}}','tea milk and juice → {{tea, milk and juice}}'],1),
+   CH('B. Circle the sentence with speech marks in the right place.',[['',['"Hello," said Sara.','Hello, "said Sara."'],0],['',['"Sit down," said Miss Amna.','"Sit down, said" Miss Amna.'],0]]),
+   F('C. Write the short form.',['is not → {{isn\'t}}','I will → {{I\'ll}}','you are → {{you\'re}}','did not → {{didn\'t}}'],2),
+   FP('D. Who owns it? Write with \'s.',[['dog','the bone of the dog: the {{dog\'s}} bone'],['cat','the bowl of the cat: the {{cat\'s}} bowl']],1)),
+  pg('Punctuation Challenge ★★★','Read each question on your own first. A grown-up can help.','Fix punctuation mistakes and explain the rules.',
+   F('A. Spot the mistake. Write the sentence correctly.',['"Where is my book" asked Saad? → {{"Where is my book?" asked Saad.}}','I cant find Hinas pencil. → {{I can\'t find Hina\'s pencil.}}','We need flour, sugar, eggs, and, butter. → {{We need flour, sugar, eggs and butter.}}','The cat licked it\'s paws. → {{The cat licked its paws.}}'],1),
+   CH('B. True or false? Circle.',[['We put a comma before and in a list.',1],['Spoken words start with a capital letter.',0],['"its" with no apostrophe shows belonging.',0],['Speech marks go around every word in the sentence.',1]],TF),
+   F('C. Punctuate this little talk.',['can you help me asked Zain → {{"Can you help me?" asked Zain.}}','yes I can said Omar → {{"Yes, I can," said Omar.}}'],1),
+   WR('D. Write a sentence that uses a comma, speech marks and an apostrophe.',[L,L])),
+  pg('Topic Test: Punctuation (1)','A grown-up reads the instructions and marks the test out of 20.','Check commas in lists and speech marks.',
+   SC(20,10,16),
+   F('1. Add the commas. (4 marks)',['We grow peas carrots onions and spinach. → {{We grow peas, carrots, onions and spinach.}}','Ali Bilal and Hamza play cricket. → {{Ali, Bilal and Hamza play cricket.}}'],1),
+   CH('2. Circle the correct sentence. (4 marks)',[['',['"I am ready," said Dua.','"I am ready, said Dua."'],0],['',['Abbu said, "Close the door."','Abbu said, "close the door".'],0],['',['"Can I play" asked Zoya?','"Can I play?" asked Zoya.'],1],['',['"Run!" shouted Omar.','"Run"! shouted Omar.'],0]]),
+   F('3. Add the speech marks. (2 marks)',['Good morning, said the teacher. → {{"Good morning," said the teacher.}}','Is it lunch time? asked Saad. → {{"Is it lunch time?" asked Saad.}}'],1),
+   NO('Tip: the comma, ? or ! goes inside the closing speech marks.')),
+  pg('Topic Test: Punctuation (2)','Add up your marks from both pages.','Check apostrophes for short forms and belonging.',
+   F('4. Write the short form. (4 marks)',['do not → {{don\'t}}','we are → {{we\'re}}','it is → {{it\'s}}','cannot → {{can\'t}}'],2),
+   F('5. Write it with \'s. (4 marks)',['the pen of Sara → {{Sara\'s pen}}','the nest of the bird → {{the bird\'s nest}}','the shop of Dada → {{Dada\'s shop}}','the ball of the boy → {{the boy\'s ball}}'],2),
+   WR('6. Write a sentence with a list of three foods. (2 marks)',[L]),
+   DR('Draw your three foods.',185),
+   HOW),
+  pg('Word Mat: Punctuation','Keep this mat on the table. Check your punctuation with it.','Know how to use commas, speech marks and apostrophes.',
+   TB([[',','comma','splits things in a list','eggs, milk and bread'],['" "','speech marks','go around spoken words','"Hello," said Ali.'],['\'','apostrophe','short forms','don\'t, I\'m, it\'s'],['\'s','apostrophe s','belonging','Sara\'s bag']],['mark','name','job','example']),
+   CN(['speech-balloon','pencil'],'<b>Speech rules</b>: 1. Speech marks around the spoken words. 2. Capital letter to start the speech. 3. , ? or ! inside the closing marks.','Speech'),
+   TB([['do not','don\'t'],['can not','can\'t'],['I am','I\'m'],['it is','it\'s'],['we are','we\'re'],['they will','they\'ll']],['long form','short form']),
+   NO('<b>Tricky pair</b>: <b>it\'s</b> = it is (It\'s cold.) · <b>its</b> = belonging (The cat licked its paw.)'),
+   BK(['comma','list','speech marks','apostrophe','short form','belonging','capital letter']))]);
+
+ /* ---- Topic 10: Story writing ---- */
+ mo(28,'Beginning, Middle, End',
+  PA('The Muddy Football\nOne sunny afternoon, Omar and his sister Dua were playing football in the park. Suddenly, Omar kicked the ball too hard. It flew over the wall and splashed into a muddy pond! Dua found a long stick near the gate. Together they pulled the ball out. In the end, they washed the ball and laughed all the way home.'),
+  CH('B. Which part of the story is it? Circle.',[['Omar and Dua were playing in the park.',0],['The ball splashed into a muddy pond.',1],['They washed the ball and laughed all the way home.',2],['Dua found a long stick.',1]],['beginning','middle','end']),
+  F('C. Answer the questions.',['Who are the characters? {{Omar and Dua}}','What is the problem? {{the ball fell in a muddy pond}}'],1));
+ mo(29,'Plan a Story',
+  NO('<b>Story mountain</b>: opening → build-up → <b>problem</b> (the top) → solution → ending'),
+  CH('B. Which is a good story problem? Circle.',[['',['A boy eats his lunch.','A boy\'s kite gets stuck in a tall tree.'],1],['',['A girl gets lost in a busy bazaar.','A girl brushes her teeth.'],0],['',['The cat sleeps.','The cat is stuck on the roof in a storm.'],1]]),
+  MA('C. Match each character to a good setting.',['a pirate','a camel','a snow leopard','a farmer'],['a ship at sea','the desert','high snowy mountains','a wheat field']));
+ mo(30,'Write Your Story',
+  CH('B. Which opening is more exciting? Circle.',[['',['There was a boy.','Crash! Something fell from the sky and landed in Bilal\'s garden.'],1],['',['"Help!" cried a tiny voice from inside the old well.','It was a day.'],0]]),
+  BK(['One day','Suddenly','Luckily','After that','At last','In the end']),
+  NO('<b>Checklist</b>: ☐ a title ☐ a beginning with characters and setting ☐ a problem in the middle ☐ a solution and an ending ☐ time words ☐ capital letters and full stops ☐ some describing words'),
+  WR('C. Write the title of your story.',[L]));
+ addPages(S,'Story writing',[
+  pg('Story Writing Warm-up ★','Start here if story writing is new. Tell the story aloud before you write.','Know the beginning, middle and end of a story.',
+   CN(['open-book','sparkles'],'Every story has a <b>beginning</b> (who and where), a <b>middle</b> (a problem) and an <b>end</b> (the problem is fixed).','Three parts'),
+   CY('A. Look at the pictures. Fill in the story.',[['kite','A boy flies his {{kite}}.'],['deciduous-tree','It gets stuck in a {{tree}}.'],['man','Abbu gets it {{down}}.']]),
+   CH('B. Circle the right answer.',[['Who and where comes in the',['beginning','end'],0],['The problem comes in the',['middle','beginning'],0],['The problem is fixed in the',['end','beginning'],0]]),
+   F('C. Number the story 1 to 3.',['{{3}} In the end, Nani found her glasses on her head!','{{1}} Nani wanted to read the newspaper.','{{2}} She could not find her glasses anywhere.'],1)),
+  pg('Story Writing Challenge ★★★','Read each question on your own first. A grown-up can help.','Improve story sentences and write a new ending.',
+   PA('The Rain Cloud\nZara wanted to go to the mela. Dark clouds filled the sky. "Oh no, it will rain," she said sadly. Then she had an idea. She took her yellow umbrella and her red boots. At the mela, she jumped in every puddle and had the best day ever.'),
+   F('A. Answer the questions.',['What did Zara want? {{to go to the mela}}','What was the problem? {{it was going to rain}}','How did she solve it? {{she took her umbrella and boots}}','Find a time word: {{Then}}'],1),
+   CH('B. True or false? Circle.',[['Every story needs a problem.',0],['The ending comes before the problem.',1],['"Suddenly" is a good time word.',0]],TF),
+   F('C. Make each sentence more exciting. Add a describing word.',['The dog barked. → The {{big, angry}} dog barked.','We saw a house. → We saw a {{spooky, old}} house.'],1),
+   WR('D. Write a different ending for The Rain Cloud.',[L,L])),
+  pg('Topic Test: Story Writing (1)','A grown-up reads the instructions and marks the test out of 20.','Check the parts of a story.',
+   SC(20,10,16),
+   PA('The Brave Little Sparrow\nOnce upon a time, a little sparrow lived in a mango tree. One day, a strong wind blew her nest to the ground. The sparrow worked all day, carrying twigs and grass. At last, she built a new nest, stronger than before.'),
+   CH('1. Circle the right answer. (6 marks)',[['Who is the main character?',['a sparrow','a crow'],0],['Where does she live?',['in a mango tree','in a cave'],0],['What is the problem?',['the wind broke her nest','she was hungry'],0],['How does she fix it?',['she builds a new nest','she flies away'],0],['Which time word starts the story?',['Once upon a time','At last'],0],['Which time word starts the end?',['At last','One day'],0]]),
+   F('2. Write beginning, middle or end. (4 marks)',['lived in a tree: {{beginning}}','wind blew the nest: {{middle}}','carried twigs: {{middle}}','a new nest: {{end}}'],2)),
+  pg('Topic Test: Story Writing (2)','Add up your marks from both pages.','Check planning and writing a short story.',
+   WR('3. Plan a story. (4 marks)',['Characters: '+L.slice(0,34),'Setting: '+L.slice(0,37),'Problem: '+L.slice(0,37),'Solution: '+L.slice(0,36)]),
+   WR('4. Write the beginning of your story. Use a time word. (4 marks)',[L,L]),
+   WR('5. Write the ending of your story. (2 marks)',[L]),
+   DR('Draw your main character.',140),
+   HOW),
+  pg('Word Mat: Story Writing','Keep this mat on the table. Use it to plan and check your story.','Know the parts of a story and words that help it flow.',
+   CN(['mountain','open-book'],'<b>Story mountain</b>: opening → build-up → <b>problem</b> → solution → ending','Story mountain'),
+   TB([['beginning','characters and setting','Once upon a time, in a small village ...'],['middle','the problem','Suddenly, the bridge broke!'],['end','the solution and a feeling','In the end, everyone was happy.']],['part','what it has','example']),
+   CN(['writing-hand','sparkles'],'<b>Characters</b>: who is in the story · <b>Setting</b>: where and when · <b>Problem</b>: what goes wrong · <b>Solution</b>: how it is fixed','Story words'),
+   BK(['Once upon a time','One day','Suddenly','Then','Luckily','After that','At last','In the end']),
+   NO('<b>Make it better</b>: add describing words (a <b>tiny, shy</b> kitten) · add speech ("Help!" she cried.) · say how characters feel'),
+   WR('Write an exciting first sentence for a story.',[L]))]);
+
+ /* ---- Topic 11: Adverbs ---- */
+ mo(31,'What Is an Adverb?',
+  F('B. Write the adverb in each sentence.',['The old man walked slowly. {{slowly}}','We will play cricket today. {{today}}','The children waited outside. {{outside}}','Hamza always eats breakfast. {{always}}'],2),
+  WR('C. Write a sentence about a rabbit. Use an adverb.',[L]));
+ mo(32,'Adding -ly',
+  CH('B. Adjective or adverb? Circle.',[['a quick run',0],['run quickly',1],['a loud bang',0],['shout loudly',1],['a careful driver',0],['drive carefully',1]],['adjective','adverb']),
+  F('C. Change the word in brackets into an adverb.',['The baby slept {{peacefully}}. (peaceful)','Omar answered {{correctly}}. (correct)','The bell rang {{loudly}}. (loud)','Hina shared her sweets {{kindly}}. (kind)','The soldier marched {{proudly}}. (proud)','Speak {{clearly}} on stage. (clear)'],2));
+ mo(33,'Spelling Rules',
+  NO('<b>Another rule</b>: if a word ends in <b>-le</b>, change the e to y: gentle → gently · simple → simply · terrible → terribly'),
+  F('B. Write the adverbs.',['gentle: {{gently}}','simple: {{simply}}','lazy: {{lazily}}','noisy: {{noisily}}'],2),
+  CH('C. Circle the correct spelling.',[['',['happyly','happily'],1],['',['gently','gentlely'],0],['',['luckily','luckyly'],0]]));
+ mo(34,'Adverbs of When',
+  CH('B. Circle the adverb that tells when.',[['We went to Murree last year.',['last year','Murree'],0],['I will call you tonight.',['call','tonight'],1],['The shop opens early.',['early','shop'],0],['She finished her work first.',['work','first'],1]]),
+  WR('C. Write two sentences. Use yesterday and tomorrow.',['Yesterday I '+L.slice(0,34),'Tomorrow I '+L.slice(0,34)]));
+ mo(35,'How, When or Where?',
+  SO('B. Sort the adverbs.',HWW,['bravely','tonight','upstairs','neatly','soon','nearby','gently','yesterday','everywhere'],[0,1,2,0,1,2,0,1,2]),
+  F('C. Add an adverb that tells what is asked.',['The cat slept ({{where}}) {{under the bed}}.','We will go to the park ({{when}}) {{tomorrow}}.','Saad wrote his name ({{how}}) {{neatly}}.'],1));
+ mo(36,'How Often?',
+  TB([['never','0 times'],['sometimes','a few times'],['often','many times'],['usually','most times'],['always','every time']],['adverb','how often']),
+  CH('B. Circle the adverb that makes sense.',[['Ice is ___ cold.',['always','never'],0],['Cows ___ fly.',['always','never'],1],['In summer it is ___ hot in Lahore.',['usually','never'],0]]));
+ mo(37,'Picture Sentences',
+  FP('B. Look at the picture. Write an adverb.',[['turtle','The turtle crawls {{slowly}}.'],['rabbit','The rabbit hops {{quickly}}.'],['lion','The lion roars {{loudly}}.'],['owl','The owl hoots {{softly}}.']],2),
+  WR('C. Write a sentence about the sun. Use an adverb.',[L]));
+ mo(38,'Match the Adverb',
+  CH('B. Circle the best adverb.',[['The fire alarm rang ___.',['loudly','softly'],0],['The baby slept ___.',['noisily','peacefully'],1],['Carry the hot tea ___.',['carefully','carelessly'],0],['The cheetah ran ___.',['slowly','fast'],1],['The sun shone ___.',['brightly','sadly'],0]]),
+  MA('C. Match the opposites.',['quickly','loudly','happily','early'],['slowly','quietly','sadly','late']));
+ mo(39,'Adverb Hunt',
+  CH('B. True or false? Circle.',[['Sana walked noisily to the garden.',1],['The bird chirped softly.',0],['Sana told Dadi about the bird.',0],['They watched the bird the next day.',1]],TF),
+  WR('C. Add one more sentence to the story. Use an adverb.',[L]));
+ mo(40,'My Adverb Sentences',
+  BK(['gently','loudly','early','outside','never','bravely','sleepily']),
+  F('B. Make each sentence better with an adverb from the box.',['The firefighter climbed the ladder {{bravely}}.','Dada stroked the kitten {{gently}}.','The boys played cricket {{outside}}.','I woke up {{early}} on Eid.'],1));
+ addPages(S,'Adverbs',[
+  pg('Adverbs Warm-up ★','Start here if adverbs are new. Act out each sentence.','Find adverbs and add -ly with support.',
+   CN(['snail','person-running'],'An <b>adverb</b> tells us <b>how</b> something happens. Many adverbs end in <b>-ly</b>.<br>The snail moves slow<b>ly</b>. The boy runs quick<b>ly</b>.','How?'),
+   F('A. Add -ly.',['slow → {{slowly}}','soft → {{softly}}','sad → {{sadly}}','neat → {{neatly}}'],2),
+   CH('B. Circle the adverb.',[['The dog barked loudly.',['dog','loudly'],1],['Ali writes neatly.',['neatly','Ali'],0],['The bird sang sweetly.',['bird','sweetly'],1]]),
+   CP('C. Look at the picture. Circle the adverb.',[['snail','The snail moves ___.',0],['rabbit','The rabbit hops ___.',1],['speaker-high-volume','The radio plays ___.',2]],['slowly','quickly','loudly'])),
+  pg('Adverbs Challenge ★★★','Read each question on your own first. A grown-up can help.','Use tricky adverbs and fix adverb mistakes.',
+   CH('A. True or false? Circle.',[['"fast" is an adverb in "He runs fast."',0],['"friendly" is an adverb.',1],['"happily" is spelt with a y.',1],['"often" tells how often.',0]],TF),
+   F('B. Spot the mistake. Write the sentence correctly.',['She sang beautiful. → {{She sang beautifully.}}','He ran quick to the bus. → {{He ran quickly to the bus.}}','The baby smiled happyly. → {{The baby smiled happily.}}'],1),
+   F('C. Change the adjective into an adverb and finish the sentence.',['angry: The man shouted {{angrily}}.','easy: Omar won the race {{easily}}.','gentle: Hold the baby {{gently}}.'],1),
+   WR('D. Write a sentence with two adverbs: one for how and one for when.',[L,L])),
+  pg('Topic Test: Adverbs (1)','A grown-up reads the instructions and marks the test out of 20.','Check finding adverbs and making them with -ly.',
+   SC(20,10,16),
+   CH('1. Circle the adverb. (4 marks)',[['The wind blew wildly.',['wind','wildly'],1],['We will meet tomorrow.',['tomorrow','meet'],0],['The cat hid upstairs.',['cat','upstairs'],1],['Dadi often tells stories.',['often','stories'],0]]),
+   F('2. Write the adverb. (6 marks)',['quick → {{quickly}}','happy → {{happily}}','brave → {{bravely}}','easy → {{easily}}','gentle → {{gently}}','quiet → {{quietly}}'],3),
+   DR('Draw a turtle and a rabbit in a race. Write an adverb for each.',215)),
+  pg('Topic Test: Adverbs (2)','Add up your marks from both pages.','Check sorting adverbs and using them in sentences.',
+   SO('3. Sort the adverbs. (6 marks)',HWW,['carefully','today','here','loudly','later','outside'],[0,1,2,0,1,2]),
+   BK(['always','never']),
+   F('4. Fill in always or never. (2 marks)',['A fish can {{never}} ride a bicycle.','The sun {{always}} sets in the west.'],1),
+   WR('5. Write a sentence with an adverb that tells how. (2 marks)',[L]),
+   DR('Draw your sentence.',110),
+   HOW),
+  pg('Word Mat: Adverbs','Keep this mat on the table. Use adverbs to make your writing better.','Know adverbs of how, when, where and how often.',
+   CN(['turtle','rabbit'],'An <b>adverb</b> tells us more about a <b>verb</b>. The turtle walks <b>slowly</b>. The rabbit hops <b>quickly</b>.','Adverbs'),
+   TB([['how','slowly, quickly, loudly, gently, bravely'],['when','today, tomorrow, yesterday, soon, later, early'],['where','here, there, outside, upstairs, everywhere'],['how often','always, usually, often, sometimes, never']],['question','adverbs']),
+   TB([['slow → slowly','just add -ly'],['happy → happily','y → i, add -ly'],['gentle → gently','-le → -ly']],['example','rule']),
+   NO('<b>Careful</b>: some adverbs do not end in -ly: fast, well, soon, often. Some -ly words are adjectives: friendly, lovely.'),
+   BK(['adverb','verb','how','when','where','how often','-ly']),
+   WR('Write a sentence with an adverb that tells where.',[L]))]);
+
+ /* ---- Topic 12: Similes ---- */
+ mo(41,'What Is a Simile?',
+  F('B. Write the two things that are compared.',['The baby is as light as a feather. {{baby}} and {{feather}}','Her eyes shine like stars. {{eyes}} and {{stars}}'],1),
+  WR('C. Finish the simile: My cat is as soft as',[L]),
+  F('D. Finish the similes.',['as bright as the {{sun}}','as quiet as a {{mouse}}'],2));
+ mo(42,'As ... As',
+  BK(['honey','rock','night','glass','fire','tree']),
+  F('B. Finish each simile with a word from the box.',['as sweet as {{honey}}','as hard as a {{rock}}','as dark as {{night}}','as clear as {{glass}}','as hot as {{fire}}','as tall as a {{tree}}'],2),
+  CH('C. Circle the best ending.',[['as slow as a',['snail','rocket'],0],['as cold as',['ice','toast'],0],['as busy as a',['bee','sleeping cat'],0]]),
+  WR('D. Write your own simile with as ... as.',[L]));
+ mo(43,'Picture Similes',
+  FP('B. Look at the picture. Finish the simile.',[['rocket','as fast as a {{rocket}}'],['fire','as hot as {{fire}}'],['mountain','as tall as a {{mountain}}'],['mouse','as quiet as a {{mouse}}']],2),
+  WR('C. Pick one picture. Write a sentence with its simile.',[L]));
+ mo(44,'Like a ...',
+  BK(['a rocket','a lion','a statue','a bird','thunder']),
+  F('B. Finish each simile with like and a word from the box.',['The boy stood still like {{a statue}}.','Hina sings like {{a bird}}.','The drums boomed like {{thunder}}.','He roared like {{a lion}}.','The plane shot up like {{a rocket}}.'],1),
+  CH('C. Is it a simile? Circle.',[['I like chocolate.',1],['She swims like a fish.',0],['We like our teacher.',1]],['simile','not a simile']));
+ mo(45,'Like or As?',
+  F('B. Write like or as.',['The pond was {{as}} flat as a mirror.','He climbed {{like}} a monkey.','The soup was {{as}} hot as fire.','She danced {{like}} a butterfly.','The road was {{as}} long as a river.'],1),
+  WR('C. Write one simile with like and one with as.',[L,L]));
+ mo(46,'Two Things Compared',
+  CH('B. What does the simile mean? Circle.',[['Ali is as brave as a lion.',['Ali is very brave.','Ali is a lion.'],0],['The room was as cold as ice.',['The room was very cold.','The room was made of ice.'],0],['She ran like the wind.',['She ran very fast.','She was windy.'],0]]),
+  F('C. Write the two things that are compared.',['The clouds were like cotton. {{clouds}} and {{cotton}}','The kitten was as soft as silk. {{kitten}} and {{silk}}'],1),
+  WR('D. Write your own simile about the moon.',[L]));
+ mo(47,'A Winter Poem',
+  CH('B. Circle the right answer.',[['What is the fog compared to?',['a grey blanket','a sponge'],0],['What is as wet as a sponge?',['the grass','the chai'],0],['How does the chai make the poet feel?',['warm and loved','cold'],0]]),
+  WR('C. Write your own simile about winter.',[L]),
+  DR('D. Draw the winter morning.',130));
+ mo(48,'Sort the Similes',
+  SO('B. Is it a simile? Sort.',['simile','not a simile'],['as white as snow','I like kites','runs like a cheetah','the sky is blue','as cool as ice','she is tall'],[0,1,0,1,0,1]),
+  F('C. Finish the similes.',['as sweet as {{honey}}','as tall as a {{tower}}','roared like a {{tiger}}'],3));
+ mo(49,'Make It Your Own',
+  CH('B. Which simile is more interesting? Circle.',[['',['as cold as ice','as cold as a fridge full of ice cream'],1],['',['as fast as a cheetah chasing its lunch','as fast as fast'],0]]),
+  WR('C. Write three new similes about your family.',[L,L,L]));
+ mo(50,'My Simile Poem',
+  NO('<b>Example: Summer</b><br>The sun is like a hot yellow ball.<br>The road is as hot as a tawa.<br>The mango is as sweet as honey.<br>I feel as lazy as a sleepy cat.'),
+  BK(['like','as ... as','bright','hot','cold','soft','loud']),
+  NO('<b>Check</b>: ☐ a title ☐ at least two similes ☐ capital letters at the start of each line'));
+ addPages(S,'Similes',[
+  pg('Similes Warm-up ★','Start here if similes are new. Say each simile aloud and act it out.','Finish well-known similes with support.',
+   CN(['lion','feather'],'A <b>simile</b> says something is <b>like</b> something else, or <b>as</b> something <b>as</b> something else.<br>as brave as a lion · as light as a feather','Similes'),
+   FP('A. Look at the picture. Finish the simile.',[['lion','as brave as a {{lion}}'],['feather','as light as a {{feather}}'],['snail','as slow as a {{snail}}'],['honeybee','as busy as a {{bee}}']],2),
+   CH('B. Circle the word that makes a simile.',[['She sings ___ a bird.',['like','is'],0],['He is as tall ___ a tree.',['as','and'],0]]),
+   CH('C. Simile or not? Circle.',[['as cold as ice',0],['a cold drink',1],['swims like a fish',0]],['simile','not a simile'])),
+  pg('Similes Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain similes and write original ones.',
+   CH('A. True or false? Circle.',[['Every sentence with "like" is a simile.',1],['A simile compares two things.',0],['"as quiet as a mouse" means very noisy.',1],['Similes help us picture what we read.',0]],TF),
+   F('B. Explain what each simile means.',['The classroom was like a zoo. → {{The classroom was very noisy.}}','His hands were as cold as ice. → {{His hands were very cold.}}','She is as busy as a bee. → {{She is working very hard.}}'],1),
+   F('C. Odd one out. Write the one that is not a simile.',['as soft as silk · like a rocket · I like rice → {{I like rice}}','as tall as a tower · the tree is tall · roars like thunder → {{the tree is tall}}'],1),
+   WR('D. Write a simile for a thunderstorm that nobody has used before.',[L,L])),
+  pg('Topic Test: Similes (1)','A grown-up reads the instructions and marks the test out of 20.','Check finding and finishing similes.',
+   SC(20,10,16),
+   CH('1. Simile or not? Circle. (4 marks)',[['as bright as the sun',0],['I like my school.',1],['He eats like a hungry bear.',0],['The bag is heavy.',1]],['simile','not a simile']),
+   F('2. Finish the simile. (6 marks)',['as cold as {{ice}}','as quiet as a {{mouse}}','as sweet as {{honey}}','as busy as a {{bee}}','as white as {{snow}}','as brave as a {{lion}}'],3),
+   DR('Draw something as tall as a tree. Write the simile under it.',170)),
+  pg('Topic Test: Similes (2)','Add up your marks from both pages.','Check like and as, and writing similes.',
+   CH('3. Circle like or as. (4 marks)',[['She swims ___ a fish.',['like','as'],0],['The road is as long ___ a snake.',['like','as'],1],['He shouted ___ thunder.',['like','as'],0],['The bread was as hard ___ a rock.',['like','as'],1]]),
+   F('4. Write the two things compared. (4 marks)',['The moon is like a silver coin. {{moon}} and {{coin}}','The grass was as green as a parrot. {{grass}} and {{parrot}}'],1),
+   WR('5. Write your own simile about the rain. (2 marks)',[L]),
+   DR('Draw your simile.',140),
+   HOW),
+  pg('Word Mat: Similes','Keep this mat on the table. Use similes to make your writing come alive.','Know what similes are and lots of examples.',
+   CN(['lion','snail'],'A <b>simile</b> compares two things using <b>like</b> or <b>as ... as</b>.<br>Bilal is as brave as a lion. The bus was as slow as a snail.','Similes'),
+   TB([['as brave as a lion','as busy as a bee'],['as light as a feather','as quiet as a mouse'],['as cold as ice','as sweet as honey'],['as white as snow','as bright as the sun'],['as slow as a snail','as hard as a rock']],['as ... as','as ... as']),
+   TB([['sings like a bird','runs like the wind'],['shines like stars','sleeps like a log'],['roars like thunder','swims like a fish']],['like','like']),
+   NO('<b>Careful</b>: "I like rice" is <b>not</b> a simile. A simile must compare two things.'),
+   BK(['simile','compare','like','as ... as','picture','describe']),
+   WR('Write your own simile about your best friend.',[L]))]);
+});

@@ -9,7 +9,10 @@ JS=r'''()=>{
  const texts=[];const w=document.createTreeWalker(app,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.nodeValue.trim().length>2?1:3});
  while(w.nextNode()){const n=w.currentNode,p=n.parentElement;if(!p||p.closest('.sheet,.frame,.hero-art,.demo,svg')||!vis(p))continue;const rg=document.createRange();rg.selectNodeContents(n);for(const r of rg.getClientRects()){if(r.width>4)texts.push([r,p,n.nodeValue.trim().slice(0,30)])}}
  const out=[];const ov=(a,b)=>{const x=Math.min(a.right,b.right)-Math.max(a.left,b.left),y=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);return x>6&&y>6?x*y:0};
- for(const d of deco){const dr=d.getBoundingClientRect();for(const [r,p,t] of texts){if(d.contains(p)||p.contains(d))continue;const a=ov(dr,r);if(a>60)out.push([(d.className&&d.className.baseVal!==undefined?d.className.baseVal:d.className)||d.tagName,t,Math.round(a)])}}
+ /* designed overlays are not bugs: a label on subject art (.art), a duration badge on a video thumbnail (.vth),
+    an aria-hidden underline drawn under its own heading words */
+ const designed=(d,p)=>{const c=d.closest('.art,.vth');if(c&&c.contains(p))return true;return d.getAttribute('aria-hidden')==='true'&&d.parentElement.contains(p)};
+ for(const d of deco){const dr=d.getBoundingClientRect();for(const [r,p,t] of texts){if(d.contains(p)||p.contains(d)||designed(d,p))continue;const a=ov(dr,r);if(a>60)out.push([(d.className&&d.className.baseVal!==undefined?d.className.baseVal:d.className)||d.tagName,t,Math.round(a)])}}
  /* horizontal overflow */
  const W=document.documentElement.clientWidth;const wide=[...app.querySelectorAll('*')].filter(e=>{const r=e.getBoundingClientRect();return vis(e)&&r.right>W+2&&!e.closest('.strip,.ksub,.tabs,.filters,.weeks,.sheet,.frame,.cm-weeks,.quick,.hero-art')}).slice(0,3).map(e=>e.className||e.tagName);
  /* text clipped by its own box */

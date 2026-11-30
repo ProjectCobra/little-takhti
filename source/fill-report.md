@@ -634,89 +634,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p85 0.73 Writing practice / Story: The Honest Woodcutter
 - p86 0.73 Writing practice / Story: The Ant and the Grasshopper
 
-## g2-english (81 pages)
-- p1 0.30 Parts of speech / Noun, Verb or Adjective?
-- p2 0.31 Parts of speech / Pronouns
-- p3 0.29 Parts of speech / Adverbs
-- p4 0.20 Prefixes and suffixes / Prefixes un- and re-
-- p5 0.14 Prefixes and suffixes / Suffixes -ful, -less, -er
-- p6 0.30 Prefixes and suffixes / Word Meanings
-- p7 0.29 Paragraph writing / Topic Sentences
-- p8 0.36 Paragraph writing / Key Word Outline
-- p9 0.23 Paragraph writing / Write a Paragraph
-- p10 0.35 Nouns, plurals and tenses / Common or Proper?
-- p11 0.19 Nouns, plurals and tenses / Tricky Plurals
-- p12 0.30 Nouns, plurals and tenses / Past, Present, Future
-- p13 0.14 Spelling patterns / Magic E
-- p14 0.26 Spelling patterns / Silent Letters
-- p15 0.30 Spelling patterns / Sounds of -ed
-- p16 0.70 Classic poems / Who Has Seen the Wind?
-- p17 0.48 Classic poems / Where Go the Boats?
-- p18 0.27 Classic poems / Acrostic Poem
-- p19 0.55 Main idea and inference / The Markhor
-- p20 0.35 Main idea and inference / Inference
-- p21 0.51 Main idea and inference / Road Safety
-- p22 0.29 Diary, invitation and instructions / An Invitation
-- p23 0.33 Diary, invitation and instructions / How to Make Nimbu Pani
-- p24 0.36 Diary, invitation and instructions / My Diary
-- p25 0.15 Punctuation / Commas in Lists
-- p26 0.29 Punctuation / Speech Marks
-- p27 0.14 Punctuation / Apostrophes
-- p28 0.21 Story writing / Beginning, Middle, End
-- p29 0.20 Story writing / Plan a Story
-- p30 0.25 Story writing / Write Your Story
-- p31 0.45 Adverbs / What Is an Adverb?
-- p32 0.25 Adverbs / Adding -ly
-- p33 0.52 Adverbs / Spelling Rules
-- p34 0.36 Adverbs / Adverbs of When
-- p35 0.33 Adverbs / How, When or Where?
-- p36 0.46 Adverbs / How Often?
-- p37 0.40 Adverbs / Picture Sentences
-- p38 0.30 Adverbs / Match the Adverb
-- p39 0.45 Adverbs / Adverb Hunt
-- p40 0.46 Adverbs / My Adverb Sentences
-- p41 0.45 Similes / What Is a Simile?
-- p42 0.21 Similes / As ... As
-- p43 0.40 Similes / Picture Similes
-- p44 0.30 Similes / Like a ...
-- p45 0.32 Similes / Like or As?
-- p46 0.30 Similes / Two Things Compared
-- p47 0.36 Similes / A Winter Poem
-- p48 0.30 Similes / Sort the Similes
-- p49 0.32 Similes / Make It Your Own
-- p50 0.45 Similes / My Simile Poem
-- p51 0.45 Fact and opinion / What Is a Fact?
-- p52 0.32 Fact and opinion / Can You Check It?
-- p53 0.40 Fact and opinion / Opinion Words
-- p54 0.40 Fact and opinion / Picture Facts
-- p55 0.34 Fact and opinion / Sort Them
-- p56 0.37 Fact and opinion / Fact or Opinion About Animals
-- p57 0.40 Fact and opinion / A Trip to the Zoo
-- p58 0.21 Fact and opinion / Change It
-- p59 0.32 Fact and opinion / Fact Sums
-- p60 0.43 Fact and opinion / Facts and My Opinion
-- p61 0.48 Book review / What Is a Book Review?
-- p62 0.31 Book review / Parts of a Book
-- p63 0.48 Book review / Read a Story
-- p64 0.35 Book review / Characters and Setting
-- p65 0.43 Book review / Review Words
-- p66 0.30 Book review / Fact or Opinion?
-- p67 0.25 Book review / Star Ratings
-- p68 0.36 Book review / Spoiler Alert
-- p69 0.32 Book review / Library Sums
-- p70 0.46 Book review / My Book Review
-- p71 0.45 Poems about winter / What Makes a Poem?
-- p72 0.52 Poems about winter / Read a Winter Poem
-- p73 0.21 Poems about winter / Rhyming Pairs
-- p74 0.63 Poems about winter / Winter Senses
-- p75 0.25 Poems about winter / Winter Describing Words
-- p76 0.51 Poems about winter / Similes in Poems
-- p77 0.20 Poems about winter / Rhythm and Beats
-- p78 0.50 Poems about winter / An Acrostic Poem
-- p79 0.32 Poems about winter / Poem Sums
-- p80 0.44 Poems about winter / My Winter Poem
-- p85 0.73 Writing practice / Story: The Lion and the Mouse
-
 ## g2-science (81 pages)
 - p1 0.31 Living and non-living / Living or Non-living?
 - p2 0.30 Living and non-living / Signs of Life
@@ -2260,6 +2177,77 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p68 0.37 واحد اور جمع / صحیح لفظ چنیں
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
+
+## g2-english (69 pages)
+- p13 0.14 Spelling patterns / Magic E
+- p14 0.26 Spelling patterns / Silent Letters
+- p15 0.30 Spelling patterns / Sounds of -ed
+- p16 0.70 Classic poems / Who Has Seen the Wind?
+- p17 0.48 Classic poems / Where Go the Boats?
+- p18 0.27 Classic poems / Acrostic Poem
+- p19 0.55 Main idea and inference / The Markhor
+- p20 0.35 Main idea and inference / Inference
+- p21 0.51 Main idea and inference / Road Safety
+- p22 0.29 Diary, invitation and instructions / An Invitation
+- p23 0.33 Diary, invitation and instructions / How to Make Nimbu Pani
+- p24 0.36 Diary, invitation and instructions / My Diary
+- p25 0.15 Punctuation / Commas in Lists
+- p26 0.29 Punctuation / Speech Marks
+- p27 0.14 Punctuation / Apostrophes
+- p28 0.21 Story writing / Beginning, Middle, End
+- p29 0.20 Story writing / Plan a Story
+- p30 0.25 Story writing / Write Your Story
+- p31 0.45 Adverbs / What Is an Adverb?
+- p32 0.25 Adverbs / Adding -ly
+- p33 0.52 Adverbs / Spelling Rules
+- p34 0.36 Adverbs / Adverbs of When
+- p35 0.33 Adverbs / How, When or Where?
+- p36 0.46 Adverbs / How Often?
+- p37 0.40 Adverbs / Picture Sentences
+- p38 0.30 Adverbs / Match the Adverb
+- p39 0.45 Adverbs / Adverb Hunt
+- p40 0.46 Adverbs / My Adverb Sentences
+- p41 0.45 Similes / What Is a Simile?
+- p42 0.21 Similes / As ... As
+- p43 0.40 Similes / Picture Similes
+- p44 0.30 Similes / Like a ...
+- p45 0.32 Similes / Like or As?
+- p46 0.30 Similes / Two Things Compared
+- p47 0.36 Similes / A Winter Poem
+- p48 0.30 Similes / Sort the Similes
+- p49 0.32 Similes / Make It Your Own
+- p50 0.45 Similes / My Simile Poem
+- p51 0.45 Fact and opinion / What Is a Fact?
+- p52 0.32 Fact and opinion / Can You Check It?
+- p53 0.40 Fact and opinion / Opinion Words
+- p54 0.40 Fact and opinion / Picture Facts
+- p55 0.34 Fact and opinion / Sort Them
+- p56 0.37 Fact and opinion / Fact or Opinion About Animals
+- p57 0.40 Fact and opinion / A Trip to the Zoo
+- p58 0.21 Fact and opinion / Change It
+- p59 0.32 Fact and opinion / Fact Sums
+- p60 0.43 Fact and opinion / Facts and My Opinion
+- p61 0.48 Book review / What Is a Book Review?
+- p62 0.31 Book review / Parts of a Book
+- p63 0.48 Book review / Read a Story
+- p64 0.35 Book review / Characters and Setting
+- p65 0.43 Book review / Review Words
+- p66 0.30 Book review / Fact or Opinion?
+- p67 0.25 Book review / Star Ratings
+- p68 0.36 Book review / Spoiler Alert
+- p69 0.32 Book review / Library Sums
+- p70 0.46 Book review / My Book Review
+- p71 0.45 Poems about winter / What Makes a Poem?
+- p72 0.52 Poems about winter / Read a Winter Poem
+- p73 0.21 Poems about winter / Rhyming Pairs
+- p74 0.63 Poems about winter / Winter Senses
+- p75 0.25 Poems about winter / Winter Describing Words
+- p76 0.51 Poems about winter / Similes in Poems
+- p77 0.20 Poems about winter / Rhythm and Beats
+- p78 0.50 Poems about winter / An Acrostic Poem
+- p79 0.32 Poems about winter / Poem Sums
+- p80 0.44 Poems about winter / My Winter Poem
+- p85 0.73 Writing practice / Story: The Lion and the Mouse
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

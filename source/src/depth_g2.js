@@ -1357,3 +1357,187 @@ DEPTH.push(({addPages})=>{const S='g2-maths';
    NO('<b>Time words</b>: <b>hour hand</b> · <b>minute hand</b> · <b>o\'clock</b> · <b>past</b> · <b>to</b> · <b>half past</b> · <b>quarter past</b> · <b>quarter to</b> · <b>minutes</b> · <b>earlier</b> · <b>later</b> · <b>how long</b>'),
    BK(['hour','minute','past','to','quarter','half','earlier','later']))]);
 });
+
+/* ---- D33: Grade 2 English topics 1 to 4 (Parts of speech; Prefixes and suffixes; Paragraph writing; Nouns, plurals and tenses).
+   Same method as the Grade 1 English batches (D29 to D32), at Grade 2 English level (one level up, so Grade 3 work). ---- */
+DEPTH.push(({addPages})=>{const S='g2-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const WC=['noun','verb','adjective'], RW=['right','wrong'];
+
+ /* ---- Topic 1: Parts of speech ---- */
+ mo(1,'Noun, Verb or Adjective?',
+  CH('B. What is the word in bold? Circle.',[['The <b>brave</b> girl climbed the hill.',2],['The <b>river</b> flows to the sea.',0],['Birds <b>build</b> nests in spring.',1],['We ate <b>spicy</b> pakoras.',2]],WC),
+  BK(['gallops','juicy','buzzes','huge']),
+  FP('C. Fill in with a word from the box.',[['horse','The horse {{gallops}} across the field.'],['mango','I ate a {{juicy}} mango.'],['honeybee','A bee {{buzzes}} near the roses.'],['elephant','An elephant is a {{huge}} animal.']],2));
+ mo(2,'Pronouns',
+  TB([['I','me','my'],['you','you','your'],['he','him','his'],['she','her','her'],['it','it','its'],['we','us','our'],['they','them','their']],['before the verb','after the verb','to show who owns it']),
+  CH('B. Circle the correct pronoun.',[['Ali and I are friends. ___ play together.',['We','Us'],0],['Please give the book to ___.',['she','her'],1],['Saad asked ___ to help him.',['me','I'],0]]),
+  F('C. Fill in with his, her, our or their.',['Sana brushed {{her}} hair.','Bilal fed {{his}} cat.','We cleaned {{our}} classroom.','The boys packed {{their}} bags.'],2));
+ mo(3,'Adverbs',
+  SO('B. Sort the adverbs.',['how','when','where'],['slowly','yesterday','outside','loudly','soon','upstairs'],[0,1,2,0,1,2]),
+  BK(['carefully','loudly','early','everywhere']),
+  F('C. Fill in with an adverb from the box.',['The lion roared {{loudly}}.','Carry the eggs {{carefully}}.','We woke up {{early}} on Eid.','Leaves were falling {{everywhere}}.'],1));
+ addPages(S,'Parts of speech',[
+  pg('Parts of Speech Warm-up ★','Start here if word classes are new. Say each sentence aloud and point to the words.','Find nouns, verbs, adjectives, pronouns and adverbs with support.',
+   CN(['cat','person-running','sun'],'<b>noun</b>: a naming word (cat, school) · <b>verb</b>: a doing word (run, eat) · <b>adjective</b>: a describing word (hot, tiny) · <b>pronoun</b>: takes the place of a noun (he, it) · <b>adverb</b>: tells how, when or where (slowly)','Five word classes'),
+   FP('A. Look at the picture. Write the noun.',[['bicycle','a {{bicycle}}'],['umbrella-with-rain-drops','an {{umbrella}}'],['camel','a {{camel}}'],['locomotive','a {{train}}']],2),
+   CH('B. Circle the verb.',[['The baby cries.',['baby','cries'],1],['Fish swim.',['Fish','swim'],1],['We sing songs.',['sing','songs'],0]]),
+   CH('C. Circle the adjective.',[['a cold drink',['cold','drink'],0],['a tall tree',['tree','tall'],1]])),
+  pg('Parts of Speech Challenge ★★★','Read each question on your own first. A grown-up can help.','Name word classes in sentences, fix pronoun mistakes and reason about tricky words.',
+   CH('A. True or false? Circle.',[['"quickly" is an adverb.',0],['"Karachi" is a verb.',1],['"they" is a pronoun.',0],['"happy" is an adjective.',0],['Every adverb ends in -ly.',1]],TF),
+   CH('B. The same word can be a noun or a verb. What is the word in bold? Circle.',[['I <b>play</b> cricket after school.',1],['We watched a <b>play</b> at school.',0],['Birds <b>fly</b> south in winter.',1],['A <b>fly</b> landed on my roti.',0]],['noun','verb']),
+   F('C. Name the word class of each word: The happy baby laughed loudly.',['happy: {{adjective}}','baby: {{noun}}','laughed: {{verb}}','loudly: {{adverb}}'],2),
+   F('D. Spot the mistake. Write the sentence correctly.',['Me and Ali went to the park. → {{Ali and I went to the park.}}','Her is my sister. → {{She is my sister.}}','The cat licked it paw. → {{The cat licked its paw.}}'],1)),
+  pg('Topic Test: Parts of Speech (1)','A grown-up reads the instructions and marks the test out of 20.','Check sorting nouns, verbs and adjectives and using pronouns.',
+   SC(20,10,16),
+   SO('1. Sort the words. (6 marks)',['noun','verb','adjective'],['mountain','jump','green','doctor','draw','soft'],[0,1,2,0,1,2]),
+   CH('2. Circle the correct pronoun. (4 marks)',[['Sara lost ___ shoe.',['her','she'],0],['Zain and I are cousins. ___ live in Multan.',['We','Us'],0],['Please wait for ___.',['we','us'],1],['The boys said ___ were tired.',['they','them'],0]]),
+   DR('Draw a fierce lion. Write one adjective and one verb about it.',170)),
+  pg('Topic Test: Parts of Speech (2)','Add up your marks from both pages.','Check finding and using adverbs and naming word classes.',
+   CH('3. Circle the adverb. (4 marks)',[['The snail moved slowly.',['snail','slowly'],1],['We will go tomorrow.',['tomorrow','go'],0],['Ammi spoke softly.',['softly','Ammi'],0],['The children played outside.',['children','outside'],1]]),
+   BK(['neatly','loudly','soon','happily']),
+   F('4. Fill in with an adverb from the box. (4 marks)',['The puppy wagged its tail {{happily}}.','Write your name {{neatly}}.','The thunder crashed {{loudly}}.','The bus will come {{soon}}.'],1),
+   WR('5. Write a sentence about rain. Use a noun, a verb and an adverb. (2 marks)',[L]),
+   DR('Draw your sentence.',100),
+   HOW),
+  pg('Word Mat: Parts of Speech','Keep this mat on the table. Use it to check the words in your writing.','Know the five main word classes with examples.',
+   CN(['woman-teacher','school','pencil'],'A <b>noun</b> names a person, place or thing: teacher, Lahore, pencil.<br>A <b>verb</b> is a doing or being word: run, write, is.','Nouns and verbs'),
+   CN(['elephant','rainbow'],'An <b>adjective</b> describes a noun: huge, colourful, sour, brave, tiny.','Adjectives'),
+   TB([['I','me','my'],['he','him','his'],['she','her','her'],['it','it','its'],['we','us','our'],['they','them','their']],['before the verb','after the verb','owns it']),
+   CN(['turtle','alarm-clock','house'],'An <b>adverb</b> tells about a verb. how: slowly, carefully · when: today, soon · where: outside, here','Adverbs'),
+   NO('<b>Colour code</b>: <span style="color:#1f5fbf">nouns blue</span> · <span style="color:#c0392b">verbs red</span> · <span style="color:#1F7A4C">adjectives green</span><br>The <span style="color:#1F7A4C">tiny</span> <span style="color:#1f5fbf">ant</span> <span style="color:#c0392b">carried</span> a crumb slowly.'))]);
+
+ /* ---- Topic 2: Prefixes and suffixes ---- */
+ mo(4,'Prefixes un- and re-',
+  CN(['locked','unlocked'],'A <b>prefix</b> goes at the start of a word and changes its meaning.<br><b>un-</b> means not, or the opposite: lock, unlock · kind, unkind<br><b>re-</b> means again: fill, refill · write, rewrite','Prefixes'),
+  CH('B. Circle the correct word.',[['My shoelace came ___.',['untied','retied'],0],['I spelt it wrong, so I will ___ it.',['unwrite','rewrite'],1],['Please ___ your water bottle.',['unfill','refill'],1],['Hamza was ___ when he lost the race.',['unhappy','rehappy'],0],['On Eid we ___ our gifts.',['unwrap','rewrap'],0]]),
+  F('C. Write the meaning.',['unsafe means {{not safe}}','reread means {{read again}}','unfair means {{not fair}}','reuse means {{use again}}','untidy means {{not tidy}}','retell means {{tell again}}'],2));
+ mo(5,'Suffixes -ful, -less, -er',
+  CN(['farmer','paintbrush'],'A <b>suffix</b> goes at the end of a word.<br><b>-ful</b> means full of: careful · <b>-less</b> means without: careless<br><b>-er</b> can mean a person who does it: farm, farmer · paint, painter','Suffixes'),
+  FP('B. Add -er to name the person.',[['farmer','A person who farms is a {{farmer}}.'],['paintbrush','A person who paints is a {{painter}}.'],['microphone','A person who sings is a {{singer}}.'],['soccer-ball','A person who plays is a {{player}}.']],2),
+  SO('C. Sort the words.',['-ful (full of)','-less (without)'],['joyful','homeless','thankful','useless','colourful','sleepless'],[0,1,0,1,0,1]));
+ mo(6,'Word Meanings',
+  CH('B. True or false? Circle.',[['"unkind" means very kind.',1],['"rebuild" means build again.',0],['"fearless" means full of fear.',1],['A "singer" is a person who sings.',0]],TF),
+  F('C. Find the base word.',['unhappy → {{happy}}','careless → {{care}}','repaint → {{paint}}','teacher → {{teach}}','thankful → {{thank}}','unlock → {{lock}}'],3),
+  F('D. Build a word family.',['help: {{helpful}}, {{helpless}}, {{helper}}','play: {{replay}}, {{player}}, {{playful}}'],1),
+  WR('E. Use the word "unhelpful" in a sentence.',[L]));
+ addPages(S,'Prefixes and suffixes',[
+  pg('Prefixes and Suffixes Warm-up ★','Start here if prefixes and suffixes are new. Cover the prefix with a finger and read the base word.','Add un-, re-, -ful and -less to simple words.',
+   CN(['red-circle','blue-circle'],'<b>prefix</b> + base word: <b>un</b>kind · <b>re</b>play<br>base word + <b>suffix</b>: hope<b>ful</b> · hope<b>less</b>','Word parts'),
+   F('A. Add un- and write the new word.',['un + well = {{unwell}}','un + pack = {{unpack}}','un + fair = {{unfair}}','un + do = {{undo}}'],2),
+   F('B. Add re- and write the new word.',['re + fill = {{refill}}','re + start = {{restart}}','re + use = {{reuse}}','re + read = {{reread}}'],2),
+   F('C. Add -ful or -less.',['full of joy: joy{{ful}}','without a home: home{{less}}','full of care: care{{ful}}','without fear: fear{{less}}'],2),
+   CH('D. Circle the prefix or suffix.',[['unkind',['un','kind'],0],['helpful',['help','ful'],1],['redo',['re','do'],0]])),
+  pg('Prefixes and Suffixes Challenge ★★★','Read each question on your own first. A grown-up can help.','Spot spelling mistakes and use prefixes and suffixes together.',
+   F('A. Spot the spelling mistake. Write the word correctly.',['carefull → {{careful}}','hopefull → {{hopeful}}','unnhappy → {{unhappy}}','thankfull → {{thankful}}'],2),
+   CH('B. Which word has a prefix and a suffix? Circle.',[['',['unhelpful','helper','unlock'],0],['',['thankful','unthankful','retell'],1]]),
+   F('C. Make a word that means:',['not helpful: {{unhelpful}}','paint the wall again: {{repaint}}','tell the story again: {{retell}}','without any colour: {{colourless}}'],1),
+   CH('D. True or false? Circle.',[['A "reader" is a person who reads.',0],['"unlucky" means very lucky.',1],['"-ful" is spelt with one l.',0]],TF),
+   WR('E. Write a sentence with a word that has the prefix un- and a word that has the suffix -ful.',[L])),
+  pg('Topic Test: Prefixes and Suffixes (1)','A grown-up reads the instructions and marks the test out of 20.','Check adding un-, re-, -ful, -less and -er.',
+   SC(20,10,16),
+   F('1. Add the prefix or suffix. (6 marks)',['un + kind = {{unkind}}','re + paint = {{repaint}}','hope + ful = {{hopeful}}','fear + less = {{fearless}}','teach + er = {{teacher}}','un + lock = {{unlock}}'],2),
+   SO('2. Sort the words. (4 marks)',['prefix','suffix'],['undo','thankful','rewrite','painter'],[0,1,0,1]),
+   DR('Draw a helpful farmer. Write two words with suffixes about the picture.',170)),
+  pg('Topic Test: Prefixes and Suffixes (2)','Add up your marks from both pages.','Check word meanings and using new words in sentences.',
+   MA('3. Match the word to its meaning. (4 marks)',['unwell','refill','useless','baker'],['not well','fill again','of no use','a person who bakes']),
+   CH('4. Circle the word that fits. (4 marks)',[['The glass is empty. Please ___ it.',['refill','unfill'],0],['Lifting the heavy box was ___.',['painless','painful'],1],['The brave soldier was ___.',['fearless','fearful'],0],['The lid is stuck. Can you ___ it?',['unscrew','rescrew'],0]]),
+   WR('5. Write a sentence with the word "careless". (2 marks)',[L]),
+   DR('Draw your sentence.',120),
+   HOW),
+  pg('Word Mat: Prefixes and Suffixes','Keep this mat on the table. Find the base word first, then the prefix or suffix.','Know the meanings of un-, re-, -ful, -less and -er.',
+   TB([['un-','not, the opposite','unkind, unlock, untidy, unsafe'],['re-','again','rewrite, refill, replay, rebuild'],['-ful','full of','careful, hopeful, joyful, helpful'],['-less','without','careless, homeless, useless, fearless'],['-er','a person who','teacher, farmer, singer, painter']],['word part','meaning','examples']),
+   CN(['locked','unlocked'],'A prefix goes at the <b>start</b>: <b>un</b>lock. A suffix goes at the <b>end</b>: lock<b>er</b>. The base word stays the same.','Where do they go?'),
+   NO('<b>Spelling tips</b><br>-ful has only one l: careful, not carefull.<br>Some words drop the e before -er: write, writer · bake, baker.<br>Some double the last letter: run, runner · swim, swimmer.'),
+   NO('<b>Word family</b>: help · help<b>ful</b> · help<b>less</b> · help<b>er</b> · <b>un</b>help<b>ful</b>'),
+   BK(['prefix','suffix','base word','meaning','opposite','again']),
+   WR('Write your own word family for the word kind.',[L]))]);
+
+ /* ---- Topic 3: Paragraph writing ---- */
+ mo(7,'Topic Sentences',
+  CH('B. Which sentence does not belong? Circle it.',[['A paragraph about the beach',['The sand was warm.','Waves crashed on the shore.','My maths book is blue.'],2],['A paragraph about cats',['Cats have soft fur.','Trains run on tracks.','Cats like to sleep in the sun.'],1]]),
+  WR('C. Write a topic sentence for each paragraph.',['My best friend: '+L.slice(0,30),'A rainy day: '+L.slice(0,32),'My favourite food: '+L.slice(0,28)]));
+ mo(8,'Key Word Outline',
+  NO('<b>Key words</b> are the important words: nouns, verbs and numbers.'),
+  PA('The Indus River\nThe Indus is the longest river in Pakistan. It begins high in the mountains of Tibet. It flows south through Pakistan to the plains of Punjab and Sindh. Farmers use its water to grow wheat, rice and cotton. At last it flows into the Arabian Sea.'),
+  F('B. Write 3 key words for each sentence about the Indus.',['{{longest, river, Pakistan}}','{{begins, mountains, Tibet}}','{{flows, Punjab, Sindh}}','{{farmers, wheat, cotton}}','{{flows, Arabian Sea}}'],1));
+ mo(9,'Write a Paragraph',
+  NO('<b>Checklist</b>: ☐ a topic sentence ☐ three supporting sentences ☐ an ending sentence ☐ capital letters and full stops ☐ joining words'),
+  WR('B. Plan a paragraph about your school. Write key words only.',['Topic sentence: '+L.slice(0,30),'Detail 1: '+L.slice(0,36),'Detail 2: '+L.slice(0,36),'Detail 3: '+L.slice(0,36),'Ending: '+L.slice(0,38)]),
+  WR('C. Now write your paragraph about your school.',[L,L,L]));
+ addPages(S,'Paragraph writing',[
+  pg('Paragraph Writing Warm-up ★','Start here if paragraphs are new. Read each sentence aloud with a grown-up.','Find the topic sentence and put sentences in order.',
+   CN(['memo','check-mark-button'],'A paragraph is about <b>one</b> main idea. The first sentence tells us what the paragraph is about.','One main idea'),
+   PA('My Cat\nMy cat Tiger is my best pet. She has soft orange fur. She drinks milk every morning. She sleeps on my bed at night. I love my cat.'),
+   CH('A. Read the paragraph. Circle the right answer.',[['What is the main idea?',['my cat','my school'],0],['Which is the topic sentence?',['My cat Tiger is my best pet.','She drinks milk every morning.'],0],['Which is the ending sentence?',['She has soft orange fur.','I love my cat.'],1]]),
+   F('B. Number the sentences 1 to 3 to make a paragraph.',['{{2}} We eat sandwiches on the grass.','{{1}} Our class went on a picnic.','{{3}} It was a happy day.'],1),
+   WR('C. Write one more sentence for the paragraph about Tiger.',[L])),
+  pg('Paragraph Writing Challenge ★★★','Read each question on your own first. A grown-up can help.','Order, check and finish paragraphs.',
+   PA('Our Garden\nOur garden is full of life. Bees buzz around the sunflowers. A sparrow has built a nest in the guava tree. My brother plays cricket on Sundays. In the evening, tiny frogs croak near the tap. Our garden is never quiet.'),
+   F('A. Answer the questions.',['The topic sentence is: {{Our garden is full of life.}}','The sentence that does not belong is: {{My brother plays cricket on Sundays.}}','The ending sentence is: {{Our garden is never quiet.}}'],1),
+   F('B. Put the sentences in order. Write the numbers.',['Then we packed the car. Finally we drove to Nani\'s house. First we woke up early. Order: {{3}}, {{1}}, {{2}}'],1),
+   CH('C. True or false? Circle.',[['A paragraph can have many main ideas.',1],['The topic sentence often comes first.',0],['Copying sentences is the same as writing them.',1]],TF),
+   WR('D. Write an ending sentence for this paragraph: "Winter in Lahore is cold and foggy. We wear warm jumpers. We eat hot soup and peanuts."',[L,L])),
+  pg('Topic Test: Paragraph Writing (1)','A grown-up reads the instructions and marks the test out of 20.','Check finding the main idea, topic sentence and ending sentence.',
+   SC(20,10,16),
+   PA('The Camel\nThe camel is the ship of the desert. It can go for many days without drinking water. Its wide feet help it walk on soft sand. Long eyelashes keep the sand out of its eyes. The camel is perfect for desert life.'),
+   CH('1. Circle the right answer. (6 marks)',[['The main idea is about',['camels','ships'],0],['The topic sentence is',['The camel is the ship of the desert.','Its wide feet help it walk on soft sand.'],0],['How do its feet help?',['They help it swim.','They help it walk on sand.'],1],['What keeps sand out of its eyes?',['long eyelashes','its hump'],0],['The ending sentence is',['The camel is perfect for desert life.','It can go for many days without water.'],0],['How many supporting sentences are there?',['three','five'],0]]),
+   F('2. Write 2 key words for each sentence. (4 marks)',['Sentence 2: {{days, water}}','Sentence 3: {{wide feet, sand}}','Sentence 4: {{eyelashes, eyes}}','Sentence 5: {{perfect, desert}}'],2)),
+  pg('Topic Test: Paragraph Writing (2)','Add up your marks from both pages.','Check spotting the odd sentence and writing a paragraph.',
+   CH('3. Which sentence does not belong? Circle. (4 marks)',[['Mangoes',['Mangoes are sweet.','They grow in summer.','My shoes are black.'],2],['The moon',['The moon shines at night.','Cows give milk.','It changes shape.'],1],['My school',['My school has a library.','We have a big playground.','Sharks live in the sea.'],2],['Rain',['Rain makes plants grow.','I have a pencil box.','Puddles form on the road.'],1]]),
+   WR('4. Write a paragraph about your favourite season: a topic sentence, three details, an ending. (6 marks)',[L,L,L]),
+   HOW),
+  pg('Word Mat: Paragraph Writing','Keep this mat on the table. Check your paragraph with it.','Know the parts of a paragraph and how to plan one.',
+   CN(['memo','pencil'],'<b>Topic sentence</b>: tells the main idea.<br><b>Supporting sentences</b>: give details, facts or examples.<br><b>Ending sentence</b>: sums up or gives a feeling.','Parts of a paragraph'),
+   NO('<b>Example</b><br><b>Mangoes are the king of fruits.</b> They are sweet and juicy. Pakistan grows many kinds, like Chaunsa and Sindhri. We eat them all summer. <b>I love mango season!</b>'),
+   CN(['key','writing-hand'],'1. Read the paragraph. 2. Write 2 or 3 key words for each sentence. 3. Cover the paragraph. 4. Write it again in your own words from the key words.','Key word outline'),
+   BK(['First','Next','Also','Because','Then','Finally','In the end']),
+   NO('<b>Checklist</b>: one main idea · topic sentence · three supporting sentences · ending sentence · capital letters · full stops · joining words'),
+   WR('Write a topic sentence about your home.',[L]))]);
+
+ /* ---- Topic 4: Nouns, plurals and tenses ---- */
+ mo(10,'Common or Proper?',
+  F('B. Write each proper noun with capital letters.',['lahore → {{Lahore}}','friday → {{Friday}}','ravi river → {{Ravi River}}','mr khan → {{Mr Khan}}','march → {{March}}','pakistan → {{Pakistan}}'],3),
+  CH('C. Circle the proper noun.',[['',['country','Pakistan'],1],['',['Monday','day'],0],['',['mountain','K2'],1],['',['Eid','festival'],0]]),
+  F('D. Write a proper noun for each common noun.',['a city: {{Karachi}}','a day: {{Sunday}}','a month: {{January}}','a river: {{Chenab}}'],2));
+ mo(11,'Tricky Plurals',
+  SO('B. Sort the plurals.',['add -s','add -es','y → ies'],['dogs','buses','cities','books','watches','ladies'],[0,1,2,0,1,2]),
+  FP('C. Write the plural.',[['ewe','one sheep, ten {{sheep}}'],['fish','one fish, five {{fish}}'],['woman','one woman, two {{women}}'],['person','one person, many {{people}}']],2),
+  CH('D. Right or wrong? Circle.',[['two mouses',1],['three wolves',0]],RW));
+ mo(12,'Past, Present, Future',
+  TB([['play','played','will play'],['go','went','will go'],['eat','ate','will eat'],['write','wrote','will write']],['present','past','future']),
+  F('B. Write the verb in the past tense.',['Yesterday I {{walked}} to school. (walk)','Last night we {{ate}} biryani. (eat)','Ammi {{made}} parathas. (make)','The bell {{rang}} at eight. (ring)','We {{saw}} a rainbow. (see)','Sara {{went}} to the market. (go)'],1));
+ addPages(S,'Nouns, plurals and tenses',[
+  pg('Nouns and Tenses Warm-up ★','Start here if this topic is new. Say each word aloud and listen for the ending.','Use capitals for names, add -s or -es, and tell past from present.',
+   CN(['cityscape','calendar'],'A <b>proper noun</b> is a special name and starts with a capital: Karachi, Monday, Ali.<br>A <b>plural</b> means more than one: one cat, two cats.','Nouns'),
+   CH('A. Circle the proper noun.',[['',['city','Quetta'],1],['',['Sunday','day'],0],['',['Hina','girl'],0]]),
+   FP('B. Write the plural. Add -s or -es.',[['cat','one cat, two {{cats}}'],['bus','one bus, two {{buses}}'],['red-apple','one apple, three {{apples}}'],['package','one box, four {{boxes}}']],2),
+   CH('C. Is it the past or the present? Circle.',[['I jumped.',0],['I jump.',1],['She cooked rice.',0],['She cooks rice.',1]],['past','present'])),
+  pg('Nouns and Tenses Challenge ★★★','Read each question on your own first. A grown-up can help.','Fix mistakes with capitals, plurals and tenses.',
+   F('A. Find the mistakes. Write the sentence correctly.',['we visited lahore in june. → {{We visited Lahore in June.}}','The childs played with the mouses. → {{The children played with the mice.}}','Yesterday I go to the shop. → {{Yesterday I went to the shop.}}'],1),
+   CH('B. True or false? Circle.',[['The plural of "half" is "halves".',0],['"sheep" stays the same in the plural.',0],['"will eat" is the past tense.',1]],TF),
+   F('C. Change the sentence. Write it in all three tenses.',['Past: Bilal {{flew}} his kite.','Present: Bilal {{flies}} his kite.','Future: Bilal {{will fly}} his kite.'],1),
+   CH('D. Odd one out. Circle the word that does not belong.',[['',['Karachi','Monday','river'],2],['',['mice','geese','cats'],2],['',['ran','ate','swim'],2]]),
+   WR('E. Write what you did yesterday and what you will do tomorrow.',[L])),
+  pg('Topic Test: Nouns and Tenses (1)','A grown-up reads the instructions and marks the test out of 20.','Check common and proper nouns and plurals.',
+   SC(20,10,16),
+   SO('1. Sort the nouns. (6 marks)',['common noun','proper noun'],['city','Islamabad','month','August','boy','Ahmed'],[0,1,0,1,0,1]),
+   F('2. Write the plural. (4 marks)',['one child, many {{children}}','one leaf, many {{leaves}}','one baby, two {{babies}}','one dish, three {{dishes}}'],2),
+   DR('Draw some sheep in a field. Write a sentence with a plural in it.',170)),
+  pg('Topic Test: Nouns and Tenses (2)','Add up your marks from both pages.','Check past, present and future tense.',
+   CH('3. Past, present or future? Circle. (4 marks)',[['We ate mangoes yesterday.',0],['The baby is sleeping.',1],['I will visit Murree next year.',2],['Dada watered the plants.',0]],['past','present','future']),
+   F('4. Write the past tense. (4 marks)',['run → {{ran}}','see → {{saw}}','write → {{wrote}}','sing → {{sang}}'],2),
+   WR('5. Write a sentence about tomorrow. Use will. (2 marks)',[L]),
+   DR('Draw what you will do tomorrow.',150),
+   HOW),
+  pg('Word Mat: Nouns, Plurals and Tenses','Keep this mat on the table. Check capitals, plurals and verbs in your writing.','Know common and proper nouns, plural rules and the three tenses.',
+   CN(['cityscape','girl'],'<b>Common nouns</b>: city, girl, river, month · <b>Proper nouns</b> (capital letter): Karachi, Sana, Indus, May','Common and proper'),
+   TB([['add -s','cat → cats','book → books'],['add -es','box → boxes','dish → dishes'],['y → ies','baby → babies','city → cities'],['f → ves','leaf → leaves','wolf → wolves'],['change inside','mouse → mice','foot → feet'],['no change','sheep → sheep','fish → fish']],['rule','example','example']),
+   TB([['I walked.','I walk. / I am walking.','I will walk.'],['We went.','We go. / We are going.','We will go.']],['past (yesterday)','present (now)','future (tomorrow)']),
+   NO('<b>Tricky past tense</b>: go, went · eat, ate · see, saw · run, ran · make, made · write, wrote · sing, sang · fly, flew'),
+   BK(['yesterday','last week','now','today','tomorrow','next year']))]);
+});

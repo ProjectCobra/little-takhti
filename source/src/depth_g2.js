@@ -1541,3 +1541,185 @@ DEPTH.push(({addPages})=>{const S='g2-english';
    NO('<b>Tricky past tense</b>: go, went · eat, ate · see, saw · run, ran · make, made · write, wrote · sing, sang · fly, flew'),
    BK(['yesterday','last week','now','today','tomorrow','next year']))]);
 });
+
+/* ---- D34: Grade 2 English topics 5 to 8 (Spelling patterns; Classic poems; Main idea and inference; Diary, invitation and instructions).
+   Same method as D33. The two classic poems are public domain; the short poems and passages in the new pages are written for the site. ---- */
+DEPTH.push(({addPages})=>{const S='g2-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const ED=['t','d','id'];
+
+ /* ---- Topic 5: Spelling patterns ---- */
+ mo(13,'Magic E',
+  CN(['kite','rose'],'A <b>magic e</b> at the end of a word is silent. It makes the vowel say its name.<br>kit → kit<b>e</b> · hop → hop<b>e</b> · cub → cub<b>e</b> · man → man<b>e</b>','Magic e'),
+  FP('B. Look at the picture. Write the magic e word.',[['kite','a {{kite}} in the sky'],['bone','a dog\'s {{bone}}'],['snake','a long {{snake}}']],3),
+  CH('C. Circle the correct word.',[['I {{}} you can come to my party.',['hop','hope'],1],['Ali rode his {{}} to school.',['bike','bik'],0],['A baby bear is a {{}}.',['cub','cube'],0],['The horse has a long {{}}.',['man','mane'],1]].map(x=>[x[0].replace('{{}}','___'),x[1],x[2]])),
+  F('D. Take away the magic e. Write the new word.',['note → {{not}}','hate → {{hat}}','ride → {{rid}}','tape → {{tap}}','fine → {{fin}}','cute → {{cut}}'],3));
+ mo(14,'Silent Letters',
+  CN(['kitchen-knife','writing-hand'],'Some letters are <b>silent</b>: we write them but do not say them.<br><b>b</b> after m: thum<b>b</b>, clim<b>b</b> · <b>k</b> before n: <b>k</b>nee, <b>k</b>nife · <b>w</b> before r: <b>w</b>rite, <b>w</b>rap','Silent letters'),
+  CH('C. Circle the silent letter.',[['knot',['k','n'],0],['lamb',['m','b'],1],['wren',['w','r'],0]]),
+  F('D. Fill in with a silent letter word.',['I cut the bread with a {{knife}}.','I hurt my {{knee}} when I fell.','Please {{knock}} before you come in.','I will {{write}} a letter to Dada.'],1));
+ mo(15,'Sounds of -ed',
+  CN(['person-running','sun'],'The ending <b>-ed</b> makes a verb past tense. It can sound like <b>t</b> (jumped), <b>d</b> (played) or <b>id</b> (painted).<br>Words ending in t or d say <b>id</b>: wanted, needed.','Three sounds of -ed'),
+  TB([['jump → jumped','just add -ed'],['bake → baked','ends in e: add -d'],['hop → hopped','short vowel: double the last letter'],['cry → cried','consonant + y: change y to i, add -ed']],['example','rule']),
+  F('B. Add -ed. Use the rules.',['smile → {{smiled}}','stop → {{stopped}}','carry → {{carried}}','clap → {{clapped}}','dance → {{danced}}','try → {{tried}}'],3));
+ addPages(S,'Spelling patterns',[
+  pg('Spelling Patterns Warm-up ★','Start here if these patterns are new. Say each word slowly and clap it.','Read magic e words, silent letters and -ed words with support.',
+   CN(['kite','kitchen-knife'],'<b>magic e</b>: kit → kit<b>e</b> (the i says its name)<br><b>silent letter</b>: <b>k</b>nife (we do not say the k)','Two spelling tricks'),
+   FP('A. Add e. Read the new word.',[['kite','kit + e = {{kite}}'],['bone','bon + e = {{bone}}'],['rose','ros + e = {{rose}}'],['snake','snak + e = {{snake}}']],2),
+   CH('B. Circle the word with a silent letter.',[['',['knee','net'],0],['',['lamb','lamp'],0],['',['write','rain'],0],['',['comb','come'],0]]),
+   F('C. Add -ed.',['jump → {{jumped}}','play → {{played}}','help → {{helped}}','paint → {{painted}}'],2)),
+  pg('Spelling Patterns Challenge ★★★','Read each question on your own first. A grown-up can help.','Spot spelling mistakes and explain spelling rules.',
+   F('A. Spot the spelling mistake. Write the word correctly.',['I hopped you were well. → {{hoped}}','I stoped at the gate. → {{stopped}}','He nocked on the door. → {{knocked}}','The baby cryed. → {{cried}}'],2),
+   CH('B. True or false? Circle.',[['The e in "cake" is silent.',0],['We say the k in "knee".',1],['"wanted" ends with the sound t.',1]],TF),
+   CH('C. Odd one out. Circle the word that does not follow the pattern.',[['magic e',['cake','time','cat'],2],['silent k',['knot','kite','knock'],1],['silent b',['thumb','crumb','bus'],2],['-ed says id',['needed','painted','jumped'],2]]),
+   CH('D. Why does hop become hopped? Circle.',[['',['short vowel: double the p','we always double it'],0]]),
+   WR('E. Write a sentence with a magic e word, a silent letter word and an -ed word.',[L])),
+  pg('Topic Test: Spelling Patterns (1)','A grown-up reads the instructions and marks the test out of 20.','Check magic e words and silent letters.',
+   SC(20,10,16),
+   F('1. Add magic e. Write the new word. (6 marks)',['cap → {{cape}}','pin → {{pine}}','hug → {{huge}}','not → {{note}}','tub → {{tube}}','rid → {{ride}}'],3),
+   F('2. Write the missing silent letter. (4 marks)',['thum{{b}}','{{k}}nife','{{w}}rist','clim{{b}}'],4),
+   NO('<b>Remember</b>: a magic e makes the vowel say its name. A silent letter is written but not said.'),
+   DR('Draw a kite and a snake. Write the two magic e words under them.',300)),
+  pg('Topic Test: Spelling Patterns (2)','Add up your marks from both pages.','Check the sounds and spelling of -ed endings.',
+   SO('3. Sort the words by the sound of -ed. (6 marks)',['t','d','id'],['kicked','opened','shouted','washed','rained','needed'],[0,1,2,0,1,2]),
+   F('4. Add -ed. (2 marks)',['skip → {{skipped}}','hurry → {{hurried}}'],2),
+   WR('5. Write a sentence with a silent letter word. (2 marks)',[L]),
+   DR('Draw your sentence.',190),
+   HOW),
+  pg('Word Mat: Spelling Patterns','Keep this mat on the table. Check your spelling with it.','Know magic e, silent letters and the three sounds of -ed.',
+   CN(['kite','rose'],'<b>Magic e</b> makes the vowel say its name: cap → cape · pin → pine · hop → hope · cub → cube','Magic e'),
+   TB([['b','after m','lamb, comb, thumb, climb, crumb'],['k','before n','knee, knife, knock, knot, know'],['w','before r','write, wrap, wrist, wrong, wren']],['silent letter','where','examples']),
+   TB([['t','jumped, walked, helped, washed'],['d','played, rained, opened, cleaned'],['id','painted, wanted, needed, shouted']],['-ed sounds like','examples']),
+   NO('<b>Adding -ed</b>: jump → jumped · bake → baked · hop → hopped · cry → cried'),
+   BK(['magic e','silent','vowel','consonant','past tense','double']),
+   WR('Write three magic e words and three silent letter words.',[L,L]))]);
+
+ /* ---- Topic 6: Classic poems ---- */
+ mo(16,'Who Has Seen the Wind?',
+  F('B. Find the words in the poem.',['a word that means shaking: {{trembling}}','what the trees bow down: {{their heads}}','a word that rhymes with you: {{through}}'],1));
+ mo(17,'Where Go the Boats?',
+  CH('B. True or false? Circle.',[['The river is golden.',1],['The sand is golden.',0],['There are trees on one side only.',1]],TF),
+  CN(['canoe','beach-with-umbrella'],'Poets use <b>describing words</b> to make a picture in our mind. This is called <b>imagery</b>.<br>"Dark brown is the river" helps us see the colour of the water.','Imagery'));
+ mo(18,'Acrostic Poem',
+  NO('<b>M</b>elting sweet in the summer sun,<br><b>A</b> yellow treat for everyone,<br><b>N</b>ani cuts it into slices,<br><b>G</b>olden juice runs down my chin,<br><b>O</b>h, I want one more!'),
+  CH('B. Read the acrostic above. Circle the answer.',[['What word do the letters spell?',['MANGO','MOON'],0],['When do we eat it?',['in summer','in winter'],0]]),
+  WR('C. Write an acrostic poem for SKY.',['S ____________________________________________','K ____________________________________________','Y ____________________________________________']));
+ addPages(S,'Classic poems',[
+  pg('Classic Poems Warm-up ★','Start here if reading poems is new. Read each poem aloud twice with a grown-up.','Find rhyming words and describing words in short poems.',
+   CN(['leaf-fluttering-in-wind','deciduous-tree'],'A <b>poem</b> is written in short lines. Many poems have <b>rhyming words</b> at the end of lines: you, through · I, by.','What is a poem?'),
+   PA('The Kite\nMy kite is red, my kite is high,\nIt dances in the windy sky.\nIt dips and twirls, it swoops and sails,\nAnd waves at me with ribbon tails.'),
+   CH('A. Circle the right answer.',[['What colour is the kite?',['red','blue'],0],['Where does the kite dance?',['in the sky','in the river'],0],['Which word rhymes with high?',['sky','red'],0],['Which word rhymes with sails?',['tails','kite'],0]]),
+   F('B. Find two action words in the poem.',['{{dances}}','{{dips}}'],2),
+   WR('C. How does the poem make you feel?',[L])),
+  pg('Classic Poems Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain the meaning of poems and write lines of your own.',
+   PA('Rain on the Roof\nTap, tap, tap on the old tin roof,\nThe rain is a drummer, and here is the proof.\nThe puddles are mirrors, the street is a stream,\nAnd I watch from my window, warm in a dream.'),
+   CH('A. True or false? Circle.',[['The rain is really a drummer.',1],['The rain makes a tapping sound.',0],['The poet is outside in the rain.',1],['The street is full of water.',0]],TF),
+   F('B. Answer the questions.',['Why are the puddles called mirrors? {{they shine and show pictures like a mirror}}','Find two pairs of rhyming words: {{roof, proof}} and {{stream, dream}}','Which words make a sound? {{Tap, tap, tap}}'],1),
+   WR('C. Write two lines about the wind. Make the last words rhyme.',[L,L])),
+  pg('Topic Test: Classic Poems (1)','A grown-up reads the instructions and marks the test out of 20.','Check reading a poem for meaning and finding rhymes.',
+   SC(20,10,16),
+   PA('Who Has Seen the Wind? (Christina Rossetti)\nWho has seen the wind?\nNeither I nor you:\nBut when the leaves hang trembling,\nThe wind is passing through.'),
+   CH('1. Circle the right answer. (4 marks)',[['Who wrote the poem?',['Christina Rossetti','Robert Louis Stevenson'],0],['Can the poet see the wind?',['yes','no'],1],['What do the leaves do?',['hang trembling','turn red'],0],['Which word rhymes with you?',['through','wind'],0]]),
+   SO('2. Sort the words: does it rhyme with sky or with sand? (6 marks)',['sky','sand'],['high','hand','fly','band','land','my'],[0,1,0,1,1,0])),
+  pg('Topic Test: Classic Poems (2)','Add up your marks from both pages.','Check describing words and writing an acrostic poem.',
+   F('3. Finish the lines from "Where Go the Boats?" (4 marks)',['Dark {{brown}} is the river,','{{Golden}} is the sand.','It flows along for {{ever}},','With trees on either {{hand}}.'],1),
+   WR('4. Write an acrostic poem for TREE. (4 marks)',['T ____________________________________________','R ____________________________________________','E ____________________________________________','E ____________________________________________']),
+   WR('5. Write two describing words for the moon. (2 marks)',[L]),
+   DR('Draw a picture for your poem.',110),
+   HOW),
+  pg('Word Mat: Classic Poems','Keep this mat on the table. Use it when you read or write a poem.','Know the words we use to talk about poems.',
+   CN(['open-book','writing-hand'],'<b>poem</b>: writing in short lines · <b>line</b>: one row of a poem · <b>verse</b>: a group of lines · <b>poet</b>: the person who writes the poem','Poem words'),
+   CN(['leaf-fluttering-in-wind','canoe'],'<b>rhyme</b>: words that end with the same sound: wind, find · sand, hand · I, by<br><b>imagery</b>: words that make a picture in your mind: "Golden is the sand"','Rhyme and imagery'),
+   TB([['-and','sand, hand, band, land'],['-y','sky, high, fly, by'],['-ee','tree, see, bee, free'],['-ain','rain, train, again, plain']],['sound','rhyming words']),
+   NO('<b>Two classic poets</b>: Christina Rossetti wrote "Who Has Seen the Wind?" · Robert Louis Stevenson wrote "Where Go the Boats?"<br><b>Acrostic</b>: the first letters spell a word from top to bottom.'),
+   BK(['poem','poet','line','verse','rhyme','imagery','acrostic']))]);
+
+ /* ---- Topic 7: Main idea and inference ---- */
+ mo(19,'The Markhor',
+  CH('B. True or false? Circle.',[['The markhor is a wild goat.',0],['Markhors live by the sea.',1],['Their horns twist like corkscrews.',0],['There are lots of markhors left.',1]],TF),
+  F('C. What do these words mean?',['national animal: {{the special animal of a country}}','ledges: {{narrow, flat bits of rock}}'],1));
+ mo(20,'Inference',
+  CN(['detective','magnifying-glass-tilted-left'],'<b>Inference</b> means working out what the writer does not say.<br><b>clue</b> in the text + <b>what I know</b> = <b>inference</b>','Be a reading detective'),
+  CH('B. Read. Use the clues.',[['Bilal yawned and his eyes kept closing. How did he feel?',['sleepy','excited','angry'],0],['Dad came home with a cake, balloons and a gift. What was happening?',['a party','a test','a storm'],0],['The plant\'s leaves were dry and brown. What did it need?',['water','music','a book'],0]]),
+  WR('C. Read: "Sana stamped her feet and folded her arms." How did Sana feel? Write: I think ... because ...',[L]));
+ mo(21,'Road Safety',
+  CH('B. True or false? Circle.',[['Aamir crossed the road alone.',1],['They waited for the green man.',0],['The cars were moving slowly.',1]],TF),
+  NO('<b>Road safety rules</b>: Stop at the kerb. Look right, look left, and right again. Cross at a zebra crossing. Hold a grown-up\'s hand. Never run across the road.'),
+  F('C. Answer the question.',['Why is it safer to cross at a zebra crossing? {{cars stop and wait for people to cross}}'],1));
+ addPages(S,'Main idea and inference',[
+  pg('Main Idea and Inference Warm-up ★','Start here if this topic is new. Read the passage aloud with a grown-up.','Find what a short passage is mostly about and use easy clues.',
+   CN(['memo','detective'],'The <b>main idea</b> is what a passage is mostly about.<br>An <b>inference</b> is a clever guess using clues.','Main idea and clues'),
+   PA('The Mango Tree\nThere is a big mango tree in our garden. In summer it has many sweet mangoes. Birds sit in its branches and sing. We play in its cool shade after school.'),
+   CH('A. Circle the right answer.',[['What is the passage mostly about?',['the mango tree','the school','the birds'],0],['When does the tree have mangoes?',['in summer','in winter'],0],['Why do they play in its shade?',['it is cool','it is noisy'],0]]),
+   CP('B. Look at the clue. How does the child feel?',[['crying-face','Ahmed dropped his ice cream.',1],['trophy','Zara won the race.',0],['yawning-face','It is very late at night.',2]],['happy','sad','sleepy'])),
+  pg('Main Idea and Inference Challenge ★★★','Read each question on your own first. A grown-up can help.','Give reasons for inferences and choose the best title.',
+   PA('The Lost Kitten\nIt was getting dark. Hiba heard a tiny "mew" from under the car. She lay on the ground and saw two shining eyes. Hiba fetched a saucer of milk and waited quietly. Slowly, a little grey nose came out. Hiba smiled and gently picked it up.'),
+   CH('A. Circle the best answer.',[['The best title is',['The Lost Kitten','A New Car','Going to School'],0],['What time of day was it?',['evening','morning'],0],['What kind of girl is Hiba?',['kind and patient','rude and noisy'],0]]),
+   F('B. Answer with a clue from the story.',['How do you know the animal was scared? {{it hid under the car and came out slowly}}','Why did Hiba wait quietly? {{so she would not scare the kitten}}'],1),
+   CH('C. True or false? Circle.',[['The story says the kitten was hungry.',1],['We can guess the kitten was hungry because it came out for milk.',0]],TF),
+   WR('D. What do you think Hiba did next? Write: I think ... because ...',[L])),
+  pg('Topic Test: Main Idea and Inference (1)','A grown-up reads the instructions and marks the test out of 20.','Check finding the main idea and details in a passage.',
+   SC(20,10,16),
+   PA('Snow Leopards\nThe snow leopard lives high in the mountains of northern Pakistan. Its thick grey fur keeps it warm in the cold. Its long, fluffy tail helps it balance on rocks. Snow leopards are shy and hard to see. People are working to keep them safe.'),
+   CH('1. Circle the right answer. (6 marks)',[['The passage is mostly about',['snow leopards','mountains'],0],['Where do snow leopards live?',['high in the mountains','in the desert'],0],['What keeps it warm?',['thick fur','a cave fire'],0],['How does the tail help?',['it helps it balance','it helps it swim'],0],['Snow leopards are',['shy','noisy'],0],['People are working to keep them',['safe','hungry'],0]]),
+   F('2. Find a word in the passage that means: (4 marks)',['not easy: {{hard}}','soft and full of fur: {{fluffy}}','safe from harm: {{safe}}','very cold places high up: {{mountains}}'],2)),
+  pg('Topic Test: Main Idea and Inference (2)','Add up your marks from both pages.','Check using clues to work out feelings and reasons.',
+   CH('3. Use the clues. Circle. (4 marks)',[['Usman\'s hands were shaking before his speech. He felt',['nervous','sleepy'],0],['The grass was white and our breath made clouds. It was',['cold','hot'],0],['Everyone clapped and cheered for Amna. She had',['done well','lost her bag'],0],['The baby rubbed her eyes and cried. She was',['tired','excited'],0]]),
+   WR('4. Read: "Faisal ran into class, out of breath, and looked at the clock." What happened? Use I think ... because ... (4 marks)',[L,L]),
+   WR('5. Write the main idea of the snow leopard passage in one sentence. (2 marks)',[L]),
+   DR('Draw a snow leopard on the rocks.',130),
+   HOW),
+  pg('Word Mat: Main Idea and Inference','Keep this mat on the table. Use it when you answer reading questions.','Know how to find the main idea and make inferences.',
+   CN(['memo','check-mark-button'],'<b>Main idea</b>: what the passage is mostly about. Ask: "What is it mostly about?" Say it in one sentence.<br><b>Details</b>: facts that tell more about the main idea.','Main idea'),
+   CN(['detective','magnifying-glass-tilted-left'],'<b>Inference</b>: clue + what I know = my answer.<br>Example: "Ali is wearing a coat and gloves." Clue: coat and gloves. I know: we wear them when it is cold. So: it is cold.','Inference'),
+   TB([['yawning, eyes closing','sleepy'],['smiling, jumping','happy'],['tears, frowning','sad'],['shaking hands','nervous'],['stamping feet','angry']],['clue','feeling']),
+   NO('<b>Answer frames</b>: I think ... because ... · The clue is ... · The passage is mostly about ...'),
+   BK(['main idea','detail','clue','infer','because','title','evidence']))]);
+
+ /* ---- Topic 8: Diary, invitation and instructions ---- */
+ mo(22,'An Invitation',
+  NO('<b>Example</b><br>Dear Ayaan,<br>Please come to my birthday party!<br>Date: Saturday, 12 December · Time: 4 o\'clock · Place: 15 Garden Road, Lahore<br>There will be games and cake. Please let me know if you can come.<br>From Hamza'),
+  CH('B. Read the invitation. Circle the answer.',[['What is the party for?',['a birthday','Sports Day'],0],['What day is the party?',['Saturday','Monday'],0],['What time does it start?',['4 o\'clock','9 o\'clock'],0],['Who is it from?',['Hamza','Ayaan'],0]]),
+  WR('C. Write an invitation to a family dinner. Fill in each part.',['To: '+L.slice(0,40),'Date and time: '+L.slice(0,32),'Place: '+L.slice(0,38)]));
+ mo(23,'How to Make Nimbu Pani',
+  CN(['lemon','cup-with-straw'],'Instructions tell us <b>how to do</b> something. They have a list of things we need and numbered steps. Each step starts with a <b>bossy verb</b>: squeeze, add, stir, pour.','Instructions'),
+  CH('B. Circle the bossy verb.',[['Pour the water.',['Pour','water'],0],['Stir the jug.',['jug','Stir'],1]]),
+  F('C. Brushing your teeth. Number the steps 1 to 4.',['{{3}} Brush every tooth for two minutes.','{{1}} Wet your toothbrush.','{{4}} Rinse your mouth with water.','{{2}} Put a little toothpaste on it.'],1));
+ mo(24,'My Diary',
+  PA('Dear Diary,\nToday we went to the beach at Clifton. First, we built a big sandcastle. Then, a wave washed it away! I laughed so much. In the evening we ate corn on the cob. I felt tired but very happy.'),
+  CH('B. Circle the answer.',[['Where did the writer go?',['the beach','the zoo'],0],['How did the writer feel at the end?',['tired but happy','sad and angry'],0]]),
+  F('C. A diary is written in the past tense. Write the past tense.',['go → {{went}}','build → {{built}}','eat → {{ate}}','feel → {{felt}}'],4));
+ addPages(S,'Diary, invitation and instructions',[
+  pg('Diary, Invitation and Instructions Warm-up ★','Start here if this topic is new. Read each piece of writing aloud with a grown-up.','Know what invitations, instructions and diaries are for.',
+   CN(['envelope','memo','notebook'],'An <b>invitation</b> asks someone to come to an event. <b>Instructions</b> tell how to do something. A <b>diary</b> tells about your day.','Three kinds of writing'),
+   CP('A. What kind of writing is it? Circle.',[['party-popper','Please come to my party on Friday.',0],['spoon','Stir the milk and add sugar.',1],['notebook','Dear Diary, today I went to the park.',2]],['invitation','instructions','diary']),
+   F('B. An invitation tells who, what, when and where. Match.',['Sports Day → {{what}}','9 o\'clock → {{when}}','the school ground → {{where}}','Grade 3 parents → {{who}}'],2),
+   CH('C. Circle the bossy verb.',[['Cut the paper.',['Cut','paper'],0],['Fold it in half.',['half','Fold'],1]])),
+  pg('Diary, Invitation and Instructions Challenge ★★★','Read each question on your own first. A grown-up can help.','Find missing details, fix instructions and improve a diary entry.',
+   NO('<b>Invitation</b>: Dear Fatima, please come to our class play. It is in the school hall. From Grade 3.'),
+   F('A. What is missing from this invitation?',['{{the date}}','{{the time}}'],2),
+   CY('B. How to plant a seed. Fill in the bossy verbs.',[['potted-plant','{{Fill}} a pot with soil'],['herb','{{Push}} a seed into the soil'],['droplet','{{Water}} it gently'],['sun','{{Put}} it in the sun']]),
+   CH('C. True or false? Circle.',[['A diary entry uses "I" and the past tense.',0],['Instructions can be in any order.',1],['An invitation should say when and where.',0]],TF),
+   WR('D. Make this diary entry better. Add a feeling: "Today I went to the zoo. I saw a lion."',[L,L])),
+  pg('Topic Test: Diary, Invitation and Instructions (1)','A grown-up reads the instructions and marks the test out of 20.','Check the parts of an invitation and putting steps in order.',
+   SC(20,10,16),
+   NO('Dear Grandparents,<br>Please come to our Grandparents\' Day at school.<br>Date: Thursday, 10 December · Time: 10 o\'clock · Place: Room 12<br>We will sing songs and serve tea.<br>From the children of Grade 3'),
+   F('1. Find the details. (5 marks)',['Who is it for? {{Grandparents}}','What is the event? {{Grandparents\' Day}}','When is it? {{Thursday, 10 December at 10 o\'clock}}','Where is it? {{Room 12}}','Who is it from? {{the children of Grade 3}}'],1),
+   F('2. Number the steps to make a jam sandwich. (5 marks)',['{{4}} Put the other slice on top.','{{1}} Take two slices of bread.','{{5}} Cut it in half and enjoy.','{{3}} Spread jam on the butter.','{{2}} Spread butter on one slice.'],1)),
+  pg('Topic Test: Diary, Invitation and Instructions (2)','Add up your marks from both pages.','Check bossy verbs and writing a diary entry.',
+   CH('3. Circle the bossy verb. (4 marks)',[['Mix the flour and water.',['Mix','flour'],0],['Switch off the lights.',['lights','Switch'],1],['Close the door.',['Close','door'],0],['Chop the onion.',['onion','Chop'],1]]),
+   WR('4. Write a diary entry about a rainy day. Say what you did and how you felt. (6 marks)',['Dear Diary,',L,L,L]),
+   DR('Draw your rainy day.',100),
+   HOW),
+  pg('Word Mat: Diary, Invitation and Instructions','Keep this mat on the table. Check your writing with it.','Know the features of invitations, instructions and diaries.',
+   TB([['invitation','who, what, when, where, from','Please come to ...'],['instructions','things you need, numbered steps, bossy verbs','First, mix ...'],['diary','Dear Diary, I, past tense, feelings','Today I went ...']],['kind of writing','what it has','starts with']),
+   CN(['spoon','lemon'],'<b>Bossy verbs</b> start instructions: add · mix · stir · pour · cut · fold · wash · put · press','Bossy verbs'),
+   CN(['notebook','smiling-face-with-smiling-eyes'],'<b>Diary words</b>: today · this morning · first · then · later · in the evening · I felt happy, proud, tired, excited','Diary'),
+   BK(['First','Next','Then','After that','Finally']),
+   NO('<b>Checklist</b>: capital letters · full stops · the right order · all the details'),
+   WR('Write one instruction for washing your hands. Start with a bossy verb.',[L]))]);
+});

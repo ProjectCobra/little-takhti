@@ -2178,19 +2178,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## g2-english (69 pages)
-- p13 0.14 Spelling patterns / Magic E
-- p14 0.26 Spelling patterns / Silent Letters
-- p15 0.30 Spelling patterns / Sounds of -ed
-- p16 0.70 Classic poems / Who Has Seen the Wind?
-- p17 0.48 Classic poems / Where Go the Boats?
-- p18 0.27 Classic poems / Acrostic Poem
-- p19 0.55 Main idea and inference / The Markhor
-- p20 0.35 Main idea and inference / Inference
-- p21 0.51 Main idea and inference / Road Safety
-- p22 0.29 Diary, invitation and instructions / An Invitation
-- p23 0.33 Diary, invitation and instructions / How to Make Nimbu Pani
-- p24 0.36 Diary, invitation and instructions / My Diary
+## g2-english (57 pages)
 - p25 0.15 Punctuation / Commas in Lists
 - p26 0.29 Punctuation / Speech Marks
 - p27 0.14 Punctuation / Apostrophes

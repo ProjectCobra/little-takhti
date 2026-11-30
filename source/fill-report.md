@@ -2094,49 +2094,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## g3-english (41 pages)
-- p40 0.68 Adverbs and adverbials / Write with Adverbials
-- p50 0.48 Figurative language / Write with Figurative Language
-- p51 0.48 Persuasive writing / What Is Persuasive Writing?
-- p52 0.46 Persuasive writing / Opinion and Reasons
-- p53 0.40 Persuasive writing / Fact or Opinion?
-- p54 0.53 Persuasive writing / Power Words
-- p55 0.49 Persuasive writing / Persuasive Tricks
-- p56 0.41 Persuasive writing / Linking Words
-- p57 0.66 Persuasive writing / Read and Spot
-- p58 0.46 Persuasive writing / Advert Detective
-- p59 0.38 Persuasive writing / Plan an Argument
-- p60 0.47 Persuasive writing / Write a Persuasive Poster
-- p61 0.48 Poetry: rhyme and rhythm / What Makes a Poem?
-- p62 0.40 Poetry: rhyme and rhythm / Rhyming Words
-- p63 0.54 Poetry: rhyme and rhythm / Rhyme Patterns
-- p64 0.49 Poetry: rhyme and rhythm / Finish the Rhyme
-- p65 0.39 Poetry: rhyme and rhythm / Feel the Rhythm
-- p66 0.45 Poetry: rhyme and rhythm / Sound Words
-- p67 0.49 Poetry: rhyme and rhythm / Repetition and Alliteration
-- p68 0.57 Poetry: rhyme and rhythm / Read and Respond
-- p69 0.37 Poetry: rhyme and rhythm / Rhyme or No Rhyme?
-- p70 0.50 Poetry: rhyme and rhythm / Write Your Own Poem
-- p71 0.51 Reading comprehension: non-fiction / Fiction or Non-fiction?
-- p72 0.56 Reading comprehension: non-fiction / Features of Non-fiction
-- p73 0.70 Reading comprehension: non-fiction / Read and Find
-- p74 0.69 Reading comprehension: non-fiction / Main Idea and Details
-- p75 0.61 Reading comprehension: non-fiction / Using a Contents Page
-- p76 0.59 Reading comprehension: non-fiction / Which Heading Fits?
-- p77 0.46 Reading comprehension: non-fiction / Glossary Words
-- p78 0.69 Reading comprehension: non-fiction / Read a Table
-- p79 0.68 Reading comprehension: non-fiction / Look Closer
-- p80 0.43 Reading comprehension: non-fiction / Make a Fact File
-- p85 0.73 Writing practice / Story: The Honest Woodcutter
-- p86 0.73 Writing practice / Story: The Ant and the Grasshopper
-- p128 0.67 Apostrophes and commas / Topic Test: Apostrophes and Commas (1)
-- p129 0.70 Apostrophes and commas / Topic Test: Apostrophes and Commas (2)
-- p134 0.70 Direct speech / Topic Test: Direct Speech (2)
-- p139 0.65 Synonyms, antonyms and homophones / Topic Test: Word Pairs (2)
-- p154 0.65 Adverbs and adverbials / Topic Test: Adverbs and Adverbials (2)
-- p159 0.74 Figurative language / Topic Test: Figurative Language (2)
-- p160 0.72 Figurative language / Word Mat: Figurative Language
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -2289,6 +2246,19 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p22 0.13 جملے بنائیں / لفظ جوڑیں
 - p23 0.30 جملے بنائیں / خالی جگہ
 - p24 0.13 جملے بنائیں / اپنا جملہ
+
+## g3-english (11 pages)
+- p40 0.68 Adverbs and adverbials / Write with Adverbials
+- p50 0.48 Figurative language / Write with Figurative Language
+- p85 0.73 Writing practice / Story: The Honest Woodcutter
+- p86 0.73 Writing practice / Story: The Ant and the Grasshopper
+- p128 0.67 Apostrophes and commas / Topic Test: Apostrophes and Commas (1)
+- p129 0.70 Apostrophes and commas / Topic Test: Apostrophes and Commas (2)
+- p134 0.70 Direct speech / Topic Test: Direct Speech (2)
+- p139 0.65 Synonyms, antonyms and homophones / Topic Test: Word Pairs (2)
+- p154 0.65 Adverbs and adverbials / Topic Test: Adverbs and Adverbials (2)
+- p159 0.74 Figurative language / Topic Test: Figurative Language (2)
+- p160 0.72 Figurative language / Word Mat: Figurative Language
 
 ## g1-english (2 pages)
 - p116 0.69 Writing practice / Story: The Thirsty Crow

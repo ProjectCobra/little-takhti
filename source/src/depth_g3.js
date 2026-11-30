@@ -1976,3 +1976,200 @@ DEPTH.push(({addPages})=>{const S='g3-english';
    BK(['figurative','literal','simile','metaphor','idiom']),
    WR('Write your favourite simile.',[L]))]);
 });
+
+/* ---- D40: Grade 3 English topics 13 to 15 (Persuasive writing; Poetry: rhyme and rhythm; Reading comprehension: non-fiction).
+   Same method as D37 to D39. Written at Grade 4 level. All passages and poems written for the site. ---- */
+DEPTH.push(({addPages})=>{const S='g3-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const dh=(n,i,h)=>{const b=PAGES[S][n-1].blocks[i];if(b&&b.t==='draw')b.boxes[0][1]=h;else console.warn('depth: draw mismatch',S,n,i)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const FO=['fact','opinion'], TR=['question','repetition','rule of three','fact'];
+
+ /* ---- Topic 13: Persuasive writing ---- */
+ mo(51,'What Is Persuasive Writing?',
+  NO('Where do we find persuasive writing? adverts · posters · letters · speeches · book reviews · signs such as <i>Keep our park clean!</i>'),
+  CH('B. Does it persuade or just inform? Circle.',[['Hurry! Only three days left to join our art club!',0],['The art club meets on Tuesdays.',1],['You will love our crunchy, fresh samosas!',0],['A samosa has a pastry outside.',1]],['persuades','informs']));
+ mo(52,'Opinion and Reasons',
+  CH('B. Which reason is stronger? Circle.',[['We should have a school trip ...',['because we can learn about history at the museum.','because I want to.'],0],['Children should sleep early ...',['because it is dark.','because sleep helps us learn and grow.'],1],['We should recycle paper ...',['because it saves trees.','because paper is white.'],0]]),
+  WR('C. Give a reason: Every school should have a playground because ...',[L]));
+ mo(53,'Fact or Opinion?',
+  CH('B. More sentences. Circle fact or opinion.',[['K2 is the second highest mountain in the world.',0],['K2 is the most beautiful mountain.',1],['A week has seven days.',0],['Mondays are the worst day.',1]],FO),
+  F('C. Write the opinion clue word in each sentence.',['I think cats make great pets. {{think}}','Winter is the best season. {{best}}','Maths lessons are amazing. {{amazing}}','We should save water. {{should}}'],2));
+ mo(54,'Power Words',
+  CH('B. Which sentence is more persuasive? Circle.',[['',['Our park is nice.','Our park is a peaceful, green paradise!'],1],['',['Try our juicy, ice-cold mango shake!','We sell mango shake.'],0],['',['Litter is bad.','Litter is ugly, smelly and harmful to animals.'],1]]));
+ mo(55,'Persuasive Tricks',
+  CH('B. Name the trick. Circle.',[['Do you really want to miss the fun?',0],['Read, read and read some more!',1],['Our shoes are light, strong and comfy.',2],['8 out of 10 children chose our cereal.',3]],TR));
+ mo(56,'Linking Words',
+  SO('B. Sort the linking words.',['to order','to add more','to finish'],['firstly','furthermore','in conclusion','secondly','also','to sum up'],[0,1,2,0,1,2]),
+  BK(['Firstly','Also','In conclusion']),
+  F('C. Fill in the linking words.',['{{Firstly}}, reading is fun.','{{Also}}, it teaches us new words.','{{In conclusion}}, everyone should read for twenty minutes a day.'],1));
+ mo(57,'Read and Spot',
+  CH('True or false? Circle.',[['The letter ends with Yours sincerely.',0],['The writer gives only one reason.',1],['"Furthermore" adds another reason.',0]],TF));
+ mo(58,'Advert Detective',
+  CH('B. What does each advert want you to do? Circle.',[['Cool down with our creamy, dreamy ice cream!',['buy ice cream','eat vegetables'],0],['Run faster than ever in Zoom shoes!',['buy shoes','walk slowly'],0],['Smile brighter with Sparkle toothpaste!',['buy toothpaste','stop smiling'],0]]),
+  NO('Adverts use <b>slogans</b>: short, catchy lines that are easy to remember, such as <i>Fresh, fast and full of flavour!</i>'),
+  WR('C. Write a slogan for a new kind of chocolate milk.',[L]));
+ mo(59,'Plan an Argument',
+  CH('A. Which is the best opening? Circle.',[['',['Lunch.','I strongly believe that we need a longer lunch break.'],1],['',['In conclusion, I like lunch.','Everyone deserves time to eat and play, so lunch should be longer.'],1]]),
+  SO('B. Sort the reasons for a longer lunch break.',['good reason','weak reason'],['We can eat slowly and not get tummy aches.','I just like lunch.','We need time to play and rest our brains.','My friend said so.'],[0,1,0,1]));
+ dh(60,1,130);
+ mo(60,'Write a Persuasive Poster',
+  NO('Poster checklist: ☐ a big, bold title &nbsp; ☐ a rhetorical question &nbsp; ☐ power words &nbsp; ☐ the rule of three &nbsp; ☐ a call to action with an exclamation mark'),
+  CH('Which is the best call to action? Circle.',[['',['Put your litter in the bin!','Bins are green.'],0],['',['Parks have grass.','Love your park, keep it clean!'],1]]));
+
+ addPages(S,'Persuasive writing',[
+  pg('Persuasive Writing Warm-up ★','Start here if persuading is new. Say each sentence in a persuading voice.','Give an opinion and a reason with support.',
+   CN(['megaphone','thinking-face'],'To <b>persuade</b> means to make someone agree with you or do something. Give your <b>opinion</b> and a <b>reason</b>: I think we should plant trees <b>because</b> they give us shade.','Persuade'),
+   CH('A. Is it trying to persuade you? Circle.',[['Buy our yummy biscuits today!',0],['The shop opens at 9 o\'clock.',1],['Come and see the best show in town!',0],['Lahore is in Punjab.',1]],YN),
+   BK(['because','should','best','Please']),
+   F('B. Fill in a word from the box.',['We {{should}} keep our classroom tidy.','Eat fruit {{because}} it keeps you healthy.','Our lemonade is the {{best}} in town!','{{Please}} come to our school fair!'],1),
+   WR('C. Finish the sentence.',['Children should read every day because ______________________________.'])),
+  pg('Persuasive Writing Challenge ★★★','Read the speech on your own first. A grown-up can help.','Find persuasive tricks in a text and add your own reason.',
+   PA('Say No to Plastic Bags!\nDo you want our streets full of rubbish? Every day, thousands of plastic bags are thrown away in our city. Firstly, plastic bags block drains, so streets flood when it rains. Furthermore, goats and cows can eat them and become very sick. Cloth bags are strong, cheap and easy to carry. Therefore, let us all say no to plastic bags. Save our streets. Save our animals. Save our city!'),
+   F('A. Find in the speech.',['the rhetorical question: {{Do you want our streets full of rubbish?}}','the rule of three: {{strong, cheap and easy to carry}}','two linking words: {{Firstly}} and {{Furthermore}}','the word that is repeated at the end: {{Save}}'],1),
+   CH('B. Fact or opinion? Circle.',[['Plastic bags can block drains.',0],['Cloth bags are the most beautiful bags.',1],['Goats can eat plastic bags.',0]],FO),
+   WR('C. Write one more reason to stop using plastic bags. Start with Finally,',[L])),
+  pg('Topic Test: Persuasive Writing (1)','A grown-up reads the instructions and marks the test out of 20.','Check fact and opinion and linking words.',
+   SC(20,10,16),
+   CH('1. Fact or opinion? Circle. (6 marks)',[['Islamabad is the capital of Pakistan.',0],['Islamabad is the prettiest city.',1],['Cats have whiskers.',0],['Cats are better than dogs.',1],['Ice melts in the sun.',0],['Ice cream is the best pudding.',1]],FO),
+   BK(['Firstly','Furthermore','Therefore','In conclusion']),
+   F('2. Write the linking word from the box. (4 marks)',['{{Firstly}}, homework helps us practise.','{{Furthermore}}, it shows our parents what we learn.','It helps us remember. {{Therefore}}, homework is useful.','{{In conclusion}}, a little homework is a good thing.'],1),
+   NO('Tip: a fact can be checked. An opinion is what someone thinks.'),
+   DR('Draw an advert for your favourite fruit. Add a slogan.',95)),
+  pg('Topic Test: Persuasive Writing (2)','Add up your marks from both pages.','Check persuasive tricks and power words.',
+   CH('3. Name the trick. Circle. (4 marks)',[['Isn\'t it time we cleaned our beaches?',0],['Our bakery is warm, friendly and cheap.',2],['Stop. Look. Listen. Stop.',1],['Over 500 families shop here every week.',3]],TR),
+   F('4. Write a power word: delicious, dangerous, amazing, cosy. (4 marks)',['Taste our {{delicious}} biryani!','Playing on the road is {{dangerous}}.','Watch the {{amazing}} magic show!','Stay warm in our soft, {{cosy}} jackets.'],1),
+   WR('5. Write an opinion and a reason. Use because. (2 marks)',[L]),
+   HOW),
+  pg('Word Mat: Persuasive Writing','Keep this mat on the table. Use it when you write.','Know the tricks, words and plan of persuasive writing.',
+   TB([['rhetorical question','Do you want a dirty park?'],['repetition','Save water. Save money. Save our planet.'],['rule of three','quick, cheap and tasty'],['facts and numbers','9 out of 10 children agree'],['power words','delicious, dangerous, amazing'],['call to action','Join us today!']],['trick','example']),
+   TB([['to order','firstly, secondly, finally'],['to add more','furthermore, also, in addition'],['to show a result','therefore, so, as a result'],['to finish','in conclusion, to sum up']],['linking words','examples']),
+   CN(['memo','pencil'],'<b>Plan:</b> an opening with your opinion · three reasons, one in each paragraph · a conclusion that says your opinion again','Plan'),
+   BK(['persuade','opinion','reason','fact','slogan','advert']),
+   WR('Write a slogan for your school.',[L]))]);
+
+ /* ---- Topic 14: Poetry: rhyme and rhythm ---- */
+ mo(61,'What Makes a Poem?',
+  MA('B. Match the poetry word to its meaning.',['line','verse','rhyme','rhythm','poet'],['one row of words in a poem','a group of lines','words that end with the same sound','the beat of a poem','a person who writes poems']),
+  F('C. Fill in.',['Ground rhymes with {{sound}}, and night rhymes with {{light}}.'],1));
+ mo(62,'Rhyming Words',
+  SO('B. Sort into rhyme families.',['rhymes with cake','rhymes with sing','rhymes with boat'],['lake','ring','coat','snake','king','goat','bake','wing','float'],[0,1,2,0,1,2,0,1,2]),
+  CH('C. Odd one out: which does not rhyme? Circle.',[['',['hop','top','hat'],2],['',['fair','bear','bird'],2],['',['fly','sky','bee'],2]]));
+ mo(63,'Rhyme Patterns',
+  PA('The Moon\nThe moon comes out at night,\nAnd sails across the sky,\nA lamp of silver light\nThat waves as clouds go by.'),
+  F('B. Fill in.',['Night rhymes with {{light}}.','Sky rhymes with {{by}}.','The rhyme pattern is {{ABAB}}.'],1));
+ mo(64,'Finish the Rhyme',
+  CH('B. Circle the rhyme that makes sense.',[['I like to swim in the pool, / when the water is nice and ___.',['cool','fool'],0],['My cat is fat, / she sleeps on the ___.',['mat','bat'],0],['I brush my teeth, I wash my face, / and put my books back in their ___.',['place','race'],0],['The bee went buzz, / its back had soft ___.',['fuzz','bus'],0]]),
+  NO('Remember: the rhyme must make sense too. Meaning comes first!'));
+ mo(65,'Feel the Rhythm',
+  F('B. More words. Count the beats.',['pencil = {{2}}','banana = {{3}}','dog = {{1}}','umbrella = {{3}}','watermelon = {{4}}','rainbow = {{2}}'],3),
+  CH('C. Which word has more beats? Circle.',[['',['cat','kitten'],1],['',['butterfly','bee'],0],['',['Pakistan','Lahore'],0],['',['hen','alligator'],1]]),
+  NO('Clap this line: <b>JACK</b> and <b>JILL</b> went <b>UP</b> the <b>HILL</b>. It has four strong beats.'));
+ mo(66,'Sound Words',
+  BK(['crash','drip','pop','sizzle']),
+  F('B. Fill in the sound word.',['The balloon went {{pop}}!','The pakoras {{sizzle}} in the pan.','{{Drip}}, drip goes the tap.','The plates fell with a {{crash}}.'],1));
+ mo(67,'Repetition and Alliteration',
+  CH('B. Repetition or alliteration? Circle.',[['Peter picked pink peaches.',1],['Run, run, as fast as you can!',0],['Lazy lions lie in the light.',1],['Row, row, row your boat.',0]],['repetition','alliteration']),
+  WR('C. Write an alliteration with your own name, like Happy Hina hops home.',[L]));
+ mo(68,'Read and Respond',
+  CH('B. True or false? Circle.',[['The poem is about a hot summer day.',1],['The child wears a shawl.',0],['Ammi makes hot chai.',0]],TF),
+  F('C. Fill in.',['The first four lines rhyme in pairs, so the rhyme pattern is {{AABB}}.'],1));
+ mo(69,'Rhyme or No Rhyme?',
+  CH('B. More pairs. Circle rhyme or no rhyme.',[['light and kite',0],['blue and shoe',0],['bread and red',0],['chair and chain',1],['green and grass',1],['boat and coat',0]],['rhyme','no rhyme']),
+  NO('Tip: say the words aloud. Rhyme is about the sound, not the spelling.'),
+  WR('C. Write two pairs of rhyming words of your own.',['________ and ________ &nbsp;&nbsp; ________ and ________']));
+ mo(70,'Write Your Own Poem',
+  BK(['day / play','rain / again','sky / high','night / bright','sun / fun','cat / mat']),
+  NO('Example: <i>The sun is up, it is a lovely day, / So out we run to laugh and play.</i>'),
+  NO('Poem checklist: ☐ four lines &nbsp; ☐ lines 1 and 2 rhyme &nbsp; ☐ lines 3 and 4 rhyme &nbsp; ☐ a steady beat &nbsp; ☐ one sound word or alliteration'));
+
+ addPages(S,'Poetry: rhyme and rhythm',[
+  pg('Poetry Warm-up ★','Start here if rhymes are new. Say each pair aloud.','Hear rhymes and count beats with support.',
+   CN(['musical-note','clapping-hands'],'Words <b>rhyme</b> when their ends sound the same: c<b>at</b>, h<b>at</b>. <b>Rhythm</b> is the beat: clap it as you read.','Rhyme and rhythm'),
+   BK(['frog','car','spoon','wish']),
+   FP('A. Write the rhyming word from the box.',[['dog','a dog and a {{frog}}'],['star','a star on a {{car}}'],['crescent-moon','the moon and a {{spoon}}'],['fish','a fish makes a {{wish}}']],2),
+   CH('B. Do they rhyme? Circle.',[['bee and tree',0],['sun and fun',0],['cat and cup',1],['night and kite',0],['ball and bed',1]],YN),
+   F('C. Clap and count the beats.',['sun = {{1}}','rabbit = {{2}}','banana = {{3}}','pen = {{1}}'],2)),
+  pg('Poetry Challenge ★★★','Read the poem aloud on your own first. A grown-up can help.','Find rhyme patterns and poetry tricks in a poem.',
+   PA('Monsoon Rain\nDrip, drop! The rain is here,\nIt taps upon the door,\nThe thirsty fields all cheer,\nPour, rain, pour, rain, pour!\n\nPuddles pop and puddles plop,\nWe splash and jump and never stop,\nThen out comes the sun, so bright and round,\nAnd steam comes rising from the ground.'),
+   F('A. Find in the poem.',['the first sound word: {{Drip}}','the rhyme pattern of verse 1: {{ABAB}}','the rhyme pattern of verse 2: {{AABB}}','a line with repetition: {{Pour, rain, pour, rain, pour!}}','a line with alliteration: {{Puddles pop and puddles plop}}'],1),
+   WR('B. Write two lines about the sun that rhyme.',[L,L])),
+  pg('Topic Test: Poetry (1)','A grown-up reads the instructions and marks the test out of 20.','Check rhyming words and beats.',
+   SC(20,10,16),
+   CH('1. Rhyme or no rhyme? Circle. (6 marks)',[['play and day',0],['moon and spoon',0],['tree and train',1],['bear and chair',0],['dog and duck',1],['fly and sky',0]],['rhyme','no rhyme']),
+   F('2. Count the beats. (4 marks)',['jump = {{1}}','tiger = {{2}}','elephant = {{3}}','caterpillar = {{4}}'],2),
+   NO('Tip: clap each beat as you say the word.'),
+   DR('Draw a picture for the word rain. Write a word that rhymes with rain.',120)),
+  pg('Topic Test: Poetry (2)','Add up your marks from both pages.','Check poetry tricks and rhyme.',
+   CH('3. Name the trick. Circle. (4 marks)',[['Bang! went the drum.',0],['Six slippery snails.',1],['Go, go, go, go!',2],['Splash! The duck dived in.',0]],['sound word','alliteration','repetition']),
+   F('4. Finish with a rhyming word: sky, wall, bright, head. (4 marks)',['The kite flew high up in the {{sky}}.','I threw the ball against the {{wall}}.','The stars at night are shining {{bright}}.','I put my hat upon my {{head}}.'],1),
+   WR('5. Write two lines that rhyme. (2 marks)',['_________________________________ / _________________________________']),
+   HOW),
+  pg('Word Mat: Poetry','Keep this mat on the table. Use it when you write poems.','Know poetry words, rhyme patterns and poetry tricks.',
+   TB([['line','one row of words'],['verse (stanza)','a group of lines'],['rhyme','end sounds that match: kite, night'],['rhythm','the beat: clap the strong sounds'],['AABB','lines 1 and 2 rhyme, lines 3 and 4 rhyme'],['ABAB','lines 1 and 3 rhyme, lines 2 and 4 rhyme']],['word','meaning']),
+   TB([['onomatopoeia','buzz, splash, sizzle'],['alliteration','silly snakes slide slowly'],['repetition','rain, rain, rain all day']],['trick','example']),
+   TB([['-ay','day, play, say, grey'],['-ight','night, light, kite, bright'],['-ee','tree, bee, sea, key'],['-ing','sing, ring, king, wing']],['rhyme family','words']),
+   BK(['poem','poet','verse','rhyme','rhythm','beat']),
+   WR('Write three words that rhyme with cat.',[L]))]);
+
+ /* ---- Topic 15: Reading comprehension: non-fiction ---- */
+ mo(71,'Fiction or Non-fiction?',
+  CH('B. Fiction or non-fiction? Circle.',[['The Magic Flying Carpet',0],['How Rice Grows',1],['A Dragon Who Loved Biryani',0],['Facts About the Moon',1],['The Life of Quaid-e-Azam',1],['The Talking Teapot',0]],['fiction','non-fiction']));
+ mo(72,'Features of Non-fiction',
+  CH('B. Which feature would help you? Circle.',[['to find the chapter about birds',['contents page','caption'],0],['to find what nocturnal means',['glossary','heading'],0],['to see the parts of a plant',['diagram','index'],0],['to find the page about camels',['index','caption'],0]]));
+ mo(73,'Read and Find',
+  CH('True or false? Circle.',[['The dolphin lives in many rivers.',1],['Finding the way by echoes is called echolocation.',0]],TF));
+ mo(74,'Main Idea and Details',
+  CH('Main idea or detail? Circle.',[['Khewra is a famous salt mine.',0],['The salt is pink, red and white.',1],['There is a salt-water pool inside.',1]],['main idea','detail']));
+ mo(75,'Using a Contents Page',
+  CH('B. Where would you look? Circle.',[['to find out what habitat means',['Glossary','Birds'],0],['to read about the markhor in danger',['Animals in danger','Desert animals'],0],['to find every page about snakes',['Index','Contents'],0]]),
+  NO('The contents page is at the front and goes in page order. The index is at the back and goes in A to Z order.'));
+ mo(76,'Which Heading Fits?',
+  NO('A good heading is short and tells you what the paragraph is mostly about.'),
+  CH('More paragraphs. Circle the best heading.',[['Mangoes grow on tall trees in Sindh and Punjab. They are picked in summer.',['Where Mangoes Grow','Winter Sports'],0],['K2 is 8,611 metres high. It is the second highest mountain on Earth.',['A Giant Mountain','A Busy Market'],0]]));
+ mo(77,'Glossary Words',
+  MA('B. Match the glossary word to its meaning.',['herbivore','carnivore','camouflage','hibernate'],['an animal that eats only plants','an animal that eats meat','colours that help an animal hide','to sleep through the winter']),
+  NO('A glossary is in <b>ABC order</b>, like a small dictionary at the back of the book.'),
+  F('C. Write these glossary words in ABC order: prey, habitat, migrate',['1. {{habitat}} &nbsp; 2. {{migrate}} &nbsp; 3. {{prey}}'],1));
+ mo(78,'Read a Table',
+  WP('More questions.',['A horse is {{15}} km per hour faster than a rabbit.','A cheetah is {{55}} km per hour faster than a rabbit.']));
+ mo(79,'Look Closer',
+  CH('True or false? Circle.',[['The mine is very new.',1],['There is a model of Minar-e-Pakistan in the mine.',0]],TF));
+ mo(80,'Make a Fact File',
+  NO('Fact file checklist: ☐ a clear heading &nbsp; ☐ true facts only &nbsp; ☐ a glossary word &nbsp; ☐ a labelled picture &nbsp; ☐ a caption'),
+  CH('Which sentence belongs in a fact file? Circle.',[['',['The snow leopard has thick fur.','Once upon a time a leopard could fly.'],0],['',['K2 is in Pakistan.','K2 is my best friend.'],0]]));
+
+ addPages(S,'Reading comprehension: non-fiction',[
+  pg('Non-fiction Warm-up ★','Start here if non-fiction is new. Look at a real book with a grown-up.','Tell fiction from non-fiction and know three features with support.',
+   CN(['books','magnifying-glass-tilted-left'],'<b>Fiction</b> is made up, like a story about a talking cat. <b>Non-fiction</b> gives true facts, like a book about how cats live.','Fiction and non-fiction'),
+   CH('A. Made up or true? Circle.',[['A lion that can fly a plane',0],['Lions live in groups called prides.',1],['A cat that speaks Urdu',0],['Cats have whiskers.',1],],['made up','true']),
+   MA('B. Match the feature to its job.',['heading','caption','contents page'],['tells what a part is about','explains a picture','lists the chapters']),
+   FP('C. Look and write: fiction or non-fiction?',[['dragon','A dragon who can sing: {{fiction}}'],['honeybee','How bees make honey: {{non-fiction}}']],1)),
+  pg('Non-fiction Challenge ★★★','Read the text on your own first. A grown-up can help.','Retrieve facts, infer and use topic words in a non-fiction text.',
+   PA('The Snow Leopard\nThe snow leopard lives high in the mountains of northern Pakistan. Its thick, grey fur keeps it warm in the freezing cold, and its spots help it hide among the rocks. Its wide paws work like snowshoes. Its long tail helps it balance on narrow ledges, and at night it wraps the tail around its face like a scarf. Snow leopards are predators: they hunt wild goats such as the ibex and the markhor. Only a few hundred snow leopards live in Pakistan, so they must be protected.'),
+   F('A. Find the facts.',['Where does it live? {{high in the mountains of northern Pakistan}}','What helps it balance? {{its long tail}}','Name one animal it hunts. {{the ibex}}'],1),
+   CH('B. Think. Circle the best answer.',[['Why are its spots helpful?',['they help it hide','they look pretty'],0],['Why must it be protected?',['only a few hundred are left','it is very big'],0],['Which glossary word means an animal that hunts?',['predator','prey'],0]]),
+   WR('C. Write a caption for a photo of a snow leopard.',[L])),
+  pg('Topic Test: Non-fiction (1)','A grown-up reads the instructions and marks the test out of 20.','Check fiction and non-fiction and text features.',
+   SC(20,10,16),
+   CH('1. Fiction or non-fiction? Circle. (6 marks)',[['All About Volcanoes',1],['The Elephant Who Could Fly',0],['How to Make Lemonade',1],['The Brave Little Teapot',0],['Animals of the Desert',1],['A Ghost at the Fair',0]],['fiction','non-fiction']),
+   BK(['contents','glossary','index','caption']),
+   F('2. Name the feature from the box. (4 marks)',['an A to Z list of topics at the back: {{index}}','words under a picture: {{caption}}','meanings of hard words: {{glossary}}','a list of chapters at the front: {{contents}}'],1),
+   NO('Tip: think about where each feature is in a book.'),
+   DR('Draw a labelled picture of a fruit with a caption.',95)),
+  pg('Topic Test: Non-fiction (2)','Add up your marks from both pages.','Check reading and understanding a non-fiction text.',
+   PA('The Markhor\nThe markhor is a wild goat with long, twisting horns. It is the national animal of Pakistan. Markhor live in the mountains of the north, where they climb steep, rocky cliffs with ease. In winter they come down to find food.'),
+   CH('3. Circle the best answer. (4 marks)',[['What kind of animal is a markhor?',['a wild goat','a big cat'],0],['What are its horns like?',['twisting','straight'],0],['Where does it live?',['in the mountains','in the sea'],0],['Why does it come down in winter?',['to find food','to swim'],0]]),
+   F('4. Answer. (4 marks)',['Is this fiction or non-fiction? {{non-fiction}}','The markhor is the national {{animal}} of Pakistan.','Markhor climb steep, rocky {{cliffs}}.','A good heading: {{The Markhor}}'],2),
+   WR('5. Write one more question you would like to ask about the markhor. (2 marks)',[L]),
+   HOW),
+  pg('Word Mat: Non-fiction','Keep this mat on the table. Use it when you read.','Know the features of non-fiction and topic words.',
+   TB([['contents page','front: chapters in page order'],['heading','tells what a part is about'],['caption','explains a picture'],['diagram','a labelled drawing'],['glossary','back: meanings of hard words, A to Z'],['index','back: topics A to Z with page numbers']],['feature','what it does']),
+   TB([['made up by the writer','true facts'],['read from start to end','jump to the part you need'],['characters and a plot','headings, captions and diagrams']],['fiction','non-fiction']),
+   TB([['habitat','a natural home'],['predator','an animal that hunts'],['prey','an animal that is hunted'],['endangered','in danger of dying out']],['topic word','meaning']),
+   BK(['fact','main idea','detail','retrieve','infer']),
+   WR('Name a non-fiction book you would like to read.',[L]))]);
+});

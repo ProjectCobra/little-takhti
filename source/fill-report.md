@@ -2178,39 +2178,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## g2-english (31 pages)
-- p51 0.45 Fact and opinion / What Is a Fact?
-- p52 0.32 Fact and opinion / Can You Check It?
-- p53 0.40 Fact and opinion / Opinion Words
-- p54 0.40 Fact and opinion / Picture Facts
-- p55 0.34 Fact and opinion / Sort Them
-- p56 0.37 Fact and opinion / Fact or Opinion About Animals
-- p57 0.40 Fact and opinion / A Trip to the Zoo
-- p58 0.21 Fact and opinion / Change It
-- p59 0.32 Fact and opinion / Fact Sums
-- p60 0.43 Fact and opinion / Facts and My Opinion
-- p61 0.48 Book review / What Is a Book Review?
-- p62 0.31 Book review / Parts of a Book
-- p63 0.48 Book review / Read a Story
-- p64 0.35 Book review / Characters and Setting
-- p65 0.43 Book review / Review Words
-- p66 0.30 Book review / Fact or Opinion?
-- p67 0.25 Book review / Star Ratings
-- p68 0.36 Book review / Spoiler Alert
-- p69 0.32 Book review / Library Sums
-- p70 0.46 Book review / My Book Review
-- p71 0.45 Poems about winter / What Makes a Poem?
-- p72 0.52 Poems about winter / Read a Winter Poem
-- p73 0.21 Poems about winter / Rhyming Pairs
-- p74 0.63 Poems about winter / Winter Senses
-- p75 0.25 Poems about winter / Winter Describing Words
-- p76 0.51 Poems about winter / Similes in Poems
-- p77 0.20 Poems about winter / Rhythm and Beats
-- p78 0.50 Poems about winter / An Acrostic Poem
-- p79 0.32 Poems about winter / Poem Sums
-- p80 0.44 Poems about winter / My Winter Poem
-- p85 0.73 Writing practice / Story: The Lion and the Mouse
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -2375,6 +2342,9 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 ## kg-english (2 pages)
 - p144 0.56 Capital and small letters / Topic Test: Capital and Small (2)
 - p148 0.70 Naming and doing words / Topic Test: Naming and Doing (1)
+
+## g2-english (1 pages)
+- p85 0.73 Writing practice / Story: The Lion and the Mouse
 
 ## g2-maths (1 pages)
 - p90 0.72 Practice paper / Maths Practice Paper (4)

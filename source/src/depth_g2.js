@@ -1955,3 +1955,216 @@ DEPTH.push(({addPages})=>{const S='g2-english';
    BK(['simile','compare','like','as ... as','picture','describe']),
    WR('Write your own simile about your best friend.',[L]))]);
 });
+
+/* ---- D36: Grade 2 English topics 13 to 15 (Fact and opinion; Book review; Poems about winter).
+   Same method as D33 to D35. All passages, poems and reviews are written for the site. ---- */
+DEPTH.push(({addPages})=>{const S='g2-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const FO=['fact','opinion'];
+ const FL=t=>t+L.slice(0,46-t.length);
+
+ /* ---- Topic 13: Fact and opinion ---- */
+ mo(51,'What Is a Fact?',
+  F('B. Finish each sentence to make a fact.',['A triangle has {{three}} sides.','The capital of Pakistan is {{Islamabad}}.','A year has {{twelve}} months.','Ice is {{cold}}.'],2),
+  WR('C. Write one fact and one opinion about your school.',[FL('Fact: '),FL('Opinion: ')]));
+ mo(52,'Can You Check It?',
+  CH('B. How could you check it? Circle.',[['A cat has whiskers.',['look at a cat','guess'],0],['K2 is in Pakistan.',['look at a map','ask who likes it'],0],['The table is one metre long.',['measure it','smell it'],0]]),
+  SO('C. Can you check it? Sort.',['can check','cannot check'],['A spider has eight legs.','Spiders are scary.','Lahore is in Punjab.','Lahore is the nicest city.','A bus has wheels.','Buses are boring.'],[0,1,0,1,0,1]));
+ mo(53,'Opinion Words',
+  F('B. Write the opinion word in each sentence.',['This is the best park in town. {{best}}','I feel the book was too long. {{feel}}','Dadi makes the yummiest halwa. {{yummiest}}','Cricket is an exciting game. {{exciting}}'],2),
+  CH('C. Fact or opinion? Circle.',[['Chess is played on a board.',0],['Chess is the hardest game.',1],['The book has 40 pages.',0],['The book is boring.',1]],FO));
+ mo(54,'Picture Facts',
+  FP('B. Look at the picture. Finish the fact.',[['giraffe','A giraffe has a long {{neck}}.'],['elephant','An elephant has a long {{trunk}}.'],['fish','A fish lives in {{water}}.'],['owl','Most owls hunt at {{night}}.']],2),
+  WR('C. Look at the spider. Write one fact and one opinion.',[FL('Fact: '),FL('Opinion: ')]));
+ mo(55,'Sort Them',
+  SO('B. Sort these too.',FO,['Snow is cold.','Snow is fun.','A bee makes honey.','Honey is yummy.','Islamabad is the capital.','Islamabad is the prettiest city.'],[0,1,0,1,0,1]),
+  WR('D. Write one fact and one opinion about mangoes.',[FL('Fact: '),FL('Opinion: ')]));
+ mo(56,'Fact or Opinion About Animals',
+  F('B. Write F for fact or O for opinion.',['A camel can live in the desert. {{F}}','Parrots are the best birds. {{O}}','A cow has four legs. {{F}}','Snakes are horrible. {{O}}','A bat can fly. {{F}}','Kittens are the cutest babies. {{O}}'],2),
+  WR('C. Write a fact and an opinion about your favourite animal.',[FL('Fact: '),FL('Opinion: ')]));
+ mo(57,'A Trip to the Zoo',
+  CH('B. Circle the right answer.',[['When did the zoo open?',['in 1872','last Sunday'],0],['What was the best part for the writer?',['the lions','the hippo'],0],['Can we check "A giraffe can be taller than a bus"?',['yes, it is a fact','no, it is an opinion'],0]]),
+  F('C. Find in the text.',['one opinion word: {{best}}','three animals: {{lions}}, {{giraffes}}, {{hippo}}'],1),
+  WR('D. Write your own opinion about zoos.',[L]));
+ mo(58,'Change It',
+  CN(['magnifying-glass-tilted-left','thinking-face'],'To change an opinion into a fact, take out the feeling words (best, lovely, boring) and write something you can check.<br>Opinion: Mangoes are the best fruit. Fact: Mangoes grow on trees.','How to change it'),
+  CH('B. Which fact goes with the opinion? Circle.',[['Opinion: Cricket is the best game.',['Cricket is played with a bat and ball.','Cricket is fun.'],0],['Opinion: Elephants are amazing.',['Elephants are great.','Elephants are the biggest land animals.'],1],['Opinion: Murree is lovely.',['Murree is in the hills.','Murree is beautiful.'],0],['Opinion: Kites are pretty.',['Kites fly in the wind.','Kites are nice.'],0]]));
+ mo(59,'Fact Sums',
+  WP('B. More fact sums.',['A triangle has 3 sides. 4 triangles have {{12}} sides.','A hand has 5 fingers. 2 hands have {{10}} fingers.','A year has 12 months. Half a year is {{6}} months.','A bird has 2 wings. 6 birds have {{12}} wings.']),
+  CH('C. Fact or opinion? Circle.',[['A day has 24 hours.',0],['Sums are fun.',1],['10 is more than 8.',0],['Maths is easy.',1]],FO));
+ mo(60,'Facts and My Opinion',
+  WR('More about your animal.',[FL('It eats: ')]),
+  SO('Camel facts and opinions. Sort.',FO,['A camel has a hump.','Camels are funny.','Camels can go many days without water.','Camel rides are the best.'],[0,1,0,1]));
+ addPages(S,'Fact and opinion',[
+  pg('Fact and Opinion Warm-up ★','Start here if fact and opinion is new. Ask: can I check it?','Tell a fact from an opinion with support.',
+   CN(['magnifying-glass-tilted-left','thinking-face'],'A <b>fact</b> is true for everyone. You can check it.<br>An <b>opinion</b> is what one person thinks. Other people may not agree.','Fact or opinion'),
+   CP('A. Look at the picture. Fact or opinion? Circle.',[['sun','The sun is hot.',0],['banana','Bananas are yummy.',1],['cow','A cow gives us milk.',0],['cat','Cats are the best pets.',1]],FO),
+   CH('B. Circle the fact.',[['',['A ball is round.','Balls are fun.'],0],['',['Grass is green.','Grass is pretty.'],0],['',['Red is the best colour.','A ripe tomato is red.'],1]]),
+   BK(['best','I think','lovely','yummy']),
+   F('C. Finish the opinion with a word from the box.',['Chips are {{yummy}}.','{{I think}} it will be sunny.','The garden is {{lovely}}.','Ammi makes the {{best}} pakoras.'],2)),
+  pg('Fact and Opinion Challenge ★★★','Read each question on your own first. A grown-up can help.','Find facts and opinions in a text and explain the difference.',
+   PA('Our Trip to Hunza\nHunza is a valley in the north of Pakistan. It has tall mountains all around it. We went there in summer, and it was the most beautiful place I have ever seen. Cherries and apricots grow in Hunza. My brother thinks the apricots are the tastiest fruit in the world. The Karakoram Highway goes through Hunza.'),
+   F('A. Find in the text.',['a fact: {{Hunza is a valley in the north of Pakistan.}}','another fact: {{Cherries and apricots grow in Hunza.}}','an opinion: {{It was the most beautiful place I have ever seen.}}','another opinion: {{The apricots are the tastiest fruit in the world.}}'],1),
+   CH('B. True or false? Circle.',[['A fact can be checked.',0],['If lots of people agree, an opinion becomes a fact.',1],['"I think" usually shows an opinion.',0],['A fact can have a number in it.',0]],TF),
+   F('C. Spot the mistake. Ali sorted these. Write F or O correctly.',['"Lahore has many parks." Ali wrote O. → {{F}}','"Parks are the best places to play." Ali wrote F. → {{O}}'],1)),
+  pg('Topic Test: Fact and Opinion (1)','A grown-up reads the instructions and marks the test out of 20.','Check telling facts from opinions.',
+   SC(20,10,16),
+   CH('1. Fact or opinion? Circle. (6 marks)',[['Karachi is a big city.',0],['Karachi is the best city.',1],['A spider has eight legs.',0],['Spiders are creepy.',1],['Winter comes after autumn.',0],['Winter is the nicest season.',1]],FO),
+   F('2. Write the opinion word. (4 marks)',['This is the tastiest biryani. {{tastiest}}','I think it will snow. {{think}}','The film was boring. {{boring}}','What a beautiful kite! {{beautiful}}'],2),
+   NO('Tip: ask yourself, can I check it? If yes, it is a fact.'),
+   DR('Draw an animal. Write one fact about it.',120)),
+  pg('Topic Test: Fact and Opinion (2)','Add up your marks from both pages.','Check sorting and writing facts and opinions.',
+   SO('3. Sort. (6 marks)',FO,['A bee has six legs.','Bees are scary.','Milk comes from cows.','Milk is delicious.','A week has seven days.','Weekends are the best.'],[0,1,0,1,0,1]),
+   WR('4. Write one fact about the moon. (2 marks)',[L]),
+   WR('5. Write your opinion about homework. (2 marks)',[FL('I think ')]),
+   DR('Draw something you have an opinion about. Write your opinion under it.',125),
+   HOW),
+  pg('Word Mat: Fact and Opinion','Keep this mat on the table. Use it when you read and write.','Know what facts and opinions are and how to check them.',
+   TB([['fact','true for everyone, can be checked','A week has seven days.'],['opinion','what someone thinks or feels','Sunday is the best day.']],['word','meaning','example']),
+   CN(['magnifying-glass-tilted-left','books'],'<b>Check a fact</b>: look in a book · look at a map · count or measure · ask an expert','How to check'),
+   TB([['best','worst'],['lovely','horrible'],['boring','exciting'],['I think','I feel'],['tastiest','prettiest']],['opinion words','opinion words']),
+   NO('<b>Careful</b>: an opinion does not become a fact because lots of people agree with it.'),
+   BK(['fact','opinion','check','prove','agree','true']),
+   WR('Write one fact and one opinion about Pakistan.',[FL('Fact: '),FL('Opinion: ')]))]);
+
+ /* ---- Topic 14: Book review ---- */
+ mo(61,'What Is a Book Review?',
+  MA('B. Match each part of a review to what it tells.',['title','author','my opinion','star rating'],['the name of the book','who wrote it','what I think of it','how much I liked it']),
+  WR('C. Write the title of a book you have read.',[L]));
+ mo(62,'Parts of a Book',
+  CN(['open-book','pencil'],'<b>Front cover</b>: title, author and a picture · <b>Back cover</b>: the blurb · <b>Inside</b>: the contents page and the story','Find your way round a book'),
+  CH('B. Where would you look? Circle.',[['to find the title',['front cover','last page'],0],['to read what the book is about',['blurb','page 50'],0],['to find which page a chapter starts on',['contents page','cover picture'],0],['to start reading the story',['page 1','back cover'],0]]),
+  WR('C. Look at a book at home. Write its title and author.',[FL('Title: '),FL('Author: ')]));
+ mo(63,'Read a Story',
+  CH('B. True or false? Circle.',[['The kite was red.',1],['Omar is Zara\'s little brother.',0],['They found the kite on a roof.',1],['The gardener lent them a ladder.',0]],TF),
+  WR('C. Which part of the story did you like best? Why?',[L,L]));
+ mo(64,'Characters and Setting',
+  NO('<b>Characters</b> are the people or animals in a story. The <b>setting</b> is where and when it happens.'),
+  SO('B. Character or setting? Sort.',['character','setting'],['Zara','a park','the gardener','a roof','Omar','a windy morning'],[0,1,0,1,0,1]),
+  F('C. Describe Zara with two words.',['Zara is {{brave}} and {{kind}}.'],1));
+ mo(65,'Review Words',
+  CH('B. Circle the word that fits best.',[['The story made me cry. It was',['sad','funny'],0],['I could not stop reading. It was',['exciting','boring'],0],['The jokes were great. It was',['funny','scary'],0],['There was a dark, dark cave. It was',['scary','silly'],0]]),
+  WR('C. Write a sentence about a book you like. Use a review word.',[L]));
+ mo(66,'Fact or Opinion?',
+  NO('A good review has <b>facts</b> about the book (title, author, setting) and <b>opinions</b> (what you liked).'),
+  F('B. Write F for fact or O for opinion.',['The story has a kite in it. {{F}}','The ending is wonderful. {{O}}','Zara has a brother. {{F}}','The story is too short. {{O}}'],2),
+  WR('C. Write one fact and one opinion about The Lost Kite.',[FL('Fact: '),FL('Opinion: ')]),
+  CH('D. Circle the opinion.',[['',['The book has 12 pages.','The pictures are amazing.'],1]]));
+ mo(67,'Star Ratings',
+  CN(['star','open-book'],'A star rating shows how much you liked a book. More stars means you liked it more.<br>★★★★★ I loved it · ★ I did not like it','Star ratings'),
+  CH('B. Which rating matches? Circle.',[['"The best book I have read this year!"',['5 stars','1 star'],0],['"It was okay. Some parts were slow."',['2 stars','5 stars'],0],['"I did not want to finish it."',['1 star','4 stars'],0]]),
+  WP('C. Star sums.',['Hira gave 4 stars and Saad gave 5. That is {{9}} stars.','Three children each gave 3 stars. That is {{9}} stars.']),
+  WR('D. Rate your favourite book. Colour the stars and say why.',['☆ ☆ ☆ ☆ ☆ because ________________________________']));
+ mo(68,'Spoiler Alert',
+  CH('B. Spoiler or not? Circle.',[['The story is about a lost puppy.',0],['In the end the puppy comes home.',1],['Read it to find out who wins!',0],['The king was the thief all along.',1]],['not a spoiler','spoiler']),
+  WR('C. Write a sentence that makes people want to read The Lost Kite. No spoilers!',[L]),
+  NO('<b>Good review starters</b>: You will love ... · Find out what happens when ... · Read it to see if ...'));
+ mo(69,'Library Sums',
+  WP('B. More library sums.',['The library has 25 storybooks and 15 poem books. That is {{40}} books.','Omar borrows 3 books each week. In 4 weeks he borrows {{12}} books.','A book has 48 pages. Zoya reads 8 pages a day. She finishes in {{6}} days.','20 books are shared between 5 tables. Each table gets {{4}} books.']),
+  CH('C. Circle the right answer.',[['Half of 30 pages is',['15 pages','10 pages'],0],['10 more than 35 books is',['45 books','25 books'],0]]));
+ mo(70,'My Book Review',
+  NO('<b>Checklist</b>: ☐ title and author ☐ what it is about (no spoilers!) ☐ favourite part ☐ a review word ☐ star rating'),
+  BK(['funny','exciting','scary','magical','sad','clever']),
+  WR('Who would you tell to read it? Why?',[L,L]));
+ addPages(S,'Book review',[
+  pg('Book Review Warm-up ★','Start here if book reviews are new. Talk about a book you know first.','Know the parts of a book review with support.',
+   CN(['open-book','star'],'A <b>book review</b> tells other people about a book: the <b>title</b>, the <b>author</b>, what it is about and <b>what you think</b>.','Book reviews'),
+   FP('A. Finish the sentence.',[['open-book','The name of the book is the {{title}}.'],['writing-hand','The {{author}} writes the words.'],['star','5 {{stars}} means I loved it.'],['thinking-face','"It was funny" is my {{opinion}}.']],2),
+   CH('B. Circle yes or no.',[['A review tells the title.',0],['A review tells the whole ending.',1],['A review says what you liked.',0]],YN),
+   MA('C. Match.',['funny','scary','sad'],['makes you laugh','makes you jump','makes you cry'])),
+  pg('Book Review Challenge ★★★','Read each question on your own first. A grown-up can help.','Read a review closely and improve review sentences.',
+   PA('Review: The Clever Crow (a Little Takhti review)\nTitle: The Clever Crow. Author: Little Takhti. This story is about a thirsty crow on a hot day. I think it is the cleverest animal story I have read. The pictures are bright and the words are easy to read. I did not like the very short ending. I give it 4 stars.'),
+   F('A. Answer the questions.',['Title: {{The Clever Crow}}','How many stars? {{4}}','One thing the reviewer liked: {{the bright pictures}}','One thing the reviewer did not like: {{the short ending}}'],1),
+   CH('B. True or false? Circle.',[['A review should tell the ending.',1],['A review can say what you did not like.',0],['A star rating is an opinion.',0],['The author is the person who draws the pictures.',1]],TF),
+   F('C. Spot the mistake. This review gives away the ending. Write it again.',['"In the end the crow drinks the water." → {{Read it to find out how the crow gets a drink!}}'],1),
+   WR('D. Why did the reviewer give 4 stars and not 5?',[L])),
+  pg('Topic Test: Book Review (1)','A grown-up reads the instructions and marks the test out of 20.','Check the parts of a book and a story.',
+   SC(20,10,16),
+   F('1. Parts of a book. (4 marks)',['name of a book: {{title}}','who writes it: {{author}}','who draws the pictures: {{illustrator}}','text on the back: {{blurb}}'],2),
+   PA('Ali and the Mango Tree\nAli wanted a mango from the tall tree in Nana\'s garden. He jumped, but he could not reach. A stick was too short. At last, Nana lifted him onto his shoulders, and Ali picked the biggest mango of all.'),
+   CH('2. Circle the right answer. (6 marks)',[['Who is the main character?',['Ali','Nana'],0],['Where is the story set?',['Nana\'s garden','a school'],0],['What is the problem?',['Ali cannot reach the mango','the mango is bad'],0],['What did Ali try first?',['jumping','a ladder'],0],['How is it solved?',['Nana lifts him up','Ali climbs'],0],['Which sentence is a spoiler?',['Nana lifts Ali up at the end.','Ali wants a mango.'],0]])),
+  pg('Topic Test: Book Review (2)','Add up your marks from both pages.','Check facts, opinions and writing a review.',
+   CH('3. Fact or opinion? Circle. (4 marks)',[['The story is set in a garden.',0],['It is a lovely story.',1],['Ali picks a mango.',0],['Everyone should read it.',1]],FO),
+   WR('4. Write a review of Ali and the Mango Tree. (6 marks)',[FL('Title: '),FL('It is about: '),FL('My favourite part: '),FL('My opinion: '),'Stars: ☆ ☆ ☆ ☆ ☆']),
+   DR('Draw a cover for the story.',120),
+   HOW),
+  pg('Word Mat: Book Review','Keep this mat on the table. Use it when you write a review.','Know book words, review words and star ratings.',
+   TB([['title','the name of the book'],['author','the person who writes it'],['illustrator','the person who draws the pictures'],['blurb','the text on the back cover'],['character','a person or animal in the story'],['setting','where and when it happens']],['word','meaning']),
+   CN(['star','sparkles'],'★★★★★ loved it · ★★★★ very good · ★★★ good · ★★ okay · ★ did not like it','Star ratings'),
+   NO('<b>A good review</b>: 1. title and author 2. what it is about 3. favourite part 4. your opinion 5. stars. No spoilers!'),
+   BK(['funny','exciting','scary','magical','sad','clever','gripping','gentle']),
+   WR('Write a sentence about a book you would give 5 stars.',[L]))]);
+
+ /* ---- Topic 15: Poems about winter ---- */
+ mo(71,'What Makes a Poem?',
+  F('B. Finish the sentences.',['A group of lines in a poem is a {{verse}}.','Words that end with the same sound {{rhyme}}.','A poem is written in short {{lines}}.'],1),
+  MA('C. Match the rhyming words.',['snow','cold','night','rain'],['glow','old','bright','train']));
+ mo(72,'Read a Winter Poem',
+  CH('B. Circle the right answer.',[['What does the fog hide?',['the road','the moon'],0],['What does the kettle do?',['it sings','it barks'],0],['Which word rhymes with nose?',['toes','feet'],0]]),
+  WR('C. Which line do you like best? Copy it.',[L]));
+ mo(73,'Rhyming Pairs',
+  CN(['snowflake','musical-note'],'Words <b>rhyme</b> when they end with the same sound: snow, glow, blow. Poets often put rhyming words at the ends of lines.','Rhyme'),
+  SO('B. Sort the words into rhyming families.',['snow','cold','night'],['glow','gold','light','blow','told','tight'],[0,1,2,0,1,2]),
+  CH('C. Circle the word that rhymes.',[['frost',['lost','fog'],0],['shawl',['wall','shoe'],0],['tea',['me','cup'],0],['coat',['boat','hat'],0]]));
+ mo(74,'Winter Senses',
+  CH('B. Which sense? Circle.',[['the smell of wood smoke',['smell','hear'],0],['the crunch of dry leaves',['hear','taste'],0]]),
+  WR('C. What can you hear on a winter night?',[FL('I can hear ')]));
+ mo(75,'Winter Describing Words',
+  BK(['frosty','misty','chilly','cosy','snowy','woolly']),
+  F('B. Use a word from the box.',['a {{woolly}} jumper','a {{misty}} morning','a {{cosy}} quilt','{{snowy}} mountains','a {{chilly}} wind','a {{frosty}} window'],2),
+  FP('C. Look at the picture. Write a describing word.',[['snowman','a {{cold}} snowman'],['fire','a {{warm}} fire'],['fog','a {{thick}} fog'],['scarf','a {{soft}} scarf']],2),
+  WR('D. Write a sentence about winter with two describing words.',[L]));
+ mo(76,'Similes in Poems',
+  CH('B. Simile or not? Circle.',[['The ice was as smooth as glass.',0],['I like winter.',1],['The wind howled like a wolf.',0]],['simile','not a simile']),
+  WR('C. Finish the simile: The fog was like',[L]));
+ mo(77,'Rhythm and Beats',
+  CN(['drum','musical-note'],'<b>Rhythm</b> is the beat of a poem. Clap the beats as you read:<br><b>snow</b>-man = 2 beats · <b>win</b>-ter <b>morn</b>-ing = 4 beats','Rhythm'),
+  F('B. Clap and count the beats.',['frost: {{1}}','pea-nuts: {{2}}','blan-ket: {{2}}','po-ta-to: {{3}}','um-brel-la: {{3}}','snow-flake: {{2}}'],3),
+  CH('C. Which line has 4 beats? Circle.',[['',['Cold wind blows.','Snow on the hill.'],1],['',['Soft warm shawl.','Hot tea for me.'],1],['',['Fog in the lane.','Long cold winter night.'],0]]),
+  WR('D. Write a line about snow with 4 beats.',[L]));
+ mo(78,'An Acrostic Poem',
+  NO('In an <b>acrostic poem</b>, the first letters of the lines spell a word.'),
+  WR('B. Write an acrostic poem for SNOW.',[FL('S '),FL('N '),FL('O '),FL('W ')]));
+ mo(79,'Poem Sums',
+  WP('B. More poem sums.',['A poem has 4 verses with 3 lines each. It has {{12}} lines.','Sara read 9 poems. Ali read 6 more than Sara. Ali read {{15}} poems.','There are 24 children. Half said a poem aloud. {{12}} children said a poem.','A poem has 16 lines in 4 equal verses. Each verse has {{4}} lines.']),
+  CH('C. Circle the right answer.',[['3 verses of 5 lines is',['15 lines','8 lines'],0],['20 lines take away 8 lines is',['12 lines','28 lines'],0]]));
+ mo(80,'My Winter Poem',
+  NO('<b>Plan</b>: pick a title · use your senses · add a simile · try a rhyme at the end of two lines'),
+  BK(['fog','frost','shawl','chai','quilt','snow','icy','cosy']),
+  WR('Title of my poem:',[L]),
+  WR('A simile for my poem:',[L]));
+ addPages(S,'Poems about winter',[
+  pg('Winter Poems Warm-up ★','Start here if poems are new. Read each line aloud and clap the beats.','Find rhyming words and winter words with support.',
+   CN(['snowflake','open-book'],'A <b>poem</b> has short <b>lines</b>. Words at the ends of lines often <b>rhyme</b>: snow, glow.','Poems'),
+   FP('A. Look at the picture. Write a rhyming word.',[['snowflake','snow rhymes with {{go}}'],['hot-beverage','cup rhymes with {{up}}'],['cat','cat rhymes with {{hat}}'],['sun','sun rhymes with {{fun}}']],2),
+   CH('B. Circle the word that rhymes.',[['cold',['old','hot'],0],['fog',['dog','mist'],0],['hat',['cap','mat'],1]]),
+   MA('C. Match the winter words.',['snowman','scarf','chai'],['made of snow','keeps your neck warm','a hot drink'])),
+  pg('Winter Poems Challenge ★★★','Read each question on your own first. A grown-up can help.','Find rhyme and similes in a poem and add your own lines.',
+   PA('Night Frost (a Little Takhti poem)\nThe moon is out, the sky is clear,\nThe frost creeps in, the cold is near.\nIt paints the grass with silver lace,\nAnd leaves a sparkle in its place.\nBy morning every leaf is white,\nLike sugar sprinkled in the night.'),
+   F('A. Answer the questions.',['Two rhyming words: {{clear}} and {{near}}','The simile: {{Like sugar sprinkled in the night}}','The colour of the frosty grass: {{silver}}','How many lines does the poem have? {{6}}'],1),
+   CH('B. True or false? Circle.',[['Every poem must rhyme.',1],['In an acrostic poem, the first letters spell a word.',0],['A simile uses like or as.',0]],TF),
+   WR('C. Write two more lines for the poem. Make them rhyme.',[L,L])),
+  pg('Topic Test: Winter Poems (1)','A grown-up reads the instructions and marks the test out of 20.','Check reading a poem, rhyme and beats.',
+   SC(20,10,16),
+   PA('Snow Day (a Little Takhti poem)\nThe snow came down while we were asleep,\nIn the garden it lay soft and deep.\nWe built a snowman, round and fat,\nAnd gave him Dada\'s woolly hat.'),
+   CH('1. Circle the right answer. (4 marks)',[['When did the snow come?',['while they slept','at lunch'],0],['How was the snow?',['soft and deep','hard and thin'],0],['What did they build?',['a snowman','a house'],0],['Whose hat did they use?',['Dada\'s','Ammi\'s'],0]]),
+   F('2. Write a rhyming word. (4 marks)',['asleep rhymes with {{deep}}','fat rhymes with {{hat}}','snow rhymes with {{glow}}','cold rhymes with {{old}}'],2),
+   F('3. Count the beats. (2 marks)',['snow-man: {{2}}','win-ter-time: {{3}}'],2)),
+  pg('Topic Test: Winter Poems (2)','Add up your marks from both pages.','Check similes, describing words and writing a poem.',
+   CH('4. Simile or not? Circle. (4 marks)',[['as white as milk',0],['a white cat',1],['cold like ice',0],['I like snow.',1]],['simile','not a simile']),
+   F('5. Write a winter describing word. (2 marks)',['a {{cosy}} quilt','an {{icy}} wind'],2),
+   WR('6. Write a two-line winter poem. Make the lines rhyme. (4 marks)',[L,L]),
+   DR('Draw a picture for your poem.',140),
+   HOW),
+  pg('Word Mat: Winter Poems','Keep this mat on the table. Use it when you read and write poems.','Know poem words, rhymes and winter words.',
+   TB([['line','one row of a poem'],['verse','a group of lines'],['rhyme','words that end with the same sound'],['rhythm','the beat of a poem'],['simile','compares using like or as'],['acrostic','the first letters spell a word']],['word','meaning']),
+   CN(['snowflake','snowman'],'fog, frost, snow, shawl, quilt, chai, peanuts, mittens, icy, chilly, misty, cosy','Winter words'),
+   TB([['snow','glow, blow, go'],['cold','old, gold, told'],['night','bright, light, white'],['frost','lost, cost']],['word','rhymes']),
+   NO('<b>Use your senses</b>: I see ... · I hear ... · I smell ... · I taste ... · I feel ...'),
+   BK(['poem','poet','line','verse','rhyme','rhythm','simile']),
+   WR('Write a winter simile.',[L]))]);
+});

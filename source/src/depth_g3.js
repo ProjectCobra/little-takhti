@@ -1570,3 +1570,194 @@ DEPTH.push(({addPages})=>{const S='g3-english';
    BK(['adjective','compare','comparative','superlative','than']),
    WR('Write a sentence about the tallest person you know.',[L,L]))]);
 });
+
+/* ---- D38: Grade 3 English topics 5 to 8 (Prepositions and conjunctions; Apostrophes and commas; Direct speech; Synonyms, antonyms and homophones).
+   Same method as D37. Written at Grade 4 level. All passages written for the site. ---- */
+DEPTH.push(({addPages})=>{const S='g3-english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const CJ=['and','but','because','so'];
+
+ /* ---- Topic 5: Prepositions and conjunctions ---- */
+ mo(13,'Prepositions',
+  NO('A <b>preposition</b> shows <b>where</b> something is (in, on, under, behind, between, across) or <b>when</b> something happens (at, on, in, before, after, during).'),
+  SO('B. Which time preposition goes with each word?',['at','on','in'],["six o'clock",'Monday','July','night','Friday','winter'],[0,1,2,0,1,2]),
+  CH('C. Circle the right preposition.',[['The cat jumped ___ the wall.',['over','at'],0],['We walked ___ the bridge to the other side.',['on','across'],1],['The plane flew ___ the clouds.',['above','in'],0],['We wash our hands ___ every meal.',['before','between'],0]]));
+ mo(14,'Joining Words',
+  CN(['link'],'<b>and</b> adds · <b>but</b> shows a difference · <b>because</b> gives a reason · <b>so</b> a result · <b>or</b> a choice · <b>when</b> tells the time · <b>if</b> sets a condition','Conjunctions'),
+  F('B. Write or, when or if.',['Would you like tea {{or}} juice?','We will go out {{if}} the rain stops.','I was asleep {{when}} the phone rang.'],2),
+  MA('C. Match the two halves.',['I wore my coat','The shop was closed,','We can play outside'],['because it was cold.','so we went home.','when the rain stops.']));
+ mo(15,'Join the Sentences',
+  NO('Tip: when you join two sentences, take out the first full stop and the capital letter of the second sentence, unless it is I or a name.'),
+  CH('B. Which joined sentence is correct? Circle.',[['',['I was thirsty, so I drank some water.','I was thirsty. so I drank some water.'],0],['',['Hamza ran fast but. He lost the race.','Hamza ran fast, but he lost the race.'],1],['',['We stayed home because it was snowing.','We stayed home because. It was snowing.'],0]]),
+  F('C. Finish each sentence your own way.',['I like summer because {{the days are long}}.','The bus was late, so {{we waited}}.','I wanted to go out, but {{it was raining}}.'],1));
+ addPages(S,'Prepositions and conjunctions',[
+  pg('Prepositions and Conjunctions Warm-up ★','Start here if these words are new. Act out the place words with a toy.','Use place prepositions and and, but, so with support.',
+   CN(['package','cat'],'The cat is <b>in</b> the box. · The cat is <b>on</b> the box. · The cat is <b>under</b> the box. · The cat is <b>behind</b> the box. · The cat is <b>next to</b> the box.','Where is the cat?'),
+   BK(['in','on','under','behind','next to']),
+   F('A. Look around your room. Use a word from the box.',['My bed is {{next to}} the window.','My shoes are {{under}} the bed.','The books are {{on}} the shelf.','The clothes are {{in}} the cupboard.'],1),
+   CH('B. Circle the joining word.',[['I like rice ___ daal.',['and','but'],0],['It was sunny, ___ it was cold.',['and','but'],1],['I was tired, ___ I went to bed.',['so','but'],0],['I can sing ___ dance.',['and','so'],0]]),
+   MA('C. Match the time words.',['at','on','in'],['eight o\'clock','Sunday','March'])),
+  pg('Prepositions and Conjunctions Challenge ★★★','Read each question on your own first. A grown-up can help.','Use prepositions and conjunctions in a text and fix mistakes.',
+   PA('A Trip to Lahore Fort\nOn Sunday we drove to Lahore Fort. We parked between a bus and a rickshaw. We walked through a huge gate and climbed up the old steps. It was hot, so Abbu bought us cold drinks. I wanted to stay longer, but the fort closes at five o\'clock.'),
+   F('A. Find in the text.',['three place prepositions: {{between}}, {{through}}, {{up}}','two time prepositions: {{on}}, {{at}}','two conjunctions: {{so}}, {{but}}'],1),
+   F('B. Spot the mistake. Write it correctly.',['My birthday is on June. → {{My birthday is in June.}}','We go to school in Monday. → {{We go to school on Monday.}}','I was hungry because I ate a roti. → {{I was hungry, so I ate a roti.}}'],1),
+   CH('C. True or false? Circle.',[['"Because" gives a reason.',0],['We say "at Sunday".',1],['"So" tells us what happened as a result.',0]],TF)),
+  pg('Topic Test: Prepositions and Conjunctions (1)','A grown-up reads the instructions and marks the test out of 20.','Check prepositions of place and time.',
+   SC(20,10,16),
+   F('1. Write at, on or in. (6 marks)',['{{at}} half past three','{{on}} Tuesday','{{in}} December','{{in}} the morning','{{at}} night','{{on}} 23 March'],3),
+   CH('2. Circle the right preposition. (4 marks)',[['The bird flew ___ the window.',['through','at'],0],['The ball is ___ the sofa.',['under','during'],0],['I fell asleep ___ the film.',['during','between'],0],['The school is ___ the park and the mosque.',['among','between'],1]]),
+   NO('Tip: at for clock times, on for days and dates, in for months, years and seasons.'),
+   DR('Draw a cat and a box. Write a sentence that says where the cat is.',160)),
+  pg('Topic Test: Prepositions and Conjunctions (2)','Add up your marks from both pages.','Check conjunctions and joining sentences.',
+   CH('3. Circle the best joining word. (4 marks)',[['I closed the window ___ it was windy.',2],['She was tired, ___ she kept walking.',1],['It started to rain, ___ we went inside.',3],['Ali ___ Hamza play cricket.',0]],CJ),
+   F('4. Join the two sentences. (4 marks)',['The road was icy. We drove slowly. (so) → {{The road was icy, so we drove slowly.}}','I ate my lunch. I was hungry. (because) → {{I ate my lunch because I was hungry.}}'],1),
+   WR('5. Write a sentence with but. (2 marks)',[L]),
+   DR('Draw your school bag. Write what is in it and what is on it.',110),
+   HOW),
+  pg('Word Mat: Prepositions and Conjunctions','Keep this mat on the table. Use it when you write.','Know place and time prepositions and the main conjunctions.',
+   TB([['in, on, under, behind','in front of, next to','between, among, above'],['across, through, over','into, out of, along','near, below, beside']],['place','place','place']),
+   TB([['at','clock times, noon, night','at seven o\'clock'],['on','days and dates','on Monday, on 14 August'],['in','months, years, seasons, parts of the day','in May, in 2027, in winter'],['before, after, during','order of events','after school']],['time word','used for','example']),
+   TB([['and','adds an idea'],['but, although','shows a difference'],['because','gives a reason'],['so','gives a result'],['or','gives a choice'],['when, if, until','tells when or what must happen']],['conjunction','job']),
+   BK(['preposition','place','time','conjunction','join','reason']),
+   WR('Write a sentence with a preposition and a conjunction.',[L]))]);
+
+ /* ---- Topic 6: Apostrophes and commas ---- */
+ mo(16,'Short Forms',
+  CN(['scissors','pencil'],"An <b>apostrophe</b> ( ' ) takes the place of the missing letters: do not → don't, I have → I've, she will → she'll, will not → won't.",'Short forms'),
+  F('B. Write the long form.',["isn't → {{is not}}","you're → {{you are}}","he's → {{he is}}","won't → {{will not}}","I've → {{I have}}","shouldn't → {{should not}}"],2),
+  CH('C. Circle the correct short form.',[['did not',["did'nt","didn't"],1],['were not',["were'nt","weren't"],1],['she will',["she'll","shel'l"],0],['could not',["couldn't","could'nt"],0]]),
+  F('D. Rewrite with short forms.',["I do not know. → {{I don't know.}}","We are late. → {{We're late.}}","It is not cold. → {{It isn't cold.}}"],1));
+ mo(17,'Belonging',
+  NO("One owner: add <b>'s</b> (the girl's bag). Many owners ending in s: add only <b>'</b> (the girls' bags). Many owners not ending in s: add <b>'s</b> (the children's toys)."),
+  F('B. Write it with an apostrophe.',["the bat of Hamza → {{Hamza's bat}}","the nest of the bird → {{the bird's nest}}","the room of the boys → {{the boys' room}}","the books of the children → {{the children's books}}"],1),
+  CH('C. One owner or many? Circle.',[["the dog's bone",0],["the dogs' bones",1],["the teachers' room",1],["my sister's dress",0]],['one owner','many owners']));
+ mo(18,'Commas in Lists',
+  F('B. Add the missing commas. Write the list.',['We need eggs milk bread and butter. → {{eggs, milk, bread and butter}}','Pakistan has mountains rivers deserts and beaches. → {{mountains, rivers, deserts and beaches}}','I packed a pencil a ruler and a rubber. → {{a pencil, a ruler and a rubber}}'],1),
+  WR('C. Write a list sentence about your lunch box. Use commas and the word and.',[L]),
+  NO('Commas go after <b>yes</b>, <b>no</b> and a name you speak to: Yes, I can. Sara, come here.'),
+  F('D. Add the comma.',['Yes{{,}} I am ready.','Ali{{,}} please sit down.',],2));
+ addPages(S,'Apostrophes and commas',[
+  pg('Apostrophes and Commas Warm-up ★','Start here if apostrophes are new. Count the missing letters together.','Use apostrophes and list commas with support.',
+   CN(['scissors','pencil'],"<b>is not</b> → isn't (the o is cut out) · <b>I am</b> → I'm (the a is cut out) · <b>Ali's bag</b> → the bag belongs to Ali",'Two jobs for an apostrophe'),
+   MA('A. Match the long form to the short form.',['do not','I am','it is','can not'],["don't","I'm","it's","can't"]),
+   CH('B. Short form or belonging? Circle.',[["Bilal's kite",1],["We're here.",0],["the cat's tail",1],["I'll help.",0]],['short form','belonging']),
+   F('C. Put the commas in.',['red{{,}} blue{{,}} green and yellow','Monday{{,}} Tuesday and Wednesday'],1),
+   F('D. Add the apostrophe.',["Saras doll → {{Sara's}} doll","dont → {{don't}}"],1)),
+  pg('Apostrophes and Commas Challenge ★★★','Read each question on your own first. A grown-up can help.','Use apostrophes and commas correctly and fix mistakes.',
+   PA("Packing for Murree\nIts snowing in Murree, so were packing warm clothes. Ammis bag has coats scarves gloves and hats. My brothers' boots are too small now. \"We'll buy new ones there,\" said Abbu."),
+   F('A. The text has four mistakes. Write each one correctly.',["Its → {{It's}}","were → {{we're}}","Ammis → {{Ammi's}}","coats scarves gloves → {{coats, scarves, gloves}}"],2),
+   CH('B. True or false? Circle.',[["\"Its\" with no apostrophe means belonging to it.",0],["\"The boys' room\" means the room of one boy.",1],["Won't is the short form of will not.",0]],TF),
+   F('C. its or it\'s? Write.',["{{It's}} time for bed.","The dog wagged {{its}} tail.","{{It's}} a lovely day."],1),
+   WR('D. Write a sentence with a short form and a list of three things.',[L])),
+  pg('Topic Test: Apostrophes and Commas (1)','A grown-up reads the instructions and marks the test out of 20.','Check short forms with apostrophes.',
+   SC(20,10,16),
+   F('1. Write the short form. (6 marks)',["we are → {{we're}}","has not → {{hasn't}}","I will → {{I'll}}","they have → {{they've}}","is not → {{isn't}}","will not → {{won't}}"],3),
+   F('2. Write the long form. (4 marks)',["can't → {{can not}}","she's → {{she is}}","we'll → {{we will}}","didn't → {{did not}}"],2),
+   NO('Tip: the apostrophe goes exactly where the letters were taken out.'),
+   DR('Draw a speech bubble. Write a sentence with two short forms in it.',160)),
+  pg('Topic Test: Apostrophes and Commas (2)','Add up your marks from both pages.','Check apostrophes for belonging and commas.',
+   F('3. Write it with an apostrophe. (4 marks)',["the tail of the horse → {{the horse's tail}}","the pen of the teacher → {{the teacher's pen}}","the toys of the babies → {{the babies' toys}}","the shoes of the men → {{the men's shoes}}"],1),
+   F('4. Add the missing commas. (4 marks)',['I can see a cow{{,}} a goat{{,}} a hen and a duck.','Yes{{,}} I would like some tea. Hina{{,}} please pass the milk.'],1),
+   WR('5. Write a list of four fruits in a sentence. (2 marks)',[L]),
+   DR("Draw something that belongs to a friend. Write: This is ____'s ____.",110),
+   HOW),
+  pg('Word Mat: Apostrophes and Commas','Keep this mat on the table. Use it when you write.','Know short forms, belonging and comma rules.',
+   TB([["do not","don't","I am","I'm"],["is not","isn't","you are","you're"],["can not","can't","it is","it's"],["will not","won't","we will","we'll"],["did not","didn't","I have","I've"]],['long','short','long','short']),
+   TB([["one owner","add 's","the girl's bag"],["many owners ending in s","add '","the girls' bags"],["many owners, no s","add 's","the children's toys"]],['owner','rule','example']),
+   CN(['pencil','memo'],"<b>its</b> = belonging to it (the cat licked its paw) · <b>it's</b> = it is (it's raining)",'its or it\'s?'),
+   NO('<b>Commas</b>: between things in a list (pens, pencils and books) · after yes or no · after a name when you talk to someone (Ali, sit here).'),
+   BK(['apostrophe','short form','belonging','comma','list']),
+   WR("Write a sentence with it's.",[L]))]);
+
+ /* ---- Topic 7: Direct speech ---- */
+ mo(19,'Speech Marks',
+  CN(['speech-balloon','speaking-head'],'Speech marks go around the exact words spoken. Start the spoken words with a capital letter. Put the comma, ? or ! <b>inside</b> the closing marks: "We won!" shouted Bilal.','Speech marks'),
+  F('B. Write only the spoken words.',['"I love mangoes," said Hira. {{I love mangoes}}','"Where is the cat?" asked Saad. {{Where is the cat?}}','Dada said, "Close the door." {{Close the door.}}'],1),
+  WR('C. Add the speech marks. Write the sentence.',['Is it time for lunch? asked Saad.',L]));
+ mo(20,'Said, Asked, Shouted',
+  NO('Instead of <b>said</b>, try: asked, replied, shouted, whispered, cried, laughed, explained, called, mumbled, giggled.'),
+  CH('B. Circle the best word.',[['"Help! I am stuck!" ___ the boy.',['cried','whispered'],0],['"Shh, the baby is asleep," ___ Ammi.',['shouted','whispered'],1],['"What time is it?" ___ Dada.',['asked','replied'],0],['"Dinner is ready!" ___ Nani from the kitchen.',['called','whispered'],0]]),
+  SO('C. Sort the speech words.',['loud','quiet'],['shouted','whispered','yelled','mumbled','screamed','murmured'],[0,1,0,1,0,1]));
+ mo(21,'Who Is Speaking?',
+  NO('Rule: start a <b>new line</b> each time a new person speaks.'),
+  PA('At the Fruit Shop\n"Is the shop open?" asked Hamza.\n"Yes, until nine o\'clock," said the shopkeeper.\n"Do you have any mangoes?"\n"Only a few. They are the last of the summer," he replied.'),
+  F('B. Answer.',['Who asked the first question? {{Hamza}}','When does the shop close? {{at nine o\'clock}}','Why are there only a few mangoes? {{They are the last of the summer.}}'],1),
+  WR('C. What would you say to the shopkeeper? Use speech marks.',[L]));
+ addPages(S,'Direct speech',[
+  pg('Direct Speech Warm-up ★','Start here if speech marks are new. Draw the speech bubble first.','Turn speech bubbles into sentences with speech marks.',
+   CN(['speech-balloon','boy'],'Bubble: <b>I am hungry.</b> → Sentence: <b>"I am hungry," said Ali.</b> The words in the bubble go inside the speech marks.','From bubble to speech marks'),
+   CH('A. Circle the spoken words.',[['"Hello," said Sara.',['Hello','said Sara'],0],['"Let\'s go!" shouted Ali.',['shouted Ali',"Let's go!"],1],['Ammi asked, "Are you ready?"',['Are you ready?','Ammi asked'],0]]),
+   CH('B. Circle the correct sentence.',[['',['"Good morning," said the teacher.','Good morning, "said the teacher."'],0],['',['"Thank you, said Bilal."','"Thank you," said Bilal.'],1]]),
+   F('C. Add the speech marks.',['{{"}}Sit down,{{"}} said Miss Rabia.','{{"}}I can swim!{{"}} cried Hina.'],1)),
+  pg('Direct Speech Challenge ★★★','Read each question on your own first. A grown-up can help.','Punctuate and write dialogue correctly.',
+   PA('The Lost Ball\n"Where did my ball go?" asked Zain.\n"I saw it roll under the car," replied his sister.\n"can you reach it" said Zain.\n"Yes, but I need a stick," she said.'),
+   F('A. Answer.',['Who lost the ball? {{Zain}}','Where was the ball? {{under the car}}','What did the sister need? {{a stick}}'],1),
+   WR('B. One sentence in the text has three mistakes. Write it correctly.',[L]),
+   CH('C. True or false? Circle.',[['The full stop or comma goes inside the closing speech marks.',0],['We start a new line for each new speaker.',0],['Speech marks go around the whole sentence.',1]],TF),
+   WR('D. Write two lines of talk between you and a friend. Use asked and replied.',[L,L])),
+  pg('Topic Test: Direct Speech (1)','A grown-up reads the instructions and marks the test out of 20.','Check speech marks and punctuation.',
+   SC(20,10,16),
+   CH('1. Circle the correctly punctuated sentence. (4 marks)',[['',['"Look at the moon," said Dada.','"Look at the moon", said Dada.'],0],['',['"Can I come"? asked Hina.','"Can I come?" asked Hina.'],1],['',['Abbu said, "We are late."','Abbu said, "we are late."'],0],['',['"Stop!" shouted the guard.','"Stop! shouted the guard."'],0]]),
+   WR('2. Add the speech marks and commas. (6 marks)',['I like this book said Saad.',L,'Where are you going asked Ammi.',L,'Nani said come and eat.',L]),
+   NO('Tip: capital letter first, punctuation inside the closing marks.')),
+  pg('Topic Test: Direct Speech (2)','Add up your marks from both pages.','Check speech verbs and writing dialogue.',
+   F('3. Write a better word for said. (4 marks)',['"Watch out!" {{shouted}} the man.','"Is it raining?" {{asked}} Bilal.','"Yes, it is," {{replied}} Sara.','"It\'s a secret," {{whispered}} Zara.'],2),
+   F('4. Who is speaking? (4 marks)',['"Open your books," said the teacher. {{the teacher}}','"I scored a goal!" cried Hamza. {{Hamza}}','Abbu asked, "Who wants ice cream?" {{Abbu}}','"Me!" shouted the children. {{the children}}'],2),
+   WR('5. Write a sentence that someone in your family said today. Use speech marks. (2 marks)',[L]),
+   DR('Draw a comic with two speech bubbles.',110),
+   HOW),
+  pg('Word Mat: Direct Speech','Keep this mat on the table. Use it when you write.','Know the rules for speech marks and words to use instead of said.',
+   CN(['speech-balloon','speaking-head'],'<b>"</b>Spoken words start with a capital,<b>"</b> said the teacher. Punctuation goes <b>inside</b> the marks.','How to write speech'),
+   TB([['1','Open the speech marks.'],['2','Capital letter for the first spoken word.'],['3','Write the exact words.'],['4','Comma, ? or ! before closing the marks.'],['5','Who spoke? said Ali.'],['6','New speaker, new line.']],['step','rule']),
+   TB([['loud','shouted, yelled, screamed, called'],['quiet','whispered, mumbled, murmured'],['questions','asked, wondered, enquired'],['answers','replied, answered, explained'],['feelings','laughed, cried, giggled, sighed']],['how','words for said']),
+   BK(['speech marks','dialogue','speaker','asked','replied']),
+   WR('Write one line of speech with whispered.',[L]))]);
+
+ /* ---- Topic 8: Synonyms, antonyms and homophones ---- */
+ mo(22,'Homophones',
+  CN(['ear'],'<b>Homophones</b> sound the same but have different spellings and meanings: sea and see, hear and here, night and knight.','Homophones'),
+  F('B. Write the right homophone.',['I can {{hear}} music. (hear / here)','Come {{here}}, please. (hear / here)','The {{knight}} rode a horse. (night / knight)','We {{ate}} lunch at one. (ate / eight)','The wind {{blew}} hard. (blue / blew)','I {{know}} the answer. (no / know)'],2),
+  F("C. Write their, there or they're.",["{{They're}} going to the zoo.","The children lost {{their}} kite.","Put the bag over {{there}}."],1));
+ mo(23,'Synonyms',
+  NO('<b>Synonyms</b> are words with the same or nearly the same meaning: big, large, huge, enormous. Good writers choose the best one.'),
+  CH('B. Circle the synonym of the word in bold.',[['The room was <b>tiny</b>.',['small','large'],0],['She was <b>furious</b>.',['calm','angry'],1],['The puppy is <b>clever</b>.',['smart','silly'],0],['We <b>finished</b> the work.',['started','completed'],1],['The soup is <b>delicious</b>.',['tasty','cold'],0],['The road was <b>busy</b>.',['empty','crowded'],1]]),
+  F('C. Write a better synonym for the word in bold.',['We had a <b>nice</b> time. {{wonderful}}','It was a <b>big</b> storm. {{huge}}','I am very <b>happy</b>. {{delighted}}','The film was <b>bad</b>. {{awful}}'],2));
+ mo(24,'Antonyms',
+  NO('<b>Antonyms</b> are opposites. Some are made with a prefix: <b>un</b>happy, <b>dis</b>agree, <b>im</b>possible, <b>in</b>correct.'),
+  F('B. Make the antonym with un, dis, im or in.',['kind → {{unkind}}','like → {{dislike}}','possible → {{impossible}}','correct → {{incorrect}}','tidy → {{untidy}}','honest → {{dishonest}}'],3),
+  MA('C. Match the opposites.',['float','borrow','question','strong'],['sink','lend','answer','weak']));
+ addPages(S,'Synonyms, antonyms and homophones',[
+  pg('Word Pairs Warm-up ★','Start here if these words are new. Say each pair aloud.','Tell synonyms, antonyms and homophones apart with support.',
+   CN(['thumbs-up','thumbs-down','ear'],'<b>Synonyms</b>: same meaning (big, large) · <b>Antonyms</b>: opposite meaning (big, small) · <b>Homophones</b>: same sound, different spelling (sea, see)','Three kinds of word pairs'),
+   CP('A. Look at the picture. Circle the word that matches it.',[['sun','Which word names this?',0],['sailboat','Which word names this?',1],['eye','Which word sounds the same as this?',2]],['sun','sail','I']),
+   CH('B. Same or opposite? Circle.',[['hot, cold',1],['glad, happy',0],['fast, quick',0],['up, down',1]],['same','opposite']),
+   MA('C. Match the opposites.',['day','wet','open'],['night','dry','closed'])),
+  pg('Word Pairs Challenge ★★★','Read each question on your own first. A grown-up can help.','Use word pairs in a text and fix homophone mistakes.',
+   PA('A Windy Day\nYesterday the wind blue so hard that a branch fell near our house. My brother and I went outside to sea what had happened. The street was a mess, but we were happy to help tidy it. Their were leaves everywhere!'),
+   F('A. The text has three homophone mistakes. Write each one correctly.',['blue → {{blew}}','sea → {{see}}','Their → {{There}}'],3),
+   F('B. Find in the text.',['a synonym for glad: {{happy}}','an antonym for tidy: {{mess}}','an antonym for inside: {{outside}}'],1),
+   CH('C. True or false? Circle.',[['"Enormous" is a synonym of "huge".',0],['"Polite" and "impolite" are synonyms.',1],['"Knight" and "night" are homophones.',0]],TF),
+   WR('D. Write a sentence using both "two" and "too".',[L])),
+  pg('Topic Test: Word Pairs (1)','A grown-up reads the instructions and marks the test out of 20.','Check homophones and synonyms.',
+   SC(20,10,16),
+   CH('1. Circle the right homophone. (6 marks)',[['I ___ a letter to Nani.',['rote','wrote'],1],['The cat has a long ___.',['tail','tale'],0],['Please ___ for me.',['wait','weight'],0],['We bought ___ eggs.',['for','four'],1],['That is the ___ answer.',['right','write'],0],['The ___ is shining.',['son','sun'],1]]),
+   MA('2. Match the synonyms. (4 marks)',['shut','gift','unhappy','jump'],['close','present','sad','leap']),
+   NO('Tip: read the whole sentence to choose the right homophone.'),
+   DR('Draw a picture for "sea" and one for "see". Label them.',110)),
+  pg('Topic Test: Word Pairs (2)','Add up your marks from both pages.','Check antonyms and choosing better words.',
+   F('3. Write the antonym. (4 marks)',['ancient → {{modern}}','arrive → {{depart}}','agree → {{disagree}}','possible → {{impossible}}'],2),
+   F('4. Write a synonym. (4 marks)',['huge → {{enormous}}','quick → {{fast}}','begin → {{start}}','shout → {{yell}}'],2),
+   WR('5. Write a sentence with a pair of antonyms. (2 marks)',[L]),
+   DR('Draw something big and something small. Write an antonym pair under them.',150),
+   HOW),
+  pg('Word Mat: Synonyms, Antonyms and Homophones','Keep this mat on the table. Use it when you write.','Know common synonyms, antonyms and homophones.',
+   TB([['big','large, huge, enormous'],['small','tiny, little'],['happy','glad, cheerful, delighted'],['said','replied, shouted, whispered'],['good','great, wonderful, excellent'],['fast','quick, rapid, speedy']],['word','synonyms']),
+   TB([['hot','cold','arrive','depart'],['strong','weak','borrow','lend'],['kind','unkind','agree','disagree'],['possible','impossible','correct','incorrect']],['word','antonym','word','antonym']),
+   TB([['sea','see','two','too, to'],['hear','here','there','their, they\'re'],['right','write','sun','son'],['night','knight','tail','tale']],['word','homophone','word','homophone']),
+   BK(['synonym','antonym','homophone','prefix','opposite']),
+   WR('Write a sentence with their and there.',[L]))]);
+});

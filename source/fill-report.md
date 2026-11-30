@@ -2094,19 +2094,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p69 0.37 واحد اور جمع / باغ کی سیر
 - p70 0.48 واحد اور جمع / میری چیزیں
 
-## g3-english (70 pages)
-- p13 0.31 Prepositions and conjunctions / Prepositions
-- p14 0.39 Prepositions and conjunctions / Joining Words
-- p15 0.28 Prepositions and conjunctions / Join the Sentences
-- p16 0.14 Apostrophes and commas / Short Forms
-- p17 0.25 Apostrophes and commas / Belonging
-- p18 0.39 Apostrophes and commas / Commas in Lists
-- p19 0.39 Direct speech / Speech Marks
-- p20 0.26 Direct speech / Said, Asked, Shouted
-- p21 0.31 Direct speech / Who Is Speaking?
-- p22 0.30 Synonyms, antonyms and homophones / Homophones
-- p23 0.30 Synonyms, antonyms and homophones / Synonyms
-- p24 0.30 Synonyms, antonyms and homophones / Antonyms
+## g3-english (62 pages)
 - p25 0.43 Reading: sequencing and summarising / How Mangoes Reach Us
 - p26 0.26 Reading: sequencing and summarising / Put It in Order
 - p27 0.42 Reading: sequencing and summarising / Summarise It
@@ -2165,6 +2153,10 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p80 0.43 Reading comprehension: non-fiction / Make a Fact File
 - p85 0.73 Writing practice / Story: The Honest Woodcutter
 - p86 0.73 Writing practice / Story: The Ant and the Grasshopper
+- p128 0.67 Apostrophes and commas / Topic Test: Apostrophes and Commas (1)
+- p129 0.70 Apostrophes and commas / Topic Test: Apostrophes and Commas (2)
+- p134 0.70 Direct speech / Topic Test: Direct Speech (2)
+- p139 0.65 Synonyms, antonyms and homophones / Topic Test: Word Pairs (2)
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

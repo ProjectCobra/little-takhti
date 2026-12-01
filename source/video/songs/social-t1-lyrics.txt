@@ -1,0 +1,90 @@
+# My Family Song (Little Takhti), Grade 1 Social Studies, topic social-t1
+# Lyrics draft for Google Flow Music. Facts match the worksheets, parent guide and quiz: mother is Ammi, father is Abbu, brother is Bhai, sister is Behan; father's mother is Dadi and father's father is Dada; mother's mother is Nani and mother's father is Nana; father's brother is Chacha; mother's sister is Khala; a family with grandparents living together is a joint family; families can be big or small and every family is special; we help at home by making the bed, folding clothes, watering the plants, putting toys and shoes away and helping lay the dastarkhwan.
+# Grade 1 level: short lines, each Urdu family word paired with its English word.
+# Suggested setting: a cosy family living room (new bg-home, soft 3D cartoon style like bg-garden: sofa, rug, family photo frames on the wall, a window with a plant; no rays or fireflies). Previous settings: garden, playroom, mesopotamia, park, classroom.
+# SOUND prompt (same as the approved Parts of a Plant song):
+# upbeat cheerful kids educational pop, acoustic guitar, ukulele, handclaps, bouncy bass, warm female lead with a light South Asian accent, small children choir on chorus, clear diction, extended song structure, spacious 7-second instrumental tick-tock clock percussion timer breaks before every answer, 120 bpm
+# Quiz: after each question there must be a 7-second instrumental tick-tock break with NO singing, then the answer.
+
+[Intro]
+Hello friends, it's learning time!
+Let's sing about my family!
+Ready? Let's go!
+
+[Verse 1]
+Mother is Ammi, she hugs me tight,
+Father is Abbu, he reads at night.
+Brother is Bhai and sister is Behan,
+We share and we play again and again!
+
+[Verse 2]
+Abbu's mother is my Dadi,
+Abbu's father is my Dada.
+Ammi's mother is my Nani,
+Ammi's father is my Nana!
+
+[Verse 3]
+Abbu's brother is my Chacha,
+Ammi's sister is my Khala.
+Uncles, aunties, cousins too,
+So many people who love you!
+
+[Chorus]
+My family, my family,
+The people who love and care for me!
+Big or small, we're special, we're true,
+I love my family, and they love me too!
+
+[Verse 4]
+When Dada and Dadi live with us all,
+That's a joint family, big, not small!
+Some families are big, some are small,
+Every family is special, one and all!
+
+[Chorus]
+My family, my family,
+The people who love and care for me!
+Big or small, we're special, we're true,
+I love my family, and they love me too!
+
+[Bridge]
+I make my bed and fold my clothes,
+I water the plants in a row.
+I put my shoes and toys away,
+I help lay the dastarkhwan every day!
+
+[Quiz intro]
+Quiz time! Can you guess? Shout it out loud!
+
+[Question 1]
+Your Abbu's mother, who is she?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 1]
+Dadi! Abbu's mother is my Dadi!
+
+[Question 2]
+Ammi's sister, what do we call her?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 2]
+Khala! Ammi's sister is my Khala!
+
+[Question 3]
+A family that lives with grandparents, what is it called?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 3]
+A joint family! Grandparents live with us!
+
+[Final chorus]
+My family, my family,
+The people who love and care for me!
+Big or small, we're special, we're true,
+I love my family, and they love me too!
+
+[Outro]
+Find more fun worksheets and games, on the website and the app! Bye bye, friends!

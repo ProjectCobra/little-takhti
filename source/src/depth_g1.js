@@ -4195,3 +4195,6 @@ DEPTH.push(({addPages})=>{const S='science';
  mo(119,'Topic Test: My Body (1)',DR('Draw your face and label two sense organs. (no marks)',90));
  mo(134,'Topic Test: Plants (1)',DR('Draw a plant you have seen near your home. (no marks)',90));
 });
+
+/* Weekly Classroom topics (classroom_g1.js), added at the end so no page number moves */
+DEPTH.push(({addTopic})=>CLASSROOM_W48.forEach(([sid,t])=>addTopic(sid,t)));

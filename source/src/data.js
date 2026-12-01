@@ -163,7 +163,14 @@ if(typeof DEPTH!=='undefined'){const P=(sid,title)=>PAGES[sid].find(p=>p.title==
   const r={id:sid+'-paper2',sub:sid,set:true,rev:true,title:ur?'دوسری ٹرم کا امتحانی پرچہ':s.name+' Term 2 Practice Paper',en:ur?'Urdu term 2 practice paper':'',topic:ur?'امتحانی پرچہ':'Practice paper',
    pages:pages.map((_,i)=>start+i),desc:`A ${pages.length}-page ${G} ${s.name} term 2 practice paper with marks for every question and an answer key, to try before the end of term test.`,obj:['Practise for the end of term test under test conditions.'],isNew:true};
   RES.push(r);RID[r.id]=r;const e=(PLAN[sid]||[]).find(x=>x[1]&&x[1].includes('rev2'));if(e)e[1]=e[1].concat('paper2')};
- DEPTH.forEach(f=>f({P,more,addPages,addPaper}))}
+ /* addTopic(sid,TP(...)): a whole new topic (weekly Classroom topics after the depth programme began), appended at the very end */
+ addTopic=(sid,t)=>{const s=SUB[sid];if(!s){console.warn('depth: no subject',sid);return}const k=s.topics.length,start=PAGES[sid].length;s.topics.push(t.t);
+  if(PACK_T[sid])PACK_T[sid][k]=t.t;if(t.en)UR_EN[t.t]=t.en;PAGES[sid].push(...t.pages.map(p=>({...p,topic:t.t})));(GUIDE[sid]=GUIDE[sid]||[]).push(t.g);
+  (PLAN[sid]=PLAN[sid]||[]).push([t.t,['t'+(k+1)],t.g[0],t.g[2],t.story]);const idx=t.pages.map((_,i)=>start+i),G=GR[s.grade].name;
+  const r={id:sid+'-t'+(k+1),sub:sid,title:s.rtl?t.t+' کی مشق':t.t+' Practice',en:s.rtl?(t.en||'')+' practice':'',topic:t.t,pages:idx,isNew:s.grade!=='g1',
+   desc:s.rtl?`${idx.length} pages of ${G} Urdu practice on ${(t.en||'').toLowerCase()} (${t.t}), with an answer key for every page.`:`${idx.length} pages of ${G} ${s.name} practice on ${t.t.toLowerCase()}, from "${t.pages[0].title}" to "${t.pages[t.pages.length-1].title}". An answer key for every page is at the back.`,
+   obj:[...new Set(t.pages.map(p=>p.obj))]};RES.push(r);RID[r.id]=r};
+ DEPTH.forEach(f=>f({P,more,addPages,addPaper,addTopic}))}
 
 /* subject colour classes for every subject id */
 (function(){let css='';SUBJECTS.forEach(s=>{const k=KIND[s.kind].sheet;css+=`.s-${s.id}{--sc:var(--k-${s.kind});--st:var(--k-${s.kind}-t)}.sheet.s-${s.id}{--pc:${k[0]};--pt:${k[1]}}`});

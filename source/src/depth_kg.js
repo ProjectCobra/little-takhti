@@ -2991,3 +2991,221 @@ DEPTH.push(({addPages})=>{const S='kg-gk';
    BK(['water','rain','river','sea','ice','tap','bucket','drink','save','waste']),
    DR('Draw rain falling from a cloud.',110))]);
 });
+
+/* D79: KG General Knowledge topics 9 to 12 (Festivals; Birds and insects; Our solar system; Food we eat).
+   Same method as D78: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat.
+   Also tops up four D78 pages that were just under 0.75 (no new marks). Match blocks: the right column is written in answer order. */
+DEPTH.push(({addPages})=>{const S='kg-gk';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const BI=['bird','insect'],DN=['day','night'],ES=['everyday','sometimes'],PA2=['plant','animal'],MEAL=['breakfast','lunch','dinner'];
+
+ /* ---- D78 pages just under 0.75 ---- */
+ mo(114,'Topic Test: Animals and Their Young (2)',DR('Colour: a bird in its nest. (no marks)',60));
+ mo(118,'Topic Test: Our Country Pakistan (1)',DR('Colour the star and the moon. (no marks)',90));
+ mo(125,'Word Mat: My Five Senses',DR('Draw something you like to taste.',70));
+ mo(130,'Word Mat: Water',NO('<b>Water words</b><br>drop · tap · cloud · wet · dry · splash'));
+
+ /* ---- Topic 9: Festivals ---- */
+ mo(25,'Which Festival?',
+  CN(['crescent-moon','wrapped-gift','goat','triangular-flag','kite'],'We celebrate many festivals in Pakistan. Eid-ul-Fitr comes after Ramadan, the month of fasting. On Eid-ul-Adha families share meat with friends and the poor. On 14 August we put up green and white flags. In spring some people fly kites.','Festivals in Pakistan'),
+  CP('Which festival? Circle.',[['wrapped-gift','Eidi after Ramadan',0],['goat','sharing meat',1],['triangular-flag','flags on 14 August',2],['kite','kites in spring',3]],['Eid-ul-Fitr','Eid-ul-Adha','Independence Day','Basant']));
+ mo(26,'Eid Day',
+  CN(['dress','money-bag','handshake','bowl-with-spoon'],'On Eid we wake up early and wear new clothes. We hug our family and say "Eid Mubarak". Children get Eidi. We eat sweet dishes like sheer khurma and visit our relatives.','Eid day'),
+  CY('What happens on Eid? Say the order.',[['sunrise','wake up early'],['dress','wear new clothes'],['handshake','say Eid Mubarak'],['bowl-with-spoon','eat sheer khurma']]),
+  WP('Listen and count.',['Sara has 3 bangles. Nani gives her 2 more. Now she has {{5}} bangles.']));
+ mo(27,'My Festival',
+  WR('Write.',['My favourite festival is ______________________.','On this day I ______________________.']),
+  CH('Circle the right word.',[['On Eid we wear ...',['new clothes','school uniform'],0],['On 14 August we put up ...',['flags','umbrellas'],0],['At Basant people fly ...',['kites','rockets'],0]]),
+  NO('<b>Friends of many faiths</b><br>Christians in Pakistan celebrate Christmas on 25 December. Hindus celebrate Holi with colours and Diwali with lamps. We wish our friends a happy festival.'));
+ addPages(S,'Festivals',[
+  pg('Festivals Warm-up ★','Start here if festival words are new. Look at photos of a festival together and talk about them.','Name festivals and what we do with help.',
+   CN(['crescent-moon','triangular-flag','kite'],'Eid · 14 August · Basant','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['triangular-flag','{{f}}lag'],['kite','{{k}}ite'],['wrapped-gift','{{g}}ift'],['crescent-moon','{{m}}oon']],2),
+   MA('B. Draw a line.',['Eid','14 August','Basant'],['new clothes','flags','kites']),
+   CH('C. Do we do it on Eid? Circle yes or no.',[['wear new clothes',0],['visit family',0],['go to school',1],['eat sweet dishes',0]],YN)),
+  pg('Festivals Challenge ★★★','A grown-up reads each question. Think carefully.','Match festivals to what people do and spot the odd one out.',
+   CH('A. Which one does not belong? Circle it.',[['Eid',['new clothes','Eidi','school bag'],2],['14 August',['flags','green and white','snowman'],2],['Basant',['kites','spring','umbrella'],2]]),
+   CH('B. What am I? Circle.',[['I am money children get on Eid.',['Eidi','pocket'],0],['I am a sweet dish made with milk.',['sheer khurma','salad'],0],['I am the day Pakistan was born.',['14 August','25 March'],0],['I fly high at Basant.',['a kite','a rocket'],0]]),
+   CH('C. True or false? Circle.',[['Eid-ul-Fitr comes after Ramadan.',0],['On 14 August we put up red flags.',1],['Christians celebrate Christmas.',0],['We share food with the poor on Eid.',0]],TF),
+   WP('D. Listen and count.',['Ammi puts 4 flags on the roof and 3 on the gate. That is {{7}} flags.','Hira has 6 balloons. 2 pop. {{4}} are left.'])),
+  pg('Topic Test: Festivals (1)','A grown-up reads each question and marks the test out of 20.','Check festivals in Pakistan and what we do.',
+   SC(20,10,16),
+   MA('1. Draw a line. (4 marks)',['Eid-ul-Fitr','Eid-ul-Adha','Independence Day','Basant'],['after Ramadan','sharing meat','flags on 14 August','kites in spring']),
+   CH('2. Do we do it on Eid? Circle yes or no. (6 marks)',[['wear new clothes',0],['go to school',1],['say Eid Mubarak',0],['get Eidi',0],['sleep all day',1],['visit relatives',0]],YN)),
+  pg('Topic Test: Festivals (2)','Add up your marks from both pages.','Check festival facts and festivals of our friends.',
+   CH('3. Circle the right word. (4 marks)',[['Our flags are green and ...',['white','red'],0],['At Basant we fly ...',['kites','planes'],0],['Christmas is on 25 ...',['December','August'],0],['Holi is a festival of ...',['colours','snow'],0]]),
+   CH('4. True or false? Circle. (4 marks)',[['Eid is a happy day.',0],['We put up flags on 14 August.',0],['Children get Eidi on Eid.',0],['Eid is a sad day.',1]],TF),
+   DR('5. Draw yourself on Eid day. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Festivals','Keep this mat on the table. Point to each picture and say the word.','Know festivals, festival words and what we do.',
+   CN(['crescent-moon','goat','triangular-flag','kite'],'Eid-ul-Fitr · Eid-ul-Adha · Independence Day · Basant','Festivals in Pakistan'),
+   CN(['dress','money-bag','bowl-with-spoon','handshake'],'new clothes · Eidi · sheer khurma · Eid Mubarak','On Eid'),
+   NO('<b>Festival facts</b><br>Eid-ul-Fitr comes after Ramadan. On Eid-ul-Adha we share meat. 14 August is Independence Day. Basant welcomes spring with kites.'),
+   NO('<b>Our friends\' festivals</b><br>Christmas on 25 December · Holi, the festival of colours · Diwali, the festival of lamps'),
+   BK(['festival','Eid','Eidi','flag','kite','gift','share','visit','sweet','happy']),
+   DR('Draw a festival card for a friend.',110))]);
+
+ /* ---- Topic 10: Birds and insects ---- */
+ mo(28,'Bird or Insect?',
+  CN(['parrot','feather','nest-with-eggs'],'A bird has feathers, two wings, two legs and a beak. Birds lay eggs in nests. Most birds can fly.','Birds'),
+  CN(['butterfly','ant','honeybee'],'An insect has six legs and three body parts. Many insects have wings and two feelers.','Insects'),
+  CP('Bird or insect? Circle.',[['owl','owl',0],['lady-beetle','ladybird',1],['peacock','peacock',0],['mosquito','mosquito',1]],BI));
+ mo(29,'Count the Legs',
+  CN(['duck','ant','spider'],'A bird has 2 legs. An insect has 6 legs. A spider is not an insect. It has 8 legs.','Count the legs'),
+  CP('How many legs? Circle.',[['duck','duck',0],['ant','ant',1],['spider','spider',2],['honeybee','bee',1],['eagle','eagle',0],['lady-beetle','ladybird',1]],['2','6','8']),
+  WP('Listen and count.',['2 birds sit on a wall. Each bird has 2 legs. That is {{4}} legs.','There are 3 butterflies and 2 bees. That is {{5}} insects.']));
+ mo(30,'Where Do They Live?',
+  CN(['nest-with-eggs','honeybee','ant','spider-web'],'A bird builds a nest of twigs. Bees live in a hive and make honey. Ants live together in an anthill under the ground. A spider spins a web to catch flies.','Homes'),
+  CH('Circle.',[['Bees make ...',['honey','milk'],0],['A bird lays ...',['eggs','seeds'],0],['A spider catches flies in its ...',['web','nest'],0],['Bees help flowers make ...',['seeds','stones'],0]]),
+  DR('Draw a bird in its nest.',110));
+ addPages(S,'Birds and insects',[
+  pg('Birds and Insects Warm-up ★','Start here if these words are new. Look for birds and insects in the garden together.','Name birds and insects with help.',
+   CN(['bird','butterfly','ant'],'bird · butterfly · ant','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['bird','{{b}}ird'],['butterfly','{{b}}utterfly'],['ant','{{a}}nt'],['honeybee','{{b}}ee']],2),
+   CP('B. Can it fly? Circle yes or no.',[['parrot','parrot',0],['ant','ant',1],['butterfly','butterfly',0],['snail','snail',1]],YN),
+   MA('C. Draw a line.',['bird','bee','spider'],['nest','hive','web'])),
+  pg('Birds and Insects Challenge ★★★','A grown-up reads each question. Think carefully.','Use body parts, legs and homes to sort animals.',
+   CH('A. Which one does not belong? Circle it.',[['birds',['crow','parrot','ant'],2],['insects',['bee','fly','duck'],2],['6 legs',['ant','ladybird','spider'],2]]),
+   CH('B. What am I? Circle.',[['I have feathers and a beak.',['a bird','an insect'],0],['I have 8 legs and spin a web.',['a spider','a bee'],0],['I make honey.',['a bee','an ant'],0],['I am a bird but I cannot fly. I swim in icy seas.',['a penguin','a crow'],0]]),
+   CH('C. True or false? Circle.',[['All birds lay eggs.',0],['A spider is an insect.',1],['An insect has 6 legs.',0],['A bird has 4 legs.',1]],TF),
+   WP('D. Listen and count.',['An ant has 6 legs. A bird has 2 legs. The ant has {{4}} more legs.','3 bees and 3 bees fly to a flower. That is {{6}} bees.'])),
+  pg('Topic Test: Birds and Insects (1)','A grown-up reads each question and marks the test out of 20.','Check birds and insects and their legs.',
+   SC(20,10,16),
+   CP('1. Bird or insect? Circle. (6 marks)',[['parrot','parrot',0],['ant','ant',1],['owl','owl',0],['butterfly','butterfly',1],['duck','duck',0],['honeybee','bee',1]],BI),
+   F('2. Write the number. (4 marks)',['A bird has {{2}} legs.','An insect has {{6}} legs.','A spider has {{8}} legs.','A bird has {{2}} wings.'],1)),
+  pg('Topic Test: Birds and Insects (2)','Add up your marks from both pages.','Check homes and facts about birds and insects.',
+   MA('3. Draw a line. (4 marks)',['bird','bee','ant','spider'],['nest','hive','anthill','web']),
+   CH('4. True or false? Circle. (4 marks)',[['Birds have feathers.',0],['Bees make honey.',0],['A spider has 6 legs.',1],['Most birds can fly.',0]],TF),
+   DR('5. Draw an insect. Give it 6 legs. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Birds and Insects','Keep this mat on the table. Point to each picture and say the word.','Know birds, insects, their legs and their homes.',
+   CN(['parrot','crow','owl','peacock','duck'],'parrot · crow · owl · peacock · duck','Birds'),
+   CN(['butterfly','ant','honeybee','lady-beetle','mosquito'],'butterfly · ant · bee · ladybird · mosquito','Insects'),
+   NO('<b>Bodies</b><br>Bird: feathers, beak, 2 wings, 2 legs, lays eggs. Insect: 6 legs, 3 body parts, 2 feelers, many have wings. Spider: 8 legs, not an insect.'),
+   NO('<b>Homes</b><br>bird: nest · bee: hive · ant: anthill · spider: web'),
+   BK(['bird','insect','feather','beak','wing','leg','nest','hive','web','honey']),
+   DR('Draw a butterfly. Colour its wings.',110))]);
+
+ /* ---- Topic 11: Our solar system ---- */
+ mo(31,'The Sun and Its Planets',
+  CH('Circle.',[['The Sun is a ...',['star','planet'],0],['We live on ...',['Earth','Mars'],0],['There are ... planets.',['eight','three'],0],['The planets go around the ...',['Sun','Moon'],0]]),
+  NO('<b>Did you know?</b><br>The Sun is so big that more than a million Earths could fit inside it. It looks small because it is very far away.'));
+ mo(32,'Planet Facts',
+  CN(['ringed-planet','sun','globe-showing-asia-australia'],'Mercury is closest to the Sun. Venus is the hottest planet. Earth has water and air. Mars looks red. Jupiter is the biggest. Saturn has rings. Uranus and Neptune are icy and far away.','Meet the planets'),
+  CH('Which planet? Circle.',[['I am the biggest planet.',['Jupiter','Mercury'],0],['I have big rings.',['Saturn','Earth'],0],['I am the red planet.',['Mars','Venus'],0],['We live on me.',['Earth','Neptune'],0]]));
+ mo(33,'Eight Planets',
+  CN(['sun','ringed-planet'],'Say the planets in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.','Planets in order'),
+  CH('Which comes next? Circle.',[['Mercury, Venus, ...',['Earth','Saturn'],0],['Earth, Mars, ...',['Jupiter','Venus'],0],['Saturn, Uranus, ...',['Neptune','Mars'],0]]),
+  F('Write the number.',['Earth is planet number {{3}}.','Neptune is planet number {{8}}.'],1));
+ mo(34,'Day and Night',
+  CY('Earth spins all day. Say the order.',[['sunrise','morning'],['sun','afternoon'],['sunset','evening'],['crescent-moon','night']],1),
+  CP('Day or night? Circle.',[['sun','the Sun is up',0],['owl','owls hunt',1],['star','stars shine',1],['soccer-ball','we play in the park',0]],DN));
+ mo(35,'The Moon',
+  CN(['full-moon','first-quarter-moon','crescent-moon'],'The Moon has no light of its own. It shines because the Sun lights it up. The Moon seems to change shape: full moon, half moon and crescent moon.','Moon shapes'),
+  CH('True or false? Circle.',[['The Moon goes around the Earth.',0],['The Moon makes its own light.',1],['The Moon can look like a thin crescent.',0],['The Moon is bigger than the Earth.',1]],TF));
+ mo(36,'Our Star, the Sun',
+  CN(['sun','sunflower','sunglasses'],'The Sun is a star. It is a giant ball of very hot gas. It gives us light and heat. Plants need sunlight to grow. Never look straight at the Sun: it can hurt your eyes.','Our star, the Sun'),
+  CH('Circle.',[['The Sun gives us light and ...',['heat','rain'],0],['Plants need ... to grow.',['sunlight','sweets'],0],['On a sunny day I wear a cap and ...',['sunglasses','gloves'],0]]),
+  NO('<b>Did you know?</b><br>Light from the Sun takes about 8 minutes to reach the Earth. The Sun rises in the east and sets in the west.'));
+ mo(37,'Going to Space',
+  CY('A trip to space. Say the order.',[['astronaut','put on a space suit'],['rocket','blast off in a rocket'],['satellite','go around the Earth'],['globe-showing-asia-australia','come back home']]),
+  NO('<b>Did you know?</b><br>Astronauts float inside their spaceship. They tie their sleeping bags to the wall so they do not float away!'));
+ mo(38,'In the Sky',
+  CN(['sun','rainbow','full-moon','star'],'In the day we see the Sun, clouds and sometimes a rainbow. At night we see the Moon and stars. Sometimes we can see the Moon in the day too.','Day sky, night sky'),
+  CP('Day sky or night sky? Circle.',[['sun','the Sun',0],['star','lots of stars',1],['rainbow','a rainbow',0],['owl','an owl flying',1]],['day sky','night sky']),
+  CH('What helps us see far away stars? Circle.',[['',['a telescope','a spoon'],0]]));
+ mo(39,'Space Sums',
+  WP('More space sums.',['I see 3 stars, then 4 more. That is {{7}} stars.','A rocket has 5 windows. 2 are closed. {{3}} are open.','Saturn is planet 6. The planet before it is planet {{5}}.','2 astronauts walk on the Moon. 2 stay in the rocket. That is {{4}} astronauts.']));
+ mo(40,'My Space Picture',
+  WR('Label your picture. Write.',['The Sun is a ______________.','I live on planet ______________.']),
+  CH('Circle.',[['The planet with rings is ...',['Saturn','Earth'],0],['The red planet is ...',['Mars','Venus'],0]]));
+ addPages(S,'Our solar system',[
+  pg('Space Warm-up ★','Start here if space words are new. Look at the sky together in the day and at night.','Name the Sun, Moon, stars and Earth with help.',
+   CN(['sun','full-moon','star','globe-showing-asia-australia'],'Sun · Moon · star · Earth','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['sun','{{S}}un'],['full-moon','{{M}}oon'],['star','{{s}}tar'],['rocket','{{r}}ocket']],2),
+   CP('B. Day or night? Circle.',[['sun','Sun',0],['crescent-moon','Moon',1],['star','stars',1],['rainbow','rainbow',0]],DN),
+   DR('C. Draw the Sun and the Moon.',120)),
+  pg('Space Challenge ★★★','A grown-up reads each question. Think carefully.','Use planet facts, day and night and the Moon.',
+   CH('A. Which one does not belong? Circle it.',[['planets',['Mars','Jupiter','Moon'],2],['in the night sky',['stars','Moon','rainbow'],2],['an astronaut needs',['space suit','rocket','kite'],2]]),
+   CH('B. What am I? Circle.',[['I am the planet closest to the Sun.',['Mercury','Neptune'],0],['I am the biggest planet.',['Jupiter','Earth'],0],['I go around the Earth.',['the Moon','the Sun'],0],['I am a star. I give light and heat.',['the Sun','Mars'],0]]),
+   CH('C. True or false? Circle.',[['Earth spins to make day and night.',0],['The Sun is a planet.',1],['Saturn has rings.',0],['There is air to breathe in space.',1]],TF),
+   F('D. Write the missing planets.',['Mercury, Venus, {{Earth}}, Mars','Jupiter, {{Saturn}}, Uranus, Neptune'],1)),
+  pg('Topic Test: Our Solar System (1)','A grown-up reads each question and marks the test out of 20.','Check the Sun, the planets and Earth.',
+   SC(20,10,16),
+   MA('1. Draw a line. (5 marks)',['Earth','Mars','Jupiter','Saturn','Mercury'],['we live here','the red planet','the biggest planet','has rings','closest to the Sun']),
+   CH('2. Circle. (5 marks)',[['The Sun is a ...',['star','planet'],0],['There are ... planets.',['eight','ten'],0],['Earth is planet number ...',['3','5'],0],['The planets go around the ...',['Sun','Moon'],0],['The hottest planet is ...',['Venus','Neptune'],0]])),
+  pg('Topic Test: Our Solar System (2)','Add up your marks from both pages.','Check day and night, the Moon and space travel.',
+   CP('3. Day or night? Circle. (4 marks)',[['sun','the Sun is up',0],['star','stars shine',1],['owl','owls hunt',1],['soccer-ball','we play outside',0]],DN),
+   CH('4. True or false? Circle. (4 marks)',[['The Moon goes around the Earth.',0],['Astronauts go to space in a rocket.',0],['The Moon makes its own light.',1],['We should look straight at the Sun.',1]],TF),
+   DR('5. Draw Earth and the Moon. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Our Solar System','Keep this mat on the table. Point to each picture and say the word.','Know the planets, the Sun, the Moon and space words.',
+   CN(['sun','globe-showing-asia-australia','full-moon','star'],'The Sun is a star. Earth is a planet. The Moon goes around the Earth.','Sun, Earth and Moon'),
+   NO('<b>The eight planets</b><br>1 Mercury · 2 Venus · 3 Earth · 4 Mars · 5 Jupiter · 6 Saturn · 7 Uranus · 8 Neptune'),
+   NO('<b>Planet facts</b><br>Mercury: closest to the Sun · Venus: hottest · Earth: our home · Mars: red · Jupiter: biggest · Saturn: rings'),
+   CN(['rocket','astronaut','telescope','satellite'],'rocket · astronaut · telescope · satellite','Space words'),
+   BK(['Sun','star','planet','Earth','Moon','orbit','spin','day','night','space']),
+   DR('Draw a rocket.',110))]);
+
+ /* ---- Topic 12: Food we eat ---- */
+ mo(41,'Why We Eat',
+  CH('Circle.',[['Food gives us ...',['energy','sleep'],0],['Milk helps our bones and ... grow strong.',['teeth','hair'],0],['Fruit and vegetables keep us ...',['healthy','sleepy'],0]]));
+ mo(42,'Name the Food',
+  CN(['flatbread','curry-rice','meat-on-bone','glass-of-milk'],'In Pakistan we eat roti, rice, daal, sabzi, meat and chicken. We drink milk, lassi and water.','Food at home'),
+  BK(['banana','grapes','bread','honey']),
+  FP('Write the food word.',[['banana','{{banana}}'],['grapes','{{grapes}}'],['bread','{{bread}}'],['honey-pot','{{honey}}']],2));
+ mo(43,'Everyday or Sometimes?',
+  CP('Everyday or sometimes? Circle.',[['banana','banana',0],['french-fries','chips',1],['glass-of-milk','milk',0],['candy','sweets',1],['cooked-rice','rice',0],['hamburger','burger',1]],ES));
+ mo(44,'Where Does It Come From?',
+  CN(['cow','chicken','honeybee','sheaf-of-rice'],'Some food comes from animals: milk from cows, eggs from hens and honey from bees. Some food comes from plants: roti from wheat, fruit from trees and vegetables from the farm.','Where food comes from'),
+  CP('Where does it come from? Circle.',[['glass-of-milk','milk',0],['egg','egg',1],['honey-pot','honey',2],['flatbread','roti',3]],['a cow','a hen','bees','wheat']));
+ mo(45,'Plant or Animal?',
+  CN(['carrot','egg'],'Food from plants: fruit, vegetables, rice, wheat and daal. Food from animals: milk, eggs, meat, fish, cheese and honey.','Plants and animals'),
+  SO('Write each food under plant or animal.',['plant','animal'],['banana','meat','daal','fish','potato','honey'],[0,1,0,1,0,1]));
+ mo(46,'Meals of the Day',
+  CP('Which meal? Circle.',[['egg','paratha and egg in the morning',0],['curry-rice','rice and daal at midday',1],['meat-on-bone','roti and curry in the evening',2]],MEAL),
+  NO('<b>Breakfast is important</b><br>A good breakfast gives us energy for school. Milk, eggs, paratha, fruit and porridge are good breakfast foods.'),
+  WR('Write.',['For breakfast I ate ______________________.']));
+ mo(47,'Good Eating Habits',
+  CN(['soap','fork-and-knife-with-plate','potable-water'],'Wash your hands before you eat. Sit down to eat. Chew slowly. Do not waste food. Drink clean water.','Good eating habits'),
+  CY('At mealtime. Say the order.',[['soap','wash hands'],['fork-and-knife-with-plate','sit at the table'],['bowl-with-spoon','eat slowly'],['soap','wash hands again']]),
+  CH('Good habit or bad habit? Circle.',[['wasting food',1],['saying thank you for the food',0],['sharing with a friend',0]],['good habit','bad habit']));
+ mo(48,'Food at Home',
+  F('Write.',['Ammi made {{daal}} and rice.','Hira ate a {{roti}} with her daal.'],1),
+  CH('True or false? Circle.',[['Abbu made a salad.',0],['They had ice cream for pudding.',1],['The mango was sweet.',0]],TF),
+  DR('Draw your family at dinner.',110));
+ mo(49,'Food Sums',
+  WP('More food sums.',['There are 3 bananas and 3 apples. That is {{6}} fruits.','Dada buys 10 eggs. 4 break. {{6}} eggs are left.','There are 2 plates. Each plate has 2 roti. That is {{4}} roti.','I have 7 grapes. I eat 2. {{5}} grapes are left.','Nani makes 5 ladoos and 5 more. That is {{10}} ladoos.']));
+ mo(50,'My Healthy Plate',
+  CN(['green-salad','cooked-rice','egg','glass-of-milk'],'A healthy plate has lots of fruit and vegetables, some roti or rice, and some daal, eggs, meat or fish. Drink water or milk.','A healthy plate'),
+  CH('Circle the healthier choice.',[['',['an apple','sweets'],0],['',['water','a fizzy drink'],0],['',['daal and rice','chips'],0]]));
+ addPages(S,'Food we eat',[
+  pg('Food Warm-up ★','Start here if food words are new. Name the foods in your kitchen together.','Name common foods with help.',
+   CN(['red-apple','flatbread','glass-of-milk','egg'],'apple · roti · milk · egg','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['red-apple','{{a}}pple'],['egg','{{e}}gg'],['glass-of-milk','{{m}}ilk'],['banana','{{b}}anana']],2),
+   CP('B. Fruit or vegetable? Circle.',[['mango','mango',0],['carrot','carrot',1],['grapes','grapes',0],['potato','potato',1]],['fruit','vegetable']),
+   DR('C. Draw your favourite fruit.',120)),
+  pg('Food Challenge ★★★','A grown-up reads each question. Think carefully.','Sort foods, plan meals and choose healthy habits.',
+   CH('A. Which one does not belong? Circle it.',[['fruit',['mango','banana','carrot'],2],['from animals',['milk','egg','rice'],2],['everyday food',['daal','apple','sweets'],2]]),
+   CH('B. What am I? Circle.',[['I come from a hen.',['an egg','a mango'],0],['Bees make me.',['honey','bread'],0],['I am the meal we eat in the morning.',['breakfast','dinner'],0],['Roti is made from me.',['wheat','milk'],0]]),
+   CH('C. True or false? Circle.',[['We wash our hands before we eat.',0],['Sweets are everyday food.',1],['Milk comes from a cow.',0],['Lunch is in the morning.',1]],TF),
+   WP('D. Listen and count.',['Ammi cuts 1 apple into 4 pieces and 1 more into 4 pieces. That is {{8}} pieces.','There are 9 roti. We eat 5. {{4}} roti are left.'])),
+  pg('Topic Test: Food We Eat (1)','A grown-up reads each question and marks the test out of 20.','Check food names and everyday and sometimes foods.',
+   SC(20,10,16),
+   CP('1. Fruit or vegetable? Circle. (4 marks)',[['banana','banana',0],['broccoli','broccoli',1],['grapes','grapes',0],['onion','onion',1]],['fruit','vegetable']),
+   CP('2. Everyday or sometimes? Circle. (6 marks)',[['red-apple','apple',0],['candy','sweets',1],['glass-of-milk','milk',0],['french-fries','chips',1],['egg','egg',0],['hamburger','burger',1]],ES)),
+  pg('Topic Test: Food We Eat (2)','Add up your marks from both pages.','Check where food comes from, meals and eating habits.',
+   MA('3. Draw a line. (4 marks)',['milk','eggs','honey','roti'],['a cow','a hen','bees','wheat']),
+   CH('4. Circle. (4 marks)',[['We eat breakfast in the ...',['morning','night'],0],['Before we eat we wash our ...',['hands','shoes'],0],['Fish comes from an ...',['animal','plant'],0],['Daal comes from a ...',['plant','cow'],0]]),
+   DR('5. Draw a healthy meal. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Food We Eat','Keep this mat on the table. Point to each picture and say the word.','Know food words, where food comes from and healthy habits.',
+   CN(['red-apple','banana','mango','carrot','potato'],'fruit: apple, banana, mango · vegetables: carrot, potato','Fruit and vegetables'),
+   CN(['flatbread','cooked-rice','glass-of-milk','egg','meat-on-bone'],'roti · rice · milk · egg · meat','Food at home'),
+   NO('<b>Where food comes from</b><br>cow: milk · hen: eggs · bees: honey · wheat: roti · trees: fruit'),
+   NO('<b>Meals</b><br>breakfast in the morning · lunch at midday · dinner in the evening. Everyday food: fruit, vegetables, milk, daal, roti. Sometimes food: sweets, chips, fizzy drinks.'),
+   BK(['food','fruit','vegetable','milk','egg','roti','breakfast','lunch','dinner','healthy']),
+   DR('Draw a fruit and a vegetable.',100))]);
+});

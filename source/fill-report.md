@@ -550,89 +550,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p91 0.40 Saving water and electricity / Brushing the Saving Way
 - p92 0.43 Saving water and electricity / My Saving Promise
 
-## g2-science (81 pages)
-- p1 0.31 Living and non-living / Living or Non-living?
-- p2 0.30 Living and non-living / Signs of Life
-- p3 0.36 Living and non-living / What Living Things Need
-- p4 0.30 Plants / Parts and Jobs
-- p5 0.19 Plants / How a Plant Grows
-- p6 0.33 Plants / Plant Experiment
-- p7 0.35 Animal habitats / Where Do They Live?
-- p8 0.26 Animal habitats / Water or Land?
-- p9 0.20 Animal habitats / Made for Their Home
-- p10 0.30 Food and teeth / Food Groups
-- p11 0.31 Food and teeth / Our Teeth
-- p12 0.25 Food and teeth / A Balanced Meal
-- p13 0.30 Water / Uses of Water
-- p14 0.19 Water / The Water Cycle
-- p15 0.25 Water / Save Water
-- p16 0.30 Earth and sky / Day and Night
-- p17 0.31 Earth and sky / Sun, Moon and Earth
-- p18 0.36 Earth and sky / Shapes of the Moon
-- p19 0.30 Materials / Natural or Man-made?
-- p20 0.25 Materials / Properties
-- p21 0.14 Materials / Right Material
-- p22 0.25 Push and pull / Push or Pull?
-- p23 0.26 Push and pull / Forces Change Things
-- p24 0.10 Push and pull / Rough or Smooth
-- p25 0.30 Light and shadows / Light Sources
-- p26 0.20 Light and shadows / Shadows
-- p27 0.34 Light and shadows / Shadow Fun
-- p28 0.21 What animals eat / Plant or Meat Eaters
-- p29 0.29 What animals eat / Food Chains
-- p30 0.14 What animals eat / Teeth Tell
-- p31 0.45 Our senses / Our Five Senses
-- p32 0.40 Our senses / Sense Organs
-- p33 0.30 Our senses / Which Sense?
-- p34 0.37 Our senses / Tastes
-- p35 0.30 Our senses / Touch and Feel
-- p36 0.31 Our senses / Senses Keep Us Safe
-- p37 0.40 Our senses / Animal Senses
-- p38 0.40 Our senses / The Mystery Box
-- p39 0.35 Our senses / Sense Sums
-- p40 0.45 Our senses / My Senses
-- p41 0.48 Hot and cold / Hot or Cold?
-- p42 0.35 Hot and cold / Sort Hot and Cold
-- p43 0.37 Hot and cold / Picture Check
-- p44 0.43 Hot and cold / Reading a Thermometer
-- p45 0.57 Hot and cold / Melting and Freezing
-- p46 0.40 Hot and cold / Heat Moves
-- p47 0.45 Hot and cold / Keeping Warm
-- p48 0.30 Hot and cold / Safe with Heat
-- p49 0.35 Hot and cold / Temperature Sums
-- p50 0.52 Hot and cold / Ice Cube Race
-- p51 0.45 Magnets / What Is a Magnet?
-- p52 0.37 Magnets / Will It Stick?
-- p53 0.35 Magnets / Magnetic or Not?
-- p54 0.43 Magnets / North and South Poles
-- p55 0.37 Magnets / Push or Pull?
-- p56 0.30 Magnets / Through Things
-- p57 0.63 Magnets / Magnets at Work
-- p58 0.62 Magnets / Test It
-- p59 0.35 Magnets / Magnet Maths
-- p60 0.42 Magnets / Magnet Fishing Game
-- p61 0.48 Sound around us / What Is Sound?
-- p62 0.36 Sound around us / Feel the Vibration
-- p63 0.40 Sound around us / Sounds Around Us
-- p64 0.37 Sound around us / Loud or Soft?
-- p65 0.52 Sound around us / High or Low?
-- p66 0.30 Sound around us / Musical Instruments
-- p67 0.40 Sound around us / Sound Travels
-- p68 0.51 Sound around us / Echoes and Ears
-- p69 0.35 Sound around us / Sound Sums
-- p70 0.59 Sound around us / Make a String Telephone
-- p71 0.45 Weather and seasons / What Is Weather?
-- p72 0.40 Weather and seasons / Weather Words
-- p73 0.63 Weather and seasons / Four Seasons
-- p74 0.37 Weather and seasons / Which Season?
-- p75 0.31 Weather and seasons / Measuring Weather
-- p76 0.33 Weather and seasons / Hot or Cold?
-- p77 0.35 Weather and seasons / Dress for the Weather
-- p78 0.33 Weather and seasons / Weather Chart
-- p79 0.46 Weather and seasons / Weather Sums
-- p80 0.43 Weather and seasons / My Weather Diary
-- p84 0.72 Practice paper / Science Practice Paper (4)
-
 ## g2-social (81 pages)
 - p1 0.30 Villages and cities / Village or City?
 - p2 0.26 Villages and cities / Jobs in Villages and Cities
@@ -1612,6 +1529,77 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.53 Reading atlases / Using the Scale
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
+
+## g2-science (69 pages)
+- p13 0.30 Water / Uses of Water
+- p14 0.19 Water / The Water Cycle
+- p15 0.25 Water / Save Water
+- p16 0.30 Earth and sky / Day and Night
+- p17 0.31 Earth and sky / Sun, Moon and Earth
+- p18 0.36 Earth and sky / Shapes of the Moon
+- p19 0.30 Materials / Natural or Man-made?
+- p20 0.25 Materials / Properties
+- p21 0.14 Materials / Right Material
+- p22 0.25 Push and pull / Push or Pull?
+- p23 0.26 Push and pull / Forces Change Things
+- p24 0.10 Push and pull / Rough or Smooth
+- p25 0.30 Light and shadows / Light Sources
+- p26 0.20 Light and shadows / Shadows
+- p27 0.34 Light and shadows / Shadow Fun
+- p28 0.21 What animals eat / Plant or Meat Eaters
+- p29 0.29 What animals eat / Food Chains
+- p30 0.14 What animals eat / Teeth Tell
+- p31 0.45 Our senses / Our Five Senses
+- p32 0.40 Our senses / Sense Organs
+- p33 0.30 Our senses / Which Sense?
+- p34 0.37 Our senses / Tastes
+- p35 0.30 Our senses / Touch and Feel
+- p36 0.31 Our senses / Senses Keep Us Safe
+- p37 0.40 Our senses / Animal Senses
+- p38 0.40 Our senses / The Mystery Box
+- p39 0.35 Our senses / Sense Sums
+- p40 0.45 Our senses / My Senses
+- p41 0.48 Hot and cold / Hot or Cold?
+- p42 0.35 Hot and cold / Sort Hot and Cold
+- p43 0.37 Hot and cold / Picture Check
+- p44 0.43 Hot and cold / Reading a Thermometer
+- p45 0.57 Hot and cold / Melting and Freezing
+- p46 0.40 Hot and cold / Heat Moves
+- p47 0.45 Hot and cold / Keeping Warm
+- p48 0.30 Hot and cold / Safe with Heat
+- p49 0.35 Hot and cold / Temperature Sums
+- p50 0.52 Hot and cold / Ice Cube Race
+- p51 0.45 Magnets / What Is a Magnet?
+- p52 0.37 Magnets / Will It Stick?
+- p53 0.35 Magnets / Magnetic or Not?
+- p54 0.43 Magnets / North and South Poles
+- p55 0.37 Magnets / Push or Pull?
+- p56 0.30 Magnets / Through Things
+- p57 0.63 Magnets / Magnets at Work
+- p58 0.62 Magnets / Test It
+- p59 0.35 Magnets / Magnet Maths
+- p60 0.42 Magnets / Magnet Fishing Game
+- p61 0.48 Sound around us / What Is Sound?
+- p62 0.36 Sound around us / Feel the Vibration
+- p63 0.40 Sound around us / Sounds Around Us
+- p64 0.37 Sound around us / Loud or Soft?
+- p65 0.52 Sound around us / High or Low?
+- p66 0.30 Sound around us / Musical Instruments
+- p67 0.40 Sound around us / Sound Travels
+- p68 0.51 Sound around us / Echoes and Ears
+- p69 0.35 Sound around us / Sound Sums
+- p70 0.59 Sound around us / Make a String Telephone
+- p71 0.45 Weather and seasons / What Is Weather?
+- p72 0.40 Weather and seasons / Weather Words
+- p73 0.63 Weather and seasons / Four Seasons
+- p74 0.37 Weather and seasons / Which Season?
+- p75 0.31 Weather and seasons / Measuring Weather
+- p76 0.33 Weather and seasons / Hot or Cold?
+- p77 0.35 Weather and seasons / Dress for the Weather
+- p78 0.33 Weather and seasons / Weather Chart
+- p79 0.46 Weather and seasons / Weather Sums
+- p80 0.43 Weather and seasons / My Weather Diary
+- p84 0.72 Practice paper / Science Practice Paper (4)
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

@@ -2939,3 +2939,176 @@ DEPTH.push(({addPages})=>{const S='g2-urdu';
    NO('<b>نئے الفاظ</b>: پریشان · چھٹی · جلدی · فکر · ہمیشہ · شکریہ'),
    BK(['کہانی','کردار','سوال','جواب','سبق','احساس']))]);
 });
+
+/* D65: Grade 2 Science topics 1 to 4 (Living and non-living; Plants; Animal habitats; Food and teeth).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='g2-science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const LN=['living','non-living'],FG=['energy','body-building','protective'],HB=['land','water','both'];
+
+ /* ---- Topic 1: Living and non-living ---- */
+ mo(1,'Living or Non-living?',
+  CN(['seedling','dog','rock'],'Living things <b>grow</b>, <b>breathe</b>, <b>eat</b>, <b>move</b>, <b>feel</b> and <b>have young</b>. Non-living things cannot do all of these.','How can we tell?'),
+  CP('B. Living or non-living? Circle.',[['deciduous-tree','a tree',0],['robot','a robot',1],['butterfly','a butterfly',0],['teddy-bear','a teddy',1],['mushroom','a mushroom',0],['bicycle','a bicycle',1]],LN));
+ mo(2,'Signs of Life',
+  CN(['baby','hatching-chick','seedling'],'All living things have young ones. A baby grows into a child, a chick hatches from an egg and a seed grows into a new plant.','Living things have young'),
+  BK(['grow','breathe','young','feel','food']),
+  F('B. Use the words in the box.',['A puppy will {{grow}} into a dog.','Fish {{breathe}} with their gills.','A hen has {{young}} ones called chicks.','We {{feel}} hot and cold with our skin.','A goat eats grass for {{food}}.'],1));
+ mo(3,'What Living Things Need',
+  CP('B. What does it need most here? Circle.',[['fish','a fish',1],['potted-plant','a plant',0],['bird','a bird in winter',2]],['sunlight','water to live in','shelter']),
+  CH('C. True or false? Circle.',[['Plants need sunlight to make food.',0],['A rock needs water to grow.',1],['People need air to breathe.',0],['Animals need shelter to keep safe.',0]],TF));
+ addPages(S,'Living and non-living',[
+  pg('Living and Non-living Warm-up ★','Start here if this topic is new. Go round the room and point to living and non-living things.','Tell living things from non-living things.',
+   CN(['cat','chair'],'A cat is <b>living</b>. It eats, breathes and grows. A chair is <b>non-living</b>. It does not eat, breathe or grow.','Living or non-living'),
+   CP('A. Living or non-living? Circle.',[['dog','a dog',0],['rock','a rock',1],['tulip','a flower',0],['pencil','a pencil',1],['fish','a fish',0],['soccer-ball','a ball',1]],LN),
+   BK(['eat','grow','breathe']),
+   F('B. Use the words in the box.',['Living things {{eat}} food.','Living things {{grow}} bigger.','Living things {{breathe}} air.'],1)),
+  pg('Living and Non-living Challenge ★★★','Read each question on your own first. A grown-up can help.','Use all the signs of life to decide tricky cases.',
+   CH('A. True or false? Circle.',[['Fire grows, so it is living.',1],['A seed is living even though it looks still.',0],['A dead leaf was once living.',0],['Clouds move, so they are living.',1],['Plants breathe through their leaves.',0]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['goat','tree','robot'],2],['',['stone','worm','rose'],0],['',['sun','frog','ant'],0]]),
+   SO('C. Sort them. Was it once living, or never living?',['Was once living','Never living'],['wooden table','glass','paper','plastic toy','cotton shirt','stone'],[0,1,0,1,0,1]),
+   WR('D. Hamza says a toy robot is alive because it walks and talks. Is he right? Why?',['______________________________________'])),
+  pg('Topic Test: Living and Non-living (1)','A grown-up reads the instructions and marks the test out of 20.','Check sorting living and non-living things.',
+   SC(20,10,16),
+   CP('1. Living or non-living? Circle. (6 marks)',[['horse','a horse',0],['automobile','a car',1],['sunflower','a sunflower',0],['chair','a chair',1],['ant','an ant',0],['mobile-phone','a phone',1]],LN),
+   CH('2. Circle the sign of life. (4 marks)',[['',['grows','shines'],0],['',['is hard','breathes'],1],['',['has young','is round'],0],['',['is heavy','needs food'],1]])),
+  pg('Topic Test: Living and Non-living (2)','Add up your marks from both pages.','Check what living things do and need.',
+   CH('3. True or false? Circle. (6 marks)',[['All living things grow.',0],['A rock needs food.',1],['Plants are living things.',0],['A kite is living because it flies.',1],['Animals have young ones.',0],['Living things need water.',0]],TF),
+   BK(['air','water','food','shelter']),
+   F('4. Use the words in the box. (4 marks)',['We breathe {{air}}.','A fish lives in {{water}}.','A cow eats grass for {{food}}.','A nest gives a bird {{shelter}}.'],1),
+   HOW),
+  pg('Word Mat: Living and Non-living','Keep this mat on the table. Read the words together.','Know the key words and facts about living things.',
+   CN(['dog','deciduous-tree','person'],'<b>living</b>: people, animals and plants. They grow, breathe, eat, move, feel and have young.','Living'),
+   CN(['rock','chair','automobile'],'<b>non-living</b>: rocks, water, chairs, cars, toys. They cannot do all the signs of life.','Non-living'),
+   CN(['bowl-with-spoon','droplet','wind-face','house'],'Living things need <b>food</b>, <b>water</b>, <b>air</b> and <b>shelter</b>. Plants also need <b>sunlight</b>.','What living things need'),
+   NO('<b>Signs of life</b>: move · breathe · feel · grow · have young · need food · get rid of waste<br><b>Tricky ones</b>: a car moves but does not grow · fire grows but does not breathe or have young · a seed is living'),
+   BK(['living','non-living','grow','breathe','young','food','shelter']),
+   DR('Draw one living thing and one non-living thing you saw today.',80))]);
+
+ /* ---- Topic 2: Plants ---- */
+ mo(4,'Parts and Jobs',
+  CN(['tulip','seedling'],'The <b>roots</b> hold the plant in the soil. The <b>stem</b> holds the plant up. The <b>leaves</b> make food. The <b>flower</b> makes seeds.','Parts of a plant'),
+  BK(['carrot','spinach','potato','peas']),
+  FP('B. Which part do we eat? Use the words in the box.',[['carrot','root: {{carrot}}'],['leafy-green','leaf: {{spinach}}'],['potato','stem: {{potato}}'],['beans','seed: {{peas}}']],2),
+  CH('C. Circle the right part.',[['It is often green and flat.',['leaf','root'],0],['It grows under the ground.',['root','flower'],0]]));
+ mo(5,'How a Plant Grows',
+  BK(['seed','seedling','flowering','seeds']),
+  CY('A plant\'s life cycle. Use the words in the box.',[['beans','{{seed}}'],['seedling','{{seedling}}'],['potted-plant','young plant'],['tulip','{{flowering}} plant'],['red-apple','fruit with {{seeds}}']],1),
+  CN(['droplet','sun','seedling'],'A seed needs <b>water</b>, <b>air</b> and <b>warmth</b> to start growing. This is called <b>germination</b>. The first root grows down and the shoot grows up.','Germination'));
+ mo(6,'Plant Experiment',
+  PA('Ali put two plants on a sunny window. He watered Plant 1 every day. He did not water Plant 2.'),
+  CH('B. Answer about Ali\'s test.',[['After a week, which plant drooped?',['Plant 1','Plant 2'],1],['What did Ali change?',['the water','the sunlight'],0],['What did Ali keep the same?',['the sunny window','the water'],0]]),
+  WR('C. Plan your own test. Does a plant need light? What will you change?',['I will change ______________________________.','I will keep ______________________ the same.']));
+ addPages(S,'Plants',[
+  pg('Plants Warm-up ★','Start here if plants are new. Look at a real plant and touch each part.','Name the parts of a plant and what a plant needs.',
+   CN(['potted-plant'],'A plant has <b>roots</b>, a <b>stem</b>, <b>leaves</b> and <b>flowers</b>.','Parts of a plant'),
+   BK(['roots','stem','leaves','flower']),
+   F('A. Use the words in the box.',['The {{roots}} are under the soil.','The {{stem}} holds the plant up.','The {{leaves}} are green.','The {{flower}} is bright and pretty.'],1),
+   CP('B. Does a plant need it? Circle yes or no.',[['droplet','water',0],['sun','sunlight',0],['candy','sweets',1],['wind-face','air',0]],YN),
+   CH('C. Circle the right one.',[['A seed grows into a ...',['plant','stone'],0],['Plants grow in ...',['soil','plastic'],0]])),
+  pg('Plants Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain plant parts, growth and fair tests.',
+   CH('A. True or false? Circle.',[['Plants eat soil for food.',1],['Leaves make food using sunlight.',0],['A potato is a stem that grows under the ground.',0],['Roots take in water from the soil.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "The stem carries water to the leaves."',0],['Umar says: "A seed needs light to start growing."',1],['Aiza says: "Fruits keep the seeds safe."',0]],YN),
+   CY('C. Put the life cycle in order. Write 1 to 4.',[['tulip','{{3}} flowering plant'],['beans','{{1}} seed'],['red-apple','{{4}} fruit with seeds'],['seedling','{{2}} seedling']]),
+   WR('D. A plant in a dark cupboard turned yellow. Why?',['______________________________________'])),
+  pg('Topic Test: Plants (1)','A grown-up reads the instructions and marks the test out of 20.','Check plant parts and their jobs.',
+   SC(20,10,16),
+   MA('1. Match each part to its job. Write the letter in the box. (5 marks)',['root','stem','leaf','flower','fruit'],['takes in water','holds the plant up','makes food','makes seeds','keeps seeds safe']),
+   CP('2. Which part do we eat? Circle. (5 marks)',[['carrot','a carrot',0],['leafy-green','spinach',1],['red-apple','an apple',2],['broccoli','broccoli',3],['beans','beans',4]],['root','leaf','fruit','flower','seed'])),
+  pg('Topic Test: Plants (2)','Add up your marks from both pages.','Check how plants grow and what they need.',
+   CH('3. True or false? Circle. (6 marks)',[['A seed grows into a seedling.',0],['Plants need sunlight to make food.',0],['The root grows up into the air.',1],['A plant with no water will droop.',0],['Flowers make seeds.',0],['Plants do not need air.',1]],TF),
+   BK(['germination','sunlight','water','seeds']),
+   F('4. Use the words in the box. (4 marks)',['When a seed starts to grow it is called {{germination}}.','Leaves need {{sunlight}} to make food.','Roots take in {{water}}.','A fruit has {{seeds}} inside.'],1),
+   HOW),
+  pg('Word Mat: Plants','Keep this mat on the table. Read the words together.','Know the key words and facts about plants.',
+   CN(['potted-plant'],'<b>roots</b>: hold the plant, take in water · <b>stem</b>: holds it up, carries water · <b>leaves</b>: make food · <b>flower</b>: makes seeds','Plant parts'),
+   CN(['beans','seedling','tulip','red-apple'],'seed → seedling → young plant → flowering plant → fruit with seeds → seed','Life cycle'),
+   CN(['sun','droplet','wind-face'],'Plants need <b>sunlight</b>, <b>water</b>, <b>air</b>, <b>soil</b> and <b>space</b> to grow well.','What plants need'),
+   NO('<b>Parts we eat</b>: roots: carrot, radish · stems: potato, sugarcane · leaves: spinach, lettuce · flowers: cauliflower, broccoli · fruits: mango, apple · seeds: peas, rice<br><b>Fair test</b>: change one thing, keep everything else the same'),
+   BK(['root','stem','leaf','flower','fruit','seed','germination','seedling']),
+   DR('Draw a plant. Label the roots, stem, leaves and flower.',80))]);
+
+ /* ---- Topic 3: Animal habitats ---- */
+ mo(7,'Where Do They Live?',
+  CN(['desert','water-wave','evergreen-tree','snow-capped-mountain'],'A <b>habitat</b> is the place where an animal lives. It gives the animal food, water and shelter.','What is a habitat?'),
+  CP('B. Where does it live? Circle.',[['penguin','a penguin',2],['lion','a lion',0],['octopus','an octopus',1],['cactus','a cactus',3]],['grassland','sea','icy land','desert']));
+ mo(8,'Water or Land?',
+  CP('B. Land, water or both? Circle.',[['frog','a frog',2],['dog','a dog',0],['shark','a shark',1],['duck','a duck',2],['elephant','an elephant',0],['crocodile','a crocodile',2]],HB),
+  CH('C. True or false? Circle.',[['A whale lives in the sea.',0],['A camel lives in a pond.',1],['A frog can live on land and in water.',0]],TF));
+ mo(9,'Made for Their Home',
+  CN(['camel','polar-bear','fish'],'Animals have body parts that help them live in their habitat. A camel has wide feet for sand. A polar bear has thick fur for the cold. A fish has gills and fins for water.','Made to fit'),
+  MA('B. Match the body part to how it helps. Write the letter in the box.',['long eyelashes on a camel','sharp claws on an eagle','fins on a fish','white fur on a polar bear'],['keep out sand','catch food','help it swim','hide in the snow']),
+  WR('C. Choose an animal. Write one body part that helps it live in its home.',['______________________________________','______________________________________']));
+ addPages(S,'Animal habitats',[
+  pg('Animal Habitats Warm-up ★','Start here if habitats are new. Talk about where animals at the zoo first came from.','Match animals to simple habitats.',
+   CN(['fish','camel','owl'],'A fish lives in <b>water</b>. A camel lives in the <b>desert</b>. An owl lives in a <b>forest</b>.','Animal homes'),
+   CP('A. Land or water? Circle.',[['fish','a fish',1],['lion','a lion',0],['spouting-whale','a whale',1],['goat','a goat',0],['shark','a shark',1],['horse','a horse',0]],['land','water']),
+   BK(['desert','sea','pond','forest']),
+   F('B. Use the words in the box.',['A camel lives in the {{desert}}.','A whale lives in the {{sea}}.','A frog lives near a {{pond}}.','A tiger lives in a {{forest}}.'],1)),
+  pg('Animal Habitats Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how animals suit their habitats.',
+   CH('A. True or false? Circle.',[['A polar bear would be happy in the desert.',1],['A duck\'s webbed feet help it swim.',0],['A fish breathes air with lungs.',1],['A cactus stores water in its thick stem.',0],['An eagle has sharp eyes to spot food far away.',0]],TF),
+   CH('B. Which animal does not belong in this habitat? Circle it.',[['Sea:',['shark','octopus','camel'],2],['Desert:',['lizard','penguin','camel'],1],['Icy land:',['polar bear','penguin','parrot'],2]]),
+   CH('C. What would happen? Circle.',[['A fish is taken out of water.',['it cannot breathe','it walks away'],0],['A pond dries up in summer.',['frogs lose their home','frogs grow bigger'],0]]),
+   WR('D. Why do people need to keep forests and rivers clean?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Animal Habitats (1)','A grown-up reads the instructions and marks the test out of 20.','Check matching animals to habitats.',
+   SC(20,10,16),
+   CP('1. Where does it live? Circle. (6 marks)',[['camel','a camel',0],['spouting-whale','a whale',1],['polar-bear','a polar bear',2],['owl','an owl',3],['penguin','a penguin',2],['shark','a shark',1]],['desert','sea','icy land','forest']),
+   SO('2. Sort the animals. (4 marks)',['Land','Water'],['goat','octopus','lion','fish'],[0,1,0,1])),
+  pg('Topic Test: Animal Habitats (2)','Add up your marks from both pages.','Check how animals suit their homes.',
+   CH('3. Circle the answer. (6 marks)',[['A fish breathes with',['gills','lungs'],0],['A polar bear has thick',['fur','scales'],0],['A camel has wide feet to walk on',['sand','ice'],0],['A duck has webbed feet to',['swim','dig'],0],['An eagle catches food with its',['claws','tail'],0],['A frog can live',['on land and in water','only in the sea'],0]]),
+   BK(['habitat','shelter','gills','desert']),
+   F('4. Use the words in the box. (4 marks)',['The place where an animal lives is its {{habitat}}.','A cave gives a bear {{shelter}}.','Fish breathe with {{gills}}.','The Thar is a hot {{desert}} in Pakistan.'],1),
+   HOW),
+  pg('Word Mat: Animal Habitats','Keep this mat on the table. Read the words together.','Know the key words and facts about habitats.',
+   CN(['desert','camel','lizard'],'<b>desert</b>: hot and dry · camel, lizard, snake, cactus','Desert'),
+   CN(['water-wave','spouting-whale','octopus'],'<b>sea</b>: salty water · whale, shark, octopus, fish','Sea'),
+   CN(['evergreen-tree','owl','parrot'],'<b>forest</b>: many trees · owl, parrot, tiger, monkey','Forest'),
+   CN(['snowflake','polar-bear','penguin'],'<b>icy land</b>: very cold · polar bear, penguin, seal','Icy land'),
+   NO('<b>pond</b>: frog, duck, fish · <b>grassland</b>: lion, zebra, deer<br><b>Made to fit</b>: gills and fins for swimming · thick fur for cold · wide feet for sand · webbed feet for water · sharp claws to catch food'),
+   BK(['habitat','desert','sea','forest','pond','shelter','gills','fur']),
+   DR('Draw an animal in its habitat.',80))]);
+
+ /* ---- Topic 4: Food and teeth ---- */
+ mo(10,'Food Groups',
+  CP('B. Which food group? Circle.',[['flatbread','roti',0],['glass-of-milk','milk',1],['red-apple','an apple',2],['potato','a potato',0],['fish','fish',1],['broccoli','broccoli',2]],FG));
+ mo(11,'Our Teeth',
+  CN(['tooth','toothbrush'],'Children have <b>20 milk teeth</b>. They fall out and <b>adult teeth</b> grow in their place. Adults have <b>32 teeth</b>.','Milk teeth and adult teeth'),
+  CP('B. Good or bad for teeth? Circle.',[['toothbrush','brushing twice a day',0],['lollipop','sweets all day',1],['carrot','crunchy vegetables',0],['cup-with-straw','fizzy drinks',1]],['good','bad']),
+  CH('C. True or false? Circle.',[['Molars are at the back of the mouth.',0],['Canines are flat teeth for grinding.',1],['We should visit a dentist.',0]],TF));
+ mo(12,'A Balanced Meal',
+  CN(['cooked-rice','pot-of-food','green-salad'],'A <b>balanced meal</b> has food from all three groups, like rice or roti, daal or chicken, and salad or fruit. Drink plenty of water too.','A balanced meal'),
+  CH('B. What is missing from this meal? Circle.',[['rice and chicken',['protective food','energy food'],0],['egg and salad',['energy food','body-building food'],0],['roti and potato',['body-building and protective food','energy food'],0]]),
+  DR('C. Draw a balanced lunchbox. Label each food.',120));
+ addPages(S,'Food and teeth',[
+  pg('Food and Teeth Warm-up ★','Start here if this topic is new. Name the foods on your plate at dinner.','Choose healthy food and look after teeth.',
+   CN(['red-apple','toothbrush'],'Healthy food helps us grow. We brush our teeth to keep them clean and strong.','Food and teeth'),
+   CP('A. Healthy or not healthy? Circle.',[['banana','a banana',0],['lollipop','a lollipop',1],['carrot','a carrot',0],['doughnut','a doughnut',1],['egg','an egg',0],['candy','sweets',1]],['healthy','not healthy']),
+   BK(['twice','teeth','water']),
+   F('B. Use the words in the box.',['Brush your teeth {{twice}} a day.','Sweets can hurt our {{teeth}}.','Drink plenty of {{water}}.'],1)),
+  pg('Food and Teeth Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain food groups and tooth care.',
+   CH('A. True or false? Circle.',[['Rice and roti are body-building foods.',1],['Eggs and daal help us grow.',0],['Fruit and vegetables protect us from illness.',0],['Incisors are for cutting food.',0],['It is fine to skip brushing at night.',1]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['rice','roti','egg'],2],['',['spinach','fish','orange'],1],['',['incisor','molar','tongue'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Rida says: "A meal of only chips is balanced."',1],['Zain says: "Molars grind our food."',0],['Noor says: "Milk teeth fall out and adult teeth grow."',0]],YN),
+   WR('D. Plan a balanced breakfast. Name one food from each group.',['______________________________________','______________________________________'])),
+  pg('Topic Test: Food and Teeth (1)','A grown-up reads the instructions and marks the test out of 24.','Check the three food groups.',
+   SC(24,12,19),
+   SO('1. Sort the foods. (6 marks)',['Energy','Body-building','Protective'],['rice','eggs','mango','roti','daal','spinach'],[0,1,2,0,1,2]),
+   CP('2. Healthy or not healthy? Circle. (6 marks)',[['green-salad','salad',0],['lollipop','a lollipop',1],['glass-of-milk','milk',0],['doughnut','a doughnut',1],['banana','a banana',0],['candy','sweets',1]],['healthy','not healthy'])),
+  pg('Topic Test: Food and Teeth (2)','Add up your marks from both pages.','Check teeth and a balanced meal.',
+   MA('3. Match the tooth to its job. Write the letter in the box. (3 marks)',['incisors','canines','molars'],['cutting','tearing','grinding']),
+   CH('4. True or false? Circle. (3 marks)',[['Children have 20 milk teeth.',0],['Sugar is good for our teeth.',1],['A balanced meal has food from all groups.',0]],TF),
+   BK(['twice','dentist','balanced','water']),
+   F('5. Use the words in the box. (4 marks)',['Brush your teeth {{twice}} a day.','A {{dentist}} checks our teeth.','A {{balanced}} meal keeps us healthy.','Drink {{water}} instead of fizzy drinks.'],1),
+   WR('6. Write two things you do to keep your teeth healthy. (2 marks)',['1. ________________  2. ________________']),
+   HOW),
+  pg('Word Mat: Food and Teeth','Keep this mat on the table. Read the words together.','Know the key words and facts about food and teeth.',
+   CN(['cooked-rice','flatbread','potato'],'<b>energy foods</b>: rice, roti, bread, potato, butter','Energy'),
+   CN(['egg','fish','glass-of-milk'],'<b>body-building foods</b>: eggs, fish, meat, milk, daal, beans','Body-building'),
+   CN(['red-apple','carrot','leafy-green'],'<b>protective foods</b>: fruits and vegetables','Protective'),
+   CN(['tooth','toothbrush'],'<b>incisors</b>: cut · <b>canines</b>: tear · <b>molars</b>: grind<br>20 milk teeth · 32 adult teeth','Our teeth'),
+   NO('<b>Healthy teeth</b>: brush twice a day · eat fewer sweets · drink water, not fizzy drinks · visit the dentist<br><b>Balanced meal</b>: food from all three groups and a glass of water'),
+   BK(['energy','body-building','protective','balanced','incisor','canine','molar','dentist']))]);
+});

@@ -1530,19 +1530,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g2-science (69 pages)
-- p13 0.30 Water / Uses of Water
-- p14 0.19 Water / The Water Cycle
-- p15 0.25 Water / Save Water
-- p16 0.30 Earth and sky / Day and Night
-- p17 0.31 Earth and sky / Sun, Moon and Earth
-- p18 0.36 Earth and sky / Shapes of the Moon
-- p19 0.30 Materials / Natural or Man-made?
-- p20 0.25 Materials / Properties
-- p21 0.14 Materials / Right Material
-- p22 0.25 Push and pull / Push or Pull?
-- p23 0.26 Push and pull / Forces Change Things
-- p24 0.10 Push and pull / Rough or Smooth
+## g2-science (57 pages)
 - p25 0.30 Light and shadows / Light Sources
 - p26 0.20 Light and shadows / Shadows
 - p27 0.34 Light and shadows / Shadow Fun

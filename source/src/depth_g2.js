@@ -3112,3 +3112,184 @@ DEPTH.push(({addPages})=>{const S='g2-science';
    NO('<b>Healthy teeth</b>: brush twice a day · eat fewer sweets · drink water, not fizzy drinks · visit the dentist<br><b>Balanced meal</b>: food from all three groups and a glass of water'),
    BK(['energy','body-building','protective','balanced','incisor','canine','molar','dentist']))]);
 });
+
+/* D66: Grade 2 Science topics 5 to 8 (Water; Earth and sky; Materials; Push and pull) */
+DEPTH.push(({addPages})=>{const S='g2-science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const NM=['natural','man-made'],PP=['push','pull'],SW=['saving','wasting'];
+
+ /* ---- Topic 5: Water ---- */
+ mo(13,'Uses of Water',
+  CN(['potable-water','shower','tractor'],'We use water every day: to <b>drink</b>, to <b>cook</b>, to <b>wash</b> and to <b>grow crops</b>. Factories and power stations use water too.','Water is precious'),
+  FP('B. How is water used here? Write the word.',[['potable-water','{{drinking}}'],['cooking','{{cooking}}'],['shower','{{bathing}}'],['tractor','{{farming}}']],2),
+  WP('C. Solve.',['Ali drinks 6 glasses of water a day. In 2 days he drinks {{12}} glasses.']));
+ mo(14,'The Water Cycle',
+  BK(['evaporation','condensation','rain','collection']),
+  CY('B. The water cycle. Use the words in the box.',[['sun','{{evaporation}}: water heats and rises'],['cloud','{{condensation}}: vapour cools into clouds'],['cloud-with-rain','{{rain}}: drops fall'],['water-wave','{{collection}}: water flows to the sea']],1),
+  CH('C. True or false? Circle.',[['Clouds are made of tiny drops of water.',0],['Water vapour can be seen like smoke.',1],['Rain fills rivers, lakes and dams.',0]],TF));
+ mo(15,'Save Water',
+  CN(['droplet','potable-water'],'Only a little of the Earth\'s water is fresh water we can drink. Pakistan needs to save water, so every drop counts.','Why save water?'),
+  CP('B. Saving or wasting? Circle.',[['shower','a short shower',0],['bathtub','a full bath every day',1],['bucket','washing the car with a bucket',0],['droplet','a dripping tap',1]],SW),
+  WR('C. Write two ways your family can save water.',['1. __________________________________','2. __________________________________']));
+ addPages(S,'Water',[
+  pg('Water Warm-up ★','Start here if this topic is new. Turn on a tap together and talk about where the water goes.','Name uses of water and simple ways to save it.',
+   CN(['droplet','potable-water'],'We need water to <b>drink</b>, <b>cook</b> and <b>wash</b>. Plants and animals need water too.','We need water'),
+   BK(['drink','wash','cook','plants']),
+   FP('A. Use the words in the box.',[['potable-water','we {{drink}} it'],['soap','we {{wash}} with it'],['cooking','we {{cook}} with it'],['potted-plant','{{plants}} need it']],2),
+   CP('B. Saving or wasting water? Circle.',[['toothbrush','tap off while brushing',0],['droplet','tap left running',1],['bucket','using a bucket',0],['shower','a very long shower',1]],SW),
+   CH('C. Circle the right one.',[['Rain falls from',['clouds','trees'],0],['We should',['save water','waste water'],0]])),
+  pg('Water Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain the water cycle and how to save water.',
+   CH('A. True or false? Circle.',[['The sun makes water evaporate from seas.',0],['Water vapour cools and turns into clouds.',0],['The same water is used again and again in the water cycle.',0],['Sea water is fine to drink.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "Clouds are made of smoke."',1],['Hira says: "Puddles dry up because the sun warms the water."',0]],YN),
+   CY('C. Put the water cycle in order. Write 1 to 4.',[['cloud-with-rain','{{3}} rain falls'],['sun','{{1}} the sun warms the sea'],['water-wave','{{4}} water flows back to the sea'],['cloud','{{2}} clouds form']],1),
+   WR('D. Wet clothes dry faster on a sunny day. Why?',['______________________________________'])),
+  pg('Topic Test: Water (1)','A grown-up reads the instructions and marks the test out of 20.','Check uses of water and saving water.',
+   SC(20,10,16),
+   FP('1. How is water used? Write the word. (4 marks)',[['potable-water','{{drinking}}'],['cooking','{{cooking}}'],['shower','{{bathing}}'],['tractor','{{farming}}']],2),
+   CP('2. Saving or wasting? Circle. (6 marks)',[['toothbrush','tap off while brushing',0],['droplet','a leaking tap',1],['bucket','washing the car with a bucket',0],['shower','a long shower',1],['potted-plant','watering plants in the evening',0],['bathtub','overfilling the bath',1]],SW)),
+  pg('Topic Test: Water (2)','Add up your marks from both pages.','Check the water cycle.',
+   BK(['evaporation','condensation','rain','collection']),
+   F('3. Use the words in the box. (4 marks)',['The sun heats water and it rises. This is {{evaporation}}.','Water vapour cools and makes clouds. This is {{condensation}}.','Heavy clouds give {{rain}}.','Water flows back into seas. This is {{collection}}.'],1),
+   CH('4. True or false? Circle. (6 marks)',[['Clouds are tiny drops of water.',0],['Water vapour is a gas.',0],['We can drink sea water.',1],['Rain fills rivers and dams.',0],['Ice is frozen water.',0],['Saving water does not matter.',1]],TF),
+   HOW),
+  pg('Word Mat: Water','Keep this mat on the table. Read the words together.','Know the key words and facts about water.',
+   CN(['potable-water','cooking','shower','tractor'],'<b>uses</b>: drinking · cooking · washing · bathing · farming · factories','Uses of water'),
+   CN(['sun','cloud','cloud-with-rain','water-wave'],'<b>evaporation</b> → <b>condensation</b> → <b>rain</b> → <b>collection</b> → and round again','The water cycle'),
+   CN(['ice','droplet','cloud'],'Water can be <b>solid</b> (ice), <b>liquid</b> (water) or <b>gas</b> (water vapour).','Three forms'),
+   NO('<b>Save water</b>: turn off the tap while brushing · fix leaks · use a bucket, not a hose · take short showers · reuse water for plants'),
+   BK(['water vapour','evaporation','condensation','rain','collection','fresh water','leak','save']),
+   DR('Draw the water cycle with arrows.',80))]);
+
+ /* ---- Topic 6: Earth and sky ---- */
+ mo(16,'Day and Night',
+  CN(['globe-showing-asia-australia','sun'],'The Earth <b>spins</b> like a top. The side facing the Sun has <b>day</b>. The side facing away has <b>night</b>. One full spin takes <b>24 hours</b>.','Why we have day and night'),
+  CP('B. Day or night? Circle.',[['sunrise','sunrise',0],['owl','an owl hunting',1],['glowing-star','stars shining',1],['school','going to school',0]],['day','night']),
+  CH('C. Circle the answer.',[['The Sun rises in the',['east','west'],0],['One spin of the Earth takes',['24 hours','one week'],0]]));
+ mo(17,'Sun, Moon and Earth',
+  CN(['sun','globe-showing-asia-australia','full-moon'],'The <b>Sun</b> is a star. It is huge and very hot. The <b>Earth</b> goes round the Sun in one <b>year</b>. The <b>Moon</b> goes round the Earth in about one <b>month</b>.','Our place in space'),
+  MA('B. Match. Write the letter in the box.',['the Sun','the Earth','the Moon','stars'],['a star','our planet','goes round the Earth','far away suns']),
+  CH('C. True or false? Circle.',[['The Moon makes its own light.',1],['The Earth is round like a ball.',0],['We should never look straight at the Sun.',0]],TF));
+ mo(18,'Shapes of the Moon',
+  BK(['new moon','crescent','half moon','full moon']),
+  FP('B. Name the shape of the Moon. Use the words in the box.',[['new-moon','{{new moon}}'],['waxing-crescent-moon','{{crescent}}'],['first-quarter-moon','{{half moon}}'],['full-moon','{{full moon}}']],2),
+  CH('C. Circle the answer.',[['The Moon shines because',['sunlight falls on it','it is on fire'],0],['A full moon looks like a',['circle','thin line'],0]]));
+ addPages(S,'Earth and sky',[
+  pg('Earth and Sky Warm-up ★','Start here if this topic is new. Look at the sky in the day and at night together.','Name things in the day and night sky.',
+   CN(['sun','crescent-moon','star'],'In the day we see the <b>Sun</b>. At night we see the <b>Moon</b> and the <b>stars</b>.','Day and night sky'),
+   CP('A. Day or night? Circle.',[['sun','the Sun shines',0],['crescent-moon','the Moon glows',1],['glowing-star','stars twinkle',1],['sunrise','the sky gets light',0]],['day','night']),
+   BK(['Sun','Moon','Earth','stars']),
+   F('B. Use the words in the box.',['The {{Sun}} gives us light.','We live on the {{Earth}}.','The {{Moon}} goes round the Earth.','We see {{stars}} at night.'],1)),
+  pg('Earth and Sky Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain day and night and the Moon\'s shapes.',
+   CH('A. True or false? Circle.',[['The Sun moves round the Earth to make day and night.',1],['The Earth spins once every 24 hours.',0],['The Moon changes shape because we see different parts lit by the Sun.',0],['The Sun is the nearest star to Earth.',0],['When it is day in Pakistan, it is day everywhere.',1]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['Sun','Moon','star'],1],['',['crescent','full moon','rainbow'],2],['',['Earth','Moon','cloud'],2]]),
+   CY('C. Put the Moon shapes in order, from new to full. Write 1 to 4.',[['full-moon','{{4}}'],['new-moon','{{1}}'],['first-quarter-moon','{{3}}'],['waxing-crescent-moon','{{2}}']]),
+   WR('D. Sana shines a torch on a ball in a dark room. What do the torch and the ball stand for?',['The torch is the ______________. The ball is the ______________.'])),
+  pg('Topic Test: Earth and Sky (1)','A grown-up reads the instructions and marks the test out of 20.','Check the Sun, Moon and Earth.',
+   SC(20,10,16),
+   MA('1. Match. Write the letter in the box. (4 marks)',['the Sun','the Earth','the Moon','a year'],['a star','our planet','goes round the Earth','time for Earth to go round the Sun']),
+   CP('2. Day or night? Circle. (6 marks)',[['sunrise','sunrise',0],['owl','owls hunt',1],['glowing-star','stars twinkle',1],['school','children at school',0],['crescent-moon','the Moon glows',1],['sun','the Sun is high',0]],['day','night'])),
+  pg('Topic Test: Earth and Sky (2)','Add up your marks from both pages.','Check day and night and Moon shapes.',
+   BK(['new moon','crescent','half moon','full moon']),
+   FP('3. Name the Moon shape. (4 marks)',[['new-moon','{{new moon}}'],['waxing-crescent-moon','{{crescent}}'],['first-quarter-moon','{{half moon}}'],['full-moon','{{full moon}}']],2),
+   CH('4. True or false? Circle. (6 marks)',[['The Earth spins.',0],['The Sun rises in the west.',1],['The Moon makes its own light.',1],['The Earth is round.',0],['One spin of the Earth takes 24 hours.',0],['Never look straight at the Sun.',0]],TF),
+   DR('Draw the Moon as you saw it last night. (no marks)',80),
+   HOW),
+  pg('Word Mat: Earth and Sky','Keep this mat on the table. Read the words together.','Know the key words and facts about the Earth and sky.',
+   CN(['sun'],'<b>Sun</b>: a star · huge and hot · gives light and heat','Sun'),
+   CN(['globe-showing-asia-australia'],'<b>Earth</b>: our planet · spins once in 24 hours · goes round the Sun in one year','Earth'),
+   CN(['full-moon'],'<b>Moon</b>: goes round the Earth in about a month · shines with sunlight','Moon'),
+   CN(['new-moon','waxing-crescent-moon','first-quarter-moon','waxing-gibbous-moon','full-moon'],'new moon → crescent → half moon → gibbous → full moon','Moon shapes'),
+   NO('<b>Day</b>: our side faces the Sun · <b>Night</b>: our side faces away<br>The Sun rises in the <b>east</b> and sets in the <b>west</b>. Never look straight at the Sun.'),
+   BK(['spin','orbit','planet','star','crescent','full moon','sunrise','sunset']))]);
+
+ /* ---- Topic 7: Materials ---- */
+ mo(19,'Natural or Man-made?',
+  CN(['wood','rock','window'],'<b>Natural</b> materials come from nature: wood, stone, wool, cotton. <b>Man-made</b> materials are made by people: plastic, glass, paper.','Where materials come from'),
+  CP('B. What is it made of? Circle.',[['chair','a chair',0],['window','a window',1],['spoon','a spoon',2],['t-shirt','a T-shirt',3]],['wood','glass','metal','cotton']));
+ mo(20,'Properties',
+  CN(['window','sponge','magnet'],'A <b>property</b> tells us what a material is like: hard or soft, rough or smooth, see-through or not, stretchy, bendy, waterproof, strong.','What is a property?'),
+  CH('B. Circle the material that fits.',[['It is see-through.',['glass','wood'],0],['It soaks up water.',['sponge','plastic'],0],['It bends and stretches.',['rubber','stone'],0],['It is hard and strong.',['metal','paper'],0],['It is soft and warm.',['wool','glass'],0]]),
+  CH('C. True or false? Circle.',[['All metals are see-through.',1],['A brick is hard.',0],['Paper tears easily.',0]],TF));
+ mo(21,'Right Material',
+  BK(['hard','waterproof','see-through','soft','strong','bendy']),
+  F('B. Use the words in the box.',['A bridge is steel because steel is {{strong}}.','A house is brick because brick is {{hard}}.','A raincoat must be {{waterproof}}.','Window glass is {{see-through}}.','A pillow is {{soft}}.','A plastic straw is {{bendy}}.'],1),
+  CP('C. Good choice or silly choice? Circle.',[['umbrella-with-rain-drops','a paper umbrella',1],['scissors','metal scissors',0],['window','a wooden window',1],['socks','wool socks',0]],['good','silly']),
+  WR('D. Why is a frying pan made of metal and not plastic?',['______________________________________']));
+ addPages(S,'Materials',[
+  pg('Materials Warm-up ★','Start here if materials are new. Touch things in the kitchen and say what they are made of.','Name common materials.',
+   CN(['wood','rock','spoon','window'],'Things are made of <b>materials</b> like wood, stone, metal, glass, plastic and cloth.','What is it made of?'),
+   CP('A. What is it made of? Circle.',[['chair','a chair',0],['spoon','a spoon',1],['window','a window',2],['brick','a brick',3]],['wood','metal','glass','clay']),
+   BK(['soft','hard','see-through']),
+   F('B. Use the words in the box.',['A rock is {{hard}}.','A teddy is {{soft}}.','Glass is {{see-through}}.'],1),
+   CH('C. Natural or man-made? Circle.',[['wood',0],['plastic',1],['stone',0]],NM)),
+  pg('Materials Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why we choose materials for a job.',
+   CH('A. True or false? Circle.',[['Glass is made from sand.',0],['Paper is made from wood.',0],['A chocolate teapot would work well.',1],['Wool comes from sheep.',0],['Metal is a good material for a pillow.',1]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['wood','cotton','plastic'],2],['',['glass','water','brick'],1],['',['spoon','fork','pillow'],2]]),
+   SO('C. Sort them. Waterproof or not waterproof?',['Waterproof','Not waterproof'],['plastic','paper','rubber','cotton','glass','tissue'],[0,1,0,1,0,1]),
+   WR('D. Design a lunchbox. Which material will you use? Why?',['I will use ______________ because it is ______________.'])),
+  pg('Topic Test: Materials (1)','A grown-up reads the instructions and marks the test out of 20.','Check natural and man-made materials.',
+   SC(20,10,16),
+   CH('1. Natural or man-made? Circle. (6 marks)',[['wood',0],['plastic',1],['wool',0],['glass',1],['stone',0],['paper',1]],NM),
+   CP('2. What is it made of? Circle. (4 marks)',[['chair','a chair',0],['window','a window',1],['spoon','a spoon',2],['t-shirt','a T-shirt',3]],['wood','glass','metal','cotton']),
+   DR('Draw something made of wood. (no marks)',50)),
+  pg('Topic Test: Materials (2)','Add up your marks from both pages.','Check properties of materials.',
+   MA('3. Match the material to its property. (4 marks)',['glass','rubber','sponge','metal'],['see-through','stretchy','soaks up water','strong and shiny']),
+   BK(['waterproof','soft','strong','hard']),
+   F('4. Use the words in the box. (4 marks)',['A raincoat is plastic because it is {{waterproof}}.','A pillow is cotton because it is {{soft}}.','A bridge is steel because it is {{strong}}.','A wall is brick because it is {{hard}}.'],1),
+   WR('5. Name one thing made of wood and one made of plastic. (2 marks)',['wood: ________________  plastic: ________________']),
+   HOW),
+  pg('Word Mat: Materials','Keep this mat on the table. Read the words together.','Know the key words and facts about materials.',
+   CN(['wood','rock','ewe','t-shirt'],'<b>natural</b>: wood, stone, wool, cotton, clay','Natural'),
+   CN(['window','roll-of-paper','spoon'],'<b>man-made</b>: plastic, glass, paper, steel, nylon','Man-made'),
+   CN(['window','sponge','umbrella-with-rain-drops'],'<b>see-through</b>: glass · <b>soaks water</b>: sponge, cloth · <b>waterproof</b>: plastic, rubber','Properties'),
+   NO('<b>hard</b> / soft · <b>rough</b> / smooth · <b>stretchy</b> · <b>bendy</b> · <b>strong</b> · <b>shiny</b><br><b>Right material for the job</b>: windows of glass, raincoats of plastic, pans of metal, houses of brick'),
+   BK(['material','natural','man-made','property','waterproof','see-through','flexible','strong']),
+   DR('Draw something in your room. Write what it is made of.',80))]);
+
+ /* ---- Topic 8: Push and pull ---- */
+ mo(22,'Push or Pull?',
+  CN(['shopping-cart','door','kite'],'A <b>force</b> is a push or a pull. We push a trolley away from us. We pull a kite string towards us.','Forces'),
+  CP('B. Push or pull? Circle.',[['shopping-cart','a trolley',0],['soccer-ball','kicking a ball',0],['kite','flying a kite',1],['bucket','lifting a bucket from a well',1],['playground-slide','a friend down a slide',0],['door','opening a fridge',1]],PP),
+  WR('C. Write one push and one pull you did today.',['push: ______________  pull: ______________']));
+ mo(23,'Forces Change Things',
+  CH('B. What did the force change? Circle.',[['A goalkeeper stops the ball.',['speed','shape'],0],['You squash a ball of clay.',['shape','direction'],0],['A batsman hits the ball to the side.',['direction','shape'],0],['You push a toy car harder.',['speed','shape'],0]]),
+  CN(['cricket-game','soccer-ball'],'A force can make something <b>start</b> moving, <b>speed up</b>, <b>slow down</b>, <b>stop</b>, <b>change direction</b> or <b>change shape</b>.','What forces do'),
+  CH('C. True or false? Circle.',[['A bigger push makes a ball go further.',0],['Things can move on their own with no force.',1],['Squeezing a sponge changes its shape.',0]],TF));
+ mo(24,'Rough or Smooth',
+  CN(['ice-skate','running-shoe'],'<b>Friction</b> is a force that slows things down. Rough surfaces have more friction. Smooth surfaces have less, so things slide further.','Friction'),
+  CH('B. Where will a toy car go further? Circle.',[['',['ice','sand'],0],['',['carpet','wooden floor'],1],['',['marble floor','gravel'],0]]),
+  CH('C. Is friction helping here? Circle yes or no.',[['Shoes with grip stop us slipping.',0],['Brakes slow a bicycle.',0],['A slide is smooth so we go fast.',1]],YN),
+  WP('D. Solve.',['A car rolls 9 tiles on the smooth floor and 4 tiles on the mat. It went {{5}} tiles further on the floor.','Zara pushes a box 3 metres, then 3 more. It moves {{6}} metres.']));
+ addPages(S,'Push and pull',[
+  pg('Push and Pull Warm-up ★','Start here if forces are new. Push and pull a chair together and talk about it.','Tell a push from a pull.',
+   CN(['shopping-cart','kite'],'A <b>push</b> moves things away from us. A <b>pull</b> moves things towards us.','Push and pull'),
+   CP('A. Push or pull? Circle.',[['shopping-cart','a trolley',0],['kite','a kite string',1],['soccer-ball','kicking a ball',0],['door','opening a drawer',1]],PP),
+   BK(['push','pull','move']),
+   F('B. Use the words in the box.',['We {{push}} a swing.','We {{pull}} a rope in tug of war.','Forces make things {{move}}.'],1),
+   CH('C. Circle the right one.',[['A ball goes faster with a',['hard kick','soft kick'],0],['We can change the shape of',['clay','a rock'],0]])),
+  pg('Push and Pull Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain what forces do and how friction works.',
+   CH('A. True or false? Circle.',[['Friction slows moving things down.',0],['A ball rolls further on grass than on a smooth floor.',1],['Opening a zip is a pull.',0],['Magnets can push and pull.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ayan says: "Ice is slippery because it has lots of friction."',1],['Mina says: "Kicking a ball changes its speed."',0],['Saad says: "A tyre has bumps to give grip."',0]],YN),
+   SO('C. Sort them. More friction or less friction?',['More friction','Less friction'],['carpet','ice','sandpaper','glass','grass','polished floor'],[0,1,0,1,0,1]),
+   WR('D. Plan a fair test: on which floor does a toy car roll furthest? What will you keep the same?',['I will keep ______________________ the same.'])),
+  pg('Topic Test: Push and Pull (1)','A grown-up reads the instructions and marks the test out of 20.','Check pushes and pulls.',
+   SC(20,10,16),
+   CP('1. Push or pull? Circle. (6 marks)',[['shopping-cart','a trolley',0],['kite','a kite string',1],['soccer-ball','kicking a ball',0],['door','opening a drawer',1],['playground-slide','a friend on a swing',0],['bucket','a bucket from a well',1]],PP),
+   BK(['force','faster','stop','shape']),
+   F('2. Use the words in the box. (4 marks)',['A push or a pull is a {{force}}.','A harder kick makes the ball go {{faster}}.','Brakes help a bicycle {{stop}}.','Squeezing dough changes its {{shape}}.'],1)),
+  pg('Topic Test: Push and Pull (2)','Add up your marks from both pages.','Check what forces do and friction.',
+   CH('3. What did the force change? Circle. (4 marks)',[['A goalkeeper catches the ball.',['speed','shape'],0],['You squash clay.',['shape','direction'],0],['A bat hits the ball to the side.',['direction','shape'],0],['You push a cart harder.',['speed','shape'],0]]),
+   CH('4. True or false? Circle. (6 marks)',[['Friction slows things down.',0],['Ice has lots of friction.',1],['Rough surfaces have more friction.',0],['A force can change the shape of things.',0],['Things move on their own with no force.',1],['Shoes with grip help us not slip.',0]],TF),
+   DR('Draw yourself pushing or pulling something. (no marks)',80),
+   HOW),
+  pg('Word Mat: Push and Pull','Keep this mat on the table. Read the words together.','Know the key words and facts about forces.',
+   CN(['shopping-cart','soccer-ball'],'<b>push</b>: moves a thing away from you · trolley, swing, kick','Push'),
+   CN(['kite','door'],'<b>pull</b>: moves a thing towards you · kite string, drawer, tug of war','Pull'),
+   CN(['cricket-game','soccer-ball'],'Forces make things <b>start</b>, <b>speed up</b>, <b>slow down</b>, <b>stop</b>, <b>change direction</b> and <b>change shape</b>.','What forces do'),
+   CN(['ice-skate','running-shoe'],'<b>friction</b> slows things down · rough: more friction · smooth: less friction','Friction'),
+   NO('<b>Rough</b>: carpet, grass, sandpaper, gravel · <b>Smooth</b>: ice, glass, polished floor, slide'),
+   BK(['force','push','pull','speed','direction','shape','friction','grip']),
+   DR('Draw yourself pushing or pulling something.',80))]);
+});

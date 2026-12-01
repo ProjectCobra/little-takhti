@@ -229,9 +229,9 @@
   "id": "g1-social-my-family-song",
   "res": "social-t1",
   "title": "My Family Song",
-  "desc": "Sing along with Takhti and learn family words in English and Urdu: Ammi, Abbu, Bhai and Behan, Dadi, Dada, Nani and Nana, Chacha and Khala. Find out what a joint family is, sing about helping at home, and shout the answers in the quiz.",
-  "dur": "3:07",
-  "secs": 187,
+  "desc": "Sing along with Takhti and meet the people in your family: mother, father, brother and sister, your grandmothers and grandfathers on your father's side and your mother's side, and your uncle and aunt. Find out what a joint family is, sing about helping at home, and shout the answers in the quiz.",
+  "dur": "3:13",
+  "secs": 193,
   "mp4": "videos/g1-social-my-family-song.mp4",
   "poster": "videos/g1-social-my-family-song.jpg",
   "yt": "",
@@ -242,35 +242,35 @@
     "The song"
    ],
    [
-    "0:10",
-    "Ammi, Abbu, Bhai, Behan"
+    "0:06",
+    "Mother, father, brother, sister"
    ],
    [
-    "0:23",
-    "Dadi, Dada, Nani, Nana"
+    "0:22",
+    "Grandparents"
    ],
    [
-    "0:34",
-    "Chacha and Khala"
+    "0:38",
+    "Uncle and aunt"
    ],
    [
-    "0:45",
+    "0:54",
     "Sing along"
    ],
    [
-    "1:02",
+    "1:10",
     "Joint family"
    ],
    [
-    "1:30",
+    "1:42",
     "Helping at home"
    ],
    [
-    "1:47",
+    "1:54",
     "Quiz"
    ],
    [
-    "2:39",
+    "2:46",
     "Sing along"
    ]
   ]

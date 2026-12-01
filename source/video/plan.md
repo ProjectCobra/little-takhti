@@ -11,7 +11,7 @@ Status: todo, lyrics, song, rendered, review, posted.
 - 2026-11-26 | Grade 3 | History | g3-history-t1 Mesopotamia | setting: mesopotamia (riverside with a ziggurat, palms and mud-brick houses) | song 6c0ae148; Flow sang the Q1 and Q3 answers straight away, so 8 s tick-tock breaks from the Q2 break were spliced in (lessons/g3-history-t1-song/song-timer.m4a) | posted 27 Nov
 - 2026-11-27 | Nursery | General Knowledge | nursery-gk-t1 My body | lyrics written 26 Nov evening (no Nursery subject done yet; GK picked as no grade has had a GK song) | setting: park (sunny lawn with trees, birds and flower beds) | song da4a9fbb; Flow sang the Q3 answer straight away, so an 8 s tick-tock break from the Q1 break was spliced in (lessons/nursery-gk-t1-song/song-timer.m4a) | approved 30 Nov ("post"), posted 30 Nov
 - 2026-11-30 | KG | English | kg-english-t1 Short vowel sounds | lyrics written 30 Nov (English picked: no grade has had an English song yet) | setting: classroom suggested (new background needed) | setting: classroom (new bg-classroom: sunny classroom with chalkboard, bunting, small desks; no rays or fireflies) | song 3465d6d7 (1 Dec); Flow sang the stage directions ("seven second extended instrumental tick tock timer break no singing") in all three quiz breaks, so those words were cut and instrumental breaks from the Q2 break spliced in (lessons/kg-english-t1-song/song-timer.m4a) | rendered and sent for review 1 Dec | approved 1 Dec ("post"), posted 1 Dec | Sumbul then asked for vowel-initial main words (insect, octopus) instead of pig and dog, and to replace the posts on every channel: v2 lyrics written 1 Dec; once v2 is posted, delete the v1 video, Short and Instagram reel
-- 2026-12-01 | Grade 1 | Social Studies | social-t1 My family | lyrics written 1 Dec (Social Studies picked: no grade has had a Social Studies song yet) | setting: home suggested (new bg-home: cosy living room needed)
+- 2026-12-01 | Grade 1 | Social Studies | social-t1 My family | lyrics written 1 Dec (Social Studies picked: no grade has had a Social Studies song yet) | setting: home suggested (new bg-home: cosy living room needed) | song 94f7d322 (1 Dec)
 
 ## Nursery
 
@@ -221,7 +221,7 @@ Status: todo, lyrics, song, rendered, review, posted.
 
 | Topic | Id | Status | Site | YouTube | Short | Instagram |
 |---|---|---|---|---|---|---|
-| Family | social-t1 | lyrics |  |  |  |  |
+| Family | social-t1 | song (flow 94f7d322, 2:55 take; other take 0a6852f0) |  |  |  |  |
 | Feelings | social-t2 | todo |  |  |  |  |
 | House rules | social-t3 | todo |  |  |  |  |
 | My school | social-t4 | todo |  |  |  |  |

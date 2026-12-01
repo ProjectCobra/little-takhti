@@ -2923,3 +2923,187 @@ DEPTH.push(({addPages})=>{const S='g3-urdu';
    NO('<b>مترادف</b>: ایک جیسے معنی (خشک، سوکھا) · <b>متضاد</b>: الٹے معنی (صبح، شام)<br><b>مرکزی خیال</b>: عبارت کی سب سے اہم بات · <b>عنوان</b>: عبارت کا نام'),
    BK(['عبارت','سوال','جواب','مرکزی خیال','عنوان','مترادف','متضاد','واحد','جمع']))]);
 });
+
+/* D69: Grade 3 Science topics 1 to 4 (The human body; Forces and magnets; States of matter; Life cycles).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const ORG=['brain','heart','lungs','stomach'],SLG=['solid','liquid','gas'];
+
+ /* ---- Topic 1: The human body ---- */
+ mo(1,'Organs and Their Jobs',
+  CN(['brain','red-heart','lungs'],'An <b>organ</b> is a body part with a special job. Organs work together to keep us alive.','Organs work together'),
+  CP('B. Which organ is talking? Circle.',[['brain','"I help you think and remember."',0],['red-heart','"I pump blood all round your body."',1],['lungs','"I take in fresh air."',2],['pot-of-food','"I break down your lunch."',3]],ORG));
+ mo(2,'Healthy or Unhealthy?',
+  CN(['person-running','sleeping-face','potable-water','soap'],'Five keys to good health: a <b>balanced diet</b>, <b>exercise</b> every day, plenty of <b>sleep</b>, clean <b>water</b> and good <b>hygiene</b>.','Keys to good health'),
+  MA('B. Match the habit to how it helps. Write the letter in the box.',['exercise','sleep','washing hands','drinking water','eating vegetables'],['makes the heart strong','lets the body rest','stops germs spreading','keeps the body working well','helps fight illness']),
+  WR('C. Write one healthy habit you will try this week.',[L]));
+ mo(3,'Body Facts',
+  CN(['bone','person-running'],'<b>Muscles</b> are joined to bones. A muscle can only <b>pull</b>, so muscles work in <b>pairs</b>.','Bones and muscles'),
+  BK(['joint','skull','ribs','spine']),
+  F('B. Use the words in the box.',['The place where two bones meet is a {{joint}}.','The {{spine}} is also called the backbone.','The {{ribs}} protect the heart and lungs.','The {{skull}} protects the brain.'],1),
+  CH('C. True or false? Circle.',[['Muscles push bones.',1],['The heart is a muscle.',0]],TF));
+ addPages(S,'The human body',[
+  pg('Human Body Warm-up ★','Start here if this topic is new. Point to each part on your own body.','Name the main organs and what they do.',
+   CN(['person'],'Our body has parts we can see, like eyes, hands and feet. Inside are <b>organs</b> like the brain, heart, lungs and stomach, and <b>bones</b> that hold us up.','Inside our body'),
+   CP('A. Name the organ. Circle.',[['brain','I think with it.',0],['red-heart','It beats in my chest.',1],['lungs','I breathe with them.',2]],['brain','heart','lungs']),
+   BK(['brain','heart','lungs','bones']),
+   F('B. Use the words in the box.',['I think with my {{brain}}.','My {{heart}} pumps blood.','I breathe with my {{lungs}}.','My {{bones}} hold me up.'],1),
+   CH('C. Healthy or unhealthy? Circle.',[['brushing teeth',0],['eating sweets all day',1],['playing outside',0],['going to bed very late',1]],['healthy','unhealthy'])),
+  pg('Human Body Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how organs, bones and muscles work together.',
+   CH('A. True or false? Circle.',[['A newborn baby has more bones than an adult.',0],['The lungs pump blood round the body.',1],['Muscles work in pairs.',0],['The stomach is protected by the skull.',1],['Your heart beats faster when you run.',0]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['heart','lungs','skull'],2],['',['spine','ribs','stomach'],2],['',['sleep','exercise','sweets'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Hamza says: "My muscles push my arm straight."',1],['Sara says: "The ribs keep my heart safe."',0],['Umar says: "Water helps my body work well."',0]],YN),
+   WR('D. Why does your heart beat faster when you run? Use the word blood.',[L,L])),
+  pg('Topic Test: The Human Body (1)','A grown-up reads the instructions and marks the test out of 20.','Check organs and bones.',
+   SC(20,10,16),
+   MA('1. Match the organ to its job. Write the letter in the box. (5 marks)',['brain','heart','lungs','stomach','skeleton'],['controls the body','pumps blood','take in air','breaks down food','holds the body up']),
+   SO('2. Sort them. Is it an organ or a bone? (6 marks)',['Organ','Bone'],['heart','skull','lungs','spine','stomach','ribs'],[0,1,0,1,0,1])),
+  pg('Topic Test: The Human Body (2)','Add up your marks from both pages.','Check muscles, joints and healthy habits.',
+   CH('3. True or false? Circle. (5 marks)',[['Muscles can only pull.',0],['The skull protects the lungs.',1],['Exercise makes the heart stronger.',0],['A knee is a joint.',0],['We do not need sleep to grow.',1]],TF),
+   BK(['skeleton','joint','hygiene','muscles']),
+   F('4. Use the words in the box. (4 marks)',['All our bones together make the {{skeleton}}.','Two bones meet at a {{joint}}.','Keeping clean is called {{hygiene}}.','{{muscles}} pull on bones to move them.'],1),
+   HOW),
+  pg('Word Mat: The Human Body','Keep this mat on the table. Read the words together.','Know the key words and facts about the human body.',
+   CN(['brain','red-heart','lungs'],'<b>brain</b>: controls the body · <b>heart</b>: pumps blood · <b>lungs</b>: take in air · <b>stomach</b>: breaks down food','Organs'),
+   CN(['bone','x-ray'],'<b>skeleton</b>: about 206 bones in an adult · <b>skull</b> protects the brain · <b>ribs</b> protect the heart and lungs · <b>spine</b> (backbone) holds us up','Skeleton'),
+   CN(['person-running'],'<b>muscles</b> are joined to bones and pull them · they work in <b>pairs</b> · bones meet at <b>joints</b>: elbow, knee, shoulder, hip','Muscles and joints'),
+   NO('<b>Keys to good health</b>: balanced diet · exercise · sleep · clean water · hygiene<br><b>Did you know?</b> The heart is a muscle that never stops working.'),
+   BK(['organ','brain','heart','lungs','stomach','skeleton','skull','ribs','spine','muscle','joint','hygiene']),
+   DR('Draw a body outline. Draw and label the brain, heart and lungs.',80))]);
+
+ /* ---- Topic 2: Forces and magnets ---- */
+ mo(4,'Push or Pull?',
+  CN(['soccer-ball','kite'],'A <b>force</b> is a push or a pull. Forces can start, stop, speed up, slow down, turn or squash things.','What forces do'),
+  CH('B. What does the force do? Circle.',[['A goalkeeper catches the ball.',['stops it','changes its shape'],0],['You squeeze a lump of clay.',['changes its shape','makes it faster'],0]]),
+  CP('C. Push or pull? Circle.',[['shopping-cart','moving a trolley in front of you',0],['tractor','a tractor towing a trailer',1],['fishing-pole','reeling in a fish',1],['bicycle','pressing the pedals',0]],['push','pull']));
+ mo(5,'Magnetic or Not?',
+  CN(['magnet','paperclip'],'A <b>magnet</b> attracts things made of <b>iron</b> or <b>steel</b>, and a few other metals like nickel. Most metals, like aluminium, copper, gold and silver, are <b>not</b> magnetic. Wood, plastic, glass and paper are not magnetic either.','Magnetic materials'),
+  CP('B. Will a magnet pick it up? Circle.',[['paperclip','a steel paper clip',0],['safety-pin','a steel safety pin',0],['nut-and-bolt','an iron bolt',0],['pencil','a wooden pencil',1],['soccer-ball','a rubber ball',1],['page-with-curl','a sheet of paper',1]],YN));
+ mo(6,'Magnet Facts',
+  CN(['magnet','compass'],'Every magnet has a <b>north pole</b> (N) and a <b>south pole</b> (S). <b>Like</b> poles (N and N, S and S) <b>repel</b>: they push apart. <b>Unlike</b> poles (N and S) <b>attract</b>: they pull together.','Poles'),
+  NO('Hamza tested three magnets. He counted how many paper clips each one held in a chain.'),
+  TB([['Magnet A','4'],['Magnet B','9'],['Magnet C','6']],['Magnet','Paper clips held']),
+  CH('B. Answer about Hamza\'s test.',[['Which magnet is the strongest?',['A','B','C'],1],['Which magnet is the weakest?',['A','B','C'],0]]));
+ addPages(S,'Forces and magnets',[
+  pg('Forces and Magnets Warm-up ★','Start here if this topic is new. Push and pull a toy car with a grown-up.','Spot pushes and pulls and test what a magnet picks up.',
+   CN(['shopping-cart','kite'],'A <b>push</b> moves something away from you. A <b>pull</b> moves something towards you.','Push and pull'),
+   CH('A. Push or pull? Circle.',[['kicking a ball',0],['pulling up socks',1],['closing a door',0],['pulling a wagon',1]],['push','pull']),
+   CP('B. Does a magnet pick it up? Circle.',[['paperclip','a paper clip',0],['pencil','a pencil',1],['safety-pin','a pin',0],['crayon','a crayon',1]],YN),
+   BK(['force','magnet','iron']),
+   F('C. Use the words in the box.',['A push or a pull is a {{force}}.','A {{magnet}} pulls paper clips.','Magnets attract {{iron}}.'],1)),
+  pg('Forces and Magnets Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain forces, friction and magnetic poles.',
+   CN(['running-shoe','ice-skate'],'<b>Friction</b> is a force that slows moving things. Rough surfaces (carpet, grass) make a lot of friction. Smooth surfaces (ice, polished floor) make little friction.','Friction'),
+   CH('A. True or false? Circle.',[['All shiny metals are magnetic.',1],['Friction helps us walk without slipping.',0],['Two south poles pull together.',1],['A ball rolls further on carpet than on tiles.',1]],TF),
+   CH('B. Which surface has the most friction? Circle.',[['',['ice','sandpaper','glass'],1],['',['grass','polished floor','ice'],0]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Aiza says: "A foil wrapper is not magnetic."',0],['Zain says: "N and N poles attract."',1]],YN),
+   WR('D. Why do football boots have studs on the bottom?',[L,L])),
+  pg('Topic Test: Forces and Magnets (1)','A grown-up reads the instructions and marks the test out of 20.','Check pushes, pulls and magnetic materials.',
+   SC(20,10,16),
+   CH('1. Push or pull? Circle. (4 marks)',[['opening a drawer',1],['throwing a ball',0],['pulling a rope',1],['pushing a pram',0]],['push','pull']),
+   SO('2. Sort the objects. (6 marks)',['Magnetic','Not magnetic'],['iron nail','plastic ruler','steel pin','glass marble','paper clip','wooden block'],[0,1,0,1,0,1])),
+  pg('Topic Test: Forces and Magnets (2)','Add up your marks from both pages.','Check poles, friction and what forces do.',
+   CH('3. Attract or repel? Circle. (4 marks)',[['N and N',1],['N and S',0],['S and S',1],['S and N',0]],['attract','repel']),
+   CH('4. What does the force do? Circle. (2 marks)',[['You stamp on a can.',['changes its shape','makes it faster'],0],['A fielder stops the ball.',['stops it','changes its shape'],0]]),
+   BK(['friction','repel','poles','force']),
+   F('5. Use the words in the box. (4 marks)',['A magnet has two {{poles}}.','Like poles {{repel}}.','{{friction}} slows a rolling ball.','A push or a pull is a {{force}}.'],1),
+   HOW),
+  pg('Word Mat: Forces and Magnets','Keep this mat on the table. Read the words together.','Know the key words and facts about forces and magnets.',
+   CN(['shopping-cart','fishing-pole'],'<b>force</b>: a push or a pull · forces make things start, stop, speed up, slow down, turn or change shape','Forces'),
+   CN(['running-shoe','ice-skate'],'<b>friction</b>: a force that slows moving things · rough surfaces: more friction · smooth surfaces: less friction','Friction'),
+   CN(['magnet','paperclip'],'<b>magnetic</b>: iron, steel, nickel · <b>not magnetic</b>: wood, plastic, glass, paper, rubber, aluminium, copper','Magnets'),
+   NO('<b>Poles</b>: N and S · like poles <b>repel</b> (N+N, S+S) · unlike poles <b>attract</b> (N+S)<br><b>Uses of magnets</b>: compass, fridge door, toys, sorting cans for recycling'),
+   BK(['force','push','pull','friction','magnet','attract','repel','pole','north','south']),
+   DR('Draw two magnets that attract. Label the poles N and S.',80))]);
+
+ /* ---- Topic 3: States of matter ---- */
+ mo(7,'Solid, Liquid or Gas?',
+  CN(['ice','droplet','wind-face'],'Everything around us is made of <b>matter</b>. Matter can be a <b>solid</b>, a <b>liquid</b> or a <b>gas</b>. These are the three states of matter.','Three states'),
+  CP('B. Solid, liquid or gas? Circle.',[['rock','a rock',0],['glass-of-milk','milk',1],['balloon','the air in a balloon',2],['ice','an ice cube',0],['droplet','rain',1],['bubbles','the air in bubbles',2]],SLG));
+ mo(8,'Changing State',
+  CN(['fire','snowflake'],'<b>Heating</b> turns a solid into a liquid (<b>melting</b>) and a liquid into a gas (<b>evaporating</b> or <b>boiling</b>). <b>Cooling</b> turns a gas into a liquid (<b>condensing</b>) and a liquid into a solid (<b>freezing</b>).','Heating and cooling'),
+  CH('B. Heating or cooling? Circle.',[['butter melting in a hot pan',0],['water turning to ice in the freezer',1]],['heating','cooling']),
+  BK(['evaporates','condenses']),
+  F('C. Use the words in the box.',['A puddle {{evaporates}} on a sunny day.','Water vapour {{condenses}} on a cold mirror.'],1));
+ mo(9,'Properties',
+  CN(['rock','glass-of-milk','balloon'],'<b>Solids</b> keep their own shape. <b>Liquids</b> flow and take the shape of their container. <b>Gases</b> spread out to fill any space, and most gases cannot be seen.','Properties of matter'),
+  CH('B. Solid, liquid or gas? Circle.',[['It can be poured.',1],['It keeps its own shape.',0],['It fills the whole room.',2],['It can be squashed into a small space.',2],['It takes the shape of a cup.',1]],SLG),
+  WR('C. Name one solid, one liquid and one gas in your kitchen.',['Solid: ____________  Liquid: ____________  Gas: ____________']));
+ addPages(S,'States of matter',[
+  pg('States of Matter Warm-up ★','Start here if this topic is new. Look at ice, water and the air in a balloon with a grown-up.','Sort simple things into solid, liquid and gas.',
+   CN(['ice','droplet','balloon'],'Ice is a <b>solid</b>. Water is a <b>liquid</b>. The air in a balloon is a <b>gas</b>.','Solid, liquid, gas'),
+   CP('A. Solid, liquid or gas? Circle.',[['rock','a stone',0],['glass-of-milk','milk',1],['wind-face','air',2],['books','a book',0],['droplet','water',1],['balloon','the air in a balloon',2]],SLG),
+   BK(['melts','freezes','pour']),
+   F('B. Use the words in the box.',['Ice cream {{melts}} in the sun.','Water {{freezes}} into ice.','We can {{pour}} a liquid.'],1)),
+  pg('States of Matter Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain changes of state and tricky materials.',
+   CH('A. True or false? Circle.',[['When water boils it turns into a gas.',0],['Melting needs cooling.',1],['Water vapour is a gas we cannot see.',0],['Clouds form when water vapour cools and condenses.',0]],TF),
+   CN(['sun','cloud','cloud-with-rain'],'The <b>water cycle</b>: the Sun heats the sea, vapour rises, cools into clouds and falls as rain.','The water cycle'),
+   BK(['evaporates','condenses','falls']),
+   F('B. Use the words in the box.',['The Sun warms the sea and water {{evaporates}}.','High up, the vapour cools and {{condenses}} into clouds.','Rain {{falls}} back down to the ground.'],1),
+   WR('C. Why do wet clothes dry faster on a hot, windy day?',[L,L])),
+  pg('Topic Test: States of Matter (1)','A grown-up reads the instructions and marks the test out of 20.','Check sorting solids, liquids and gases.',
+   SC(20,10,16),
+   SO('1. Sort them. (9 marks)',['Solid','Liquid','Gas'],['brick','juice','steam','coin','oil','air','pencil','milk','smoke'],[0,1,2,0,1,2,0,1,2]),
+   CH('2. Circle the answer. (3 marks)',[['Which keeps its own shape?',['solid','liquid','gas'],0],['Which spreads out to fill a room?',['solid','liquid','gas'],2],['Which takes the shape of its container but can be poured?',['solid','liquid','gas'],1]])),
+  pg('Topic Test: States of Matter (2)','Add up your marks from both pages.','Check melting, freezing, evaporating and condensing.',
+   CH('3. Heating or cooling? Circle. (4 marks)',[['ice melting',0],['juice freezing into a lolly',1],['a puddle drying up',0],['steam turning to drops on a lid',1]],['heating','cooling']),
+   BK(['melting','freezing','evaporating','condensing']),
+   F('4. Name the change. Use the words in the box. (4 marks)',['solid to liquid: {{melting}}','liquid to solid: {{freezing}}','liquid to gas: {{evaporating}}','gas to liquid: {{condensing}}'],2),
+   HOW),
+  pg('Word Mat: States of Matter','Keep this mat on the table. Read the words together.','Know the key words and facts about solids, liquids and gases.',
+   CN(['rock','ice'],'<b>solid</b>: keeps its shape · can be held · stone, wood, ice, coin','Solid'),
+   CN(['droplet','glass-of-milk'],'<b>liquid</b>: flows · takes the shape of its container · water, milk, oil, juice','Liquid'),
+   CN(['balloon','wind-face'],'<b>gas</b>: spreads out to fill any space · often invisible · air, steam, water vapour','Gas'),
+   NO('<b>Changes of state</b>: solid → liquid: <b>melting</b> · liquid → solid: <b>freezing</b> · liquid → gas: <b>evaporating</b> (or boiling) · gas → liquid: <b>condensing</b><br><b>Water</b> melts at 0 °C and boils at 100 °C'),
+   BK(['matter','solid','liquid','gas','melt','freeze','evaporate','condense','boil','vapour']),
+   DR('Draw water as a solid, a liquid and a gas. Label each one.',80))]);
+
+ /* ---- Topic 4: Life cycles ---- */
+ mo(10,'Butterfly Life Cycle',
+  CN(['egg','bug','butterfly'],'A butterfly\'s body changes shape completely as it grows. This is called <b>metamorphosis</b>. egg → caterpillar (larva) → pupa (chrysalis) → adult butterfly → eggs again.','Metamorphosis'),
+  BK(['egg','caterpillar','pupa','butterfly']),
+  CY('B. Label the stages. Use the words in the box.',[['egg','{{egg}}'],['bug','{{caterpillar}}'],['leaf-fluttering-in-wind','{{pupa}}'],['butterfly','{{butterfly}}']],1),
+  CH('C. Which stage? Circle.',[['It eats leaves and grows very fast.',['caterpillar','pupa'],0],['It does not eat. Its body changes inside a case.',['pupa','egg'],0],['It drinks nectar and lays eggs.',['butterfly','caterpillar'],0],['It is laid on a leaf.',['egg','pupa'],0]]));
+ mo(11,'Frog Life Cycle',
+  CN(['frog','water-wave'],'Frogs are <b>amphibians</b>. They start life in water and later live on land and in water. A tadpole breathes with <b>gills</b>. An adult frog breathes with <b>lungs</b> and through its skin.','Amphibians'),
+  CY('B. Number the frog life cycle 1 to 4.',[['frog','{{4}} adult frog'],['egg','{{1}} frogspawn (eggs)'],['fish','{{2}} tadpole'],['frog','{{3}} froglet']],1),
+  CH('C. True or false? Circle.',[['A tadpole lives on dry land.',1]],TF));
+ mo(12,'Plant Life Cycle',
+  CN(['tulip','honeybee'],'seed → <b>germination</b> → seedling → adult plant → flower → <b>pollination</b> (bees and wind carry pollen) → fruit with seeds → <b>seed dispersal</b> (seeds are spread to new places).','A flowering plant'),
+  CH('B. How is the seed spread? Circle.',[['a dandelion seed with fluffy hairs',['wind','animals'],0],['a coconut floating in the sea',['water','wind'],0],['a mango seed dropped by a parrot',['animals','water'],0]]),
+  BK(['germination','pollination','dispersal']),
+  F('C. Use the words in the box.',['When a seed starts to grow, it is called {{germination}}.','When bees carry pollen between flowers, it is called {{pollination}}.','When seeds are spread to new places, it is called seed {{dispersal}}.'],1));
+ addPages(S,'Life cycles',[
+  pg('Life Cycles Warm-up ★','Start here if this topic is new. Look at baby photos and talk about how living things grow.','Order simple life cycles.',
+   CN(['hatching-chick','chicken'],'All living things are born, <b>grow</b>, have young and die. This is a <b>life cycle</b>. A chick hatches from an egg and grows into a hen.','Living things grow'),
+   CY('A. Number the hen\'s life cycle 1 to 3.',[['chicken','{{3}} hen'],['egg','{{1}} egg'],['hatching-chick','{{2}} chick']],1),
+   CH('B. Who grows into who? Circle.',[['A caterpillar grows into a',['butterfly','bee'],0],['A tadpole grows into a',['frog','fish'],0],['A seed grows into a',['plant','stone'],0],['A baby grows into an',['adult','animal'],0]]),
+   BK(['egg','grow','seed']),
+   F('C. Use the words in the box.',['A frog lays an {{egg}} in water.','All living things {{grow}}.','A plant grows from a {{seed}}.'],1)),
+  pg('Life Cycles Challenge ★★★','Read each question on your own first. A grown-up can help.','Compare life cycles and explain each stage.',
+   CH('A. True or false? Circle.',[['A baby lizard looks like a small adult lizard.',0],['A caterpillar looks like a small butterfly.',1],['A tadpole breathes with gills.',0],['A pupa eats lots of leaves.',1]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['Has a pupa stage:',['butterfly','frog'],1],['Gives birth to live young:',['goat','hen'],1]]),
+   CY('C. The human life cycle. Number the stages 1 to 5.',[['baby','{{1}} baby'],['old-man','{{5}} old age'],['child','{{2}} child'],['man','{{4}} adult'],['boy','{{3}} teenager']]),
+   WR('D. How is a butterfly\'s life cycle different from a dog\'s?',[L,L])),
+  pg('Topic Test: Life Cycles (1)','A grown-up reads the instructions and marks the test out of 20.','Check the butterfly and frog life cycles.',
+   SC(20,10,16),
+   CY('1. Number the butterfly life cycle 1 to 4. (4 marks)',[['butterfly','{{4}} butterfly'],['leaf-fluttering-in-wind','{{3}} pupa'],['egg','{{1}} egg'],['bug','{{2}} caterpillar']]),
+   CY('2. Number the frog life cycle 1 to 4. (4 marks)',[['frog','{{3}} froglet'],['egg','{{1}} frogspawn'],['frog','{{4}} frog'],['fish','{{2}} tadpole']]),
+   CH('3. Circle the answer. (3 marks)',[['A young butterfly is called a',['caterpillar','tadpole'],0],['A frog is an',['amphibian','insect'],0],['The change from caterpillar to butterfly is',['metamorphosis','germination'],0]])),
+  pg('Topic Test: Life Cycles (2)','Add up your marks from both pages.','Check the plant life cycle and comparing life cycles.',
+   MA('4. Match the word to its meaning. Write the letter in the box. (4 marks)',['germination','pollination','seed dispersal','fruit'],['a seed starts to grow','pollen is carried to a flower','seeds are spread to new places','keeps the seeds safe']),
+   CH('5. True or false? Circle. (5 marks)',[['Every living thing has a life cycle.',0],['A seedling is a young plant.',0],['A tadpole lives on land.',1],['A hen gives birth to live chicks.',1],['A pupa does not eat.',0]],TF),
+   HOW),
+  pg('Word Mat: Life Cycles','Keep this mat on the table. Read the words together.','Know the key words and facts about life cycles.',
+   CN(['egg','bug','butterfly'],'<b>butterfly</b>: egg → caterpillar (larva) → pupa (chrysalis) → butterfly · this change is <b>metamorphosis</b>','Insect'),
+   CN(['egg','fish','frog'],'<b>frog</b>: frogspawn → tadpole → froglet → frog · frogs are <b>amphibians</b>','Amphibian'),
+   CN(['seedling','tulip','red-apple'],'<b>plant</b>: seed → germination → seedling → adult plant → flower → pollination → fruit → seed dispersal','Flowering plant'),
+   NO('<b>Birds</b>: egg → chick → adult · <b>Mammals</b> (cow, cat, people): live young → young → adult<br><b>Every life cycle</b>: born · grow · have young · die'),
+   BK(['life cycle','metamorphosis','larva','pupa','amphibian','tadpole','germination','pollination','dispersal','mammal']),
+   DR('Draw the life cycle of a butterfly in a circle with arrows.',80))]);
+});

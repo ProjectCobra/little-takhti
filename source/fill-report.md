@@ -1288,87 +1288,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.35 Winter around the world / Winter Sums
 - p80 0.43 Winter around the world / Postcard from Winter
 
-## g3-science (79 pages)
-- p1 0.30 The human body / Organs and Their Jobs
-- p2 0.30 The human body / Healthy or Unhealthy?
-- p3 0.31 The human body / Body Facts
-- p4 0.30 Forces and magnets / Push or Pull?
-- p5 0.30 Forces and magnets / Magnetic or Not?
-- p6 0.25 Forces and magnets / Magnet Facts
-- p7 0.26 States of matter / Solid, Liquid or Gas?
-- p8 0.37 States of matter / Changing State
-- p9 0.20 States of matter / Properties
-- p10 0.19 Life cycles / Butterfly Life Cycle
-- p11 0.26 Life cycles / Frog Life Cycle
-- p12 0.30 Life cycles / Plant Life Cycle
-- p13 0.36 Natural resources / Natural or Man-made?
-- p14 0.31 Natural resources / The 3 Rs
-- p15 0.31 Natural resources / Pollution
-- p16 0.31 The Sun and shadows / The Solar System
-- p17 0.25 The Sun and shadows / Shadows
-- p18 0.19 The Sun and shadows / Directions
-- p19 0.30 Habitats and adaptation / Habitats
-- p20 0.25 Habitats and adaptation / Adaptations
-- p21 0.15 Habitats and adaptation / Protect Habitats
-- p22 0.25 Electricity and safety / Uses Electricity?
-- p23 0.26 Electricity and safety / Circuits
-- p24 0.20 Electricity and safety / Be Safe
-- p25 0.30 Simple machines / Which Machine?
-- p26 0.15 Simple machines / Why Use Machines?
-- p27 0.09 Simple machines / Find Machines
-- p28 0.25 Rocks and soil / Kinds of Rock
-- p29 0.26 Rocks and soil / Soil
-- p30 0.14 Rocks and soil / Soil Test
-- p31 0.43 Food chains / Energy from the Sun
-- p32 0.42 Food chains / Producers and Consumers
-- p33 0.42 Food chains / Follow the Arrows
-- p34 0.40 Food chains / Herbivores, Carnivores, Omnivores
-- p35 0.45 Food chains / Predator and Prey
-- p36 0.22 Food chains / Build a Chain
-- p37 0.60 Food chains / Decomposers
-- p38 0.36 Food chains / What If?
-- p39 0.32 Food chains / Food Chain Maths
-- p40 0.48 Food chains / My Food Chain
-- p41 0.43 Teeth and digestion / Why We Have Teeth
-- p42 0.50 Teeth and digestion / Three Kinds of Teeth
-- p43 0.53 Teeth and digestion / Inside a Tooth
-- p44 0.46 Teeth and digestion / Caring for Teeth
-- p45 0.43 Teeth and digestion / What Is Digestion?
-- p47 0.40 Teeth and digestion / Parts and Their Jobs
-- p48 0.49 Teeth and digestion / Healthy Tummy
-- p49 0.54 Teeth and digestion / Body Maths
-- p50 0.45 Teeth and digestion / My Healthy Teeth Plan
-- p51 0.56 Light and reflection / Light Sources
-- p52 0.38 Light and reflection / Light Travels in Straight Lines
-- p53 0.52 Light and reflection / Let the Light Through
-- p54 0.44 Light and reflection / Shadows
-- p55 0.48 Light and reflection / Reflection
-- p56 0.44 Light and reflection / Mirror Images
-- p57 0.53 Light and reflection / Mirrors Help Us
-- p58 0.56 Light and reflection / How Light Bounces
-- p59 0.50 Light and reflection / Light Maths
-- p60 0.47 Light and reflection / Shadow Investigation
-- p61 0.51 Sound and vibration / Sound Is a Vibration
-- p62 0.40 Sound and vibration / What Vibrates?
-- p63 0.47 Sound and vibration / How Sound Travels
-- p64 0.71 Sound and vibration / How We Hear
-- p65 0.59 Sound and vibration / High and Low
-- p66 0.38 Sound and vibration / Loud and Soft
-- p67 0.44 Sound and vibration / String Telephone
-- p68 0.40 Sound and vibration / Protect Your Ears
-- p69 0.47 Sound and vibration / Sound Maths
-- p70 0.46 Sound and vibration / Make a Musical Instrument
-- p71 0.48 Earth and the Moon / Our Planet Earth
-- p72 0.49 Earth and the Moon / Day and Night
-- p73 0.50 Earth and the Moon / Light or Reflected Light?
-- p74 0.51 Earth and the Moon / Our Moon
-- p75 0.69 Earth and the Moon / Phases of the Moon
-- p76 0.34 Earth and the Moon / Earth, Moon or Both?
-- p77 0.66 Earth and the Moon / People on the Moon
-- p78 0.50 Earth and the Moon / Gravity
-- p79 0.58 Earth and the Moon / Space Maths
-- p80 0.41 Earth and the Moon / My Moon Diary
-
 ## g3-history (79 pages)
 - p1 0.31 Mesopotamia / Land Between Two Rivers
 - p2 0.30 Mesopotamia / Great Inventions
@@ -1529,6 +1448,81 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.53 Reading atlases / Using the Scale
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
+
+## g3-science (73 pages)
+- p13 0.36 Natural resources / Natural or Man-made?
+- p14 0.31 Natural resources / The 3 Rs
+- p15 0.31 Natural resources / Pollution
+- p16 0.31 The Sun and shadows / The Solar System
+- p17 0.25 The Sun and shadows / Shadows
+- p18 0.19 The Sun and shadows / Directions
+- p19 0.30 Habitats and adaptation / Habitats
+- p20 0.25 Habitats and adaptation / Adaptations
+- p21 0.15 Habitats and adaptation / Protect Habitats
+- p22 0.25 Electricity and safety / Uses Electricity?
+- p23 0.26 Electricity and safety / Circuits
+- p24 0.20 Electricity and safety / Be Safe
+- p25 0.30 Simple machines / Which Machine?
+- p26 0.15 Simple machines / Why Use Machines?
+- p27 0.09 Simple machines / Find Machines
+- p28 0.25 Rocks and soil / Kinds of Rock
+- p29 0.26 Rocks and soil / Soil
+- p30 0.14 Rocks and soil / Soil Test
+- p31 0.43 Food chains / Energy from the Sun
+- p32 0.42 Food chains / Producers and Consumers
+- p33 0.42 Food chains / Follow the Arrows
+- p34 0.40 Food chains / Herbivores, Carnivores, Omnivores
+- p35 0.45 Food chains / Predator and Prey
+- p36 0.22 Food chains / Build a Chain
+- p37 0.60 Food chains / Decomposers
+- p38 0.36 Food chains / What If?
+- p39 0.32 Food chains / Food Chain Maths
+- p40 0.48 Food chains / My Food Chain
+- p41 0.43 Teeth and digestion / Why We Have Teeth
+- p42 0.50 Teeth and digestion / Three Kinds of Teeth
+- p43 0.53 Teeth and digestion / Inside a Tooth
+- p44 0.46 Teeth and digestion / Caring for Teeth
+- p45 0.43 Teeth and digestion / What Is Digestion?
+- p47 0.40 Teeth and digestion / Parts and Their Jobs
+- p48 0.49 Teeth and digestion / Healthy Tummy
+- p49 0.54 Teeth and digestion / Body Maths
+- p50 0.45 Teeth and digestion / My Healthy Teeth Plan
+- p51 0.56 Light and reflection / Light Sources
+- p52 0.38 Light and reflection / Light Travels in Straight Lines
+- p53 0.52 Light and reflection / Let the Light Through
+- p54 0.44 Light and reflection / Shadows
+- p55 0.48 Light and reflection / Reflection
+- p56 0.44 Light and reflection / Mirror Images
+- p57 0.53 Light and reflection / Mirrors Help Us
+- p58 0.56 Light and reflection / How Light Bounces
+- p59 0.50 Light and reflection / Light Maths
+- p60 0.47 Light and reflection / Shadow Investigation
+- p61 0.51 Sound and vibration / Sound Is a Vibration
+- p62 0.40 Sound and vibration / What Vibrates?
+- p63 0.47 Sound and vibration / How Sound Travels
+- p64 0.71 Sound and vibration / How We Hear
+- p65 0.59 Sound and vibration / High and Low
+- p66 0.38 Sound and vibration / Loud and Soft
+- p67 0.44 Sound and vibration / String Telephone
+- p68 0.40 Sound and vibration / Protect Your Ears
+- p69 0.47 Sound and vibration / Sound Maths
+- p70 0.46 Sound and vibration / Make a Musical Instrument
+- p71 0.48 Earth and the Moon / Our Planet Earth
+- p72 0.49 Earth and the Moon / Day and Night
+- p73 0.50 Earth and the Moon / Light or Reflected Light?
+- p74 0.51 Earth and the Moon / Our Moon
+- p75 0.69 Earth and the Moon / Phases of the Moon
+- p76 0.34 Earth and the Moon / Earth, Moon or Both?
+- p77 0.66 Earth and the Moon / People on the Moon
+- p78 0.50 Earth and the Moon / Gravity
+- p79 0.58 Earth and the Moon / Space Maths
+- p80 0.41 Earth and the Moon / My Moon Diary
+- p93 0.71 The human body / Topic Test: The Human Body (1)
+- p94 0.70 The human body / Topic Test: The Human Body (2)
+- p98 0.69 Forces and magnets / Topic Test: Forces and Magnets (1)
+- p103 0.62 States of matter / Topic Test: States of Matter (1)
+- p104 0.55 States of matter / Topic Test: States of Matter (2)
+- p109 0.65 Life cycles / Topic Test: Life Cycles (2)
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

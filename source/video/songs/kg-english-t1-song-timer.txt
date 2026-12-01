@@ -1,2 +1,2 @@
-# Short Vowel Sounds Song (Little Takhti), spliced take for the video: Flow sang the stage directions in the three quiz breaks, so those words were cut and instrumental breaks from the Q2 break were spliced in.
+# Short Vowel Sounds Song (Little Takhti) v2, spliced take for the video: Flow take dc474545 sang the quiz answers straight away and left out the outro, so 7.9 s tick-tock breaks (from the v1 take's Q2 break) were added after each question and the v1 outro (website and app, bye bye friends) was joined on the end.
 https://raw.githubusercontent.com/ProjectCobra/little-takhti/videos/lessons/kg-english-t1-song/song-timer.m4a

@@ -2375,3 +2375,170 @@ DEPTH.push(({addPages})=>{const S='nursery-urdu';
    CN(['rainbow'],'بارش کے بعد دھوپ نکلے تو کبھی آسمان پر رنگوں کی کمان بنتی ہے۔ اسے دھنک کہتے ہیں۔','دھنک'),
    BK(['بادل','بارش','بوند','پانی','چھتری','سورج','دھوپ','گرم','سویرا','اندھیرا']))]);
 });
+
+/* D73: Nursery General Knowledge topics 1 to 4 (My body; Colours; Animals; Fruits and vegetables).
+   Same method as D21: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat. */
+DEPTH.push(({addPages})=>{const S='nursery-gk';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const FV=['fruit','vegetable'],FJ=['farm','jungle'];
+
+ /* ---- Topic 1: My body ---- */
+ mo(1,'My Five Senses',
+  CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'We have five senses. We see with our eyes, hear with our ears, smell with our nose, taste with our tongue and touch with our hands and skin.','Our five senses'),
+  CH('Listen. Which part helps? Circle.',[['I hear the bell.',['ears','nose'],0],['I see a kite.',['tongue','eyes'],1],['I smell a flower.',['nose','hands'],0],['I feel soft fur.',['ears','hands'],1]]));
+ mo(2,'How Many?',
+  CN(['eye','ear','nose','hand-with-fingers-splayed','footprints'],'Look at your body. Some parts come in twos: 2 eyes, 2 ears, 2 hands and 2 feet. Some parts we have only 1 of: 1 nose and 1 mouth.','One or two?'),
+  CH('One or two? Circle.',[['nose',['1','2'],0],['legs',['1','2'],1],['mouth',['1','2'],0],['feet',['1','2'],1],['head',['1','2'],0],['arms',['1','2'],1]]),
+  F('Count and write.',['fingers on two hands: {{10}}','toes on one foot: {{5}}'],2),
+  DR('Draw your hand. Count the fingers.',100));
+ mo(3,'Keeping Clean',
+  CP('What do we use to keep clean? Circle yes or no.',[['soap','soap',0],['lollipop','lollipop',1]],YN),
+  CY('Wash your hands. Say each step.',[['droplet','wet'],['soap','soap'],['bubbles','rub'],['hand-with-fingers-splayed','rinse and dry']]));
+ addPages(S,'My body',[
+  pg('My Body Warm-up ★','Start here if body words are new. Point to each part on yourself first.','Name the eyes, ears, nose, mouth, hands and feet with help.',
+   CN(['eye','ear','nose'],'This is my eye. This is my ear. This is my nose.','Touch and say'),
+   FP('A. Say the word. Trace the last letters.',[['eye','ey{{e}}'],['ear','ea{{r}}'],['nose','nos{{e}}'],['hand-with-fingers-splayed','han{{d}}']],2),
+   MA('B. Draw a line from the part to what it does.',['eyes','ears','nose'],['hear','see','smell']),
+   DR('C. Draw a face with 2 eyes, 1 nose and 1 mouth.',140)),
+  pg('My Body Challenge ★★★','A grown-up reads each question. Think carefully.','Use the five senses, count body parts and choose good habits.',
+   CH('A. True or false? Circle.',[['We hear with our nose.',1],['We have 2 eyes.',0],['We taste with our tongue.',0],['One hand has 4 fingers.',1],['We should brush our teeth at night.',0]],TF),
+   CH('B. Which sense do we use most? Circle.',[['Eating a sweet mango',['taste','hear'],0],['Listening to a song',['touch','hear'],1],['Looking at a rainbow',['see','smell'],0],['Feeling a soft teddy',['taste','touch'],1]]),
+   CH('C. Which one does not belong? Circle it.',[['',['eyes','ears','banana'],2],['',['soap','toothbrush','mud'],2],['',['hand','foot','kite'],2]]),
+   F('D. Count and write.',['2 hands have {{10}} fingers.','2 eyes and 2 ears make {{4}}.'],1)),
+  pg('Topic Test: My Body (1)','A grown-up reads each question and marks the test out of 20.','Check the five senses and counting body parts.',
+   SC(20,10,16),
+   CH('1. Which sense? Circle. (5 marks)',[['eyes',['see','hear'],0],['ears',['smell','hear'],1],['nose',['smell','taste'],0],['tongue',['touch','taste'],1],['hands',['touch','see'],0]]),
+   F('2. How many? Write the number. (5 marks)',['eyes: {{2}}','nose: {{1}}','ears: {{2}}','mouth: {{1}}','fingers on one hand: {{5}}'],2),
+   DR('Draw your face with 2 eyes, 2 ears, 1 nose and 1 mouth. (no marks)',190)),
+  pg('Topic Test: My Body (2)','Add up your marks from both pages.','Check good habits and naming body parts.',
+   CH('3. Good habit? Circle yes or no. (4 marks)',[['Washing hands before eating',0],['Biting nails',1],['Brushing teeth',0],['Eating with dirty hands',1]],YN),
+   MA('4. Draw a line. (4 marks)',['I see with my','I hear with my','I smell with my','I walk with my'],['eyes','ears','nose','legs']),
+   DR('5. Draw yourself washing your hands. (2 marks)',150),
+   HOW),
+  pg('Word Mat: My Body','Keep this mat on the table. Point to each picture, say the word and touch that part.','Know the names of body parts and the five senses.',
+   CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'eyes see · ears hear · nose smells · tongue tastes · hands touch','My five senses'),
+   CN(['soap','toothbrush','shower'],'We keep clean with soap and water. We brush our teeth in the morning and at night.','Keeping clean'),
+   NO('<span style="font-size:24px"><b>head</b> · <b>hair</b> · <b>eyes</b> · <b>ears</b> · <b>nose</b> · <b>mouth</b> · <b>teeth</b><br><b>arms</b> · <b>hands</b> · <b>fingers</b> · <b>legs</b> · <b>knees</b> · <b>feet</b> · <b>toes</b></span>'),
+   NO('<b>Count on me</b><br>1 head · 1 nose · 1 mouth · 2 eyes · 2 ears · 2 hands · 2 feet · 5 fingers on each hand · 10 toes'),
+   BK(['eyes','ears','nose','tongue','hands','see','hear','smell','taste','touch','clean']),
+   DR('Draw yourself. Label your eyes, nose and hands.',150))]);
+
+ /* ---- Topic 2: Colours ---- */
+ mo(4,'Colour Them Right',
+  CN(['red-apple','banana','leaf-fluttering-in-wind','blue-circle'],'Red, yellow, green and blue are colours all around us. A red apple, a yellow banana, a green leaf and the blue sky.','Colours around us'),
+  CO('Colour each one again.',[['star','purple'],['heart','red'],['square','yellow']]));
+ mo(5,'What Colour Is It?',
+  CP('What colour is it? Circle.',[['red-apple','apple',0],['banana','banana',1],['carrot','carrot',2],['eggplant','brinjal',3]],['red','yellow','orange','purple']),
+  CH('Listen. Circle the colour.',[['grass',['green','red'],0],['snow',['black','white'],1],['the sun',['yellow','blue'],0],['a crow',['white','black'],1],['a tomato',['red','blue'],0]]));
+ mo(6,'Colour Sort',
+  CP('Is it green? Circle yes or no.',[['leafy-green','spinach',0],['cucumber','cucumber',0],['red-apple','apple',1],['frog','frog',0],['banana','banana',1],['parrot','parrot',0]],YN),
+  DR('Draw two things that are red.',120));
+ addPages(S,'Colours',[
+  pg('Colours Warm-up ★','Start here if colour names are new. Point to real things of each colour first.','Name red, yellow, green and blue with help.',
+   CN(['red-circle','yellow-circle','green-circle','blue-circle'],'red · yellow · green · blue','Say the colours'),
+   CO('A. Colour each shape with its colour.',[['circle','red'],['circle','yellow'],['circle','blue']]),
+   MA('B. Draw a line to the colour.',['banana','grass','sky','apple'],['yellow','green','blue','red']),
+   CH('C. Is it red? Circle yes or no.',[['a tomato',0],['a chilli',0],['a banana',1],['the sky',1]],YN)),
+  pg('Colours Challenge ★★★','A grown-up reads each question. Think carefully.','Match colours to things, mix colours and spot the odd one out.',
+   CH('A. Which one is a different colour? Circle it.',[['',['grass','leaf','sun'],2],['',['milk','snow','crow'],2],['',['banana','lemon','sky'],2]]),
+   CH('B. Mix two colours. What do you get? Circle.',[['red + yellow',['orange','blue'],0],['blue + yellow',['green','pink'],0],['red + white',['pink','black'],0]]),
+   CH('C. True or false? Circle.',[['A crow is black.',0],['Grass is purple.',1],['Our flag is green and white.',0],['A ripe mango can be yellow.',0]],TF),
+   CO('D. A rainbow starts red, orange, yellow. Colour the stars in that order.',[['star','red'],['star','orange'],['star','yellow']])),
+  pg('Topic Test: Colours (1)','A grown-up reads each question and marks the test out of 20.','Check naming colours and matching them to things.',
+   SC(20,10,16),
+   CO('1. Colour each shape. (5 marks)',[['circle','red'],['square','blue'],['star','yellow'],['heart','pink'],['tri','green']]),
+   CH('2. What colour is it? Circle. (5 marks)',[['an apple',['red','blue'],0],['a banana',['green','yellow'],1],['spinach',['green','pink'],0],['a carrot',['purple','orange'],1],['a brinjal',['purple','white'],0]])),
+  pg('Topic Test: Colours (2)','Add up your marks from both pages.','Check sorting by colour and mixing colours.',
+   MA('3. Draw a line. (4 marks)',['sky','milk','crow','grass'],['blue','white','black','green']),
+   SO('4. Write each word under its colour. (4 marks)',['Red','Yellow'],['tomato','lemon','chilli','banana'],[0,1,0,1]),
+   CH('5. Mix! Circle. (2 marks)',[['red + yellow make ...',['orange','green'],0],['blue + yellow make ...',['purple','green'],1]]),
+   HOW),
+  pg('Word Mat: Colours','Keep this mat on the table. Point to each colour and say its name.','Know the names of colours and things of each colour.',
+   CN(['red-circle','orange-circle','yellow-circle','green-circle','blue-circle','purple-circle'],'red · orange · yellow · green · blue · purple. These are the colours of the rainbow.','Rainbow colours'),
+   CN(['red-apple','banana','leafy-green','eggplant'],'a red apple · a yellow banana · green spinach · a purple brinjal','Colours of food'),
+   NO('<b>More colours</b><br><b>white</b>: milk, snow · <b>black</b>: a crow, night · <b>pink</b>: a rose · <b>brown</b>: a tree trunk, soil'),
+   NO('<b>Mixing colours</b><br>red + yellow = orange · blue + yellow = green · red + white = pink'),
+   BK(['red','orange','yellow','green','blue','purple','pink','white','black','brown']),
+   DR('Draw a rainbow. Use red, orange, yellow, green, blue and purple.',150))]);
+
+ /* ---- Topic 3: Animals ---- */
+ mo(7,'Animal Sounds',
+  CN(['cow','cat','dog','duck'],'Animals make sounds. The cow says moo, the cat says meow, the dog says woof and the duck says quack.','Animal sounds'),
+  CP('Who says it? Circle.',[['rooster','cock-a-doodle-doo',0],['horse','neigh',1],['lion','roar',2],['honeybee','buzz',3]],['rooster','horse','lion','bee']),
+  F('Write the sound.',['The cat says {{meow}}.','The cow says {{moo}}.'],1));
+ mo(8,'Animal Homes',
+  CP('Where does it live? Circle.',[['bird','a bird',0],['fish','a fish',1],['honeybee','a bee',2],['dog','a dog',3]],['nest','water','hive','kennel']),
+  CN(['nest-with-eggs','fish','honeybee'],'Animals need a home to stay safe. A bird lays eggs in a nest. A fish lives in water. Bees live in a hive.','Animal homes'),
+  DR('Draw a bird in its nest.',120));
+ mo(9,'Farm or Jungle?',
+  CP('Farm or jungle? Circle.',[['cow','cow',0],['lion','lion',1],['goat','goat',0],['monkey','monkey',1],['chicken','hen',0],['giraffe','giraffe',1]],FJ),
+  CH('What does it give us? Circle.',[['A cow gives us ...',['milk','wool'],0],['A hen gives us ...',['eggs','milk'],0],['A sheep gives us ...',['eggs','wool'],1]]));
+ addPages(S,'Animals',[
+  pg('Animals Warm-up ★','Start here if animal names are new. Look at pictures or toys and make each sound together.','Name common animals and their sounds with help.',
+   FP('A. Say the name. Trace the last letter.',[['cow','co{{w}}'],['cat','ca{{t}}'],['dog','do{{g}}'],['duck','duc{{k}}']],2),
+   MA('B. Draw a line to the sound.',['cow','cat','duck'],['quack','moo','meow']),
+   CP('C. Can it fly? Circle yes or no.',[['bird','bird',0],['cow','cow',1],['butterfly','butterfly',0],['dog','dog',1]],YN),
+   DR('D. Draw your favourite animal.',120)),
+  pg('Animals Challenge ★★★','A grown-up reads each question. Think carefully.','Use animal sounds, homes and groups, and spot the odd one out.',
+   CH('A. Which one does not belong? Circle it.',[['farm animals',['cow','goat','lion'],2],['animals that fly',['parrot','crow','camel'],2],['animals in water',['fish','turtle','horse'],2]]),
+   CH('B. Who am I? Circle.',[['I say quack. I swim in a pond.',['duck','dog'],0],['I am big and grey. I have a long trunk.',['mouse','elephant'],1],['I live in a hive and make honey.',['bee','cat'],0]]),
+   CH('C. True or false? Circle.',[['A fish lives in water.',0],['A lion lives on a farm.',1],['A baby cat is a kitten.',0],['A cow says woof.',1]],TF),
+   MA('D. Draw a line from the mother to her baby.',['cat','dog','hen'],['puppy','chick','kitten'])),
+  pg('Topic Test: Animals (1)','A grown-up reads each question and marks the test out of 20.','Check animal sounds and homes.',
+   SC(20,10,16),
+   MA('1. Match the animal to its sound. (5 marks)',['cow','cat','dog','duck','lion'],['quack','roar','moo','woof','meow']),
+   CH('2. Where does it live? Circle. (5 marks)',[['a bird',['nest','water'],0],['a fish',['hive','water'],1],['a bee',['hive','den'],0],['a horse',['nest','stable'],1],['a lion',['den','hive'],0]]),
+   DR('Draw a bird in its nest. (no marks)',90)),
+  pg('Topic Test: Animals (2)','Add up your marks from both pages.','Check farm and jungle animals and what animals give us.',
+   CP('3. Farm or jungle? Circle. (6 marks)',[['goat','goat',0],['elephant','elephant',1],['chicken','hen',0],['monkey','monkey',1],['water-buffalo','buffalo',0],['giraffe','giraffe',1]],FJ),
+   CH('4. What does it give us? (2 marks)',[['A cow gives us ...',['milk','honey'],0],['A bee gives us ...',['eggs','honey'],1]]),
+   DR('5. Draw a farm animal. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Animals','Keep this mat on the table. Point to each animal, say its name and make its sound.','Know animal names, sounds, homes and groups.',
+   CN(['cow','goat','chicken','horse','water-buffalo'],'cow · goat · hen · horse · buffalo. They live on a farm and help us.','Farm animals'),
+   CN(['lion','elephant','monkey','giraffe'],'lion · elephant · monkey · giraffe. They live in the jungle or the wild.','Jungle animals'),
+   NO('<b>Sounds</b><br>cow: moo · cat: meow · dog: woof · goat: maa · duck: quack · lion: roar · bee: buzz · horse: neigh'),
+   NO('<b>Homes</b><br>bird: nest · fish: water · bee: hive · lion: den · horse: stable · dog: kennel'),
+   BK(['cow','cat','dog','goat','duck','lion','hen','farm','jungle','nest','hive']),
+   DR('Draw an animal and its home.',150))]);
+
+ /* ---- Topic 4: Fruits and vegetables ---- */
+ mo(10,'Fruit or Vegetable?',
+  CN(['mango','banana','carrot','potato'],'Fruits are often sweet, like a mango or a banana. Vegetables are cooked or eaten raw, like a carrot or a potato. Both keep us healthy.','Fruits and vegetables'),
+  CP('Fruit or vegetable? Circle.',[['grapes','grapes',0],['onion','onion',1],['watermelon','watermelon',0],['eggplant','brinjal',1],['cherries','cherries',0],['cucumber','cucumber',1]],FV));
+ mo(11,'What Colour?',
+  CP('What colour is it? Circle.',[['carrot','carrot',0],['red-apple','apple',1],['leafy-green','spinach',2],['lemon','lemon',3]],['orange','red','green','yellow']),
+  CO('Colour the shapes like the fruits: a red cherry, a yellow lemon, a green guava.',[['circle','red'],['circle','yellow'],['circle','green']]));
+ mo(12,'My Favourite',
+  CH('Where does it grow? Circle.',[['a mango',['on a tree','under the ground'],0],['a potato',['on a tree','under the ground'],1],['a carrot',['on a tree','under the ground'],1],['an apple',['on a tree','under the ground'],0]]),
+  CP('Do we peel it before we eat? Circle yes or no.',[['banana','banana',0],['grapes','grapes',1],['tangerine','orange',0]],YN));
+ addPages(S,'Fruits and vegetables',[
+  pg('Fruits and Vegetables Warm-up ★','Start here if these names are new. Show real fruits and vegetables from the kitchen.','Name common fruits and vegetables with help.',
+   FP('A. Say the name. Trace the first letter.',[['mango','{{m}}ango'],['banana','{{b}}anana'],['carrot','{{c}}arrot'],['potato','{{p}}otato']],2),
+   MA('B. Draw a line to the colour.',['banana','carrot','apple'],['red','yellow','orange']),
+   CP('C. Is it a fruit? Circle yes or no.',[['red-apple','apple',0],['onion','onion',1],['grapes','grapes',0],['potato','potato',1]],YN),
+   DR('D. Draw a fruit you ate today.',110)),
+  pg('Fruits and Vegetables Challenge ★★★','A grown-up reads each question. Think carefully.','Sort fruits and vegetables, use colours and spot the odd one out.',
+   CH('A. Which one is not a fruit? Circle it.',[['',['mango','apple','onion'],2],['',['grapes','potato','banana'],1]]),
+   CH('B. Who am I? Circle.',[['I am long and yellow. Monkeys love me.',['banana','peas'],0],['I am orange. Rabbits love me.',['carrot','onion'],0],['I am big and green outside, red inside.',['watermelon','lemon'],0]]),
+   CH('C. True or false? Circle.',[['A lemon is sour.',0],['Peas are blue.',1],['We grow vegetables in soil.',0],['A potato is a fruit.',1]],TF),
+   SO('D. Write each word in the right box.',['Fruit','Vegetable'],['mango','peas','apple','carrot','grapes','onion'],[0,1,0,1,0,1])),
+  pg('Topic Test: Fruits and Vegetables (1)','A grown-up reads each question and marks the test out of 20.','Check telling fruits from vegetables.',
+   SC(20,10,16),
+   CP('1. Fruit or vegetable? Circle. (6 marks)',[['mango','mango',0],['potato','potato',1],['banana','banana',0],['carrot','carrot',1],['grapes','grapes',0],['onion','onion',1]],FV),
+   CH('2. Which one is a fruit? Circle. (4 marks)',[['',['apple','onion'],0],['',['potato','banana'],1],['',['grapes','carrot'],0],['',['peas','mango'],1]])),
+  pg('Topic Test: Fruits and Vegetables (2)','Add up your marks from both pages.','Check the colours of fruits and vegetables.',
+   MA('3. Draw a line to the colour. (5 marks)',['banana','tomato','peas','carrot','brinjal'],['yellow','red','green','orange','purple']),
+   CH('4. Sweet or sour? Circle. (3 marks)',[['a ripe mango',['sweet','sour'],0],['a lemon',['sweet','sour'],1],['a banana',['sweet','sour'],0]]),
+   DR('5. Draw one fruit and one vegetable. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Fruits and Vegetables','Keep this mat on the table. Point to each picture and say its name.','Know the names and colours of fruits and vegetables.',
+   CN(['mango','banana','red-apple','grapes','watermelon'],'mango · banana · apple · grapes · watermelon','Fruits'),
+   CN(['carrot','potato','onion','tomato','eggplant'],'carrot · potato · onion · tomato · brinjal','Vegetables'),
+   NO('<b>Colours</b><br>yellow banana · red apple · green peas · orange carrot · purple brinjal · green and red watermelon'),
+   NO('<b>Taste words</b><br><b>sweet</b>: mango, banana · <b>sour</b>: lemon · <b>juicy</b>: watermelon, orange'),
+   BK(['fruit','vegetable','mango','banana','apple','carrot','potato','onion','sweet','sour']),
+   DR('Draw a plate with one fruit and one vegetable.',150))]);
+});

@@ -633,88 +633,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p80 0.40 Being a good neighbour / My Neighbour Plan
 - p84 0.68 Practice paper / Social Studies Practice Paper (4)
 
-## nursery-gk (80 pages)
-- p1 0.30 My body / My Five Senses
-- p2 0.14 My body / How Many?
-- p3 0.54 My body / Keeping Clean
-- p4 0.43 Colours / Colour Them Right
-- p5 0.35 Colours / What Colour Is It?
-- p6 0.30 Colours / Colour Sort
-- p7 0.35 Animals / Animal Sounds
-- p8 0.30 Animals / Animal Homes
-- p9 0.31 Animals / Farm or Jungle?
-- p10 0.30 Fruits and vegetables / Fruit or Vegetable?
-- p11 0.30 Fruits and vegetables / What Colour?
-- p12 0.43 Fruits and vegetables / My Favourite
-- p13 0.20 My home / Rooms of the House
-- p14 0.25 My home / Things at Home
-- p15 0.36 My home / My Family
-- p16 0.30 Transport / Land, Water or Air?
-- p17 0.09 Transport / How Many Wheels?
-- p18 0.34 Transport / Draw a Ride
-- p19 0.20 Weather / What Is the Weather?
-- p20 0.19 Weather / What Do I Wear?
-- p21 0.36 Weather / Today's Weather
-- p22 0.30 Day and night / Day or Night?
-- p23 0.34 Day and night / Sun and Moon
-- p24 0.20 Day and night / My Bedtime
-- p25 0.25 Clothes / Name the Clothes
-- p26 0.25 Clothes / Hot or Cold?
-- p27 0.36 Clothes / Dress Up
-- p28 0.15 Good manners / Magic Words
-- p29 0.25 Good manners / Kind or Unkind?
-- p30 0.34 Good manners / My Kind Act
-- p31 0.41 My family / This Is a Family
-- p32 0.29 My family / Who Is It?
-- p33 0.24 My family / Young or Old?
-- p34 0.25 My family / We Grow Up
-- p35 0.25 My family / Kind at Home
-- p36 0.25 My family / Things We Do Together
-- p37 0.20 My family / Happy or Sad?
-- p38 0.21 My family / Magic Words
-- p39 0.27 My family / Counting My Family
-- p40 0.50 My family / My Family
-- p41 0.40 Our helpers at home / Who Helps at Home?
-- p42 0.25 Our helpers at home / Who Does It?
-- p43 0.29 Our helpers at home / Name the Helper
-- p44 0.24 Our helpers at home / Tools Helpers Use
-- p45 0.25 Our helpers at home / I Can Help Too
-- p46 0.21 Our helpers at home / Say Thank You
-- p47 0.40 Our helpers at home / A Day at Home
-- p48 0.24 Our helpers at home / Safe at Home
-- p49 0.32 Our helpers at home / Helper Sums
-- p50 0.50 Our helpers at home / How I Help
-- p51 0.40 Winter in Pakistan / Winter Is Here
-- p52 0.29 Winter in Pakistan / Warm Clothes
-- p53 0.37 Winter in Pakistan / Winter or Summer?
-- p54 0.40 Winter in Pakistan / Snow on the Mountains
-- p55 0.29 Winter in Pakistan / Winter Food
-- p56 0.37 Winter in Pakistan / Foggy Mornings
-- p57 0.25 Winter in Pakistan / What Do We Do?
-- p58 0.25 Winter in Pakistan / A Cold Morning
-- p59 0.32 Winter in Pakistan / Winter Sums
-- p60 0.50 Winter in Pakistan / Me in Winter
-- p61 0.40 Water and keeping clean / We Need Water
-- p62 0.29 Water and keeping clean / Uses of Water
-- p63 0.40 Water and keeping clean / Wash Your Hands
-- p64 0.37 Water and keeping clean / When Do We Wash?
-- p65 0.24 Water and keeping clean / Clean Things
-- p66 0.25 Water and keeping clean / Clean or Not Clean?
-- p67 0.37 Water and keeping clean / Save Water
-- p68 0.25 Water and keeping clean / Match It
-- p69 0.35 Water and keeping clean / Water Sums
-- p70 0.50 Water and keeping clean / I Keep Clean
-- p71 0.40 Sounds around us / We Hear Sounds
-- p72 0.29 Sounds around us / Animal Sounds
-- p73 0.37 Sounds around us / Loud or Quiet?
-- p74 0.41 Sounds around us / Sounds at Home
-- p75 0.37 Sounds around us / Home or Outside?
-- p76 0.37 Sounds around us / Sounds That Help Us
-- p77 0.29 Sounds around us / Music Sounds
-- p78 0.26 Sounds around us / Sort the Sounds
-- p79 0.35 Sounds around us / Sound Stories
-- p80 0.46 Sounds around us / My Loud Sound
-
 ## kg-gk (80 pages)
 - p1 0.25 Seasons and weather / Four Seasons
 - p2 0.26 Seasons and weather / What to Wear?
@@ -1448,6 +1366,76 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.53 Reading atlases / Using the Scale
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
+
+## nursery-gk (68 pages)
+- p13 0.20 My home / Rooms of the House
+- p14 0.25 My home / Things at Home
+- p15 0.36 My home / My Family
+- p16 0.30 Transport / Land, Water or Air?
+- p17 0.09 Transport / How Many Wheels?
+- p18 0.34 Transport / Draw a Ride
+- p19 0.20 Weather / What Is the Weather?
+- p20 0.19 Weather / What Do I Wear?
+- p21 0.36 Weather / Today's Weather
+- p22 0.30 Day and night / Day or Night?
+- p23 0.34 Day and night / Sun and Moon
+- p24 0.20 Day and night / My Bedtime
+- p25 0.25 Clothes / Name the Clothes
+- p26 0.25 Clothes / Hot or Cold?
+- p27 0.36 Clothes / Dress Up
+- p28 0.15 Good manners / Magic Words
+- p29 0.25 Good manners / Kind or Unkind?
+- p30 0.34 Good manners / My Kind Act
+- p31 0.41 My family / This Is a Family
+- p32 0.29 My family / Who Is It?
+- p33 0.24 My family / Young or Old?
+- p34 0.25 My family / We Grow Up
+- p35 0.25 My family / Kind at Home
+- p36 0.25 My family / Things We Do Together
+- p37 0.20 My family / Happy or Sad?
+- p38 0.21 My family / Magic Words
+- p39 0.27 My family / Counting My Family
+- p40 0.50 My family / My Family
+- p41 0.40 Our helpers at home / Who Helps at Home?
+- p42 0.25 Our helpers at home / Who Does It?
+- p43 0.29 Our helpers at home / Name the Helper
+- p44 0.24 Our helpers at home / Tools Helpers Use
+- p45 0.25 Our helpers at home / I Can Help Too
+- p46 0.21 Our helpers at home / Say Thank You
+- p47 0.40 Our helpers at home / A Day at Home
+- p48 0.24 Our helpers at home / Safe at Home
+- p49 0.32 Our helpers at home / Helper Sums
+- p50 0.50 Our helpers at home / How I Help
+- p51 0.40 Winter in Pakistan / Winter Is Here
+- p52 0.29 Winter in Pakistan / Warm Clothes
+- p53 0.37 Winter in Pakistan / Winter or Summer?
+- p54 0.40 Winter in Pakistan / Snow on the Mountains
+- p55 0.29 Winter in Pakistan / Winter Food
+- p56 0.37 Winter in Pakistan / Foggy Mornings
+- p57 0.25 Winter in Pakistan / What Do We Do?
+- p58 0.25 Winter in Pakistan / A Cold Morning
+- p59 0.32 Winter in Pakistan / Winter Sums
+- p60 0.50 Winter in Pakistan / Me in Winter
+- p61 0.40 Water and keeping clean / We Need Water
+- p62 0.29 Water and keeping clean / Uses of Water
+- p63 0.40 Water and keeping clean / Wash Your Hands
+- p64 0.37 Water and keeping clean / When Do We Wash?
+- p65 0.24 Water and keeping clean / Clean Things
+- p66 0.25 Water and keeping clean / Clean or Not Clean?
+- p67 0.37 Water and keeping clean / Save Water
+- p68 0.25 Water and keeping clean / Match It
+- p69 0.35 Water and keeping clean / Water Sums
+- p70 0.50 Water and keeping clean / I Keep Clean
+- p71 0.40 Sounds around us / We Hear Sounds
+- p72 0.29 Sounds around us / Animal Sounds
+- p73 0.37 Sounds around us / Loud or Quiet?
+- p74 0.41 Sounds around us / Sounds at Home
+- p75 0.37 Sounds around us / Home or Outside?
+- p76 0.37 Sounds around us / Sounds That Help Us
+- p77 0.29 Sounds around us / Music Sounds
+- p78 0.26 Sounds around us / Sort the Sounds
+- p79 0.35 Sounds around us / Sound Stories
+- p80 0.46 Sounds around us / My Loud Sound
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

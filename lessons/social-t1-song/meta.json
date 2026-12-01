@@ -1,14 +1,15 @@
 {
  "id": "social-t1-song",
  "title": "My Family Song | Grade 1 Social Studies for Kids | Little Takhti",
- "description": "Sing along with Takhti and learn your family words in English and Urdu! Mother is Ammi, father is Abbu, brother is Bhai and sister is Behan. Meet Dadi, Dada, Nani and Nana, Chacha and Khala, find out what a joint family is, and sing about the ways we help at home. Then shout the answers in a quick quiz.\n\nFree printable worksheets, quizzes and games for this topic: https://littletakhti.com/class-1-social-studies-my-family-worksheets/\n\nChapters\n0:00 The song\n0:10 Ammi, Abbu, Bhai, Behan\n0:23 Dadi, Dada, Nani, Nana\n0:34 Chacha and Khala\n0:45 Sing along\n1:02 Joint family\n1:30 Helping at home\n1:47 Quiz\n2:39 Sing along\n\nLittle Takhti makes free learning for children in Pakistan, Nursery to Grade 3. https://littletakhti.com",
+ "description": "Sing along with Takhti and learn the people in your family! Meet mother, father, brother and sister, find out who your grandmother and grandfather are on your father's side and your mother's side, meet your uncle and aunt, learn what a joint family is, and sing about the ways we help at home. Then shout the answers in a quick quiz.\n\nFree printable worksheets, quizzes and games for this topic: https://littletakhti.com/class-1-social-studies-my-family-worksheets/\n\nChapters\n0:00 Mother, father, brother, sister\n0:22 Grandparents\n0:38 Uncle and aunt\n0:54 Sing along\n1:10 Joint family\n1:42 Helping at home\n1:54 Quiz\n2:46 Sing along\n\nLittle Takhti makes free learning for children in Pakistan, Nursery to Grade 3. https://littletakhti.com",
  "tags": [
   "my family song",
   "family members song",
   "family song for kids",
-  "family words in Urdu",
-  "Ammi Abbu song",
-  "Dadi Dada Nani Nana",
+  "family words for kids",
+  "mother father brother sister song",
+  "grandmother grandfather song",
+  "uncle and aunt for kids",
   "joint family for kids",
   "grade 1 social studies",
   "social studies song for kids",
@@ -26,47 +27,43 @@
  "madeForKids": true,
  "language": "en",
  "categoryId": "27",
- "duration": 186.921,
+ "duration": 192.828,
  "chapters": [
   [
    "0:00",
-   "The song"
+   "Mother, father, brother, sister"
   ],
   [
-   "0:10",
-   "Ammi, Abbu, Bhai, Behan"
+   "0:22",
+   "Grandparents"
   ],
   [
-   "0:23",
-   "Dadi, Dada, Nani, Nana"
+   "0:38",
+   "Uncle and aunt"
   ],
   [
-   "0:34",
-   "Chacha and Khala"
-  ],
-  [
-   "0:45",
+   "0:54",
    "Sing along"
   ],
   [
-   "1:02",
+   "1:10",
    "Joint family"
   ],
   [
-   "1:30",
+   "1:42",
    "Helping at home"
   ],
   [
-   "1:47",
+   "1:54",
    "Quiz"
   ],
   [
-   "2:39",
+   "2:46",
    "Sing along"
   ]
  ],
  "gemini_log": [
-  "song ok 186.9s",
+  "song ok 192.8s",
   "flow music ok 176.6s"
  ]
 }

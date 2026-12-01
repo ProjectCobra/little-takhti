@@ -3631,3 +3631,182 @@ DEPTH.push(({addPages})=>{const S='science';
    NO('<b>Animal sounds</b>: cow moo · dog woof · cat meow · duck quack · sheep baa · lion roar · horse neigh · crow caw<br>A sound gets softer as you move away from it. Cover your ears near very loud sounds.'),
    BK(['sound','hear','ears','vibrate','loud','soft']))]);
 });
+
+/* D62: Grade 1 Science topics 5 to 8 (My body and senses; Healthy food; Materials around us; Plants around us).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const HT=['healthy','treat'],PA=['plant','animal'],HS=['hard','soft'],FS=['floats','sinks'],SNS=['safe','not safe'];
+
+ /* ---- Topic 5: My body and senses ---- */
+ mo(15,'Body Parts',
+  CN(['bone','brain','lungs','red-heart'],'Inside our body, bones hold us up, the brain helps us think, the lungs help us breathe and the heart pumps blood.','Inside my body'),
+  BK(['head','neck','arms','legs']),
+  F('B. Use the words in the box.',['My {{head}} is on top of my body.','My {{neck}} joins my head to my body.','I hug my mother with my {{arms}}.','I run and jump with my {{legs}}.'],1),
+  CH('C. True or false? Circle.',[['We have three ears.',1],['Our bones help to hold us up.',0]],TF));
+ mo(16,'Five Senses',
+  CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'We have five senses: sight, hearing, smell, taste and touch. We use our eyes, ears, nose, tongue and skin.','Our five senses'),
+  MA('B. Match the sense to the body part. Write the letter in the box.',['sight','hearing','smell','taste','touch'],['eyes','ears','nose','tongue','skin']),
+  CH('C. Which sense tells you? Circle.',[['The milk smells bad.',['smell','hearing'],0],['The doorbell is ringing.',['hearing','taste'],0]]));
+ mo(17,'Look After Your Body',
+  CN(['toothbrush','soap','sleeping-face','potable-water'],'Brush your teeth twice a day. Wash with soap. Drink clean water. Sleep early. Play and move every day.','Keep my body healthy'),
+  BK(['teeth','water']),
+  FP('B. Look at the picture. Use the words in the box.',[['toothbrush','I brush my {{teeth}}.'],['potable-water','I drink clean {{water}}.']],2),
+  CH('C. Look after your senses. Safe or not safe? Circle.',[['Looking straight at the sun.',1],['Reading in good light.',0]],SNS));
+ addPages(S,'My body and senses',[
+  pg('My Body Warm-up ★','Start here if this topic is new. Point to each part of your body as you read.','Name body parts and the five senses.',
+   CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'I see with my eyes. I hear with my ears. I smell with my nose. I taste with my tongue. I touch with my hands and skin.','My senses'),
+   CP('A. What do we use it for? Circle.',[['eye','eyes',0],['ear','ears',1],['nose','nose',2],['tongue','tongue',3]],['see','hear','smell','taste']),
+   BK(['eyes','ears','nose']),
+   F('B. Use the words in the box.',['I see a bird with my {{eyes}}.','I hear music with my {{ears}}.','I smell a flower with my {{nose}}.'],1),
+   CH('C. How many? Circle.',[['eyes',['2','3'],0],['noses',['1','2'],0],['fingers on one hand',['4','5'],1]])),
+  pg('My Body Challenge ★★★','Read each question on your own first. A grown-up can help.','Use the senses to solve problems and explain healthy habits.',
+   CH('A. True or false? Circle.',[['We use two senses to eat a mango: taste and smell.',0],['We hear with our nose.',1],['Our skin helps us feel hot and cold.',0],['The heart helps us breathe.',1],['Sleep helps our body grow and rest.',0]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['eyes','ears','shoes'],2],['',['taste','smell','walk'],2],['',['brush teeth','eat sweets all day','wash hands'],1]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Zara says: "I taste food with my tongue."',0],['Ali says: "I can hear a rainbow."',1],['Sana says: "I wash my hands before I eat."',0]],YN),
+   WR('D. You cannot see in the dark. Which other senses help you find your bed? Write two.',['1. ____________________   2. ____________________'])),
+  pg('Topic Test: My Body (1)','A grown-up reads the instructions and marks the test out of 20.','Check body parts and the five senses.',
+   SC(20,10,16),
+   MA('1. Match the body part to what it does. Write the letter in the box. (6 marks)',['eyes','ears','nose','tongue','legs','teeth'],['see','hear','smell','taste','walk','chew']),
+   CH('2. Which sense? Circle. (4 marks)',[['hearing the azan',['hearing','sight'],0],['tasting a sweet ladoo',['taste','touch'],0],['seeing the moon',['sight','smell'],0],['feeling a soft pillow',['touch','hearing'],0]])),
+  pg('Topic Test: My Body (2)','Add up your marks from both pages.','Check healthy habits and body words.',
+   CH('3. Good habit or bad habit? Circle. (6 marks)',[['Brushing teeth twice a day.',0],['Sleeping very late.',1],['Washing hands with soap.',0],['Eating sweets all day.',1],['Playing outside.',0],['Drinking dirty water.',1]],['good','bad']),
+   BK(['brain','heart','lungs','bones']),
+   F('4. Use the words in the box. (4 marks)',['My {{brain}} helps me think.','My {{heart}} pumps blood.','My {{lungs}} help me breathe.','My {{bones}} hold me up.'],1),
+   HOW),
+  pg('Word Mat: My Body and Senses','Keep this mat on the table. Read the words together.','Know the key words and facts about the body and senses.',
+   CN(['eye','ear'],'<b>sight</b>: eyes &nbsp; · &nbsp; <b>hearing</b>: ears','Senses (1)'),
+   CN(['nose','tongue','hand-with-fingers-splayed'],'<b>smell</b>: nose · <b>taste</b>: tongue · <b>touch</b>: skin','Senses (2)'),
+   CN(['bone','brain','lungs','red-heart'],'<b>bones</b> hold us up · <b>brain</b> helps us think · <b>lungs</b> help us breathe · <b>heart</b> pumps blood','Inside my body'),
+   CN(['toothbrush','soap','sleeping-face'],'brush teeth twice a day · wash with soap · sleep early · drink clean water · play every day','Healthy habits'),
+   NO('<b>Outside parts</b>: head · neck · shoulders · arms · elbows · hands · fingers · knees · legs · feet · toes<br><b>Stay safe</b>: never look straight at the sun · keep loud sounds low · nothing goes in your ears or nose'),
+   BK(['senses','sight','hearing','smell','taste','touch','body','healthy']))]);
+
+ /* ---- Topic 6: Healthy food ---- */
+ mo(18,'Healthy or Not?',
+  CN(['red-apple','glass-of-milk','candy'],'Healthy food helps us grow strong and gives us energy. Sweets, chips and fizzy drinks are treats. We have treats only a little, now and then.','Healthy food and treats'),
+  CP('B. Healthy or treat? Circle.',[['carrot','a carrot',0],['doughnut','a doughnut',1],['broccoli','broccoli',0],['lollipop','a lollipop',1],['banana','a banana',0]],HT));
+ mo(19,'Food Groups',
+  CN(['red-apple','carrot','flatbread','egg','glass-of-milk'],'Fruit and vegetables keep us well. Roti and rice give us energy. Eggs, meat and daal help us grow. Milk makes our bones and teeth strong.','Food groups'),
+  CP('B. Fruit, vegetable or grain? Circle.',[['grapes','grapes',0],['eggplant','an aubergine',1],['cooked-rice','rice',2]],['fruit','vegetable','grain']),
+  BK(['energy','bones']),
+  F('C. Use the words in the box.',['Roti and rice give us {{energy}}.','Milk makes our {{bones}} strong.'],1));
+ mo(20,'Where Does It Come From?',
+  CN(['cow','chicken','ear-of-corn'],'Some food comes from animals: milk, eggs, meat, fish and honey. Some food comes from plants: fruit, vegetables, rice, wheat and daal.','Food from plants and animals'),
+  MA('B. Match the food to where it comes from. Write the letter in the box.',['milk','eggs','honey'],['cow','hen','bees']),
+  CP('C. Plant or animal? Circle.',[['carrot','a carrot',0],['cheese-wedge','cheese',1]],PA));
+ addPages(S,'Healthy food',[
+  pg('Healthy Food Warm-up ★','Start here if this topic is new. Look in the kitchen with a grown-up and name the foods.','Tell healthy food from treats.',
+   CN(['banana','carrot','candy'],'Fruit and vegetables are healthy. Sweets are treats. Eat lots of healthy food and only a few treats.','Healthy food'),
+   CP('A. Healthy or treat? Circle.',[['red-apple','an apple',0],['lollipop','a lollipop',1],['carrot','a carrot',0],['chocolate-bar','chocolate',1]],HT),
+   BK(['fruit','milk','water']),
+   F('B. Use the words in the box.',['A banana is a {{fruit}}.','A cow gives us {{milk}}.','When I am thirsty I drink {{water}}.'],1),
+   CH('C. Circle the healthy one.',[['',['guava','sweets'],0],['',['chips','daal'],1],['',['milk','fizzy drink'],0]])),
+  pg('Healthy Food Challenge ★★★','Read each question on your own first. A grown-up can help.','Sort foods into groups and plan a healthy meal.',
+   CH('A. True or false? Circle.',[['Rice and roti give us energy.',0],['Honey comes from cows.',1],['Milk helps make our teeth strong.',0],['We should eat sweets for every meal.',1],['Eggs come from hens.',0]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['mango','banana','potato'],2],['',['spinach','peas','apple'],2],['',['milk','cheese','rice'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Hamza says: "A potato is a fruit."',1],['Maryam says: "Daal comes from a plant."',0],['Ahmed says: "Fizzy drinks are good for our teeth."',1]],YN),
+   WR('D. Plan a healthy dinner. Write one food from each group.',['Grain: ____________   Vegetable: ____________','Fruit: ____________   Milk or egg: ____________'])),
+  pg('Topic Test: Healthy Food (1)','A grown-up reads the instructions and marks the test out of 20.','Check healthy food, treats and food groups.',
+   SC(20,10,16),
+   CP('1. Healthy or treat? Circle. (6 marks)',[['broccoli','broccoli',0],['doughnut','a doughnut',1],['banana','a banana',0],['candy','sweets',1],['glass-of-milk','milk',0],['pizza','pizza every day',1]],HT),
+   SO('2. Sort the food. (4 marks)',['Fruit','Vegetable'],['grapes','carrot','mango','spinach'],[0,1,0,1])),
+  pg('Topic Test: Healthy Food (2)','Add up your marks from both pages.','Check where food comes from and food words.',
+   CP('3. Plant or animal? Circle. (6 marks)',[['egg','an egg',1],['cooked-rice','rice',0],['glass-of-milk','milk',1],['tomato','a tomato',0],['fish','fish',1],['ear-of-corn','corn',0]],PA),
+   BK(['energy','strong','hens','bees']),
+   F('4. Use the words in the box. (4 marks)',['Roti gives us {{energy}}.','Milk makes our bones {{strong}}.','Eggs come from {{hens}}.','Honey comes from {{bees}}.'],1),
+   HOW),
+  pg('Word Mat: Healthy Food','Keep this mat on the table. Read the words together.','Know the key words and facts about healthy food.',
+   CN(['red-apple','grapes','carrot','broccoli'],'<b>fruit and vegetables</b>: keep us well · apple, guava, banana, carrot, spinach, peas','Fruit and vegetables'),
+   CN(['flatbread','cooked-rice','bread'],'<b>grains</b>: give us energy · roti, rice, bread, maize','Grains'),
+   CN(['egg','fish','glass-of-milk'],'<b>eggs, meat, fish, daal</b>: help us grow · <b>milk, yoghurt, cheese</b>: make bones and teeth strong','Grow and be strong'),
+   CN(['candy','doughnut','cup-with-straw'],'<b>treats</b>: sweets, chips, cake, fizzy drinks · only a little, now and then','Treats'),
+   NO('<b>From animals</b>: milk (cow, buffalo, goat) · eggs (hen) · honey (bees) · meat · fish<br><b>From plants</b>: fruit · vegetables · rice · wheat · daal<br>Drink clean water every day. Wash fruit before you eat it.'),
+   BK(['healthy','treat','fruit','vegetable','grain','energy','plant','animal']))]);
+
+ /* ---- Topic 7: Materials around us ---- */
+ mo(21,'What Is It Made Of?',
+  CN(['wood','rock','t-shirt','key'],'Wood, metal, glass, plastic, cloth and paper are materials.','Materials'),
+  CP('B. What is it made of? Circle.',[['pencil','a pencil',0],['key','a key',1],['window','a window pane',2]],['wood','metal','glass']),
+  SO('C. Sort the things.',['Paper','Cloth'],['book','shirt','newspaper','socks'],[0,1,0,1]));
+ mo(22,'Hard or Soft?',
+  CN(['rock','sponge'],'Hard things do not change shape when we press them. Soft things squash when we press them.','Hard and soft'),
+  CP('B. Hard or soft? Circle.',[['teddy-bear','a teddy',1],['hammer','a hammer',0],['scarf','a wool scarf',1],['key','a key',0],['feather','a feather',1],['spoon','a spoon',0]],HS));
+ mo(23,'Floats or Sinks?',
+  CN(['sailboat','rock','water-wave'],'Things that float stay on top of the water. Things that sink go down to the bottom. Wood, cork and many plastic things float. Stones and most metal things sink.','Float and sink'),
+  CP('B. Floats or sinks? Circle.',[['feather','a feather',0],['spoon','a metal spoon',1],['red-apple','an apple',0],['rock','a rock',1],['wood','a log',0]],FS));
+ addPages(S,'Materials around us',[
+  pg('Materials Warm-up ★','Start here if this topic is new. Touch a spoon, a book and a cushion with a grown-up.','Name common materials and say what things are made of.',
+   CN(['wood','spoon','window'],'A table is made of wood. A spoon is made of metal. A window is made of glass.','Materials'),
+   CP('A. What is it made of? Circle.',[['chair','a wooden chair',0],['spoon','a spoon',1],['wood','a log',0],['key','a key',1]],['wood','metal']),
+   BK(['hard','soft']),
+   F('B. Write hard or soft.',['A rock is {{hard}}.','A pillow is {{soft}}.','A brick is {{hard}}.','Cotton is {{soft}}.'],2),
+   CH('C. Circle the one that floats.',[['',['leaf','stone'],0],['',['key','cork'],1],['',['plastic duck','coin'],0]])),
+  pg('Materials Challenge ★★★','Read each question on your own first. A grown-up can help.','Choose the best material and explain why.',
+   CH('A. True or false? Circle.',[['Glass is good for windows because we can see through it.',0],['Paper is a good material for an umbrella.',1],['Metal is strong and hard.',0],['A wool jumper keeps us warm.',0],['A stone floats on water.',1]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['spoon','key','pillow'],2],['',['book','newspaper','coin'],2],['',['cork','leaf','stone'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Usman says: "My shirt is made of cloth."',0],['Fatima says: "A paper boat will stay dry for ever."',1],['Haris says: "A metal spoon sinks in water."',0]],YN),
+   WR('D. Why are shoes not made of glass?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Materials (1)','A grown-up reads the instructions and marks the test out of 20.','Check what things are made of.',
+   SC(20,10,16),
+   MA('1. Match the thing to its material. Write the letter in the box. (6 marks)',['a table','a window','a spoon','a T-shirt','a book','a wall'],['wood','glass','metal','cloth','paper','brick']),
+   CP('2. Hard or soft? Circle. (4 marks)',[['rock','a rock',0],['teddy-bear','a teddy',1],['hammer','a hammer',0],['sponge','a sponge',1]],HS)),
+  pg('Topic Test: Materials (2)','Add up your marks from both pages.','Check float and sink and material words.',
+   CP('3. Floats or sinks? Circle. (6 marks)',[['leaf-fluttering-in-wind','a leaf',0],['coin','a coin',1],['wood','a log',0],['key','a key',1],['feather','a feather',0],['rock','a stone',1]],FS),
+   BK(['glass','cloth','metal','wood']),
+   F('4. Use the words in the box. (4 marks)',['A mirror is made of {{glass}}.','My socks are made of {{cloth}}.','A key is made of {{metal}}.','A pencil is made of {{wood}}.'],1),
+   HOW),
+  pg('Word Mat: Materials','Keep this mat on the table. Read the words together.','Know the key words and facts about materials.',
+   CN(['wood','pencil','chair'],'<b>wood</b>: table · chair · door · pencil','Wood'),
+   CN(['key','spoon','coin'],'<b>metal</b>: key · spoon · coin · pot · bolt','Metal'),
+   CN(['window','mirror','glasses'],'<b>glass</b>: window · mirror · glasses · we can see through clear glass','Glass'),
+   CN(['t-shirt','books','brick'],'<b>cloth</b>: shirt, socks · <b>paper</b>: book, newspaper · <b>stone and brick</b>: walls, houses','Cloth, paper and stone'),
+   NO('<b>hard</b>: does not squash · rock, brick, key · <b>soft</b>: squashes · pillow, sponge, cotton<br><b>floats</b>: stays on top of water · wood, cork, leaf · <b>sinks</b>: goes to the bottom · stone, key, coin'),
+   BK(['material','wood','metal','glass','plastic','cloth','paper','hard','soft','float','sink']))]);
+
+ /* ---- Topic 8: Plants around us ---- */
+ mo(24,'Parts of a Plant',
+  CN(['potted-plant','sunflower'],'A plant has roots, a stem, leaves and flowers. Each part has a job.','Parts of a plant'),
+  BK(['roots','stem','leaves','flower']),
+  F('B. Use the words in the box.',['The {{roots}} are under the soil.','The {{stem}} carries water up the plant.','The green {{leaves}} make food for the plant.','The {{flower}} makes seeds.'],1),
+  CH('C. True or false? Circle.',[['Roots grow under the ground.',0],['Most leaves are green.',0],['The stem holds the plant up.',0],['Flowers grow under the soil.',1]],TF));
+ mo(25,'What Plants Need',
+  CN(['sun','droplet','potted-plant'],'Plants need water, sunlight and air to grow. Most plants also need soil and space.','What plants need'),
+  CH('B. Will the plant grow well? Circle yes or no.',[['A plant kept in a dark cupboard.',1],['A plant by a sunny window, watered every few days.',0],['A plant with no water for weeks.',1],['A plant in the garden with sun and rain.',0]],YN),
+  WR('C. What happens to a plant with no water? Write.',['______________________________________','______________________________________']));
+ mo(26,'Grow a Seed',
+  BK(['soil','seed','water','sunny']),
+  CY('B. How to grow a seed. Use the words in the box.',[['potted-plant','Fill a cup with {{soil}}.'],['seedling','Push a {{seed}} into the soil.'],['droplet','Give it a little {{water}}.'],['sun','Put it in a {{sunny}} place.']]),
+  WR('C. What did you see? Write one line for each week.',['Week 1: ______________   Week 2: ______________']));
+ addPages(S,'Plants around us',[
+  pg('Plants Warm-up ★','Start here if this topic is new. Look at a plant at home or school with a grown-up.','Name the parts of a plant and what plants need.',
+   CN(['potted-plant','sun','droplet'],'A plant has roots, a stem, leaves and flowers. A plant needs water and sunlight to grow.','Plants'),
+   CH('A. Does a plant need it? Circle yes or no.',[['water',0],['sunlight',0],['toys',1],['air',0]],YN),
+   BK(['roots','leaves','flower']),
+   F('B. Use the words in the box.',['The {{roots}} are in the soil.','The {{leaves}} are green.','The {{flower}} is pretty.'],1),
+   CP('C. Is it a plant? Circle yes or no.',[['tulip','a tulip',0],['cat','a cat',1],['deciduous-tree','a tree',0],['rock','a rock',1]],YN)),
+  pg('Plants Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain what each part does and what plants need.',
+   CH('A. True or false? Circle.',[['Leaves use sunlight to make food for the plant.',0],['Roots take in water from the soil.',0],['A plant can grow well in a dark box.',1],['Seeds can grow into new plants.',0]],TF),
+   CH('B. Which part does the job? Circle.',[['takes water from the soil',['roots','flower'],0],['makes seeds',['flower','stem'],0],['makes food',['leaves','roots'],0],['holds the plant up',['stem','seed'],0]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "Plants need sweets to grow."',1],['Hina says: "A seed needs water to start growing."',0],['Omar says: "Roots grow up into the sky."',1]],YN),
+   WR('D. Two pots have the same seed. Pot A is in the sun. Pot B is in a cupboard. Which grows better? Why?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Plants (1)','A grown-up reads the instructions and marks the test out of 20.','Check the parts of a plant.',
+   SC(20,10,16),
+   MA('1. Match the part to its job. Write the letter in the box. (4 marks)',['roots','stem','leaves','flower'],['take in water','holds the plant up','make food','makes seeds']),
+   CH('2. True or false? Circle. (6 marks)',[['Roots are under the soil.',0],['Most leaves are green.',0],['Flowers grow under the ground.',1],['A seed can grow into a plant.',0],['The stem makes seeds.',1],['A tree is a plant.',0]],TF)),
+  pg('Topic Test: Plants (2)','Add up your marks from both pages.','Check what plants need and plant words.',
+   CH('3. Does a plant need it? Circle yes or no. (6 marks)',[['water',0],['sunlight',0],['a pencil',1],['air',0],['a toy car',1],['space to grow',0]],YN),
+   BK(['soil','seed','sun','water']),
+   F('4. Use the words in the box. (4 marks)',['Roots grow in the {{soil}}.','A {{seed}} grows into a new plant.','Plants need light from the {{sun}}.','I give my plant {{water}}.'],1),
+   HOW),
+  pg('Word Mat: Plants','Keep this mat on the table. Read the words together.','Know the key words and facts about plants.',
+   CN(['potted-plant'],'<b>roots</b>: under the soil, take in water · <b>stem</b>: holds the plant up, carries water','Roots and stem'),
+   CN(['herb','sunflower'],'<b>leaves</b>: green, make food using sunlight · <b>flower</b>: makes seeds','Leaves and flowers'),
+   CN(['sun','droplet','wind-face'],'Plants need <b>water</b>, <b>sunlight</b> and <b>air</b>. Most need <b>soil</b> and <b>space</b> too.','What plants need'),
+   CN(['seedling','potted-plant','deciduous-tree'],'seed → seedling → young plant → big plant','A seed grows'),
+   NO('<b>Plants around us</b>: tree · grass · rose · tulip · sunflower · cactus · mint · spinach<br>Water plants a little, not too much. Do not pull up plants in the park.'),
+   BK(['plant','roots','stem','leaves','flower','seed','soil','sunlight','water']))]);
+});

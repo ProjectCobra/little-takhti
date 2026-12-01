@@ -1613,19 +1613,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## science (66 pages)
-- p15 0.30 My body and senses / Body Parts
-- p16 0.25 My body and senses / Five Senses
-- p17 0.30 My body and senses / Look After Your Body
-- p18 0.36 Healthy food / Healthy or Not?
-- p19 0.30 Healthy food / Food Groups
-- p20 0.30 Healthy food / Where Does It Come From?
-- p21 0.30 Materials around us / What Is It Made Of?
-- p22 0.30 Materials around us / Hard or Soft?
-- p23 0.30 Materials around us / Floats or Sinks?
-- p24 0.25 Plants around us / Parts of a Plant
-- p25 0.25 Plants around us / What Plants Need
-- p26 0.33 Plants around us / Grow a Seed
+## science (56 pages)
 - p28 0.65 How animals grow / How People Grow
 - p32 0.62 How animals grow / Butterfly Life Cycle
 - p34 0.74 How animals grow / Animal Babies
@@ -1680,6 +1668,8 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p84 0.35 Healthy habits and germs / Healthy Sums
 - p85 0.30 Healthy habits and germs / Spread or Stop?
 - p86 0.43 Healthy habits and germs / My Healthy Week
+- p119 0.71 My body and senses / Topic Test: My Body (1)
+- p134 0.70 Plants around us / Topic Test: Plants (1)
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

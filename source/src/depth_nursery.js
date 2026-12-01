@@ -2711,3 +2711,224 @@ DEPTH.push(({addPages})=>{const S='nursery-gk';
    BK(['day','night','sun','moon','star','morning','evening','dark','light','sleep']),
    DR('Draw one thing you do in the day and one at night.',140))]);
 });
+
+/* D75: Nursery General Knowledge topics 9 to 12 (Clothes; Good manners; My family; Our helpers at home).
+   Same method as D74: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat. */
+DEPTH.push(({addPages})=>{const S='nursery-gk';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const HC=['hot day','cold day'],KU=['kind','unkind'],YO=['young','old'];
+
+ /* ---- Topic 9: Clothes ---- */
+ mo(25,'Name the Clothes',
+  CN(['t-shirt','jeans','socks','running-shoe','billed-cap'],'We wear clothes to cover our body and keep warm or cool. A shirt goes on top, trousers on our legs, socks and shoes on our feet and a cap on our head.','Our clothes'),
+  CP('What is it? Circle.',[['t-shirt','',0],['socks','',1],['dress','',2],['gloves','',3]],['shirt','socks','dress','gloves']));
+ mo(26,'Hot or Cold?',
+  CN(['sun','shorts','cloud-with-snow','coat'],'On a hot day we wear thin cotton clothes, like shorts and a T-shirt. On a cold day we wear warm clothes, like a coat, a sweater and socks.','Hot day, cold day'),
+  CP('When do we wear it? Circle.',[['shorts','shorts',0],['coat','coat',1],['scarf','scarf',1],['t-shirt','T-shirt',0],['thong-sandal','chappal',0],['gloves','gloves',1]],HC));
+ mo(27,'Dress Up',
+  CH('What do we wear on a cold day? Circle.',[['on my head',['woolly hat','sunglasses'],0],['on my hands',['gloves','rings'],0],['on my body',['sweater','vest'],0],['on my feet',['socks and shoes','chappal'],0]]),
+  F('Count and write.',['A pair of socks is {{2}} socks.','A pair of shoes is {{2}} shoes.'],1));
+ addPages(S,'Clothes',[
+  pg('Clothes Warm-up ★','Start here if clothes words are new. Name each piece as your child gets dressed.','Name common clothes with help.',
+   CN(['t-shirt','socks','billed-cap'],'This is a shirt. These are socks. This is a cap.','Look and say'),
+   FP('A. Say the word. Trace the last letter.',[['billed-cap','ca{{p}}'],['dress','dres{{s}}'],['coat','coa{{t}}'],['socks','sock{{s}}']],2),
+   MA('B. Draw a line from the clothes to the body part.',['cap','socks','gloves'],['hands','head','feet']),
+   DR('C. Draw your favourite shirt.',130)),
+  pg('Clothes Challenge ★★★','A grown-up reads each question. Think carefully.','Match clothes to the weather and body, and spot the odd one out.',
+   CH('A. Which one does not belong on a cold day? Circle it.',[['',['coat','scarf','shorts'],2],['',['gloves','sunglasses','socks'],1],['',['sweater','chappal','woolly hat'],1]]),
+   CH('B. What am I? Circle.',[['I keep your neck warm.',['scarf','shoe'],0],['I keep the rain off you.',['umbrella','cap'],0],['You wear me on your feet before your shoes.',['socks','gloves'],0],['I keep the sun out of your eyes.',['sunglasses','socks'],0]]),
+   CH('C. True or false? Circle.',[['We wear gloves on our feet.',1],['A coat keeps us warm.',0],['We wear shorts in the snow.',1],['Socks come in pairs.',0]],TF),
+   CY('D. Say the order. What do we put on first?',[['socks','socks'],['running-shoe','shoes'],['coat','coat'],['scarf','scarf']])),
+  pg('Topic Test: Clothes (1)','A grown-up reads each question and marks the test out of 20.','Check naming clothes and where we wear them.',
+   SC(20,10,16),
+   CP('1. What is it? Circle. (4 marks)',[['t-shirt','',0],['socks','',1],['coat','',2],['billed-cap','',3]],['shirt','socks','coat','cap']),
+   MA('2. Draw a line to where we wear it. (6 marks)',['cap','gloves','socks','scarf','shirt','trousers'],['head','hands','feet','neck','body','legs'])),
+  pg('Topic Test: Clothes (2)','Add up your marks from both pages.','Check clothes for hot and cold days.',
+   CP('3. Hot day or cold day? Circle. (6 marks)',[['shorts','shorts',0],['coat','coat',1],['scarf','scarf',1],['sunglasses','sunglasses',0],['gloves','gloves',1],['thong-sandal','chappal',0]],HC),
+   CH('4. Circle the right one. (2 marks)',[['When it rains we take ...',['an umbrella','sunglasses'],0],['At night we wear ...',['a coat to bed','night clothes'],1]]),
+   DR('5. Draw yourself dressed for a cold day. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Clothes','Keep this mat on the table. Point to each picture and say the word.','Know the names of clothes and when we wear them.',
+   CN(['t-shirt','jeans','dress','socks','running-shoe'],'shirt · trousers · dress · socks · shoes','Every day'),
+   CN(['coat','scarf','gloves','hiking-boot'],'coat · scarf · gloves · boots. They keep us warm.','Cold days'),
+   CN(['shorts','billed-cap','sunglasses','thong-sandal'],'shorts · cap · sunglasses · chappal. They keep us cool.','Hot days'),
+   NO('<b>Where we wear it</b><br>head: cap, hat · neck: scarf · hands: gloves · body: shirt, coat · legs: trousers · feet: socks, shoes'),
+   BK(['shirt','trousers','dress','socks','shoes','cap','coat','scarf','gloves','sweater']),
+   DR('Draw your school uniform.',120))]);
+
+ /* ---- Topic 10: Good manners ---- */
+ mo(28,'Magic Words',
+  CN(['speech-balloon','smiling-face','wrapped-gift','handshake'],'Magic words make people happy. We say please when we ask for something, thank you when we get something and sorry when we hurt someone.','Magic words'),
+  CP('What do we say? Circle.',[['wrapped-gift','You get a present.',1],['cup-with-straw','You want some juice.',0],['crying-face','You bump into a friend.',2],['waving-hand','You meet your teacher.',3]],['please','thank you','sorry','hello']));
+ mo(29,'Kind or Unkind?',
+  CN(['hugging-face','teddy-bear','thumbs-up'],'Being kind means being nice to others. We share our toys, help our friends, wait for our turn and use a soft voice.','Being kind'),
+  CP('Kind or unkind? Circle.',[['teddy-bear','sharing my teddy',0],['pouting-face','snatching a toy',1],['raised-hand','waiting for my turn',0],['crying-face','laughing when a friend falls',1]],KU));
+ mo(30,'My Kind Act',
+  CH('Good manners? Circle yes or no.',[['I wait for my turn.',0],['I talk with food in my mouth.',1],['I say thank you.',0],['I knock before I go in.',0]],YN),
+  F('Write the magic word.',['May I have some water, {{please}}?','{{Thank you}} for my gift.'],1));
+ addPages(S,'Good manners',[
+  pg('Good Manners Warm-up ★','Start here if magic words are new. Use them at home all day and praise your child when they do too.','Say please, thank you and sorry with help.',
+   CN(['speech-balloon','smiling-face','handshake'],'please · thank you · sorry','Say the magic words'),
+   FP('A. Say the word. Trace the first letter.',[['speech-balloon','{{p}}lease'],['wrapped-gift','{{t}}hank you'],['crying-face','{{s}}orry'],['waving-hand','{{h}}ello']],2),
+   CP('B. Is it kind? Circle yes or no.',[['handshake','shaking hands',0],['pouting-face','shouting',1],['hugging-face','a hug for Nani',0],['thumbs-down','pushing in the line',1]],YN),
+   DR('C. Draw a smiling face.',120)),
+  pg('Good Manners Challenge ★★★','A grown-up reads each question. Think carefully.','Choose the right words and kind actions, and spot the odd one out.',
+   CH('A. Which one is not good manners? Circle it.',[['',['saying please','sharing','snatching'],2],['',['shouting','waiting my turn','saying sorry'],0],['',['saying thank you','pushing','helping'],1]]),
+   CH('B. What should I say? Circle.',[['I want to pass. A man is in the way.',['excuse me','go away'],0],['Nani gives me a sweet.',['thank you','sorry'],0],['I spill water on my friend\'s book.',['sorry','please'],0],['I want a turn on the swing.',['may I, please?','give it to me!'],0]]),
+   CH('C. True or false? Circle.',[['We cover our mouth when we sneeze.',0],['We grab food from other plates.',1],['We say sorry when we hurt someone.',0],['We wait for our turn.',0]],TF)),
+  pg('Topic Test: Good Manners (1)','A grown-up reads each question and marks the test out of 20.','Check the magic words.',
+   SC(20,10,16),
+   CH('1. What do we say? Circle. (5 marks)',[['You get a gift.',['thank you','sorry'],0],['You want a pencil.',['please','sorry'],0],['You step on a foot.',['sorry','thank you'],0],['You meet a friend.',['hello','sorry'],0],['A friend helps you.',['thank you','please'],0]]),
+   F('2. Write the magic word. (5 marks)',['Pass the salt, {{please}}.','{{Thank you}} for the cake.','{{Sorry}} I was late.','{{Excuse me}}, can I pass?','{{Hello}}, how are you?'],1)),
+  pg('Topic Test: Good Manners (2)','Add up your marks from both pages.','Check kind and unkind actions.',
+   CP('3. Kind or unkind? Circle. (6 marks)',[['teddy-bear','sharing toys',0],['pouting-face','shouting',1],['raised-hand','waiting my turn',0],['thumbs-down','pushing',1],['handshake','helping a friend up',0],['crying-face','calling names',1]],KU),
+   CH('4. Good manners at the table? Circle yes or no. (2 marks)',[['I eat with my mouth closed.',0],['I throw my food.',1]],YN),
+   DR('5. Draw yourself being kind. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Good Manners','Keep this mat on the table. Point to each word and say it in a kind voice.','Know the magic words and kind actions.',
+   CN(['speech-balloon','wrapped-gift','crying-face','waving-hand'],'please · thank you · sorry · hello · excuse me','Magic words'),
+   CN(['teddy-bear','handshake','raised-hand','hugging-face'],'share · help · wait my turn · be gentle','Kind actions'),
+   NO('<b>When do we say it?</b><br><b>please</b>: when we ask · <b>thank you</b>: when we get something · <b>sorry</b>: when we hurt someone · <b>excuse me</b>: when we want to pass'),
+   NO('<b>At the table</b><br>wash hands · sit nicely · eat with mouth closed · say thank you'),
+   BK(['please','thank you','sorry','hello','excuse me','kind','share','help','turn','gentle']),
+   DR('Draw a kind thing you can do today.',120))]);
+
+ /* ---- Topic 11: My family ---- */
+ mo(31,'This Is a Family',
+  CP('Who is it? Circle.',[['baby','',0],['old-woman','',1],['man','',2],['girl','',3]],['baby','Nani','Abbu','sister']),
+  F('Write the word.',['Abbu is my {{father}}.','Ammi is my {{mother}}.'],1));
+ mo(32,'Who Is It?',
+  CN(['old-man','old-woman','man','woman','boy','girl'],'Abbu\'s mother and father are Dadi and Dada. Ammi\'s mother and father are Nani and Nana. My brother is a boy and my sister is a girl.','Who is who?'),
+  CH('Boy or girl? Circle.',[['brother',['boy','girl'],0],['sister',['boy','girl'],1],['Abbu',['man','woman'],0],['Ammi',['man','woman'],1]]));
+ mo(33,'Young or Old?',
+  CN(['baby','child','man','old-man'],'People grow older every year. A baby is very young. Grandparents are old. Grown-ups are in between.','Young and old'),
+  CH('Who is older? Circle.',[['',['baby','Abbu'],1],['',['Dadi','my sister'],0],['',['me','Nana'],1],['',['my baby brother','Ammi'],1]]),
+  CH('Young or old? Circle.',[['a new baby',YO,0],['Dada',YO,1],['a kitten',YO,0]]));
+ mo(34,'We Grow Up',
+  CN(['baby','child','man','old-man'],'We all grow. A baby grows into a child. A child grows into a grown-up. A grown-up can become a grandparent.','We grow up'),
+  CH('What can a baby do? Circle yes or no.',[['drink milk',0],['drive a car',1],['sleep a lot',0],['go to school',1]],YN),
+  DR('Draw yourself as a baby.',110));
+ mo(35,'Kind at Home',
+  CN(['hugging-face','red-heart','broom'],'We are kind to our family. We help, we share, we say sorry and we look after little ones and grandparents.','Kind at home'),
+  CP('Kind or not kind? Circle.',[['teddy-bear','giving baby a toy',0],['pouting-face','shouting at Dadi',1],['broom','helping to sweep',0],['hugging-face','a hug for Abbu',0]],['kind','not kind']));
+ mo(36,'Things We Do Together',
+  CN(['fork-and-knife-with-plate','open-book','soccer-ball','automobile'],'Families do things together. We eat together, read together, play together and go out together.','Together time'),
+  CP('What are we doing? Circle.',[['fork-and-knife-with-plate','',0],['open-book','',1],['soccer-ball','',2],['birthday-cake','',3]],['eating','reading','playing','a party']));
+ mo(37,'Happy or Sad?',
+  CN(['smiling-face','crying-face','hugging-face'],'Everyone feels happy or sad sometimes. When someone in our family is sad, we can give them a hug or help them.','Feelings'),
+  CP('How do they feel? Circle.',[['smiling-face','',0],['crying-face','',1],['smiling-face-with-smiling-eyes','',0],['pensive-face','',1]],['happy','sad']),
+  CH('What can I do when my brother is sad? Circle.',[['give him a hug',['yes','no'],0],['laugh at him',['yes','no'],1],['share my toy',['yes','no'],0]]));
+ mo(38,'Magic Words',
+  CN(['speech-balloon','wrapped-gift','crying-face'],'We use magic words at home too: please, thank you and sorry. They help our family feel happy.','Magic words at home'),
+  CH('What do I say? Circle.',[['Abbu gives me a toy.',['thank you','sorry'],0],['I want more roti.',['please','sorry'],0],['I wake up the baby.',['sorry','please'],0],['Dadi tells me a story.',['thank you','please'],0]]),
+  MA('Draw a line.',['please','thank you','sorry'],['I get a gift.','I want some milk.','I broke a toy.']));
+ mo(39,'Counting My Family',
+  CN(['man','woman','boy','girl','baby'],'Count the people: Abbu, Ammi, a boy, a girl and a baby. That makes 5 people in this family.','Count the family'),
+  F('Count and write.',['eyes on 2 people: {{4}}','hands on 3 people: {{6}}'],1),
+  WP('',['Dada and Dadi come to lunch. 4 of us are at home. Now we are {{6}}.']));
+ mo(40,'My Family',
+  WR('Write or ask a grown-up to help.',['There are ______ people in my family.','My family likes to ______________________ together.'])),
+ addPages(S,'My family',[
+  pg('My Family Warm-up ★','Start here if family words are new. Look at family photos and name each person.','Name family members with help.',
+   CN(['man','woman','baby'],'This is Abbu. This is Ammi. This is the baby.','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['man','{{A}}bbu'],['woman','{{A}}mmi'],['baby','{{b}}aby'],['old-woman','{{N}}ani']],2),
+   MA('B. Draw a line.',['Abbu','Ammi','Nani'],['mother','grandmother','father']),
+   DR('C. Draw one person in your family.',130)),
+  pg('My Family Challenge ★★★','A grown-up reads each question. Think carefully.','Use family words, order ages and count family members.',
+   CH('A. Who am I? Circle.',[['I am Abbu\'s mother.',['Dadi','Nani'],0],['I am Ammi\'s father.',['Dada','Nana'],1],['I am Ammi\'s son.',['brother','sister'],0],['I am Abbu\'s father.',['Dada','Nana'],0]]),
+   CH('B. Which one is not a person in a family? Circle it.',[['',['sister','brother','table'],2],['',['Nani','window','Dada'],1]]),
+   CH('C. True or false? Circle.',[['A baby is older than Dadi.',1],['Families can be big or small.',0],['Ammi\'s mother is my Nani.',0],['We help our family.',0]],TF),
+   CY('D. Who comes next? Say the order from youngest to oldest.',[['baby','baby'],['child','child'],['man','grown-up'],['old-man','grandparent']])),
+  pg('Topic Test: My Family (1)','A grown-up reads each question and marks the test out of 20.','Check family words.',
+   SC(20,10,16),
+   MA('1. Draw a line. (4 marks)',['Abbu','Ammi','Dadi','Nana'],['my father','my mother','Abbu\'s mother','Ammi\'s father']),
+   CP('2. Young or old? Circle. (6 marks)',[['baby','baby',0],['old-man','Dada',1],['boy','brother',0],['old-woman','Nani',1],['girl','sister',0],['older-person','Nana',1]],YO)),
+  pg('Topic Test: My Family (2)','Add up your marks from both pages.','Check growing up, kind acts and magic words at home.',
+   CY('3. Fill in the missing words. (2 marks)',[['baby','baby'],['child','{{child}}'],['man','grown-up'],['old-man','{{grandparent}}']]),
+   CH('4. Kind or not kind? Circle. (4 marks)',[['sharing with my sister',['kind','not kind'],0],['shouting at baby',['kind','not kind'],1],['helping Dadi walk',['kind','not kind'],0],['hiding Abbu\'s keys',['kind','not kind'],1]]),
+   F('5. Write the magic word. (2 marks)',['Ammi gives me food. I say {{thank you}}.','I broke a cup. I say {{sorry}}.'],1),
+   DR('6. Draw your family eating together. (2 marks)',130),
+   HOW),
+  pg('Word Mat: My Family','Keep this mat on the table. Point to each picture and say the word.','Know family words and things families do.',
+   CN(['man','woman','boy','girl','baby'],'Abbu (father) · Ammi (mother) · brother · sister · baby','My family'),
+   CN(['old-man','old-woman'],'Dada and Dadi are Abbu\'s father and mother. Nana and Nani are Ammi\'s father and mother.','Grandparents'),
+   NO('<b>We grow up</b><br>baby → child → grown-up → grandparent'),
+   NO('<b>Together</b><br>We eat, read, play and go out together. We help, share and say please, thank you and sorry.'),
+   BK(['family','father','mother','brother','sister','baby','Dada','Dadi','Nana','Nani']),
+   DR('Draw your family.',140))]);
+
+ /* ---- Topic 12: Our helpers at home ---- */
+ mo(41,'Who Helps at Home?',
+  CP('Who is it? Circle.',[['cook','',0],['farmer','',1],['automobile','',2],['woman','',3]],['cook','gardener','driver','Ammi']),
+  F('Write.',['The {{cook}} makes our food.'],1));
+ mo(42,'Who Does It?',
+  CN(['cook','potted-plant','automobile','door'],'Each helper has a job. The cook makes food. The gardener looks after the plants. The driver drives the car. The guard looks after the gate.','Helpers and jobs'),
+  CH('Who does it? Circle.',[['makes roti',['cook','driver'],0],['waters the roses',['gardener','guard'],0],['drives us to school',['driver','cook'],0],['opens the gate',['guard','gardener'],0]]));
+ mo(43,'Name the Helper',
+  CN(['cook','farmer','person'],'Helpers work hard for us. We are kind to them and we always say thank you.','Thank our helpers'),
+  CH('True or false? Circle.',[['A gardener drives the car.',1],['A cook makes food.',0],['We say thank you to helpers.',0]],TF));
+ mo(44,'Tools Helpers Use',
+  CN(['broom','bucket','sponge','cooking','potted-plant'],'Helpers use tools. A broom sweeps the floor. A bucket holds water. A sponge cleans dishes. A pan is for cooking.','Tools at home'),
+  CP('Who uses it? Circle.',[['cooking','pan',0],['broom','broom',1],['potted-plant','plant pot',2],['automobile','car key',3]],['cook','cleaner','gardener','driver']));
+ mo(45,'I Can Help Too',
+  CN(['broom','basket','socks','potted-plant'],'Children can help at home too. I can put away my toys, fold my socks, carry the small basket and water the plants.','I can help'),
+  CP('Can I do it to help? Circle yes or no.',[['socks','fold my socks',0],['teddy-bear','put away my toys',0],['kitchen-knife','cut with a sharp knife',1],['potted-plant','water a plant',0]],YN));
+ mo(46,'Say Thank You',
+  CN(['speech-balloon','hugging-face','cook'],'Saying thank you shows we care. We thank everyone who helps us: Ammi, Abbu, the cook, the driver and our friends.','Thank you'),
+  CH('What do I say? Circle.',[['The driver takes me to school.',['thank you','sorry'],0],['I want the gardener to show me a flower.',['please','sorry'],0],['I spill milk on the clean floor.',['sorry','thank you'],0],['The cook gives me a snack.',['thank you','please'],0]]),
+  DR('Draw a thank you card for a helper.',100));
+ mo(47,'A Day at Home',
+  CH('When do we do it? Circle.',[['eat breakfast',['morning','night'],0],['go to bed',['morning','night'],1],['eat lunch',['afternoon','night'],0]]),
+  F('Write.',['I help at home in the {{morning}}.'],1));
+ mo(48,'Safe at Home',
+  CN(['fire','kitchen-knife','electric-plug','warning'],'Some things at home are not safe for children. Do not touch the hot stove, sharp knives or plugs. Ask a grown-up for help.','Stay safe'),
+  CP('Safe or not safe? Circle.',[['electric-plug','touching a plug',1],['soap','washing my hands',0],['kitchen-knife','playing with a knife',1],['teddy-bear','playing with my teddy',0]],['safe','not safe']));
+ mo(49,'Helper Sums',
+  CN(['potted-plant','potted-plant','potted-plant','socks','socks'],'We can count when we help. 3 plants to water. 2 socks to fold.','Count as you help'),
+  F('Count and write.',['plants: {{3}}','socks: {{2}}'],2));
+ mo(50,'How I Help',
+  WR('Write or ask a grown-up to help.',['I help at home by ______________________.','My helper chart job is ______________________.'])),
+ addPages(S,'Our helpers at home',[
+  pg('Helpers at Home Warm-up ★','Start here if helper words are new. Talk about who does each job in your home.','Name helpers at home and their jobs with help.',
+   CN(['cook','farmer','automobile'],'cook · gardener · driver','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['cook','{{c}}ook'],['broom','{{b}}room'],['bucket','{{b}}ucket'],['soap','{{s}}oap']],2),
+   MA('B. Draw a line.',['cook','gardener','driver'],['plants','car','food']),
+   DR('C. Draw a broom.',130)),
+  pg('Helpers at Home Challenge ★★★','A grown-up reads each question. Think carefully.','Match helpers, tools and jobs, and stay safe.',
+   CH('A. Which one does not belong? Circle it.',[['cook\'s tools',['pan','spoon','car key'],2],['cleaning tools',['broom','sponge','crayon'],2],['gardener\'s tools',['watering can','spade','pillow'],2]]),
+   CH('B. Who am I? Circle.',[['I make food in the kitchen.',['cook','driver'],0],['I look after the flowers.',['gardener','guard'],0],['I keep the gate safe at night.',['guard','cook'],0]]),
+   CH('C. True or false? Circle.',[['Children can help at home.',0],['We play with sharp knives.',1],['We thank our helpers.',0],['A broom is for cooking.',1]],TF),
+   WP('D. Listen and count.',['The cook makes 4 roti. I eat 1. {{3}} roti are left.','I water 2 plants. Abbu waters 3. We water {{5}} plants.'])),
+  pg('Topic Test: Helpers at Home (1)','A grown-up reads each question and marks the test out of 20.','Check helpers and their jobs.',
+   SC(20,10,16),
+   MA('1. Draw a line from the helper to the job. (4 marks)',['cook','driver','gardener','guard'],['makes food','drives the car','waters plants','looks after the gate']),
+   CH('2. Who uses it? Circle. (6 marks)',[['a pan',['cook','driver'],0],['a broom',['cleaner','guard'],0],['a plant pot',['driver','gardener'],1],['a car',['driver','cook'],0],['a big spoon',['gardener','cook'],1],['a hose pipe',['gardener','cook'],0]])),
+  pg('Topic Test: Helpers at Home (2)','Add up your marks from both pages.','Check helping, safety and saying thank you.',
+   CH('3. Helping or not helping? Circle. (4 marks)',[['folding my clothes',['helping','not helping'],0],['leaving toys on the floor',['helping','not helping'],1],['watering the plants',['helping','not helping'],0],['spilling juice and walking away',['helping','not helping'],1]]),
+   CP('4. Safe or not safe? Circle. (4 marks)',[['fire','touching the hot stove',1],['soap','washing my hands',0],['electric-plug','playing with a plug',1],['open-book','reading a book',0]],['safe','not safe']),
+   DR('5. Draw yourself helping at home. (2 marks)',130),
+   HOW),
+  pg('Word Mat: Helpers at Home','Keep this mat on the table. Point to each picture and say the word.','Know helpers at home, their tools and ways to help.',
+   CN(['cook','farmer','automobile','door'],'cook · gardener · driver · guard','Helpers at home'),
+   CN(['broom','bucket','sponge','cooking','soap'],'broom · bucket · sponge · pan · soap','Tools'),
+   NO('<b>I can help</b><br>put toys away · make my bed · fold my socks · set the table · water the plants'),
+   NO('<b>Stay safe</b><br>Do not touch the hot stove, sharp knives or plugs. Always say <b>thank you</b> to helpers.'),
+   BK(['help','cook','driver','gardener','guard','broom','bucket','clean','safe','thank you']),
+   DR('Draw a helper at work.',130))]);
+ /* second top-up after the fill check */
+ mo(29,'Kind or Unkind?',CH('Circle kind or unkind.',[['helping a friend tie a shoe',KU,0],['taking a toy without asking',KU,1]]));
+ mo(30,'My Kind Act',F('Finish the sentence.',['I can be kind by ______________________.'],1));
+ mo(35,'Kind at Home',F('Write.',['I help my family by ______________________.'],1));
+ mo(39,'Counting My Family',WP('',['Ammi makes 3 cups of tea for Abbu, Dada and Dadi. She makes {{3}} cups.','There are 2 boys and 2 girls. There are {{4}} children.']));
+ mo(40,'My Family',CN(['man','woman','old-woman','child'],'Every family is special. Some are big and some are small. A family loves and looks after each other.','Every family is special'));
+ mo(42,'Who Does It?',F('Write the helper.',['The {{driver}} drives the car.','The {{cook}} makes the food.'],1));
+ mo(43,'Name the Helper',MA('Draw a line.',['cook','gardener','driver'],['car','kitchen','garden']));
+ mo(47,'A Day at Home',CN(['sunrise','sun','sunset','crescent-moon'],'Every day we help at home. In the morning we make our bed. In the evening we put our toys away.','Helping all day'));
+ mo(48,'Safe at Home',CH('Who should do it? Circle.',[['cut the fruit',['a grown-up','me'],0],['put my shoes away',['a grown-up','me'],1],['switch on the iron',['a grown-up','me'],0]]));
+ mo(49,'Helper Sums',WP('Listen and count.',['I put 2 cups on the table. Ammi puts 2 more. There are {{4}} cups.','The gardener picks 5 flowers. He gives me 1. He has {{4}} left.']));
+ mo(50,'How I Help',CN(['broom','socks','teddy-bear','potted-plant'],'Little hands can help a lot! Sweep, fold socks, tidy toys and water the plants.','Little helpers'));
+ {const p=PAGES[S].find(x=>x.title==='Topic Test: Good Manners (1)');if(p)p.blocks.push(DR('Draw two friends sharing. (no marks)',90));}
+ {const p=PAGES[S].find(x=>x.title==='Topic Test: Helpers at Home (1)');if(p)p.blocks.push(DR('Draw a helper at home. (no marks)',90));}
+});

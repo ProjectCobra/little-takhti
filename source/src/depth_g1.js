@@ -3459,3 +3459,175 @@ DEPTH.push(({addPages})=>{const S='g1-urdu';
    NO('<b>بات کریں</b><br>اپنے گھر میں چیزیں گنیں اور بولیں: ایک کرسی، چار کرسیاں۔'),
    BK(['واحد','جمع','ایک','بہت سے']))]);
 });
+
+/* D61: Grade 1 Science topics 1 to 4 (Energy; Heat; Light; Sound).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const SRC=['food','electricity','sunlight','fuel'],HC=['hot','cold'],LS=['loud','soft'],SD=['shiny','dull'];
+
+ /* ---- Topic 1: Energy ---- */
+ mo(1,'We Need Energy',
+  CN(['sun','bowl-with-spoon','electric-plug'],'Energy makes things move, grow, light up, get hot and make sounds. We get energy from food, the sun, electricity and fuel like petrol.','What is energy?'),
+  WR('C. Write two things you did today that needed energy.',['1. ____________________   2. ____________________']));
+ mo(2,'Energy From Food',
+  CH('C. True or false? Circle.',[['We feel tired and weak if we do not eat.',0],['Sweets are the best food to eat all day.',1],['Breakfast gives us energy for school.',0],['Animals need food for energy too.',0]],TF));
+ mo(11,'Energy at Home',
+  CN(['electric-plug','battery'],'Many things at home use electricity. Some get it from a plug in the wall. Some get it from a battery.','Electricity'),
+  CH('B. Safe or not safe? Circle.',[['Touching a switch with wet hands.',1],['Pushing a pencil into a socket.',1],['Switching off the TV when you finish.',0]],['safe','not safe']));
+ mo(12,'Saving Energy',
+  BK(['off','window','walk','sun']),
+  FP('B. Look at the picture. Use the words in the box.',[['light-bulb','Switch {{off}} the light.'],['window','Open the {{window}} for light.'],['person-walking','We {{walk}} to the shop.'],['sun','Dry clothes in the {{sun}}.']],2),
+  DR('C. Draw one way you save energy at home.',60));
+ addPages(S,'Energy',[
+  pg('Energy Warm-up ★','Start here if energy is new. Talk about things at home that move or light up.','Find things that use energy and where energy comes from.',
+   CN(['person-running','light-bulb','automobile'],'We need energy to run and play. A bulb needs energy to light up. A car needs energy to move.','Energy'),
+   CP('A. Does it use energy? Circle yes or no.',[['person-running','a child running',0],['rock','a rock',1],['light-bulb','a bulb shining',0],['teddy-bear','a teddy on a bed',1]],YN),
+   BK(['food','sun','plug']),
+   F('B. Use the words in the box.',['We get energy from {{food}}.','Plants get energy from the {{sun}}.','A TV gets electricity from a {{plug}}.'],1),
+   CH('C. Circle the food that gives energy.',[['',['roti','stone'],0],['',['paper','banana'],1],['',['rice','sand'],0]])),
+  pg('Energy Challenge ★★★','Read each question on your own first. A grown-up can help.','Sort energy sources, spot the odd one out and explain saving energy.',
+   CH('A. True or false? Circle.',[['A fan needs electricity to turn.',0],['A kite needs a battery to fly.',1],['Plants make their food using sunlight.',0],['A car gets energy from fuel.',0],['A book on a shelf is using energy.',1]],TF),
+   CH('B. Which one does not use electricity? Circle it.',[['',['fan','fridge','kite'],2],['',['bicycle','TV','iron'],0],['',['lamp','ball','computer'],1]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "I leave the light on to save energy."',1],['Hina says: "I eat breakfast so I have energy to learn."',0],['Omar says: "A torch gets energy from its battery."',0]],YN),
+   WR('D. Why should we switch off the fan when we leave a room?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Energy (1)','A grown-up reads the instructions and marks the test out of 20.','Check what uses energy and where energy comes from.',
+   SC(20,10,16),
+   CP('1. Does it use energy? Circle yes or no. (6 marks)',[['person-walking','a girl walking',0],['rock','a rock',1],['television','a TV that is on',0],['soccer-ball','a ball on the grass',1],['bus','a moving bus',0],['bed','an empty bed',1]],YN),
+   CP('2. Where does it get its energy? Circle. (4 marks)',[['cow','a cow',0],['laptop','a laptop',1],['potted-plant','a plant',2],['airplane','an aeroplane',3]],SRC)),
+  pg('Topic Test: Energy (2)','Add up your marks from both pages.','Check saving energy and energy words.',
+   CH('3. Does it save energy or waste energy? Circle. (6 marks)',[['Switching off the light when you leave.',0],['Leaving the fan on in an empty room.',1],['Keeping the fridge door open.',1],['Drying clothes in the sun.',0],['Leaving the TV on when nobody watches.',1],['Walking to a shop near home.',0]],['save','waste']),
+   BK(['food','electricity','battery','sun']),
+   F('4. Use the words in the box. (4 marks)',['We get energy from {{food}}.','A fan uses {{electricity}}.','A torch gets energy from a {{battery}}.','Plants get energy from the {{sun}}.'],1),
+   HOW),
+  pg('Word Mat: Energy','Keep this mat on the table. Read the words together.','Know the key words and facts about energy.',
+   CN(['bowl-with-spoon','person-running'],'<b>food</b>: gives people and animals energy to move, grow and keep warm','Energy from food'),
+   CN(['sun','sunflower'],'<b>sun</b>: gives light and heat. Plants use sunlight to make food.','Energy from the sun'),
+   CN(['electric-plug','battery'],'<b>electricity</b>: makes a fan, TV, fridge and lights work. It comes from a plug or a battery.','Electricity'),
+   CN(['automobile','oil-drum'],'<b>fuel</b>: petrol and gas give energy to cars, buses and stoves.','Fuel'),
+   NO('<b>Save energy</b>: switch off lights and fans · close the fridge door · use sunlight in the day · walk to places near home<br><b>Stay safe</b>: never touch switches with wet hands · never push things into a socket'),
+   BK(['energy','food','sun','electricity','battery','fuel','save','waste']))]);
+
+ /* ---- Topic 2: Heat ---- */
+ mo(3,'Hot or Cold?',
+  CN(['thermometer','fire','snowflake'],'Heat makes things hot. Things with little heat feel cold. A thermometer tells us how hot or cold something is.','Hot and cold'),
+  CP('B. Do we wear it in winter or summer? Circle.',[['scarf','a scarf',0],['sunglasses','sunglasses',1],['gloves','gloves',0],['t-shirt','a T-shirt',1]],['winter','summer']));
+ mo(4,'Sources of Heat',
+  CN(['sun','fire','cooking'],'A source of heat gives out heat. The sun is our biggest source of heat. Fire, stoves, heaters and irons give heat too.','Sources of heat'),
+  CH('C. True or false? Circle.',[['Rubbing our hands together makes heat.',0],['The moon gives us heat.',1]],TF));
+ mo(5,'Heat Changes Things',
+  BK(['warm','water','ice']),
+  CY('C. What happens to an ice cube in the sun? Use the words in the box.',[['ice','a hard {{ice}} cube'],['sun','the sun makes it {{warm}}'],['droplet','it melts into {{water}}']]),
+  WR('D. What happens to roti dough on a hot tawa?',['______________________________________']));
+ addPages(S,'Heat',[
+  pg('Heat Warm-up ★','Start here if heat is new. Feel a warm cup and a cold glass with a grown-up.','Tell hot things from cold things and name sources of heat.',
+   CN(['sun','ice'],'The sun is hot. Ice is cold. Heat makes things warm.','Hot and cold'),
+   CP('A. Hot or cold? Circle.',[['sun','the sun',0],['ice','ice',1],['hot-beverage','tea',0],['snowflake','snow',1]],HC),
+   CH('B. Circle the one that gives heat.',[['',['fire','ice'],0],['',['fridge','stove'],1],['',['sun','moon'],0],['',['spoon','heater'],1]]),
+   BK(['hot','cold']),
+   F('C. Write hot or cold.',['Fire is {{hot}}.','Ice cream is {{cold}}.','Soup is {{hot}}.','Snow is {{cold}}.'],2)),
+  pg('Heat Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how heat changes things and stay safe with heat.',
+   CH('A. True or false? Circle.',[['Butter melts in a hot pan.',0],['Water turns into ice in the freezer.',0],['A heater keeps a room cold.',1],['Wet clothes dry faster in the sun.',0],['Chocolate gets harder in the hot sun.',1]],TF),
+   CH('B. Which one is not a source of heat? Circle it.',[['',['sun','stove','ice'],2],['',['iron','fridge','fire'],1],['',['heater','candle','mirror'],2]]),
+   CH('C. Can it change back? Circle yes or no.',[['Ice melts into water. Can the water turn back into ice?',0],['Dough is cooked into roti. Can the roti turn back into dough?',1]],YN),
+   WR('D. Why should we never touch a hot iron?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Heat (1)','A grown-up reads the instructions and marks the test out of 20.','Check hot and cold things and sources of heat.',
+   SC(20,10,16),
+   CP('1. Hot or cold? Circle. (6 marks)',[['hot-beverage','tea',0],['soft-ice-cream','ice cream',1],['fire','a fire',0],['snowman','a snowman',1],['pot-of-food','a pot of soup',0],['ice','ice',1]],HC),
+   CH('2. Circle the source of heat. (4 marks)',[['',['sun','moon'],0],['',['ice','heater'],1],['',['stove','table'],0],['',['book','iron'],1]])),
+  pg('Topic Test: Heat (2)','Add up your marks from both pages.','Check how heat changes things and heat words.',
+   CH('3. True or false? Circle. (6 marks)',[['Ice melts when it gets warm.',0],['Butter gets hard in the hot sun.',1],['Heat cooks our food.',0],['Wet clothes dry in the sun.',0],['It is safe to touch a hot iron.',1],['A thermometer tells us how hot it is.',0]],TF),
+   BK(['melts','warm','thermometer','stove']),
+   F('4. Use the words in the box. (4 marks)',['Ice {{melts}} in the sun.','In winter we wear {{warm}} clothes.','A {{thermometer}} tells us how hot it is.','Ammi cooks food on the {{stove}}.'],1),
+   HOW),
+  pg('Word Mat: Heat','Keep this mat on the table. Read the words together.','Know the key words and facts about heat.',
+   CN(['fire','hot-beverage'],'<b>hot</b>: has a lot of heat · fire, tea, soup, the sun at noon','Hot'),
+   CN(['ice','snowman'],'<b>cold</b>: has little heat · ice, snow, ice cream, cold water','Cold'),
+   CN(['sun','cooking','candle'],'<b>sources of heat</b>: the sun · fire · stove · heater · iron · candle','Sources of heat'),
+   CN(['ice','droplet','thermometer'],'<b>melt</b>: heat turns ice into water and makes butter soft<br><b>thermometer</b>: tells us how hot or cold something is','Heat changes things'),
+   NO('<b>Stay safe</b>: do not touch the stove, iron or heater · ask a grown-up to carry hot tea · stay away from fire'),
+   BK(['heat','hot','cold','warm','melt','source','thermometer']))]);
+
+ /* ---- Topic 3: Light ---- */
+ mo(6,'Sources of Light',
+  CP('B. Does it give its own light? Circle yes or no.',[['sun','the sun',0],['mirror','a mirror',1],['flashlight','a torch',0],['full-moon','the moon',1]],YN),
+  NO('<b>Did you know?</b> The moon has no light of its own. It shines because light from the sun bounces off it.'));
+ mo(7,'Light and Shadow',
+  CN(['sun','person-walking'],'Light travels in straight lines. When something blocks the light, a dark shadow forms on the other side.','Shadows'),
+  CH('C. Circle the answer.',[['A shadow forms when light is ...',['blocked','switched on'],0],['The sun is in front of you. Where is your shadow?',['in front of you','behind you'],1]]));
+ mo(13,'Day and Night',
+  BK(['rises','noon','sets','night']),
+  CY('B. Use the words in the box.',[['sunrise','The sun {{rises}} in the morning.'],['sun','It is high in the sky at {{noon}}.'],['sunset','The sun {{sets}} in the evening.'],['crescent-moon','At {{night}} we see the moon.']]));
+ mo(14,'Shiny or Dull?',
+  CN(['mirror','coin','wood'],'Shiny things bounce back a lot of light, so they look bright. Dull things do not shine.','Shiny and dull'),
+  CP('B. Shiny or dull? Circle.',[['mirror','a mirror',0],['rock','a rock',1],['coin','a new coin',0],['wood','a log',1]],SD));
+ addPages(S,'Light',[
+  pg('Light Warm-up ★','Start here if light is new. Switch a lamp on and off with a grown-up.','Name sources of light and know we need light to see.',
+   CN(['sun','light-bulb'],'We need light to see. The sun gives light in the day. A bulb gives light at night.','Light'),
+   CP('A. Does it give light? Circle yes or no.',[['sun','the sun',0],['rock','a rock',1],['flashlight','a torch',0],['pencil','a pencil',1]],YN),
+   BK(['see','sun','dark']),
+   F('B. Use the words in the box.',['We need light to {{see}}.','The {{sun}} lights up the day.','At night it is {{dark}}.'],1),
+   CH('C. Circle the shiny one.',[['',['mirror','stone'],0],['',['cloth','coin'],1]])),
+  pg('Light Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain shadows, day and night and sources of light.',
+   CH('A. True or false? Circle.',[['The moon makes its own light.',1],['Stars are sources of light.',0],['A shadow is always the same colour as the thing.',1],['We can see colours better in bright light.',0],['It is night on the side of the earth away from the sun.',0]],TF),
+   CH('B. Which one is not a source of light? Circle it.',[['',['sun','torch','mirror'],2],['',['moon','candle','bulb'],0],['',['star','spoon','lightning'],1]]),
+   CH('C. Think about shadows. Circle.',[['In the morning, shadows are ...',['long','very short'],0],['At noon, when the sun is high, shadows are ...',['long','short'],1]]),
+   WR('D. Why do we feel scared to walk in a very dark room?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Light (1)','A grown-up reads the instructions and marks the test out of 20.','Check sources of light.',
+   SC(20,10,16),
+   CP('1. Does it give its own light? Circle yes or no. (6 marks)',[['sun','the sun',0],['full-moon','the moon',1],['flashlight','a torch',0],['mirror','a mirror',1],['candle','a candle',0],['glowing-star','a star',0]],YN),
+   SO('2. Sort the sources of light. (4 marks)',['Natural','Made by people'],['the sun','a bulb','lightning','a torch'],[0,1,0,1])),
+  pg('Topic Test: Light (2)','Add up your marks from both pages.','Check shadows, day and night and shiny things.',
+   CH('3. Circle the answer. (4 marks)',[['We need ___ to see.',['light','sound'],0],['A shadow forms when light is ___.',['blocked','bright'],0],['The moon ___ light from the sun.',['makes','bounces back'],1],['At night, our side of the earth faces ___.',['the sun','away from the sun'],1]]),
+   CP('4. Shiny or dull? Circle. (4 marks)',[['mirror','a mirror',0],['rock','a rock',1],['coin','a new coin',0],['wood','a log',1]],SD),
+   WR('5. Write two ways light helps us. (2 marks)',['1. ____________________________________','2. ____________________________________']),
+   HOW),
+  pg('Word Mat: Light','Keep this mat on the table. Read the words together.','Know the key words and facts about light.',
+   CN(['sun','glowing-star','cloud-with-lightning'],'the sun · stars · lightning · fireflies<br>They give out their own light.','Natural light'),
+   CN(['light-bulb','flashlight','candle'],'bulb · torch · candle · lamp<br>People make these to light up the dark.','Made by people'),
+   CN(['sun','person-walking'],'<b>shadow</b>: a dark shape made when something blocks the light','Shadows'),
+   CN(['sunrise','crescent-moon'],'<b>day</b>: our side of the earth faces the sun · <b>night</b>: our side faces away from the sun','Day and night'),
+   NO('<b>shiny</b>: mirror, new coin, steel spoon, foil · <b>dull</b>: wood, cloth, stone, paper<br>The moon has no light of its own. Never look straight at the sun.'),
+   BK(['light','source','shadow','block','shiny','dull','day','night']),
+   DR('Draw a torch shining on a ball. Draw the shadow.',90))]);
+
+ /* ---- Topic 4: Sound ---- */
+ mo(8,'Loud or Soft?',
+  CP('B. Loud or soft? Circle.',[['drum','a drum',0],['megaphone','a megaphone',0],['cat','a cat purring',1],['ambulance','an ambulance siren',0],['sleeping-face','a baby sleeping',1],['leaf-fluttering-in-wind','a leaf falling',1]],LS));
+ mo(9,'Sounds Around Us',
+  CN(['ear','bell','guitar'],'Sounds are made when things vibrate (shake very fast). The sound travels through the air to our ears.','How we hear'),
+  CH('C. True or false? Circle.',[['We hear with our eyes.',1],['A guitar string shakes when we pluck it.',0],['A sound gets softer as we walk away from it.',0]],TF));
+ mo(10,'Science Review',
+  CP('C. What does it mainly give us? Circle.',[['bell','a bell',2],['flashlight','a torch',0],['hot-beverage','hot tea',1],['trumpet','a trumpet',2]],['light','heat','sound']));
+ addPages(S,'Sound',[
+  pg('Sound Warm-up ★','Start here if sound is new. Close your eyes and listen to sounds in the room.','Hear and name loud and soft sounds.',
+   CN(['ear','drum'],'We hear sounds with our ears. Some sounds are loud. Some sounds are soft.','Sound'),
+   CP('A. Loud or soft? Circle.',[['drum','a drum',0],['cat','a cat purring',1],['ambulance','a siren',0],['leaf-fluttering-in-wind','leaves moving',1]],LS),
+   MA('B. Match the animal to its sound. Write the letter in the box.',['cow','dog','duck','lion'],['moo','woof','quack','roar']),
+   BK(['ears','loud']),
+   F('C. Use the words in the box.',['We hear with our {{ears}}.','Thunder is {{loud}}.'],1)),
+  pg('Sound Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how sounds are made and heard.',
+   CH('A. True or false? Circle.',[['Sound is made when things vibrate.',0],['A whisper is louder than a shout.',1],['We can hear a sound from far away, but it is softer.',0],['A drum makes sound when we hit it.',0],['Sounds can tell us about danger.',0]],TF),
+   CH('B. Which sound is the odd one out? Circle it.',[['',['thunder','drum','whisper'],2],['',['purr','siren','tick-tock'],1],['',['moo','woof','doorbell'],2]]),
+   CH('C. Which sound warns us? Circle.',[['',['a fire alarm','a song'],0],['',['a car horn','a bird singing'],0]]),
+   WR('D. Why do we cover our ears near very loud sounds?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Sound (1)','A grown-up reads the instructions and marks the test out of 20.','Check loud and soft sounds and animal sounds.',
+   SC(20,10,16),
+   CP('1. Loud or soft? Circle. (6 marks)',[['drum','a drum',0],['cat','a cat purring',1],['ambulance','a siren',0],['leaf-fluttering-in-wind','a leaf falling',1],['megaphone','a megaphone',0],['sleeping-face','a baby sleeping',1]],LS),
+   MA('2. Match the animal to its sound. Write the letter in the box. (4 marks)',['sheep','lion','horse','duck'],['baa','roar','neigh','quack'])),
+  pg('Topic Test: Sound (2)','Add up your marks from both pages.','Check how sounds are made and sound words.',
+   CH('3. True or false? Circle. (6 marks)',[['We hear with our ears.',0],['Sound is made when things vibrate.',0],['A whisper is a loud sound.',1],['A sound gets louder as we walk away.',1],['Very loud sounds can hurt our ears.',0],['A drum vibrates when we hit it.',0]],TF),
+   BK(['ears','vibrate','loud','soft']),
+   F('4. Use the words in the box. (4 marks)',['We hear sounds with our {{ears}}.','Things {{vibrate}} to make sound.','Thunder is very {{loud}}.','A whisper is {{soft}}.'],1),
+   HOW),
+  pg('Word Mat: Sound','Keep this mat on the table. Read the words together.','Know the key words and facts about sound.',
+   CN(['ear'],'<b>ears</b>: we hear sounds with our ears','Hearing'),
+   CN(['guitar','drum'],'<b>vibrate</b>: shake very fast. Things vibrate to make sound.','How sound is made'),
+   CN(['ambulance','megaphone','cloud-with-lightning'],'<b>loud</b>: thunder · siren · drum · shout · car horn','Loud'),
+   CN(['cat','leaf-fluttering-in-wind'],'<b>soft</b>: whisper · purr · ticking clock · leaves moving','Soft'),
+   NO('<b>Animal sounds</b>: cow moo · dog woof · cat meow · duck quack · sheep baa · lion roar · horse neigh · crow caw<br>A sound gets softer as you move away from it. Cover your ears near very loud sounds.'),
+   BK(['sound','hear','ears','vibrate','loud','soft']))]);
+});

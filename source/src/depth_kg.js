@@ -2676,7 +2676,7 @@ DEPTH.push(({addPages})=>{const S='kg-gk';
   pg('Seasons Warm-up ★','Start here if season words are new. Look out of the window together and talk about the weather.','Name the seasons and the weather with help.',
    CN(['sun','cloud-with-rain','snowflake'],'sunny · rainy · snowy','Look and say'),
    FP('A. Say the word. Trace the first letter.',[['sun','{{s}}un'],['cloud','{{c}}loud'],['umbrella','{{u}}mbrella'],['coat','{{c}}oat']],2),
-   MA('B. Draw a line.',['sun','rain','snow'],['umbrella','sunglasses','coat']),
+   MA('B. Draw a line.',['sun','rain','snow'],['sunglasses','umbrella','coat']),
    CP('C. Hot or cold? Circle.',[['sun','summer sun',0],['snowman','snowman',1],['soft-ice-cream','ice cream',1],['hot-beverage','hot tea',0]],['hot','cold'])),
   pg('Seasons Challenge ★★★','A grown-up reads each question. Think carefully.','Order the seasons, match clothes to weather and spot the odd one out.',
    CH('A. Which one does not belong? Circle it.',[['winter',['coat','scarf','sandals'],2],['summer',['fan','ice lolly','quilt'],2],['rain',['umbrella','sunglasses','raincoat'],1]]),
@@ -2685,7 +2685,7 @@ DEPTH.push(({addPages})=>{const S='kg-gk';
    CH('D. What am I? Circle.',[['I am bright and hot. I shine in the day.',['the sun','the moon'],0],['I keep you dry in the rain.',['an umbrella','a cap'],0],['I am white and cold. I fall in the mountains.',['snow','sand'],0]])),
   pg('Topic Test: Seasons and Weather (1)','A grown-up reads each question and marks the test out of 20.','Check the four seasons and dressing for the weather.',
    SC(20,10,16),
-   MA('1. Draw a line. (4 marks)',['spring','summer','autumn','winter'],['leaves fall','flowers bloom','cold days','hot days']),
+   MA('1. Draw a line. (4 marks)',['spring','summer','autumn','winter'],['flowers bloom','hot days','leaves fall','cold days']),
    CP('2. Summer or winter? Circle. (6 marks)',[['coat','coat',1],['sunglasses','sunglasses',0],['gloves','gloves',1],['shorts','shorts',0],['scarf','scarf',1],['soft-ice-cream','ice cream',0]],SW)),
   pg('Topic Test: Seasons and Weather (2)','Add up your marks from both pages.','Check weather words and what we need for each weather.',
    CH('3. Circle the right word. (5 marks)',[['When it rains we use an ...',['umbrella','ice cream'],0],['When it is sunny it is ...',['hot','wet'],0],['Snow falls in ...',['winter','summer'],0],['Clouds bring ...',['rain','sand'],0],['Leaves fall in ...',['autumn','spring'],0]]),
@@ -2725,7 +2725,7 @@ DEPTH.push(({addPages})=>{const S='kg-gk';
    WP('D. Listen and count.',['A plant has 3 flowers. 2 more open. Now it has {{5}} flowers.','Ali plants 4 seeds. 1 does not grow. {{3}} plants grow.'])),
   pg('Topic Test: Plants (1)','A grown-up reads each question and marks the test out of 20.','Check the parts of a plant and what plants need.',
    SC(20,10,16),
-   MA('1. Draw a line. (5 marks)',['roots','stem','leaf','flower','seed'],['holds the plant up','makes food for the plant','a new plant grows from it','hold the plant in the soil','is colourful']),
+   MA('1. Draw a line. (5 marks)',['roots','stem','leaf','flower','seed'],['hold the plant in the soil','holds the plant up','makes food for the plant','is colourful','a new plant grows from it']),
    CP('2. Does a plant need it? Circle yes or no. (5 marks)',[['droplet','water',0],['sun','sunlight',0],['wind-face','air',0],['teddy-bear','toys',1],['television','TV',1]],YN)),
   pg('Topic Test: Plants (2)','Add up your marks from both pages.','Check fruits and vegetables and how plants grow.',
    CP('3. Fruit or vegetable? Circle. (6 marks)',[['mango','mango',0],['potato','potato',1],['banana','banana',0],['carrot','carrot',1],['grapes','grapes',0],['onion','onion',1]],FV),
@@ -2749,13 +2749,13 @@ DEPTH.push(({addPages})=>{const S='kg-gk';
   CH('Which tool? Circle.',[['A cook uses a ...',['pot','plough'],0],['A teacher uses a ...',['book','hose'],0],['A painter uses a ...',['brush','stethoscope'],0]]));
  mo(9,'Who Would You Call?',
   CN(['ambulance','police-car','fire-engine'],'Some helpers rush to help us. An ambulance takes sick people to hospital. A police car comes when there is trouble. A fire engine comes to put out fires.','Helpers on the way'),
-  MA('Draw a line.',['ambulance','fire engine','police car'],['police officer','firefighter','doctor and nurse']),
+  MA('Draw a line.',['ambulance','fire engine','police car'],['doctor and nurse','firefighter','police officer']),
   WP('',['3 doctors and 2 nurses work at the clinic. That is {{5}} helpers.']));
  addPages(S,'Community helpers',[
   pg('Helpers Warm-up ★','Start here if helper names are new. Talk about helpers you meet each day.','Name helpers and their jobs with help.',
    CN(['health-worker','teacher','farmer'],'doctor · teacher · farmer','Look and say'),
    FP('A. Say the word. Trace the first letter.',[['health-worker','{{d}}octor'],['teacher','{{t}}eacher'],['farmer','{{f}}armer'],['cook','{{c}}ook']],2),
-   MA('B. Draw a line.',['doctor','farmer','teacher'],['teaches us','makes us well','grows food']),
+   MA('B. Draw a line.',['doctor','farmer','teacher'],['makes us well','grows food','teaches us']),
    DR('C. Draw a helper you know.',130)),
   pg('Helpers Challenge ★★★','A grown-up reads each question. Think carefully.','Match helpers to jobs and tools and spot the odd one out.',
    CH('A. Which one is not a tool? Circle it.',[['doctor',['stethoscope','thermometer','kite'],2],['farmer',['plough','tractor','crayon'],2],['barber',['comb','scissors','spoon'],2]]),
@@ -2764,7 +2764,7 @@ DEPTH.push(({addPages})=>{const S='kg-gk';
    WP('D. Listen and count.',['2 fire engines and 1 ambulance come. That is {{3}} cars.','The baker bakes 5 cakes. He sells 2. {{3}} are left.'])),
   pg('Topic Test: Community Helpers (1)','A grown-up reads each question and marks the test out of 20.','Check helpers and their jobs.',
    SC(20,10,16),
-   MA('1. Draw a line. (6 marks)',['doctor','teacher','farmer','firefighter','postman','police officer'],['grows our food','puts out fires','keeps us safe','makes us well','brings letters','teaches us']),
+   MA('1. Draw a line. (6 marks)',['doctor','teacher','farmer','firefighter','postman','police officer'],['makes us well','teaches us','grows our food','puts out fires','brings letters','keeps us safe']),
    CP('2. Who uses it? Circle. (4 marks)',[['stethoscope','stethoscope',0],['tractor','tractor',1],['scissors','scissors',2],['fire-engine','fire engine',3]],['doctor','farmer','barber','firefighter'])),
   pg('Topic Test: Community Helpers (2)','Add up your marks from both pages.','Check who to call and the tools helpers use.',
    CH('3. Who would you call? Circle. (4 marks)',[['Someone is very ill.',['doctor','tailor'],0],['There is a fire.',['firefighter','baker'],0],['I am lost in the bazaar.',['police officer','farmer'],0],['My shirt is torn.',['tailor','pilot'],0]]),
@@ -2790,7 +2790,7 @@ DEPTH.push(({addPages})=>{const S='kg-gk';
   CP('Safe to play with? Circle.',[['teddy-bear','teddy',0],['fire','fire',1],['kitchen-knife','knife',1],['electric-plug','plug',1]],SF));
  mo(12,'Emergency Numbers',
   CN(['telephone','ambulance','police-car','fire-engine'],'In an emergency a grown-up calls for help. Learn your home address and a parent\'s phone number too.','Call for help'),
-  MA('Draw a line.',['1122','15','16'],['police','fire brigade','rescue']));
+  MA('Draw a line.',['1122','15','16'],['rescue','police','fire brigade']));
  addPages(S,'Healthy habits and safety',[
   pg('Healthy and Safe Warm-up ★','Start here if these words are new. Act out each habit together.','Name healthy habits and safe things with help.',
    CN(['toothbrush','soap','bed'],'brush · wash · sleep','Look and say'),
@@ -2819,4 +2819,175 @@ DEPTH.push(({addPages})=>{const S='kg-gk';
    NO('<b>Emergency numbers</b><br>Rescue 1122 · Police 15 · Fire brigade 16'),
    BK(['healthy','habit','clean','safe','danger','stop','go','rescue','police','fire']),
    DR('Draw a traffic light. Colour it red, yellow and green.',130))]);
+});
+
+/* D78: KG General Knowledge topics 5 to 8 (Animals and their young; Our country Pakistan; My five senses; Water).
+   Same method as D77: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat.
+   Match blocks: the right column is written in answer order (the renderer shuffles it). */
+DEPTH.push(({addPages})=>{const S='kg-gk';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const PW=['pet','wild'],PFW=['pet','farm','wild'],LW=['land','water'],LS=['loud','soft'],SS=['sweet','sour'],SW=['saving','wasting'],SN=['eyes','ears','nose','tongue','skin'];
+
+ /* ---- Topic 5: Animals and their young ---- */
+ mo(13,'Baby Animals',
+  CN(['chicken','baby-chick'],'A baby animal looks like its mother but it is smaller. A hen has a chick.','Mothers and babies'),
+  CH('Name the baby. Circle.',[['sheep',['lamb','cub'],0],['horse',['kid','foal'],1],['lion',['cub','chick'],0]]),
+  WP('Listen and count.',['A hen has 4 chicks. 2 more hatch. Now she has {{6}} chicks.']));
+ mo(14,'Where Do They Live?',
+  CN(['nest-with-eggs','spider-web','honeybee','rabbit'],'Animals need a home to stay safe and warm. A bird lives in a nest, a bee in a hive, a spider in a web and a rabbit in a burrow under the ground. Fish live in water.','Animal homes'),
+  CP('Does it live on land or in water? Circle.',[['fish','fish',1],['camel','camel',0],['whale','whale',1],['elephant','elephant',0]],LW));
+ mo(15,'Pet or Wild?',
+  CN(['cat','cow','lion'],'Pets live with us. Farm animals give us milk and eggs. Wild animals find their own food.','Pet, farm or wild'),
+  CP('Pet, farm or wild? Circle.',[['rabbit','rabbit',0],['goat','goat',1],['elephant','elephant',2],['parrot','parrot',0]],PFW));
+ addPages(S,'Animals and their young',[
+  pg('Animals Warm-up ★','Start here if animal words are new. Make the animal sounds together.','Name animals and their babies with help.',
+   CN(['chicken','baby-chick'],'hen and chick','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['cat','{{c}}at'],['dog','{{d}}og'],['cow','{{c}}ow'],['goat','{{g}}oat']],2),
+   MA('B. Draw a line from the mother to the baby.',['hen','cat','dog'],['chick','kitten','puppy']),
+   CP('C. Pet or wild? Circle.',[['cat','cat',0],['lion','lion',1],['dog','dog',0],['tiger','tiger',1]],PW)),
+  pg('Animals Challenge ★★★','A grown-up reads each question. Think carefully.','Use baby names, animal homes and pet, farm or wild.',
+   CH('A. Which one does not belong? Circle it.',[['pets',['cat','parrot','tiger'],2],['live in water',['fish','whale','camel'],2],['farm animals',['cow','goat','lion'],2]]),
+   CH('B. What am I? Circle.',[['I am a baby cow.',['calf','cub'],0],['I am a baby sheep.',['lamb','kid'],0],['I hatch from an egg and say cheep.',['chick','puppy'],0],['I am a baby lion.',['cub','foal'],0]]),
+   CH('C. True or false? Circle.',[['A bee lives in a hive.',0],['A lion is a pet.',1],['A spider makes a web.',0],['A puppy is a baby cat.',1]],TF),
+   WP('D. Listen and count.',['A duck has 5 ducklings. 2 swim away. {{3}} are left.','There are 2 nests. Each nest has 2 eggs. That is {{4}} eggs.'])),
+  pg('Topic Test: Animals and Their Young (1)','A grown-up reads each question and marks the test out of 20.','Check baby animal names and pets and wild animals.',
+   SC(20,10,16),
+   MA('1. Draw a line from the mother to the baby. (5 marks)',['cat','dog','hen','cow','sheep'],['kitten','puppy','chick','calf','lamb']),
+   CP('2. Pet or wild? Circle. (6 marks)',[['cat','cat',0],['lion','lion',1],['parrot','parrot',0],['tiger','tiger',1],['rabbit','rabbit',0],['bear','bear',1]],PW)),
+  pg('Topic Test: Animals and Their Young (2)','Add up your marks from both pages.','Check animal homes and caring for animals.',
+   CH('3. Where does it live? Circle. (4 marks)',[['a bird',['nest','kennel'],0],['a bee',['hive','web'],0],['a rabbit',['burrow','nest'],0],['a fish',['water','tree'],0]]),
+   CH('4. True or false? Circle. (3 marks)',[['A goat\'s baby is a kid.',0],['We pull a cat\'s tail.',1],['A horse lives in a stable.',0]],TF),
+   DR('5. Draw an animal and its baby. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Animals and Their Young','Keep this mat on the table. Point to each picture and say the word.','Know baby names, animal homes and pet, farm and wild animals.',
+   NO('<b>Mothers and babies</b><br>cat: kitten · dog: puppy · hen: chick · cow: calf · goat: kid · sheep: lamb · horse: foal · duck: duckling · lion: cub'),
+   CN(['nest-with-eggs','honeybee','spider-web','rabbit','fish'],'bird: nest · bee: hive · spider: web · rabbit: burrow · fish: water','Animal homes'),
+   CN(['cat','parrot','cow','goat','lion','elephant'],'pets: cat, parrot · farm: cow, goat · wild: lion, elephant','Pet, farm or wild'),
+   NO('<b>Be kind to animals</b><br>Give them food and clean water. Be gentle. Never tease an animal.'),
+   BK(['baby','mother','pet','farm','wild','nest','hive','burrow','kitten','puppy']),
+   DR('Draw your favourite animal.',110))]);
+
+ /* ---- Topic 6: Our country Pakistan ---- */
+ mo(16,'Our Flag',
+  CN(['crescent-moon','star','triangular-flag'],'Our flag is dark green and white. On the green part there is a white crescent moon and a white star with five points.','The flag of Pakistan'),
+  CH('True or false? Circle.',[['Our flag is green and white.',0],['Our flag has a sun on it.',1],['The star on our flag is white.',0],['We put up flags on 14 August.',0]],TF));
+ mo(17,'Pakistan Facts',
+  CN(['mango','snow-capped-mountain','water-wave'],'Pakistan is our country. Islamabad is the capital. Karachi is the biggest city. K2 is our highest mountain. The Indus is our longest river.','Our country'),
+  MA('Match.',['capital','national language','national fruit','national flower'],['Islamabad','Urdu','mango','jasmine']),
+  F('Write.',['Our country is {{Pakistan}}.','Our highest mountain is {{K2}}.'],1));
+ mo(18,'Our Hero',
+  CN(['open-book','writing-hand'],'Quaid-e-Azam Muhammad Ali Jinnah is the founder of Pakistan. He was born in Karachi on 25 December. Allama Muhammad Iqbal is our national poet. He was born on 9 November.','Our heroes'),
+  CH('Circle.',[['Quaid-e-Azam was born on 25 ...',['December','March'],0],['Quaid-e-Azam was born in ...',['Karachi','Quetta'],0],['Allama Iqbal was a ...',['poet','pilot'],0]]));
+ addPages(S,'Our country Pakistan',[
+  pg('Pakistan Warm-up ★','Start here if these words are new. Look at a flag or a coin together.','Know the flag and a few facts about Pakistan with help.',
+   CN(['crescent-moon','star'],'crescent moon and star','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['crescent-moon','{{m}}oon'],['star','{{s}}tar'],['mango','{{m}}ango'],['triangular-flag','{{f}}lag']],2),
+   CH('B. Circle the colours of our flag.',[['',['green','red'],0],['',['blue','white'],1]]),
+   CH('C. Circle.',[['Our country is ...',['Pakistan','China'],0],['Our capital is ...',['Islamabad','London'],0]]),
+   DR('D. Colour the flag of Pakistan: green and white.',120)),
+  pg('Pakistan Challenge ★★★','A grown-up reads each question. Think carefully.','Use facts about Pakistan, its days and its heroes.',
+   CH('A. Which one does not belong? Circle it.',[['cities of Pakistan',['Lahore','Karachi','Paris'],2],['on our flag',['star','moon','sun'],2],['national things',['mango','jasmine','apple'],2]]),
+   CH('B. What am I? Circle.',[['I am the capital of Pakistan.',['Islamabad','Karachi'],0],['I am the highest mountain in Pakistan.',['K2','Margalla'],0],['I am our longest river.',['the Indus','the Ravi'],0],['I am our national language.',['Urdu','English'],0]]),
+   CH('C. True or false? Circle.',[['Pakistan Day is on 23 March.',0],['Quaid-e-Azam was born in Lahore.',1],['Allama Iqbal is our national poet.',0],['Karachi is a big city by the sea.',0]],TF),
+   WP('D. Listen and count.',['Bilal puts up 3 flags. Sara puts up 4 flags. That is {{7}} flags.','There are 10 lights. 2 go out. {{8}} lights are on.'])),
+  pg('Topic Test: Our Country Pakistan (1)','A grown-up reads each question and marks the test out of 20.','Check the flag and facts about Pakistan.',
+   SC(20,10,16),
+   CH('1. Circle the right answer. (5 marks)',[['The capital of Pakistan is ...',['Islamabad','Dubai'],0],['Our national language is ...',['Urdu','French'],0],['Our national fruit is the ...',['mango','apple'],0],['Our national flower is ...',['jasmine','rose'],0],['The biggest city is ...',['Karachi','Murree'],0]]),
+   F('2. Fill in. (3 marks)',['Our flag is {{green}} and {{white}}.','It has a crescent moon and a {{star}}.'],1),
+   CH('3. Circle. (2 marks)',[['The founder of Pakistan is ...',['Quaid-e-Azam','Allama Iqbal'],0],['Our national poet is ...',['Allama Iqbal','Quaid-e-Azam'],0]])),
+  pg('Topic Test: Our Country Pakistan (2)','Add up your marks from both pages.','Check special days and Pakistan facts.',
+   MA('4. Match the day. (4 marks)',['14 August','23 March','25 December','9 November'],['Independence Day','Pakistan Day','Quaid-e-Azam\'s birthday','Iqbal Day']),
+   CH('5. True or false? Circle. (4 marks)',[['K2 is our highest mountain.',0],['The Indus is a river.',0],['Our flag is red.',1],['Pakistan is our country.',0]],TF),
+   DR('6. Draw the flag of Pakistan. (2 marks)',130),
+   HOW),
+  pg('Word Mat: Our Country Pakistan','Keep this mat on the table. Point to each picture and say the word.','Know the flag, national symbols, special days and heroes.',
+   CN(['crescent-moon','star','triangular-flag'],'Our flag: dark green and white, a white crescent moon and a white star.','Our flag'),
+   NO('<b>National things</b><br>capital: Islamabad · language: Urdu · fruit: mango · flower: jasmine'),
+   CN(['snow-capped-mountain','water-wave','mango'],'highest mountain: K2 · longest river: the Indus · biggest city: Karachi','Our land'),
+   NO('<b>Special days</b><br>14 August: Independence Day · 23 March: Pakistan Day · 25 December: Quaid-e-Azam\'s birthday · 9 November: Iqbal Day'),
+   NO('<b>Our heroes</b><br>Quaid-e-Azam Muhammad Ali Jinnah: founder of Pakistan · Allama Muhammad Iqbal: national poet'),
+   BK(['Pakistan','flag','capital','Islamabad','Urdu','mango','jasmine','Quaid-e-Azam','Iqbal','Indus']))]);
+
+ /* ---- Topic 7: My five senses ---- */
+ mo(19,'Which Sense?',
+  CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'We have five senses. We see with our eyes, hear with our ears, smell with our nose, taste with our tongue and feel with our skin.','Our five senses'),
+  CP('Which body part do you use? Circle.',[['rainbow','see a rainbow',0],['bell','hear a bell',1],['rose','smell a rose',2],['lemon','taste a lemon',3]],['eyes','ears','nose','tongue']),
+  CH('Circle.',[['I feel a soft teddy with my ...',['skin','ears'],0],['I hear music with my ...',['ears','nose'],0]]));
+ mo(20,'Match the Sense',
+  CP('Sweet or sour? Circle.',[['candy','sweet',0],['lemon','lemon',1],['mango','ripe mango',0],['soft-ice-cream','ice cream',0]],SS),
+  CP('Soft or hard? Circle.',[['teddy-bear','teddy',0],['rock','rock',1],['feather','feather',0],['ice','ice',1]],['soft','hard']));
+ mo(21,'Loud or Soft?',
+  CN(['loudspeaker','shushing-face','drum','bell'],'Our ears hear sounds. Some sounds are loud, like a drum or a car horn. Some sounds are soft, like a whisper. Very loud sounds can hurt our ears.','Loud and soft sounds'),
+  CP('Loud or soft? Circle.',[['loudspeaker','loudspeaker',0],['shushing-face','whisper',1],['police-car','police siren',0],['cat','cat purring',1],['drum','drum',0],['baby','baby sleeping',1]],LS),
+  CH('Our senses keep us safe. Circle.',[['We hear a car horn and stop.',['ears','tongue'],0],['We smell smoke and tell a grown-up.',['nose','eyes'],0]]));
+ addPages(S,'My five senses',[
+  pg('Senses Warm-up ★','Start here if these words are new. Point to each body part and name it.','Name the five sense organs with help.',
+   CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'eyes · ears · nose · tongue · skin','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['eye','{{e}}ye'],['ear','{{e}}ar'],['nose','{{n}}ose'],['hand-with-fingers-splayed','{{h}}and']],2),
+   MA('B. Draw a line.',['eyes','ears','nose'],['see','hear','smell']),
+   CP('C. Loud or soft? Circle.',[['drum','drum',0],['shushing-face','whisper',1]],LS),
+   DR('D. Draw your face. Show your eyes, ears, nose and mouth.',110)),
+  pg('Senses Challenge ★★★','A grown-up reads each question. Think carefully.','Use more than one sense and think about staying safe.',
+   CH('A. Which one does not belong? Circle it.',[['things we smell',['rose','perfume','rainbow'],2],['things we hear',['bell','drum','cloud'],2],['things that taste sweet',['honey','mango','lemon'],2]]),
+   CH('B. Which senses? Circle the two right ones.',[['Eating a mango',['tongue and nose','ears and skin'],0],['Watching and hearing TV',['eyes and ears','nose and tongue'],0],['Holding a hot cup',['skin','ears'],0]]),
+   CH('C. True or false? Circle.',[['We taste with our tongue.',0],['We hear with our nose.',1],['Loud sounds can hurt our ears.',0],['We should taste things we find on the floor.',1]],TF),
+   CH('D. What am I? Circle.',[['I help you see colours.',['eyes','ears'],0],['I cover your whole body and feel hot and cold.',['skin','tongue'],0]])),
+  pg('Topic Test: My Five Senses (1)','A grown-up reads each question and marks the test out of 20.','Check the five senses and the body parts we use.',
+   SC(20,10,16),
+   MA('1. Draw a line. (5 marks)',['eyes','ears','nose','tongue','skin'],['see','hear','smell','taste','touch']),
+   CP('2. Which body part? Circle. (5 marks)',[['rainbow','see a rainbow',0],['bell','hear a bell',1],['rose','smell a rose',2],['lemon','taste a lemon',3],['teddy-bear','feel a teddy',4]],SN)),
+  pg('Topic Test: My Five Senses (2)','Add up your marks from both pages.','Check loud and soft sounds and tastes.',
+   CP('3. Loud or soft? Circle. (4 marks)',[['drum','drum',0],['shushing-face','whisper',1],['loudspeaker','loudspeaker',0],['cat','cat purring',1]],LS),
+   CH('4. Sweet or sour? Circle. (4 marks)',[['a lemon',1],['honey',0],['a ripe mango',0],['imli (tamarind)',1]],SS),
+   DR('5. Draw something you like to smell. (2 marks)',140),
+   HOW),
+  pg('Word Mat: My Five Senses','Keep this mat on the table. Point to each picture and say the word.','Know the five senses and words for sounds, tastes and touch.',
+   CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'see · hear · smell · taste · touch','Five senses'),
+   NO('<b>Sounds</b><br>loud: drum, horn, siren · soft: whisper, cat purring, leaves rustling'),
+   CN(['candy','lemon','mango'],'sweet: sweets, mango, honey · sour: lemon, imli','Tastes'),
+   NO('<b>Touch</b><br>soft: teddy, cotton · hard: rock, ice · hot: tea · cold: ice cream · rough: tree bark · smooth: glass'),
+   NO('<b>Stay safe</b><br>Never taste something you do not know. Do not look straight at the sun. Cover your ears near very loud sounds.'),
+   BK(['sense','see','hear','smell','taste','touch','loud','soft','sweet','sour']))]);
+
+ /* ---- Topic 8: Water ---- */
+ mo(22,'Uses of Water',
+  CN(['potable-water','shower','potted-plant','cooking'],'All living things need water. We use water to drink, cook, wash, bathe and water plants. Animals drink water too.','We need water'),
+  CP('Does it need water to live? Circle yes or no.',[['potted-plant','a plant',0],['cow','a cow',0],['rock','a rock',1],['fish','a fish',0],['books','a book',1],['baby','a baby',0]],YN));
+ mo(23,'Where Is Water?',
+  CN(['cloud-with-rain','snow-capped-mountain','water-wave'],'Rain falls from clouds. Snow on the mountains melts and flows into rivers. Sea water is salty, so we cannot drink it.','Where water comes from'),
+  CY('Where does rain come from? Say each step.',[['sun','the sun warms the water'],['cloud','water goes up and makes clouds'],['cloud-with-rain','rain falls'],['water-wave','water flows to rivers and the sea']],1),
+  CH('True or false? Circle.',[['Sea water is salty.',0],['Ice is frozen water.',0]],TF));
+ mo(24,'Save Water',
+  CN(['potable-water','bucket','toothbrush'],'Clean water is precious. Close the tap while you brush your teeth. Use a bucket, not a hose, to wash the car. Tell a grown-up about a dripping tap.','Save water'),
+  CP('Saving or wasting? Circle.',[['toothbrush','tap off while brushing',0],['water-pistol','playing with water',1],['bucket','washing the car with a bucket',0],['shower','a very long shower',1]],SW),
+  WP('Listen and count.',['Ali fills 3 buckets. Sara fills 2 buckets. That is {{5}} buckets.','A tap drips 4 drops, then 4 more. That is {{8}} drops.']));
+ addPages(S,'Water',[
+  pg('Water Warm-up ★','Start here if these words are new. Pour water into a cup together and talk about it.','Name uses of water with help.',
+   CN(['droplet','potable-water','bucket'],'water · tap · bucket','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['droplet','{{w}}ater'],['cloud-with-rain','{{r}}ain'],['bucket','{{b}}ucket'],['fish','{{f}}ish']],2),
+   CP('B. Do we use water for it? Circle yes or no.',[['potable-water','drinking',0],['soap','washing hands',0],['books','reading',1],['potted-plant','watering plants',0]],YN),
+   DR('C. Draw yourself drinking a glass of water.',120)),
+  pg('Water Challenge ★★★','A grown-up reads each question. Think carefully.','Think about where water comes from and how to save it.',
+   CH('A. Which one does not belong? Circle it.',[['water we find',['river','sea','sand'],2],['saving water',['close the tap','fix a drip','leave the tap on'],2],['lives in water',['fish','whale','camel'],2]]),
+   CH('B. What am I? Circle.',[['I fall from the clouds.',['rain','sand'],0],['I am salty water.',['the sea','a river'],0],['I am frozen water.',['ice','steam'],0],['I am the biggest river in Pakistan.',['the Indus','the Thames'],0]]),
+   CH('C. True or false? Circle.',[['We can drink sea water.',1],['Plants need water.',0],['A dripping tap wastes water.',0],['Snow melts into rivers.',0]],TF),
+   WP('D. Listen and count.',['Abbu waters 4 plants. Ammi waters 3 plants. That is {{7}} plants.','There are 9 cups of water. We drink 3. {{6}} cups are left.'])),
+  pg('Topic Test: Water (1)','A grown-up reads each question and marks the test out of 20.','Check uses of water and where water is found.',
+   SC(20,10,16),
+   CP('1. Does it need water to live? Circle yes or no. (6 marks)',[['potted-plant','a plant',0],['rock','a rock',1],['cow','a cow',0],['books','a book',1],['fish','a fish',0],['baby','a baby',0]],YN),
+   MA('2. Match. (4 marks)',['sea','river','rain','well'],['salty water','flows from the mountains','falls from clouds','water under the ground'])),
+  pg('Topic Test: Water (2)','Add up your marks from both pages.','Check saving water and water facts.',
+   CP('3. Saving or wasting? Circle. (4 marks)',[['toothbrush','tap off while brushing',0],['shower','a very long shower',1],['bucket','a bucket for the car',0],['water-pistol','playing with the hose',1]],SW),
+   CH('4. True or false? Circle. (4 marks)',[['Rain falls from clouds.',0],['Sea water is sweet.',1],['Ice is frozen water.',0],['Animals need water.',0]],TF),
+   DR('5. Draw one way to save water. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Water','Keep this mat on the table. Point to each picture and say the word.','Know uses of water, where it comes from and how to save it.',
+   CN(['potable-water','cooking','shower','potted-plant'],'drink · cook · bathe · water plants','We use water to'),
+   CN(['cloud-with-rain','snow-capped-mountain','water-wave'],'rain · snow · river · sea · well','Where water comes from'),
+   NO('<b>Water facts</b><br>All living things need water. Sea water is salty. Ice is frozen water. The Indus is the biggest river in Pakistan.'),
+   NO('<b>Save water</b><br>Close the tap. Use a bucket. Fix a dripping tap. Take a short bath.'),
+   BK(['water','rain','river','sea','ice','tap','bucket','drink','save','waste']),
+   DR('Draw rain falling from a cloud.',110))]);
 });

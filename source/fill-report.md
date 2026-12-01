@@ -1285,19 +1285,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## kg-gk (68 pages)
-- p13 0.30 Animals and their young / Baby Animals
-- p14 0.30 Animals and their young / Where Do They Live?
-- p15 0.30 Animals and their young / Pet or Wild?
-- p16 0.38 Our country Pakistan / Our Flag
-- p17 0.25 Our country Pakistan / Pakistan Facts
-- p18 0.35 Our country Pakistan / Our Hero
-- p19 0.25 My five senses / Which Sense?
-- p20 0.30 My five senses / Match the Sense
-- p21 0.20 My five senses / Loud or Soft?
-- p22 0.25 Water / Uses of Water
-- p23 0.25 Water / Where Is Water?
-- p24 0.20 Water / Save Water
+## kg-gk (60 pages)
 - p25 0.25 Festivals / Which Festival?
 - p26 0.20 Festivals / Eid Day
 - p27 0.36 Festivals / My Festival
@@ -1354,6 +1342,10 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.20 Winter animals and birds / Helping Birds in Winter
 - p79 0.35 Winter animals and birds / Winter Animal Sums
 - p80 0.45 Winter animals and birds / My Winter Animal
+- p114 0.73 Animals and their young / Topic Test: Animals and Their Young (2)
+- p118 0.68 Our country Pakistan / Topic Test: Our Country Pakistan (1)
+- p125 0.72 My five senses / Word Mat: My Five Senses
+- p130 0.74 Water / Word Mat: Water
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

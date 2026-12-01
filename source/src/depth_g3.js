@@ -3107,3 +3107,192 @@ DEPTH.push(({addPages})=>{const S='g3-science';
    BK(['life cycle','metamorphosis','larva','pupa','amphibian','tadpole','germination','pollination','dispersal','mammal']),
    DR('Draw the life cycle of a butterfly in a circle with arrows.',80))]);
 });
+
+/* D70: Grade 3 Science topics 5 to 8 (Natural resources; The Sun and shadows; Habitats and adaptation; Electricity and safety).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const NM=['natural','man-made'],RRR=['reduce','reuse','recycle'],AWL=['air','water','land'],RN=['renewable','non-renewable'];
+ const CI=['conductor','insulator'],SAFE=['safe','not safe'];
+
+ /* ---- Topic 5: Natural resources ---- */
+ mo(13,'Natural or Man-made?',
+  CN(['droplet','wood','rock'],'A <b>natural resource</b> is something useful that comes from nature, like water, air, soil, wood, stone and sunlight. <b>Man-made</b> things are made by people from natural resources. Glass is made from sand, and paper is made from wood.','Natural resources'),
+  CP('B. Natural or man-made? Circle.',[['sun','sunlight',0],['brick','a brick',1],['evergreen-tree','a tree',0],['rock','a stone',0]],NM));
+ mo(14,'The 3 Rs',
+  CN(['recycling-symbol','wastebasket'],'<b>Reduce</b>: use less. <b>Reuse</b>: use something again. <b>Recycle</b>: turn old things into new things. The 3 Rs save natural resources and make less rubbish.','The 3 Rs'),
+  SO('B. Sort the rubbish for recycling.',['Paper','Plastic','Glass'],['newspaper','shampoo bottle','pickle jar','cereal box','plastic cup','glass bottle'],[0,1,2,0,1,2]),
+  WR('C. Write one thing you can reuse at home and how you will use it.',[L]));
+ mo(15,'Pollution',
+  CN(['factory','automobile','litter-in-bin-sign'],'<b>Pollution</b> is when harmful things get into the air, water or land. Smoke, waste and litter harm plants, animals and people. In winter, smoke and fog can mix to make <b>smog</b>.','Pollution'),
+  CH('B. Which kind of pollution is it? Circle.',[['black smoke from a chimney',0],['oil spilled into the sea',1],['plastic bags on an empty plot',2],['burning rubbish',0]],AWL),
+  WP('C. Solve.',['A class picked up 18 bottles on Monday and 14 on Tuesday. They picked up {{32}} bottles.']));
+ addPages(S,'Natural resources',[
+  pg('Natural Resources Warm-up ★','Start here if this topic is new. Find things at home that come from nature.','Name natural resources and simple ways to care for them.',
+   CN(['droplet','wind-face','evergreen-tree'],'Nature gives us <b>water</b> to drink, <b>air</b> to breathe, <b>soil</b> to grow food and <b>trees</b> for wood.','Gifts from nature'),
+   CP('A. Where does it come from? Circle.',[['wood','wood for a table',0],['glass-of-milk','milk',1],['potable-water','drinking water',2]],['a tree','a cow','a river']),
+   BK(['water','air','trees','bin']),
+   F('B. Use the words in the box.',['We drink {{water}}.','We breathe {{air}}.','Wood comes from {{trees}}.','Put litter in the {{bin}}.'],1),
+   CH('C. Good for the Earth or bad? Circle.',[['turning off a dripping tap',0],['throwing litter in a river',1],['planting a tree',0],['leaving lights on all day',1]],['good','bad'])),
+  pg('Natural Resources Challenge ★★★','Read each question on your own first. A grown-up can help.','Sort renewable and non-renewable resources and explain the 3 Rs.',
+   CN(['sun','wind-face','oil-drum'],'<b>Renewable</b> resources do not run out: sunlight, wind and flowing water. <b>Non-renewable</b> resources took millions of years to form and will run out one day: coal, oil and natural gas.','Renewable or not?'),
+   CH('A. Renewable or non-renewable? Circle.',[['sunlight',0],['coal',1],['wind',0],['natural gas',1]],RN),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "Throwing a bottle in the bin is the same as recycling it."',1],['Noor says: "Reduce is the best R because it makes the least rubbish."',0]],YN),
+   WR('C. Why is it better to make electricity from sunlight than from coal?',[L,L])),
+  pg('Topic Test: Natural Resources (1)','A grown-up reads the instructions and marks the test out of 20.','Check natural and man-made things and the 3 Rs.',
+   SC(22,11,18),
+   SO('1. Sort them. (6 marks)',['Natural','Man-made'],['water','plastic','soil','glass','wood','cement'],[0,1,0,1,0,1]),
+   CH('2. Reduce, reuse or recycle? Circle. (4 marks)',[['taking a cloth bag to the shop',0],['filling an old bottle with water again',1],['sending old cans to be melted down',2],['turning off the fan when you leave',0]],RRR),
+   CP('3. Natural or man-made? Circle. (2 marks)',[['sun','sunlight',0],['newspaper','a newspaper',1]],NM)),
+  pg('Topic Test: Natural Resources (2)','Add up your marks from both pages.','Check pollution and renewable resources.',
+   CH('4. Air, water or land pollution? Circle. (4 marks)',[['smoke from a car',0],['waste in a lake',1],['a rubbish heap in a park',2],['smog in winter',0]],AWL),
+   CH('5. Renewable or non-renewable? Circle. (2 marks)',[['wind',0],['coal',1]],RN),
+   BK(['resource','recycle','pollution','smog']),
+   F('6. Use the words in the box. (4 marks)',['Water is a natural {{resource}}.','We {{recycle}} old paper to make new paper.','Smoke in the air is a kind of {{pollution}}.','Smoke and fog together make {{smog}}.'],1),
+   HOW),
+  pg('Word Mat: Natural Resources','Keep this mat on the table. Read the words together.','Know the key words and facts about natural resources.',
+   CN(['droplet','evergreen-tree','rock'],'<b>natural resources</b>: water · air · soil · wood · stone · sunlight · minerals · coal · oil · gas','Natural resources'),
+   CN(['recycling-symbol','wastebasket'],'<b>reduce</b>: use less · <b>reuse</b>: use again · <b>recycle</b>: make into something new','The 3 Rs'),
+   CN(['factory','automobile'],'<b>air pollution</b>: smoke, dust, smog · <b>water pollution</b>: waste, oil, plastic · <b>land pollution</b>: litter, rubbish heaps','Pollution'),
+   NO('<b>Renewable</b>: sunlight, wind, flowing water, trees (if we plant more) · <b>Non-renewable</b>: coal, oil, natural gas<br><b>In Pakistan</b>: natural gas from Sui (Balochistan) · coal from Thar (Sindh) · rock salt from Khewra (Punjab) · electricity from the water at Tarbela Dam'),
+   BK(['resource','natural','man-made','renewable','reduce','reuse','recycle','pollution','smog','litter']),
+   DR('Draw a poster that asks people to save water.',80))]);
+
+ /* ---- Topic 6: The Sun and shadows ---- */
+ mo(16,'The Solar System',
+  CN(['sun','globe-showing-asia-australia','ringed-planet'],'The <b>Sun</b> is a star. Eight <b>planets</b> travel around it, each on its own path called an <b>orbit</b>. In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.','Our solar system'),
+  CH('B. Which planet? Circle.',[['the red planet',['Mars','Venus'],0],['the planet with big, bright rings',['Saturn','Mercury'],0],['the planet we live on',['Earth','Jupiter'],0]]),
+  CH('C. True or false? Circle.',[['The Sun is a planet.',1],['The Moon travels round the Earth.',0],['Venus is closer to the Sun than Earth is.',0]],TF));
+ mo(17,'Shadows',
+  CN(['flashlight','teddy-bear'],'Light travels in straight lines. When an <b>opaque</b> object blocks the light, a dark <b>shadow</b> forms behind it. <b>Transparent</b> things, like clear glass, let light through and make almost no shadow.','How shadows form'),
+  TB([['9 am','90 cm'],['12 noon','20 cm'],['3 pm','70 cm'],['5 pm','140 cm']],['Time','Shadow length']),
+  CH('B. Daniyal measured the shadow of a stick in his garden. Use the table. Circle.',[['When was the shadow shortest?',['9 am','12 noon','5 pm'],1],['When was the shadow longest?',['9 am','12 noon','5 pm'],2],['Where was the Sun at 12 noon?',['high in the sky','low in the sky'],0]]));
+ mo(18,'Directions',
+  CN(['compass','sunrise'],'The four main directions are <b>north</b>, <b>east</b>, <b>south</b> and <b>west</b>. A <b>compass</b> needle always points north.','The compass'),
+  {t:"map",rows:["mosque:Mosque|school:School|national-park:Park","convenience-store:Shop|house:Home|hospital:Hospital","bus-stop:Bus stop|post-office:Post office|bread:Bakery"]},
+  F('B. Which way is it from the home? Write north, south, east or west.',['school: {{north}}','post office: {{south}}','hospital: {{east}}','shop: {{west}}'],2));
+ addPages(S,'The Sun and shadows',[
+  pg('Sun and Shadows Warm-up ★','Start here if this topic is new. Go outside on a sunny day and find your shadow.','Know that the Sun gives light and that blocking light makes a shadow.',
+   CN(['sun','person-walking'],'The <b>Sun</b> gives us light and heat. When you stand in sunlight, your body blocks the light and makes a <b>shadow</b> on the ground.','Light and shadow'),
+   CH('A. Circle the answer.',[['The Sun rises in the',['east','west'],0],['The Sun sets in the',['west','east'],0],['A shadow is',['dark','bright'],0]]),
+   BK(['Sun','shadow','light','planets']),
+   F('B. Use the words in the box.',['The {{Sun}} is a star.','A {{shadow}} forms when light is blocked.','The Sun gives us {{light}} and heat.','Eight {{planets}} go round the Sun.'],1),
+   CP('C. Which one gives its own light? Circle yes or no.',[['sun','the Sun',0],['full-moon','the Moon',1],['light-bulb','a lamp',0],['mirror','a mirror',1]],YN)),
+  pg('Sun and Shadows Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain day and night, shadows and the order of the planets.',
+   CN(['globe-showing-asia-australia','sun'],'The Sun does not really move across the sky. The <b>Earth spins</b>. The side facing the Sun has <b>day</b>; the side facing away has <b>night</b>.','Day and night'),
+   CH('A. True or false? Circle.',[['When it is day in Pakistan, it is night on the other side of the Earth.',0],['Shadows are longest at midday.',1],['The Moon makes its own light.',1]],TF),
+   CY('B. Number the planets 1 to 4, starting nearest the Sun.',[['red-circle','{{4}} Mars'],['orange-circle','{{1}} Mercury'],['globe-showing-asia-australia','{{3}} Earth'],['yellow-circle','{{2}} Venus']]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Huda says: "My shadow is on the same side as the Sun."',1],['Faris says: "A tree\'s shadow is short at 12 noon."',0]],YN),
+   WR('D. Why does a shadow change during the day?',[L,L])),
+  pg('Topic Test: The Sun and Shadows (1)','A grown-up reads the instructions and marks the test out of 20.','Check the solar system and day and night.',
+   SC(20,10,16),
+   BK(['star','eight','orbit','Mercury','Jupiter']),
+   F('1. Use the words in the box. (5 marks)',['The Sun is a {{star}}.','There are {{eight}} planets.','A planet\'s path round the Sun is its {{orbit}}.','{{Mercury}} is the planet closest to the Sun.','{{Jupiter}} is the biggest planet.'],1),
+   CH('2. Circle the answer. (5 marks)',[['Earth spins once every',['24 hours','7 days'],0],['Earth goes round the Sun once every',['year','month'],0],['The side of Earth facing the Sun has',['day','night'],0],['The Sun rises in the',['east','west'],0],['The red planet is',['Mars','Saturn'],0]])),
+  pg('Topic Test: The Sun and Shadows (2)','Add up your marks from both pages.','Check shadows and directions.',
+   CH('3. True or false? Circle. (4 marks)',[['A shadow forms when light is blocked.',0],['Clear glass makes a very dark shadow.',1],['Shadows are long in the evening.',0],['Shadows are longest at midday.',1]],TF),
+   CP('4. Opaque or transparent? Circle. (2 marks)',[['wood','a wooden door',0],['window','a clear window',1]],['opaque','transparent']),
+   F('5. Write the direction. (4 marks)',['The Sun sets in the {{west}}.','A compass needle points {{north}}.','When you face north, east is on your {{right}}.','When you face north, your back is to the {{south}}.'],1),
+   HOW),
+  pg('Word Mat: The Sun and Shadows','Keep this mat on the table. Read the words together.','Know the key words and facts about the Sun, planets, shadows and directions.',
+   CN(['sun','ringed-planet'],'<b>Sun</b>: a star · <b>planets</b> in order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune · <b>orbit</b>: a planet\'s path','Solar system'),
+   CN(['globe-showing-asia-australia'],'Earth <b>spins</b> once in 24 hours: day and night · Earth goes round the Sun once in about 365 days: one year','Day and night'),
+   CN(['flashlight','teddy-bear'],'<b>shadow</b>: forms when light is blocked · <b>opaque</b>: blocks light · <b>transparent</b>: lets light through · shadows are long in the morning and evening, short at midday','Shadows'),
+   NO('<b>Directions</b>: north · east · south · west (Never Eat Soggy Waffles) · the Sun rises in the <b>east</b> and sets in the <b>west</b> · a compass points <b>north</b>'),
+   BK(['star','planet','orbit','spin','shadow','opaque','transparent','compass','north','east','south','west']),
+   DR('Draw the Sun, a tree and the tree\'s shadow in the evening.',80))]);
+
+ /* ---- Topic 7: Habitats and adaptation ---- */
+ mo(19,'Habitats',
+  CN(['desert','evergreen-tree','water-wave'],'A <b>habitat</b> is the natural home of a plant or animal. It gives them <b>food</b>, <b>water</b> and <b>shelter</b>. Deserts, forests, mountains, rivers, seas and grasslands are all habitats.','What is a habitat?'),
+  CP('B. Where does it live? Circle.',[['camel','a camel',0],['fish','a fish',1],['monkey','a monkey',2],['cactus','a cactus',0]],['desert','river','forest']),
+  CH('C. Which habitat in Pakistan? Circle.',[['the blind Indus river dolphin',['river','desert'],0],['the markhor, our national animal',['mountains','sea'],0]]));
+ mo(20,'Adaptations',
+  CN(['camel','cactus'],'An <b>adaptation</b> is a special body part or way of living that helps a plant or animal survive in its habitat. A camel has long eyelashes to keep out sand. A cactus stores water in its thick stem.','Adaptations'),
+  CH('B. How does it help? Circle.',[['an owl\'s big eyes',['see at night','swim'],0],['a duck\'s webbed feet',['fly','swim'],1],['a fish\'s gills',['breathe in water','see in the dark'],0],['a cactus\'s sharp spines',['stop animals eating it','store food'],0]]),
+  F('C. Finish the sentences.',['A polar bear has thick fur and fat to keep it {{warm}}.','A fish has fins to help it {{swim}}.'],1));
+ mo(21,'Protect Habitats',
+  CN(['deciduous-tree','national-park'],'Habitats are harmed when people cut down forests, pollute rivers and build on wild land. Animals lose their homes and food. <b>National parks</b> and <b>tree planting</b> help protect them.','Habitats in danger'),
+  CH('B. Does it help or harm habitats? Circle.',[['cutting down a forest',1],['planting trees',0],['dumping waste in the sea',1],['picking up litter on a beach',0],['hunting animals for fun',1]],['helps','harms']),
+  WP('C. Solve.',['A school planted 25 trees in March and 15 trees in August. It planted {{40}} trees.','A park had 60 deer. 12 more were born. Now it has {{72}} deer.']));
+ addPages(S,'Habitats and adaptation',[
+  pg('Habitats Warm-up ★','Start here if this topic is new. Name animals you see near your home and where they live.','Match animals to simple habitats.',
+   CN(['house','nest-with-eggs'],'Animals need a home, just like us. An animal\'s natural home is called its <b>habitat</b>. A bird lives in a nest in a tree. A fish lives in water.','Animal homes'),
+   CP('A. Where does it live? Circle.',[['fish','a fish',0],['bird','a bird',1],['camel','a camel',2]],['water','tree','desert']),
+   BK(['habitat','water','desert','tree']),
+   F('B. Use the words in the box.',['A fish lives in {{water}}.','A camel lives in the {{desert}}.','A monkey climbs a {{tree}}.','An animal\'s home is its {{habitat}}.'],1),
+   CH('C. What does every animal need from its habitat? Circle yes or no.',[['food',0],['a television',1],['shelter',0]],YN)),
+  pg('Habitats Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how adaptations help animals survive.',
+   CN(['owl','bat'],'Some animals are <b>nocturnal</b>: they sleep in the day and come out at night. Owls and bats are nocturnal. Many desert animals come out at night to keep cool.','Nocturnal animals'),
+   CH('A. True or false? Circle.',[['A camel\'s wide feet stop it sinking in sand.',0],['A polar bear would be well suited to the Thar Desert.',1],['Owls are nocturnal.',0],['An animal can grow gills in a week if it moves to a river.',1]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['Lives in water:',['fish','dolphin','camel'],2],['Comes out at night:',['owl','bat','butterfly'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Rida says: "A cactus has spines so animals do not eat it."',0],['Omar says: "A fish could live in a desert if it tried hard."',1]],YN),
+   WR('D. Choose an animal. How does one body part help it live in its habitat?',[L,L])),
+  pg('Topic Test: Habitats (1)','A grown-up reads the instructions and marks the test out of 20.','Check habitats and the animals that live there.',
+   SC(22,11,18),
+   MA('1. Match the animal to its habitat. Write the letter in the box. (5 marks)',['camel','snow leopard','fish','monkey','polar bear'],['desert','mountains','river','forest','icy Arctic']),
+   SO('2. Sort the living things. (6 marks)',['Desert','Water'],['cactus','crocodile','camel','dolphin','lizard','lotus'],[0,1,0,1,0,1]),
+   CH('3. True or false? Circle. (2 marks)',[['A habitat gives food, water and shelter.',0],['A fish can live in a desert.',1]],TF)),
+  pg('Topic Test: Habitats (2)','Add up your marks from both pages.','Check adaptations and protecting habitats.',
+   MA('4. Match the adaptation to how it helps. Write the letter in the box. (4 marks)',['camel\'s long eyelashes','duck\'s webbed feet','owl\'s big eyes','giraffe\'s long neck'],['keep sand out','help it swim','help it see at night','reach high leaves']),
+   CH('5. Helps or harms habitats? Circle. (2 marks)',[['planting trees',0],['oil in the sea',1]],['helps','harms']),
+   BK(['habitat','adaptation','nocturnal']),
+   F('6. Use the words in the box. (3 marks)',['An animal\'s natural home is its {{habitat}}.','A body part that helps an animal survive is an {{adaptation}}.','An animal that is awake at night is {{nocturnal}}.'],1),
+   HOW),
+  pg('Word Mat: Habitats and Adaptation','Keep this mat on the table. Read the words together.','Know the key words and facts about habitats and adaptations.',
+   CN(['desert','snow-capped-mountain','water-wave'],'<b>habitat</b>: a natural home that gives food, water and shelter · desert · forest · mountains · river · sea · grassland','Habitats'),
+   CN(['camel','cactus','polar-bear'],'<b>adaptation</b>: a body part or way of living that helps survival · camel: hump stores fat, wide feet · cactus: stores water, spines · polar bear: thick fur and fat','Adaptations'),
+   CN(['owl','bat'],'<b>nocturnal</b>: awake at night, asleep in the day · owls, bats and many desert animals','Night animals'),
+   NO('<b>Pakistan</b>: markhor (national animal) in the mountains · snow leopard in the north · Indus river dolphin in the Indus · green turtles on the Karachi coast<br><b>Protect habitats</b>: plant trees · keep rivers clean · national parks'),
+   BK(['habitat','adaptation','shelter','desert','forest','mountain','nocturnal','gills','fins','webbed','camouflage']),
+   DR('Draw an animal in its habitat. Label one adaptation.',80))]);
+
+ /* ---- Topic 8: Electricity and safety ---- */
+ mo(22,'Uses Electricity?',
+  CN(['electric-plug','battery'],'Electricity gives us light, heat, sound and movement. <b>Mains electricity</b> comes from power stations through wires to the sockets in our homes. <b>Batteries</b> store a small amount of electricity for things we carry.','Where electricity comes from'),
+  CP('B. Mains or battery? Circle.',[['flashlight','a torch',1],['television','a television',0],['mobile-phone','a mobile phone',1],['radio','a small radio',1]],['mains','battery']),
+  WR('C. Write two things at home that use electricity to make heat.',[L]));
+ mo(23,'Circuits',
+  CN(['battery','light-bulb'],'A <b>circuit</b> is a loop that electricity flows round. A bulb lights only when the circuit is <b>complete</b>, with no gaps. A <b>switch</b> opens and closes the gap.','Circuits'),
+  CH('B. Will the bulb light? Circle yes or no.',[['The wires are joined to both ends of the battery and to the bulb.',0],['One wire is loose.',1],['The switch is open (off).',1]],YN),
+  CP('C. Conductor or insulator? Circle.',[['coin','a coin',0],['paperclip','a steel paper clip',0],['pencil','a wooden pencil',1],['crayon','a crayon',1]],CI));
+ mo(24,'Be Safe',
+  CN(['warning','high-voltage'],'Mains electricity is strong enough to hurt or kill. Never touch sockets, switches or plugs with wet hands. Never fly a kite near power lines. Tell a grown-up about broken wires.','Stay safe'),
+  CP('B. Safe or not safe? Circle.',[['kite','flying a kite near power lines',1],['droplet','drying hands before using a switch',0],['electric-plug','pulling a plug out by its wire',1],['light-bulb','switching off lights when you leave',0]],SAFE),
+  F('C. Finish the safety rules.',['Never touch a switch with {{wet}} hands.','Keep metal things out of {{sockets}}.','Tell a {{grown-up}} about a broken wire.'],1));
+ addPages(S,'Electricity and safety',[
+  pg('Electricity Warm-up ★','Start here if this topic is new. Walk round your home with a grown-up and spot things that use electricity.','Know which things use electricity and simple safety rules.',
+   CN(['light-bulb','electric-plug'],'Many things in our homes need <b>electricity</b> to work: lights, fans, fridges and televisions. Some things use <b>batteries</b>.','Electricity at home'),
+   CP('A. Does it use electricity? Circle yes or no.',[['light-bulb','a lamp',0],['books','a book',1],['television','a television',0],['bicycle','a bicycle',1],['mobile-phone','a phone',0],['teddy-bear','a teddy',1]],YN),
+   BK(['switch','battery','wet','grown-up']),
+   F('B. Use the words in the box.',['A torch uses a {{battery}}.','Press the {{switch}} to turn on the light.','Never touch a switch with {{wet}} hands.','Tell a {{grown-up}} if a wire is broken.'],1)),
+  pg('Electricity Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain conductors, insulators and saving electricity.',
+   CN(['coin','pencil'],'A <b>conductor</b> lets electricity flow through it: metals like copper, iron and steel. An <b>insulator</b> does not: plastic, rubber, wood and glass. Wires are copper inside and covered in plastic.','Conductors and insulators'),
+   CH('A. True or false? Circle.',[['Copper is a good conductor.',0],['A plastic spoon would make a bulb light in a circuit.',1],['A switch makes a gap in the circuit when it is off.',0],['Water can carry electricity, so wet hands are dangerous.',0]],TF),
+   WP('B. Solve.',['A bulb is left on for 3 hours each night. In 7 nights it is on for {{21}} hours.','A house has 9 bulbs. 4 are switched off. {{5}} are still on.']),
+   WR('C. Write two ways your family can save electricity.',[L,L])),
+  pg('Topic Test: Electricity (1)','A grown-up reads the instructions and marks the test out of 20.','Check what uses electricity and simple circuits.',
+   SC(24,12,19),
+   CH('1. Mains or battery? Circle. (4 marks)',[['a fridge',0],['a torch',1],['a ceiling fan',0],['a wrist watch',1]],['mains','battery']),
+   BK(['battery','wires','bulb','switch','complete']),
+   F('2. Use the words in the box. (5 marks)',['A {{battery}} pushes electricity round a circuit.','{{wires}} carry the electricity.','A {{bulb}} gives light.','A {{switch}} turns the circuit on and off.','The bulb lights only if the circuit is {{complete}}.'],1),
+   CH('3. Will the bulb light? Circle yes or no. (2 marks)',[['The circuit is a complete loop.',0],['There is a gap in the circuit.',1]],YN)),
+  pg('Topic Test: Electricity (2)','Add up your marks from both pages.','Check conductors, insulators and safety.',
+   SO('4. Sort them. (6 marks)',['Conductor','Insulator'],['copper wire','rubber glove','iron nail','plastic ruler','steel spoon','wooden stick'],[0,1,0,1,0,1]),
+   CH('5. Safe or not safe? Circle. (5 marks)',[['flying a kite near power lines',1],['switching off a fan before cleaning it',0],['touching a socket with wet hands',1],['telling a grown-up about a broken wire',0],['putting a pin into a socket',1]],SAFE),
+   BK(['conductor','insulator']),
+   F('6. Use the words in the box. (2 marks)',['A {{conductor}} lets electricity flow through it.','An {{insulator}} does not let electricity through.'],2),
+   HOW),
+  pg('Word Mat: Electricity and Safety','Keep this mat on the table. Read the words together.','Know the key words and facts about electricity and safety.',
+   CN(['electric-plug','battery'],'<b>mains electricity</b>: from power stations through wires to sockets · <b>battery</b>: stores a small amount for things we carry','Electricity'),
+   CN(['battery','light-bulb'],'<b>circuit</b>: a complete loop · battery + wires + bulb + switch · a gap stops the flow','Circuits'),
+   CN(['coin','pencil'],'<b>conductors</b>: copper, iron, steel, other metals · <b>insulators</b>: plastic, rubber, wood, glass','Conductors and insulators'),
+   NO('<b>Stay safe</b>: dry hands · nothing in sockets · no kites near power lines · tell a grown-up about broken wires<br><b>Save electricity</b>: switch off lights and fans · unplug chargers · use sunlight in the day'),
+   BK(['electricity','mains','battery','circuit','switch','bulb','wire','conductor','insulator','socket']),
+   DR('Draw a circuit with a battery, two wires and a bulb that lights.',80))]);
+});

@@ -1449,19 +1449,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g3-science (73 pages)
-- p13 0.36 Natural resources / Natural or Man-made?
-- p14 0.31 Natural resources / The 3 Rs
-- p15 0.31 Natural resources / Pollution
-- p16 0.31 The Sun and shadows / The Solar System
-- p17 0.25 The Sun and shadows / Shadows
-- p18 0.19 The Sun and shadows / Directions
-- p19 0.30 Habitats and adaptation / Habitats
-- p20 0.25 Habitats and adaptation / Adaptations
-- p21 0.15 Habitats and adaptation / Protect Habitats
-- p22 0.25 Electricity and safety / Uses Electricity?
-- p23 0.26 Electricity and safety / Circuits
-- p24 0.20 Electricity and safety / Be Safe
+## g3-science (61 pages)
 - p25 0.30 Simple machines / Which Machine?
 - p26 0.15 Simple machines / Why Use Machines?
 - p27 0.09 Simple machines / Find Machines

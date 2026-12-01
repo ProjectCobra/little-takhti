@@ -2542,3 +2542,172 @@ DEPTH.push(({addPages})=>{const S='nursery-gk';
    BK(['fruit','vegetable','mango','banana','apple','carrot','potato','onion','sweet','sour']),
    DR('Draw a plate with one fruit and one vegetable.',150))]);
 });
+
+/* D74: Nursery General Knowledge topics 5 to 8 (My home; Transport; Weather; Day and night).
+   Same method as D73: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat. */
+DEPTH.push(({addPages})=>{const S='nursery-gk';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const LWA=['land','water','air'],DN=['day','night'];
+
+ /* ---- Topic 5: My home ---- */
+ mo(13,'Rooms of the House',
+  CN(['bed','cooking','bathtub','couch-and-lamp'],'A home has rooms. We sleep in the bedroom, cook in the kitchen, wash in the bathroom and sit together in the lounge.','Rooms in a home'),
+  CP('Which room is it in? Circle.',[['bed','bed',0],['cooking','pot and pan',1],['bathtub','bathtub',2],['couch-and-lamp','sofa',3]],['bedroom','kitchen','bathroom','lounge']));
+ mo(14,'Things at Home',
+  CN(['door','window','chair','television'],'Every home has a door to come in and windows to let in light and air. We sit on chairs and some homes have a TV.','Things in a home'),
+  CP('Do we find it at home? Circle yes or no.',[['bed','bed',0],['chair','chair',0],['elephant','elephant',1],['television','TV',0],['ship','ship',1],['window','window',0]],YN),
+  F('Count and write.',['doors in my home: ______','windows in my room: ______'],1));
+ mo(15,'My Family',
+  CN(['house','man','woman','child','old-woman'],'Our home is where our family lives. We help each other and keep our home clean and tidy.','Home and family'),
+  CH('Good helper at home? Circle yes or no.',[['I put my toys away.',0],['I throw my shoes on the floor.',1],['I help to set the table.',0],['I keep the tap running.',1]],YN));
+ addPages(S,'My home',[
+  pg('My Home Warm-up ★','Start here if room names are new. Walk through your home and name each room together.','Name rooms and things at home with help.',
+   CN(['house','door','window'],'This is a house. This is a door. This is a window.','Look and say'),
+   FP('A. Say the word. Trace the last letter.',[['bed','be{{d}}'],['door','doo{{r}}'],['chair','chai{{r}}'],['house','hous{{e}}']],2),
+   MA('B. Draw a line to the room.',['bed','stove','soap'],['kitchen','bathroom','bedroom']),
+   DR('C. Draw your bed.',130)),
+  pg('My Home Challenge ★★★','A grown-up reads each question. Think carefully.','Match things and jobs to rooms and spot the odd one out.',
+   CH('A. Which one does not belong in a kitchen? Circle it.',[['',['pot','stove','bed'],2],['',['plate','pillow','spoon'],1],['',['soap','fridge','pan'],0]]),
+   CH('B. Where am I? Circle.',[['I have a bath and wash my hair.',['bathroom','lounge'],0],['I help Ammi cook roti.',['bedroom','kitchen'],1],['I sit with my family and talk.',['lounge','bathroom'],0]]),
+   CH('C. True or false? Circle.',[['We sleep in the kitchen.',1],['A window lets in light.',0],['We cook on a stove.',0],['A door has wheels.',1]],TF),
+   F('D. Count and write.',['A bed has {{4}} legs.','A chair has {{4}} legs.'],1)),
+  pg('Topic Test: My Home (1)','A grown-up reads each question and marks the test out of 20.','Check rooms of a home and what we do in them.',
+   SC(20,10,16),
+   CP('1. Which room? Circle. (4 marks)',[['bed','bed',0],['cooking','pot',1],['bathtub','bathtub',2],['couch-and-lamp','sofa',3]],['bedroom','kitchen','bathroom','lounge']),
+   CH('2. Where do we do this? Circle. (6 marks)',[['sleep',['bedroom','kitchen'],0],['cook',['kitchen','bathroom'],0],['take a bath',['lounge','bathroom'],1],['watch TV',['lounge','bathroom'],0],['wash our hands',['bathroom','bedroom'],0],['eat food',['bathroom','dining room'],1]])),
+  pg('Topic Test: My Home (2)','Add up your marks from both pages.','Check things at home and helping at home.',
+   MA('3. Draw a line to the room. (4 marks)',['pillow','pan','towel','sofa'],['bedroom','kitchen','bathroom','lounge']),
+   CH('4. Good helper? Circle yes or no. (4 marks)',[['I put my toys away.',0],['I leave the lights on.',1],['I make my bed.',0],['I draw on the walls.',1]],YN),
+   DR('5. Draw your favourite room. (2 marks)',150),
+   HOW),
+  pg('Word Mat: My Home','Keep this mat on the table. Point to each picture and say the word.','Know the names of rooms and things at home.',
+   CN(['bed','cooking','bathtub','couch-and-lamp'],'bedroom · kitchen · bathroom · lounge','Rooms'),
+   CN(['door','window','chair','television','toilet'],'door · window · chair · TV · toilet','Things at home'),
+   NO('<b>What we do</b><br>We <b>sleep</b> in the bedroom · <b>cook</b> in the kitchen · <b>wash</b> in the bathroom · <b>sit and talk</b> in the lounge'),
+   NO('<b>Helping at home</b><br>put toys away · make my bed · set the table · switch off the lights'),
+   BK(['home','house','room','bed','door','window','chair','kitchen','bathroom','lounge']),
+   DR('Draw your home. Draw a door and two windows.',150))]);
+
+ /* ---- Topic 6: Transport ---- */
+ mo(16,'Land, Water or Air?',
+  CN(['automobile','ship','airplane'],'We travel in many ways. Cars, buses and trains go on land. Boats and ships go on water. Aeroplanes fly in the air.','Ways we travel'),
+  CP('Where does it go? Circle.',[['bus','bus',0],['sailboat','sailboat',1],['airplane','aeroplane',2],['train','train',0],['canoe','canoe',1]],LWA));
+ mo(17,'How Many Wheels?',
+  CN(['bicycle','auto-rickshaw','automobile'],'Count the wheels. A bicycle has 2 wheels. A rickshaw has 3 wheels. A car has 4 wheels.','Count the wheels'),
+  CP('How many wheels? Circle.',[['bicycle','bicycle',0],['auto-rickshaw','rickshaw',1],['automobile','car',2],['motorcycle','motorbike',0],['taxi','taxi',2]],['2','3','4']),
+  CH('Does it have wheels? Circle yes or no.',[['a bus',0],['a boat',1],['a cycle',0],['a ship',1]],YN),
+  DR('Draw a bicycle. Draw its 2 wheels.',60));
+ mo(18,'Draw a Ride',
+  CN(['vertical-traffic-light'],'Red light means stop. Yellow means get ready. Green means go. Always hold a grown-up\'s hand to cross the road.','Road safety'),
+  CH('Safe or not safe? Circle.',[['Wearing a seatbelt in the car',0],['Running across the road',1],['Holding hands to cross',0],['Wearing a helmet on a motorbike',0]],['safe','not safe']));
+ addPages(S,'Transport',[
+  pg('Transport Warm-up ★','Start here if vehicle names are new. Look out of the window and name what goes by.','Name common vehicles with help.',
+   FP('A. Say the name. Trace the last letter.',[['automobile','ca{{r}}'],['bus','bu{{s}}'],['ship','shi{{p}}'],['train','trai{{n}}']],2),
+   MA('B. Draw a line to where it goes.',['car','boat','aeroplane'],['air','land','water']),
+   CO('C. Colour the traffic light: red, yellow, green.',[['circle','red'],['circle','yellow'],['circle','green']]),
+   DR('D. Draw a car.',110)),
+  pg('Transport Challenge ★★★','A grown-up reads each question. Think carefully.','Sort vehicles, count wheels and know safety rules.',
+   CH('A. Which one does not belong? Circle it.',[['on land',['car','bus','ship'],2],['in the air',['aeroplane','helicopter','train'],2],['on water',['boat','ship','rickshaw'],2]]),
+   CH('B. Who am I? Circle.',[['I have 3 wheels and carry people in the city.',['rickshaw','ship'],0],['I fly high in the sky.',['bus','aeroplane'],1],['I run on a track.',['train','boat'],0],['I bring help when there is a fire.',['fire engine','taxi'],0]]),
+   CH('C. True or false? Circle.',[['A car has 4 wheels.',0],['A ship flies in the air.',1],['Green light means go.',0],['We wear a helmet on a motorbike.',0]],TF),
+   F('D. Count the wheels and write.',['2 bicycles have {{4}} wheels.','1 car and 1 bicycle have {{6}} wheels.'],1)),
+  pg('Topic Test: Transport (1)','A grown-up reads each question and marks the test out of 20.','Check land, water and air transport.',
+   SC(20,10,16),
+   CP('1. Land, water or air? Circle. (6 marks)',[['automobile','car',0],['ship','ship',1],['airplane','aeroplane',2],['bus','bus',0],['sailboat','boat',1],['train','train',0]],LWA),
+   CP('2. How many wheels? Circle. (4 marks)',[['bicycle','bicycle',0],['auto-rickshaw','rickshaw',1],['automobile','car',2],['motorcycle','motorbike',0]],['2','3','4'])),
+  pg('Topic Test: Transport (2)','Add up your marks from both pages.','Check vehicle names and road safety.',
+   MA('3. Draw a line. (4 marks)',['fire engine','ambulance','police car','tractor'],['farm','fire','sick people','police']),
+   CH('4. Safe or not safe? Circle. (4 marks)',[['Holding hands to cross the road',0],['Playing on the road',1],['Wearing a seatbelt',0],['Putting my head out of the bus window',1]],['safe','not safe']),
+   DR('5. Draw how you go to school. (2 marks)',150),
+   HOW),
+  pg('Word Mat: Transport','Keep this mat on the table. Point to each picture and say its name.','Know the names of vehicles and where they go.',
+   CN(['automobile','bus','auto-rickshaw','bicycle','train'],'car · bus · rickshaw · bicycle · train. They go on land.','Land'),
+   CN(['ship','sailboat','canoe'],'ship · boat · canoe. They go on water.','Water'),
+   CN(['airplane','rocket'],'aeroplane · helicopter · rocket. They go in the air.','Air'),
+   NO('<b>Wheels</b><br>bicycle: 2 · motorbike: 2 · rickshaw: 3 · car: 4<br><b>Traffic light</b><br>red: stop · yellow: get ready · green: go'),
+   BK(['car','bus','rickshaw','bicycle','train','boat','ship','aeroplane','wheel','road','stop','go']),
+   DR('Draw a vehicle and where it goes.',130))]);
+
+ /* ---- Topic 7: Weather ---- */
+ mo(19,'What Is the Weather?',
+  CN(['sun','cloud-with-rain','wind-face','cloud-with-snow'],'The weather changes. It can be sunny, rainy, windy or snowy. We look at the sky to see the weather.','Kinds of weather'),
+  CP('What is the weather? Circle.',[['sun','sun',0],['cloud-with-rain','rain',1],['wind-face','wind',2],['cloud-with-snow','snow',3]],['sunny','rainy','windy','snowy']),
+  CH('Listen. Hot or cold? Circle.',[['a sunny summer day',['hot','cold'],0],['a snowy day',['hot','cold'],1],['a winter morning',['hot','cold'],1]]));
+ mo(20,'What Do I Wear?',
+  CN(['umbrella-with-rain-drops','sunglasses','scarf','gloves'],'We wear clothes for the weather. On a rainy day we take an umbrella. On a sunny day we wear a cap. On a cold day we wear a sweater, a scarf and gloves.','Dress for the weather'),
+  CP('When do we use it? Circle.',[['umbrella','umbrella',0],['billed-cap','cap',1],['scarf','scarf',2],['gloves','gloves',2],['sunglasses','sunglasses',1]],['rainy','sunny','cold']),
+  DR('Draw yourself on a rainy day.',120));
+ mo(21,"Today's Weather",
+  CN(['rainbow','cloud'],'Clouds can bring rain. After the rain, when the sun comes out, we can sometimes see a rainbow.','After the rain'),
+  CH('Today is it ...? Tick one. Ask a grown-up to help.',[['sunny or cloudy?',['sunny','cloudy'],0],['hot or cold?',['hot','cold'],0],['windy or still?',['windy','still'],0],['wet or dry?',['wet','dry'],1]]));
+ addPages(S,'Weather',[
+  pg('Weather Warm-up ★','Start here if weather words are new. Look out of the window together and say what you see.','Name sunny, rainy and windy weather with help.',
+   CN(['sun','cloud-with-rain','wind-face'],'sunny · rainy · windy','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['sun','{{s}}un'],['cloud-with-rain','{{r}}ain'],['wind-face','{{w}}ind'],['cloud','{{c}}loud']],2),
+   MA('B. Draw a line.',['sunny','rainy','cold'],['umbrella','sweater','cap']),
+   DR('C. Draw the sun.',120)),
+  pg('Weather Challenge ★★★','A grown-up reads each question. Think carefully.','Match weather, clothes and clues, and spot the odd one out.',
+   CH('A. Which one does not belong on a cold day? Circle it.',[['',['sweater','scarf','sunglasses'],2],['',['gloves','sandals','woolly hat'],1]]),
+   CH('B. What is the weather? Circle.',[['My kite flies high. The trees move.',['windy','snowy'],0],['I need my umbrella. There are puddles.',['sunny','rainy'],1],['It is hot. I drink lots of water.',['sunny','snowy'],0]]),
+   CH('C. True or false? Circle.',[['Rain comes from clouds.',0],['We wear a sweater on a hot day.',1],['Snow is cold.',0],['A rainbow has many colours.',0]],TF),
+   CY('D. Say the order. What comes next?',[['cloud','clouds come'],['cloud-with-rain','it rains'],['sun','the sun comes out'],['rainbow','a rainbow']])),
+  pg('Topic Test: Weather (1)','A grown-up reads each question and marks the test out of 20.','Check naming kinds of weather.',
+   SC(20,10,16),
+   CP('1. What is the weather? Circle. (4 marks)',[['sun','sun',0],['cloud-with-rain','rain',1],['wind-face','wind',2],['cloud-with-snow','snow',3]],['sunny','rainy','windy','snowy']),
+   CH('2. Hot or cold? Circle. (6 marks)',[['a sunny day in summer',['hot','cold'],0],['snow',['hot','cold'],1],['ice',['hot','cold'],1],['a cup of tea',['hot','cold'],0],['a winter night',['hot','cold'],1],['the sun',['hot','cold'],0]]),
+   DR('Draw a cloud. (no marks)',100)),
+  pg('Topic Test: Weather (2)','Add up your marks from both pages.','Check what we wear in each kind of weather.',
+   MA('3. Draw a line. (4 marks)',['rainy','sunny','cold','windy'],['umbrella','cap','gloves','kite']),
+   CP('4. Hot day or cold day? Circle. (4 marks)',[['scarf','scarf',1],['sunglasses','sunglasses',0],['gloves','gloves',1],['shorts','shorts',0]],['hot day','cold day']),
+   DR('5. Draw today\'s weather. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Weather','Keep this mat on the table. Point to each picture and say the word.','Know weather words and what to wear.',
+   CN(['sun','cloud','cloud-with-rain','wind-face','cloud-with-snow'],'sunny · cloudy · rainy · windy · snowy','Kinds of weather'),
+   CN(['umbrella','billed-cap','scarf','gloves','coat'],'umbrella · cap · scarf · gloves · coat','What we wear'),
+   NO('<b>Hot and cold</b><br><b>hot</b>: sunny summer days · <b>cold</b>: winter, snow and ice'),
+   NO('<b>After the rain</b><br>When the sun shines after rain, we may see a <b>rainbow</b>.'),
+   BK(['sun','cloud','rain','wind','snow','hot','cold','umbrella','rainbow','weather']),
+   DR('Draw yourself in today\'s weather.',150))]);
+
+ /* ---- Topic 8: Day and night ---- */
+ mo(22,'Day or Night?',
+  CN(['sun','crescent-moon','star'],'In the day the sun gives us light. At night it is dark and we can see the moon and stars.','Day and night'),
+  CP('Day or night? Circle.',[['sun','sun',0],['crescent-moon','moon',1],['star','stars',1],['school','school',0],['sleeping-face','sleeping',1]],DN));
+ mo(23,'Sun and Moon',
+  CN(['sunrise','sunset'],'The sun comes up in the morning: sunrise. It goes down in the evening: sunset.','Sunrise and sunset'),
+  CH('Sun or moon? Circle.',[['It is hot and bright.',['sun','moon'],0],['It shines at night.',['sun','moon'],1]]),
+  CO('Colour the shapes: a yellow sun and a yellow star.',[['circle','yellow'],['star','yellow']]));
+ mo(24,'My Bedtime',
+  CN(['toothbrush','open-book','bed'],'At bedtime we brush our teeth, read a story and go to sleep. Sleep helps us grow and feel happy.','Bedtime'),
+  CY('Say the order of your evening.',[['fork-and-knife-with-plate','dinner'],['toothbrush','brush teeth'],['open-book','story'],['bed','sleep']]),
+  CH('Day or night? Circle.',[['eat breakfast',['day','night'],0],['go to bed',['day','night'],1],['go to school',['day','night'],0]]));
+ addPages(S,'Day and night',[
+  pg('Day and Night Warm-up ★','Start here if day and night words are new. Look at the sky in the day and in the evening.','Tell day from night with help.',
+   CN(['sun','crescent-moon'],'day: the sun is up · night: the moon and stars','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['sun','{{s}}un'],['crescent-moon','{{m}}oon'],['star','{{s}}tar'],['bed','{{b}}ed']],2),
+   MA('B. Draw a line.',['sun','moon','bed'],['sleep','day','night']),
+   DR('C. Draw the moon and stars.',120)),
+  pg('Day and Night Challenge ★★★','A grown-up reads each question. Think carefully.','Order the day, use clues and spot the odd one out.',
+   CH('A. Which one does not belong at night? Circle it.',[['',['moon','stars','breakfast'],2],['',['sleep','school','dark'],1]]),
+   CH('B. Who am I? Circle.',[['I am big and bright. I give light in the day.',['sun','moon'],0],['I sleep in the day and fly at night.',['owl','hen'],0],['I come up in the morning and go down in the evening.',['sun','star'],0]]),
+   CH('C. True or false? Circle.',[['It is dark at night.',0],['We go to school at night.',1],['The sun gives us light.',0],['An owl is awake at night.',0]],TF),
+   CY('D. Put the day in order. Say it.',[['sunrise','morning'],['sun','afternoon'],['sunset','evening'],['crescent-moon','night']])),
+  pg('Topic Test: Day and Night (1)','A grown-up reads each question and marks the test out of 20.','Check telling day from night.',
+   SC(20,10,16),
+   CP('1. Day or night? Circle. (6 marks)',[['sun','sun',0],['crescent-moon','moon',1],['star','stars',1],['school','school',0],['sleeping-face','sleeping',1],['playground-slide','park',0]],DN),
+   CH('2. Sun or moon? Circle. (4 marks)',[['It is very hot.',['sun','moon'],0],['We see it at night.',['sun','moon'],1],['It comes up in the morning.',['sun','moon'],0],['It can look like a thin smile.',['sun','moon'],1]])),
+  pg('Topic Test: Day and Night (2)','Add up your marks from both pages.','Check bedtime habits and the parts of the day.',
+   CH('3. Good bedtime habit? Circle yes or no. (4 marks)',[['Brushing my teeth',0],['Eating lots of sweets',1],['Reading a story',0],['Playing games very late',1]],YN),
+   MA('4. Draw a line. (4 marks)',['morning','afternoon','evening','night'],['sunrise','lunch','sunset','sleep']),
+   DR('5. Draw the night sky. (2 marks)',150),
+   HOW),
+  pg('Word Mat: Day and Night','Keep this mat on the table. Point to each picture and say the word.','Know day and night words and the parts of the day.',
+   CN(['sunrise','sun','sunset','crescent-moon'],'morning · afternoon · evening · night','Parts of the day'),
+   CN(['sun','crescent-moon','star','owl'],'In the day we see the sun. At night we see the moon and stars. The owl is awake at night.','Day and night'),
+   NO('<b>In the day</b>: wake up, eat breakfast, go to school, play<br><b>At night</b>: eat dinner, brush teeth, read a story, sleep'),
+   NO('<b>Did you know?</b> Sometimes we can see the moon in the day too!'),
+   BK(['day','night','sun','moon','star','morning','evening','dark','light','sleep']),
+   DR('Draw one thing you do in the day and one at night.',140))]);
+});

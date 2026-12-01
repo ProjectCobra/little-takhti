@@ -10,7 +10,7 @@ Status: todo, lyrics, song, rendered, review, posted.
 - 2026-11-25 | Grade 2 | Maths | g2-maths-t1 Numbers to 1000 | setting: playroom (toy blocks) | v2 song 8c739dd6 (learning time intro); verse 4 ends at "look at the tens" in this take, so the compare scene shows 5 tens beat 2 tens on screen
 - 2026-11-26 | Grade 3 | History | g3-history-t1 Mesopotamia | setting: mesopotamia (riverside with a ziggurat, palms and mud-brick houses) | song 6c0ae148; Flow sang the Q1 and Q3 answers straight away, so 8 s tick-tock breaks from the Q2 break were spliced in (lessons/g3-history-t1-song/song-timer.m4a) | posted 27 Nov
 - 2026-11-27 | Nursery | General Knowledge | nursery-gk-t1 My body | lyrics written 26 Nov evening (no Nursery subject done yet; GK picked as no grade has had a GK song) | setting: park (sunny lawn with trees, birds and flower beds) | song da4a9fbb; Flow sang the Q3 answer straight away, so an 8 s tick-tock break from the Q1 break was spliced in (lessons/nursery-gk-t1-song/song-timer.m4a) | approved 30 Nov ("post"), posted 30 Nov
-- 2026-11-30 | KG | English | kg-english-t1 Short vowel sounds | lyrics written 30 Nov (English picked: no grade has had an English song yet) | setting: classroom suggested (new background needed)
+- 2026-11-30 | KG | English | kg-english-t1 Short vowel sounds | lyrics written 30 Nov (English picked: no grade has had an English song yet) | setting: classroom suggested (new background needed) | song 3465d6d7 (1 Dec)
 
 ## Nursery
 
@@ -100,7 +100,7 @@ Status: todo, lyrics, song, rendered, review, posted.
 
 | Topic | Id | Status | Site | YouTube | Short | Instagram |
 |---|---|---|---|---|---|---|
-| Short vowel sounds | kg-english-t1 | lyrics (30 Nov, classroom setting suggested) |  |  |  |  |
+| Short vowel sounds | kg-english-t1 | song (flow 3465d6d7-e3d5-48b9-baa2-b85e42963080, classroom setting suggested) |  |  |  |  |
 | CVC words | kg-english-t2 | todo |  |  |  |  |
 | Sight words | kg-english-t3 | todo |  |  |  |  |
 | Position and comparing | kg-english-t4 | todo |  |  |  |  |

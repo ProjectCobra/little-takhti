@@ -3512,3 +3512,202 @@ DEPTH.push(({addPages})=>{const S='g2-science';
    BK(['hot','warm','cold','temperature','degrees','melt','freeze','heat']),
    DR('Draw something hot and something cold.',80))]);
 });
+
+/* D68: Grade 2 Science topics 13 to 15 (Magnets; Sound around us; Weather and seasons).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='g2-science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const AR=['attract','repel'],LSO=['loud','soft'],HL=['high','low'],SW=['summer','winter'];
+
+ /* ---- Topic 13: Magnets ---- */
+ mo(51,'What Is a Magnet?',
+  CP('B. Will the magnet pull it? Circle yes or no.',[['paperclip','a steel paper clip',0],['open-book','a book',1],['key','an iron key',0],['cup-with-straw','a plastic cup',1],['safety-pin','a safety pin',0],['teddy-bear','a cloth teddy',1]],YN));
+ mo(52,'Will It Stick?',
+  CN(['magnet','nut-and-bolt'],'Only some <b>metals</b> stick to a magnet: <b>iron</b>, <b>steel</b> and <b>nickel</b>. Many metals do not stick, like <b>gold</b>, <b>silver</b>, <b>copper</b> and <b>aluminium</b>. So not every metal is magnetic!','Not all metals'),
+  CH('B. Will it stick to a magnet? Circle yes or no.',[['an iron nail',0],['a gold ring',1],['an aluminium drink can',1],['an iron gate',0],['a copper wire',1]],YN));
+ mo(53,'Magnetic or Not?',
+  CN(['linked-paperclips','magnet'],'<b>Magnetic</b> things are pulled by a magnet. <b>Non-magnetic</b> things are not pulled. Wood, plastic, paper, glass, cloth and rubber are never magnetic.','Magnetic or non-magnetic'),
+  CP('B. Magnetic or not magnetic? Circle.',[['key','an iron key',0],['pencil','a wooden pencil',1],['scissors','steel scissors',0],['soccer-ball','a rubber ball',1],['nut-and-bolt','a steel bolt',0],['crayon','a wax crayon',1]],['magnetic','not magnetic']));
+ mo(54,'North and South Poles',
+  CN(['compass','snow-capped-mountain'],'The <b>Earth</b> is like a giant magnet. A <b>compass</b> needle is a tiny magnet. It always turns to point <b>north</b>, so travellers use it to find their way.','The compass'),
+  CH('B. True or false? Circle.',[['Every magnet has two poles.',0],['A magnet has only one pole.',1],['A compass needle points north.',0],['The pull is weakest at the poles.',1],['Sailors use a compass to find their way.',0]],TF));
+ mo(55,'Push or Pull?',
+  CP('B. Attract or repel? Circle.',[['magnet','N and S',0],['magnet','N and N',1],['magnet','S and S',1],['magnet','S and N',0]],AR),
+  BK(['attract','repel','push','pull']),
+  F('C. Use the words in the box.',['Opposite poles {{attract}}.','Same poles {{repel}}.','Repel means to {{push}} apart.','Attract means to {{pull}} together.'],1));
+ mo(56,'Through Things',
+  CN(['magnet','paperclip','droplet'],'A magnet can pull <b>through</b> paper, thin card, cloth, plastic and even <b>water</b>. The thicker the thing in between, the <b>weaker</b> the pull.','Magnets work through things'),
+  CP('B. Can the magnet pull the clip through it? Circle yes or no.',[['memo','one sheet of paper',0],['cup-with-straw','a thin plastic cup',0],['droplet','a glass of water',0],['books','a pile of thick books',1]],YN),
+  WR('C. A paper clip is in a jar of water. How can you get it out with dry hands?',['______________________________________']));
+ mo(57,'Magnets at Work',
+  CH('B. Which job does a magnet do? Circle.',[['A fridge door',['stays shut','gets cold'],0],['A compass',['points north','tells the time'],0],['A crane magnet',['lifts scrap iron','lifts wood'],0]]),
+  WR('C. Write one way your family uses a magnet at home.',['______________________________________']));
+ mo(58,'Test It',
+  CN(['magnet','linked-paperclips'],'<b>Which magnet is strongest?</b> Hang paper clips in a chain from each magnet. The magnet that holds the <b>most clips</b> is the strongest. Use the same kind of clips each time to keep the test <b>fair</b>.','A fair magnet test'));
+ mo(59,'Magnet Maths',
+  CN(['linked-paperclips','magnet'],'To compare two magnets, <b>take away</b> the smaller number of clips from the bigger number.','Comparing magnets'),
+  WP('More sums.',['Magnet A held 9 clips. Magnet B held 14 clips. Magnet B held {{5}} more.','Sana had 20 pins. A magnet picked up 12. {{8}} pins were left.','A ring magnet held 7 clips. Two ring magnets held double. They held {{14}} clips.']));
+ mo(60,'Magnet Fishing Game',
+  CY('B. Number the steps to make the game. Write 1 to 4.',[['scissors','{{1}} Cut out paper fish'],['paperclip','{{2}} Put a clip on each fish'],['magnet','{{3}} Tie a magnet to a string'],['fishing-pole','{{4}} Go fishing!']]));
+ addPages(S,'Magnets',[
+  pg('Magnets Warm-up ★','Start here if this topic is new. Try a fridge magnet on a few things at home together.','Say what a magnet does.',
+   CN(['magnet','paperclip'],'A <b>magnet</b> pulls some things made of <b>metal</b>. It pulls a paper clip. It does not pull paper or wood.','Magnets'),
+   CP('A. Does the magnet pull it? Circle yes or no.',[['paperclip','a paper clip',0],['pencil','a pencil',1],['key','a key',0],['open-book','a book',1],['nut-and-bolt','a bolt',0],['teddy-bear','a teddy',1]],YN),
+   BK(['magnet','pull','metal']),
+   F('B. Use the words in the box.',['A {{magnet}} sticks on the fridge.','Magnets {{pull}} paper clips.','A key is made of {{metal}}.'],1)),
+  pg('Magnets Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain magnetic materials, poles and magnet strength.',
+   CH('A. True or false? Circle.',[['All metals stick to magnets.',1],['A magnet can pull through paper.',0],['Two north poles pull together.',1],['A compass needle is a tiny magnet.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Every coin will stick to a magnet."',1],['Hira says: "N and S poles attract."',0],['Omar says: "A thick book makes the pull weaker."',0]],YN),
+   SO('C. Sort them. Magnetic or not magnetic?',['magnetic','not magnetic'],['iron nail','silver ring','steel pin','aluminium foil','iron gate','copper wire'],[0,1,0,1,0,1]),
+   WR('D. Two magnets push apart. Which poles are facing?',['______________________________________'])),
+  pg('Topic Test: Magnets (1)','A grown-up reads the instructions and marks the test out of 20.','Check magnetic and non-magnetic things.',
+   SC(20,10,16),
+   CP('1. Will the magnet pull it? Circle yes or no. (6 marks)',[['paperclip','a steel clip',0],['pencil','a wooden pencil',1],['key','an iron key',0],['cup-with-straw','a plastic cup',1],['safety-pin','a safety pin',0],['soccer-ball','a rubber ball',1]],YN),
+   BK(['iron','attract','poles','compass']),
+   F('2. Use the words in the box. (4 marks)',['A magnet pulls things made of {{iron}} and steel.','Pull together means {{attract}}.','The ends of a magnet are its {{poles}}.','A {{compass}} points north.'],1)),
+  pg('Topic Test: Magnets (2)','Add up your marks from both pages.','Check poles, pulling through things and uses.',
+   CH('3. Attract or repel? Circle. (4 marks)',[['N and S',AR,0],['N and N',AR,1],['S and S',AR,1],['S and N',AR,0]]),
+   CH('4. True or false? Circle. (4 marks)',[['A magnet can pull through paper.',0],['Gold is magnetic.',1],['A thicker book makes the pull weaker.',0],['Wood is magnetic.',1]],TF),
+   WP('5. Solve. (2 marks)',['Magnet A held 6 clips. Magnet B held 10. Magnet B held {{4}} more.','There were 15 pins. A magnet picked up 9. {{6}} were left.']),
+   HOW),
+  pg('Word Mat: Magnets','Keep this mat on the table. Read the words together.','Know the key words and facts about magnets.',
+   CN(['magnet','paperclip','key','safety-pin'],'<b>magnetic</b>: iron · steel · nickel','Magnets pull'),
+   CN(['pencil','cup-with-straw','open-book'],'<b>not magnetic</b>: wood · plastic · paper · glass · cloth · gold · silver · copper · aluminium','Magnets do not pull'),
+   CN(['magnet'],'N and S <b>attract</b> (pull together) · N and N or S and S <b>repel</b> (push apart)','Poles'),
+   CN(['compass','construction','memo'],'compass · fridge door · speakers · crane · fridge notes','Magnets at work'),
+   NO('A magnet pulls <b>through</b> paper, card, plastic and water. The pull is <b>strongest at the poles</b>. The Earth is a giant magnet.'),
+   BK(['magnet','magnetic','attract','repel','pole','north','south','compass']))]);
+
+ /* ---- Topic 14: Sound around us ---- */
+ mo(61,'What Is Sound?',
+  CN(['guitar','ear'],'Sound travels from the thing that <b>vibrates</b>, through the <b>air</b>, into our <b>ears</b>. Our ears send a message to the <b>brain</b>, and we hear!','How we hear'),
+  CY('B. Put the steps in order. Write 1 to 3.',[['drum','{{1}} The drum vibrates'],['dashing-away','{{2}} The air shakes'],['ear','{{3}} We hear it']]));
+ mo(62,'Feel the Vibration',
+  CN(['drum','cooked-rice'],'Put a few grains of <b>rice</b> on a drum. Tap the drum. The rice <b>jumps</b>! The drum skin vibrates and makes the rice move.','See the vibration'),
+  CP('B. What vibrates? Circle.',[['guitar','a guitar',0],['drum','a drum',1],['trumpet','a trumpet',2],['bell','a bell',3]],['strings','skin','air','metal']),
+  CH('C. Circle the right one.',[['When the vibration stops, the sound',['stops','gets louder'],0],['A loud sound has',['big vibrations','tiny vibrations'],0]]));
+ mo(63,'Sounds Around Us',
+  CN(['house','automobile','bird'],'Sounds are everywhere. <b>Natural sounds</b> come from nature, like birds, rain and wind. <b>Man-made sounds</b> come from things people make, like cars, bells and phones.','Natural and man-made'),
+  SO('B. Sort the sounds.',['natural','man-made'],['rain','car horn','bird song','school bell','thunder','mobile phone'],[0,1,0,1,0,1]));
+ mo(64,'Loud or Soft?',
+  CN(['speaker-high-volume','mute'],'Sound gets <b>softer</b> the further we are from it. A drum sounds loud near us and soft from far away. Very loud sounds can <b>hurt our ears</b>.','Near and far'),
+  BK(['loud','soft','whisper']),
+  F('B. Use the words in the box.',['A lion roar is {{loud}}.','A kitten mews in a {{soft}} voice.','In the library we {{whisper}}.'],1));
+ mo(65,'High or Low?',
+  CN(['guitar','violin'],'On a guitar, a <b>short</b>, <b>thin</b> or <b>tight</b> string makes a <b>high</b> sound. A <b>long</b>, <b>thick</b> or <b>loose</b> string makes a <b>low</b> sound.','Strings and pitch'),
+  CP('B. High or low sound? Circle.',[['bird','a little bird',0],['lion','a lion',1],['mouse','a mouse',0],['cow','a cow mooing',1]],HL));
+ mo(66,'Musical Instruments',
+  CN(['guitar','drum','trumpet'],'We play instruments in three main ways: we <b>hit</b> them (drum, tabla), we <b>blow</b> into them (flute, trumpet), or we <b>pluck or rub</b> their strings (guitar, sitar, violin).','Ways to play'),
+  CP('B. How do we play it? Circle.',[['drum','a drum',0],['trumpet','a trumpet',1],['guitar','a guitar',2],['long-drum','a dhol',0],['saxophone','a saxophone',1],['violin','a violin',2]],['hit','blow','strings']));
+ mo(67,'Sound Travels',
+  CN(['telephone','cup-with-straw'],'Sound travels <b>fastest</b> through solids, slower through water and <b>slowest</b> through air. That is why a string telephone works so well.','Fast and slow'),
+  CH('B. Circle the right one.',[['A knock on a door travels through',['wood','nothing'],0],['In space there is',['no sound','loud sound'],0],['Fish can hear sounds in',['water','space'],0]]),
+  WR('C. Why can we hear the azan from far away?',['______________________________________']));
+ mo(68,'Echoes and Ears',
+  CN(['ear','headphone'],'Look after your ears: keep the volume low on headphones, cover your ears near very loud noise, and never put anything inside your ear.','Caring for our ears'),
+  CH('B. Good for your ears or not? Circle.',[['Keeping headphones low.',0],['Shouting into a friend\'s ear.',1],['Covering ears near fireworks.',0],['Putting a pencil in your ear.',1]],['good','not good']));
+ mo(69,'Sound Sums',
+  WP('More sums.',['A tabla set has 2 drums. 7 sets have {{14}} drums.','A band has 3 drums, 2 flutes and 4 guitars. That is {{9}} instruments.','The bell rang 8 times. Then it rang 6 more times. It rang {{14}} times.','A class of 24 children sang. 9 were boys. {{15}} were girls.']),
+  CN(['bell','musical-note'],'Read the question twice. Look for <b>more</b> or <b>altogether</b> (add) and <b>left</b> or <b>how many more</b> (take away).','Sum helper'));
+ mo(70,'Make a String Telephone',
+  CH('B. True or false? Circle.',[['A tight string carries sound well.',0],['A loose string works better.',1],['The sound travels along the string.',0]],TF));
+ addPages(S,'Sound around us',[
+  pg('Sound Warm-up ★','Start here if this topic is new. Clap, hum and tap together and listen.','Name sounds and say how we hear them.',
+   CN(['ear','bell','drum'],'We <b>hear</b> sounds with our <b>ears</b>. Sounds can be <b>loud</b> or <b>soft</b>.','Sound'),
+   CP('A. Loud or soft? Circle.',[['cloud-with-lightning','thunder',0],['cat','a purring cat',1],['fire-engine','a siren',0],['leaf-fluttering-in-wind','falling leaves',1],['drum','a big drum',0],['mouse','a mouse',1]],LSO),
+   BK(['ears','ring','loud']),
+   F('B. Use the words in the box.',['I hear with my {{ears}}.','Bells {{ring}}.','A drum is {{loud}}.'],1),
+   CH('C. Circle the right one.',[['A dog',['barks','moos'],0],['A clock',['ticks','roars'],0]])),
+  pg('Sound Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain vibrations, pitch and how sound travels.',
+   CH('A. True or false? Circle.',[['All sounds are made by vibrations.',0],['Sound can travel through space.',1],['A short string makes a higher sound.',0],['Sound gets louder as you walk away.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "A big drum makes a high sound."',1],['Sana says: "Sound travels through a wall."',0],['Bilal says: "An echo is a sound that bounces back."',0]],YN),
+   SO('C. Sort them. High or low sound?',['high','low'],['whistle','big drum','bird tweet','thunder','baby crying','lion roar'],[0,1,0,1,0,1]),
+   WR('D. Your little sister cannot hear the TV. Write one safe way to help.',['______________________________________'])),
+  pg('Topic Test: Sound (1)','A grown-up reads the instructions and marks the test out of 20.','Check how sounds are made and heard.',
+   SC(20,10,16),
+   CP('1. Loud or soft? Circle. (6 marks)',[['cloud-with-lightning','thunder',0],['cat','a purring cat',1],['fire-engine','a siren',0],['mouse','a mouse',1],['drum','a big drum',0],['leaf-fluttering-in-wind','leaves in a breeze',1]],LSO),
+   BK(['vibrates','ears','echo','pitch']),
+   F('2. Use the words in the box. (4 marks)',['Sound is made when something {{vibrates}}.','We hear with our {{ears}}.','A sound that bounces back is an {{echo}}.','How high or low a sound is: {{pitch}}.'],1)),
+  pg('Topic Test: Sound (2)','Add up your marks from both pages.','Check pitch, instruments and how sound travels.',
+   CP('3. High or low? Circle. (4 marks)',[['bird','a little bird',0],['elephant','an elephant',1],['mouse','a mouse',0],['lion','a lion',1]],HL),
+   MA('4. Match the instrument to how we play it. (3 marks)',['drum','trumpet','guitar'],['hit it','blow into it','pluck the strings']),
+   CH('5. True or false? Circle. (3 marks)',[['Sound travels through water.',0],['There is sound in space.',1],['Loud music can hurt our ears.',0]],TF),
+   DR('Draw something that makes a sound. (no marks)',70),
+   HOW),
+  pg('Word Mat: Sound Around Us','Keep this mat on the table. Read the words together.','Know the key words and facts about sound.',
+   CN(['drum','dashing-away','ear'],'thing <b>vibrates</b> → air shakes → <b>ear</b> → brain','How we hear'),
+   CN(['speaker-high-volume','mute'],'<b>loud</b> · <b>soft</b> · sound gets softer further away','Loudness'),
+   CN(['bird','elephant'],'<b>pitch</b>: high (fast vibrations) · low (slow vibrations)','Pitch'),
+   CN(['drum','trumpet','guitar'],'hit · blow · pluck or rub strings','Instruments'),
+   NO('Sound travels through <b>solids</b>, <b>water</b> and <b>air</b>, but not through space. An <b>echo</b> is sound that bounces back. Keep headphones low and cover your ears near loud noise.'),
+   BK(['sound','vibrate','loud','soft','pitch','echo','instrument','ear']),
+   DR('Draw an instrument and show how you play it.',60))]);
+
+ /* ---- Topic 15: Weather and seasons ---- */
+ mo(71,'What Is Weather?',
+  CN(['cloud','droplet','wind-face'],'<b>Clouds</b> are made of tiny drops of water. When the drops join and get heavy, they fall as <b>rain</b>. <b>Wind</b> is moving air.','Clouds, rain and wind'),
+  CP('B. What is the weather? Circle.',[['sun','a bright hot sky',0],['cloud-with-rain','dark clouds and drops',1],['wind-face','kites flying high',2],['cloud-with-snow','cold white flakes',3]],['sunny','rainy','windy','snowy']));
+ mo(72,'Weather Words',
+  CN(['rainbow','sun','cloud-with-rain'],'A <b>rainbow</b> can appear when the Sun shines while it is raining. Stand with the Sun behind you to see it.','Rainbows'),
+  CH('B. Circle the right weather word.',[['We fly kites when it is',['windy','foggy'],0],['We need an umbrella when it is',['rainy','sunny'],0],['Cars drive slowly when it is',['foggy','sunny'],0],['We can see a rainbow after',['rain','snow'],0]]));
+ mo(73,'Four Seasons',
+  CH('B. True or false? Circle.',[['The seasons come in the same order every year.',0],['Leaves fall in spring.',1],['The monsoon brings heavy rain in Pakistan.',0]],TF));
+ mo(74,'Which Season?',
+  CN(['mango','scarf','umbrella'],'In <b>summer</b> we eat mangoes and drink cold water. In <b>winter</b> we wear jumpers and eat oranges.','Things for each season'),
+  CP('B. Summer or winter? Circle.',[['sunglasses','sunglasses',0],['gloves','gloves',1],['watermelon','watermelon',0],['coat','a warm coat',1]],SW),
+  WR('C. Which season do you like best? Why?',['______________________________________']));
+ mo(75,'Measuring Weather',
+  CN(['thermometer','wind-face'],'Weather scientists are called <b>meteorologists</b>. They measure the weather and make a <b>forecast</b> for tomorrow.','Weather forecast'),
+  BK(['thermometer','gauge','vane']),
+  FP('B. Which tool? Write the name.',[['thermometer','a {{thermometer}} shows the temperature'],['droplet','a rain {{gauge}} catches the rain'],['wind-face','a wind {{vane}} shows where the wind blows']],1));
+ mo(76,'Hot or Cold?',
+  CH('B. Which is colder? Circle.',[['',['10 °C','25 °C'],0],['',['-2 °C','5 °C'],0],['',['30 °C','18 °C'],1]]),
+  CN(['thermometer','snowflake'],'The bigger the number, the <b>hotter</b> it is. Below 0 °C water turns to ice, so it is <b>freezing</b>.','Reading temperatures'),
+  WP('C. Solve.',['It was 16 °C. It got 5 degrees colder. Now it is {{11}} °C.','Multan is 40 °C. Murree is 22 °C. Multan is {{18}} degrees hotter.']));
+ mo(77,'Dress for the Weather',
+  CP('B. Which weather? Circle.',[['umbrella','an umbrella',1],['sunglasses','sunglasses',0],['scarf','a scarf',2],['billed-cap','a cap',0],['gloves','gloves',2],['coat','a raincoat',1]],['sunny','rainy','cold']),
+  WR('C. You are going to Murree in January. What will you pack?',['______________________________________','______________________________________']));
+ mo(78,'Weather Chart',
+  CN(['calendar','bar-chart'],'A <b>weather chart</b> shows the weather for many days. We read across to find the day, then look at the picture and the temperature.','Reading a chart'),
+  CH('B. True or false? Circle.',[['Tuesday was warmer than Monday.',1],['Thursday was foggy.',0],['Every day was sunny.',1]],TF),
+  WR('C. Write a weather report for Monday.',['On Monday it was ______________________.']));
+ mo(79,'Weather Sums',
+  WP('More sums.',['May had 31 days. It rained on 4 days. It was dry on {{27}} days.','A shop sold 9 umbrellas on Monday and 7 on Tuesday. It sold {{16}} umbrellas.','In the morning it was 25 °C. By night it dropped 9 degrees. It was {{16}} °C.']),
+  CN(['umbrella','calendar'],'A week has <b>7</b> days. A year has <b>12</b> months and <b>4</b> seasons.','Time facts for weather'));
+ mo(80,'My Weather Diary',
+  CH('B. Look back at your diary. Circle.',[['Was any day rainy?',YN,0],['Did the weather change?',YN,0]]),
+  NO('Weather can change fast. Look at the sky in the morning and again after school, and write both.'),
+  WR('C. Which day was best for playing outside? Why?',['______________________________________','______________________________________']));
+ addPages(S,'Weather and seasons',[
+  pg('Weather Warm-up ★','Start here if this topic is new. Look out of the window together and talk about the sky.','Name kinds of weather and seasons.',
+   CN(['sun','cloud-with-rain','wind-face'],'<b>Weather</b> is what it is like outside: sunny, rainy, windy or cold.','Weather'),
+   FP('A. Write the weather word.',[['sun','{{sunny}}'],['cloud-with-rain','{{rainy}}'],['wind-face','{{windy}}'],['snowflake','{{snowy}}']],2),
+   BK(['summer','winter','umbrella']),
+   F('B. Use the words in the box.',['It is hot in {{summer}}.','It is cold in {{winter}}.','When it rains I take an {{umbrella}}.'],1),
+   CH('C. Circle the right one.',[['A thermometer tells us',['how hot it is','what time it is'],0],['When it is windy we can fly',['a kite','a fish'],0]])),
+  pg('Weather Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain weather, seasons and weather tools.',
+   CH('A. True or false? Circle.',[['Clouds are made of tiny drops of water.',0],['Wind is moving air.',0],['It snows in Karachi every winter.',1],['A rain gauge measures wind.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "18 °C is warmer than 28 °C."',1],['Hira says: "The monsoon brings heavy rain."',0],['Omar says: "I should stand under a tree in a thunderstorm."',1]],YN),
+   SO('C. Sort them. Which season?',['summer','winter'],['mangoes','woollen socks','swimming','foggy mornings'],[0,1,0,1]),
+   WR('D. Weather changes our plans. What would you do on a very rainy Saturday?',['______________________________________'])),
+  pg('Topic Test: Weather and Seasons (1)','A grown-up reads the instructions and marks the test out of 20.','Check weather words and seasons.',
+   SC(20,10,16),
+   FP('1. Write the weather word. (4 marks)',[['sun','{{sunny}}'],['cloud-with-rain','{{rainy}}'],['wind-face','{{windy}}'],['fog','{{foggy}}']],2),
+   CP('2. Summer or winter? Circle. (6 marks)',[['mango','mangoes',0],['scarf','a scarf',1],['soft-ice-cream','ice cream in the heat',0],['gloves','gloves',1],['sunglasses','sunglasses',0],['coat','a warm coat',1]],SW)),
+  pg('Topic Test: Weather and Seasons (2)','Add up your marks from both pages.','Check weather tools, temperature and charts.',
+   MA('3. Match the tool to what it measures. (3 marks)',['thermometer','rain gauge','wind vane'],['how hot or cold','how much rain','which way the wind blows']),
+   CH('4. Which is warmer? Circle. (3 marks)',[['',['12 °C','30 °C'],1],['',['0 °C','8 °C'],1],['',['25 °C','15 °C'],0]]),
+   CH('5. True or false? Circle. (2 marks)',[['Spring comes after winter.',0],['Weather never changes.',1]],TF),
+   WP('6. Solve. (2 marks)',['It was 14 °C. It got 6 degrees warmer. Now it is {{20}} °C.','It rained on 3 days in a week. It was dry on {{4}} days.']),
+   HOW),
+  pg('Word Mat: Weather and Seasons','Keep this mat on the table. Read the words together.','Know the key words and facts about weather and seasons.',
+   CN(['sun','cloud-with-rain','wind-face','fog','cloud-with-lightning','snowflake'],'sunny · rainy · windy · foggy · stormy · snowy','Weather words'),
+   CN(['blossom','sun','fallen-leaf','snowflake'],'spring → summer → autumn → winter · <b>monsoon</b>: heavy rain in late summer','Seasons in Pakistan'),
+   CN(['thermometer','umbrella','wind-face'],'thermometer: temperature (°C) · rain gauge: rain (mm) · wind vane: wind direction','Weather tools'),
+   NO('<b>Clouds</b> are tiny water drops. <b>Wind</b> is moving air. A <b>rainbow</b> needs sun and rain. A <b>forecast</b> tells us tomorrow\'s weather.<br>In a thunderstorm stay indoors and away from tall trees.'),
+   BK(['weather','season','temperature','forecast','monsoon','cloud','wind','rainbow']),
+   DR('Draw the weather today.',60))]);
+});

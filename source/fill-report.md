@@ -1530,40 +1530,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g2-science (32 pages)
-- p51 0.45 Magnets / What Is a Magnet?
-- p52 0.37 Magnets / Will It Stick?
-- p53 0.35 Magnets / Magnetic or Not?
-- p54 0.43 Magnets / North and South Poles
-- p55 0.37 Magnets / Push or Pull?
-- p56 0.30 Magnets / Through Things
-- p57 0.63 Magnets / Magnets at Work
-- p58 0.62 Magnets / Test It
-- p59 0.35 Magnets / Magnet Maths
-- p60 0.42 Magnets / Magnet Fishing Game
-- p61 0.48 Sound around us / What Is Sound?
-- p62 0.36 Sound around us / Feel the Vibration
-- p63 0.40 Sound around us / Sounds Around Us
-- p64 0.37 Sound around us / Loud or Soft?
-- p65 0.52 Sound around us / High or Low?
-- p66 0.30 Sound around us / Musical Instruments
-- p67 0.40 Sound around us / Sound Travels
-- p68 0.51 Sound around us / Echoes and Ears
-- p69 0.35 Sound around us / Sound Sums
-- p70 0.59 Sound around us / Make a String Telephone
-- p71 0.45 Weather and seasons / What Is Weather?
-- p72 0.40 Weather and seasons / Weather Words
-- p73 0.63 Weather and seasons / Four Seasons
-- p74 0.37 Weather and seasons / Which Season?
-- p75 0.31 Weather and seasons / Measuring Weather
-- p76 0.33 Weather and seasons / Hot or Cold?
-- p77 0.35 Weather and seasons / Dress for the Weather
-- p78 0.33 Weather and seasons / Weather Chart
-- p79 0.46 Weather and seasons / Weather Sums
-- p80 0.43 Weather and seasons / My Weather Diary
-- p84 0.72 Practice paper / Science Practice Paper (4)
-- p145 0.73 Our senses / Word Mat: Our Senses
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -1751,4 +1717,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 
 ## g2-maths (1 pages)
 - p90 0.72 Practice paper / Maths Practice Paper (4)
+
+## g2-science (1 pages)
+- p84 0.72 Practice paper / Science Practice Paper (4)
 

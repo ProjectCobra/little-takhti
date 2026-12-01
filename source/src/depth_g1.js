@@ -4054,3 +4054,144 @@ DEPTH.push(({addPages})=>{const S='science';
    NO('<b>Parts we eat</b><br>root: carrot, sweet potato, radish · stem: potato, sugar cane · leaf: spinach, mint, cabbage<br>flower: cauliflower · fruit: mango, tomato, apple · seed: peas, peanuts, daal'),
    BK(['roots','stem','trunk','leaves','flower','fruit','seed','sunlight']))]);
 });
+
+/* D64: Grade 1 Science topics 13 to 14 (What plants need to grow; Healthy habits and germs).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const GW=['grows well','will not grow well'],HN=['healthy','not healthy'],SS=['spreads germs','stops germs'];
+
+ /* ---- Topic 13: What plants need to grow ---- */
+ mo(67,'What Do Plants Need?',
+  CP('Does a plant need it? Circle yes or no.',[['droplet','water',0],['sun','sunlight',0],['wind-face','air',0],['candy','sweets',1],['teddy-bear','a toy',1],['potted-plant','soil',0]],YN),
+  );
+ mo(68,'Name What They Need',
+  CN(['seedling','potted-plant'],'Plants also need <b>space</b>. If seeds are too close together, the plants fight for water and light and grow small.','Room to grow'),
+  CH('Circle the right word.',[['A plant gets light from the ___',['sun','moon'],0],['Roots take in ___ from the soil.',['water','milk'],0],['Leaves take in ___',['air','sand'],0],['Plants need room, called ___',['space','soap'],0]]),
+  WR('Write the four things a plant needs.',['1. __________  2. __________  3. __________  4. __________']));
+ mo(69,'Will It Grow Well?',
+  CH('True or false? Circle.',[['A plant with no water will wilt.',0],['A plant in the dark grows pale and thin.',0],['Ten seeds in one tiny cup will all grow big.',1],['A seed needs water to start growing.',0]],TF),
+  WR('A plant is drooping and its leaves are soft. What does it need? What would you do?',['______________________________________','______________________________________']));
+ mo(70,'From Seed to Plant',
+  CH('Which comes first? Circle.',[['',['seed','flower'],0],['',['shoot','seed'],1],['',['leaves','seedling'],1],['',['tall plant','shoot'],1]]),
+  CH('True or false? Circle.',[['A seed needs water to start growing.',0],['The shoot grows down into the soil.',1],['A plant grows a flower, then seeds.',0]],TF));
+ mo(71,'The Two Pots',
+  CN(['potted-plant','window'],'In a fair test we change only <b>one</b> thing. Hira gave both pots the same water and the same soil. She changed only the light. So she knew the light made the difference.','A fair test'),
+  CH('True or false? Circle.',[['Both pots got the same water.',0],['Pot B had more light than Pot A.',1],['Hira changed only one thing.',0]],TF),
+  WR('What would happen if Hira moved Pot B to the window?',['______________________________________']));
+ mo(72,'Parts That Help',
+  CN(['sunflower','droplet','sun'],'<b>Roots</b> drink water from the soil. The <b>stem</b> carries the water up, like a straw. The <b>leaves</b> use sunlight to make food. The <b>flower</b> makes seeds.','Each part has a job'),
+  CP('Which part is it? Circle.',[['carrot','under the soil, drinks water',0],['deciduous-tree','a tree trunk that holds it up',1],['leafy-green','green, catches sunlight',2],['tulip','bright, makes seeds',3]],['root','stem','leaf','flower']),
+  CH('True or false? Circle.',[['Leaves make seeds.',1],['The stem is like a straw.',0]],TF));
+ mo(73,'Too Much or Just Right?',
+  CN(['cactus','sheaf-of-rice'],'Different plants need different amounts of water. A cactus lives in the hot desert and needs only a little water. Rice grows in fields full of water.','A little or a lot'),
+  CP('Does it need a lot or a little water? Circle.',[['cactus','a cactus',1],['sheaf-of-rice','rice',0],['potted-plant','a pot plant',1]],['a lot','a little']),
+  WR('How can you tell if a plant needs water?',['______________________________________']));
+ mo(74,'Plant Maths',
+  WP('More plant sums.',['Iqra planted 6 seeds. 4 grew into seedlings. {{2}} did not grow.','A tulip had 3 flowers on Monday. On Tuesday 2 more opened. Now it has {{5}} flowers.','There are 10 pots in 2 rows. Each row has {{5}} pots.','A plant was 12 cm tall. A week later it was 15 cm. It grew {{3}} cm.']),
+  WR('Measure a plant at home with a ruler. How tall is it?',['My plant is ______ cm tall.']));
+ mo(75,'Needs or Not?',
+  SO('Sort these too.',['plants need','plants do not need'],['space','music','soil','a hat','light','a bed'],[0,1,0,1,0,1]),
+  CH('True or false? Circle.',[['Plants need sunlight.',0],['Plants need a television.',1],['Plants need water.',0],['Plants need sweets to grow.',1]],TF),
+  );
+ mo(76,'My Plant Diary',
+  CH('Tick what your plant has. Circle yes or no.',[['My plant gets sunlight.',0],['I water it when the soil is dry.',0],['It has space to grow.',0]],YN),
+  WR('After two weeks:',['My plant is ______ cm tall. It has ______ leaves.','I see ______________________________.']));
+ addPages(S,'What plants need to grow',[
+  pg('Plant Needs Warm-up ★','Start here if this topic is new. Look at a pot plant with a grown-up and talk about what it needs.','Name the four things a plant needs.',
+   CN(['droplet','sun','wind-face','potted-plant'],'A plant needs <b>water</b>, <b>sunlight</b>, <b>air</b> and <b>space</b> to grow. Most plants grow in soil.','What a plant needs'),
+   BK(['water','sun','air','soil']),
+   FP('A. Look and write. Use the words in the box.',[['droplet','{{water}}'],['sun','{{sun}}'],['wind-face','{{air}}'],['potted-plant','{{soil}}']],2),
+   CP('B. Will it grow well? Circle.',[['potted-plant','a plant by the window',0],['wilted-flower','a plant with no water',1],['seedling','a seed in damp soil',0],['wilted-flower','a plant in a dark box',1]],GW)),
+  pg('Plant Needs Challenge ★★★','Read each question on your own first. A grown-up can help.','Predict and explain what happens when a plant misses what it needs.',
+   CH('A. True or false? Circle.',[['A plant in the dark grows pale and thin.',0],['Plants eat soil for food.',1],['Too much water can harm the roots.',0],['A cactus needs lots of water.',1],['Seeds planted too close grow small.',0]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['water','light','sweets'],2],['',['air','space','music'],2],['',['roots','stem','soap'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "Leaves use sunlight to make food."',0],['Iqra says: "A plant needs no air."',1],['Saad says: "Rice grows in wet fields."',0]],YN),
+   WR('D. Hamid put one seed in a dry pot and one in a damp pot, both in the sun. Which will grow? Why?',['______________________________________'])),
+  pg('Topic Test: Plant Needs (1)','A grown-up reads the instructions and marks the test out of 20.','Check what plants need to grow.',
+   SC(20,10,16),
+   CP('1. Does a plant need it? Circle yes or no. (6 marks)',[['droplet','water',0],['sun','sunlight',0],['candy','sweets',1],['wind-face','air',0],['teddy-bear','a toy',1],['potted-plant','soil',0]],YN),
+   BK(['water','shoot','leaves','flower']),
+   CY('2. From seed to plant. Use the words in the box. (4 marks)',[['droplet','plant a seed and give it {{water}}'],['seedling','a small {{shoot}} grows'],['potted-plant','more {{leaves}} grow'],['sunflower','the plant grows a {{flower}}']])),
+  pg('Topic Test: Plant Needs (2)','Add up your marks from both pages.','Check plant parts and fair tests.',
+   MA('3. Match the part to its job. Write the letter in the box. (4 marks)',['roots','stem','leaves','flower'],['take in water','carries water up','make food from sunlight','makes seeds']),
+   CP('4. Will it grow well? Circle. (4 marks)',[['potted-plant','watered, in the sun',0],['wilted-flower','in a dark cupboard',1],['wilted-flower','no water for weeks',1],['seedling','damp soil, near a window',0]],GW),
+   WR('5. Write two things a plant needs. (2 marks)',['1. ________________   2. ________________']),
+   DR('Draw a healthy plant and label what it needs. (no marks)',100),
+   HOW),
+  pg('Word Mat: What Plants Need','Keep this mat on the table. Read the words together.','Know the key words and facts about what plants need.',
+   CN(['droplet','sun','wind-face','potted-plant'],'Plants need <b>water</b>, <b>sunlight</b>, <b>air</b> and <b>space</b>. Most grow in <b>soil</b>.','Plant needs'),
+   CN(['wilted-flower'],'No water → the plant <b>wilts</b> (droops). No light → it grows <b>pale</b> and thin. Too much water → the roots can rot.','When plants miss out'),
+   CN(['cactus','sheaf-of-rice'],'A cactus needs only a little water. Rice needs a lot. Water a plant when the soil feels dry.','A little or a lot'),
+   CY('A seed grows',[['droplet','seed and water'],['seedling','shoot'],['potted-plant','leaves'],['sunflower','flower']]),
+   NO('<b>Fair test</b>: change only one thing, like light, and keep the rest the same.<br><b>Jobs</b>: roots take in water · stem carries it · leaves make food · flower makes seeds'),
+   BK(['water','sunlight','air','space','soil','wilt','pale','shoot','fair test']))]);
+
+ /* ---- Topic 14: Healthy habits and germs ---- */
+ mo(77,'What Are Germs?',
+  CN(['microbe','hand-with-fingers-splayed','sneezing-face'],'Germs hide on dirty hands, in sneezes and coughs, on dirty dishes and in rubbish. They can get into our body through our mouth, nose and eyes.','Where germs hide'),
+  CP('Could there be germs here? Circle yes or no.',[['hand-with-fingers-splayed','hands after playing in mud',0],['sneezing-face','a sneeze',0],['wastebasket','the rubbish bin',0],['soap','clean hands after soap',1]],YN));
+ mo(78,'Good Habits',
+  CH('Circle the healthy choice.',[['Before bed',['brush teeth','eat sweets'],0],['A sneeze is coming',['use a tissue','sneeze on a friend'],0],['You are thirsty',['drink water','drink fizzy drink'],0],['After school',['play outside','sit inside all day'],0]]),
+  CH('True or false? Circle.',[['Cutting our nails keeps germs out.',0],['We should brush our teeth once a month.',1],['Sleep helps our body rest.',0]],TF));
+ mo(79,'Washing My Hands',
+  CH('Which comes first? Circle.',[['',['wet your hands','dry your hands'],0],['',['rinse','put on soap'],1],['',['rub for 20 seconds','wet your hands'],1]]),
+  CH('True or false? Circle.',[['Rub between your fingers too.',0],['A quick splash of water is enough.',1],['Dry your hands on a clean towel.',0]],TF));
+ mo(80,'Healthy or Not?',
+  SO('Sort the habits.',HN,['cutting nails','biting nails','eating fruit','staying up very late','washing hands','sharing a used cup'],[0,1,0,1,0,1]),
+  WR('Write one habit you want to stop and one you want to start.',['Stop: ____________________  Start: ____________________']));
+ mo(81,'When Do We Wash?',
+  CN(['soap','fork-and-knife-with-plate','toilet'],'Wash your hands <b>before</b> you eat or touch food. Wash them <b>after</b> the toilet, after playing, after touching a pet, after sneezing and after touching rubbish.','Before and after'),
+  CH('More. Circle yes or no.',[['After touching rubbish',0],['After blowing your nose',0],['Before helping Ammi cook',0],['After reading a book quietly',1]],YN),
+  WR('Write one more time to wash your hands.',['______________________________________']));
+ mo(82,'The Glitter Test',
+  CH('True or false? Circle.',[['Germs can spread from hand to hand.',0],['Germs can stay on a pencil.',0],['Water alone takes off all the glitter.',1],['Soap helps take germs off.',0]],TF),
+  WR('What does the glitter test teach us?',['______________________________________','______________________________________']));
+ mo(83,'Why Do We Do It?',
+  CH('Who am I? Circle.',[['I lift germs and dirt off your hands.',['soap','sand'],0],['I catch your sneeze.',['tissue','plate'],0],['I keep your teeth clean.',['toothbrush','hairbrush'],0],['I give your body rest.',['sleep','sweets'],0]]),
+  CH('True or false? Circle.',[['Brushing stops holes in our teeth.',0],['Covering a sneeze stops germs spreading.',0],['Drinking water is bad for us.',1]],TF),
+  NO('<b>No tissue?</b> Cough or sneeze into your elbow, not your hands. Then wash your hands.'));
+ mo(84,'Healthy Sums',
+  WP('More healthy sums.',['Ali washed his hands 3 times in the morning and 4 times in the afternoon. That is {{7}} times.','There were 10 tissues in a box. Noor used 3. {{7}} are left.','Saad ate 2 apples and 3 bananas this week. He ate {{5}} fruits.','A class has 5 sinks. 2 children wash at each sink. {{10}} children wash at once.']),
+  CH('Which is more? Circle.',[['',['8 hours of sleep','5 hours of sleep'],0],['',['2 glasses of water','6 glasses of water'],1]]));
+ mo(85,'Spread or Stop?',
+  SO('Sort these too.',SS,['coughing into your elbow','coughing on a friend','washing fruit','eating with dirty hands','using your own cup','touching your eyes with dirty hands'],[1,0,1,0,1,0]),
+  CH('Spot the mistake. Is the child right? Circle yes or no.',[['Hamid says: "I wash my hands only when they look dirty."',1],['Iqra says: "I use a tissue and throw it in the bin."',0],['Taha says: "Sharing a used spoon is fine."',1]],YN));
+ mo(86,'My Healthy Week',
+  CH('This week, did you...? Circle yes or no.',[['brush your teeth two times a day',0],['wash your hands before every meal',0],['drink water every day',0],['sleep early on school nights',0]],YN),
+  WR('Ask a grown-up:',['What is your best healthy habit? ______________________']));
+ addPages(S,'Healthy habits and germs',[
+  pg('Germs Warm-up ★','Start here if this topic is new. Wash your hands together with soap and count to 20.','Know what germs are and simple ways to stop them.',
+   CN(['microbe','soap','toothbrush'],'Germs are tiny living things. They are too small to see. Some can make us ill. Soap, water and good habits keep germs away.','Germs'),
+   BK(['soap','teeth','tissue','water']),
+   FP('A. Look and write. Use the words in the box.',[['soap','Wash with {{soap}}.'],['toothbrush','Brush your {{teeth}}.'],['roll-of-paper','Sneeze into a {{tissue}}.'],['potable-water','Drink clean {{water}}.']],2),
+   CP('B. Healthy or not healthy? Circle.',[['soap','washing hands',0],['candy','sweets all day',1],['bed','sleeping early',0],['sneezing-face','sneezing on a friend',1]],HN)),
+  pg('Germs Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how germs spread and how habits stop them.',
+   CH('A. True or false? Circle.',[['Germs can spread when we share a used cup.',0],['Hands that look clean have no germs.',1],['Soap works better than water alone.',0],['Germs are big enough to see.',1]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['soap','tissue','sweets'],2],['',['brush teeth','wash hands','bite nails'],2],['',['sneeze','cough','sleep'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "I rub soap between my fingers."',0],['Noor says: "I wash my hands after eating, not before."',1],['Saad says: "I keep my nails short and clean."',0]],YN),
+   WR('D. Your friend has a cold. Write two things you can both do so the germs do not spread.',['1. ____________________________________','2. ____________________________________'])),
+  pg('Topic Test: Germs (1)','A grown-up reads the instructions and marks the test out of 20.','Check germs and handwashing.',
+   SC(20,10,16),
+   BK(['wet','soap','rub','rinse','dry']),
+   CY('1. Wash your hands. Use the words in the box. (5 marks)',[['droplet','{{wet}} your hands'],['soap','put on {{soap}}'],['bubbles','{{rub}} for 20 seconds'],['shower','{{rinse}} with water'],['roll-of-paper','{{dry}} with a clean towel']]),
+   CH('2. True or false? Circle. (5 marks)',[['Germs are too small to see.',0],['Some germs can make us ill.',0],['We wash our hands only once a week.',1],['We wash our hands after the toilet.',0],['Germs cannot spread by a sneeze.',1]],TF)),
+  pg('Topic Test: Germs (2)','Add up your marks from both pages.','Check healthy habits and why they help.',
+   MA('3. Match the habit to why it helps. Write the letter in the box. (4 marks)',['brushing teeth','sleeping well','covering a sneeze','washing hands'],['keeps teeth clean','gives our body rest','stops germs flying','takes germs off hands']),
+   SO('4. Sort. (4 marks)',SS,['using a tissue','sharing a used spoon','washing with soap','sneezing on a friend'],[1,0,1,0]),
+   WR('5. Write two times we must wash our hands. (2 marks)',['1. ________________   2. ________________']),
+   DR('Draw yourself washing your hands. (no marks)',100),
+   HOW),
+  pg('Word Mat: Healthy Habits and Germs','Keep this mat on the table. Read the words together.','Know the key words and facts about germs and healthy habits.',
+   CN(['microbe'],'<b>germs</b>: tiny living things, too small to see. Some make us ill. They spread by hands, sneezes, coughs and shared cups.','Germs'),
+   CY('Wash your hands',[['droplet','wet'],['soap','soap'],['bubbles','rub 20 seconds'],['shower','rinse'],['roll-of-paper','dry']]),
+   CN(['toothbrush','bed','potable-water','person-running'],'Brush teeth two times a day · sleep early · drink clean water · play outside','Healthy habits'),
+   NO('<b>Wash before</b>: eating, cooking · <b>Wash after</b>: toilet, playing, pets, sneezing, rubbish<br><b>No tissue?</b> Cough or sneeze into your elbow.'),
+   BK(['germs','soap','rinse','tissue','sneeze','cough','elbow','habit','healthy']))]);
+ /* D62 test pages just under target */
+ mo(119,'Topic Test: My Body (1)',DR('Draw your face and label two sense organs. (no marks)',90));
+ mo(134,'Topic Test: Plants (1)',DR('Draw a plant you have seen near your home. (no marks)',90));
+});

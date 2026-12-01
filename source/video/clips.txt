@@ -4,3 +4,4 @@ g3-history-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/
 nursery-gk-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/da4a9fbb-f7d9-4c52-af8d-036607874964.m4a
 kg-english-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/3465d6d7-e3d5-48b9-baa2-b85e42963080.m4a
 social-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/94f7d322-d522-46a0-be96-e08d42d9ee47.m4a
+kg-english-t1-v2.m4a https://storage.googleapis.com/producer-app-public/clips/dc474545-ac5a-40c6-b5b2-0dbba21b29a3.m4a

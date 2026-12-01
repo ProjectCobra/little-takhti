@@ -101,7 +101,7 @@ Status: todo, lyrics, song, rendered, review, posted.
 
 | Topic | Id | Status | Site | YouTube | Short | Instagram |
 |---|---|---|---|---|---|---|
-| Short vowel sounds | kg-english-t1 | review (v2 flow dc474545-ac5a-40c6-b5b2-0dbba21b29a3, classroom setting. v1 flow 3465d6d7 is live. Sumbul, 1 Dec: "don't replace the instagram post, that is fine. Only the reel, YT video and short video". So keep the v1 Instagram reel DgZjVa3Oka0 (do not delete or repost on Instagram); replace only the YouTube video 0S72EdGyR8k and the Short _vuSPAU6cX4 (and the reel file); post queue instagram_reel false) |  |  |  |  |
+| Short vowel sounds | kg-english-t1 | review (v2 flow dc474545-ac5a-40c6-b5b2-0dbba21b29a3, classroom setting. v1 flow 3465d6d7 is live. Sumbul, 1 Dec: "don't replace the instagram post, that is fine. Only the reel, YT video and short video", then "instagram reel also to be replaced". So replace the YouTube video 0S72EdGyR8k, the Short _vuSPAU6cX4 AND the Instagram reel DgZjVa3Oka0 (delete v1 ones once v2 is up; post queue instagram_reel true). Leave Instagram carousel posts as they are) |  |  |  |  |
 | CVC words | kg-english-t2 | todo |  |  |  |  |
 | Sight words | kg-english-t3 | todo |  |  |  |  |
 | Position and comparing | kg-english-t4 | todo |  |  |  |  |

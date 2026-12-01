@@ -1613,64 +1613,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## science (56 pages)
-- p28 0.65 How animals grow / How People Grow
-- p32 0.62 How animals grow / Butterfly Life Cycle
-- p34 0.74 How animals grow / Animal Babies
-- p36 0.66 How animals grow / Life Cycle Review
-- p37 0.46 Animals with and without a backbone / What Is a Backbone?
-- p38 0.40 Animals with and without a backbone / Two Big Groups
-- p39 0.49 Animals with and without a backbone / Backbone or No Backbone?
-- p40 0.35 Animals with and without a backbone / Sort the Animals
-- p41 0.29 Animals with and without a backbone / Soft Bodies and Shells
-- p42 0.30 Animals with and without a backbone / True or False?
-- p43 0.43 Animals with and without a backbone / Feel Your Backbone
-- p44 0.15 Animals with and without a backbone / Know, Want, Learned
-- p45 0.34 Animals with and without a backbone / Match the Animal
-- p46 0.32 Animals with and without a backbone / Show What You Know
-- p47 0.49 Animal groups / Groups of Animals
-- p48 0.32 Animal groups / Mammals
-- p49 0.29 Animal groups / Birds
-- p50 0.29 Animal groups / Fish
-- p51 0.29 Animal groups / Reptiles
-- p52 0.29 Animal groups / Amphibians
-- p53 0.40 Animal groups / Insects
-- p54 0.59 Animal groups / Which Group?
-- p55 0.25 Animal groups / Animal Groups Quiz
-- p56 0.37 Animal groups / My Favourite Animal
-- p57 0.48 Parts of a plant / Parts of a Plant
-- p58 0.26 Parts of a plant / Roots
-- p59 0.26 Parts of a plant / Stem
-- p60 0.26 Parts of a plant / Leaves
-- p61 0.32 Parts of a plant / Flowers, Fruit and Seeds
-- p62 0.25 Parts of a plant / Which Part Does This?
-- p63 0.59 Parts of a plant / Parts We Eat
-- p64 0.27 Parts of a plant / What Plants Need
-- p65 0.42 Parts of a plant / Grow and Watch
-- p66 0.36 Parts of a plant / Draw and Label
-- p67 0.40 What plants need to grow / What Do Plants Need?
-- p68 0.29 What plants need to grow / Name What They Need
-- p69 0.40 What plants need to grow / Will It Grow Well?
-- p70 0.40 What plants need to grow / From Seed to Plant
-- p71 0.38 What plants need to grow / The Two Pots
-- p72 0.25 What plants need to grow / Parts That Help
-- p73 0.30 What plants need to grow / Too Much or Just Right?
-- p74 0.35 What plants need to grow / Plant Maths
-- p75 0.26 What plants need to grow / Needs or Not?
-- p76 0.43 What plants need to grow / My Plant Diary
-- p77 0.40 Healthy habits and germs / What Are Germs?
-- p78 0.40 Healthy habits and germs / Good Habits
-- p79 0.40 Healthy habits and germs / Washing My Hands
-- p80 0.30 Healthy habits and germs / Healthy or Not?
-- p81 0.25 Healthy habits and germs / When Do We Wash?
-- p82 0.41 Healthy habits and germs / The Glitter Test
-- p83 0.30 Healthy habits and germs / Why Do We Do It?
-- p84 0.35 Healthy habits and germs / Healthy Sums
-- p85 0.30 Healthy habits and germs / Spread or Stop?
-- p86 0.43 Healthy habits and germs / My Healthy Week
-- p119 0.71 My body and senses / Topic Test: My Body (1)
-- p134 0.70 Plants around us / Topic Test: Plants (1)
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -1823,6 +1765,30 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p22 0.13 جملے بنائیں / لفظ جوڑیں
 - p23 0.30 جملے بنائیں / خالی جگہ
 - p24 0.13 جملے بنائیں / اپنا جملہ
+
+## science (22 pages)
+- p67 0.40 What plants need to grow / What Do Plants Need?
+- p68 0.29 What plants need to grow / Name What They Need
+- p69 0.40 What plants need to grow / Will It Grow Well?
+- p70 0.40 What plants need to grow / From Seed to Plant
+- p71 0.38 What plants need to grow / The Two Pots
+- p72 0.25 What plants need to grow / Parts That Help
+- p73 0.30 What plants need to grow / Too Much or Just Right?
+- p74 0.35 What plants need to grow / Plant Maths
+- p75 0.26 What plants need to grow / Needs or Not?
+- p76 0.43 What plants need to grow / My Plant Diary
+- p77 0.40 Healthy habits and germs / What Are Germs?
+- p78 0.40 Healthy habits and germs / Good Habits
+- p79 0.40 Healthy habits and germs / Washing My Hands
+- p80 0.30 Healthy habits and germs / Healthy or Not?
+- p81 0.25 Healthy habits and germs / When Do We Wash?
+- p82 0.41 Healthy habits and germs / The Glitter Test
+- p83 0.30 Healthy habits and germs / Why Do We Do It?
+- p84 0.35 Healthy habits and germs / Healthy Sums
+- p85 0.30 Healthy habits and germs / Spread or Stop?
+- p86 0.43 Healthy habits and germs / My Healthy Week
+- p119 0.71 My body and senses / Topic Test: My Body (1)
+- p134 0.70 Plants around us / Topic Test: Plants (1)
 
 ## g3-english (11 pages)
 - p40 0.68 Adverbs and adverbials / Write with Adverbials

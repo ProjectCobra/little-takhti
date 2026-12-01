@@ -3810,3 +3810,247 @@ DEPTH.push(({addPages})=>{const S='science';
    NO('<b>Plants around us</b>: tree · grass · rose · tulip · sunflower · cactus · mint · spinach<br>Water plants a little, not too much. Do not pull up plants in the park.'),
    BK(['plant','roots','stem','leaves','flower','seed','soil','sunlight','water']))]);
 });
+
+/* D63: Grade 1 Science topics 9 to 12 (How animals grow; Animals with and without a backbone; Animal groups; Parts of a plant).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const BN=['backbone','no backbone'],VI=['vertebrate','invertebrate'],HB=['hatches','is born'],GR=['mammal','bird','fish','reptile','amphibian'];
+
+ /* ---- Topic 9: How animals grow ---- */
+ mo(28,'How People Grow',
+  CH('True or false? Circle.',[['A new baby can walk and talk.',1],['Children grow taller as they get older.',0],['Every grown-up was once a baby.',0],['An adolescent is younger than a baby.',1]],TF));
+ mo(29,'Turtle and Grasshopper',
+  CH('Circle.',[['How many stages does a grasshopper have?',['3','4'],0]]));
+ mo(32,'Butterfly Life Cycle',
+  CH('True or false? Circle.',[['A caterpillar eats lots of leaves and grows fast.',0],['A caterpillar looks just like a butterfly.',1],['A pupa does not eat. It is changing inside.',0],['A butterfly lays its eggs on leaves.',0]],TF));
+ mo(34,'Animal Babies',
+  CH('Circle the name of the baby.',[['A baby sheep is a ___',['lamb','puppy'],0],['A baby goat is a ___',['kid','chick'],0],['A baby duck is a ___',['duckling','kitten'],0]]));
+ mo(36,'Life Cycle Review',
+  CH('True or false? Circle.',[['A tadpole grows into a frog.',0],['A chick grows into a hen.',0],['A caterpillar grows into a grasshopper.',1],['A hatchling grows into a sea turtle.',0]],TF));
+ addPages(S,'How animals grow',[
+  pg('Animals Grow Warm-up ★','Start here if this topic is new. Look at baby photos with a grown-up and talk about how you have grown.','Name baby animals and the stages of a hen.',
+   CN(['egg','hatching-chick','chicken'],'A hen lays an egg. A chick hatches out of the egg. The chick grows into a hen. This is a life cycle.','A life cycle'),
+   BK(['chick','calf','kitten','puppy']),
+   FP('A. Name the baby. Use the words in the box.',[['chicken','A baby hen is a {{chick}}.'],['cow','A baby cow is a {{calf}}.'],['cat','A baby cat is a {{kitten}}.'],['dog','A baby dog is a {{puppy}}.']],2),
+   CP('B. Hatches from an egg or born alive? Circle.',[['chicken','a hen',0],['cow','a cow',1],['turtle','a turtle',0],['dog','a dog',1]],HB)),
+  pg('Animals Grow Challenge ★★★','Read each question on your own first. A grown-up can help.','Compare life cycles and explain how young animals change.',
+   CH('A. True or false? Circle.',[['A grasshopper nymph looks like a small adult with no wings.',0],['A butterfly has three stages in its life cycle.',1],['A tadpole lives in water.',0],['People hatch from eggs.',1],['The cycle starts again when the adult has young.',0]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['caterpillar','tadpole','kitten'],2],['',['egg','larva','calf','pupa'],2],['',['hen','turtle','cow'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "A caterpillar turns into a butterfly inside a pupa."',0],['Iqra says: "A chick grows into a cow."',1],['Taha says: "A baby frog is called a tadpole."',0]],YN),
+   WR('D. A tadpole and a kitten are both babies. Write one way they are different.',['______________________________________','______________________________________'])),
+  pg('Topic Test: Animals Grow (1)','A grown-up reads the instructions and marks the test out of 20.','Check baby animals and the butterfly life cycle.',
+   SC(20,10,16),
+   MA('1. Match the baby to its parent. Write the letter in the box. (5 marks)',['chick','tadpole','caterpillar','calf','kitten'],['hen','frog','butterfly','cow','cat']),
+   BK(['egg','larva','pupa']),
+   F('2. The butterfly life cycle. Use the words in the box. (3 marks)',['It starts as an {{egg}} on a leaf.','A caterpillar is also called a {{larva}}.','The caterpillar changes inside a {{pupa}}.'],1),
+   CH('3. Which comes first? Circle. (2 marks)',[['',['egg','chick'],0],['',['nymph','grasshopper'],0]])),
+  pg('Topic Test: Animals Grow (2)','Add up your marks from both pages.','Check hatching, being born and the stages of a person.',
+   CP('4. Hatches from an egg or born alive? Circle. (4 marks)',[['turtle','a turtle',0],['cat','a cat',1],['snake','a snake',0],['goat','a goat',1]],HB),
+   BK(['baby','child','adult','elderly']),
+   F('5. Put the stages of a person in order. Use the words in the box. (4 marks)',['1st: {{baby}}','2nd: {{child}}','3rd: {{adult}}','4th: {{elderly}}'],2),
+   WR('6. Name one animal that hatches from an egg and one that is born alive. (2 marks)',['Hatches: ________________   Born alive: ________________']),
+   DR('Draw the life cycle of a hen: egg, chick, hen. (no marks)',110),
+   HOW),
+  pg('Word Mat: How Animals Grow','Keep this mat on the table. Read the words together.','Know the key words and facts about life cycles.',
+   CN(['egg','hatching-chick','chicken','frog'],'<b>hen</b>: egg → chick → hen &nbsp; · &nbsp; <b>frog</b>: egg → tadpole → frog','Hen and frog'),
+   CN(['egg','bug','leaf-fluttering-in-wind','butterfly'],'<b>butterfly</b>: egg → larva (caterpillar) → pupa → butterfly','Butterfly'),
+   CN(['cricket','turtle'],'<b>grasshopper</b>: egg → nymph → adult · <b>sea turtle</b>: egg → hatchling → juvenile → adult','Grasshopper and turtle'),
+   CN(['baby','child','person','older-person'],'baby → child → adolescent → adult → elderly','People'),
+   NO('<b>Baby animals</b>: chick (hen) · calf (cow) · kitten (cat) · puppy (dog) · lamb (sheep) · kid (goat) · tadpole (frog) · caterpillar (butterfly)<br><b>Hatch from eggs</b>: hen, turtle, snake, frog · <b>Born alive</b>: cow, cat, dog, people'),
+   BK(['life cycle','stage','egg','hatch','larva','pupa','nymph','metamorphosis']))]);
+
+ /* ---- Topic 10: Animals with and without a backbone ---- */
+ mo(37,'What Is a Backbone?',
+  CH('True or false? Circle.',[['Our backbone is one big bone.',1],['The backbone runs down the middle of the back.',0],['The backbone helps us bend and twist.',0]],TF),
+  CP('Does it have a backbone? Circle yes or no.',[['person','a person',0],['cat','a cat',0],['worm','a worm',1],['fish','a fish',0]],YN));
+ mo(38,'Two Big Groups',
+  BK(['vertebrates','invertebrates']),
+  F('Use the words in the box.',['A cow has a backbone. Cows are {{vertebrates}}.','An ant has no backbone. Ants are {{invertebrates}}.','Birds and fish are {{vertebrates}}.'],1),
+  CP('Circle the group.',[['shark','a shark',0],['octopus','an octopus',1],['horse','a horse',0],['lady-beetle','a ladybird',1]],VI));
+ mo(39,'Backbone or No Backbone?',
+  CN(['snake','worm'],'A snake and a worm are both long and thin. But a snake has a backbone inside and a worm does not!','Look closely'),
+  CH('Circle the animal with a backbone.',[['',['worm','duck'],1],['',['snail','goat'],1],['',['parrot','ant'],0],['',['spider','turtle'],1]]));
+ mo(40,'Sort the Animals',
+  SO('Sort these animals too.',VI,['horse','jellyfish','eagle','spider','crocodile','snail','shark','butterfly'],[0,1,0,1,0,1,0,1]),
+  WR('Write one more animal for each group.',['Vertebrate: ________________   Invertebrate: ________________']));
+ mo(41,'Soft Bodies and Shells',
+  CN(['worm','snail','octopus'],'Invertebrates have no bones inside. Some have a soft body, like worms, slugs and octopuses. Some have a hard shell or hard covering outside to keep them safe, like snails, crabs and beetles.','Soft or hard outside'),
+  SO('Sort the animals.',['soft body','hard shell or covering'],['worm','snail','octopus','crab','slug','beetle'],[0,1,0,1,0,1]),
+  CH('True or false? Circle.',[['A snail shell is a backbone.',1],['A crab has a hard covering.',0]],TF));
+ mo(42,'True or False?',
+  CH('More true or false. Circle.',[['A snake has a backbone.',0],['A spider has six legs.',1],['A butterfly is an invertebrate.',0],['People are vertebrates.',0],['A snail has a backbone inside its shell.',1],['A frog is a vertebrate.',0]],TF),
+  CH('Spot the mistake. Is the child right? Circle yes or no.',[['Saad says: "A whale has a backbone."',0],['Noor says: "A worm is a vertebrate."',1]],YN));
+ mo(43,'Feel Your Backbone',
+  CN(['bone','person'],'Your backbone is made of more than 30 small bones, one on top of the other, like a pile of coins. Together they let you bend, twist and stand tall.','Many small bones'),
+  CH('Does it use your backbone? Circle yes or no.',[['touching your toes',0],['turning to look behind you',0],['blinking your eyes',1],['sitting up straight',0]],YN));
+ mo(44,'Know, Want, Learned',
+  CP('Backbone or no backbone? Circle.',[['giraffe','a giraffe',0],['mosquito','a mosquito',1],['penguin','a penguin',0],['worm','an earthworm',1],['crocodile','a crocodile',0],['octopus','an octopus',1]],BN),
+  CH('True or false? Circle.',[['A lion is a vertebrate.',0],['A bee has a backbone.',1],['A jellyfish has no bones.',0],['A parrot is an invertebrate.',1]],TF));
+ mo(45,'Match the Animal',
+  CH('Who am I? Circle.',[['I have eight legs and I spin webs.',['spider','snake'],0],['I have a hard shell and a backbone.',['tortoise','snail'],0],['I live in the sea and have eight arms.',['octopus','fish'],0],['I have feathers and a backbone.',['eagle','bee'],0]]),
+  CP('Circle the group.',[['eagle','an eagle',0],['spider','a spider',1],['turtle','a turtle',0],['octopus','an octopus',1]],VI));
+ mo(46,'Show What You Know',
+  CH('True or false? Circle.',[['A cat has a backbone.',0],['An ant is a vertebrate.',1],['A snail has a soft body inside its shell.',0],['A fish is an invertebrate.',1]],TF),
+  SO('Sort the animals.',VI,['goat','bee','owl','worm','lizard','spider'],[0,1,0,1,0,1]));
+ addPages(S,'Animals with and without a backbone',[
+  pg('Backbone Warm-up ★','Start here if this topic is new. Feel the bumps down your back with a grown-up.','Tell animals with a backbone from animals without one.',
+   CN(['person','fish','worm'],'Run your hand down your back. The bumpy line is your backbone. People and fish have a backbone. A worm has no backbone.','My backbone'),
+   CP('A. Does it have a backbone? Circle yes or no.',[['dog','a dog',0],['worm','a worm',1],['bird','a bird',0],['snail','a snail',1]],YN),
+   BK(['backbone','soft','shell']),
+   F('B. Use the words in the box.',['A cat has a {{backbone}}.','A worm has a {{soft}} body.','A snail has a hard {{shell}}.'],1),
+   CH('C. Circle the animal with a backbone.',[['',['cow','ant'],0],['',['spider','fish'],1],['',['frog','snail'],0]])),
+  pg('Backbone Challenge ★★★','Read each question on your own first. A grown-up can help.','Sort tricky animals and explain your thinking.',
+   CH('A. True or false? Circle.',[['A snake is a vertebrate.',0],['A snail shell is its backbone.',1],['An octopus is an invertebrate.',0],['All invertebrates have soft bodies.',1],['A spider has eight legs.',0]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['lion','eagle','worm'],2],['',['ant','bee','fish'],2],['',['octopus','snail','penguin'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "A turtle has a backbone and a shell."',0],['Iqra says: "A butterfly is a vertebrate."',1],['Taha says: "Most animals in the world have no backbone."',0]],YN),
+   WR('D. A jellyfish has no bones. Can it stand up straight like you? Why?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Backbones (1)','A grown-up reads the instructions and marks the test out of 20.','Check which animals have a backbone.',
+   SC(20,10,16),
+   CP('1. Backbone or no backbone? Circle. (8 marks)',[['cow','a cow',0],['spider','a spider',1],['fish','a fish',0],['snail','a snail',1],['bird','a bird',0],['ant','an ant',1],['snake','a snake',0],['worm','a worm',1]],BN),
+   BK(['vertebrates','invertebrates']),
+   F('2. Use the words in the box. (2 marks)',['Animals with a backbone are {{vertebrates}}.','Animals with no backbone are {{invertebrates}}.'],1)),
+  pg('Topic Test: Backbones (2)','Add up your marks from both pages.','Check backbone facts and examples.',
+   CH('3. True or false? Circle. (4 marks)',[['A frog is a vertebrate.',0],['A worm can stand up straight.',1],['A bee has a backbone.',1],['People are vertebrates.',0]],TF),
+   SO('4. Sort the animals. (4 marks)',VI,['parrot','spider','goat','snail'],[0,1,0,1]),
+   WR('5. Name one more vertebrate and one more invertebrate. (2 marks)',['Vertebrate: ______________   Invertebrate: ______________']),
+   DR('Draw an animal with a backbone and one without. (no marks)',110),
+   HOW),
+  pg('Word Mat: Backbones','Keep this mat on the table. Read the words together.','Know the key words and facts about vertebrates and invertebrates.',
+   CN(['person','cat','fish'],'<b>backbone</b>: a row of small bones down the middle of the back. It helps us stand, bend and twist.','Backbone'),
+   CN(['cow','bird','fish','snake','frog'],'<b>vertebrates</b> have a backbone: mammals, birds, fish, reptiles, amphibians','Vertebrates'),
+   CN(['worm','snail','spider','ant','octopus'],'<b>invertebrates</b> have no backbone: worms, snails, insects, spiders, octopus, jellyfish','Invertebrates'),
+   CN(['bone'],'Your backbone has more than 30 small bones. They let you bend, twist and stand tall.','Fun fact'),
+   NO('<b>Soft body</b>: worm · slug · octopus · jellyfish<br><b>Hard shell or covering</b>: snail · crab · beetle<br>A snail shell is <b>not</b> a backbone. It is outside the soft body.'),
+   BK(['backbone','bones','vertebrate','invertebrate','soft','shell','bend']))]);
+
+ /* ---- Topic 11: Animal groups ---- */
+ mo(47,'Groups of Animals',
+  CH('True or false? Circle.',[['A cow is a mammal.',0],['A parrot is a fish.',1],['A frog is an amphibian.',0],['A snake is a reptile.',0]],TF),
+  WR('Write one animal for each group.',['Mammal: __________   Bird: __________   Fish: __________','Reptile: __________   Amphibian: __________']));
+ mo(48,'Mammals',
+  CN(['cow','bat','spouting-whale'],'Mammals have hair or fur and feed their babies milk. Most are born alive. People are mammals too! A bat can fly and a whale lives in the sea, but both are mammals.','All about mammals'),
+  CP('Is it a mammal? Circle yes or no.',[['goat','a goat',0],['parrot','a parrot',1],['horse','a horse',0],['fish','a fish',1],['rabbit','a rabbit',0],['lizard','a lizard',1]],YN));
+ mo(49,'Birds',
+  CN(['eagle','penguin','nest-with-eggs'],'All birds have feathers, two legs, two wings and a beak. Birds lay eggs with hard shells, often in a nest. Most birds can fly, but penguins and ostriches cannot.','All about birds'),
+  CP('Is it a bird? Circle yes or no.',[['owl','an owl',0],['bat','a bat',1],['duck','a duck',0],['butterfly','a butterfly',1],['peacock','a peacock',0],['honeybee','a bee',1]],YN));
+ mo(50,'Fish',
+  CN(['fish','shark','water-wave'],'Fish live in water all their lives. They breathe with gills, swim with fins and most have scales. Most fish lay eggs. A whale is not a fish: it is a mammal.','All about fish'),
+  CH('True or false? Circle.',[['Fish breathe air with lungs like us.',1],['A shark is a fish.',0],['A whale is a fish.',1],['Fish use fins to swim.',0],['Fish have a backbone.',0]],TF));
+ mo(51,'Reptiles',
+  CN(['snake','crocodile','turtle','lizard'],'Reptiles have dry skin covered in scales. They breathe air with lungs. Most lay eggs on land. Snakes, lizards, crocodiles, turtles and tortoises are reptiles.','All about reptiles'),
+  CP('Is it a reptile? Circle yes or no.',[['lizard','a lizard',0],['frog','a frog',1],['crocodile','a crocodile',0],['cat','a cat',1],['snake','a snake',0],['duck','a duck',1]],YN));
+ mo(52,'Amphibians',
+  CN(['frog','droplet'],'Amphibians start life in water as tadpoles. Most grown-up amphibians can live on land, but they stay near water. Their skin is smooth and moist, not scaly. Frogs and toads are amphibians.','All about amphibians'),
+  CH('True or false? Circle.',[['A frog has dry, scaly skin.',1],['A tadpole lives in water.',0],['Frogs lay their eggs in water.',0],['A snake is an amphibian.',1],['A toad is an amphibian.',0]],TF));
+ mo(53,'Insects',
+  CP('Is it an insect? Circle yes or no.',[['ant','an ant',0],['spider','a spider',1],['butterfly','a butterfly',0],['worm','a worm',1],['lady-beetle','a ladybird',0],['snail','a snail',1]],YN));
+ mo(54,'Which Group?',
+  NO('<b>Tricky ones!</b> A bat flies, but it is a mammal. A penguin cannot fly, but it is a bird. A whale swims, but it is a mammal.'),
+  CH('Circle the group.',[['a shark',['fish','mammal'],0],['a bat',['bird','mammal'],1],['a penguin',['bird','fish'],0],['a turtle',['reptile','amphibian'],0]]));
+ mo(55,'Animal Groups Quiz',
+  CH('More questions. Circle the right answer.',[['Which animal has six legs?',['ant','spider','snake'],0],['Which mammal can fly?',['bat','owl','bee'],0],['Which animal lays its eggs in water?',['frog','cow','parrot'],0],['Which animal has fins?',['shark','lizard','duck'],0],['Which animal has fur?',['rabbit','crocodile','fish'],0]]),
+  CH('True or false? Circle.',[['A penguin is a bird.',0],['A crocodile is a mammal.',1],['A bee is an insect.',0],['A tadpole grows into a frog.',0]],TF));
+ mo(56,'My Favourite Animal',
+  CN(['cat','bird','fish','snake','frog','ant'],'<b>fur</b> → mammal · <b>feathers</b> → bird · <b>fins and gills</b> → fish · <b>dry scales</b> → reptile · <b>smooth moist skin</b> → amphibian · <b>six legs</b> → insect','Clues to help you'),
+  WR('Fact file',['Where does it live? ______________________________','What does it eat? ______________________________','Does it hatch from an egg or is it born alive? ______________','Does it have fur, feathers, scales or smooth skin? ______________']));
+ addPages(S,'Animal groups',[
+  pg('Animal Groups Warm-up ★','Start here if this topic is new. Look at animal pictures with a grown-up and name what covers their bodies.','Sort animals by fur, feathers and fins.',
+   CN(['cat','bird','fish'],'A cat has fur. A bird has feathers. A fish has fins and scales. We can sort animals by how they look.','Sorting animals'),
+   CP('A. Fur, feathers or fins? Circle.',[['dog','a dog',0],['parrot','a parrot',1],['fish','a fish',2],['rabbit','a rabbit',0],['duck','a duck',1],['shark','a shark',2]],['fur','feathers','fins']),
+   BK(['milk','eggs','water']),
+   F('B. Use the words in the box.',['A cow gives her calf {{milk}}.','A hen lays {{eggs}}.','A fish lives in {{water}}.'],1)),
+  pg('Animal Groups Challenge ★★★','Read each question on your own first. A grown-up can help.','Sort tricky animals into groups and give reasons.',
+   CH('A. True or false? Circle.',[['A bat is a bird because it can fly.',1],['A whale is a mammal.',0],['A penguin is a bird.',0],['A frog has dry, scaly skin.',1],['A spider is an insect.',1]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['cow','goat','parrot'],2],['',['snake','lizard','frog'],2],['',['ant','bee','spider'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Hamid says: "A crocodile is a reptile."',0],['Noor says: "A shark is a mammal."',1],['Saad says: "A frog starts life as a tadpole."',0]],YN),
+   WR('D. I have fur and I feed my babies milk, but I can fly. What am I? Which group am I in?',['I am a ______________. I am a ______________.'])),
+  pg('Topic Test: Animal Groups (1)','A grown-up reads the instructions and marks the test out of 20.','Check the animal groups and their clues.',
+   SC(20,10,16),
+   MA('1. Match the group to its clue. Write the letter in the box. (5 marks)',['mammals','birds','fish','reptiles','amphibians'],['fur and milk','feathers and a beak','gills and fins','dry scaly skin','tadpoles in water']),
+   CP('2. Which group? Circle. (5 marks)',[['cow','a cow',0],['owl','an owl',1],['shark','a shark',2],['lizard','a lizard',3],['frog','a frog',4]],GR)),
+  pg('Topic Test: Animal Groups (2)','Add up your marks from both pages.','Check insects and animal group facts.',
+   CP('3. Is it an insect? Circle yes or no. (4 marks)',[['ant','an ant',0],['spider','a spider',1],['honeybee','a bee',0],['worm','a worm',1]],YN),
+   CH('4. True or false? Circle. (4 marks)',[['Birds lay eggs.',0],['Fish breathe with gills.',0],['A whale is a fish.',1],['Insects have six legs.',0]],TF),
+   BK(['fur','feathers']),
+   F('5. Use the words in the box. (2 marks)',['A rabbit has soft {{fur}}.','A peacock has bright {{feathers}}.'],1),
+   HOW),
+  pg('Word Mat: Animal Groups','Keep this mat on the table. Read the words together.','Know the key words and facts about animal groups.',
+   CN(['cow','cat','bat'],'<b>mammals</b>: fur or hair · babies drink milk · most born alive · cow, cat, bat, whale, people','Mammals'),
+   CN(['bird','penguin','owl'],'<b>birds</b>: feathers · beak · two wings · lay eggs · parrot, owl, penguin','Birds'),
+   CN(['fish','shark','snake','lizard'],'<b>fish</b>: live in water · gills · fins · scales · <b>reptiles</b>: dry scaly skin · snake, lizard, crocodile, turtle','Fish and reptiles'),
+   CN(['frog','ant','honeybee'],'<b>amphibians</b>: smooth moist skin · start as tadpoles · frog, toad · <b>insects</b>: six legs · three body parts · ant, bee','Amphibians and insects'),
+   NO('<b>Tricky ones</b>: a bat flies but is a mammal · a whale swims but is a mammal · a penguin cannot fly but is a bird · a spider has eight legs, so it is not an insect'),
+   BK(['mammal','bird','fish','reptile','amphibian','insect','fur','feathers','scales','gills']))]);
+
+ /* ---- Topic 12: Parts of a plant ---- */
+ mo(57,'Parts of a Plant',
+  CH('True or false? Circle.',[['The roots are under the soil.',0],['Most leaves are green.',0],['The flower takes in water from the soil.',1],['Seeds are found inside fruit.',0]],TF),
+  CY('From seed to plant',[['peanuts','seed'],['seedling','seedling'],['potted-plant','young plant'],['sunflower','plant with a flower']]));
+ mo(58,'Roots',
+  CN(['carrot','deciduous-tree'],'Roots grow down into the soil. They take in water and hold the plant firmly, so the wind cannot blow it over. Some roots store food, like carrots and radishes.','What roots do'),
+  CH('True or false? Circle.',[['Roots grow up towards the sky.',1],['Roots hold the plant in the soil.',0],['A carrot is a root we eat.',0]],TF),
+  CP('Do we eat the root? Circle yes or no.',[['carrot','a carrot',0],['red-apple','an apple',1],['roasted-sweet-potato','a sweet potato',0],['banana','a banana',1]],YN));
+ mo(59,'Stem',
+  CN(['sunflower','deciduous-tree'],'The stem holds up the leaves and flowers so they get sunlight. It carries water from the roots to the leaves, like a straw. A tree has a hard, woody stem called a trunk.','What the stem does'),
+  CH('True or false? Circle.',[['A tree trunk is a stem.',0],['The stem carries water up the plant.',0],['A stem makes food from soil.',1],['A sunflower has a tall, strong stem.',0]],TF),
+  WR('Try it with a grown-up! Put a white flower in a glass of water with food colour. What happens after a day?',['______________________________________','______________________________________']));
+ mo(60,'Leaves',
+  CN(['herb','sun','leafy-green'],'Leaves catch sunlight. They use sunlight, air and water to make food for the plant. Leaves come in many shapes and sizes, but most are green.','What leaves do'),
+  CP('Do we eat the leaves? Circle yes or no.',[['leafy-green','spinach (palak)',0],['herb','mint',0],['carrot','a carrot',1],['grapes','grapes',1]],YN),
+  CH('True or false? Circle.',[['Leaves make food for the plant.',0],['Leaves need sunlight.',0],['All leaves are the same shape.',1]],TF));
+ mo(61,'Flowers, Fruit and Seeds',
+  CN(['blossom','honeybee','cherries'],'A flower makes seeds. Bees carry pollen from flower to flower. Then the flower grows into a fruit with seeds inside. A seed can grow into a new plant.','Flower, fruit, seed'),
+  CY('From flower to new plant',[['blossom','flower'],['red-apple','fruit with seeds'],['seedling','seedling'],['deciduous-tree','new tree']],1),
+  CH('True or false? Circle.',[['A mango has one big seed.',0],['Seeds can grow into new plants.',0],['Bees help flowers make seeds.',0],['A banana grows under the soil.',1]],TF));
+ mo(62,'Which Part Does This?',
+  MA('Match the part to its job. Write the letter in the box.',['roots','stem','leaves','flower','seed'],['take in water','holds the plant up','make food','makes seeds','grows into a new plant']),
+  CP('Which part is it? Circle.',[['carrot','a carrot',0],['deciduous-tree','a tree trunk',1],['leafy-green','a spinach leaf',2],['tulip','a tulip',3]],['root','stem','leaf','flower']));
+ mo(63,'Parts We Eat',
+  CP('Which part do we eat? Circle.',[['tomato','a tomato',2],['peanuts','peanuts',3],['leafy-green','lettuce',1],['cucumber','a cucumber',2]],['root','leaf','fruit','seed']),
+  NO('<b>Fun fact:</b> a potato grows under the ground, but it is a stem, not a root!'));
+ mo(64,'What Plants Need',
+  CP('Does a plant need it? Circle yes or no.',[['sun','sunlight',0],['droplet','water',0],['wind-face','air',0],['candy','sweets',1],['television','a TV',1]],YN),
+  CH('True or false? Circle.',[['Too much water can harm a plant.',0],['Plants grow well in the dark for ever.',1],['Roots take in water from the soil.',0]],TF),
+  WR('You forgot to water your plant for two weeks. What will it look like?',['______________________________________']));
+ mo(65,'Grow and Watch',
+  BK(['root','shoot','leaves']),
+  CY('How a bean seed grows. Use the words in the box.',[['peanuts','seed'],['seedling','a tiny {{root}} grows down'],['seedling','a {{shoot}} grows up'],['potted-plant','green {{leaves}} open']]));
+ mo(66,'Draw and Label',
+  CH('Which part is it? Circle.',[['It is under the soil.',['roots','flower'],0],['It is green and flat.',['leaves','stem'],0],['It has seeds inside.',['fruit','root'],0]]),
+  WR('Write one job for two parts.',['Roots: ______________________________','Leaves: ______________________________']),
+  NO('Did you label: roots ☐ &nbsp; stem ☐ &nbsp; leaves ☐ &nbsp; flower ☐ &nbsp; fruit ☐'));
+ addPages(S,'Parts of a plant',[
+  pg('Plant Parts Warm-up ★','Start here if this topic is new. Look at a plant with a grown-up and point to each part.','Name the main parts of a plant.',
+   CN(['sunflower'],'A plant has roots, a stem, leaves and a flower. Many plants grow fruit with seeds inside.','Plant parts'),
+   BK(['roots','stem','leaves','flower']),
+   F('A. Use the words in the box.',['The {{roots}} are under the ground.','The {{stem}} is tall and holds the plant up.','The {{leaves}} are green.','The {{flower}} is bright and colourful.'],1),
+   CP('B. Which part do we eat? Circle.',[['carrot','a carrot',0],['leafy-green','spinach',1],['mango','a mango',2]],['root','leaf','fruit']),
+   CH('C. Where is it? Circle.',[['roots',['under the soil','in the sky'],0],['leaves',['on the stem','under the soil'],0],['seeds',['inside fruit','inside roots'],0]])),
+  pg('Plant Parts Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain what each part does and sort the parts we eat.',
+   CH('A. True or false? Circle.',[['Roots take in water from the soil.',0],['Leaves make food using sunlight.',0],['A potato is a root.',1],['A tree trunk is a stem.',0],['Flowers make seeds.',0]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['carrot','sweet potato','mango'],2],['',['spinach','mint','peas'],2],['',['roots','stem','soil'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Hamid says: "Plants eat soil for food."',1],['Noor says: "Bees help flowers make seeds."',0],['Saad says: "A tomato is a fruit."',0]],YN),
+   WR('D. A strong wind is blowing. Which part stops the plant blowing away? How?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Parts of a Plant (1)','A grown-up reads the instructions and marks the test out of 20.','Check plant parts and their jobs.',
+   SC(20,10,16),
+   MA('1. Match the part to its job. Write the letter in the box. (5 marks)',['roots','stem','leaves','flower','seed'],['take in water','holds the plant up','make food','makes seeds','grows into a new plant']),
+   CH('2. True or false? Circle. (3 marks)',[['Most leaves are green.',0],['The stem makes seeds.',1],['A tree trunk is a stem.',0]],TF),
+   BK(['seedling','flower']),
+   CY('3. From seed to plant. Use the words in the box. (2 marks)',[['peanuts','seed'],['seedling','{{seedling}}'],['potted-plant','young plant'],['sunflower','plant with a {{flower}}']])),
+  pg('Topic Test: Parts of a Plant (2)','Add up your marks from both pages.','Check the parts we eat and what plants need.',
+   CP('4. Which part do we eat? Circle. (6 marks)',[['carrot','a carrot',0],['leafy-green','spinach',1],['mango','a mango',2],['peanuts','peanuts',3],['tomato','a tomato',2],['roasted-sweet-potato','a sweet potato',0]],['root','leaf','fruit','seed']),
+   BK(['sunlight','water','air','soil']),
+   F('5. What does a plant need? Use the words in the box. (4 marks)',['Leaves need {{sunlight}} to make food.','Roots take in {{water}}.','Leaves take in {{air}}.','Roots grow in the {{soil}}.'],1),
+   HOW),
+  pg('Word Mat: Parts of a Plant','Keep this mat on the table. Read the words together.','Know the key words and facts about plant parts.',
+   CN(['carrot','deciduous-tree'],'<b>roots</b>: under the soil · take in water · hold the plant firm · <b>stem</b>: holds the plant up · carries water · a tree stem is a <b>trunk</b>','Roots and stem'),
+   CN(['herb','sun'],'<b>leaves</b>: usually green · make food using sunlight, air and water','Leaves'),
+   CN(['blossom','red-apple','seedling'],'<b>flower</b> → <b>fruit</b> with <b>seeds</b> → new plant · bees help flowers make seeds','Flowers, fruit and seeds'),
+   CY('A seed grows',[['peanuts','seed'],['seedling','seedling'],['potted-plant','young plant'],['sunflower','grown plant']]),
+   NO('<b>Parts we eat</b><br>root: carrot, sweet potato, radish · stem: potato, sugar cane · leaf: spinach, mint, cabbage<br>flower: cauliflower · fruit: mango, tomato, apple · seed: peas, peanuts, daal'),
+   BK(['roots','stem','trunk','leaves','flower','fruit','seed','sunlight']))]);
+});

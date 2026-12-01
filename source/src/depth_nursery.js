@@ -2932,3 +2932,211 @@ DEPTH.push(({addPages})=>{const S='nursery-gk';
  {const p=PAGES[S].find(x=>x.title==='Topic Test: Good Manners (1)');if(p)p.blocks.push(DR('Draw two friends sharing. (no marks)',90));}
  {const p=PAGES[S].find(x=>x.title==='Topic Test: Helpers at Home (1)');if(p)p.blocks.push(DR('Draw a helper at home. (no marks)',90));}
 });
+
+/* ===== D76: Nursery General Knowledge topics 13 to 15 ===== */
+DEPTH.push(({addPages})=>{const S='nursery-gk';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const WS=['winter','summer'],CH2=['cold','hot'],LQ=['loud','quiet'],CL=['clean','not clean'],SF=['safe','not safe'],GN=['good','not good'];
+
+ /* ---- Topic 13: Winter in Pakistan ---- */
+ mo(51,'Winter Is Here',
+  CP('Cold or hot? Circle.',[['snowflake','snow',0],['sun','summer sun',1],['cold-face','I shiver',0],['hot-face','I sweat',1]],CH2),
+  F('Write the word.',['In winter the weather is {{cold}}.','In winter the nights are {{long}}.'],1));
+ mo(52,'Warm Clothes',
+  CN(['coat','scarf','gloves','socks'],'Warm clothes keep the cold out. A coat keeps our body warm, a scarf keeps our neck warm, gloves keep our hands warm and socks keep our feet warm.','Keep warm'),
+  MA('Draw a line to where we wear it.',['scarf','gloves','socks','coat'],['hands','neck','body','feet']),
+  CH('Which one is warm? Circle.',[['',['coat','shorts'],0],['',['sunglasses','gloves'],1],['',['woolly hat','cap'],0]]));
+ mo(53,'Winter or Summer?',
+  CN(['snowflake','sun'],'Winter is the cold time of the year. Summer is the hot time of the year. In Pakistan winter comes in December and January.','Two seasons'),
+  CH('Winter or summer? Circle.',[['We sit in the sun to get warm.',WS,0],['We switch on the fan.',WS,1],['We sleep under a thick quilt.',WS,0],['We swim to cool down.',WS,1]]),
+  F('Write.',['We eat ice cream in {{summer}}.','We wear a coat in {{winter}}.'],1));
+ mo(54,'Snow on the Mountains',
+  CH('What is snow like? Circle.',[['Snow is ...',['cold','hot'],0],['Snow is ...',['white','green'],0],['Snow is ...',['soft','sharp'],0]]),
+  CY('How do we make a snowman? Say the order.',[['snowflake','make a big ball'],['snowman','add a small ball on top'],['carrot','add a nose'],['scarf','add a scarf']]),
+  WP('Listen and count.',['Ali makes 2 snowmen. Sara makes 1. They make {{3}} snowmen.']));
+ mo(55,'Winter Food',
+  CN(['peanuts','tangerine','carrot','bowl-with-spoon'],'In winter we eat foods that warm us up: peanuts, oranges, carrot halwa and hot soup. We drink hot tea and milk.','Winter food'),
+  CP('Winter food or summer food? Circle.',[['peanuts','peanuts',0],['watermelon','watermelon',1],['tangerine','oranges',0],['mango','mango',1],['roasted-sweet-potato','sweet potato',0],['soft-ice-cream','ice lolly',1]],WS));
+ mo(56,'Foggy Mornings',
+  CP('Is it safe? Circle.',[['automobile','a car going slowly in the fog',0],['fire','playing near the fire',1],['coat','wearing a warm coat',0],['bus','playing on the road',1]],SF),
+  CH('True or false? Circle.',[['Fog is like a cloud near the ground.',0],['In fog we can see very far.',1],['Cars go slowly in the fog.',0]],TF));
+ mo(57,'What Do We Do?',
+  CN(['hot-beverage','bed','sun','coat'],'In winter we keep warm. We drink hot drinks, sleep under a thick quilt, sit in the sunshine and wear warm clothes.','Keeping warm'),
+  CP('Does it keep us warm? Circle yes or no.',[['hot-beverage','hot tea',0],['soft-ice-cream','ice cream',1],['coat','a coat',0],['shorts','shorts',1],['sun','sunshine',0],['socks','socks',0]],YN),
+  F('Write.',['We drink hot {{soup}}.','We sit in the {{sun}}.'],1));
+ mo(58,'A Cold Morning',
+  CN(['sunrise','socks','coat','scarf'],'On a cold morning we get ready step by step. First we put on socks, then a coat and then a scarf. Now we are warm!','Getting ready'),
+  CH('What comes first? Circle.',[['',['socks','shoes'],0],['',['coat','scarf'],0],['',['wake up','go to school'],0]]),
+  MA('Draw a line.',['I wake up','I put on','I drink','I go'],['in my bed','my warm coat','hot milk','to school']));
+ mo(59,'Winter Sums',
+  CN(['gloves','socks'],'Gloves and socks come in pairs. A pair is 2. Two pairs of socks make 4 socks.','Pairs'),
+  F('Count and write.',['1 pair of gloves = {{2}} gloves','2 pairs of socks = {{4}} socks'],1),
+  WP('',['Ammi makes 3 cups of tea and 2 cups of milk. That is {{5}} cups.']));
+ mo(60,'Me in Winter',
+  CH('What do I wear in winter? Circle yes or no.',[['a coat',0],['shorts',1],['a scarf',0]],YN),
+  WR('Write or ask a grown-up to help.',['In winter I like to ______________________.']));
+ addPages(S,'Winter in Pakistan',[
+  pg('Winter Warm-up ★','Start here if winter words are new. Look out of the window each morning and talk about the weather.','Name winter things with help.',
+   CN(['snowflake','coat','hot-beverage'],'snow · coat · hot tea','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['coat','{{c}}oat'],['scarf','{{s}}carf'],['socks','{{s}}ocks'],['snowman','{{s}}nowman']],2),
+   CP('B. Is it cold? Circle yes or no.',[['snowflake','snow',0],['sun','summer sun',1],['cold-face','a cold face',0]],YN),
+   DR('C. Draw a snowman.',130)),
+  pg('Winter Challenge ★★★','A grown-up reads each question. Think carefully.','Sort winter things, spot the odd one out and solve winter puzzles.',
+   CH('A. Which one does not belong in winter? Circle it.',[['',['coat','scarf','swimming'],2],['',['ice cream','hot tea','soup'],0],['',['gloves','sunglasses','socks'],1]]),
+   CH('B. What am I? Circle.',[['I am white and cold. I fall in the mountains.',['snow','rain'],0],['I am like a cloud near the ground.',['fog','sun'],0],['I am orange and juicy. You eat me in winter.',['orange','mango'],0],['I keep your hands warm.',['gloves','socks'],0]]),
+   CH('C. True or false? Circle.',[['It snows in Murree and Swat.',0],['Winter days are long and hot.',1],['We sit near the heater with a grown-up.',0],['We drink hot tea in winter.',0]],TF),
+   WP('D. Listen and count.',['There are 4 gloves. That is {{2}} pairs.','Abbu buys 5 oranges. We eat 2. {{3}} are left.'])),
+  pg('Topic Test: Winter (1)','A grown-up reads each question and marks the test out of 20.','Check winter weather and warm clothes.',
+   SC(20,10,16),
+   CP('1. Winter or summer? Circle. (6 marks)',[['scarf','scarf',0],['watermelon','watermelon',1],['coat','coat',0],['sunglasses','sunglasses',1],['hot-beverage','hot tea',0],['soft-ice-cream','ice cream',1]],WS),
+   MA('2. Draw a line to where we wear it. (4 marks)',['gloves','scarf','socks','coat'],['hands','neck','feet','body'])),
+  pg('Topic Test: Winter (2)','Add up your marks from both pages.','Check snow, fog, winter food and keeping safe.',
+   CH('3. Circle the right word. (4 marks)',[['Snow is ...',['cold','hot'],0],['In fog it is hard to ...',['see','eat'],0],['Winter nights are ...',['long','short'],0],['It snows in the ...',['mountains','sea'],0]]),
+   CP('4. Safe or not safe? Circle. (4 marks)',[['fire','touching the heater',1],['coat','wearing a warm coat',0],['bus','running on a foggy road',1],['hot-beverage','drinking warm milk',0]],SF),
+   DR('5. Draw a winter food you like. (2 marks)',130),
+   HOW),
+  pg('Word Mat: Winter in Pakistan','Keep this mat on the table. Point to each picture and say the word.','Know winter words, clothes and food.',
+   CN(['snowflake','snow-capped-mountain','snowman','fog'],'snow · mountains · snowman · fog','Winter weather'),
+   CN(['coat','scarf','gloves','socks'],'coat · scarf · gloves · socks','Warm clothes'),
+   CN(['peanuts','tangerine','carrot','hot-beverage'],'peanuts · oranges · carrot halwa · hot tea','Winter food'),
+   NO('<b>Winter facts</b><br>Winter is cold. Days are short and nights are long. It snows in the mountains, like Murree and Swat. Some mornings are foggy.'),
+   BK(['winter','cold','snow','fog','coat','scarf','gloves','socks','peanuts','quilt']),
+   DR('Draw yourself on a cold day.',110))]);
+
+ /* ---- Topic 14: Water and keeping clean ---- */
+ mo(61,'We Need Water',
+  CP('Who needs water? Circle yes or no.',[['girl','children',0],['potted-plant','plants',0],['cow','animals',0],['rock','a rock',1]],YN),
+  F('Write.',['We {{drink}} water every day.','Plants need {{water}} to grow.'],1));
+ mo(62,'Uses of Water',
+  CN(['potable-water','bathtub','soap','potted-plant'],'We use water in many ways. We drink it, we bathe in it, we wash our hands and clothes with it and we water the plants.','Water helps us'),
+  MA('Draw a line.',['We drink','We wash','We water','We cook'],['our hands','the plants','a glass of water','rice in water']),
+  CH('Do we use water for it? Circle yes or no.',[['washing clothes',0],['reading a book',1],['brushing teeth',0]],YN));
+ mo(63,'Wash Your Hands',
+  CH('Circle the right word.',[['We wash hands with ...',['soap','mud'],0],['We rub our hands and count to ...',['20','2'],0],['Then we ...',['dry them','lick them'],0]]),
+  F('Write.',['Soap makes {{bubbles}}.'],1));
+ mo(64,'When Do We Wash?',
+  CP('Wash your hands? Circle yes or no.',[['fork-and-knife-with-plate','before eating',0],['soccer-ball','after playing outside',0],['dog-face','after touching a pet',0],['open-book','before reading a book',1]],YN),
+  F('Write.',['Germs are very {{tiny}}.'],1));
+ mo(65,'Clean Things',
+  CN(['toothbrush','soap','shower','sponge'],'These things help us keep clean. A toothbrush cleans our teeth. Soap and a shower clean our body. A sponge cleans dishes.','Keeping clean'),
+  MA('Draw a line.',['toothbrush','soap','shower','sponge'],['teeth','hands','body','dishes']),
+  CH('Which one keeps us clean? Circle.',[['',['soap','sweets'],0],['',['mud','toothbrush'],1],['',['shower','crayon'],0]]));
+ mo(66,'Clean or Not Clean?',
+  CN(['soap','toothbrush','bathtub'],'Clean habits keep germs away. We brush our teeth, take a bath, cut our nails and wear clean clothes.','Clean habits'),
+  CP('Clean or not clean? Circle.',[['toothbrush','brushing teeth',0],['bathtub','taking a bath',0],['dog-face','a muddy dog on the bed',1],['socks','wearing dirty socks again',1]],CL));
+ mo(67,'Save Water',
+  CP('Good or not good? Circle.',[['potable-water','a dripping tap',1],['bucket','a bucket bath',0],['potted-plant','watering a plant with a cup',0],['bathtub','a tap running all day',1]],GN),
+  F('Write.',['We turn off the {{tap}}.','Water is {{precious}}.'],1));
+ mo(68,'Match It',
+  CN(['toothbrush','soap','bucket','broom'],'Each thing has a job. We use the right thing to keep ourselves and our home clean.','The right job'),
+  CH('What do we use? Circle.',[['to clean our teeth',['toothbrush','broom'],0],['to sweep the floor',['broom','soap'],0],['to wash our hands',['soap','bucket'],0],['to carry water',['bucket','toothbrush'],0]]));
+ mo(69,'Water Sums',
+  CN(['droplet','droplet','droplet'],'We can count when we use water. 1 glass, 2 glasses, 3 glasses of water.','Count with water'),
+  F('Count and write.',['glasses of water: 3 and 2 more = {{5}}','buckets: 2 and 1 more = {{3}}'],1),
+  WP('',['There are 4 toothbrushes in the cup. Abbu takes 1. {{3}} are left.']));
+ mo(70,'I Keep Clean',
+  CH('Do I do it? Circle yes or no.',[['I brush my teeth.',0],['I wash my hands with soap.',0],['I take a bath.',0]],YN),
+  WR('Write or ask a grown-up to help.',['I keep clean by ______________________.']));
+ addPages(S,'Water and keeping clean',[
+  pg('Keeping Clean Warm-up ★','Start here if these words are new. Say each word at bath time and when you wash hands together.','Name water and clean things with help.',
+   CN(['droplet','soap','toothbrush'],'water · soap · toothbrush','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['soap','{{s}}oap'],['bucket','{{b}}ucket'],['toothbrush','{{t}}oothbrush'],['droplet','{{w}}ater']],2),
+   MA('B. Draw a line.',['soap','toothbrush','water'],['teeth','drink','hands']),
+   DR('C. Draw a bar of soap with bubbles.',130)),
+  pg('Keeping Clean Challenge ★★★','A grown-up reads each question. Think carefully.','Know when to wash, save water and spot the odd one out.',
+   CH('A. Which one does not keep us clean? Circle it.',[['',['soap','shower','mud'],2],['',['toothbrush','sweets','sponge'],1],['',['towel','bubbles','dirty socks'],2]]),
+   CH('B. What am I? Circle.',[['I make bubbles on your hands.',['soap','sponge'],0],['I clean your teeth.',['toothbrush','broom'],0],['I hold water for a bath.',['bucket','cup'],0],['I am tiny and make us ill. Soap washes me away.',['germs','bubbles'],0]]),
+   CH('C. True or false? Circle.',[['We wash hands before we eat.',0],['We leave the tap running.',1],['Dirty water is good to drink.',1],['Plants need water.',0]],TF),
+   CY('D. Say the order. How do we wash our hands?',[['droplet','wet'],['soap','soap'],['bubbles','rub'],['hand-with-fingers-splayed','dry']])),
+  pg('Topic Test: Keeping Clean (1)','A grown-up reads each question and marks the test out of 20.','Check uses of water and washing hands.',
+   SC(20,10,16),
+   MA('1. Draw a line. (4 marks)',['toothbrush','soap','bucket','broom'],['cleans teeth','cleans hands','holds water','cleans the floor']),
+   CP('2. Wash your hands? Circle yes or no. (6 marks)',[['fork-and-knife-with-plate','before eating',0],['soccer-ball','after playing outside',0],['dog-face','after touching a pet',0],['sleeping-face','while I sleep',1],['toilet','after the toilet',0],['television','while watching TV',1]],YN)),
+  pg('Topic Test: Keeping Clean (2)','Add up your marks from both pages.','Check clean habits and saving water.',
+   CH('3. Clean or not clean? Circle. (4 marks)',[['brushing teeth',CL,0],['muddy shoes on the bed',CL,1],['taking a bath',CL,0],['licking dirty fingers',CL,1]]),
+   CH('4. Good or not good? Circle. (4 marks)',[['turning off the tap',GN,0],['a dripping tap',GN,1],['using a bucket to wash the car',GN,0],['playing with the hose a long time',GN,1]]),
+   DR('5. Draw yourself brushing your teeth. (2 marks)',130),
+   HOW),
+  pg('Word Mat: Water and Keeping Clean','Keep this mat on the table. Point to each picture and say the word.','Know water words, clean things and when to wash.',
+   CN(['potable-water','bathtub','potted-plant','droplet'],'drink · bath · water the plants · water','We use water'),
+   CN(['soap','toothbrush','shower','sponge','bucket'],'soap · toothbrush · shower · sponge · bucket','Clean things'),
+   NO('<b>Wash your hands</b><br>before we eat · after the toilet · after playing outside · after touching a pet'),
+   NO('<b>Save water</b><br>Turn off the tap while you brush. Use a bucket, not a pipe. Fix a dripping tap.'),
+   BK(['water','soap','wash','clean','germs','tap','bath','brush','dry','save']),
+   DR('Draw something you clean every day.',110))]);
+
+ /* ---- Topic 15: Sounds around us ---- */
+ mo(71,'We Hear Sounds',
+  CP('Does it make a sound? Circle yes or no.',[['bell','a bell',0],['dog-face','a dog',0],['rock','a rock',1],['drum','a drum',0]],YN),
+  F('Write.',['We hear with our {{ears}}.'],1));
+ mo(72,'Animal Sounds',
+  CN(['cow','duck','dog-face','rooster'],'Animals make sounds. A cow says moo, a duck says quack, a dog says woof and a rooster says cock-a-doodle-doo in the morning.','Animal sounds'),
+  MA('Draw a line.',['cat','sheep','rooster','lion'],['baa','roar','meow','cock-a-doodle-doo']),
+  CH('Who says it? Circle.',[['moo',['cow','duck'],0],['woof',['dog','bird'],0],['quack',['cat','duck'],1]]));
+ mo(73,'Loud or Quiet?',
+  CN(['speaker-high-volume','speaker-low-volume'],'Some sounds are loud, like a drum or a siren. Some sounds are quiet, like a whisper or a mouse. We use a quiet voice when a baby sleeps.','Loud and quiet'),
+  CH('Loud or quiet? Circle.',[['a whisper',LQ,1],['a big bang',LQ,0],['a ticking clock',LQ,1],['a shout',LQ,0]]));
+ mo(74,'Sounds at Home',
+  CP('What makes the sound? Circle.',[['telephone','ring ring',0],['alarm-clock','tick tock',1],['door','knock knock',2]],['phone','clock','door']),
+  F('Write.',['The clock goes tick {{tock}}.','The phone goes {{ring}} ring.'],1));
+ mo(75,'Home or Outside?',
+  CN(['television','automobile'],'At home we hear the TV, the phone and the fan. Outside we hear cars, buses, birds and the wind.','Where is the sound?'),
+  CH('Where do we hear it? Circle.',[['a bus horn',['home','outside'],1],['a whistling kettle',['home','outside'],0],['a train',['home','outside'],1]]));
+ mo(76,'Sounds That Help Us',
+  CP('What does the sound tell us? Circle.',[['ambulance','a siren',0],['alarm-clock','an alarm',1],['bell','the school bell',2]],['move out of the way','wake up','time for class']),
+  F('Write.',['The {{siren}} says move out of the way.'],1));
+ mo(77,'Music Sounds',
+  CN(['drum','bell','guitar','trumpet'],'We make music in different ways. We bang a drum, ring a bell, strum a guitar and blow a trumpet. We can clap and sing too!','Making music'),
+  CH('How do we play it? Circle.',[['drum',['bang it','blow it'],0],['trumpet',['bang it','blow it'],1],['bell',['ring it','strum it'],0],['guitar',['blow it','strum it'],1]]));
+ mo(78,'Sort the Sounds',
+  CN(['cow','automobile'],'Animals make sounds like moo and baa. Machines make sounds like beep and vroom.','Animal or machine?'),
+  CP('Animal or machine? Circle.',[['duck','quack',0],['ambulance','nee naw',1],['ewe','baa',0],['telephone','ring',1],['bird','tweet',0],['automobile','vroom',1]],['animal','machine']));
+ mo(79,'Sound Stories',
+  CN(['clapping-hands','clapping-hands','clapping-hands'],'We can count sounds. Clap 3 times: one, two, three!','Count the claps'),
+  F('Count and write.',['clap 2 times and 2 more = {{4}} claps','bell rings 1 time and 2 more = {{3}} rings'],1),
+  WP('',['2 cows say moo and 2 ducks say quack. That is {{4}} animals.']));
+ mo(80,'My Loud Sound',
+  CH('Loud or quiet? Circle.',[['a lion roar',LQ,0],['a soft whisper',LQ,1]]),
+  WR('Write or ask a grown-up to help.',['My favourite sound is ______________________.']));
+ addPages(S,'Sounds around us',[
+  pg('Sounds Warm-up ★','Start here if sound words are new. Sit quietly together and name the sounds you hear.','Name sounds and what makes them with help.',
+   CN(['ear','bell','drum'],'ear · bell · drum','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['bell','{{b}}ell'],['drum','{{d}}rum'],['ear','{{e}}ar'],['duck','{{d}}uck']],2),
+   MA('B. Draw a line.',['cow','duck','dog'],['quack','woof','moo']),
+   DR('C. Draw your ears.',130)),
+  pg('Sounds Challenge ★★★','A grown-up reads each question. Think carefully.','Match sounds to their makers, sort loud and quiet and spot the odd one out.',
+   CH('A. Which one does not make a sound? Circle it.',[['',['bell','drum','pillow'],2],['',['dog','rock','duck'],1],['',['phone','clock','crayon'],2]]),
+   CH('B. What am I? Circle.',[['I ring at school when it is time.',['bell','drum'],0],['I say nee naw. Move out of my way!',['ambulance','bicycle'],0],['I go tick tock on the wall.',['clock','phone'],0],['I say cock-a-doodle-doo in the morning.',['rooster','cow'],0]]),
+   CH('C. True or false? Circle.',[['We hear with our eyes.',1],['A mouse is quiet.',0],['We shout when a baby sleeps.',1],['A siren tells us to move away.',0]],TF),
+   WP('D. Listen and count.',['The bell rings 3 times and then 2 more. It rings {{5}} times.','4 birds sing. 1 flies away. {{3}} birds sing.'])),
+  pg('Topic Test: Sounds (1)','A grown-up reads each question and marks the test out of 20.','Check animal sounds and loud and quiet sounds.',
+   SC(20,10,16),
+   MA('1. Draw a line to the sound. (4 marks)',['cow','duck','dog','cat'],['moo','quack','woof','meow']),
+   CP('2. Loud or quiet? Circle. (6 marks)',[['drum','a drum',0],['mouse','a mouse',1],['ambulance','a siren',0],['feather','a feather',1],['fire-engine','a fire engine',0],['sleeping-face','a sleeping baby',1]],LQ)),
+  pg('Topic Test: Sounds (2)','Add up your marks from both pages.','Check home sounds, helpful sounds and music.',
+   CH('3. Home or outside? Circle. (4 marks)',[['the TV',['home','outside'],0],['a bus horn',['home','outside'],1],['the phone',['home','outside'],0],['a train',['home','outside'],1]]),
+   CH('4. Circle the right one. (4 marks)',[['We hear with our ...',['ears','nose'],0],['We bang a ...',['drum','trumpet'],0],['An alarm clock helps us ...',['wake up','eat'],0],['A siren says ...',['move away','come close'],0]]),
+   DR('5. Draw something that makes music. (2 marks)',130),
+   HOW),
+  pg('Word Mat: Sounds Around Us','Keep this mat on the table. Point to each picture and make the sound.','Know sound words, animal sounds and loud and quiet.',
+   CN(['ear','speaker-high-volume','speaker-low-volume'],'We hear with our ears. Sounds can be loud or quiet.','Hearing'),
+   CN(['cow','duck','dog-face','cat','rooster'],'moo · quack · woof · meow · cock-a-doodle-doo','Animal sounds'),
+   CN(['drum','bell','guitar','trumpet'],'bang · ring · strum · blow','Music'),
+   NO('<b>Helpful sounds</b><br>siren: move out of the way · school bell: time for class · alarm clock: wake up'),
+   BK(['sound','ear','loud','quiet','bell','drum','siren','music','listen','whisper']),
+   DR('Draw something you can hear.',110))]);
+ /* second top-up after the fill check */
+ mo(59,'Winter Sums',WP('',['Sara has 2 oranges. Ali has 2. They have {{4}} oranges.']));
+ mo(63,'Wash Your Hands',CH('Clean hands or dirty hands? Circle.',[['after soap and water',['clean','dirty'],0],['after playing in mud',['clean','dirty'],1]]));
+ mo(66,'Clean or Not Clean?',F('Write.',['I brush my {{teeth}} every morning.'],1));
+ mo(68,'Match It',F('Write.',['A {{broom}} sweeps the floor.'],1));
+ mo(69,'Water Sums',WP('',['2 ducks swim in the pond. 1 more comes. {{3}} ducks swim.']));
+ mo(75,'Home or Outside?',F('Write.',['Outside I hear a {{bus}}.'],1));
+ mo(77,'Music Sounds',F('Write.',['We bang the {{drum}}.'],1));
+ mo(79,'Sound Stories',WP('',['The dog barks 2 times. Then it barks 2 more. It barks {{4}} times.']));
+ mo(80,'My Loud Sound',F('Write.',['A lion makes a {{loud}} sound.'],1));
+ {const p=PAGES[S].find(x=>x.title==='Word Mat: Water and Keeping Clean');if(p)p.blocks.push(NO('<b>Clean habits</b><br>brush teeth · take a bath · cut nails · wear clean clothes'));}
+
+});

@@ -5,3 +5,4 @@ nursery-gk-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/
 kg-english-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/3465d6d7-e3d5-48b9-baa2-b85e42963080.m4a
 social-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/94f7d322-d522-46a0-be96-e08d42d9ee47.m4a
 kg-english-t1-v2.m4a https://storage.googleapis.com/producer-app-public/clips/dc474545-ac5a-40c6-b5b2-0dbba21b29a3.m4a
+social-t1-v2.m4a https://storage.googleapis.com/producer-app-public/clips/2885c591-b72c-4a28-8430-c2073dcc6f65.m4a

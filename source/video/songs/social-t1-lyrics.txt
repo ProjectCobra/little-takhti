@@ -1,7 +1,8 @@
 # My Family Song (Little Takhti), Grade 1 Social Studies, topic social-t1
-# Lyrics draft for Google Flow Music. Facts match the worksheets, parent guide and quiz: mother is Ammi, father is Abbu, brother is Bhai, sister is Behan; father's mother is Dadi and father's father is Dada; mother's mother is Nani and mother's father is Nana; father's brother is Chacha; mother's sister is Khala; a family with grandparents living together is a joint family; families can be big or small and every family is special; we help at home by making the bed, folding clothes, watering the plants, putting toys and shoes away and helping lay the dastarkhwan.
-# Grade 1 level: short lines, each Urdu family word paired with its English word.
-# Suggested setting: a cosy family living room (new bg-home, soft 3D cartoon style like bg-garden: sofa, rug, family photo frames on the wall, a window with a plant; no rays or fireflies). Previous settings: garden, playroom, mesopotamia, park, classroom.
+# v2 (1 Dec, Sumbul): English family words only (mother, father, brother, sister, grandmother, grandfather, uncle, aunt). No Ammi, Abbu, Bhai, Behan, Dadi, Dada, Nani, Nana, Chacha or Khala. Make a NEW Flow song; do not reuse the v1 take 94f7d322.
+# Lyrics draft for Google Flow Music. Facts match the worksheets and parent guide: my mother, father, brother and sister; my father's mother and my mother's mother are my grandmothers; my father's father and my mother's father are my grandfathers; my father's brother is my uncle; my mother's sister is my aunt; a family with grandparents living together is a joint family; families can be big or small and every family is special; we help at home by making the bed, folding clothes, watering the plants, putting toys and shoes away and helping lay the dastarkhwan.
+# Grade 1 level: short lines, simple English family words.
+# Setting: home (bg-home, cosy living room, already made; no rays or fireflies).
 # SOUND prompt (same as the approved Parts of a Plant song):
 # upbeat cheerful kids educational pop, acoustic guitar, ukulele, handclaps, bouncy bass, warm female lead with a light South Asian accent, small children choir on chorus, clear diction, extended song structure, spacious 7-second instrumental tick-tock clock percussion timer breaks before every answer, 120 bpm
 # Quiz: after each question there must be a 7-second instrumental tick-tock break with NO singing, then the answer.
@@ -12,20 +13,20 @@ Let's sing about my family!
 Ready? Let's go!
 
 [Verse 1]
-Mother is Ammi, she hugs me tight,
-Father is Abbu, he reads at night.
-Brother is Bhai and sister is Behan,
-We share and we play again and again!
+My mother hugs me, warm and tight,
+My father reads to me at night.
+My brother and sister play with me,
+We share and we laugh, one family!
 
 [Verse 2]
-Abbu's mother is my Dadi,
-Abbu's father is my Dada.
-Ammi's mother is my Nani,
-Ammi's father is my Nana!
+My father's mother is my grandmother,
+My father's father is my grandfather.
+My mother's mother is my grandmother too,
+My mother's father, my grandfather, it's true!
 
 [Verse 3]
-Abbu's brother is my Chacha,
-Ammi's sister is my Khala.
+My father's brother is my uncle, hooray!
+My mother's sister, my aunt, comes to play.
 Uncles, aunties, cousins too,
 So many people who love you!
 
@@ -36,7 +37,7 @@ Big or small, we're special, we're true,
 I love my family, and they love me too!
 
 [Verse 4]
-When Dada and Dadi live with us all,
+When Grandma and Grandpa live with us all,
 That's a joint family, big, not small!
 Some families are big, some are small,
 Every family is special, one and all!
@@ -57,20 +58,20 @@ I help lay the dastarkhwan every day!
 Quiz time! Can you guess? Shout it out loud!
 
 [Question 1]
-Your Abbu's mother, who is she?
+Your father's mother, who is she?
 
 [7-second extended instrumental tick-tock timer break, no singing]
 
 [Answer 1]
-Dadi! Abbu's mother is my Dadi!
+Grandmother! My father's mother is my grandmother!
 
 [Question 2]
-Ammi's sister, what do we call her?
+Your mother's sister, what do we call her?
 
 [7-second extended instrumental tick-tock timer break, no singing]
 
 [Answer 2]
-Khala! Ammi's sister is my Khala!
+Aunt! My mother's sister is my aunt!
 
 [Question 3]
 A family that lives with grandparents, what is it called?

@@ -221,7 +221,7 @@ Status: todo, lyrics, song, rendered, review, posted.
 
 | Topic | Id | Status | Site | YouTube | Short | Instagram |
 |---|---|---|---|---|---|---|
-| Family | social-t1 | review (flow 94f7d322 spliced; reel cover 14300 ms) | littletakhti.com/learning-songs (on dev) |  |  |  |  |
+| Family | social-t1 | lyrics (v2 1 Dec: English family words only, Sumbul; new Flow song needed, do not reuse v1 94f7d322; home setting bg-home ready) | littletakhti.com/learning-songs (on dev) |  |  |  |  |
 | Feelings | social-t2 | todo |  |  |  |  |
 | House rules | social-t3 | todo |  |  |  |  |
 | My school | social-t4 | todo |  |  |  |  |

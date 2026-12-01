@@ -3293,3 +3293,222 @@ DEPTH.push(({addPages})=>{const S='g2-science';
    BK(['force','push','pull','speed','direction','shape','friction','grip']),
    DR('Draw yourself pushing or pulling something.',80))]);
 });
+
+/* D67: Grade 2 Science topics 9 to 12 (Light and shadows; What animals eat; Our senses; Hot and cold).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='g2-science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const LS=['light source','not a light source'],HCO=['herbivore','carnivore','omnivore'],HC=['hot','cold'],SAFE=['safe','not safe'];
+
+ /* ---- Topic 9: Light and shadows ---- */
+ mo(25,'Light Sources',
+  CN(['sun','flashlight','candle','light-bulb'],'A <b>light source</b> makes its own light: the Sun, a torch, a candle, a lamp, a fire. The <b>Moon</b> and a <b>mirror</b> are not light sources. They only bounce back light that falls on them.','Light sources'),
+  CP('B. Light source or not? Circle.',[['sun','the Sun',0],['full-moon','the Moon',1],['fire','a campfire',0],['mirror','a mirror',1],['light-bulb','a bulb that is on',0],['spoon','a shiny spoon',1]],LS));
+ mo(26,'Shadows',
+  CN(['flashlight','hand-with-fingers-splayed'],'Light travels in <b>straight lines</b>. When something blocks the light, a dark shape forms behind it. This dark shape is a <b>shadow</b>. Things we cannot see through are <b>opaque</b> and make dark shadows.','How a shadow forms'),
+  CP('B. Will it make a dark shadow? Circle.',[['open-book','a book',0],['window','clear glass',1],['cup-with-straw','a clear plastic cup',1],['brick','a brick',0]],YN),
+  CH('C. Circle the answer.',[['If the torch comes closer, the shadow gets',['bigger','smaller'],0],['A shadow shows the',['outline','colours'],0],['On a cloudy day shadows are',['faint','very dark'],0]]));
+ mo(27,'Shadow Fun',
+  CN(['sunrise','sun','sunset'],'In the <b>morning</b> and <b>evening</b> the Sun is low, so shadows are <b>long</b>. At <b>noon</b> the Sun is high, so shadows are <b>short</b>.','Shadows in the day'),
+  CY('B. Write long or short for each shadow.',[['sunrise','morning: {{long}}'],['sun','noon: {{short}}'],['sunset','evening: {{long}}']]),
+  CH('C. True or false? Circle.',[['Your shadow follows you on a sunny day.',0],['You have a shadow in a dark room with no light.',1],['A shadow is on the side away from the light.',0]],TF));
+ addPages(S,'Light and shadows',[
+  pg('Light and Shadows Warm-up ★','Start here if this topic is new. Switch a torch on and off together in a dim room.','Name light sources and say what a shadow is.',
+   CN(['sun','light-bulb','candle'],'Light comes from the <b>Sun</b>, <b>lamps</b> and <b>candles</b>. When we block light, we make a <b>shadow</b>.','Light and shadow'),
+   CP('A. Does it give light? Circle.',[['sun','the Sun',0],['candle','a candle',0],['chair','a chair',1],['flashlight','a torch',0],['open-book','a book',1],['light-bulb','a lamp',0]],YN),
+   BK(['light','shadow','dark']),
+   F('B. Use the words in the box.',['A lamp gives {{light}}.','At night it is {{dark}}.','My hand blocks light and makes a {{shadow}}.'],1)),
+  pg('Light and Shadows Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain light sources and how shadows change.',
+   CH('A. True or false? Circle.',[['The Moon is a light source.',1],['A mirror reflects light.',0],['Shadows are shortest at noon.',0],['Clear glass makes a very dark shadow.',1],['Light travels in straight lines.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "My shadow is long at noon."',1],['Hira says: "The Moon shines because the Sun lights it."',0],['Omar says: "A shadow is the same colour as the thing."',1]],YN),
+   SO('C. Sort them. Makes a dark shadow or lets light through?',['Dark shadow','Lets light through'],['wood','clear glass','metal','clear water','brick','clear plastic'],[0,1,0,1,0,1]),
+   WR('D. Bilal moves his toy closer to the torch. What happens to the shadow? Why?',['______________________________________'])),
+  pg('Topic Test: Light and Shadows (1)','A grown-up reads the instructions and marks the test out of 20.','Check light sources.',
+   SC(20,10,16),
+   CP('1. Light source or not? Circle. (6 marks)',[['sun','the Sun',0],['full-moon','the Moon',1],['candle','a candle',0],['mirror','a mirror',1],['fire','a fire',0],['spoon','a shiny spoon',1]],LS),
+   BK(['see','light','Sun','reflects']),
+   F('2. Use the words in the box. (4 marks)',['We need light to {{see}}.','A torch gives {{light}}.','Our biggest light source is the {{Sun}}.','A mirror {{reflects}} light.'],1)),
+  pg('Topic Test: Light and Shadows (2)','Add up your marks from both pages.','Check how shadows form and change.',
+   CP('3. Will it make a dark shadow? Circle. (4 marks)',[['open-book','a book',0],['window','clear glass',1],['brick','a brick',0],['cup-with-straw','a clear cup',1]],YN),
+   CH('4. True or false? Circle. (6 marks)',[['A shadow forms when light is blocked.',0],['Shadows are long in the morning.',0],['Shadows are long at noon.',1],['A shadow is on the side away from the light.',0],['Light can bend round a brick.',1],['A closer torch makes a bigger shadow.',0]],TF),
+   DR('Draw a tree and its shadow in the evening. (no marks)',90),
+   HOW),
+  pg('Word Mat: Light and Shadows','Keep this mat on the table. Read the words together.','Know the key words and facts about light and shadows.',
+   CN(['sun','fire','candle','light-bulb','flashlight'],'<b>light sources</b> make their own light: Sun · fire · candle · lamp · torch','Light sources'),
+   CN(['full-moon','mirror'],'<b>not light sources</b>: the Moon and mirrors only <b>reflect</b> light','Reflect'),
+   CN(['flashlight','hand-with-fingers-splayed'],'Light travels in <b>straight lines</b>. An <b>opaque</b> object blocks light and makes a <b>shadow</b>.','Shadows'),
+   CN(['sunrise','sun','sunset'],'morning: long shadow · noon: short shadow · evening: long shadow','Shadows in the day'),
+   NO('<b>Opaque</b>: wood, metal, brick, card · <b>See-through</b>: clear glass, clear water, clear plastic<br>Never look straight at the Sun.'),
+   BK(['light','dark','source','reflect','shadow','opaque','see-through','straight']))]);
+
+ /* ---- Topic 10: What animals eat ---- */
+ mo(28,'Plant or Meat Eaters',
+  CN(['cow','lion','bear'],'A <b>herbivore</b> eats only plants. A <b>carnivore</b> eats only meat. An <b>omnivore</b> eats plants and meat.','Who eats what?'),
+  CP('B. Herbivore, carnivore or omnivore? Circle.',[['rabbit','a rabbit',0],['eagle','an eagle',1],['chicken','a hen',2],['elephant','an elephant',0]],HCO),
+  BK(['plants','meat','both']),
+  F('C. Use the words in the box.',['A goat is a herbivore. It eats {{plants}}.','A leopard is a carnivore. It eats {{meat}}.','A bear is an omnivore. It eats {{both}}.'],1));
+ mo(29,'Food Chains',
+  CN(['leafy-green','rabbit','fox'],'A <b>food chain</b> shows who eats what. The arrow means <b>is eaten by</b>. Every food chain starts with a <b>plant</b>, because plants make their own food using sunlight.','Food chains'),
+  CY('B. Finish the food chain. Use: rabbit, grass, fox.',[['leafy-green','{{grass}}'],['rabbit','{{rabbit}}'],['fox','{{fox}}']]),
+  CY('C. Finish the food chain. Use: leaf, frog, insect.',[['leaf-fluttering-in-wind','{{leaf}}'],['bug','{{insect}}'],['frog','{{frog}}']]));
+ mo(30,'Teeth Tell',
+  CN(['lion','cow','tooth'],'Meat eaters have <b>sharp, pointed teeth</b> to bite and tear meat. Plant eaters have <b>flat teeth</b> to grind grass and leaves. Omnivores, like us, have <b>both</b>.','Teeth tell us what an animal eats'),
+  CP('B. What teeth does it have? Circle.',[['lion','a lion',0],['cow','a cow',1],['horse','a horse',1],['bear','a bear',2]],['sharp','flat','both']),
+  BK(['tear','grind','both']),
+  F('C. Use the words in the box.',['Sharp teeth help a tiger {{tear}} meat.','Flat teeth help a cow {{grind}} grass.','We have sharp and flat teeth, so we have {{both}}.'],1));
+ addPages(S,'What animals eat',[
+  pg('What Animals Eat Warm-up ★','Start here if this topic is new. Talk about what a cat, a goat and a hen eat.','Say what some animals eat.',
+   CN(['goat','lion','chicken'],'Some animals eat <b>plants</b>. Some eat <b>meat</b>. Some eat <b>both</b>.','Animal food'),
+   CP('A. Plants or meat? Circle.',[['cow','a cow eats',0],['lion','a lion eats',1],['rabbit','a rabbit eats',0],['eagle','an eagle eats',1]],['plants','meat']),
+   BK(['grass','meat','seeds']),
+   F('B. Use the words in the box.',['A goat eats {{grass}}.','A lion eats {{meat}}.','A sparrow eats {{seeds}}.'],1),
+   CH('C. Circle the right one.',[['A cow has',['flat teeth','sharp teeth'],0],['A lion has',['sharp teeth','flat teeth'],0]])),
+  pg('What Animals Eat Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain food chains and how teeth match food.',
+   CH('A. True or false? Circle.',[['A herbivore eats only plants.',0],['A carnivore eats grass.',1],['Plants make their own food using sunlight.',0],['An omnivore eats plants and meat.',0],['A food chain can start with a lion.',1]],TF),
+   CH('B. Which one is the odd one out? Circle it.',[['',['cow','goat','lion'],2],['',['leopard','eagle','rabbit'],2],['',['grass','leaf','fox'],2]]),
+   CY('C. Put the food chain in order. Write 1 to 3.',[['snake','{{3}} snake'],['leafy-green','{{1}} plant'],['mouse','{{2}} mouse']]),
+   WR('D. Sana finds a skull with sharp pointed teeth. What did the animal eat? How do you know?',['______________________________________','______________________________________'])),
+  pg('Topic Test: What Animals Eat (1)','A grown-up reads the instructions and marks the test out of 20.','Check herbivores, carnivores and omnivores.',
+   SC(20,10,16),
+   CP('1. Herbivore, carnivore or omnivore? Circle. (6 marks)',[['cow','a cow',0],['lion','a lion',1],['bear','a bear',2],['rabbit','a rabbit',0],['eagle','an eagle',1],['chicken','a hen',2]],HCO),
+   MA('2. Match. Write the letter in the box. (4 marks)',['herbivore','carnivore','omnivore','food chain'],['eats only plants','eats only meat','eats plants and meat','shows who eats what'])),
+  pg('Topic Test: What Animals Eat (2)','Add up your marks from both pages.','Check food chains and teeth.',
+   CY('3. Finish the food chain. Use: grass, goat, leopard. (3 marks)',[['leafy-green','{{grass}}'],['goat','{{goat}}'],['leopard','{{leopard}}']]),
+   CH('4. True or false? Circle. (5 marks)',[['Every food chain starts with a plant.',0],['A lion has flat teeth.',1],['A cow grinds grass with flat teeth.',0],['People have sharp and flat teeth.',0],['A rabbit is a carnivore.',1]],TF),
+   BK(['sharp','flat']),
+   F('5. Use the words in the box. (2 marks)',['Meat eaters have {{sharp}} teeth.','Plant eaters have {{flat}} teeth.'],1),
+   HOW),
+  pg('Word Mat: What Animals Eat','Keep this mat on the table. Read the words together.','Know the key words and facts about what animals eat.',
+   CN(['cow','goat','rabbit','elephant'],'<b>herbivore</b>: eats only plants · flat teeth','Plant eaters'),
+   CN(['lion','leopard','eagle','shark'],'<b>carnivore</b>: eats only meat · sharp pointed teeth','Meat eaters'),
+   CN(['bear','chicken','person'],'<b>omnivore</b>: eats plants and meat · sharp and flat teeth','Both'),
+   CN(['leafy-green','rabbit','fox'],'<b>food chain</b>: grass → rabbit → fox · the arrow means <b>is eaten by</b> · every chain starts with a plant','Food chains'),
+   NO('<b>Plants make their own food</b> from sunlight, air and water. Animals cannot, so they eat plants or other animals.'),
+   BK(['herbivore','carnivore','omnivore','food chain','prey','predator','sharp','flat']))]);
+
+ /* ---- Topic 11: Our senses ---- */
+ mo(31,'Our Five Senses',
+  MA('B. Match the sense to the body part. Write the letter.',['sight','hearing','smell','taste','touch'],['eyes','ears','nose','tongue','skin']));
+ mo(32,'Sense Organs',
+  CN(['brain','eye','ear'],'Each <b>sense organ</b> picks up something different. Eyes pick up light. Ears pick up sound. The nose picks up smells. The tongue picks up tastes. Skin picks up touch, heat and cold.','Sense organs'),
+  CH('B. Which body part do we use? Circle.',[['to read a book',['eyes','nose'],0],['to hear the azan',['ears','tongue'],0],['to smell a rose',['nose','skin'],0],['to feel a cat\'s fur',['skin','ears'],0]]));
+ mo(33,'Which Sense?',
+  CP('B. Which sense do you use most? Circle.',[['musical-note','music on the radio',1],['rainbow','a rainbow',0],['rose','a rose',2],['lemon','lemon juice',3],['teddy-bear','a soft teddy',4],['bell','the school bell',1]],['see','hear','smell','taste','touch']));
+ mo(34,'Tastes',
+  CP('B. Sweet, sour or salty? Circle.',[['candy','a sweet',0],['lemon','a lemon',1],['peanuts','salted peanuts',2],['chocolate-bar','chocolate',0],['cookie','a biscuit',0],['bowl-with-spoon','plain yogurt',1]],['sweet','sour','salty']),
+  F('C. Fill in the taste.',['Honey is {{sweet}}.','Imli is {{sour}}.','Crisps are {{salty}}.'],1));
+ mo(35,'Touch and Feel',
+  CN(['hand-with-fingers-splayed','feather','rock'],'Our <b>skin</b> tells us if things are soft or hard, rough or smooth, hot or cold, wet or dry. Our fingertips feel the most.','Touch'),
+  CP('B. Soft or hard? Circle.',[['teddy-bear','a teddy',0],['rock','a rock',1],['feather','a feather',0],['spoon','a spoon',1],['sponge','a sponge',0],['brick','a brick',1]],['soft','hard']));
+ mo(36,'Senses Keep Us Safe',
+  CN(['warning','ear','nose'],'Our senses <b>warn us</b> of danger. We hear a car horn, see a red light, smell smoke, taste bad food and feel something too hot.','Senses keep us safe'),
+  CP('B. Which sense warns you? Circle.',[['ambulance','an ambulance siren',1],['vertical-traffic-light','a red traffic light',0],['fire','smoke from a fire',2],['cooking','a hot pan',3]],['see','hear','smell','feel']),
+  WR('C. You hear the fire alarm at school. What should you do?',['______________________________________']));
+ mo(37,'Animal Senses',
+  MA('B. Which sense is very strong? Match.',['an owl','a dog','an eagle','a bat'],['sees well at night','smells from far away','sees a mouse from high up','hears tiny sounds in the dark']),
+  BK(['whiskers','ears','nose']),
+  F('C. Use the words in the box.',['A cat feels its way in the dark with its {{whiskers}}.','A rabbit turns its long {{ears}} to hear.','A dog sniffs with its wet {{nose}}.'],1));
+ mo(38,'The Mystery Box',
+  CN(['scientist','magnifying-glass-tilted-left'],'Scientists use their senses to <b>observe</b>. In a test we make a <b>guess</b> first, then check, then write what we found.','Observe, guess, check'),
+  CH('B. Which sense is the test about? Circle.',[['Guess the fruit by smelling it.',['smell','sight'],0],['Shake a box and guess what is inside.',['hearing','taste'],0],['Feel a thing in a bag and name it.',['touch','smell'],0]]),
+  WR('C. Do the mystery box test. Write what you felt and your guess.',['I felt something ________________. My guess: ________________.','It was really ________________.']));
+ mo(39,'Sense Sums',
+  WP('More sums.',['A cat has 2 ears. 4 cats have {{8}} ears.','Sana smelled 6 flowers. 2 were roses. {{4}} were not roses.','5 children each have 1 nose. There are {{5}} noses.','Bilal tasted 3 sweet and 4 sour sweets. He tasted {{7}} sweets.']),
+  CN(['eye','ear'],'We have <b>2</b> eyes, <b>2</b> ears, <b>1</b> nose and <b>1</b> tongue.','Count the sense organs'));
+ mo(40,'My Senses',
+  CH('A. Which senses do you use? Circle the main one.',[['to watch a cricket match',['sight','taste'],0],['to enjoy a song',['hearing','smell'],0],['to check if milk has gone bad',['smell','hearing'],0]]),
+  F('B. Finish with a sense word.',['I {{see}} the stars at night.','I {{hear}} birds in the morning.'],1));
+ addPages(S,'Our senses',[
+  pg('Our Senses Warm-up ★','Start here if this topic is new. Point to each body part and say the sense together.','Name the five senses and the body parts.',
+   CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'We <b>see</b> with our eyes, <b>hear</b> with our ears, <b>smell</b> with our nose, <b>taste</b> with our tongue and <b>feel</b> with our skin.','Five senses'),
+   BK(['see','hear','smell','taste','feel']),
+   FP('A. Use the words in the box.',[['eye','I {{see}}'],['ear','I {{hear}}'],['nose','I {{smell}}'],['tongue','I {{taste}}'],['hand-with-fingers-splayed','I {{feel}}']],2),
+   CH('B. Circle the right one.',[['We have',['five senses','two senses'],0],['A bell is for',['hearing','tasting'],0]])),
+  pg('Our Senses Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how senses work together and keep us safe.',
+   CH('A. True or false? Circle.',[['Our senses send messages to the brain.',0],['We only feel with our hands.',1],['Food tastes less when our nose is blocked.',0],['An owl sees well at night.',0],['Spicy is one of the four main tastes.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "I use my tongue to smell."',1],['Hira says: "I use three senses to eat a mango."',0],['Zain says: "Hearing a horn keeps me safe."',0]],YN),
+   SO('C. Sort them. Which sense?',['hearing','smell'],['a drum','perfume','thunder','a rose','a whistle','smoke'],[0,1,0,1,0,1]),
+   WR('D. Plan a test to find which fruit your family can guess by smell only.',['I will ______________________________.'])),
+  pg('Topic Test: Our Senses (1)','A grown-up reads the instructions and marks the test out of 20.','Check the five senses and sense organs.',
+   SC(20,10,16),
+   MA('1. Match the sense to the body part. (5 marks)',['sight','hearing','smell','taste','touch'],['eyes','ears','nose','tongue','skin']),
+   CP('2. Which sense do you use most? Circle. (5 marks)',[['rainbow','a rainbow',0],['bell','a bell',1],['rose','a rose',2],['lemon','a lemon',3],['teddy-bear','a soft teddy',4]],['see','hear','smell','taste','touch'])),
+  pg('Topic Test: Our Senses (2)','Add up your marks from both pages.','Check tastes, touch and safety.',
+   CP('3. Sweet, sour or salty? Circle. (4 marks)',[['candy','a sweet',0],['lemon','a lemon',1],['peanuts','salted peanuts',2],['chocolate-bar','chocolate',0]],['sweet','sour','salty']),
+   CH('4. Which sense warns you? Circle. (3 marks)',[['smoke in the kitchen',['smell','taste'],0],['a car horn',['hearing','touch'],0],['a red light',['sight','smell'],0]]),
+   CH('5. True or false? Circle. (3 marks)',[['A dog has a strong sense of smell.',0],['We hear with our eyes.',1],['Skin can feel hot and cold.',0]],TF),
+   DR('Draw something you love to smell. (no marks)',80),
+   HOW),
+  pg('Word Mat: Our Senses','Keep this mat on the table. Read the words together.','Know the key words and facts about the senses.',
+   CN(['eye','ear','nose','tongue','hand-with-fingers-splayed'],'sight: eyes · hearing: ears · smell: nose · taste: tongue · touch: skin','The five senses'),
+   CN(['candy','lemon','peanuts'],'<b>tastes</b>: sweet · sour · salty · bitter','Tastes'),
+   CN(['feather','rock'],'<b>touch</b>: soft · hard · rough · smooth · hot · cold · wet · dry','Touch words'),
+   CN(['owl','dog','bat'],'owl: sight at night · dog: smell · bat: hearing','Animal senses'),
+   NO('Our senses send messages to the <b>brain</b>. They help us learn and keep us <b>safe</b>: we smell smoke, hear horns, see red lights and feel heat.'),
+   BK(['sense','organ','sight','hearing','smell','taste','touch','brain']),
+   DR('Draw your face and label the sense organs.',80))]);
+
+ /* ---- Topic 12: Hot and cold ---- */
+ mo(41,'Hot or Cold?',
+  CP('B. Hot or cold? Circle.',[['sun','the Sun',0],['ice','an ice cube',1],['fire','a fire',0],['snowman','a snowman',1],['hot-beverage','hot chai',0],['snowflake','snow',1]],HC));
+ mo(42,'Sort Hot and Cold',
+  CN(['fire','hot-beverage','soft-ice-cream'],'<b>Hot</b> things have lots of heat. <b>Warm</b> things have some heat. <b>Cold</b> things have little heat.','Hot, warm and cold'),
+  SO('B. Sort them. Warm or cold?',['warm','cold'],['a cosy blanket','a cold drink','bath water','frozen peas','a sunny wall','a snowball'],[0,1,0,1,0,1]));
+ mo(43,'Picture Check',
+  FP('B. Is it hot or cold? Write the word.',[['fire','{{hot}}'],['ice','{{cold}}'],['sun','{{hot}}'],['snowflake','{{cold}}']],2),
+  CH('C. Which is colder? Circle.',[['',['ice cream','chai'],0],['',['snow','sand in summer'],0],['',['a fridge','a stove'],0]]));
+ mo(44,'Reading a Thermometer',
+  CH('B. Which temperature is hotter? Circle.',[['',['30 °C','10 °C'],0],['',['5 °C','25 °C'],1],['',['100 °C','50 °C'],0]]),
+  CH('C. Which is the best temperature for each? Circle.',[['a hot summer day',['40 °C','5 °C'],0],['a cold winter night',['2 °C','35 °C'],0],['ice in the freezer',['below 0 °C','50 °C'],0]]),
+  WP('D. Solve.',['It was 12 °C. It got 6 degrees warmer. Now it is {{18}} °C.']));
+ mo(45,'Melting and Freezing',
+  CP('B. Melting or freezing? Circle.',[['soft-ice-cream','ice cream in the sun',0],['ice','water in the freezer',1],['snowman','a snowman on a sunny day',0],['droplet','a puddle on a frosty night',1]],['melting','freezing']));
+ mo(46,'Heat Moves',
+  CP('B. Will it get warmer or cooler? Circle.',[['hot-beverage','hot chai left on a table',1],['glass-of-milk','cold milk left in the sun',0],['spoon','a metal spoon in hot soup',0],['ice','an ice cube in your hand',0]],['warmer','cooler']),
+  BK(['hot','cold','metal','cools']),
+  F('C. Use the words in the box.',['Heat moves from {{hot}} things to {{cold}} things.','A {{metal}} spoon gets hot fast.','A hot roti left out {{cools}} down.'],1));
+ mo(47,'Keeping Warm',
+  CP('B. Winter or summer clothes? Circle.',[['coat','a coat',0],['shorts','shorts',1],['gloves','gloves',0],['t-shirt','a T-shirt',1]],['winter','summer']),
+  CN(['hot-beverage','soft-ice-cream'],'A <b>flask</b> keeps hot chai hot and cold water cold. It stops heat moving in or out.','Keeping heat in'));
+ mo(48,'Safe with Heat',
+  CN(['fire','warning','cooking'],'Stay safe near heat: keep away from fire and the stove, never touch a hot iron, let hot food cool first, and call a grown-up if you see smoke.','Heat safety rules'),
+  CH('B. Safe or not safe? Circle.',[['Playing with matches.',1],['Blowing on hot soup before eating.',0],['Using a pot holder.',0],['Touching a hot iron.',1]],SAFE),
+  WR('C. Write one heat safety rule for your kitchen.',['______________________________________']));
+ mo(49,'Temperature Sums',
+  WP('More sums.',['At 6 am it was 9 °C. At noon it was 21 °C. It got {{12}} degrees warmer.','Karachi is 30 °C. Quetta is 10 °C. Karachi is {{20}} degrees warmer.','Tea was 80 °C. It cooled by 20 degrees. Now it is {{60}} °C.','8 ice cubes were in a glass. 5 melted. {{3}} are left.']),
+  CN(['thermometer','sun'],'To find how much warmer, <b>take away</b> the smaller number from the bigger number.','Comparing temperatures'));
+ mo(50,'Ice Cube Race',
+  CN(['ice','stopwatch'],'In a <b>fair test</b> we change only one thing. Here we change the place (sun or shade). We keep the same: the size of the ice cube and the kind of dish.','Fair test'),
+  CH('B. What did we keep the same? Circle yes or no.',[['Same size ice cube.',0],['Same kind of dish.',0],['Same place.',1]],YN));
+ addPages(S,'Hot and cold',[
+  pg('Hot and Cold Warm-up ★','Start here if this topic is new. Touch a cold glass and a warm cup together and talk.','Say if things are hot or cold.',
+   CN(['sun','ice'],'The <b>Sun</b> is hot. <b>Ice</b> is cold. A <b>thermometer</b> tells us how hot or cold.','Hot and cold'),
+   CP('A. Hot or cold? Circle.',[['fire','a fire',0],['ice','ice',1],['hot-beverage','hot chai',0],['soft-ice-cream','ice cream',1],['sun','the Sun',0],['snowman','a snowman',1]],HC),
+   BK(['coat','melts','hot']),
+   F('B. Use the words in the box.',['Ice {{melts}} in the sun.','In winter I wear a {{coat}}.','Do not touch a {{hot}} pan.'],1)),
+  pg('Hot and Cold Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain temperature, melting and how heat moves.',
+   CH('A. True or false? Circle.',[['Water freezes at 0 °C.',0],['Heat moves from cold things to hot things.',1],['20 °C is warmer than 12 °C.',0],['A coat makes heat.',1],['A metal spoon in hot soup gets hot.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "My coat keeps my own heat in."',0],['Sana says: "Ice melts faster in the fridge."',1],['Bilal says: "Water boils at 100 °C."',0]],YN),
+   WP('C. Solve.',['Murree is 4 °C and Lahore is 19 °C. Lahore is {{15}} degrees warmer.','It drops 3 degrees each hour for 3 hours. It drops {{9}} degrees.']),
+   WR('D. Ali wraps one ice cube in wool and leaves one bare. Which melts first? Why?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Hot and Cold (1)','A grown-up reads the instructions and marks the test out of 20.','Check hot, cold and temperature.',
+   SC(20,10,16),
+   CP('1. Hot or cold? Circle. (6 marks)',[['fire','a fire',0],['ice','ice',1],['sun','the Sun',0],['snowflake','snow',1],['hot-beverage','hot chai',0],['soft-ice-cream','ice cream',1]],HC),
+   BK(['0','100','37','thermometer']),
+   F('2. Use the words in the box. (4 marks)',['We measure temperature with a {{thermometer}}.','Water freezes at {{0}} °C.','Water boils at {{100}} °C.','A healthy body is about {{37}} °C.'],1)),
+  pg('Topic Test: Hot and Cold (2)','Add up your marks from both pages.','Check melting, heat moving and safety.',
+   CP('3. Melting or freezing? Circle. (4 marks)',[['soft-ice-cream','ice cream in the sun',0],['ice','water in the freezer',1],['snowman','a snowman on a sunny day',0],['droplet','a puddle on a frosty night',1]],['melting','freezing']),
+   CH('4. Safe or not safe? Circle. (4 marks)',[['Using oven gloves.',0],['Touching a flame.',1],['Letting hot chai cool.',0],['Playing near the stove.',1]],SAFE),
+   WP('5. Solve. (2 marks)',['It was 10 °C. It got 8 degrees warmer. Now it is {{18}} °C.','Ali had 9 ice cubes. 4 melted. {{5}} are left.']),
+   HOW),
+  pg('Word Mat: Hot and Cold','Keep this mat on the table. Read the words together.','Know the key words and facts about hot and cold.',
+   CN(['thermometer'],'A <b>thermometer</b> measures <b>temperature</b> in degrees Celsius (°C).','Temperature'),
+   CN(['ice','droplet'],'ice <b>melts</b> into water when warmed · water <b>freezes</b> into ice when very cold','Melting and freezing'),
+   CN(['hot-beverage','spoon'],'Heat moves from <b>hot</b> things to <b>cold</b> things.','Heat moves'),
+   NO('<b>0 °C</b> water freezes · <b>37 °C</b> healthy body · <b>100 °C</b> water boils<br><b>Keep warm</b>: coat, scarf, gloves, woolly socks · <b>Stay safe</b>: oven gloves, keep away from fire and the stove'),
+   BK(['hot','warm','cold','temperature','degrees','melt','freeze','heat']),
+   DR('Draw something hot and something cold.',80))]);
+});

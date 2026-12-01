@@ -1530,33 +1530,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g2-science (57 pages)
-- p25 0.30 Light and shadows / Light Sources
-- p26 0.20 Light and shadows / Shadows
-- p27 0.34 Light and shadows / Shadow Fun
-- p28 0.21 What animals eat / Plant or Meat Eaters
-- p29 0.29 What animals eat / Food Chains
-- p30 0.14 What animals eat / Teeth Tell
-- p31 0.45 Our senses / Our Five Senses
-- p32 0.40 Our senses / Sense Organs
-- p33 0.30 Our senses / Which Sense?
-- p34 0.37 Our senses / Tastes
-- p35 0.30 Our senses / Touch and Feel
-- p36 0.31 Our senses / Senses Keep Us Safe
-- p37 0.40 Our senses / Animal Senses
-- p38 0.40 Our senses / The Mystery Box
-- p39 0.35 Our senses / Sense Sums
-- p40 0.45 Our senses / My Senses
-- p41 0.48 Hot and cold / Hot or Cold?
-- p42 0.35 Hot and cold / Sort Hot and Cold
-- p43 0.37 Hot and cold / Picture Check
-- p44 0.43 Hot and cold / Reading a Thermometer
-- p45 0.57 Hot and cold / Melting and Freezing
-- p46 0.40 Hot and cold / Heat Moves
-- p47 0.45 Hot and cold / Keeping Warm
-- p48 0.30 Hot and cold / Safe with Heat
-- p49 0.35 Hot and cold / Temperature Sums
-- p50 0.52 Hot and cold / Ice Cube Race
+## g2-science (32 pages)
 - p51 0.45 Magnets / What Is a Magnet?
 - p52 0.37 Magnets / Will It Stick?
 - p53 0.35 Magnets / Magnetic or Not?
@@ -1588,6 +1562,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.46 Weather and seasons / Weather Sums
 - p80 0.43 Weather and seasons / My Weather Diary
 - p84 0.72 Practice paper / Science Practice Paper (4)
+- p145 0.73 Our senses / Word Mat: Our Senses
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

@@ -633,88 +633,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p80 0.40 Being a good neighbour / My Neighbour Plan
 - p84 0.68 Practice paper / Social Studies Practice Paper (4)
 
-## kg-gk (80 pages)
-- p1 0.25 Seasons and weather / Four Seasons
-- p2 0.26 Seasons and weather / What to Wear?
-- p3 0.46 Seasons and weather / The Weather Today
-- p4 0.30 Plants / Parts of a Plant
-- p5 0.30 Plants / What Plants Need
-- p6 0.35 Plants / Fruits and Vegetables
-- p7 0.35 Community helpers / Who Helps Us?
-- p8 0.30 Community helpers / Tools They Use
-- p9 0.30 Community helpers / Who Would You Call?
-- p10 0.30 Healthy habits and safety / Healthy Habits
-- p11 0.30 Healthy habits and safety / Stay Safe
-- p12 0.40 Healthy habits and safety / Emergency Numbers
-- p13 0.30 Animals and their young / Baby Animals
-- p14 0.30 Animals and their young / Where Do They Live?
-- p15 0.30 Animals and their young / Pet or Wild?
-- p16 0.38 Our country Pakistan / Our Flag
-- p17 0.25 Our country Pakistan / Pakistan Facts
-- p18 0.35 Our country Pakistan / Our Hero
-- p19 0.25 My five senses / Which Sense?
-- p20 0.30 My five senses / Match the Sense
-- p21 0.20 My five senses / Loud or Soft?
-- p22 0.25 Water / Uses of Water
-- p23 0.25 Water / Where Is Water?
-- p24 0.20 Water / Save Water
-- p25 0.25 Festivals / Which Festival?
-- p26 0.20 Festivals / Eid Day
-- p27 0.36 Festivals / My Festival
-- p28 0.30 Birds and insects / Bird or Insect?
-- p29 0.14 Birds and insects / Count the Legs
-- p30 0.25 Birds and insects / Where Do They Live?
-- p31 0.41 Our solar system / The Sun and Its Planets
-- p32 0.30 Our solar system / Planet Facts
-- p33 0.26 Our solar system / Eight Planets
-- p34 0.37 Our solar system / Day and Night
-- p35 0.32 Our solar system / The Moon
-- p36 0.25 Our solar system / Our Star, the Sun
-- p37 0.42 Our solar system / Going to Space
-- p38 0.26 Our solar system / In the Sky
-- p39 0.39 Our solar system / Space Sums
-- p40 0.50 Our solar system / My Space Picture
-- p41 0.56 Food we eat / Why We Eat
-- p42 0.29 Food we eat / Name the Food
-- p43 0.45 Food we eat / Everyday or Sometimes?
-- p44 0.30 Food we eat / Where Does It Come From?
-- p45 0.37 Food we eat / Plant or Animal?
-- p46 0.40 Food we eat / Meals of the Day
-- p47 0.30 Food we eat / Good Eating Habits
-- p48 0.34 Food we eat / Food at Home
-- p49 0.35 Food we eat / Food Sums
-- p50 0.49 Food we eat / My Healthy Plate
-- p51 0.56 Clothes for each season / Weather and Clothes
-- p52 0.29 Clothes for each season / Name the Clothes
-- p53 0.25 Clothes for each season / What Should I Wear?
-- p54 0.37 Clothes for each season / Cotton and Wool
-- p55 0.26 Clothes for each season / Summer or Winter?
-- p56 0.20 Clothes for each season / Pick the Right One
-- p57 0.38 Clothes for each season / A Trip to Murree
-- p58 0.40 Clothes for each season / Getting Dressed
-- p59 0.32 Clothes for each season / Clothes Sums
-- p60 0.44 Clothes for each season / Dress for a Season
-- p61 0.40 Places in our town / Our Town
-- p62 0.40 Places in our town / Name the Place
-- p63 0.25 Places in our town / Who Works Here?
-- p64 0.37 Places in our town / Where Do We Go?
-- p65 0.37 Places in our town / Places and Things
-- p66 0.40 Places in our town / Getting There
-- p67 0.21 Places in our town / Sort the Places
-- p68 0.63 Places in our town / Read the Map
-- p69 0.32 Places in our town / Town Sums
-- p70 0.42 Places in our town / My Town
-- p71 0.40 Winter animals and birds / Keeping Warm
-- p72 0.56 Winter animals and birds / Sleeping Through Winter
-- p73 0.40 Winter animals and birds / Birds That Travel
-- p74 0.29 Winter animals and birds / Snow Animals
-- p75 0.25 Winter animals and birds / How Do They Stay Warm?
-- p76 0.35 Winter animals and birds / Storing Food
-- p77 0.21 Winter animals and birds / Sort the Animals
-- p78 0.20 Winter animals and birds / Helping Birds in Winter
-- p79 0.35 Winter animals and birds / Winter Animal Sums
-- p80 0.45 Winter animals and birds / My Winter Animal
-
 ## g2-history (80 pages)
 - p1 0.30 Early people / How Early People Lived
 - p2 0.30 Early people / Then and Now
@@ -1366,6 +1284,76 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.53 Reading atlases / Using the Scale
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
+
+## kg-gk (68 pages)
+- p13 0.30 Animals and their young / Baby Animals
+- p14 0.30 Animals and their young / Where Do They Live?
+- p15 0.30 Animals and their young / Pet or Wild?
+- p16 0.38 Our country Pakistan / Our Flag
+- p17 0.25 Our country Pakistan / Pakistan Facts
+- p18 0.35 Our country Pakistan / Our Hero
+- p19 0.25 My five senses / Which Sense?
+- p20 0.30 My five senses / Match the Sense
+- p21 0.20 My five senses / Loud or Soft?
+- p22 0.25 Water / Uses of Water
+- p23 0.25 Water / Where Is Water?
+- p24 0.20 Water / Save Water
+- p25 0.25 Festivals / Which Festival?
+- p26 0.20 Festivals / Eid Day
+- p27 0.36 Festivals / My Festival
+- p28 0.30 Birds and insects / Bird or Insect?
+- p29 0.14 Birds and insects / Count the Legs
+- p30 0.25 Birds and insects / Where Do They Live?
+- p31 0.41 Our solar system / The Sun and Its Planets
+- p32 0.30 Our solar system / Planet Facts
+- p33 0.26 Our solar system / Eight Planets
+- p34 0.37 Our solar system / Day and Night
+- p35 0.32 Our solar system / The Moon
+- p36 0.25 Our solar system / Our Star, the Sun
+- p37 0.42 Our solar system / Going to Space
+- p38 0.26 Our solar system / In the Sky
+- p39 0.39 Our solar system / Space Sums
+- p40 0.50 Our solar system / My Space Picture
+- p41 0.56 Food we eat / Why We Eat
+- p42 0.29 Food we eat / Name the Food
+- p43 0.45 Food we eat / Everyday or Sometimes?
+- p44 0.30 Food we eat / Where Does It Come From?
+- p45 0.37 Food we eat / Plant or Animal?
+- p46 0.40 Food we eat / Meals of the Day
+- p47 0.30 Food we eat / Good Eating Habits
+- p48 0.34 Food we eat / Food at Home
+- p49 0.35 Food we eat / Food Sums
+- p50 0.49 Food we eat / My Healthy Plate
+- p51 0.56 Clothes for each season / Weather and Clothes
+- p52 0.29 Clothes for each season / Name the Clothes
+- p53 0.25 Clothes for each season / What Should I Wear?
+- p54 0.37 Clothes for each season / Cotton and Wool
+- p55 0.26 Clothes for each season / Summer or Winter?
+- p56 0.20 Clothes for each season / Pick the Right One
+- p57 0.38 Clothes for each season / A Trip to Murree
+- p58 0.40 Clothes for each season / Getting Dressed
+- p59 0.32 Clothes for each season / Clothes Sums
+- p60 0.44 Clothes for each season / Dress for a Season
+- p61 0.40 Places in our town / Our Town
+- p62 0.40 Places in our town / Name the Place
+- p63 0.25 Places in our town / Who Works Here?
+- p64 0.37 Places in our town / Where Do We Go?
+- p65 0.37 Places in our town / Places and Things
+- p66 0.40 Places in our town / Getting There
+- p67 0.21 Places in our town / Sort the Places
+- p68 0.63 Places in our town / Read the Map
+- p69 0.32 Places in our town / Town Sums
+- p70 0.42 Places in our town / My Town
+- p71 0.40 Winter animals and birds / Keeping Warm
+- p72 0.56 Winter animals and birds / Sleeping Through Winter
+- p73 0.40 Winter animals and birds / Birds That Travel
+- p74 0.29 Winter animals and birds / Snow Animals
+- p75 0.25 Winter animals and birds / How Do They Stay Warm?
+- p76 0.35 Winter animals and birds / Storing Food
+- p77 0.21 Winter animals and birds / Sort the Animals
+- p78 0.20 Winter animals and birds / Helping Birds in Winter
+- p79 0.35 Winter animals and birds / Winter Animal Sums
+- p80 0.45 Winter animals and birds / My Winter Animal
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

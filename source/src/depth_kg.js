@@ -2652,3 +2652,171 @@ DEPTH.push(({addPages})=>{const S='kg-urdu';
    NO('<b>کہانی کی ترتیب</b><br>پہلے · پھر · آخر میں'),
    BK(['کہانی','سوال','جواب','پہلے','آخر']))]);
 });
+
+/* D77: KG General Knowledge topics 1 to 4 (Seasons and weather; Plants; Community helpers; Healthy habits and safety).
+   Same method as D73: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat. */
+DEPTH.push(({addPages})=>{const S='kg-gk';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const SW=['summer','winter'],FV=['fruit','vegetable'],SF=['safe','not safe'],SN=['spring','summer','autumn','winter'];
+
+ /* ---- Topic 1: Seasons and weather ---- */
+ mo(1,'Four Seasons',
+  CN(['blossom','sun','fallen-leaf','snowflake'],'A year has four seasons: spring, summer, autumn and winter. In spring flowers bloom. Summer is hot. In autumn leaves fall. Winter is cold. In Pakistan the monsoon brings heavy rain in summer.','The four seasons'),
+  CP('Which season is it? Circle.',[['blossom','flowers bloom',0],['sun','very hot days',1],['fallen-leaf','leaves fall',2],['snowflake','cold and snowy',3]],SN));
+ mo(2,'What to Wear?',
+  CN(['t-shirt','billed-cap','coat','scarf'],'In summer we wear light cotton clothes and a cap to stay cool. In winter we wear a sweater, a coat and a scarf to stay warm.','Dress for the weather'),
+  CP('Summer or winter? Circle.',[['shorts','shorts',0],['gloves','gloves',1],['sunglasses','sunglasses',0],['socks','woolly socks',1],['thong-sandal','sandals',0],['scarf','scarf',1]],SW),
+  F('Write.',['On a rainy day I take an {{umbrella}}.'],1));
+ mo(3,'The Weather Today',
+  CP('What is the weather like? Circle.',[['sun','sun',0],['cloud-with-rain','rain',1],['cloud','clouds',2],['wind-face','wind',3]],['sunny','rainy','cloudy','windy']),
+  WP('Listen and count.',['It was sunny on 4 days and rainy on 3 days. That is {{7}} days.']));
+ addPages(S,'Seasons and weather',[
+  pg('Seasons Warm-up ★','Start here if season words are new. Look out of the window together and talk about the weather.','Name the seasons and the weather with help.',
+   CN(['sun','cloud-with-rain','snowflake'],'sunny · rainy · snowy','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['sun','{{s}}un'],['cloud','{{c}}loud'],['umbrella','{{u}}mbrella'],['coat','{{c}}oat']],2),
+   MA('B. Draw a line.',['sun','rain','snow'],['umbrella','sunglasses','coat']),
+   CP('C. Hot or cold? Circle.',[['sun','summer sun',0],['snowman','snowman',1],['soft-ice-cream','ice cream',1],['hot-beverage','hot tea',0]],['hot','cold'])),
+  pg('Seasons Challenge ★★★','A grown-up reads each question. Think carefully.','Order the seasons, match clothes to weather and spot the odd one out.',
+   CH('A. Which one does not belong? Circle it.',[['winter',['coat','scarf','sandals'],2],['summer',['fan','ice lolly','quilt'],2],['rain',['umbrella','sunglasses','raincoat'],1]]),
+   CH('B. Which season comes next? Circle.',[['spring, summer, ...',['autumn','spring'],0],['autumn, winter, ...',['spring','summer'],0],['winter, spring, ...',['summer','winter'],0]]),
+   CH('C. True or false? Circle.',[['Leaves fall in autumn.',0],['We wear gloves in summer.',1],['Clouds bring rain.',0],['The monsoon brings heavy rain.',0],['Snow is hot.',1]],TF),
+   CH('D. What am I? Circle.',[['I am bright and hot. I shine in the day.',['the sun','the moon'],0],['I keep you dry in the rain.',['an umbrella','a cap'],0],['I am white and cold. I fall in the mountains.',['snow','sand'],0]])),
+  pg('Topic Test: Seasons and Weather (1)','A grown-up reads each question and marks the test out of 20.','Check the four seasons and dressing for the weather.',
+   SC(20,10,16),
+   MA('1. Draw a line. (4 marks)',['spring','summer','autumn','winter'],['leaves fall','flowers bloom','cold days','hot days']),
+   CP('2. Summer or winter? Circle. (6 marks)',[['coat','coat',1],['sunglasses','sunglasses',0],['gloves','gloves',1],['shorts','shorts',0],['scarf','scarf',1],['soft-ice-cream','ice cream',0]],SW)),
+  pg('Topic Test: Seasons and Weather (2)','Add up your marks from both pages.','Check weather words and what we need for each weather.',
+   CH('3. Circle the right word. (5 marks)',[['When it rains we use an ...',['umbrella','ice cream'],0],['When it is sunny it is ...',['hot','wet'],0],['Snow falls in ...',['winter','summer'],0],['Clouds bring ...',['rain','sand'],0],['Leaves fall in ...',['autumn','spring'],0]]),
+   CH('4. True or false? Circle. (3 marks)',[['A year has four seasons.',0],['We drink hot soup in summer.',1],['Flowers bloom in spring.',0]],TF),
+   DR('5. Draw your favourite season. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Seasons and Weather','Keep this mat on the table. Point to each picture and say the word.','Know the seasons, weather words and clothes.',
+   CN(['blossom','sun','fallen-leaf','snowflake'],'spring · summer · autumn · winter','The four seasons'),
+   CN(['sun','cloud','cloud-with-rain','wind-face','cloud-with-snow'],'sunny · cloudy · rainy · windy · snowy','Weather words'),
+   CN(['t-shirt','billed-cap','coat','scarf','umbrella'],'cotton shirt · cap · coat · scarf · umbrella','What we wear'),
+   NO('<b>Season facts</b><br>Summer is hot: we eat mangoes and use a fan. Winter is cold: we wear sweaters and drink hot soup. The monsoon brings heavy rain in summer.'),
+   BK(['season','spring','summer','autumn','winter','monsoon','sunny','rainy','cloudy','windy']),
+   DR('Draw today\'s weather.',110))]);
+
+ /* ---- Topic 2: Plants ---- */
+ mo(4,'Parts of a Plant',
+  CN(['seedling','sunflower','deciduous-tree'],'A plant has roots, a stem, leaves and flowers. Many plants make fruits with seeds inside. A tree is a big plant. Its hard, woody stem is called a trunk.','Plant parts'),
+  CH('Which part is it? Circle.',[['It is under the soil.',['roots','flower'],0],['It is green and flat.',['leaf','root'],0],['It holds the plant up.',['stem','seed'],0],['A new plant grows from it.',['seed','leaf'],0]]),
+  DR('Draw a plant. Show the roots, stem, leaves and a flower.',150));
+ mo(5,'What Plants Need',
+  CN(['droplet','sun','wind-face','potted-plant'],'Plants need water, sunlight, air and soil to grow. A plant with no water wilts and dies.','Plants need'),
+  CY('How does a seed grow? Say the order.',[['beans','a seed'],['seedling','a shoot'],['potted-plant','a young plant'],['sunflower','a flower']]),
+  CP('Healthy or not healthy? Circle.',[['potted-plant','watered every day',0],['wilted-flower','no water for a week',1]],['healthy','not healthy']));
+ mo(6,'Fruits and Vegetables',
+  CP('Fruit or vegetable? Circle.',[['watermelon','watermelon',0],['onion','onion',1],['cherries','cherries',0],['broccoli','broccoli',1],['grapes','grapes',0],['eggplant','brinjal',1]],FV),
+  CH('Where does it grow? Circle.',[['a mango',['on a tree','under the ground'],0],['a potato',['on a tree','under the ground'],1],['a carrot',['on a tree','under the ground'],1]]));
+ addPages(S,'Plants',[
+  pg('Plants Warm-up ★','Start here if plant words are new. Look at a real plant together and touch each part.','Name the parts of a plant with help.',
+   CN(['seedling','potted-plant','deciduous-tree'],'seed · plant · tree','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['seedling','{{s}}eed'],['sunflower','{{f}}lower'],['leaf-fluttering-in-wind','{{l}}eaf'],['deciduous-tree','{{t}}ree']],2),
+   CP('B. Does a plant need it? Circle yes or no.',[['droplet','water',0],['sun','sunlight',0],['candy','sweets',1],['television','TV',1]],YN),
+   DR('C. Draw a flower in a pot.',130)),
+  pg('Plants Challenge ★★★','A grown-up reads each question. Think carefully.','Use plant parts, the needs of plants and sorting food.',
+   CH('A. Which one is not a plant? Circle it.',[['',['tree','grass','rock'],2],['',['rose','cat','sunflower'],1],['',['cactus','spinach','spoon'],2]]),
+   CH('B. What am I? Circle.',[['I hold the plant in the soil and drink water.',['roots','flower'],0],['I am colourful and smell nice.',['flower','stem'],0],['I am the woody stem of a tree.',['trunk','leaf'],0],['I am inside a fruit. A new plant grows from me.',['seed','root'],0]]),
+   CH('C. True or false? Circle.',[['Plants need sunlight.',0],['A plant can grow in the dark with no water.',1],['A potato grows under the ground.',0],['A mango is a vegetable.',1]],TF),
+   WP('D. Listen and count.',['A plant has 3 flowers. 2 more open. Now it has {{5}} flowers.','Ali plants 4 seeds. 1 does not grow. {{3}} plants grow.'])),
+  pg('Topic Test: Plants (1)','A grown-up reads each question and marks the test out of 20.','Check the parts of a plant and what plants need.',
+   SC(20,10,16),
+   MA('1. Draw a line. (5 marks)',['roots','stem','leaf','flower','seed'],['holds the plant up','makes food for the plant','a new plant grows from it','hold the plant in the soil','is colourful']),
+   CP('2. Does a plant need it? Circle yes or no. (5 marks)',[['droplet','water',0],['sun','sunlight',0],['wind-face','air',0],['teddy-bear','toys',1],['television','TV',1]],YN)),
+  pg('Topic Test: Plants (2)','Add up your marks from both pages.','Check fruits and vegetables and how plants grow.',
+   CP('3. Fruit or vegetable? Circle. (6 marks)',[['mango','mango',0],['potato','potato',1],['banana','banana',0],['carrot','carrot',1],['grapes','grapes',0],['onion','onion',1]],FV),
+   CH('4. What comes first? Circle. (2 marks)',[['',['seed','flower'],0],['',['shoot','tree'],0]]),
+   DR('5. Draw a plant and colour its leaves green. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Plants','Keep this mat on the table. Point to each picture and say the word.','Know plant parts, what plants need and fruits and vegetables.',
+   CN(['seedling','sunflower','deciduous-tree'],'roots · stem · leaves · flower · fruit · seed · trunk','Parts of a plant'),
+   CN(['droplet','sun','wind-face','potted-plant'],'water · sunlight · air · soil','Plants need'),
+   CN(['mango','banana','red-apple','carrot','potato','onion'],'mango · banana · apple · carrot · potato · onion','Fruits and vegetables'),
+   NO('<b>How a plant grows</b><br>seed → shoot → young plant → plant with flowers → fruit with seeds'),
+   BK(['plant','root','stem','leaf','flower','fruit','seed','tree','water','sunlight']),
+   DR('Draw a tree with fruit on it.',110))]);
+
+ /* ---- Topic 3: Community helpers ---- */
+ mo(7,'Who Helps Us?',
+  CN(['health-worker','teacher','police-officer','farmer'],'A doctor keeps us well. A teacher helps us learn. A farmer grows our food.','Our helpers'),
+  CP('Who is it? Circle.',[['firefighter','',0],['farmer','',1],['police-officer','',2],['cook','',3]],['firefighter','farmer','police officer','cook']));
+ mo(8,'Tools They Use',
+  CP('Who uses it? Circle.',[['stethoscope','stethoscope',0],['tractor','tractor',1],['scissors','scissors',2],['fire-engine','fire engine',3]],['doctor','farmer','barber','firefighter']),
+  CH('Which tool? Circle.',[['A cook uses a ...',['pot','plough'],0],['A teacher uses a ...',['book','hose'],0],['A painter uses a ...',['brush','stethoscope'],0]]));
+ mo(9,'Who Would You Call?',
+  CN(['ambulance','police-car','fire-engine'],'Some helpers rush to help us. An ambulance takes sick people to hospital. A police car comes when there is trouble. A fire engine comes to put out fires.','Helpers on the way'),
+  MA('Draw a line.',['ambulance','fire engine','police car'],['police officer','firefighter','doctor and nurse']),
+  WP('',['3 doctors and 2 nurses work at the clinic. That is {{5}} helpers.']));
+ addPages(S,'Community helpers',[
+  pg('Helpers Warm-up ★','Start here if helper names are new. Talk about helpers you meet each day.','Name helpers and their jobs with help.',
+   CN(['health-worker','teacher','farmer'],'doctor · teacher · farmer','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['health-worker','{{d}}octor'],['teacher','{{t}}eacher'],['farmer','{{f}}armer'],['cook','{{c}}ook']],2),
+   MA('B. Draw a line.',['doctor','farmer','teacher'],['teaches us','makes us well','grows food']),
+   DR('C. Draw a helper you know.',130)),
+  pg('Helpers Challenge ★★★','A grown-up reads each question. Think carefully.','Match helpers to jobs and tools and spot the odd one out.',
+   CH('A. Which one is not a tool? Circle it.',[['doctor',['stethoscope','thermometer','kite'],2],['farmer',['plough','tractor','crayon'],2],['barber',['comb','scissors','spoon'],2]]),
+   CH('B. Who am I? Circle.',[['I fly an aeroplane.',['pilot','tailor'],0],['I fix cars.',['mechanic','baker'],0],['I bake bread and cakes.',['baker','postman'],0],['I sew clothes.',['tailor','farmer'],0]]),
+   CH('C. True or false? Circle.',[['A firefighter puts out fires.',0],['A farmer brings letters.',1],['Girls and boys can both be doctors.',0],['A police officer helps when we are lost.',0]],TF),
+   WP('D. Listen and count.',['2 fire engines and 1 ambulance come. That is {{3}} cars.','The baker bakes 5 cakes. He sells 2. {{3}} are left.'])),
+  pg('Topic Test: Community Helpers (1)','A grown-up reads each question and marks the test out of 20.','Check helpers and their jobs.',
+   SC(20,10,16),
+   MA('1. Draw a line. (6 marks)',['doctor','teacher','farmer','firefighter','postman','police officer'],['grows our food','puts out fires','keeps us safe','makes us well','brings letters','teaches us']),
+   CP('2. Who uses it? Circle. (4 marks)',[['stethoscope','stethoscope',0],['tractor','tractor',1],['scissors','scissors',2],['fire-engine','fire engine',3]],['doctor','farmer','barber','firefighter'])),
+  pg('Topic Test: Community Helpers (2)','Add up your marks from both pages.','Check who to call and the tools helpers use.',
+   CH('3. Who would you call? Circle. (4 marks)',[['Someone is very ill.',['doctor','tailor'],0],['There is a fire.',['firefighter','baker'],0],['I am lost in the bazaar.',['police officer','farmer'],0],['My shirt is torn.',['tailor','pilot'],0]]),
+   CH('4. Circle the tool. (4 marks)',[['a cook',['pot','hose'],0],['a teacher',['book','plough'],0],['a barber',['comb','tractor'],0],['a painter',['brush','oven'],0]]),
+   DR('5. Draw what you want to be. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Community Helpers','Keep this mat on the table. Point to each picture and say the word.','Know helpers, their jobs and their tools.',
+   CN(['health-worker','teacher','police-officer','farmer','firefighter'],'doctor · teacher · police officer · farmer · firefighter','Helpers'),
+   CN(['stethoscope','tractor','scissors','fire-engine','books'],'stethoscope · tractor · scissors · fire engine · books','Tools'),
+   NO('<b>Jobs</b><br>doctor: makes us well · teacher: teaches us · farmer: grows food · firefighter: puts out fires · postman: brings letters · tailor: sews clothes · baker: bakes bread'),
+   NO('<b>Say thank you</b><br>Helpers work hard for us. We say thank you to the sweeper, the guard, the driver and the shopkeeper.'),
+   BK(['helper','doctor','teacher','farmer','tailor','baker','postman','pilot','tool','thank you']),
+   DR('Draw a helper with their tool.',110))]);
+
+ /* ---- Topic 4: Healthy habits and safety ---- */
+ mo(10,'Healthy Habits',
+  CN(['toothbrush','soap','bed','soccer-ball'],'We brush our teeth twice a day, wash our hands, sleep early and play outside.','Stay healthy'),
+  CY('Wash your hands. Say each step.',[['droplet','wet'],['soap','soap'],['bubbles','rub'],['hand-with-fingers-splayed','rinse and dry']]),
+  CP('Healthy food? Circle yes or no.',[['red-apple','apple',0],['candy','sweets every day',1],['glass-of-milk','milk',0]],YN));
+ mo(11,'Stay Safe',
+  CN(['vertical-traffic-light','stop-sign','warning'],'Red means stop. Green means go. We cross the road holding a grown-up\'s hand.','Road safety'),
+  CH('What does it mean? Circle.',[['a red light',['stop','go'],0],['a green light',['stop','go'],1]]),
+  CP('Safe to play with? Circle.',[['teddy-bear','teddy',0],['fire','fire',1],['kitchen-knife','knife',1],['electric-plug','plug',1]],SF));
+ mo(12,'Emergency Numbers',
+  CN(['telephone','ambulance','police-car','fire-engine'],'In an emergency a grown-up calls for help. Learn your home address and a parent\'s phone number too.','Call for help'),
+  MA('Draw a line.',['1122','15','16'],['police','fire brigade','rescue']));
+ addPages(S,'Healthy habits and safety',[
+  pg('Healthy and Safe Warm-up ★','Start here if these words are new. Act out each habit together.','Name healthy habits and safe things with help.',
+   CN(['toothbrush','soap','bed'],'brush · wash · sleep','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['toothbrush','{{b}}rush'],['soap','{{s}}oap'],['bed','{{b}}ed'],['red-apple','{{a}}pple']],2),
+   CP('B. Good habit? Circle yes or no.',[['toothbrush','brushing teeth',0],['candy','lots of sweets',1],['soap','washing hands',0],['television','TV all day',1]],YN),
+   DR('C. Draw yourself brushing your teeth.',130)),
+  pg('Healthy and Safe Challenge ★★★','A grown-up reads each question. Think carefully.','Choose healthy habits, stay safe and know who to call.',
+   CH('A. Which one is not safe? Circle it.',[['',['hold hands','play with matches','wear a seatbelt'],1],['',['touch a hot iron','eat fruit','wash hands'],0],['',['go with a stranger','tell Ammi','stay with Abbu'],0]]),
+   CH('B. What should you do? Circle.',[['You are lost in a shop.',['tell a guard or police officer','run outside'],0],['You find some pills.',['give them to a grown-up','eat them'],0]]),
+   CH('C. True or false? Circle.',[['We brush our teeth twice a day.',0],['We play with plugs.',1],['Rescue is 1122.',0],['We cross the road alone.',1]],TF),
+   F('D. Write the number.',['Rescue: {{1122}}','Police: {{15}}','Fire: {{16}}'],3)),
+  pg('Topic Test: Healthy and Safe (1)','A grown-up reads each question and marks the test out of 20.','Check healthy habits and healthy food.',
+   SC(20,10,16),
+   CH('1. Good habit? Circle yes or no. (6 marks)',[['Wash hands before eating.',0],['Eat lots of sweets.',1],['Sleep early.',0],['Brush teeth at night.',0],['Watch TV all day.',1],['Play outside.',0]],YN),
+   CP('2. Healthy food? Circle yes or no. (4 marks)',[['red-apple','apple',0],['candy','sweets',1],['glass-of-milk','milk',0],['lollipop','lollipop',1]],YN),
+   DR('Draw your toothbrush. (no marks)',60)),
+  pg('Topic Test: Healthy and Safe (2)','Add up your marks from both pages.','Check staying safe and emergency numbers.',
+   CP('3. Safe or not safe? Circle. (4 marks)',[['fire','playing with fire',1],['teddy-bear','playing with a teddy',0],['kitchen-knife','playing with a knife',1],['automobile','wearing a seatbelt',0]],SF),
+   F('4. Write the number. (3 marks)',['Rescue: {{1122}}','Police: {{15}}','Fire brigade: {{16}}'],1),
+   CH('5. Circle. (3 marks)',[['Red light means ...',['stop','go'],0],['Green light means ...',['stop','go'],1],['We cross the road with a ...',['grown-up','friend'],0]]),
+   HOW),
+  pg('Word Mat: Healthy Habits and Safety','Keep this mat on the table. Point to each picture and say the word.','Know healthy habits, safety rules and emergency numbers.',
+   CN(['toothbrush','soap','bed','soccer-ball','red-apple'],'brush teeth · wash hands · sleep early · play outside · eat fruit','Healthy habits'),
+   CN(['vertical-traffic-light','stop-sign','automobile'],'red: stop · green: go · hold hands · wear a seatbelt','Road safety'),
+   NO('<b>Do not touch</b><br>fire · matches · knives · plugs · medicine · a hot iron'),
+   NO('<b>Emergency numbers</b><br>Rescue 1122 · Police 15 · Fire brigade 16'),
+   BK(['healthy','habit','clean','safe','danger','stop','go','rescue','police','fire']),
+   DR('Draw a traffic light. Colour it red, yellow and green.',130))]);
+});

@@ -3296,3 +3296,230 @@ DEPTH.push(({addPages})=>{const S='g3-science';
    BK(['electricity','mains','battery','circuit','switch','bulb','wire','conductor','insulator','socket']),
    DR('Draw a circuit with a battery, two wires and a bulb that lights.',80))]);
 });
+
+/* D71: Grade 3 Science topics 9 to 12 (Simple machines; Rocks and soil; Food chains; Teeth and digestion).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const RK=['igneous','sedimentary','metamorphic'],HCO=['herbivore','carnivore','omnivore'],GB=['good habit','bad habit'];
+
+ /* ---- Topic 9: Simple machines ---- */
+ mo(25,'Which Machine?',
+  CN(['scissors','bicycle','screwdriver'],'A <b>simple machine</b> has few or no moving parts and makes work easier. There are six: the <b>lever</b>, the <b>wheel and axle</b>, the <b>pulley</b>, the <b>ramp</b> (a slope), the <b>wedge</b> and the <b>screw</b>.','Six simple machines'),
+  CP('B. Which simple machine is it? Circle.',[['scissors','scissors',0],['axe','an axe',1],['nut-and-bolt','a bolt',2],['hammer','a hammer pulling out a nail',0]],['lever','wedge','screw']),
+  F('C. Finish the sentences.',['A slope that helps us push things up is a {{ramp}}.','A wheel joined to a rod is a wheel and {{axle}}.','A rope over a wheel that helps lift things is a {{pulley}}.'],1));
+ mo(26,'Why Use Machines?',
+  CN(['wheelchair','playground-slide'],'Machines make work <b>easier</b>. A <b>ramp</b> lets us push a load up instead of lifting it. A <b>lever</b> lets a small push move a big load. We need less <b>force</b>.','Making work easier'),
+  CH('B. True or false? Circle.',[['A long, gentle ramp needs less push than a short, steep one.',0],['A lever turns on a point called the fulcrum.',0],['Machines make work disappear.',1],['A wedge helps to split or cut things.',0]],TF),
+  CH('C. Which way is easier? Circle.',[['Getting a heavy box onto a lorry:',['lift it straight up','push it up a ramp'],1],['Raising a flag to the top of a pole:',['climb the pole','pull the rope on a pulley'],1]]));
+ mo(27,'Find Machines',
+  CN(['house','gear'],'Simple machines are all around us. A <b>door handle</b> is a wheel and axle. A <b>bottle opener</b> is a lever. A <b>knife</b> is a wedge. A <b>jar lid</b> turns like a screw. A <b>flagpole</b> has a pulley.','Machines at home and school'),
+  SO('A. Sort them.',['Lever','Wheel and axle','Wedge'],['see-saw','bicycle wheel','knife','bottle opener','door handle','axe'],[0,1,2,0,1,2]),
+  MA('B. Match the job to the machine. Write the letter in the box.',['lift a bucket from a well','cut bread','go up a step in a wheelchair','hold two pieces of wood together'],['pulley','wedge','ramp','screw']));
+ addPages(S,'Simple machines',[
+  pg('Simple Machines Warm-up ★','Start here if this topic is new. Look for wheels, slopes and handles around you.','Know that simple machines help us push, pull and lift.',
+   CN(['wheel','playground-slide'],'Machines help us do jobs. A <b>wheel</b> helps things roll. A <b>slope</b> helps us move things up. A <b>handle</b> helps us open doors.','Helpers for work'),
+   CP('A. Does it have wheels? Circle yes or no.',[['bicycle','a bicycle',0],['books','a book',1],['bus','a bus',0],['teddy-bear','a teddy',1],['automobile','a car',0],['spoon','a spoon',1]],YN),
+   BK(['wheel','ramp','lever','pulley']),
+   F('B. Use the words in the box.',['A {{wheel}} helps a cart roll.','A {{ramp}} is a slope.','A see-saw is a {{lever}}.','A {{pulley}} has a rope and a wheel.'],1)),
+  pg('Simple Machines Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain levers and compare how machines help.',
+   CN(['scissors','hammer'],'Every lever has three parts: the <b>fulcrum</b> (the point it turns on), the <b>load</b> (what is moved) and the <b>effort</b> (the push or pull). The further the effort is from the fulcrum, the easier it is to lift the load.','Parts of a lever'),
+   CH('A. True or false? Circle.',[['On a see-saw, the middle is the fulcrum.',0],['Pushing close to the fulcrum makes lifting easier.',1],['A pair of scissors is made of two levers.',0],['A screw is like a ramp wrapped round a rod.',0]],TF),
+   CH('B. Which is the odd one out? Circle it.',[['Levers:',['see-saw','bottle opener','ramp'],2],['Wedges:',['axe','knife','pulley'],2]]),
+   CH('C. Spot the mistake. Is the child right? Circle yes or no.',[['Zara says: "A longer ramp needs less push, but you walk further."',0],['Hamza says: "A pulley makes the bucket weigh less."',1]],YN),
+   WR('D. A big child sits on one end of a see-saw. Where should a small child sit to lift them? Why?',[L])),
+  pg('Topic Test: Simple Machines (1)','A grown-up reads the instructions and marks the test out of 22.','Check the six simple machines.',
+   SC(22,11,18),
+   MA('1. Match the machine to an example. Write the letter in the box. (6 marks)',['lever','wheel and axle','pulley','ramp','wedge','screw'],['see-saw','door handle','flagpole rope','slope for a wheelchair','axe','jar lid']),
+   CH('2. True or false? Circle. (4 marks)',[['Machines make work easier.',0],['A ramp is a simple machine.',0],['A wedge is used to lift water from a well.',1],['A bicycle wheel is a wheel and axle.',0]],TF),
+   CH('3. Circle the answer. (2 marks)',[['A slide in a park is a',['ramp','pulley'],0],['A door handle is a',['wheel and axle','wedge'],0]])),
+  pg('Topic Test: Simple Machines (2)','Add up your marks from both pages.','Check levers and how machines help.',
+   CP('4. Which machine is it? Circle. (3 marks)',[['scissors','scissors',0],['axe','an axe',1],['nut-and-bolt','a bolt',2]],['lever','wedge','screw']),
+   BK(['fulcrum','load','effort','force']),
+   F('5. Use the words in the box. (4 marks)',['A lever turns on the {{fulcrum}}.','The thing a lever moves is the {{load}}.','The push we give a lever is the {{effort}}.','A push or a pull is a {{force}}.'],1),
+   WP('6. Solve. (3 marks)',['A ramp is made of 4 planks. Each plank is 2 metres long. The ramp is {{8}} metres long.','A pulley lifts 6 bags each time. In 5 lifts it lifts {{30}} bags.','Ali pulls the flag rope 3 times. Each pull raises the flag 2 metres. The flag goes up {{6}} metres.']),
+   HOW),
+  pg('Word Mat: Simple Machines','Keep this mat on the table. Read the words together.','Know the key words and facts about simple machines.',
+   CN(['scissors','bicycle','axe'],'<b>lever</b>: see-saw, scissors · <b>wheel and axle</b>: bicycle, door handle · <b>pulley</b>: flagpole, well · <b>ramp</b>: slope, slide · <b>wedge</b>: axe, knife · <b>screw</b>: jar lid, bolt','Six simple machines'),
+   CN(['wheelchair','nut-and-bolt'],'<b>ramp</b>: a slope · a <b>screw</b> is a ramp wrapped round a rod · a <b>wedge</b> is two ramps back to back','Ramps, screws and wedges'),
+   CN(['hammer'],'<b>fulcrum</b>: the point a lever turns on · <b>load</b>: what is moved · <b>effort</b>: the push or pull','A lever'),
+   NO('<b>Machines make work easier</b>: we need less force, but often move a longer way · a long ramp is gentler than a short, steep one · a pulley lets you pull <b>down</b> to lift <b>up</b>'),
+   BK(['machine','lever','fulcrum','load','effort','wheel','axle','pulley','ramp','wedge','screw','force']),
+   DR('Draw a see-saw. Label the fulcrum, the load and the effort.',80))]);
+
+ /* ---- Topic 10: Rocks and soil ---- */
+ mo(28,'Kinds of Rock',
+  CN(['rock','mountain'],'<b>Igneous</b> rock forms when melted rock cools, like granite. <b>Sedimentary</b> rock forms from layers of sand and mud pressed together, like sandstone. <b>Metamorphic</b> rock is changed by heat and pressure, like marble.','Three kinds of rock'),
+  CH('B. Which kind of rock? Circle.',[['granite',0],['sandstone',1],['marble',2]],RK));
+ mo(29,'Soil',
+  CN(['seedling','worm'],'Soil is a mix of tiny bits of rock, rotting plants and animals (called <b>humus</b>), water and air. It takes hundreds of years to make a few centimetres of soil. Worms mix the soil and make air spaces.','What is in soil?'),
+  CH('B. Circle the answer.',[['The top layer of soil is called',['topsoil','bedrock'],0],['The solid rock under the soil is',['bedrock','humus'],0],['Dead leaves rotting into the soil make',['humus','sand'],0]]),
+  CP('C. Is it found in soil? Circle yes or no.',[['rock','tiny bits of rock',0],['fallen-leaf','rotting leaves',0],['worm','worms',0],['candy','sweets',1]],YN));
+ mo(30,'Soil Test',
+  CN(['droplet','test-tube'],'Different soils hold different amounts of water. <b>Clay</b> soil is sticky and holds a lot of water. <b>Sandy</b> soil is gritty and lets water drain away fast. <b>Loam</b> is a mix of both and is best for most plants.','Clay, sand and loam'),
+  TB([['clay','10 ml'],['sandy','45 ml'],['loam','25 ml']],['Soil','Water that drained through']),
+  CH('B. Hira poured 50 ml of water through each soil. Use the table. Circle.',[['Which soil let the most water through?',['clay','sandy','loam'],1],['Which soil held the most water?',['clay','sandy','loam'],0],['How much water did the clay soil hold?',['40 ml','10 ml','50 ml'],0]]),
+  WR('D. To make it a fair test, what must stay the same?',[L]));
+ addPages(S,'Rocks and soil',[
+  pg('Rocks and Soil Warm-up ★','Start here if this topic is new. Collect a few pebbles and look at some soil.','Know what rocks and soil are and how we use them.',
+   CN(['rock','house'],'Rocks are hard and come from the ground. We use rocks to build houses, roads and walls. <b>Soil</b> is the soft layer on top of the ground where plants grow.','Rocks and soil'),
+   CP('A. Is it rock? Circle yes or no.',[['rock','a pebble',0],['classical-building','a stone wall',0],['teddy-bear','a teddy',1],['wood','a wooden table',1]],YN),
+   BK(['rocks','soil','worms','plants']),
+   F('B. Use the words in the box.',['Pebbles are small {{rocks}}.','Plants grow in {{soil}}.','Small animals called {{worms}} live in soil.','Soil helps {{plants}} grow.'],1),
+   CH('C. True or false? Circle.',[['All rocks are the same.',1],['Soil has water and air in it.',0],['Marble is a kind of rock.',0]],TF)),
+  pg('Rocks and Soil Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain fossils, permeable rock and kinds of soil.',
+   CN(['spiral-shell','bone'],'A <b>fossil</b> is the remains or shape of a plant or animal from long ago, kept in rock. Fossils are found in <b>sedimentary</b> rock, because mud and sand covered the dead plant or animal and slowly turned to rock.','Fossils'),
+   NO('A <b>permeable</b> rock lets water soak into it, like sandstone and chalk. An <b>impermeable</b> rock does not, like granite and slate.'),
+   CH('A. True or false? Circle.',[['Fossils are usually found in sedimentary rock.',0],['Marble is made when limestone is heated and squeezed.',0],['Sandy soil holds more water than clay soil.',1],['Slate is a good rock for roofs because water does not soak in.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Usman says: "Soil forms in one day."',1],['Sana says: "Loam is good for growing most plants."',0]],YN),
+   WR('C. Plan a test to find which rock is the hardest. What will you do?',[L,L])),
+  pg('Topic Test: Rocks and Soil (1)','A grown-up reads the instructions and marks the test out of 20.','Check kinds of rock and their uses.',
+   SC(20,10,16),
+   CH('1. Igneous, sedimentary or metamorphic? Circle. (4 marks)',[['granite',0],['sandstone',1],['marble',2],['slate',2]],RK),
+   MA('2. Match the rock to its use. Write the letter in the box. (4 marks)',['marble','slate','granite','chalk'],['shiny floors','roof tiles','kitchen counters','writing on a board']),
+   CH('3. True or false? Circle. (2 marks)',[['Rocks are made of minerals.',0],['Granite is a soft rock.',1]],TF)),
+  pg('Topic Test: Rocks and Soil (2)','Add up your marks from both pages.','Check soil and fossils.',
+   BK(['topsoil','humus','bedrock','clay','sandy']),
+   F('4. Use the words in the box. (5 marks)',['The top layer of soil is {{topsoil}}.','Rotting plants in soil make {{humus}}.','Solid rock under the soil is {{bedrock}}.','Sticky {{clay}} soil holds a lot of water.','Gritty {{sandy}} soil lets water drain fast.'],1),
+   CP('5. Is it found in soil? Circle yes or no. (3 marks)',[['rock','tiny bits of rock',0],['worm','worms',0],['television','a television',1]],YN),
+   CH('6. Circle the answer. (2 marks)',[['Fossils are found in',['sedimentary rock','igneous rock'],0],['The best soil for most plants is',['loam','bedrock'],0]]),
+   HOW),
+  pg('Word Mat: Rocks and Soil','Keep this mat on the table. Read the words together.','Know the key words and facts about rocks and soil.',
+   CN(['rock','mountain'],'<b>igneous</b>: from melted rock that cooled (granite, basalt) · <b>sedimentary</b>: layers pressed together (sandstone, limestone, chalk) · <b>metamorphic</b>: changed by heat and pressure (marble, slate)','Kinds of rock'),
+   CN(['seedling','worm'],'<b>soil</b>: bits of rock + humus + water + air · layers: <b>topsoil</b>, <b>subsoil</b>, <b>bedrock</b>','Soil'),
+   CN(['droplet'],'<b>clay</b>: sticky, holds water · <b>sandy</b>: gritty, drains fast · <b>loam</b>: a mix, best for plants · <b>permeable</b>: lets water soak in','Kinds of soil'),
+   NO('<b>Fossils</b>: remains of plants and animals from long ago, found in sedimentary rock<br><b>In Pakistan</b>: rock salt from Khewra · marble from Khyber Pakhtunkhwa and Balochistan'),
+   BK(['rock','mineral','igneous','sedimentary','metamorphic','fossil','soil','humus','topsoil','bedrock','clay','loam']),
+   DR('Draw the three layers of soil and label them.',80))]);
+
+ /* ---- Topic 11: Food chains ---- */
+ mo(31,'Energy from the Sun',
+  CP('B. Can it make its own food? Circle yes or no.',[['herb','grass',0],['rabbit','a rabbit',1],['sunflower','a sunflower',0],['mushroom','a mushroom',1],['deciduous-tree','a tree',0],['cow','a cow',1]],YN),
+  WR('C. Why does every food chain start with the Sun?',[L]));
+ mo(32,'Producers and Consumers',
+  CH('B. True or false? Circle.',[['All animals are consumers.',0],['A mango tree is a consumer.',1],['Producers need sunlight.',0],['A goat is a producer.',1]],TF),
+  SO('C. Sort them.',['Producer','Consumer'],['wheat','sparrow','seaweed','crocodile','rose bush','bee'],[0,1,0,1,0,1]));
+ mo(33,'Follow the Arrows',
+  NO('Food chain: leaves → caterpillar → sparrow → hawk'),
+  CH('B. Read the food chain. Circle.',[['The producer is the',['leaves','hawk'],0],['The caterpillar is eaten by the',['sparrow','leaves'],0],['The top predator is the',['hawk','caterpillar'],0],['The sparrow eats the',['caterpillar','hawk'],0]]),
+  WR('C. Write your own food chain with three living things. Use arrows.',[L]));
+ mo(34,'Herbivores, Carnivores, Omnivores',
+  CN(['cow','lion','bear'],'You can tell what an animal eats from its teeth. <b>Herbivores</b> have wide, flat teeth to grind plants. <b>Carnivores</b> have sharp, pointed teeth to tear meat. <b>Omnivores</b> have both kinds.','Teeth tell the story'),
+  CP('B. Herbivore, carnivore or omnivore? Circle.',[['goat','a goat',0],['leopard','a leopard',1],['chicken','a hen',2],['crocodile','a crocodile',1]],HCO));
+ mo(35,'Predator and Prey',
+  CN(['owl','mouse'],'Predators have features for hunting: sharp eyes, claws, beaks or teeth, and speed. Prey animals have features to escape: eyes on the sides of the head to watch all round, speed and colours that help them hide.','Hunt and escape'),
+  MA('B. Match the predator to its prey. Write the letter in the box.',['owl','frog','eagle','shark'],['mouse','fly','snake','small fish']));
+ mo(36,'Build a Chain',
+  CN(['sun','herb'],'A food chain always starts with a <b>producer</b>. Next come the <b>consumers</b>. The animal at the end, which no other animal eats, is the <b>top predator</b>.','How to build a chain'),
+  CY('B. Put this river food chain in order: heron, water plants, insects, small fish.',[['herb','{{water plants}}'],['bug','{{insects}}'],['fish','{{small fish}}'],['bird','{{heron}}']]),
+  CH('C. Which is the top predator? Circle.',[['grass → goat → leopard',['leopard','goat'],0],['seeds → mouse → snake → eagle',['eagle','snake'],0],['leaves → caterpillar → frog → snake',['snake','frog'],0]]),
+  WR('D. Why can a food chain not start with an animal?',[L]));
+ mo(37,'Decomposers',
+  CH('B. True or false? Circle.',[['Decomposers make dead things rot.',0],['Mushrooms make their food from sunlight.',1],['Without decomposers, dead leaves would pile up.',0]],TF));
+ mo(38,'What If?',
+  NO('Food chain 2: water plants → small fish → crocodile.'),
+  CH('B. Think about food chain 2. Circle.',[['If the water plants died, the small fish would',['go hungry','have more food'],0],['If there were more small fish, the crocodiles would have',['more food','less food'],0],['If all the crocodiles left, the small fish would',['go up in number','go down in number'],0]]),
+  WR('C. People catch too many fish from a lake. What might happen to the birds that eat fish?',[L,L]));
+ mo(39,'Food Chain Maths',
+  TB([['caterpillars','24'],['sparrows','6'],['hawks','1']],['Living thing','Number counted']),
+  CH('B. Rabia counted animals in a park. Use the table. Circle.',[['How many more caterpillars than sparrows?',['18','30'],0],['Which animal had the fewest?',['hawks','caterpillars'],0],['How many animals altogether?',['31','30'],0]]),
+  WP('C. Solve.',['Each sparrow eats 4 caterpillars a day. 6 sparrows eat {{24}} caterpillars a day.','A hawk catches 2 sparrows a week. In 3 weeks it catches {{6}} sparrows.']));
+ mo(40,'My Food Chain',
+  NO('<b>Ideas from Pakistan</b>: mountains: grass → markhor → snow leopard · river Indus: water plants → small fish → Indus river dolphin · sea: seaweed → small fish → shark'),
+  CH('B. Is the food chain in the right order? Circle yes or no.',[['grass → markhor → snow leopard',0],['snake → mouse → seeds',1],['seaweed → small fish → shark',0]],YN));
+ addPages(S,'Food chains',[
+  pg('Food Chains Warm-up ★','Start here if this topic is new. Talk about what pets and farm animals eat.','Know that animals eat plants or other animals.',
+   CN(['rabbit','carrot','fox'],'Every animal needs food. A rabbit eats carrots and grass. A fox eats the rabbit. This is a <b>food chain</b>: it shows who eats what.','Who eats what?'),
+   CP('A. What does it eat? Circle.',[['rabbit','a rabbit',0],['cat','a cat',1],['cow','a cow',0],['lion','a lion',1]],['plants','animals']),
+   BK(['sun','grass','eat','chain']),
+   F('B. Use the words in the box.',['Plants need the {{sun}} to grow.','A cow eats {{grass}}.','Animals {{eat}} plants or other animals.','A food {{chain}} shows who eats what.'],1)),
+  pg('Food Chains Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain food webs and what happens when a chain changes.',
+   CN(['mushroom','worm'],'A <b>food web</b> is many food chains joined together. Most animals eat more than one thing, and most are eaten by more than one animal.','Food webs'),
+   CH('A. True or false? Circle.',[['Energy passes from the Sun to plants to animals.',0],['A food chain can start with a lion.',1],['An animal can be in more than one food chain.',0],['Decomposers are found only in the sea.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Adeel says: "In grass → deer → leopard, the arrow means the deer eats the leopard."',1],['Mahnoor says: "A hen is an omnivore because it eats seeds and worms."',0]],YN),
+   WR('C. Snakes eat mice, and mice eat crops. If farmers killed all the snakes, what would happen to the mice and the crops?',[L,L,L])),
+  pg('Topic Test: Food Chains (1)','A grown-up reads the instructions and marks the test out of 22.','Check producers, consumers and what animals eat.',
+   SC(22,11,18),
+   SO('1. Sort them. (6 marks)',['Producer','Consumer'],['grass','frog','mango tree','eagle','seaweed','goat'],[0,1,0,1,0,1]),
+   CH('2. Herbivore, carnivore or omnivore? Circle. (4 marks)',[['cow',0],['lion',1],['human',2],['shark',1]],HCO),
+   CH('3. Predator or prey? Circle. (2 marks)',[['An eagle catches a snake. The eagle is the',['predator','prey'],0],['A frog eats a fly. The fly is the',['predator','prey'],1]])),
+  pg('Topic Test: Food Chains (2)','Add up your marks from both pages.','Check building food chains and what happens when they change.',
+   F('4. Put each food chain in order. (4 marks)',['goat, grass, leopard → {{grass}} → {{goat}} → leopard','mouse, eagle, seeds → seeds → {{mouse}} → {{eagle}}'],1),
+   BK(['producer','decomposer','energy']),
+   F('5. Use the words in the box. (3 marks)',['A plant is a {{producer}}.','A mushroom is a {{decomposer}}.','The arrows show {{energy}} moving.'],1),
+   CH('6. Food chain: grass → rabbit → fox. Circle. (3 marks)',[['If the grass died, the rabbits would',['go hungry','grow fat'],0],['If there were no foxes, the rabbits would',['go up in number','go down in number'],0],['If all the rabbits left, the foxes would',['have less food','have more food'],0]]),
+   HOW),
+  pg('Word Mat: Food Chains','Keep this mat on the table. Read the words together.','Know the key words and facts about food chains.',
+   CN(['sun','herb'],'<b>producer</b>: makes its own food using sunlight (plants) · <b>consumer</b>: eats other living things (animals)','Producers and consumers'),
+   CN(['cow','lion','bear'],'<b>herbivore</b>: eats plants · <b>carnivore</b>: eats animals · <b>omnivore</b>: eats both','What animals eat'),
+   CN(['owl','mouse'],'<b>predator</b>: hunts · <b>prey</b>: is hunted · <b>top predator</b>: at the end of the chain','Predator and prey'),
+   NO('<b>Arrow →</b> means "is eaten by" and shows the energy moving · <b>decomposers</b>: mushrooms, worms, bacteria · <b>food web</b>: food chains joined together<br><b>Pakistan</b>: grass → markhor → snow leopard · water plants → small fish → Indus river dolphin'),
+   BK(['producer','consumer','herbivore','carnivore','omnivore','predator','prey','decomposer','energy','food web']),
+   DR('Draw a food chain from a garden. Use arrows.',80))]);
+
+ /* ---- Topic 12: Teeth and digestion ---- */
+ mo(41,'Why We Have Teeth',
+  CH('B. Circle the answer.',[['Children have',['20 milk teeth','32 milk teeth'],0],['Adult teeth start to come in at about age',['6','2'],0],['Adults have',['32 teeth','20 teeth'],0]]),
+  WP('C. Solve.',['A child has 20 milk teeth. 4 have fallen out. {{16}} are left.','An adult has 32 teeth: 16 on top and {{16}} on the bottom.']));
+ mo(42,'Three Kinds of Teeth',
+  CH('B. Circle the answer.',[['Which teeth are at the front?',['incisors','molars'],0],['Which teeth are pointed?',['canines','molars'],0],['Which teeth are at the back?',['molars','incisors'],0]]),
+  CP('C. Which teeth does the animal use most? Circle.',[['lion','a lion tearing meat',0],['cow','a cow grinding grass',1],['rabbit','a rabbit nibbling a carrot',2]],['canines','molars','incisors']));
+ mo(43,'Inside a Tooth',
+  CH('B. True or false? Circle.',[['Enamel is the hardest thing in the body.',0],['The pulp has nerves in it.',0],['The root is above the gum.',1],['Dentine is under the enamel.',0]],TF),
+  WR('C. Why does a tooth hurt when a hole reaches the pulp?',[L]));
+ mo(44,'Caring for Teeth',
+  CH('B. Circle the answer.',[['Tooth decay is caused by',['germs and sugar','water'],0],['We should brush for',['2 minutes','10 seconds'],0],['Toothpaste with fluoride helps',['make enamel strong','make teeth yellow'],0]]),
+  WP('C. Solve.',['Saad ate 3 sweets on Monday and 5 on Tuesday. He ate {{8}} sweets.','We need a new toothbrush every 3 months. In a year we need {{4}} toothbrushes.']));
+ mo(45,'What Is Digestion?',
+  CY('B. Number the food journey 1 to 4.',[['dna','{{4}} small intestine'],['tooth','{{1}} mouth'],['test-tube','{{3}} stomach'],['right-arrow','{{2}} food pipe']]),
+  NO('Digestion starts in the <b>mouth</b> and ends in the <b>large intestine</b>.'),
+  WR('C. Why should we chew our food well?',[L]));
+ mo(47,'Parts and Their Jobs',
+  BK(['tongue','saliva','juices','intestine']),
+  F('B. Use the words in the box.',['The {{tongue}} moves food round the mouth.','Spit, or {{saliva}}, makes food wet.','The stomach mixes food with strong {{juices}}.','The longest part is the small {{intestine}}.'],1),
+  CH('C. True or false? Circle.',[['The small intestine is longer than the large intestine.',0],['Food goes from the stomach to the mouth.',1],['The food pipe joins the mouth to the stomach.',0]],TF));
+ mo(48,'Healthy Tummy',
+  CN(['broccoli','droplet'],'<b>Fibre</b> in fruit, vegetables, beans and whole wheat roti helps food move through the intestines. <b>Water</b> helps too. Washing hands stops germs that cause tummy upsets.','Help your tummy'),
+  CP('B. Does it have lots of fibre? Circle yes or no.',[['broccoli','broccoli',0],['candy','sweets',1],['red-apple','an apple',0],['carrot','a carrot',0]],YN));
+ mo(49,'Body Maths',
+  TB([['Mon','2'],['Tue','1'],['Wed','2'],['Thu','2'],['Fri','0']],['Day','Times Bilal brushed']),
+  CH('B. Bilal kept a brushing chart. Use the table. Circle.',[['How many times did he brush in all?',['7','10'],0],['On how many days did he brush twice?',['3','2'],0]]));
+ mo(50,'My Healthy Teeth Plan',
+  CP('B. Kind to teeth? Circle yes or no.',[['cheese-wedge','cheese',0],['lollipop','a lollipop',1],['carrot','carrot sticks',0],['doughnut','a doughnut',1]],YN),
+  CH('C. Circle the better choice.',[['After eating sweets:',['rinse with water','go straight to sleep'],0]]));
+ addPages(S,'Teeth and digestion',[
+  pg('Teeth and Digestion Warm-up ★','Start here if this topic is new. Look at your teeth in a mirror and count them.','Know why we have teeth and how to look after them.',
+   CN(['tooth','toothbrush'],'We use our <b>teeth</b> to bite and chew food. We <b>brush</b> them every morning and every night to keep them clean and strong.','Our teeth'),
+   CP('A. Good for teeth? Circle yes or no.',[['toothbrush','brushing',0],['candy','lots of sweets',1],['glass-of-milk','milk',0],['lollipop','a lollipop at bedtime',1]],YN),
+   BK(['teeth','brush','mouth','stomach']),
+   F('B. Use the words in the box.',['We chew with our {{teeth}}.','We {{brush}} our teeth twice a day.','Food goes into the {{mouth}} first.','Food is mixed in the {{stomach}}.'],1),
+   CH('C. Circle the answer.',[['Children have',['20 milk teeth','100 milk teeth'],0],['A dentist looks after our',['teeth','shoes'],0]])),
+  pg('Teeth and Digestion Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how teeth suit food and how food is digested.',
+   CN(['lion','cow'],'Animals have teeth that suit their food. Lions have long <b>canines</b> to grip and tear meat. Cows have wide, flat <b>molars</b> to grind grass. People are omnivores, so we have all three kinds.','Teeth and food'),
+   CH('A. True or false? Circle.',[['A cow has long, sharp canines for tearing.',1],['People have incisors, canines and molars because we eat many foods.',0],['Goodness from food passes into the blood in the small intestine.',0],['Enamel grows back if it gets a hole.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ayan says: "Brushing only at night is enough."',1],['Laiba says: "Sticky sweets are worse for teeth because they stay on them longer."',0]],YN),
+   WR('C. Explain how a bite of roti travels from your mouth to your blood.',[L,L,L])),
+  pg('Topic Test: Teeth and Digestion (1)','A grown-up reads the instructions and marks the test out of 22.','Check teeth, their parts and how to care for them.',
+   SC(22,11,18),
+   MA('1. Match the tooth to its job. Write the letter in the box. (3 marks)',['incisors','canines','molars'],['cut and bite','tear','grind and crush']),
+   BK(['enamel','dentine','pulp','root']),
+   F('2. Use the words in the box. (4 marks)',['The hard white outside is {{enamel}}.','Under the enamel is {{dentine}}.','Nerves are in the {{pulp}}.','The {{root}} holds the tooth in the jaw.'],1),
+   CH('3. Good or bad habit? Circle. (4 marks)',[['brushing twice a day',0],['sweets before bed',1],['visiting the dentist',0],['fizzy drinks all day',1]],GB)),
+  pg('Topic Test: Teeth and Digestion (2)','Add up your marks from both pages.','Check the food journey and a healthy tummy.',
+   CY('4. Number the food journey 1 to 5. (5 marks)',[['test-tube','{{3}} stomach'],['tooth','{{1}} mouth'],['droplet','{{5}} large intestine'],['right-arrow','{{2}} food pipe'],['dna','{{4}} small intestine']]),
+   CH('5. True or false? Circle. (4 marks)',[['Adults have 32 teeth.',0],['Saliva makes food wet and soft.',0],['Digestion ends in the mouth.',1],['Fibre helps food move through the intestines.',0]],TF),
+   WP('6. Solve. (2 marks)',['A child had 20 milk teeth and has lost 5. {{15}} are left.','You brush 2 times a day for 7 days. That is {{14}} times.']),
+   HOW),
+  pg('Word Mat: Teeth and Digestion','Keep this mat on the table. Read the words together.','Know the key words and facts about teeth and digestion.',
+   CN(['tooth'],'<b>incisors</b>: cut · <b>canines</b>: tear · <b>molars</b>: grind · 20 milk teeth · 32 adult teeth','Teeth'),
+   CN(['tooth','gem-stone'],'<b>enamel</b>: hard outside · <b>dentine</b> · <b>pulp</b>: nerves and blood vessels · <b>root</b>: holds the tooth in the jaw · <b>gum</b>','Inside a tooth'),
+   CN(['fork-and-knife-with-plate'],'mouth → food pipe → stomach → small intestine → large intestine','The food journey'),
+   NO('<b>Healthy teeth</b>: brush twice a day for 2 minutes · less sugar · visit the dentist<br><b>Healthy tummy</b>: water · fibre · chew slowly · wash hands'),
+   BK(['incisor','canine','molar','enamel','dentine','pulp','root','decay','saliva','stomach','intestine','fibre']),
+   DR('Draw a tooth. Label the enamel, the pulp and the root.',80))]);
+});

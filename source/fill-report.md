@@ -1449,44 +1449,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g3-science (36 pages)
-- p51 0.56 Light and reflection / Light Sources
-- p52 0.38 Light and reflection / Light Travels in Straight Lines
-- p53 0.52 Light and reflection / Let the Light Through
-- p54 0.44 Light and reflection / Shadows
-- p55 0.48 Light and reflection / Reflection
-- p56 0.44 Light and reflection / Mirror Images
-- p57 0.53 Light and reflection / Mirrors Help Us
-- p58 0.56 Light and reflection / How Light Bounces
-- p59 0.50 Light and reflection / Light Maths
-- p60 0.47 Light and reflection / Shadow Investigation
-- p61 0.51 Sound and vibration / Sound Is a Vibration
-- p62 0.40 Sound and vibration / What Vibrates?
-- p63 0.47 Sound and vibration / How Sound Travels
-- p64 0.71 Sound and vibration / How We Hear
-- p65 0.59 Sound and vibration / High and Low
-- p66 0.38 Sound and vibration / Loud and Soft
-- p67 0.44 Sound and vibration / String Telephone
-- p68 0.40 Sound and vibration / Protect Your Ears
-- p69 0.47 Sound and vibration / Sound Maths
-- p70 0.46 Sound and vibration / Make a Musical Instrument
-- p71 0.48 Earth and the Moon / Our Planet Earth
-- p72 0.49 Earth and the Moon / Day and Night
-- p73 0.50 Earth and the Moon / Light or Reflected Light?
-- p74 0.51 Earth and the Moon / Our Moon
-- p75 0.69 Earth and the Moon / Phases of the Moon
-- p76 0.34 Earth and the Moon / Earth, Moon or Both?
-- p77 0.66 Earth and the Moon / People on the Moon
-- p78 0.50 Earth and the Moon / Gravity
-- p79 0.58 Earth and the Moon / Space Maths
-- p80 0.41 Earth and the Moon / My Moon Diary
-- p93 0.71 The human body / Topic Test: The Human Body (1)
-- p94 0.70 The human body / Topic Test: The Human Body (2)
-- p98 0.69 Forces and magnets / Topic Test: Forces and Magnets (1)
-- p103 0.62 States of matter / Topic Test: States of Matter (1)
-- p104 0.55 States of matter / Topic Test: States of Matter (2)
-- p109 0.65 Life cycles / Topic Test: Life Cycles (2)
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -1652,6 +1614,15 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p154 0.65 Adverbs and adverbials / Topic Test: Adverbs and Adverbials (2)
 - p159 0.74 Figurative language / Topic Test: Figurative Language (2)
 - p160 0.72 Figurative language / Word Mat: Figurative Language
+
+## g3-science (7 pages)
+- p73 0.74 Earth and the Moon / Light or Reflected Light?
+- p93 0.71 The human body / Topic Test: The Human Body (1)
+- p94 0.70 The human body / Topic Test: The Human Body (2)
+- p98 0.69 Forces and magnets / Topic Test: Forces and Magnets (1)
+- p103 0.62 States of matter / Topic Test: States of Matter (1)
+- p104 0.55 States of matter / Topic Test: States of Matter (2)
+- p109 0.65 Life cycles / Topic Test: Life Cycles (2)
 
 ## g1-english (2 pages)
 - p116 0.69 Writing practice / Story: The Thirsty Crow

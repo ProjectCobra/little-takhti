@@ -3523,3 +3523,199 @@ DEPTH.push(({addPages})=>{const S='g3-science';
    BK(['incisor','canine','molar','enamel','dentine','pulp','root','decay','saliva','stomach','intestine','fibre']),
    DR('Draw a tooth. Label the enamel, the pulp and the root.',80))]);
 });
+
+/* D72: Grade 3 Science topics 13 to 15 (Light and reflection; Sound and vibration; Earth and the Moon).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-science';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const L='______________________________________________';
+ const TTO=['transparent','translucent','opaque'],LS=['light source','not a light source'],HL=['high pitch','low pitch'],LSo=['loud','soft'],SLG=['solid','liquid','gas'];
+
+ /* ---- Topic 13: Light and reflection ---- */
+ mo(51,'Light Sources',
+  BK(['Sun','candle','torch','reflects']),
+  F('B. Use the words in the box.',['The biggest light source in our sky is the {{Sun}}.','A {{candle}} gives light when it burns.','We switch on a {{torch}} to see at night.','The Moon {{reflects}} light from the Sun.'],1));
+ mo(52,'Light Travels in Straight Lines',
+  CN(['flashlight','teddy-bear','eye'],'We see things when light <b>bounces off them</b> and travels in a straight line into our <b>eyes</b>. A torch shines on a teddy. The light bounces off the teddy and goes into our eyes, so we see the teddy.','How we see'),
+  CH('B. Circle the answer.',[['We see a book because light',['bounces off it into our eyes','comes out of our eyes'],0]]),
+  WR('C. Write how light from a lamp lets you see a cup.',[L]));
+ mo(53,'Let the Light Through',
+  CP('B. Transparent, translucent or opaque? Circle.',[['window','a clear window',0],['sunglasses','dark sunglasses',1],['wood','a wooden door',2]],TTO));
+ mo(54,'Shadows',
+  CH('B. True or false? Circle.',[['A clear glass makes a dark shadow.',1],['Your shadow is longest at midday.',1],['A shadow is on the side away from the light.',0],['Moving a torch closer to an object makes its shadow bigger.',0]],TF),
+  CH('C. Which makes the darker shadow? Circle.',[['',['a book','a clear glass'],0],['',['a wooden block','a sheet of tissue paper'],0]]));
+ mo(55,'Reflection',
+  CP('B. Does it reflect light well, like a mirror? Circle yes or no.',[['mirror','a mirror',0],['spoon','a shiny spoon',0],['wood','a rough plank',1]],YN),
+  F('C. Finish the sentences.',['Light bouncing off a surface is called {{reflection}}.','Smooth, {{shiny}} surfaces reflect light best.','Bike reflectors help drivers see cyclists at {{night}}.'],1));
+ mo(56,'Mirror Images',
+  NO('<b>Mirror writing</b>: hold this page up to a mirror. The word <span style="display:inline-block;transform:scaleX(-1);font-weight:700">AMBULANCE</span> is written back to front on the front of an ambulance, so drivers read it the right way in their car mirrors.'),
+  CH('B. Circle the answer.',[['You wave your left hand at a mirror. Your image waves its',['right hand','left hand'],0],['You stand 2 m in front of a mirror. Your image looks',['2 m behind the mirror','10 m behind the mirror'],0],['Which letter looks the same in a mirror?',['A','R'],0],['Which word looks the same in a mirror?',['MOM','DAD'],0]]));
+ mo(57,'Mirrors Help Us',
+  CH('B. True or false? Circle.',[['A periscope uses two mirrors.',0],['Car mirrors help drivers see what is behind them.',0],['A dentist\'s mirror is used to see in the dark.',1]],TF),
+  MA('C. Match. Write the letter in the box.',['car mirror','periscope','bike reflector'],['see behind you','see over a wall','be seen at night']));
+ mo(58,'How Light Bounces',
+  CN(['sun','full-moon','eye'],'We see the Moon in the same way. Light leaves the <b>Sun</b>, travels in a straight line to the <b>Moon</b>, bounces off it, and travels to our <b>eyes</b>. Light from the Sun takes about 8 minutes to reach Earth.','Seeing the Moon'),
+  CH('B. Circle the answer.',[['When light hits a mirror it',['bounces off','stops'],0],['To see an object, light must go into our',['eyes','mouth'],0]]));
+ mo(59,'Light Maths',
+  TB([['shadow puppet 10 cm from the torch','40 cm'],['20 cm from the torch','25 cm'],['40 cm from the torch','15 cm']],['Puppet position','Shadow height']),
+  CH('B. Use the table. Circle.',[['When was the shadow tallest?',['puppet 10 cm from the torch','puppet 40 cm from the torch'],0],['How much taller is the 40 cm shadow than the 15 cm one?',['25 cm','55 cm'],0]]));
+ mo(60,'Shadow Investigation',
+  TB([['9 am','5 paces'],['12 noon','1 pace'],['3 pm','4 paces']],['Time','My shadow']),
+  CH('B. Bilal measured his shadow. Use the table. Circle.',[['When was his shadow shortest?',['12 noon','9 am'],0],['When was the Sun highest in the sky?',['12 noon','3 pm'],0]]));
+ addPages(S,'Light and reflection',[
+  pg('Light Warm-up ★','Start here if this topic is new. Switch a light on and off and talk about what you see.','Know that we need light to see and that light comes from light sources.',
+   CN(['sun','light-bulb','candle'],'We need <b>light</b> to see. Light comes from the <b>Sun</b>, lamps, torches, candles and fire. These are called <b>light sources</b>. At night it is dark, so we switch on lights.','We need light'),
+   CP('A. Does it give out light? Circle yes or no.',[['sun','the Sun',0],['books','a book',1],['candle','a burning candle',0]],YN),
+   BK(['light','dark','shadow','mirror']),
+   F('B. Use the words in the box.',['We need {{light}} to see.','At night it is {{dark}}.','I see my face in a {{mirror}}.','When I block the Sun, I make a {{shadow}}.'],1),
+   CH('C. True or false? Circle.',[['The Sun gives us light.',0],['A book gives out light.',1]],TF)),
+  pg('Light Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain shadows and reflections and spot mistakes.',
+   CN(['flashlight','mirror'],'Light <b>travels in straight lines</b>. When it hits an opaque object, it is <b>blocked</b> and a shadow forms behind it. When it hits a smooth, shiny surface, it <b>bounces off</b> in a new straight line. This is reflection.','Blocked or bounced'),
+   CH('A. True or false? Circle.',[['A translucent object makes a paler shadow than an opaque one.',0],['Shadows change shape during the day because the Sun moves across the sky.',1],['Shadows change during the day because Earth turns.',0],['A periscope works because light bounces off two mirrors.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Saad says: "We see because light shoots out of our eyes."',1],['Hira says: "The Moon is bright because it reflects the Sun\'s light."',0]],YN),
+   WR('C. A puppet show needs a big shadow on the wall. Where should you hold the puppet, near the torch or near the wall? Why?',[L,L])),
+  pg('Topic Test: Light and Reflection (1)','A grown-up reads the instructions and marks the test out of 22.','Check light sources and materials.',
+   SC(22,11,18),
+   CP('1. Light source or not? Circle. (4 marks)',[['sun','the Sun',0],['full-moon','the Moon',1],['candle','a burning candle',0],['mirror','a mirror',1]],LS),
+   SO('2. Sort them. (6 marks)',['Transparent','Translucent','Opaque'],['clear glass','tissue paper','brick','frosted glass','clean water','wood'],[0,1,2,1,0,2]),
+   CH('3. True or false? Circle. (2 marks)',[['Light travels in straight lines.',0],['Light can bend round corners.',1]],TF)),
+  pg('Topic Test: Light and Reflection (2)','Add up your marks from both pages.','Check shadows, mirrors and reflection.',
+   BK(['opaque','shadow','reflection','reversed','periscope']),
+   F('4. Use the words in the box. (5 marks)',['A {{shadow}} forms when light is blocked.','Wood is {{opaque}}: it lets no light through.','Light bouncing off a mirror is {{reflection}}.','A mirror image is {{reversed}}.','A {{periscope}} uses two mirrors to see over things.'],1),
+   CH('5. Circle the answer. (3 marks)',[['At midday, shadows are',['short','long'],0],['The best reflector is',['a mirror','a brick'],0],['We see the Moon because it',['reflects sunlight','makes its own light'],0]]),
+   WP('6. Solve. (2 marks)',['A shadow is 5 m long at 8 am and 1 m long at noon. It got {{4}} m shorter.','3 torches each need 2 batteries. They need {{6}} batteries.']),
+   HOW),
+  pg('Word Mat: Light and Reflection','Keep this mat on the table. Read the words together.','Know the key words and facts about light.',
+   CN(['sun','candle','light-bulb'],'<b>light source</b>: makes its own light (Sun, fire, candle, bulb, torch) · the <b>Moon</b> and mirrors only reflect light','Light sources'),
+   CN(['window','sunglasses','wood'],'<b>transparent</b>: all light through (clear glass) · <b>translucent</b>: some light through (tissue paper) · <b>opaque</b>: no light through (wood, brick)','Materials'),
+   CN(['mirror','eye'],'<b>reflection</b>: light bouncing off a surface · <b>mirror image</b>: reversed, same size · we see when light enters our <b>eyes</b>','Reflection'),
+   NO('<b>Shadows</b>: made when an opaque object blocks light · long in the morning and evening, short at midday · bigger when the object is near the light<br><b>Stay safe</b>: never look straight at the Sun'),
+   BK(['light','source','reflect','mirror','shadow','opaque','transparent','translucent','reversed','periscope']),
+   DR('Draw a lamp, a ball and the ball\'s shadow. Add arrows for the light.',80))]);
+
+ /* ---- Topic 14: Sound and vibration ---- */
+ mo(61,'Sound Is a Vibration',
+  CP('B. Is it vibrating to make a sound? Circle yes or no.',[['bell','a ringing bell',0],['books','a closed book on a shelf',1],['guitar','a guitar being played',0],['drum','a drum being hit',0]],YN),
+  F('C. Finish the sentences.',['To vibrate means to move quickly back and {{forth}}.','When the vibrating stops, the {{sound}} stops.'],1));
+ mo(62,'What Vibrates?',
+  SO('B. How do we play it? Sort them.',['hit','pluck','blow'],['drum','guitar','trumpet','bell','violin','whistle'],[0,1,2,0,1,2]),
+  CH('C. True or false? Circle.',[['Rice grains jump on a drum when it is hit, because the skin vibrates.',0],['A guitar string that is held still makes a sound.',1],['In a trumpet, the air inside vibrates.',0],['Bees buzz because their wings vibrate.',0]],TF));
+ mo(63,'How Sound Travels',
+  CP('B. What is the sound travelling through? Circle.',[['whale','a whale calling to another whale',1],['bell','a school bell across the playground',2],['ear','an ear pressed to a table',0],['dolphin','a dolphin clicking underwater',1]],SLG),
+  CH('C. Circle the answer.',[['Sound travels fastest through',['a metal rail','air'],0],['Sound cannot travel through',['empty space','water'],0]]));
+ mo(64,'How We Hear',
+  CH('B. True or false? Circle.',[['The eardrum vibrates when sound reaches it.',0],['We hear with our brain and ears working together.',0],['Sound goes into the ear through the nose.',1]],TF));
+ mo(65,'High and Low',
+  CH('B. Circle the answer.',[['Fast vibrations make a',['high pitch','low pitch'],0],['A short, thin string makes a',['higher note','lower note'],0]]),
+  F('C. Finish the sentences.',['How high or low a sound is, is called {{pitch}}.','A big drum makes a {{low}} sound.','A whistle makes a {{high}} sound.'],1));
+ mo(66,'Loud and Soft',
+  CP('B. Loud or soft? Circle.',[['airplane','a plane taking off',0],['alarm-clock','an alarm clock ringing',0],['cat','a cat purring',1],['ambulance','an ambulance siren',0],['mouse','a mouse squeaking',1],['high-voltage','thunder',0]],LSo));
+ mo(67,'String Telephone',
+  CH('B. Circle the answer.',[['If someone pinches the string, the sound',['stops','gets louder'],0],['A longer string makes the sound',['softer','louder'],0],['A better string to use is',['tight fishing line','loose wool'],0]]),
+  WR('C. How could you make the string telephone work better? Write two ideas.',[L,L]));
+ mo(68,'Protect Your Ears',
+  CN(['headphone','construction-worker'],'Very loud sounds can <b>damage</b> the tiny parts inside our ears, and the damage may never get better. Keep headphones at a comfortable volume, take breaks, wear <b>ear muffs</b> near loud machines and move away from very loud noise.','Look after your hearing'),
+  CH('B. True or false? Circle.',[['Loud music for a short time is safer than loud music for hours.',0],['Ear muffs make loud sounds softer.',0],['Damaged hearing always gets better by itself.',1],['We should clean ears by poking pencils in them.',1]],TF));
+ mo(69,'Sound Maths',
+  TB([['clap','1 second'],['school bell','8 seconds'],['drum beat','2 seconds'],['singing a note','5 seconds']],['Sound','How long it lasted']),
+  CH('B. Use the table. Circle.',[['Which sound lasted longest?',['school bell','clap'],0],['How much longer was the bell than the drum beat?',['6 seconds','10 seconds'],0],['Two claps and one drum beat last',['4 seconds','3 seconds'],0]]));
+ mo(70,'Make a Musical Instrument',
+  NO('<b>Water glasses</b>: a glass with <b>more</b> water makes a <b>lower</b> note when you tap it. <b>Rubber bands</b>: a <b>tighter</b> or <b>thinner</b> band makes a <b>higher</b> note.'),
+  CH('B. Circle the answer.',[['Which glass makes the lowest note when tapped?',['the fullest glass','the emptiest glass'],0],['To make a louder note, pluck the band',['harder','more gently'],0],['A thick, loose band makes a',['lower note','higher note'],0]]),
+  F('C. Finish the sentence.',['My instrument makes sound when something {{vibrates}}.'],1));
+ addPages(S,'Sound and vibration',[
+  pg('Sound Warm-up ★','Start here if this topic is new. Close your eyes and listen. What can you hear?','Know that sounds are all around us and that we hear with our ears.',
+   CN(['ear','bell','bird'],'Sounds are all around us. We hear sounds with our <b>ears</b>. Some sounds are <b>loud</b>, like a drum. Some are <b>soft</b>, like a whisper. Some are <b>high</b>, like a bird. Some are <b>low</b>, like a cow.','Listen!'),
+   CP('A. Loud or soft? Circle.',[['drum','a big drum',0],['cat','a purring cat',1],['airplane','a plane',0],['mouse','a mouse',1],['ambulance','a siren',0],['person-walking','soft footsteps',1]],LSo),
+   BK(['ears','loud','soft','vibrate']),
+   F('B. Use the words in the box.',['We hear with our {{ears}}.','A whisper is {{soft}}.','Thunder is {{loud}}.','Things {{vibrate}} to make sounds.'],1)),
+  pg('Sound Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain echoes, pitch and volume and spot mistakes.',
+   CN(['bat','mountain'],'An <b>echo</b> is a sound that bounces back off a hard surface, like a cliff or a big empty hall. Bats make high squeaks and listen for the echoes to find insects in the dark. Soft materials like curtains and carpets soak up sound, so there are fewer echoes.','Echoes'),
+   CH('A. True or false? Circle.',[['An echo is a reflected sound.',0],['A room full of cushions has more echoes than an empty hall.',1],['Bats use echoes to find food.',0],['Thunder and lightning happen together, but we see the lightning first because light is faster.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "A louder sound always has a higher pitch."',1],['Noor says: "Sound travels faster through wood than through air."',0],['Ali says: "Astronauts on the Moon can hear each other shout."',1]],YN),
+   WR('C. You count 9 seconds between lightning and thunder. About how far away is the storm? Show how you know.',[L])),
+  pg('Topic Test: Sound and Vibration (1)','A grown-up reads the instructions and marks the test out of 22.','Check vibrations, pitch and how sound travels.',
+   SC(22,11,18),
+   MA('1. What vibrates? Write the letter in the box. (4 marks)',['drum','guitar','trumpet','your voice'],['the skin','the strings','the air inside','the vocal cords']),
+   CP('2. High or low pitch? Circle. (4 marks)',[['bird','a bird tweeting',0],['lion','a lion roaring',1],['mosquito','a mosquito buzzing',0],['cow','a cow mooing',1]],HL),
+   CH('3. True or false? Circle. (4 marks)',[['Sound travels through water.',0],['Sound can travel in empty space.',1],['Sound travels faster through solids than through air.',0],['Big vibrations make soft sounds.',1]],TF)),
+  pg('Topic Test: Sound and Vibration (2)','Add up your marks from both pages.','Check how we hear and the key words.',
+   CY('4. Number the steps 1 to 4. (4 marks)',[['ear','{{3}} the eardrum vibrates'],['bell','{{1}} the bell vibrates'],['brain','{{4}} the brain hears the sound'],['wind-face','{{2}} vibrations travel through the air']]),
+   BK(['pitch','volume','echo','vibrate']),
+   F('5. Use the words in the box. (4 marks)',['Things {{vibrate}} to make sound.','How high or low a sound is, is its {{pitch}}.','How loud or soft a sound is, is its {{volume}}.','A sound that bounces back is an {{echo}}.'],1),
+   CH('6. Circle the answer. (2 marks)',[['A tighter string makes a',['higher note','lower note'],0],['To look after your ears, keep headphones',['at a comfortable volume','very loud'],0]]),
+   HOW),
+  pg('Word Mat: Sound and Vibration','Keep this mat on the table. Read the words together.','Know the key words and facts about sound.',
+   CN(['guitar','drum','trumpet'],'<b>vibrate</b>: move quickly back and forth · every sound is made by something vibrating: strings, a drum skin, air in a tube, our vocal cords','Making sound'),
+   CN(['whale','ear'],'sound travels through <b>solids</b>, <b>liquids</b> and <b>gases</b> · fastest through solids · no sound in empty <b>space</b> · ear → <b>eardrum</b> → nerves → <b>brain</b>','Sound travels'),
+   CN(['bird','lion'],'<b>pitch</b>: high (fast vibrations) or low (slow vibrations) · <b>volume</b>: loud (big vibrations) or soft (small vibrations)','Pitch and volume'),
+   NO('<b>Echo</b>: a sound bouncing back off a hard surface · <b>thunder</b>: count the seconds after lightning, every 3 seconds is about 1 km<br><b>Care for ears</b>: comfortable volume · ear muffs near loud machines · nothing inside your ears'),
+   BK(['sound','vibrate','vocal cords','eardrum','pitch','volume','echo','solid','liquid','gas']),
+   DR('Draw an instrument. Label the part that vibrates.',80))]);
+
+ /* ---- Topic 15: Earth and the Moon ---- */
+ mo(71,'Our Planet Earth',
+  BK(['planet','sphere','rotation','orbit','year']),
+  F('B. Use the words in the box.',['Earth is a {{planet}}.','Earth is shaped like a ball, or {{sphere}}.','Earth spinning round is called {{rotation}}.','The path Earth takes round the Sun is its {{orbit}}.','One trip round the Sun is one {{year}}.'],1),
+  CH('C. Circle the answer.',[['Earth goes round the',['Sun','Moon'],0]]));
+ mo(72,'Day and Night',
+  CH('B. True or false? Circle.',[['When it is day in Pakistan, it is night on the other side of Earth.',0],['The Sun really moves round Earth every day.',1],['Earth turns all the time, even when we sleep.',0]],TF),
+  WR('C. Use a torch and a ball. How could you show day and night?',[L]));
+ mo(73,'Light or Reflected Light?',
+  CH('B. True or false? Circle.',[['The Moon is a light source.',1],['The Sun is a star.',0]],TF),
+  F('C. Finish the sentences.',['The Sun is the nearest {{star}} to Earth.'],1));
+ mo(74,'Our Moon',
+  CN(['full-moon','globe-showing-asia-australia'],'The Moon is about <b>384,000 km</b> from Earth. Its gravity is too weak to hold air, so there is <b>no air</b>, no wind and no rain. In the day it is very hot, and at night it is very cold. Astronauts need space suits to stay alive.','More Moon facts'),
+  BK(['satellite','craters']),
+  F('B. Use the words in the box.',['The Moon is Earth\'s natural {{satellite}}.','Holes on the Moon are called {{craters}}.'],1));
+ mo(75,'Phases of the Moon',
+  CH('B. Circle the answer.',[['The Moon\'s shapes are called',['phases','craters'],0],['From one new moon to the next takes about',['29 days','7 days'],0],['The Moon seems to change shape because we see',['different amounts of its sunlit side','Earth\'s shadow on it'],0]]));
+ mo(76,'Earth, Moon or Both?',
+  CN(['globe-showing-asia-australia','full-moon'],'<b>Earth</b> has air, water, weather, plants and animals. The <b>Moon</b> has no air, no water, no weather and no life. <b>Both</b> are shaped like balls, both have gravity and both are lit by the Sun.','Earth and the Moon'),
+  CH('B. Earth, Moon or both? Circle.',[['has rain and clouds',0],['has footprints that never blow away',1],['moves in an orbit',2],['is lit by the Sun',2]],['Earth','Moon','both']));
+ mo(77,'People on the Moon',
+  CH('B. True or false? Circle.',[['Neil Armstrong was the first person on the Moon.',0],['Apollo 11 landed on the Moon in 1999.',1],['Footprints on the Moon blow away in the wind.',1]],TF));
+ mo(78,'Gravity',
+  CP('B. Is gravity pulling it down? Circle yes or no.',[['red-apple','an apple falling from a tree',0],['droplet','rain falling',0],['soccer-ball','a ball coming down after a kick',0],['rocket','a rocket pushing up with its engines',1]],YN),
+  F('C. Finish the sentence.',['The Moon\'s gravity is about one {{sixth}} of Earth\'s.'],1));
+ mo(79,'Space Maths',
+  TB([['Mon','full moon'],['Tue','gibbous'],['Wed','gibbous'],['Thu','half']],['Night','Moon shape seen']),
+  CH('B. Sana kept a Moon chart. Use the table. Circle.',[['On how many nights was it gibbous?',['2','3'],0],['Is the lit part getting bigger or smaller?',['smaller','bigger'],0]]));
+ mo(80,'My Moon Diary',
+  CN(['full-moon','first-quarter-moon','waxing-crescent-moon'],'<b>Waxing</b> means the lit part is getting <b>bigger</b> each night, from new moon to full moon. <b>Waning</b> means it is getting <b>smaller</b>, from full moon back to new moon. The whole cycle takes about 29 days.','Waxing and waning'),
+  CH('B. Circle the answer.',[['After the full moon, the Moon is',['waning','waxing'],0],['After the new moon, the Moon is',['waxing','waning'],0]]));
+ addPages(S,'Earth and the Moon',[
+  pg('Earth and Moon Warm-up ★','Start here if this topic is new. Look at the sky in the day and at night with a grown-up.','Know that we live on Earth and that the Sun and Moon are in the sky.',
+   CN(['globe-showing-asia-australia','sun','full-moon'],'We live on <b>Earth</b>. Earth is round like a ball. In the day we see the <b>Sun</b>. At night we often see the <b>Moon</b> and the stars. The Moon goes round Earth.','Earth, Sun and Moon'),
+   CP('A. Do we usually see it in the day or at night? Circle.',[['sun','the Sun',0],['star','stars',1],['sunrise','sunrise',0],['full-moon','a bright full moon',1]],['day','night']),
+   BK(['Earth','Sun','Moon','round']),
+   F('B. Use the words in the box.',['We live on {{Earth}}.','Earth is {{round}} like a ball.','The {{Sun}} gives us light and heat.','The {{Moon}} goes round Earth.'],1),
+   CH('C. True or false? Circle.',[['The Moon changes shape in the sky.',0],['The Sun is cold.',1]],TF)),
+  pg('Earth and Moon Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain day and night, the year and the Moon\'s phases.',
+   CN(['sun','globe-showing-asia-australia','full-moon'],'Three movements: <b>Earth spins</b> once a day (day and night). <b>Earth orbits the Sun</b> once a year. <b>The Moon orbits Earth</b> about once a month (the phases). The word "month" comes from "Moon".','Spin and orbit'),
+   CH('A. True or false? Circle.',[['Earth spinning gives us the year.',1],['The Moon takes about a month to go round Earth.',0],['When it is midday in Pakistan, it is night in some other countries.',0],['The Sun is much bigger than Earth.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Hassan says: "The Moon makes its own light, like a lamp."',1],['Sara says: "You weigh less on the Moon because its gravity is weaker."',0],['Ahmed says: "The Moon gets smaller because a cloud covers it."',1]],YN),
+   WR('C. An astronaut can jump 1 metre high on Earth. About how high could she jump on the Moon? Why?',[L])),
+  pg('Topic Test: Earth and the Moon (1)','A grown-up reads the instructions and marks the test out of 22.','Check how Earth moves and how Earth and the Moon compare.',
+   SC(22,11,18),
+   CH('1. True or false? Circle. (5 marks)',[['Earth spins once every 24 hours.',0],['The Sun goes round Earth.',1],['The Moon makes its own light.',1],['One orbit of the Sun takes about a year.',0],['The Moon has no air.',0]],TF),
+   SO('2. Sort them. (6 marks)',['Earth','Moon','Both'],['has air to breathe','has craters and no wind','is shaped like a ball','has oceans','has gravity','goes round Earth'],[0,1,2,0,2,1]),
+   CH('3. Circle the answer. (1 mark)',[['Day and night happen because',['Earth spins','the Moon moves'],0]])),
+  pg('Topic Test: Earth and the Moon (2)','Add up your marks from both pages.','Check the Moon\'s phases, gravity and key words.',
+   CY('4. Number the phases 1 to 4 as the Moon grows. (4 marks)',[['full-moon','{{4}} full moon'],['new-moon','{{1}} new moon'],['first-quarter-moon','{{3}} first quarter'],['waxing-crescent-moon','{{2}} crescent']]),
+   BK(['rotation','orbit','crater','gravity']),
+   F('5. Use the words in the box. (4 marks)',['Earth spinning is called {{rotation}}.','The path round the Sun is an {{orbit}}.','A round hole on the Moon is a {{crater}}.','The pull that makes things fall is {{gravity}}.'],1),
+   WP('6. Solve. (2 marks)',['Earth spins once in 24 hours. In 2 days that is {{48}} hours.','A bag feels like 12 kg on Earth. On the Moon it feels like about {{2}} kg.']),
+   HOW),
+  pg('Word Mat: Earth and the Moon','Keep this mat on the table. Read the words together.','Know the key words and facts about Earth and the Moon.',
+   CN(['globe-showing-asia-australia','sun'],'<b>planet</b>: Earth · <b>sphere</b>: ball shape · <b>rotation</b>: spins once in 24 hours (day and night) · <b>orbit</b>: goes round the Sun in about 365 days (a year)','Earth'),
+   CN(['full-moon','astronaut'],'<b>satellite</b>: the Moon orbits Earth about once a month · <b>craters</b> · no air, wind or water · gravity about one sixth of Earth\'s','The Moon'),
+   CN(['new-moon','waxing-crescent-moon','first-quarter-moon','waxing-gibbous-moon','full-moon'],'new moon → crescent → first quarter → gibbous → full moon · <b>waxing</b>: getting bigger · <b>waning</b>: getting smaller','Phases'),
+   NO('<b>Light</b>: the Sun is a star and makes light · the Moon reflects sunlight<br><b>1969</b>: Apollo 11, Neil Armstrong, first person on the Moon'),
+   BK(['planet','sphere','rotation','orbit','satellite','crater','phase','waxing','waning','gravity']),
+   DR('Draw the Sun, Earth and the Moon. Add arrows to show what goes round what.',80))]);
+});

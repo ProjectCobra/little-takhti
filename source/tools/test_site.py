@@ -41,7 +41,8 @@ with sync_playwright() as p:
             print(f'crawl {w}px: {len(routes)} pages')
     if mode in ('all', 'quiz'):
         pg, errs = page(b, 1280)
-        pg.goto(BASE); pg.wait_for_timeout(1200)
+        # wait past famInit's 6 s sign-in timeout (Firebase is blocked here), so its re-render does not reset a quiz mid-play
+        pg.goto(BASE); pg.wait_for_timeout(6800)
         ids = pg.evaluate('RES.filter(r=>hasQuiz(r)).map(r=>r.id)')
         bad = pg.evaluate('''ids=>{const out=[];for(const id of ids){try{const q=buildQuiz(RID[id]);
            if(!q||q.length<3)out.push(id+': only '+(q?q.length:0)+' questions');

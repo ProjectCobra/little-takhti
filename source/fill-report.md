@@ -2,39 +2,1486 @@
 
 Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content depth). Pages under target, by subject:
 
-## kg-gk (34 pages)
-- p51 0.56 Clothes for each season / Weather and Clothes
-- p52 0.29 Clothes for each season / Name the Clothes
-- p53 0.25 Clothes for each season / What Should I Wear?
-- p54 0.37 Clothes for each season / Cotton and Wool
-- p55 0.26 Clothes for each season / Summer or Winter?
-- p56 0.20 Clothes for each season / Pick the Right One
-- p57 0.38 Clothes for each season / A Trip to Murree
-- p58 0.40 Clothes for each season / Getting Dressed
-- p59 0.32 Clothes for each season / Clothes Sums
-- p60 0.44 Clothes for each season / Dress for a Season
-- p61 0.40 Places in our town / Our Town
-- p62 0.40 Places in our town / Name the Place
-- p63 0.25 Places in our town / Who Works Here?
-- p64 0.37 Places in our town / Where Do We Go?
-- p65 0.37 Places in our town / Places and Things
-- p66 0.40 Places in our town / Getting There
-- p67 0.21 Places in our town / Sort the Places
-- p68 0.63 Places in our town / Read the Map
-- p69 0.32 Places in our town / Town Sums
-- p70 0.42 Places in our town / My Town
-- p71 0.40 Winter animals and birds / Keeping Warm
-- p72 0.56 Winter animals and birds / Sleeping Through Winter
-- p73 0.40 Winter animals and birds / Birds That Travel
-- p74 0.29 Winter animals and birds / Snow Animals
-- p75 0.25 Winter animals and birds / How Do They Stay Warm?
-- p76 0.35 Winter animals and birds / Storing Food
-- p77 0.21 Winter animals and birds / Sort the Animals
-- p78 0.20 Winter animals and birds / Helping Birds in Winter
-- p79 0.35 Winter animals and birds / Winter Animal Sums
-- p80 0.45 Winter animals and birds / My Winter Animal
-- p133 0.70 Festivals / Topic Test: Festivals (1)
-- p138 0.74 Birds and insects / Topic Test: Birds and Insects (1)
-- p140 0.74 Birds and insects / Word Mat: Birds and Insects
-- p143 0.70 Our solar system / Topic Test: Our Solar System (1)
+## g2-ai (151 pages)
+- p1 0.43 Data all around us / What Is Data?
+- p2 0.20 Data all around us / Tally It
+- p3 0.25 Data all around us / Read the Chart
+- p4 0.26 Data all around us / Labels Help Sort
+- p5 0.23 Data all around us / My Data Survey
+- p6 0.25 Data all around us / Kinds of Data
+- p7 0.31 Data all around us / Make a Pictogram
+- p8 0.20 Data all around us / Ask a Good Question
+- p9 0.30 Data all around us / Data in Real Life
+- p10 0.23 Data all around us / Data Detective
+- p11 0.46 How AI learns from examples / Training With Examples
+- p12 0.21 How AI learns from examples / Label the Examples
+- p13 0.24 How AI learns from examples / More Is Better
+- p14 0.27 How AI learns from examples / Spot the Mistake
+- p15 0.37 How AI learns from examples / Be the Trainer
+- p16 0.21 How AI learns from examples / Training and Testing
+- p17 0.26 How AI learns from examples / Sort the Training Cards
+- p18 0.20 How AI learns from examples / Good Labels, Bad Labels
+- p19 0.18 How AI learns from examples / Teach a Friend
+- p20 0.23 How AI learns from examples / Think About It
+- p21 0.42 Using AI to learn / AI as a Study Buddy
+- p22 0.29 Using AI to learn / Ask a Clear Question
+- p23 0.26 Using AI to learn / Check It
+- p24 0.21 Using AI to learn / My Own Work
+- p25 0.15 Using AI to learn / Plan a Learning Question
+- p26 0.26 Using AI to learn / Explain It Back
+- p27 0.23 Using AI to learn / Practice Partner
+- p28 0.26 Using AI to learn / Question Words
+- p29 0.29 Using AI to learn / Fact Check
+- p30 0.20 Using AI to learn / My Learning Plan
+- p31 0.49 Sorting and labelling / Sort, Then Label
+- p32 0.29 Sorting and labelling / Label the Pictures
+- p33 0.37 Sorting and labelling / Living or Not Living?
+- p34 0.32 Sorting and labelling / Two Rules at Once
+- p35 0.37 Sorting and labelling / Wrong Labels
+- p36 0.41 Sorting and labelling / Why Labels Matter
+- p37 0.40 Sorting and labelling / How AI Sorts Photos
+- p38 0.35 Sorting and labelling / Sorting Sums
+- p39 0.33 Sorting and labelling / Labels All Around
+- p40 0.39 Sorting and labelling / My Sorting Project
+- p41 0.49 Predictions / What Is a Prediction?
+- p42 0.24 Predictions / What Comes Next?
+- p43 0.24 Predictions / Weather Predictions
+- p44 0.28 Predictions / Read the Chart
+- p45 0.37 Predictions / Good Guess or Wild Guess?
+- p46 0.40 Predictions / How AI Predicts
+- p47 0.30 Predictions / AI Predictions Every Day
+- p48 0.39 Predictions / Prediction Problems
+- p49 0.25 Predictions / When Predictions Go Wrong
+- p50 0.37 Predictions / My Prediction Diary
+- p51 0.49 Robots and sensors / Robots Sense the World
+- p52 0.32 Robots and sensors / Our Senses, Robot Sensors
+- p53 0.28 Robots and sensors / Which Sensor?
+- p54 0.40 Robots and sensors / Input, Think, Output
+- p55 0.28 Robots and sensors / Robot in the Maze
+- p56 0.40 Robots and sensors / Sensors at Home
+- p57 0.39 Robots and sensors / Sensor Sums
+- p58 0.30 Robots and sensors / When Sensors Get Confused
+- p59 0.33 Robots and sensors / Sensors Helping People
+- p60 0.43 Robots and sensors / Design a Sensor Robot
+- p61 0.49 Asking clear questions / Clear Questions Get Clear Answers
+- p62 0.25 Asking clear questions / Three Parts of a Question
+- p63 0.39 Asking clear questions / Pick the Clearer Question
+- p64 0.29 Asking clear questions / Picture Prompts
+- p65 0.25 Asking clear questions / Add a Detail
+- p66 0.40 Asking clear questions / Steps for a Good Prompt
+- p67 0.34 Asking clear questions / Polite and Clear
+- p68 0.32 Asking clear questions / Question Puzzles
+- p69 0.26 Asking clear questions / Follow-up Questions
+- p70 0.20 Asking clear questions / Write Your Own Prompts
+- p71 0.46 Checking answers / Stop and Check
+- p72 0.30 Checking answers / Right or Wrong?
+- p73 0.19 Checking answers / Work It Out
+- p74 0.28 Checking answers / Where Would You Check?
+- p75 0.30 Checking answers / Trusted or Not Sure?
+- p76 0.40 Checking answers / The Checking Steps
+- p77 0.29 Checking answers / Spot the Made-Up Fact
+- p78 0.32 Checking answers / Checking Problems
+- p79 0.34 Checking answers / Sure or Check?
+- p80 0.33 Checking answers / My Checking Badge
+- p81 0.49 Pictures made by AI / AI Can Make Pictures
+- p82 0.37 Pictures made by AI / Could It Be Real?
+- p83 0.36 Pictures made by AI / Clues in a Picture
+- p84 0.29 Pictures made by AI / Picture Words
+- p85 0.25 Pictures made by AI / Made by a Person or AI?
+- p86 0.40 Pictures made by AI / Think Before You Share
+- p87 0.34 Pictures made by AI / Kind or Unkind?
+- p88 0.35 Pictures made by AI / Picture Problems
+- p89 0.33 Pictures made by AI / Artists and AI
+- p90 0.36 Pictures made by AI / Your Own Picture
+- p91 0.49 Privacy and safety / Keep It Private
+- p92 0.37 Privacy and safety / Private or OK?
+- p93 0.35 Privacy and safety / Strong Passwords
+- p94 0.23 Privacy and safety / What Would You Do?
+- p95 0.40 Privacy and safety / Safe Steps Online
+- p96 0.37 Privacy and safety / What Should I Do?
+- p97 0.25 Privacy and safety / Photos Are Personal
+- p98 0.35 Privacy and safety / Safety Sums
+- p99 0.30 Privacy and safety / Private Words
+- p100 0.46 Privacy and safety / My Safety Shield
+- p101 0.49 AI in the doctor's clinic / AI Helps Doctors
+- p102 0.40 AI in the doctor's clinic / Clinic Tools
+- p103 0.33 AI in the doctor's clinic / Who Does It?
+- p104 0.56 AI in the doctor's clinic / A Visit to the Clinic
+- p105 0.41 AI in the doctor's clinic / How AI Learned
+- p106 0.39 AI in the doctor's clinic / Clinic Maths
+- p107 0.25 AI in the doctor's clinic / Health Data Is Private
+- p108 0.37 AI in the doctor's clinic / Staying Healthy
+- p109 0.34 AI in the doctor's clinic / Helpers in Health
+- p110 0.43 AI in the doctor's clinic / Design a Clinic Helper
+- p111 0.49 AI on the farm / Smart Farming
+- p112 0.38 AI on the farm / Crops of Pakistan
+- p113 0.31 AI on the farm / Farm Helpers
+- p114 0.40 AI on the farm / From Seed to Food
+- p115 0.30 AI on the farm / Who Does It?
+- p116 0.38 AI on the farm / Read the Sensor
+- p117 0.39 AI on the farm / Farm Maths
+- p118 0.37 AI on the farm / Good Idea or Not?
+- p119 0.31 AI on the farm / Farm Words
+- p120 0.37 AI on the farm / Design a Farm Helper
+- p121 0.49 Training a model (unplugged) / What Is a Model?
+- p122 0.40 Training a model (unplugged) / Steps to Train a Model
+- p123 0.40 Training a model (unplugged) / Label the Training Data
+- p124 0.46 Training a model (unplugged) / Be the Model
+- p125 0.41 Training a model (unplugged) / Test Results
+- p126 0.33 Training a model (unplugged) / Good Training Data?
+- p127 0.39 Training a model (unplugged) / Model Maths
+- p128 0.30 Training a model (unplugged) / Training Words
+- p129 0.46 Training a model (unplugged) / Unplugged Game
+- p130 0.32 Training a model (unplugged) / My Own Model
+- p131 0.49 Fair or unfair? / What Is Fair?
+- p132 0.30 Fair or unfair? / Fair or Unfair?
+- p133 0.44 Fair or unfair? / The Unfair Camera
+- p134 0.40 Fair or unfair? / Fixing Unfair AI
+- p135 0.39 Fair or unfair? / Who Is Missing?
+- p136 0.39 Fair or unfair? / Sharing Fairly
+- p137 0.31 Fair or unfair? / Fair Words
+- p138 0.37 Fair or unfair? / Picture Sort
+- p139 0.43 Fair or unfair? / Speak Up
+- p140 0.36 Fair or unfair? / Make It Fair
+- p141 0.49 Designing an AI helper / Designers Solve Problems
+- p142 0.40 Designing an AI helper / The Design Steps
+- p143 0.40 Designing an AI helper / Helper Senses
+- p144 0.39 Designing an AI helper / Good Problem to Solve?
+- p145 0.31 Designing an AI helper / Who Needs Help?
+- p146 0.44 Designing an AI helper / Ali's Plant Helper
+- p147 0.32 Designing an AI helper / Design Maths
+- p148 0.25 Designing an AI helper / Safe and Kind Helpers
+- p149 0.31 Designing an AI helper / Design Words
+- p150 0.36 Designing an AI helper / My AI Helper Plan
+- p154 0.65 Practice paper / AI Practice Paper (4)
+
+## g3-ai (150 pages)
+- p1 0.44 How AI sees, hears and talks / Sensing the World
+- p2 0.26 How AI sees, hears and talks / Seeing With AI
+- p3 0.25 How AI sees, hears and talks / Hearing and Talking
+- p4 0.33 How AI sees, hears and talks / Real or Made by AI?
+- p5 0.35 How AI sees, hears and talks / Design a Helper
+- p6 0.23 How AI sees, hears and talks / Pixels Up Close
+- p7 0.34 How AI sees, hears and talks / Pixel Art
+- p8 0.19 How AI sees, hears and talks / Speech to Text
+- p9 0.25 How AI sees, hears and talks / Sensors Everywhere
+- p10 0.32 How AI sees, hears and talks / Think Like a Scientist
+- p11 0.43 Good prompts and checking answers / What Is a Prompt?
+- p12 0.29 Good prompts and checking answers / Better Prompts
+- p13 0.25 Good prompts and checking answers / Fact or Made Up?
+- p14 0.19 Good prompts and checking answers / How to Check
+- p15 0.15 Good prompts and checking answers / Improve the Prompt
+- p16 0.26 Good prompts and checking answers / Parts of a Good Prompt
+- p17 0.18 Good prompts and checking answers / Fix the Prompt
+- p18 0.26 Good prompts and checking answers / Follow-up Questions
+- p19 0.25 Good prompts and checking answers / Sources
+- p20 0.15 Good prompts and checking answers / Prompt Challenge
+- p21 0.46 AI, fairness and being responsible / Fair for Everyone
+- p22 0.23 AI, fairness and being responsible / Fair or Unfair?
+- p23 0.25 AI, fairness and being responsible / Privacy
+- p24 0.31 AI, fairness and being responsible / AI Helping Pakistan
+- p25 0.28 AI, fairness and being responsible / Be a Responsible User
+- p26 0.20 AI, fairness and being responsible / Strong Passwords
+- p27 0.26 AI, fairness and being responsible / Be Kind Online
+- p28 0.23 AI, fairness and being responsible / AI and Jobs
+- p29 0.30 AI, fairness and being responsible / Fair Robot Design
+- p30 0.31 AI, fairness and being responsible / Responsible Choices
+- p31 0.51 How chatbots work / What Is a Chatbot?
+- p32 0.36 How chatbots work / Guess the Next Word
+- p33 0.36 How chatbots work / Chatbot or Person?
+- p34 0.40 How chatbots work / How a Chat Works
+- p35 0.34 How chatbots work / Chatbot Words
+- p36 0.30 How chatbots work / True or False?
+- p37 0.42 How chatbots work / Chatbot Maths
+- p38 0.41 How chatbots work / Spot the Mistake
+- p39 0.30 How chatbots work / Chat Safely
+- p40 0.25 How chatbots work / My Chatbot Questions
+- p41 0.46 Data and bias / What Is Data?
+- p42 0.29 Data and bias / Kinds of Data
+- p43 0.41 Data and bias / The Fruit Robot
+- p44 0.39 Data and bias / Fair Data or Not?
+- p45 0.38 Data and bias / Make a Tally
+- p46 0.39 Data and bias / Who Was Left Out?
+- p47 0.33 Data and bias / Data Words
+- p48 0.26 Data and bias / Fix the Data
+- p49 0.39 Data and bias / Data Problems
+- p50 0.36 Data and bias / My Fair Survey
+- p51 0.51 Image recognition / How AI Sees Pictures
+- p52 0.35 Image recognition / Spot the Features
+- p53 0.40 Image recognition / Teach the Computer
+- p54 0.31 Image recognition / Where Is It Used?
+- p55 0.33 Image recognition / Tricky Pictures
+- p56 0.41 Image recognition / Pixel Grid
+- p57 0.35 Image recognition / Image Maths
+- p58 0.30 Image recognition / When AI Gets It Wrong
+- p59 0.25 Image recognition / Faces Are Private
+- p60 0.34 Image recognition / Be the Image AI
+- p61 0.51 AI and creativity / Can AI Be Creative?
+- p62 0.34 AI and creativity / Who Made It?
+- p63 0.38 AI and creativity / Creative Tools
+- p64 0.31 AI and creativity / Using AI Fairly
+- p65 0.40 AI and creativity / From Idea to Art
+- p66 0.31 AI and creativity / Creative Words
+- p67 0.26 AI and creativity / Poem Patterns
+- p68 0.35 AI and creativity / Art Maths
+- p69 0.41 AI and creativity / Why People Create
+- p70 0.35 AI and creativity / My Creative Plan
+- p71 0.51 Deepfakes and fake news / Real or Fake?
+- p72 0.39 Deepfakes and fake news / Clues to Spot a Fake
+- p73 0.40 Deepfakes and fake news / The STOP Steps
+- p74 0.25 Deepfakes and fake news / Is It Believable?
+- p75 0.31 Deepfakes and fake news / Detective Words
+- p76 0.25 Deepfakes and fake news / Fact or Opinion?
+- p77 0.42 Deepfakes and fake news / How Fast It Spreads
+- p78 0.41 Deepfakes and fake news / Who Is Hurt?
+- p79 0.31 Deepfakes and fake news / What Would You Do?
+- p80 0.38 Deepfakes and fake news / My Detective Badge
+- p81 0.51 AI and jobs / AI at Work
+- p82 0.40 AI and jobs / People at Work
+- p83 0.30 AI and jobs / Who Is Better At It?
+- p84 0.33 AI and jobs / AI Helps Each Job
+- p85 0.44 AI and jobs / New Jobs
+- p86 0.30 AI and jobs / Skills for the Future
+- p87 0.39 AI and jobs / Workplace Maths
+- p88 0.56 AI and jobs / Work Together
+- p89 0.20 AI and jobs / Interview a Grown-up
+- p90 0.36 AI and jobs / My Future Job
+- p91 0.49 Machine learning steps / How Machines Learn
+- p92 0.40 Machine learning steps / The Five Steps
+- p93 0.42 Machine learning steps / Rules or Learning?
+- p94 0.44 Machine learning steps / Unplugged Model
+- p95 0.25 Machine learning steps / Training and Testing
+- p96 0.33 Machine learning steps / ML Words
+- p97 0.35 Machine learning steps / Accuracy Maths
+- p98 0.35 Machine learning steps / Sort the Training Data
+- p99 0.30 Machine learning steps / Bad Labels
+- p100 0.25 Machine learning steps / Design a Model
+- p101 0.51 Translation and languages / Machines That Translate
+- p102 0.36 Translation and languages / Urdu and English Words
+- p103 0.37 Translation and languages / Languages of Pakistan
+- p104 0.41 Translation and languages / Word for Word?
+- p105 0.33 Translation and languages / Good Job for an App?
+- p106 0.40 Translation and languages / How Translation Works
+- p107 0.42 Translation and languages / Language Maths
+- p108 0.15 Translation and languages / Spot the Translation Mistake
+- p109 0.31 Translation and languages / Hello Around the World
+- p110 0.35 Translation and languages / My Language Map
+- p111 0.51 AI in games / Game AI
+- p112 0.40 AI in games / How a Computer Player Thinks
+- p113 0.33 AI in games / AI or Not in Games?
+- p114 0.47 AI in games / Learning by Playing
+- p115 0.30 AI in games / Game Words
+- p116 0.35 AI in games / Game Maths
+- p117 0.36 AI in games / Smart Gamer
+- p118 0.40 AI in games / Games That Keep You Playing
+- p119 0.39 AI in games / Fair Play
+- p120 0.35 AI in games / Design a Game Character
+- p121 0.51 Ethics: who decides? / What Is Ethics?
+- p122 0.31 Ethics: who decides? / Who Decides?
+- p123 0.40 Ethics: who decides? / Five Good Rules
+- p124 0.31 Ethics: who decides? / Which Rule Is Broken?
+- p125 0.56 Ethics: who decides? / Thinking It Through
+- p126 0.44 Ethics: who decides? / The School Camera
+- p127 0.35 Ethics: who decides? / Survey Maths
+- p128 0.28 Ethics: who decides? / Agree or Disagree?
+- p129 0.31 Ethics: who decides? / Ethics Words
+- p130 0.35 Ethics: who decides? / My AI Rules
+- p131 0.51 AI and the environment / AI for the Planet
+- p132 0.56 AI and the environment / How AI Warns of Floods
+- p133 0.30 AI and the environment / Help or Harm?
+- p134 0.47 AI and the environment / Watching From Space
+- p135 0.35 AI and the environment / Green Words
+- p136 0.39 AI and the environment / Energy Maths
+- p137 0.40 AI and the environment / Smart Choices
+- p138 0.40 AI and the environment / Weighing It Up
+- p139 0.32 AI and the environment / Pakistan Cares
+- p140 0.35 AI and the environment / My Green AI Idea
+- p141 0.51 Build a prompt plan / What Is a Prompt?
+- p142 0.40 Build a prompt plan / The Prompt Plan
+- p143 0.39 Build a prompt plan / Better Prompt
+- p144 0.41 Build a prompt plan / Parts of a Prompt
+- p145 0.33 Build a prompt plan / Safe Prompts
+- p146 0.33 Build a prompt plan / Prompt Words
+- p147 0.42 Build a prompt plan / Prompt Maths
+- p148 0.43 Build a prompt plan / Follow Up
+- p149 0.31 Build a prompt plan / Fix the Prompt
+- p150 0.43 Build a prompt plan / My Prompt Plan
+
+## g1-ai (150 pages)
+- p1 0.46 What is AI? / Smart Machines
+- p2 0.30 What is AI? / AI or Not AI?
+- p3 0.25 What is AI? / Alive or Not Alive?
+- p4 0.33 What is AI? / Where Do We See AI?
+- p5 0.33 What is AI? / Draw a Helpful Robot
+- p6 0.26 What is AI? / Who Makes AI?
+- p7 0.25 What is AI? / Human or Machine?
+- p8 0.26 What is AI? / AI at Home
+- p9 0.26 What is AI? / AI Words
+- p10 0.32 What is AI? / What Did You Learn?
+- p11 0.38 Machines learn from patterns / What Is a Pattern?
+- p12 0.32 Machines learn from patterns / Learning From Examples
+- p13 0.20 Machines learn from patterns / Teach the Robot
+- p14 0.20 Machines learn from patterns / Guess What Comes Next
+- p15 0.28 Machines learn from patterns / My Pattern
+- p16 0.19 Machines learn from patterns / Shape Patterns
+- p17 0.20 Machines learn from patterns / Odd One Out
+- p18 0.26 Machines learn from patterns / Sort by a Rule
+- p19 0.20 Machines learn from patterns / Weather Patterns
+- p20 0.27 Machines learn from patterns / Pattern Puzzle
+- p21 0.43 Asking AI safely / Safe With a Grown-up
+- p22 0.30 Asking AI safely / Private or OK to Share?
+- p23 0.20 Asking AI safely / AI Can Be Wrong
+- p24 0.21 Asking AI safely / Kind Words
+- p25 0.26 Asking AI safely / My Safety Promise
+- p26 0.23 Asking AI safely / Who Can Help?
+- p27 0.29 Asking AI safely / Good Questions
+- p28 0.26 Asking AI safely / Screen Time
+- p29 0.14 Asking AI safely / Think, Check, Ask
+- p30 0.36 Asking AI safely / Safety Poster
+- p31 0.45 Smart helpers at home / Smart Helpers
+- p32 0.43 Smart helpers at home / Which One Is Smart?
+- p33 0.31 Smart helpers at home / What Can It Do?
+- p34 0.32 Smart helpers at home / Name the Helper
+- p35 0.40 Smart helpers at home / Asking a Speaker
+- p36 0.39 Smart helpers at home / Helper Problems
+- p37 0.30 Smart helpers at home / Helper or Person?
+- p38 0.25 Smart helpers at home / Helper Rules
+- p39 0.43 Smart helpers at home / Helper Words
+- p40 0.39 Smart helpers at home / My Dream Helper
+- p41 0.45 Robots around us / What Is a Robot?
+- p42 0.43 Robots around us / Robot or Not?
+- p43 0.30 Robots around us / Robot Jobs
+- p44 0.57 Robots around us / Sense, Think, Act
+- p45 0.29 Robots around us / Robot Parts
+- p46 0.49 Robots around us / Robot or Person?
+- p47 0.32 Robots around us / Robot Maths
+- p48 0.30 Robots around us / Can a Robot?
+- p49 0.26 Robots around us / Robots Need People
+- p50 0.39 Robots around us / Design a Robot
+- p51 0.46 Sorting like a computer / What Is Sorting?
+- p52 0.37 Sorting like a computer / Fruit or Toy?
+- p53 0.26 Sorting like a computer / Sort by Colour
+- p54 0.26 Sorting like a computer / Sort by Legs
+- p55 0.46 Sorting like a computer / Is It Round?
+- p56 0.37 Sorting like a computer / Summer or Winter?
+- p57 0.20 Sorting like a computer / Odd One Out
+- p58 0.40 Sorting like a computer / Sorting Steps
+- p59 0.39 Sorting like a computer / Photo App Problems
+- p60 0.39 Sorting like a computer / My Sorting Rule
+- p61 0.46 Good questions / What Is a Good Question?
+- p62 0.31 Good questions / Question Words
+- p63 0.30 Good questions / Clear or Not Clear?
+- p64 0.25 Good questions / The Better Question
+- p65 0.29 Good questions / Picture Questions
+- p66 0.30 Good questions / Kind or Not Kind?
+- p67 0.40 Good questions / Think, Ask, Listen, Check
+- p68 0.40 Good questions / Question or Telling?
+- p69 0.35 Good questions / Question Puzzles
+- p70 0.37 Good questions / My Questions
+- p71 0.45 Real or pretend? / Real or Pretend?
+- p72 0.37 Real or pretend? / Real or Pretend Animal?
+- p73 0.30 Real or pretend? / Could It Happen?
+- p74 0.36 Real or pretend? / Pretend Pictures
+- p75 0.25 Real or pretend? / Spot the Clue
+- p76 0.40 Real or pretend? / Stop, Think, Ask
+- p77 0.34 Real or pretend? / Fact or Pretend?
+- p78 0.35 Real or pretend? / Real and Pretend Maths
+- p79 0.25 Real or pretend? / Match the Pretend Creature
+- p80 0.41 Real or pretend? / Draw Real and Pretend
+- p81 0.45 Voices and speakers / Machines That Hear and Talk
+- p82 0.30 Voices and speakers / Hear or Talk?
+- p83 0.40 Voices and speakers / How a Voice Helper Works
+- p84 0.25 Voices and speakers / Speak Clearly
+- p85 0.37 Voices and speakers / Loud or Quiet?
+- p86 0.39 Voices and speakers / Volume Maths
+- p87 0.33 Voices and speakers / Oops, Wrong Word!
+- p88 0.30 Voices and speakers / Machines That Talk
+- p89 0.25 Voices and speakers / Voice Manners
+- p90 0.39 Voices and speakers / My Talking Machine
+- p91 0.40 Kind and fair / Kind and Fair
+- p92 0.37 Kind and fair / Kind or Unkind?
+- p93 0.32 Kind and fair / Fair Shares
+- p94 0.36 Kind and fair / A Robot That Was Not Fair
+- p95 0.32 Kind and fair / For Everyone
+- p96 0.30 Kind and fair / Kind Words
+- p97 0.40 Kind and fair / Taking Turns
+- p98 0.25 Kind and fair / Fair or Not Fair?
+- p99 0.35 Kind and fair / What Would You Do?
+- p100 0.43 Kind and fair / My Kindness Promise
+- p101 0.46 Pictures and patterns / How AI Knows Pictures
+- p102 0.40 Pictures and patterns / Spot the Clues
+- p103 0.25 Pictures and patterns / Which Animal?
+- p104 0.38 Pictures and patterns / What Comes Next?
+- p105 0.37 Pictures and patterns / Shapes in Pictures
+- p106 0.27 Pictures and patterns / Teach the Computer
+- p107 0.35 Pictures and patterns / Picture Maths
+- p108 0.30 Pictures and patterns / Animal Patterns
+- p109 0.26 Pictures and patterns / Wings or No Wings?
+- p110 0.33 Pictures and patterns / My Picture Pattern
+- p111 0.49 Instructions for robots / Robots Need Instructions
+- p112 0.29 Instructions for robots / Arrow Words
+- p113 0.66 Instructions for robots / Help Robo Get There
+- p114 0.40 Instructions for robots / Steps in Order
+- p115 0.30 Instructions for robots / Clear or Not Clear?
+- p116 0.30 Instructions for robots / Silly Robot
+- p117 0.32 Instructions for robots / Robot Maths
+- p118 0.30 Instructions for robots / Instruction Words
+- p119 0.43 Instructions for robots / Be the Robot
+- p120 0.37 Instructions for robots / My Robot Steps
+- p121 0.49 Learning from mistakes / Mistakes Help Us Learn
+- p122 0.37 Learning from mistakes / Right or Wrong?
+- p123 0.35 Learning from mistakes / Fix Robo's Guess
+- p124 0.25 Learning from mistakes / Try, Check, Fix
+- p125 0.25 Learning from mistakes / Good Ways to Feel
+- p126 0.30 Learning from mistakes / Robo Learns
+- p127 0.39 Learning from mistakes / Mistake Maths
+- p128 0.30 Learning from mistakes / Helpful Words
+- p129 0.43 Learning from mistakes / Checking Matters
+- p130 0.38 Learning from mistakes / My Mistake Story
+- p131 0.49 AI and animals / AI Helps Animals
+- p132 0.32 AI and animals / Name the Animal
+- p133 0.37 AI and animals / Where Does It Live?
+- p134 0.40 AI and animals / How the Camera Helps
+- p135 0.33 AI and animals / Listening to Birds
+- p136 0.31 AI and animals / Smart Collars
+- p137 0.35 AI and animals / Animal Maths
+- p138 0.30 AI and animals / Kind to Animals
+- p139 0.43 AI and animals / People Still Care
+- p140 0.37 AI and animals / My Animal Helper
+- p141 0.49 My AI rules / Rules Keep Us Safe
+- p142 0.40 My AI rules / Rule Pictures
+- p143 0.30 My AI rules / Follow the Rule?
+- p144 0.40 My AI rules / What I Do
+- p145 0.34 My AI rules / Private or OK to Share?
+- p146 0.30 My AI rules / Robo Gets It Wrong
+- p147 0.42 My AI rules / Rule Maths
+- p148 0.20 My AI rules / Good Words for Machines
+- p149 0.31 My AI rules / Rule Words
+- p150 0.37 My AI rules / My AI Rules Poster
+
+## social (89 pages)
+- p1 0.63 Family / My Family
+- p2 0.67 Family / Family Words
+- p3 0.53 Family / Big and Small Families
+- p4 0.50 Family / Helping at Home
+- p5 0.38 Feelings / How Do They Feel?
+- p6 0.44 Feelings / Feelings Faces
+- p7 0.49 Feelings / What Can I Do?
+- p8 0.50 House rules / House Rules
+- p9 0.45 House rules / Safe at Home
+- p10 0.50 House rules / Social Studies Review
+- p11 0.30 My school / People at School
+- p12 0.30 My school / School Rules
+- p13 0.41 My school / All About My School
+- p14 0.30 Community helpers / Who Helps Us?
+- p15 0.25 Community helpers / Where Do They Work?
+- p16 0.23 Community helpers / Thank You, Helpers
+- p17 0.30 Pakistan, my country / National Symbols
+- p18 0.26 Pakistan, my country / Special Days
+- p19 0.20 Pakistan, my country / Our Leaders
+- p20 0.19 Road safety / Traffic Lights
+- p21 0.25 Road safety / Safe or Not Safe?
+- p22 0.19 Road safety / Stop, Look, Listen
+- p23 0.51 Maps and directions / What Is a Map?
+- p24 0.63 Maps and directions / The Four Directions
+- p26 0.62 Maps and directions / Map Key
+- p28 0.65 Maps and directions / Opposite Directions
+- p29 0.74 Maps and directions / Places in Our Town
+- p30 0.72 Maps and directions / My Classroom Map
+- p32 0.55 Maps and directions / Maps Review
+- p33 0.43 Learning at school / My School
+- p34 0.35 Learning at school / People at School
+- p35 0.26 Learning at school / Our Principal
+- p36 0.31 Learning at school / Places in School
+- p37 0.30 Learning at school / School Rules
+- p38 0.25 Learning at school / KG and Grade 1
+- p39 0.25 Learning at school / We Learn Everywhere
+- p40 0.40 Learning at school / Main Ideas
+- p41 0.24 Learning at school / My Day at School
+- p42 0.37 Learning at school / I Love My School
+- p43 0.35 Days, weeks and the calendar / Days of the Week
+- p44 0.24 Days, weeks and the calendar / Before and After
+- p45 0.30 Days, weeks and the calendar / Weekday or Weekend?
+- p46 0.28 Days, weeks and the calendar / Months of the Year
+- p47 0.28 Days, weeks and the calendar / Reading a Calendar
+- p48 0.19 Days, weeks and the calendar / How Many?
+- p49 0.21 Days, weeks and the calendar / Yesterday, Today, Tomorrow
+- p50 0.20 Days, weeks and the calendar / My Week
+- p51 0.39 Days, weeks and the calendar / Calendar Word Problems
+- p52 0.26 Days, weeks and the calendar / Special Days
+- p53 0.43 Our neighbourhood / What Is a Neighbourhood?
+- p54 0.43 Our neighbourhood / Places Near Home
+- p55 0.35 Our neighbourhood / Neighbourhood Helpers
+- p56 0.24 Our neighbourhood / Who Helps?
+- p57 0.68 Our neighbourhood / Read a Map
+- p58 0.26 Our neighbourhood / Where Is It?
+- p59 0.28 Our neighbourhood / Safe on the Street
+- p60 0.25 Our neighbourhood / Good Neighbours
+- p61 0.42 Our neighbourhood / Neighbourhood Sums
+- p62 0.44 Our neighbourhood / My Neighbourhood
+- p63 0.43 Transport then and now / What Is Transport?
+- p64 0.29 Transport then and now / Name the Transport
+- p65 0.30 Transport then and now / Then or Now?
+- p66 0.21 Transport then and now / Land, Water or Air?
+- p67 0.20 Transport then and now / Which Is Faster?
+- p68 0.40 Transport then and now / Trains in Pakistan
+- p69 0.30 Transport then and now / Who Uses It?
+- p70 0.30 Transport then and now / Travel Safely
+- p71 0.32 Transport then and now / Transport Sums
+- p72 0.43 Transport then and now / My Way to School
+- p73 0.40 Festivals and celebrations / Special Days
+- p74 0.25 Festivals and celebrations / Our National Days
+- p75 0.37 Festivals and celebrations / Independence Day
+- p76 0.40 Festivals and celebrations / Party Things
+- p77 0.34 Festivals and celebrations / Birthday or Independence Day?
+- p78 0.40 Festivals and celebrations / Eid at Home
+- p79 0.39 Festivals and celebrations / Celebration Sums
+- p80 0.34 Festivals and celebrations / Celebrate Safely
+- p81 0.40 Festivals and celebrations / Getting Ready for a Party
+- p82 0.43 Festivals and celebrations / My Favourite Celebration
+- p83 0.43 Saving water and electricity / Precious Things
+- p84 0.40 Saving water and electricity / Uses of Water
+- p85 0.29 Saving water and electricity / Uses of Electricity
+- p86 0.30 Saving water and electricity / Save or Waste?
+- p87 0.26 Saving water and electricity / Water or Electricity?
+- p88 0.45 Saving water and electricity / Hira's Saving Family
+- p89 0.30 Saving water and electricity / The Better Way
+- p90 0.42 Saving water and electricity / Saving Sums
+- p91 0.40 Saving water and electricity / Brushing the Saving Way
+- p92 0.43 Saving water and electricity / My Saving Promise
+
+## g2-social (81 pages)
+- p1 0.30 Villages and cities / Village or City?
+- p2 0.26 Villages and cities / Jobs in Villages and Cities
+- p3 0.19 Villages and cities / Where I Live
+- p4 0.25 Rights and responsibilities / Rights
+- p5 0.30 Rights and responsibilities / Responsibilities
+- p6 0.16 Rights and responsibilities / Good Citizens
+- p7 0.31 Festivals of Pakistan / Which Festival?
+- p8 0.31 Festivals of Pakistan / Festival Facts
+- p9 0.30 Festivals of Pakistan / My Favourite Festival
+- p10 0.30 Needs and wants / Need or Want?
+- p11 0.26 Needs and wants / Basic Needs
+- p12 0.09 Needs and wants / Saving Money
+- p13 0.21 Transport / Land, Water, Air
+- p14 0.19 Transport / Then and Now
+- p15 0.26 Transport / Pakistani Transport
+- p16 0.25 Communication / Ways to Talk
+- p17 0.20 Communication / Then or Now?
+- p18 0.20 Communication / Write a Message
+- p19 0.20 A clean environment / Clean or Dirty?
+- p20 0.25 A clean environment / Pollution
+- p21 0.09 A clean environment / Clean-up Plan
+- p22 0.20 Rules and laws / Why Rules?
+- p23 0.25 Rules and laws / Where Is the Rule?
+- p24 0.15 Rules and laws / Class Rules
+- p25 0.20 Helping others / Ways to Help
+- p26 0.31 Helping others / Abdul Sattar Edhi
+- p27 0.04 Helping others / My Helping Plan
+- p28 0.30 Goods and services / Goods or Services?
+- p29 0.25 Goods and services / At the Bazaar
+- p30 0.26 Goods and services / Buyers and Sellers
+- p31 0.40 Our local government / Who Looks After Our Town?
+- p32 0.32 Our local government / Local Services
+- p33 0.46 Our local government / Our Leaders
+- p34 0.56 Our local government / How Voting Works
+- p35 0.30 Our local government / Who Should Fix It?
+- p36 0.61 Our local government / Paying for Services
+- p37 0.30 Our local government / Helping Our Town
+- p38 0.44 Our local government / The Council Meeting
+- p39 0.34 Our local government / A Letter to the Councillor
+- p40 0.39 Our local government / If I Were Mayor
+- p41 0.40 Money and saving / Our Money
+- p42 0.40 Money and saving / Coins and Notes
+- p43 0.54 Money and saving / Needs and Wants
+- p44 0.30 Money and saving / Saving or Spending?
+- p45 0.41 Money and saving / The Bank
+- p46 0.40 Money and saving / My Saving Goal
+- p47 0.32 Money and saving / Money Problems
+- p48 0.25 Money and saving / The School Fair
+- p49 0.25 Money and saving / Good Money Habits
+- p50 0.45 Money and saving / My Money Box
+- p51 0.40 Markets and shops / Buyers and Sellers
+- p52 0.34 Markets and shops / Kinds of Markets
+- p53 0.46 Markets and shops / Goods and Services
+- p54 0.47 Markets and shops / What Do They Sell?
+- p55 0.56 Markets and shops / From Farm to Shop
+- p56 0.30 Markets and shops / Famous Bazaars
+- p57 0.38 Markets and shops / At the Shop
+- p58 0.30 Markets and shops / Honest Shopping
+- p59 0.25 Markets and shops / Shopping Lists
+- p60 0.42 Markets and shops / My Own Shop
+- p61 0.45 Caring for animals / Animals Need Care
+- p62 0.43 Caring for animals / What Do They Eat?
+- p63 0.37 Caring for animals / Kind or Unkind?
+- p64 0.48 Caring for animals / Who Helps Animals?
+- p65 0.40 Caring for animals / Pet Care Every Day
+- p66 0.35 Caring for animals / Pets and Wild Animals
+- p67 0.38 Caring for animals / Stay Safe With Animals
+- p68 0.46 Caring for animals / Animals in Winter
+- p69 0.32 Caring for animals / Animal Sums
+- p70 0.42 Caring for animals / My Animal Promise
+- p71 0.48 Being a good neighbour / Who Are Neighbours?
+- p72 0.63 Being a good neighbour / Kind Neighbours
+- p73 0.43 Being a good neighbour / Good or Not Good?
+- p74 0.52 Being a good neighbour / Helping Out
+- p75 0.35 Being a good neighbour / Respect and Peace
+- p76 0.40 Being a good neighbour / A Good Neighbourhood
+- p77 0.33 Being a good neighbour / Neighbours Help Each Other
+- p78 0.51 Being a good neighbour / Neighbours in Our Country
+- p79 0.35 Being a good neighbour / Neighbour Sums
+- p80 0.40 Being a good neighbour / My Neighbour Plan
+- p84 0.68 Practice paper / Social Studies Practice Paper (4)
+
+## g2-history (80 pages)
+- p1 0.30 Early people / How Early People Lived
+- p2 0.30 Early people / Then and Now
+- p3 0.48 Early people / Cave Painting
+- p4 0.31 The Indus Valley / Mohenjo-daro
+- p5 0.25 The Indus Valley / Indus Valley Facts
+- p6 0.45 The Indus Valley / Design a Seal
+- p7 0.31 Ancient Egypt / Life by the Nile
+- p8 0.31 Ancient Egypt / Egypt Words
+- p9 0.41 Ancient Egypt / Picture Writing
+- p10 0.30 Then and now / Past or Present?
+- p11 0.24 Then and now / Timeline
+- p12 0.15 Then and now / Ask an Elder
+- p13 0.31 Quaid-e-Azam / Life of the Quaid
+- p14 0.21 Quaid-e-Azam / Unity, Faith, Discipline
+- p15 0.19 Quaid-e-Azam / Order the Events
+- p16 0.26 Ancient Greece / Greek Facts
+- p17 0.19 Ancient Greece / Then and Now
+- p18 0.34 Ancient Greece / My Olympic Event
+- p19 0.27 The Mughals / Mughal Buildings
+- p20 0.26 The Mughals / Mughal Facts
+- p21 0.34 The Mughals / Design a Garden
+- p22 0.14 Inventions / Old and New
+- p23 0.25 Inventions / What Did It Change?
+- p24 0.34 Inventions / Invent Something
+- p25 0.27 Pakistani heroes / Who Is It?
+- p26 0.15 Pakistani heroes / Heroes Help
+- p27 0.09 Pakistani heroes / My Hero
+- p28 0.25 Old places / Famous Old Places
+- p29 0.26 Old places / Museums
+- p30 0.15 Old places / Time Capsule
+- p31 0.40 The Harappan city / A City by the River
+- p32 0.44 The Harappan city / Built with Bricks
+- p33 0.39 The Harappan city / Clean Drains
+- p34 0.48 The Harappan city / Seals and Signs
+- p35 0.37 The Harappan city / Life in Harappa
+- p36 0.30 The Harappan city / Then and Now
+- p37 0.56 The Harappan city / How We Found It
+- p38 0.35 The Harappan city / Harappa Sums
+- p39 0.33 The Harappan city / Facts Quiz
+- p40 0.42 The Harappan city / A Day in Harappa
+- p41 0.40 Ancient India and Gandhara art / The Land of Gandhara
+- p42 0.40 Ancient India and Gandhara art / A Long Timeline
+- p43 0.48 Ancient India and Gandhara art / Visitors from Far Away
+- p44 0.40 Ancient India and Gandhara art / Gandhara Art
+- p45 0.54 Ancient India and Gandhara art / Learning at Taxila
+- p46 0.35 Ancient India and Gandhara art / Places to Visit Today
+- p47 0.35 Ancient India and Gandhara art / Long Ago or Today?
+- p48 0.30 Ancient India and Gandhara art / Caring for Old Places
+- p49 0.42 Ancient India and Gandhara art / History Sums
+- p50 0.46 Ancient India and Gandhara art / Little Archaeologist
+- p51 0.43 Islamic golden age scholars / A Golden Age of Learning
+- p52 0.30 Islamic golden age scholars / Meet the Scholars
+- p53 0.48 Islamic golden age scholars / Al-Khwarizmi, Maths Master
+- p54 0.49 Islamic golden age scholars / Ibn Sina, the Doctor
+- p55 0.40 Islamic golden age scholars / Ibn al-Haytham and Light
+- p56 0.48 Islamic golden age scholars / Al-Biruni Visits Our Land
+- p57 0.51 Islamic golden age scholars / Old Ideas, New Things
+- p58 0.35 Islamic golden age scholars / How Scholars Learned
+- p59 0.35 Islamic golden age scholars / History Sums
+- p60 0.44 Islamic golden age scholars / My Big Question
+- p61 0.48 Allama Iqbal's dream / Who Was Allama Iqbal?
+- p62 0.24 Allama Iqbal's dream / His Life Story
+- p63 0.31 Allama Iqbal's dream / Iqbal Facts
+- p64 0.48 Allama Iqbal's dream / The Dream
+- p65 0.49 Allama Iqbal's dream / Poet of the East
+- p66 0.33 Allama Iqbal's dream / Places in His Life
+- p67 0.37 Allama Iqbal's dream / Iqbal's Message
+- p68 0.25 Allama Iqbal's dream / Remembering Iqbal
+- p69 0.39 Allama Iqbal's dream / History Sums
+- p70 0.37 Allama Iqbal's dream / My Dream
+- p71 0.48 How we learn about the past / Clues from the Past
+- p72 0.63 How we learn about the past / Kinds of Sources
+- p73 0.46 How we learn about the past / Artefacts
+- p74 0.56 How we learn about the past / Archaeologists
+- p75 0.55 How we learn about the past / Mohenjo-daro Clues
+- p76 0.30 How we learn about the past / Then and Now
+- p77 0.30 How we learn about the past / Old or New?
+- p78 0.43 How we learn about the past / Make a Timeline
+- p79 0.32 How we learn about the past / History Sums
+- p80 0.37 How we learn about the past / My Family History
+
+## g2-computer (80 pages)
+- p1 0.35 Input and output / Input or Output?
+- p2 0.26 Input and output / What Does It Do?
+- p3 0.15 Input and output / Storage
+- p4 0.33 The desktop / Desktop Words
+- p5 0.14 The desktop / Starting and Stopping
+- p6 0.15 The desktop / Save Your Work
+- p7 0.25 Staying safe online / Safe or Not Safe?
+- p8 0.30 Staying safe online / Private Information
+- p9 0.14 Staying safe online / If Something Feels Wrong
+- p10 0.25 Files and folders / File Words
+- p11 0.21 Files and folders / Organise
+- p12 0.10 Files and folders / Good Names
+- p13 0.25 Paint tools / Tool Jobs
+- p14 0.15 Paint tools / Make a Poster
+- p15 0.10 Paint tools / Undo Helps
+- p16 0.21 Algorithms / What Is an Algorithm?
+- p17 0.19 Algorithms / Fix the Algorithm
+- p18 0.20 Algorithms / Write an Algorithm
+- p19 0.10 Searching online / Search Words
+- p20 0.15 Searching online / Is It True?
+- p21 0.09 Searching online / My Search
+- p22 0.25 Email / Email Parts
+- p23 0.10 Email / Kind Emails
+- p24 0.20 Email / Write an Email
+- p25 0.20 Screen time balance / Healthy Habits
+- p26 0.15 Screen time balance / My Day
+- p27 0.34 Screen time balance / Fun Without Screens
+- p28 0.20 Taking care of devices / Device Care
+- p29 0.15 Taking care of devices / Battery Tips
+- p30 0.15 Taking care of devices / Care Checklist
+- p31 0.40 Typing practice / The Home Row
+- p32 0.30 Typing practice / Fingers and Keys
+- p33 0.16 Typing practice / Home Row Words
+- p34 0.26 Typing practice / Which Row?
+- p35 0.25 Typing practice / Handy Keys
+- p36 0.41 Typing practice / Fix the Typing
+- p37 0.39 Typing practice / Typing Sums
+- p38 0.30 Typing practice / Sit Well, Type Well
+- p39 0.56 Typing practice / My Practice Plan
+- p40 0.43 Typing practice / Practice Sheet
+- p41 0.40 Simple slides / What Is a Slide?
+- p42 0.26 Simple slides / Parts of a Slide
+- p43 0.40 Simple slides / Making a Slide
+- p44 0.30 Simple slides / Good Slide or Not?
+- p45 0.25 Simple slides / Which Button?
+- p46 0.24 Simple slides / Slides in Order
+- p47 0.41 Simple slides / Plan on Paper
+- p48 0.35 Simple slides / Slide Sums
+- p49 0.25 Simple slides / Presenting Well
+- p50 0.47 Simple slides / My Slide Checklist
+- p51 0.40 Block coding: sequences / What Is a Sequence?
+- p52 0.39 Block coding: sequences / Everyday Sequences
+- p53 0.30 Block coding: sequences / Coding Blocks
+- p55 0.24 Block coding: sequences / Which Way?
+- p56 0.34 Block coding: sequences / Find the Bug
+- p57 0.40 Block coding: sequences / Steps for a Sprite
+- p58 0.23 Block coding: sequences / Repeat Blocks
+- p59 0.32 Block coding: sequences / Code Sums
+- p60 0.35 Block coding: sequences / Code a Path
+- p61 0.45 Passwords and privacy / What Is a Password?
+- p62 0.50 Passwords and privacy / Strong or Weak?
+- p63 0.40 Passwords and privacy / What Is Private?
+- p64 0.63 Passwords and privacy / Keep It Locked
+- p65 0.34 Passwords and privacy / Safe or Not Safe?
+- p66 0.50 Passwords and privacy / Make a Strong Password
+- p67 0.30 Passwords and privacy / Spot the Trick
+- p68 0.28 Passwords and privacy / Who Can Know?
+- p69 0.39 Passwords and privacy / Password Sums
+- p70 0.40 Passwords and privacy / My Safety Rules
+- p71 0.48 Using a tablet camera safely / The Tablet Camera
+- p72 0.40 Using a tablet camera safely / Camera Words
+- p73 0.48 Using a tablet camera safely / Ask First
+- p74 0.37 Using a tablet camera safely / Safe or Not Safe?
+- p75 0.56 Using a tablet camera safely / Take a Good Photo
+- p76 0.40 Using a tablet camera safely / Private Details
+- p77 0.31 Using a tablet camera safely / Who Can See It?
+- p78 0.31 Using a tablet camera safely / Camera Care
+- p79 0.32 Using a tablet camera safely / Camera Sums
+- p80 0.37 Using a tablet camera safely / My Photo Rules
+- p84 0.65 Practice paper / ICT Practice Paper (4)
+
+## g3-social (80 pages)
+- p1 0.30 Our government / What Does Government Do?
+- p2 0.31 Our government / Levels of Government
+- p3 0.20 Our government / Taxes
+- p4 0.30 Jobs and professions / Who Makes What?
+- p5 0.30 Jobs and professions / Goods or Services?
+- p6 0.15 Jobs and professions / When I Grow Up
+- p7 0.30 Cultures of Pakistan / Provinces and Languages
+- p8 0.31 Cultures of Pakistan / Food and Dress
+- p9 0.19 Cultures of Pakistan / Unity in Diversity
+- p10 0.26 Democracy and voting / How We Choose Leaders
+- p11 0.20 Democracy and voting / Fair or Unfair?
+- p12 0.15 Democracy and voting / Class Election
+- p13 0.25 Children's rights / Rights
+- p14 0.25 Children's rights / Who Protects Rights?
+- p15 0.09 Children's rights / Speak Up
+- p16 0.26 Trade / Imports and Exports
+- p17 0.09 Trade / Made Where?
+- p18 0.15 Trade / Trade Helps
+- p19 0.25 Media and news / Kinds of Media
+- p20 0.20 Media and news / Fact or Opinion?
+- p21 0.09 Media and news / Write a Headline
+- p22 0.30 Climate change / What Is It?
+- p23 0.25 Climate change / Helping the Planet
+- p24 0.15 Climate change / My Promise
+- p25 0.25 Respect and tolerance / Respect
+- p26 0.25 Respect and tolerance / Many Faiths
+- p27 0.09 Respect and tolerance / Same and Different
+- p28 0.15 Saving and banks / Why Save?
+- p29 0.25 Saving and banks / Bank Words
+- p30 0.15 Saving and banks / Savings Plan
+- p31 0.43 Provinces and their capitals / Pakistan's Provinces
+- p32 0.35 Provinces and their capitals / Match the Capital
+- p33 0.68 Provinces and their capitals / Find It on the Map
+- p34 0.40 Provinces and their capitals / Punjab
+- p35 0.46 Provinces and their capitals / Sindh
+- p36 0.42 Provinces and their capitals / Khyber Pakhtunkhwa
+- p37 0.43 Provinces and their capitals / Balochistan
+- p38 0.26 Provinces and their capitals / Who Am I?
+- p39 0.46 Provinces and their capitals / Travel Maths
+- p40 0.47 Provinces and their capitals / My Province
+- p41 0.43 Our constitution / What Is a Constitution?
+- p42 0.38 Our constitution / Class Rules and Country Rules
+- p43 0.44 Our constitution / Pakistan's Constitutions
+- p44 0.52 Our constitution / Who Does What?
+- p45 0.57 Our constitution / Our Parliament
+- p46 0.53 Our constitution / Our Rights
+- p47 0.51 Our constitution / Our Duties
+- p48 0.44 Our constitution / Changing the Constitution
+- p49 0.35 Our constitution / Constitution Maths
+- p50 0.46 Our constitution / Our Class Constitution
+- p51 0.59 Taxes and public services / What Are Public Services?
+- p52 0.44 Taxes and public services / What Are Taxes?
+- p53 0.43 Taxes and public services / Where Does Tax Money Go?
+- p54 0.58 Taxes and public services / Kinds of Tax
+- p55 0.52 Taxes and public services / Public or Private?
+- p56 0.47 Taxes and public services / Emergency Helpers
+- p57 0.37 Taxes and public services / Looking After Public Things
+- p58 0.43 Taxes and public services / Who Decides?
+- p59 0.40 Taxes and public services / Tax Maths
+- p60 0.45 Taxes and public services / If I Spent the Taxes
+- p61 0.51 Volunteering / What Is Volunteering?
+- p62 0.43 Volunteering / Ways to Volunteer
+- p63 0.61 Volunteering / Abdul Sattar Edhi
+- p64 0.43 Volunteering / Why Volunteer?
+- p65 0.36 Volunteering / Skills to Share
+- p66 0.51 Volunteering / Helping in an Emergency
+- p67 0.37 Volunteering / Safe Helping
+- p68 0.71 Volunteering / Plan a Project
+- p69 0.47 Volunteering / Volunteer Maths
+- p70 0.42 Volunteering / My Volunteer Plan
+- p71 0.53 Global citizens / What Is a Global Citizen?
+- p72 0.49 Global citizens / A Connected World
+- p73 0.61 Global citizens / The United Nations
+- p74 0.55 Global citizens / Rights of the Child
+- p75 0.52 Global citizens / The Global Goals
+- p76 0.35 Global citizens / Hello, World!
+- p77 0.56 Global citizens / Respecting Cultures
+- p78 0.71 Global citizens / Small Actions, Big Change
+- p79 0.57 Global citizens / World Maths
+- p80 0.46 Global citizens / My Global Citizen Pledge
+
+## g3-computer (80 pages)
+- p1 0.35 Hardware and software / Hardware or Software?
+- p2 0.26 Hardware and software / What Is It?
+- p3 0.25 Hardware and software / Computer Jobs
+- p4 0.30 Typing and documents / Word Processor Words
+- p5 0.19 Typing and documents / Keyboard Shortcuts
+- p6 0.20 Typing and documents / Home Row
+- p7 0.30 The internet / Internet Words
+- p8 0.29 The internet / Strong Passwords
+- p9 0.23 The internet / Being Kind Online
+- p10 0.25 Making slides / Slide Words
+- p11 0.20 Making slides / Good Slides
+- p12 0.15 Making slides / Plan Slides
+- p13 0.25 Spreadsheets / Spreadsheet Words
+- p14 0.20 Spreadsheets / Read the Table
+- p15 0.19 Spreadsheets / My Table
+- p16 0.21 Loops / Repeat It
+- p17 0.10 Loops / Find the Loop
+- p18 0.04 Loops / Write a Loop
+- p19 0.21 Debugging / What Is a Bug?
+- p20 0.18 Debugging / Find the Bug
+- p21 0.20 Debugging / Fix It
+- p22 0.20 Kindness online / Kind or Unkind?
+- p23 0.14 Kindness online / What to Do
+- p24 0.04 Kindness online / Kind Message
+- p25 0.21 Digital footprint / What Is It?
+- p26 0.20 Digital footprint / Post or Not?
+- p27 0.15 Digital footprint / Think First
+- p28 0.25 Robots and AI / Robots Around Us
+- p29 0.15 Robots and AI / Smart Machines
+- p30 0.34 Robots and AI / Design a Robot
+- p31 0.40 Spreadsheets: totals / Cells, Rows and Columns
+- p32 0.23 Spreadsheets: totals / Cell Addresses
+- p33 0.46 Spreadsheets: totals / Formulas
+- p34 0.32 Spreadsheets: totals / The SUM Function
+- p35 0.41 Spreadsheets: totals / Pocket Money Tracker
+- p36 0.28 Spreadsheets: totals / Fix the Formula
+- p37 0.33 Spreadsheets: totals / Tools of a Spreadsheet
+- p38 0.26 Spreadsheets: totals / Class Survey
+- p39 0.40 Spreadsheets: totals / Plan Your Spreadsheet
+- p40 0.46 Spreadsheets: totals / My Spending Sheet
+- p41 0.43 Making a poster / What Makes a Good Poster?
+- p42 0.43 Making a poster / Purpose and Audience
+- p43 0.43 Making a poster / Parts of a Poster
+- p44 0.30 Making a poster / Fonts and Sizes
+- p45 0.48 Making a poster / Colour and Contrast
+- p46 0.36 Making a poster / Computer Tools
+- p47 0.46 Making a poster / Using Pictures Safely
+- p48 0.56 Making a poster / Steps to a Poster
+- p49 0.35 Making a poster / Poster Maths
+- p50 0.49 Making a poster / Plan My Poster
+- p51 0.40 Coding with loops and conditions / Algorithms and Sequences
+- p52 0.38 Coding with loops and conditions / What Is a Loop?
+- p53 0.39 Coding with loops and conditions / Loops in Real Life
+- p54 0.31 Coding with loops and conditions / Draw with Loops
+- p55 0.45 Coding with loops and conditions / What Is a Condition?
+- p56 0.33 Coding with loops and conditions / If Then Else
+- p57 0.34 Coding with loops and conditions / Loops or Conditions?
+- p58 0.36 Coding with loops and conditions / Run the Code
+- p59 0.49 Coding with loops and conditions / Debug It!
+- p60 0.50 Coding with loops and conditions / Design a Game
+- p61 0.48 Online research and checking sources / What Is Research?
+- p62 0.38 Online research and checking sources / Keywords
+- p63 0.53 Online research and checking sources / Reading Search Results
+- p64 0.62 Online research and checking sources / Can I Trust It?
+- p65 0.40 Online research and checking sources / Fact Check
+- p66 0.50 Online research and checking sources / Real or Fake?
+- p67 0.41 Online research and checking sources / Your Own Words
+- p68 0.56 Online research and checking sources / Research Steps
+- p69 0.37 Online research and checking sources / Safe Searching
+- p70 0.45 Online research and checking sources / My Research Project
+- p71 0.53 Cyberbullying and kindness / What Is Cyberbullying?
+- p72 0.40 Cyberbullying and kindness / Kind or Unkind?
+- p73 0.50 Cyberbullying and kindness / How Does It Feel?
+- p74 0.56 Cyberbullying and kindness / Stop, Block, Tell
+- p75 0.53 Cyberbullying and kindness / Be an Upstander
+- p76 0.41 Cyberbullying and kindness / THINK Before You Post
+- p77 0.40 Cyberbullying and kindness / Kind Words Online
+- p78 0.49 Cyberbullying and kindness / What Would You Do?
+- p79 0.54 Cyberbullying and kindness / Kindness Maths
+- p80 0.42 Cyberbullying and kindness / My Kindness Pledge
+
+## g1-computer (80 pages)
+- p1 0.30 Parts of a computer / Name the Parts
+- p2 0.30 Parts of a computer / Is It a Computer?
+- p3 0.26 Parts of a computer / Computer Words
+- p4 0.25 Mouse and keyboard / Mouse Actions
+- p5 0.20 Mouse and keyboard / Special Keys
+- p6 0.25 Mouse and keyboard / Sit Right
+- p7 0.30 Using computers / What Can We Do?
+- p8 0.20 Using computers / Screen Time
+- p9 0.36 Using computers / Draw a Computer
+- p10 0.14 Switching on and off / Steps to Start
+- p11 0.14 Switching on and off / Steps to Shut Down
+- p12 0.20 Switching on and off / Do and Don't
+- p13 0.25 Drawing on the computer / Paint Tools
+- p14 0.15 Drawing on the computer / Shapes
+- p15 0.36 Drawing on the computer / Plan a Picture
+- p16 0.14 Letters on the keyboard / Find the Letters
+- p17 0.04 Letters on the keyboard / Type My Name
+- p18 0.05 Letters on the keyboard / Capital Letters
+- p19 0.20 Caring for computers / Good Care
+- p20 0.19 Caring for computers / Why?
+- p21 0.09 Caring for computers / Computer Rules
+- p22 0.25 Devices around us / Which Device?
+- p23 0.20 Devices around us / Digital or Not?
+- p24 0.36 Devices around us / My Favourite Device
+- p25 0.19 Instructions in order / Right Order
+- p26 0.12 Instructions in order / Robot Moves
+- p27 0.15 Instructions in order / Give Instructions
+- p28 0.15 Safe internet / Ask First
+- p29 0.20 Safe internet / Private Things
+- p30 0.04 Safe internet / Safe Rules
+- p31 0.37 Typing my name / The Keyboard
+- p32 0.30 Typing my name / Special Keys
+- p33 0.20 Typing my name / Letter Rows
+- p34 0.20 Typing my name / Which Key?
+- p35 0.40 Typing my name / Steps to Type My Name
+- p36 0.31 Typing my name / Capital or Small?
+- p37 0.30 Typing my name / Sit Well
+- p38 0.35 Typing my name / Fix It
+- p39 0.09 Typing my name / Count the Keys
+- p40 0.41 Typing my name / My Name
+- p41 0.43 Simple apps on a tablet / What Is a Tablet?
+- p42 0.30 Simple apps on a tablet / Touch Moves
+- p43 0.40 Simple apps on a tablet / Which App?
+- p44 0.20 Simple apps on a tablet / Which Move?
+- p45 0.40 Simple apps on a tablet / Open a Drawing App
+- p46 0.32 Simple apps on a tablet / The Battery
+- p47 0.30 Simple apps on a tablet / Care for the Tablet
+- p48 0.26 Simple apps on a tablet / App or Not?
+- p49 0.39 Simple apps on a tablet / Tablet Sums
+- p50 0.40 Simple apps on a tablet / My Tablet Screen
+- p51 0.43 Pictures and sounds on a computer / Seeing and Hearing
+- p52 0.44 Pictures and sounds on a computer / Name the Device
+- p53 0.45 Pictures and sounds on a computer / In or Out?
+- p54 0.40 Pictures and sounds on a computer / Loud and Quiet
+- p55 0.40 Pictures and sounds on a computer / Take a Photo
+- p56 0.24 Pictures and sounds on a computer / Which Device?
+- p57 0.24 Pictures and sounds on a computer / Look After Your Ears
+- p58 0.30 Pictures and sounds on a computer / Drawing App Tools
+- p59 0.39 Pictures and sounds on a computer / Picture and Sound Sums
+- p60 0.42 Pictures and sounds on a computer / My Computer Picture
+- p61 0.40 Asking a grown-up online / Ask First
+- p62 0.40 Asking a grown-up online / Stop, Think, Ask
+- p63 0.28 Asking a grown-up online / Ask or Carry On?
+- p64 0.29 Asking a grown-up online / Who Can Help?
+- p65 0.52 Asking a grown-up online / Private Things
+- p66 0.24 Asking a grown-up online / Pop-ups and Prizes
+- p67 0.27 Asking a grown-up online / What Should I Do?
+- p68 0.26 Asking a grown-up online / Good Words to Say
+- p69 0.46 Asking a grown-up online / Screen Time Sums
+- p70 0.44 Asking a grown-up online / My Ask Card
+- p71 0.43 Coding with arrows / What Is Code?
+- p72 0.29 Coding with arrows / Arrow Words
+- p73 0.68 Coding with arrows / Robot on the Grid
+- p74 0.31 Coding with arrows / Write the Code
+- p75 0.25 Coding with arrows / Step by Step
+- p76 0.48 Coding with arrows / Find the Bug
+- p77 0.38 Coding with arrows / Say It Shorter
+- p78 0.30 Coding with arrows / Code Words
+- p79 0.35 Coding with arrows / Robot Sums
+- p80 0.44 Coding with arrows / My Robot Game
+
+## g2-geography (79 pages)
+- p1 0.25 Maps and directions / North, South, East, West
+- p2 0.30 Maps and directions / Map Key
+- p3 0.50 Maps and directions / Draw a Map
+- p4 0.30 Continents and oceans / Seven Continents
+- p5 0.43 Continents and oceans / Five Oceans
+- p6 0.30 Continents and oceans / Animals Around the World
+- p7 0.42 Provinces of Pakistan / Our Provinces
+- p8 0.20 Provinces of Pakistan / Pakistan Facts
+- p9 0.53 Provinces of Pakistan / Map of Pakistan
+- p10 0.30 Cities and landmarks / Which City?
+- p11 0.31 Cities and landmarks / Capital Cities
+- p12 0.25 Cities and landmarks / Port City
+- p13 0.31 Seasons in Pakistan / Four Seasons
+- p14 0.30 Seasons in Pakistan / What Do We Wear?
+- p15 0.26 Seasons in Pakistan / Hot and Cold Places
+- p16 0.26 Land and water / Land or Water?
+- p17 0.25 Land and water / Match the Meaning
+- p18 0.26 Land and water / In Pakistan
+- p19 0.26 Globes and maps / Globe Words
+- p20 0.25 Globes and maps / Map Symbols
+- p21 0.15 Globes and maps / Hot or Cold?
+- p22 0.25 My neighbourhood map / Places Nearby
+- p23 0.26 My neighbourhood map / Directions
+- p24 0.36 My neighbourhood map / Draw My Area
+- p25 0.26 Countries and flags / Neighbours
+- p26 0.25 Countries and flags / Capital Cities
+- p27 0.35 Countries and flags / Our Flag
+- p28 0.27 Natural wonders / Wonders of Pakistan
+- p29 0.20 Natural wonders / Facts
+- p30 0.32 Natural wonders / Postcard
+- p31 0.40 Weather maps / What Is Weather?
+- p32 0.29 Weather maps / Weather Symbols
+- p33 0.73 Weather maps / A Weather Map of Pakistan
+- p34 0.24 Weather maps / Read the Map
+- p35 0.37 Weather maps / Hot or Cold?
+- p36 0.39 Weather maps / Temperature Sums
+- p37 0.31 Weather maps / Dress for the Weather
+- p38 0.41 Weather maps / The Weather Forecast
+- p39 0.25 Weather maps / Weather in Pakistan
+- p40 0.39 Weather maps / My Weather Diary
+- p41 0.40 Mountains of Pakistan / Our High Mountains
+- p42 0.33 Mountains of Pakistan / The Tallest Peaks
+- p43 0.29 Mountains of Pakistan / Parts of a Mountain
+- p44 0.40 Mountains of Pakistan / Mountain Animals
+- p45 0.47 Mountains of Pakistan / Water from the Mountains
+- p46 0.30 Mountains of Pakistan / Life in the Mountains
+- p47 0.26 Mountains of Pakistan / Hills Across Pakistan
+- p48 0.30 Mountains of Pakistan / Mountains or Plains?
+- p49 0.39 Mountains of Pakistan / Mountain Maths
+- p50 0.45 Mountains of Pakistan / My Mountain Trip
+- p51 0.48 Rivers and lakes / Rivers of Pakistan
+- p52 0.45 Rivers and lakes / Parts of a River
+- p53 0.39 Rivers and lakes / Land of Five Rivers
+- p54 0.44 Rivers and lakes / What Is a Lake?
+- p55 0.26 Rivers and lakes / River, Lake or Sea?
+- p56 0.63 Rivers and lakes / Rivers Help Us
+- p57 0.33 Rivers and lakes / Dams on Our Rivers
+- p58 0.30 Rivers and lakes / Keep Rivers Clean
+- p59 0.39 Rivers and lakes / River Maths
+- p60 0.42 Rivers and lakes / My River Journey
+- p61 0.48 Farming in Pakistan / A Farming Country
+- p62 0.43 Farming in Pakistan / Crops We Grow
+- p63 0.45 Farming in Pakistan / Winter and Summer Crops
+- p64 0.53 Farming in Pakistan / Water for Farms
+- p65 0.40 Farming in Pakistan / From Seed to Roti
+- p66 0.30 Farming in Pakistan / Farm Animals
+- p67 0.67 Farming in Pakistan / A Farm Map
+- p68 0.30 Farming in Pakistan / Farmers Then and Now
+- p69 0.35 Farming in Pakistan / Farm Sums
+- p70 0.42 Farming in Pakistan / My Farm
+- p71 0.51 Winter around the world / Not the Same Everywhere
+- p72 0.31 Winter around the world / North and South
+- p74 0.63 Winter around the world / Winter Places
+- p75 0.30 Winter around the world / December Weather
+- p76 0.33 Winter around the world / Keeping Warm
+- p77 0.63 Winter around the world / Winter Fun
+- p78 0.30 Winter around the world / Animals in Winter
+- p79 0.35 Winter around the world / Winter Sums
+- p80 0.43 Winter around the world / Postcard from Winter
+
+## g3-history (79 pages)
+- p1 0.31 Mesopotamia / Land Between Two Rivers
+- p2 0.30 Mesopotamia / Great Inventions
+- p3 0.40 Mesopotamia / Then and Now
+- p4 0.30 Ancient China / Gifts from China
+- p5 0.25 Ancient China / China Facts
+- p6 0.36 Ancient China / The Silk Road
+- p7 0.35 Gandhara / The Land of Gandhara
+- p8 0.27 Gandhara / Gandhara Places
+- p9 0.23 Gandhara / A Museum Visit
+- p10 0.31 Allama Iqbal / Life of Iqbal
+- p11 0.25 Allama Iqbal / Iqbal's Dream
+- p12 0.26 Allama Iqbal / The Falcon
+- p13 0.26 The Pakistan Movement / Key Events
+- p14 0.35 The Pakistan Movement / 23 March 1940
+- p15 0.33 The Pakistan Movement / Leaders of the Movement
+- p16 0.35 Mehrgarh / The First Farmers
+- p17 0.25 Mehrgarh / Hunters to Farmers
+- p18 0.14 Mehrgarh / Timeline
+- p19 0.26 Ancient Rome / Roman Facts
+- p20 0.25 Ancient Rome / Rome Today
+- p21 0.34 Ancient Rome / Design an Arch
+- p22 0.35 The Silk Road / Trade Routes
+- p23 0.25 The Silk Road / What Travelled?
+- p24 0.15 The Silk Road / Trader's Diary
+- p25 0.25 Muslim scientists / Who Did What?
+- p26 0.30 Muslim scientists / Al-Biruni in Pakistan
+- p27 0.09 Muslim scientists / Be a Scientist
+- p28 0.35 Independence in 1947 / 1947
+- p29 0.15 Independence in 1947 / Then and Now
+- p30 0.15 Independence in 1947 / Ask an Elder
+- p31 0.43 The Mughal empire / Who Were the Mughals?
+- p32 0.45 The Mughal empire / The Great Mughals
+- p33 0.44 The Mughal empire / Akbar the Great
+- p34 0.36 The Mughal empire / Mughal Buildings in Pakistan
+- p35 0.46 The Mughal empire / Mughal Gardens
+- p36 0.37 The Mughal empire / Arts and Crafts
+- p37 0.41 The Mughal empire / Life at Court
+- p38 0.42 The Mughal empire / Mughal Timeline Maths
+- p39 0.71 The Mughal empire / The End of the Empire
+- p40 0.39 The Mughal empire / Be a Historian
+- p41 0.40 Sir Syed Ahmad Khan / Who Was Sir Syed?
+- p42 0.56 Sir Syed Ahmad Khan / Sir Syed's Timeline
+- p43 0.44 Sir Syed Ahmad Khan / After 1857
+- p44 0.47 Sir Syed Ahmad Khan / Aligarh College
+- p45 0.47 Sir Syed Ahmad Khan / Books for Everyone
+- p46 0.61 Sir Syed Ahmad Khan / The Aligarh Movement
+- p47 0.39 Sir Syed Ahmad Khan / Match the Facts
+- p48 0.40 Sir Syed Ahmad Khan / Then and Now
+- p49 0.35 Sir Syed Ahmad Khan / Timeline Maths
+- p50 0.39 Sir Syed Ahmad Khan / Be a Historian
+- p51 0.46 Fatima Jinnah / Who Was Fatima Jinnah?
+- p52 0.71 Fatima Jinnah / Her Timeline
+- p53 0.57 Fatima Jinnah / A Dentist
+- p54 0.43 Fatima Jinnah / Beside the Quaid
+- p55 0.47 Fatima Jinnah / Women in the Pakistan Movement
+- p56 0.55 Fatima Jinnah / Madar-e-Millat
+- p57 0.50 Fatima Jinnah / Places Named After Her
+- p58 0.39 Fatima Jinnah / Match the Facts
+- p59 0.42 Fatima Jinnah / Timeline Maths
+- p60 0.43 Fatima Jinnah / Be a Historian
+- p61 0.48 Ancient Persia / Where Was Ancient Persia?
+- p62 0.57 Ancient Persia / Cyrus the Great
+- p63 0.43 Ancient Persia / Darius and Persepolis
+- p64 0.47 Ancient Persia / Running a Big Empire
+- p65 0.56 Ancient Persia / The Royal Road
+- p66 0.53 Ancient Persia / Clever Persian Ideas
+- p67 0.55 Ancient Persia / Persia and Our Land
+- p68 0.56 Ancient Persia / The End of the Empire
+- p69 0.55 Ancient Persia / Timeline Maths
+- p70 0.42 Ancient Persia / Be a Historian
+- p71 0.54 Explorers and maps / Who Are Explorers?
+- p72 0.66 Explorers and maps / Ibn Battuta
+- p73 0.51 Explorers and maps / Al-Idrisi's Map
+- p74 0.42 Explorers and maps / Famous Explorers
+- p75 0.49 Explorers and maps / Tools for the Journey
+- p76 0.52 Explorers and maps / Old Maps and New Maps
+- p77 0.61 Explorers and maps / The Spice Routes
+- p79 0.54 Explorers and maps / Timeline Maths
+- p80 0.46 Explorers and maps / Be an Explorer
+
+## g3-geography (78 pages)
+- p1 0.35 Landforms and water / Landforms
+- p2 0.31 Landforms and water / Water Bodies
+- p3 0.20 Landforms and water / Landforms of Pakistan
+- p4 0.35 Weather and climate / Weather Words
+- p5 0.25 Weather and climate / Seasons in Pakistan
+- p6 0.25 Weather and climate / Weather Diary
+- p7 0.31 Pakistan and its neighbours / Our Neighbours
+- p8 0.26 Pakistan and its neighbours / Neighbour Facts
+- p9 0.46 Pakistan and its neighbours / Map Work
+- p10 0.40 Rivers of Pakistan / The Indus River
+- p11 0.33 Rivers of Pakistan / Rivers of Punjab
+- p12 0.30 Rivers of Pakistan / Why Rivers Matter
+- p13 0.26 Crops and resources / Crops of Pakistan
+- p14 0.25 Crops and resources / Where Is It Found?
+- p15 0.31 Crops and resources / Uses of Resources
+- p16 0.19 Mountain ranges / Three Great Ranges
+- p17 0.20 Mountain ranges / Mountain Facts
+- p18 0.09 Mountain ranges / Mountain Life
+- p19 0.19 Deserts and coasts / Deserts of Pakistan
+- p20 0.26 Deserts and coasts / The Coast
+- p21 0.20 Deserts and coasts / Desert or Coast?
+- p22 0.20 Map skills / Grid References
+- p23 0.26 Map skills / Compass Points
+- p24 0.14 Map skills / Scale
+- p25 0.25 Cities and population / Biggest Cities
+- p26 0.15 Cities and population / City Life
+- p27 0.15 Cities and population / My City
+- p28 0.25 Floods and earthquakes / Natural Disasters
+- p29 0.20 Floods and earthquakes / Stay Safe
+- p30 0.09 Floods and earthquakes / Helping After a Flood
+- p31 0.40 Climate zones of the world / Weather and Climate
+- p32 0.44 Climate zones of the world / The Equator and the Poles
+- p33 0.63 Climate zones of the world / Five Climate Zones
+- p34 0.42 Climate zones of the world / Rainforests
+- p35 0.43 Climate zones of the world / Deserts
+- p36 0.53 Climate zones of the world / Polar Lands
+- p37 0.73 Climate zones of the world / Climates of Pakistan
+- p38 0.33 Climate zones of the world / Living in Each Climate
+- p39 0.41 Climate zones of the world / Climate Graph
+- p40 0.47 Climate zones of the world / My Climate Fact File
+- p41 0.50 Natural resources of Pakistan / Gifts from Nature
+- p42 0.48 Natural resources of Pakistan / Renewable or Not?
+- p43 0.53 Natural resources of Pakistan / Water: Rivers and Dams
+- p44 0.46 Natural resources of Pakistan / Under the Ground
+- p45 0.43 Natural resources of Pakistan / The Khewra Salt Mine
+- p46 0.49 Natural resources of Pakistan / Forests
+- p47 0.66 Natural resources of Pakistan / Resource Map
+- p48 0.37 Natural resources of Pakistan / Using Resources Wisely
+- p49 0.32 Natural resources of Pakistan / Resource Maths
+- p50 0.47 Natural resources of Pakistan / Resource Fact File
+- p51 0.45 Population and cities / What Is Population?
+- p52 0.55 Population and cities / Village, Town or City?
+- p53 0.57 Population and cities / Pakistan's Biggest Cities
+- p54 0.66 Population and cities / City Map
+- p55 0.46 Population and cities / Why Do Cities Grow?
+- p56 0.37 Population and cities / City Life
+- p57 0.42 Population and cities / Busy and Empty Places
+- p58 0.34 Population and cities / Solving City Problems
+- p59 0.43 Population and cities / Population Maths
+- p60 0.43 Population and cities / My City or Village
+- p61 0.43 Pollution and the environment / What Is Pollution?
+- p62 0.42 Pollution and the environment / Kinds of Pollution
+- p63 0.57 Pollution and the environment / Smog in Our Cities
+- p64 0.51 Pollution and the environment / Air Quality
+- p65 0.43 Pollution and the environment / Who Is Harmed?
+- p66 0.56 Pollution and the environment / Reduce, Reuse, Recycle
+- p67 0.37 Pollution and the environment / Helps or Harms?
+- p69 0.43 Pollution and the environment / Pollution Maths
+- p70 0.46 Pollution and the environment / My Clean Earth Pledge
+- p71 0.51 Reading atlases / What Is an Atlas?
+- p72 0.42 Reading atlases / Parts of an Atlas Map
+- p74 0.60 Reading atlases / Continents and Oceans
+- p75 0.60 Reading atlases / Lines on the Globe
+- p76 0.72 Reading atlases / Grid References
+- p77 0.56 Reading atlases / Physical or Political?
+- p78 0.53 Reading atlases / Using the Scale
+- p79 0.53 Reading atlases / Using the Index
+- p80 0.42 Reading atlases / My Atlas Quest
+
+## g2-islamiat (30 pages)
+- p1 0.31 Allah the Creator / Allah Is One
+- p2 0.30 Allah the Creator / Blessings
+- p3 0.19 Allah the Creator / Saying Thank You
+- p4 0.33 Wudu and Salah / Steps of Wudu
+- p5 0.20 Wudu and Salah / Wudu Facts
+- p6 0.26 Wudu and Salah / Salah
+- p7 0.26 Islamic months / Months in Order
+- p8 0.26 Islamic months / Special Months
+- p9 0.20 Islamic months / The Moon
+- p10 0.29 Angels / Four Angels
+- p11 0.20 Angels / About Angels
+- p12 0.09 Angels / Good Deeds
+- p13 0.31 The Holy Prophet's childhood / Early Years
+- p14 0.20 The Holy Prophet's childhood / Good Qualities
+- p15 0.04 The Holy Prophet's childhood / Like the Holy Prophet (PBUH)
+- p16 0.26 Zakat and charity / Giving
+- p17 0.15 Zakat and charity / Ways to Give
+- p18 0.09 Zakat and charity / My Giving Box
+- p19 0.26 Hajj / Hajj Facts
+- p20 0.15 Hajj / Hajj and Eid
+- p21 0.36 Hajj / Kaaba
+- p22 0.15 Keeping promises / Promises
+- p23 0.18 Keeping promises / Trust
+- p24 0.04 Keeping promises / A Promise
+- p25 0.20 Neighbours and guests / Good Neighbours
+- p26 0.14 Neighbours and guests / Welcoming Guests
+- p27 0.04 Neighbours and guests / Help a Neighbour
+- p28 0.26 Hazrat Ibrahim (AS) / His Story
+- p29 0.15 Hazrat Ibrahim (AS) / Lessons
+- p30 0.09 Hazrat Ibrahim (AS) / Eid-ul-Adha
+
+## g3-islamiat (30 pages)
+- p1 0.34 The Holy Quran / Quran Facts
+- p2 0.25 The Holy Quran / Respecting the Quran
+- p3 0.26 The Holy Quran / Holy Books
+- p4 0.26 Prophets of Allah / First and Last
+- p5 0.26 Prophets of Allah / Stories of Prophets
+- p6 0.23 Prophets of Allah / What Prophets Taught
+- p7 0.31 Life of the Holy Prophet (PBUH) / Early Life
+- p8 0.40 Life of the Holy Prophet (PBUH) / Hijrah
+- p9 0.30 Life of the Holy Prophet (PBUH) / His Good Qualities
+- p10 0.19 Khulafa-e-Rashideen / The Four Caliphs
+- p11 0.32 Khulafa-e-Rashideen / Famous For
+- p12 0.09 Khulafa-e-Rashideen / Good Leaders
+- p13 0.26 Madinah / Hijrah to Madinah
+- p14 0.15 Madinah / Brotherhood
+- p15 0.04 Madinah / Helping New Friends
+- p16 0.31 Articles of faith / What Muslims Believe
+- p17 0.15 Articles of faith / More Beliefs
+- p18 0.09 Articles of faith / In My Words
+- p19 0.26 Jumu'ah and congregation / Friday Prayer
+- p20 0.20 Jumu'ah and congregation / Getting Ready
+- p21 0.09 Jumu'ah and congregation / Our Friday
+- p22 0.25 Rights of others / Whose Right?
+- p23 0.20 Rights of others / Fair or Unfair?
+- p24 0.04 Rights of others / Being Fair
+- p25 0.25 Patience and gratitude / Sabr and Shukr
+- p26 0.10 Patience and gratitude / What Would You Do?
+- p27 0.15 Patience and gratitude / Gratitude List
+- p28 0.26 Hazrat Khadija (RA) / Her Life
+- p29 0.20 Hazrat Khadija (RA) / Her Qualities
+- p30 0.04 Hazrat Khadija (RA) / Supporting Others
+
+## g1-islamiat (30 pages)
+- p1 0.38 Kalima and Bismillah / Kalima Tayyiba
+- p2 0.34 Kalima and Bismillah / Bismillah
+- p3 0.39 Kalima and Bismillah / Allah's Gifts
+- p4 0.31 Pillars of Islam / Five Pillars
+- p5 0.30 Pillars of Islam / Five Prayers
+- p6 0.20 Pillars of Islam / Ramadan
+- p7 0.30 Good manners / Greetings
+- p8 0.30 Good manners / Good or Not Good?
+- p9 0.09 Good manners / My Good Deed
+- p10 0.25 Allah's beautiful names / Names and Meanings
+- p11 0.20 Allah's beautiful names / Allah Gives Us
+- p12 0.36 Allah's beautiful names / Thank You, Allah
+- p13 0.25 Cleanliness / Clean Habits
+- p14 0.25 Cleanliness / Keep It Clean
+- p15 0.15 Cleanliness / My Clean Routine
+- p16 0.25 Respecting parents / Respect at Home
+- p17 0.09 Respecting parents / Ways to Help
+- p18 0.36 Respecting parents / A Card for Parents
+- p19 0.20 Truthfulness / True or Not?
+- p20 0.10 Truthfulness / Honest Choices
+- p21 0.04 Truthfulness / My Promise
+- p22 0.20 The mosque / At the Mosque
+- p23 0.25 The mosque / Mosque Words
+- p24 0.36 The mosque / Our Mosque
+- p25 0.25 Ramadan and Eid / Ramadan Words
+- p26 0.20 Ramadan and Eid / Good Deeds
+- p27 0.36 Ramadan and Eid / My Eid
+- p28 0.20 Kindness to animals / Kind or Unkind?
+- p29 0.15 Kindness to animals / Caring for Plants
+- p30 0.09 Kindness to animals / Bird Water Pot
+
+## english (29 pages)
+- p1 0.56 Alphabet / Missing Letters
+- p2 0.60 Alphabet / Capital and Small
+- p3 0.48 Alphabet / Beginning Sounds
+- p4 0.55 Alphabet / Vowel Hunt
+- p5 0.50 Vocabulary / My Classroom
+- p6 0.60 Vocabulary / Opposites
+- p7 0.35 Vocabulary / Sort the Words
+- p8 0.53 -ing verbs / Adding -ing
+- p9 0.44 -ing verbs / Choose the -ing Word
+- p10 0.64 Vocabulary / Read and Answer
+- p11 0.36 -ing verbs / Using -ing Words
+- p12 0.50 -ing verbs / What Are They Doing?
+- p13 0.25 A, an, plurals and pronouns / A or An?
+- p14 0.14 A, an, plurals and pronouns / One and Many
+- p15 0.25 A, an, plurals and pronouns / He, She, It, They
+- p16 0.26 Word families and digraphs / Word Families
+- p17 0.30 Word families and digraphs / sh, ch, th
+- p18 0.26 Word families and digraphs / ck, ll, ss, ff
+- p19 0.45 Rhyming poems / Rain
+- p20 0.48 Rhyming poems / Two Little Dicky Birds
+- p21 0.39 Rhyming poems / Rhyming Pairs
+- p22 0.32 Read and answer / Ali's Kite
+- p23 0.38 Read and answer / The Thirsty Crow
+- p24 0.36 Read and answer / First, Next, Last
+- p25 0.14 Sentences about me / Fix the Sentence
+- p26 0.25 Sentences about me / All About Me
+- p27 0.28 Sentences about me / Picture Story
+- p33 0.69 Writing practice / Story: The Red Kite
+- p34 0.69 Writing practice / Story: Eid Day
+
+## urdu (24 pages)
+- p1 0.41 چھوٹی اشکال / حروف کی چھوٹی اشکال
+- p2 0.34 چھوٹی اشکال / حروف جوڑ کر لفظ بنائیں
+- p3 0.48 چھوٹی اشکال / لفظ توڑ کر لکھیں
+- p4 0.51 شرارتی نو / شرارتی نو
+- p5 0.61 شرارتی نو / شرارتی نو والے لفظ
+- p6 0.58 مصوّتے / زبر، زیر، پیش
+- p7 0.34 مصوّتے / اعراب کے مطابق لفظ
+- p8 0.37 مصوّتے / لمبی آوازیں: ا، و، ی
+- p9 0.52 بصری الفاظ / بصری الفاظ
+- p10 0.56 بصری الفاظ / صحیح لفظ چنیں
+- p11 0.68 شرارتی نو / لفظوں میں شرارتی حروف
+- p12 0.52 بصری الفاظ / مزید بصری الفاظ
+- p13 0.20 واحد اور جمع / جمع لکھیں
+- p14 0.45 واحد اور جمع / ایک یا بہت؟
+- p15 0.22 واحد اور جمع / جملہ مکمل کریں
+- p16 0.59 نظم: بچے کی دعا / نظم پڑھیں
+- p17 0.28 نظم: بچے کی دعا / مشکل الفاظ
+- p18 0.20 نظم: بچے کی دعا / متضاد
+- p19 0.34 کہانی پڑھیں / پیاسا کوا
+- p20 0.30 کہانی پڑھیں / صحیح یا غلط
+- p21 0.20 کہانی پڑھیں / ترتیب
+- p22 0.13 جملے بنائیں / لفظ جوڑیں
+- p23 0.30 جملے بنائیں / خالی جگہ
+- p24 0.13 جملے بنائیں / اپنا جملہ
+
+## g3-english (11 pages)
+- p40 0.68 Adverbs and adverbials / Write with Adverbials
+- p50 0.48 Figurative language / Write with Figurative Language
+- p85 0.73 Writing practice / Story: The Honest Woodcutter
+- p86 0.73 Writing practice / Story: The Ant and the Grasshopper
+- p128 0.67 Apostrophes and commas / Topic Test: Apostrophes and Commas (1)
+- p129 0.70 Apostrophes and commas / Topic Test: Apostrophes and Commas (2)
+- p134 0.70 Direct speech / Topic Test: Direct Speech (2)
+- p139 0.65 Synonyms, antonyms and homophones / Topic Test: Word Pairs (2)
+- p154 0.65 Adverbs and adverbials / Topic Test: Adverbs and Adverbials (2)
+- p159 0.74 Figurative language / Topic Test: Figurative Language (2)
+- p160 0.72 Figurative language / Word Mat: Figurative Language
+
+## g3-science (7 pages)
+- p73 0.74 Earth and the Moon / Light or Reflected Light?
+- p93 0.71 The human body / Topic Test: The Human Body (1)
+- p94 0.70 The human body / Topic Test: The Human Body (2)
+- p98 0.69 Forces and magnets / Topic Test: Forces and Magnets (1)
+- p103 0.62 States of matter / Topic Test: States of Matter (1)
+- p104 0.55 States of matter / Topic Test: States of Matter (2)
+- p109 0.65 Life cycles / Topic Test: Life Cycles (2)
+
+## g1-english (2 pages)
+- p116 0.69 Writing practice / Story: The Thirsty Crow
+- p117 0.69 Writing practice / Story: A Trip to the Zoo
+
+## nursery-english (2 pages)
+- p86 0.61 Writing practice / Capital Letter Z and My Name
+- p90 0.65 Writing practice / Story: My Cat
+
+## kg-english (2 pages)
+- p144 0.56 Capital and small letters / Topic Test: Capital and Small (2)
+- p148 0.70 Naming and doing words / Topic Test: Naming and Doing (1)
+
+## kg-urdu (2 pages)
+- p115 0.69 نظم: ہماری گائے / آسان مشق ★: ہماری گائے
+- p132 0.68 آسان متضاد / جانچ: آسان متضاد (۱)
+
+## g2-english (1 pages)
+- p85 0.73 Writing practice / Story: The Lion and the Mouse
+
+## g2-maths (1 pages)
+- p90 0.72 Practice paper / Maths Practice Paper (4)
+
+## g2-science (1 pages)
+- p84 0.72 Practice paper / Science Practice Paper (4)
 

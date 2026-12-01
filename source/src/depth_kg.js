@@ -3209,3 +3209,209 @@ DEPTH.push(({addPages})=>{const S='kg-gk';
    BK(['food','fruit','vegetable','milk','egg','roti','breakfast','lunch','dinner','healthy']),
    DR('Draw a fruit and a vegetable.',100))]);
 });
+
+/* D80: KG General Knowledge topics 13 to 15 (Clothes for each season; Places in our town; Winter animals and birds).
+   Same method as D79: top up old pages by page number (checked by title), then Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat.
+   Also tops up four D79 pages that were just under 0.75 (no new marks). Match blocks: the right column is written in answer order. */
+DEPTH.push(({addPages})=>{const S='kg-gk';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Draw a smiley face or write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const SW=['summer','winter'],HC=['hot day','cold day'],GN=['good','not good'],WIN=['sleeps all winter','flies away','grows thick fur'];
+
+ /* ---- D79 pages just under 0.75 ---- */
+ mo(133,'Topic Test: Festivals (1)',DR('Draw and colour a kite for Basant. (no marks)',80));
+ mo(138,'Topic Test: Birds and Insects (1)',DR('Draw and colour a butterfly. (no marks)',60));
+ mo(140,'Word Mat: Birds and Insects',NO('<b>Did you know?</b><br>A bee does a little dance to tell the other bees where to find flowers.'));
+ mo(143,'Topic Test: Our Solar System (1)',DR('Draw and colour the Sun and Saturn. (no marks)',80));
+
+ /* ---- Topic 13: Clothes for each season ---- */
+ mo(51,'Weather and Clothes',
+  CH('Circle the right word.',[['In summer we wear ... clothes.',['light','thick'],0],['In winter we wear ... clothes.',['warm','thin'],0],['On a rainy day we wear a ...',['raincoat','swimsuit'],0]]),
+  NO('<b>Did you know?</b><br>Light colours like white keep us cooler in the hot sun. Dark colours soak up the heat.'));
+ mo(52,'Name the Clothes',
+  CN(['coat','gloves','scarf','socks'],'coat · gloves · scarf · socks','Warm clothes'),
+  CP('Hot day or cold day? Circle.',[['shorts','shorts',0],['gloves','gloves',1],['sunglasses','sunglasses',0],['scarf','scarf',1],['thong-sandal','sandals',0],['coat','coat',1]],HC),
+  F('Write the missing letter.',['c{{a}}p','co{{a}}t','s{{o}}cks','sc{{a}}rf'],2));
+ mo(53,'What Should I Wear?',
+  CN(['sun','cloud-with-rain','wind-face','cloud-with-snow'],'Look at the sky before you get dressed. Sunny: wear light clothes and a cap. Windy: wear a jacket. Rainy: wear a raincoat. Snowy: wear a thick coat, gloves and boots.','Look at the weather'),
+  CP('What should I take? Circle.',[['sun','a sunny day',0],['cloud-with-rain','a rainy day',1],['cloud-with-snow','a snowy day',2],['beach-with-umbrella','a hot day at the beach',0]],['a cap','an umbrella','gloves']),
+  WR('Look outside today. Write.',['Today it is ______________. I am wearing ______________.']));
+ mo(54,'Cotton and Wool',
+  CN(['ewe','scissors','socks'],'Wool is cut from a sheep. It does not hurt the sheep: the wool grows back, like our hair. The wool is spun into yarn and knitted into sweaters, socks and shawls.','From sheep to sweater'),
+  CH('Circle.',[['Wool comes from a ...',['sheep','hen'],0],['Cotton is ...',['thin and light','thick and heavy'],0],['A woolly shawl keeps us ...',['warm','wet'],0]]),
+  NO('<b>Did you know?</b><br>Cotton grows on a plant. Farmers in Punjab and Sindh grow lots of cotton.'));
+ mo(55,'Summer or Winter?',
+  CN(['sun','t-shirt','shorts','snowflake','coat'],'Summer: T-shirt, shorts, sandals, sunhat. Winter: coat, sweater, gloves, shawl, woolly hat.','Summer clothes, winter clothes'),
+  CP('Summer or winter? Circle.',[['t-shirt','T-shirt',0],['coat','coat',1],['sunglasses','sunglasses',0],['gloves','gloves',1],['shorts','shorts',0],['scarf','scarf',1]],SW));
+ mo(56,'Pick the Right One',
+  CN(['umbrella-with-rain-drops','sunglasses','gloves','hiking-boot'],'umbrella: keeps the rain off · sunglasses: protect our eyes · gloves: keep our hands warm · boots: keep our feet dry','What is it for?'),
+  MA('Draw a line.',['umbrella','sunglasses','gloves','boots'],['keeps the rain off','protect our eyes from bright sun','keep our hands warm','keep our feet dry in snow']),
+  CH('Which one is silly? Circle it.',[['On a hot day ...',['a T-shirt','a thick coat'],1],['In the snow ...',['boots','sandals'],1],['In the rain ...',['a raincoat','sunglasses'],1]]));
+ mo(57,'A Trip to Murree',
+  CH('Circle.',[['Where did Sana go?',['Murree','Karachi'],0],['What was the weather like?',['cold and snowy','hot and sunny'],0],['What did Sana take for her hands?',['gloves','socks'],0]]),
+  NO('<b>Did you know?</b><br>Murree is a hill town near Islamabad. It is high up in the hills, so it is cold and it often snows in winter.'),
+  WR('What would you pack for Murree? Write.',['I would pack ______________ and ______________.']));
+ mo(58,'Getting Dressed',
+  CN(['sunrise','socks','coat'],'On a cold morning we get dressed in order. Vest and shirt first, then a sweater, then socks and shoes, and a coat last of all.','Getting dressed'),
+  CH('What goes on first? Circle.',[['',['socks','shoes'],0],['',['shirt','coat'],0],['',['vest','sweater'],0]]));
+ mo(59,'Clothes Sums',
+  WP('More clothes sums.',['Ammi buys 2 caps for Ali and 2 for Hira. That is {{4}} caps.','There are 8 socks on the line. 3 fall down. {{5}} are still on the line.','A coat has 5 buttons. 1 is lost. Now it has {{4}} buttons.','Dada has 4 shawls. He gives 1 to Nani. He has {{3}} shawls left.']),
+  F('Count the pairs.',['2 gloves make {{1}} pair.','4 socks make {{2}} pairs.','6 shoes make {{3}} pairs.'],1));
+ mo(60,'Dress for a Season',
+  CH('Circle what you would wear.',[['in summer',['a cotton kurta','a woolly hat'],0],['in winter',['a sweater','shorts'],0],['in the rain',['a raincoat','sunglasses'],0]]),
+  BK(['T-shirt','coat','scarf','cap','gloves','sandals']),
+  NO('<b>Talk about it</b><br>What do you wear to school in winter? What do you wear at home in summer?'));
+ addPages(S,'Clothes for each season',[
+  pg('Clothes Warm-up ★','Start here if clothes words are new. Open the cupboard together and name the clothes.','Name clothes for hot and cold days with help.',
+   CN(['t-shirt','coat','billed-cap','socks'],'T-shirt · coat · cap · socks','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['t-shirt','{{T}}-shirt'],['coat','{{c}}oat'],['socks','{{s}}ocks'],['gloves','{{g}}loves']],2),
+   CP('B. Hot day or cold day? Circle.',[['shorts','shorts',0],['coat','coat',1],['sunglasses','sunglasses',0],['gloves','gloves',1]],HC),
+   DR('C. Draw yourself in your coat.',120)),
+  pg('Clothes Challenge ★★★','A grown-up reads each question. Think carefully.','Choose clothes for the weather and know cotton and wool.',
+   CH('A. Which one does not belong? Circle it.',[['winter clothes',['coat','gloves','shorts'],2],['summer clothes',['T-shirt','sandals','scarf'],2],['a rainy day',['umbrella','raincoat','sunglasses'],2]]),
+   CH('B. What am I? Circle.',[['I keep your hands warm.',['gloves','socks'],0],['I am made from sheep\'s wool.',['a sweater','a T-shirt'],0],['I keep the rain off your head.',['an umbrella','a cap'],0],['I protect your eyes from the bright sun.',['sunglasses','a scarf'],0]]),
+   CH('C. True or false? Circle.',[['Wool keeps us warm.',0],['We wear gloves in hot summer.',1],['Cotton is light and cool.',0],['We wear boots in the snow.',0]],TF),
+   WP('D. Listen and count.',['Ali has 3 pairs of socks. That is {{6}} socks.','There are 7 coats on the hooks. 2 children take theirs. {{5}} coats are left.'])),
+  pg('Topic Test: Clothes for Each Season (1)','A grown-up reads each question and marks the test out of 20.','Check summer and winter clothes and clothes for the weather.',
+   SC(20,10,16),
+   CP('1. Summer or winter? Circle. (6 marks)',[['t-shirt','T-shirt',0],['coat','coat',1],['shorts','shorts',0],['gloves','gloves',1],['thong-sandal','sandals',0],['scarf','scarf',1]],SW),
+   MA('2. Draw a line. (4 marks)',['It is hot and sunny.','It is raining.','It is snowing.','It is windy.'],['a cap','an umbrella','boots and gloves','a jacket']),
+   DR('Draw and colour a woolly hat. (no marks)',80)),
+  pg('Topic Test: Clothes for Each Season (2)','Add up your marks from both pages.','Check cotton, wool and getting dressed.',
+   CH('3. Circle. (4 marks)',[['Wool comes from a ...',['sheep','cow'],0],['Cotton keeps us ...',['cool','wet'],0],['We put on socks before ...',['shoes','a vest'],0],['A woolly shawl keeps us ...',['warm','cold'],0]]),
+   CH('4. True or false? Circle. (4 marks)',[['We wear gloves on our hands.',0],['We wear shorts in the snow.',1],['Sunglasses protect our eyes.',0],['A raincoat keeps us dry.',0]],TF),
+   DR('5. Draw what you wear on a rainy day. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Clothes for Each Season','Keep this mat on the table. Point to each picture and say the word.','Know clothes for each season and what they are made of.',
+   CN(['t-shirt','shorts','billed-cap','sunglasses','thong-sandal'],'T-shirt · shorts · cap · sunglasses · sandals','Summer clothes'),
+   CN(['coat','scarf','gloves','socks','hiking-boot'],'coat · scarf · gloves · socks · boots','Winter clothes'),
+   NO('<b>Weather and clothes</b><br>sunny: cap and light clothes · rainy: raincoat and umbrella · windy: jacket · snowy: coat, gloves and boots'),
+   NO('<b>Cloth</b><br>Cotton grows on a plant. It is thin and cool. Wool comes from sheep. It is thick and warm.'),
+   BK(['clothes','summer','winter','rainy','cotton','wool','coat','gloves','scarf','cap']),
+   DR('Draw your favourite clothes.',100))]);
+
+ /* ---- Topic 14: Places in our town ---- */
+ mo(61,'Our Town',
+  CP('Why do we go here? Circle.',[['school','school',0],['hospital','hospital',1],['national-park','park',2],['convenience-store','shop',3]],['to learn','to get well','to play','to buy things']));
+ mo(62,'Name the Place',
+  CP('Where am I? Circle.',[['books','I read books here.',0],['syringe','I get an injection here.',1],['shopping-cart','I push a trolley here.',2],['playground-slide','I go down the slide here.',3]],['library','hospital','shop','park']),
+  F('Write the missing letter.',['sch{{o}}ol','sh{{o}}p','p{{a}}rk','b{{a}}nk'],2));
+ mo(63,'Who Works Here?',
+  CN(['teacher','health-worker','firefighter','police-officer'],'Many helpers work in our town. A teacher works at school. Doctors and nurses work at the hospital. Firefighters work at the fire station. Police officers keep us safe.','Helpers in our town'),
+  CH('Who am I? Circle.',[['I sell fruit and vegetables.',['a shopkeeper','a pilot'],0],['I bring letters to your house.',['a postman','a farmer'],0],['I drive the bus.',['a bus driver','a cook'],0]]),
+  WP('Listen and count.',['3 doctors and 2 nurses work at the hospital. That is {{5}} helpers.']));
+ mo(64,'Where Do We Go?',
+  CP('Where do we go? Circle.',[['envelope','to post a letter',0],['money-bag','to keep money safe',1],['train','to catch a train',2]],['post office','bank','station']),
+  CH('True or false? Circle.',[['We catch a train at the bank.',1],['We post letters at the post office.',0],['We keep money safe at the bank.',0],['We buy stamps at the park.',1]],TF));
+ mo(65,'Places and Things',
+  CN(['books','stethoscope','shopping-cart'],'Each place has its own things. A school has books and desks. A hospital has beds and medicine. A shop has shelves and trolleys.','Things in places'),
+  MA('Draw a line.',['swings and slides','stamps and letters','trains and tickets','bread and milk'],['park','post office','station','shop']),
+  CH('Which one does not belong? Circle it.',[['at school',['books','pencils','a fire engine'],2],['at the park',['swings','a slide','a stethoscope'],2]]));
+ mo(66,'Getting There',
+  CP('How do they go? Circle.',[['bus','Ali goes to school in a ...',0],['auto-rickshaw','Ammi goes to the shop in a ...',1],['bicycle','Bilal rides to the park on a ...',2]],['bus','rickshaw','bicycle']),
+  CH('Road safety. Circle.',[['We cross the road at the ...',['zebra crossing','middle of the road'],0],['A red light means ...',['stop','go'],0],['When we cross, we hold a grown-up\'s ...',['hand','bag'],0]]));
+ mo(67,'Sort the Places',
+  CN(['school','national-park','hospital'],'Some places help us learn: school and library. Some places are for play: park and stadium. Some places help us when we need help: hospital, police station and fire station.','Why we go'),
+  CP('Learn, play or get help? Circle.',[['books','library',0],['stadium','stadium',1],['police-car','police station',2],['school','school',0],['playground-slide','park',1],['ambulance','hospital',2]],['to learn','to play','to get help']));
+ mo(68,'Read the Map',
+  CH('More map questions. Circle.',[['What is next to the Bank?',['Post office','Park'],0],['What is above the Park?',['School','Station'],0],['What is in the top right corner?',['Mosque','Station'],0]]));
+ mo(69,'Town Sums',
+  WP('More town sums.',['A bus has 6 people. 3 more get on. Now there are {{9}} people.','There are 10 letters at the post office. The postman takes 4. {{6}} are left.','Ali buys 2 eggs and 3 apples at the shop. That is {{5}} things.','There are 4 cars at the petrol pump. 1 drives away. {{3}} cars are left.']),
+  DR('Draw 5 houses in a row.',90));
+ mo(70,'My Town',
+  CH('Where would you go? Circle.',[['I have a toothache.',['the dentist','the park'],0],['I want to buy a toy.',['the shop','the post office'],0],['There is a fire!',['call the fire station','go to the bank'],0]]),
+  BK(['town','school','hospital','park','shop','bank','station','road']),
+  WR('Write.',['I live in ______________.']));
+ addPages(S,'Places in our town',[
+  pg('Town Warm-up ★','Start here if these words are new. Name the places you pass on the way to school.','Name places in town with help.',
+   CN(['house','school','hospital','convenience-store'],'house · school · hospital · shop','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['school','{{s}}chool'],['house','{{h}}ouse'],['bank','{{b}}ank'],['national-park','{{p}}ark']],2),
+   MA('B. Draw a line.',['school','hospital','park'],['learn','get well','play']),
+   DR('C. Draw your house.',120)),
+  pg('Town Challenge ★★★','A grown-up reads each question. Think carefully.','Know what each place is for and who works there.',
+   CH('A. Which one does not belong? Circle it.',[['places to learn',['school','library','petrol pump'],2],['things at a hospital',['bed','stethoscope','swing'],2],['people at school',['teacher','pupil','pilot'],2]]),
+   CH('B. Where am I? Circle.',[['I am full of books to borrow.',['a library','a bank'],0],['Trains stop here.',['a station','a shop'],0],['You buy stamps here.',['a post office','a park'],0],['Fire engines wait here.',['a fire station','a school'],0]]),
+   CH('C. True or false? Circle.',[['A doctor works at a hospital.',0],['We keep money at the park.',1],['We cross at a zebra crossing.',0],['A postman brings letters.',0]],TF),
+   WP('D. Listen and count.',['On my road there are 4 houses and 3 shops. That is {{7}} places.','A town has 2 parks and 2 schools. That is {{4}} places.'])),
+  pg('Topic Test: Places in Our Town (1)','A grown-up reads each question and marks the test out of 20.','Check places in town and who works there.',
+   SC(20,10,16),
+   CH('1. Why do we go here? Circle. (6 marks)',[['school',0],['hospital',1],['park',2],['library',0],['clinic',1],['playground',2]],['to learn','to get well','to play']),
+   MA('2. Draw a line. (4 marks)',['teacher','doctor','firefighter','police officer'],['school','hospital','fire station','police station']),
+   DR('Draw and colour a fire engine. (no marks)',150)),
+  pg('Topic Test: Places in Our Town (2)','Add up your marks from both pages.','Check more places and road safety.',
+   CH('3. Circle. (4 marks)',[['We post letters at the ...',['post office','bank'],0],['We catch a train at the ...',['station','shop'],0],['We keep money safe at the ...',['bank','park'],0],['We buy milk at the ...',['shop','school'],0]]),
+   CH('4. True or false? Circle. (4 marks)',[['A red light means stop.',0],['We play in the road.',1],['We cross at a zebra crossing.',0],['Doctors work at the fire station.',1]],TF),
+   DR('5. Draw your favourite place in town. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Places in Our Town','Keep this mat on the table. Point to each picture and say the word.','Know places in town, who works there and how we get there.',
+   CN(['house','school','hospital','mosque','national-park'],'house · school · hospital · mosque · park','Places'),
+   CN(['convenience-store','post-office','bank','station','bus-stop'],'shop · post office · bank · station · bus stop','More places'),
+   NO('<b>Who works where?</b><br>teacher: school · doctor and nurse: hospital · firefighter: fire station · police officer: police station · shopkeeper: shop · postman: post office'),
+   NO('<b>Getting around</b><br>walk · bicycle · rickshaw · bus · car · train. Cross at the zebra crossing. Red means stop, green means go.'),
+   BK(['town','place','road','school','hospital','park','shop','bank','station','map']),
+   DR('Draw a map of your street.',100))]);
+
+ /* ---- Topic 15: Winter animals and birds ---- */
+ mo(71,'Keeping Warm',
+  CP('How does it keep warm? Circle.',[['ewe','sheep',0],['polar-bear','polar bear',0],['duck','duck',1],['penguin','penguin',1]],['thick fur or wool','feathers']),
+  CH('Circle.',[['A bear has thick ...',['fur','scales'],0],['A bird fluffs up its ...',['feathers','legs'],0],['Penguins stand close together to keep ...',['warm','wet'],0]]));
+ mo(72,'Sleeping Through Winter',
+  CH('True or false? Circle.',[['Hibernation is a long winter sleep.',0],['Bears sleep in a safe den.',0],['Cows hibernate.',1]],TF),
+  NO('<b>Getting ready</b><br>Before winter a bear eats lots of food and gets fat. The fat keeps it going while it sleeps.'));
+ mo(73,'Birds That Travel',
+  CN(['swan','duck','eagle'],'Many birds that visit Pakistan in winter come from cold Siberia, far to the north. They rest on lakes and wetlands in Sindh and Punjab.','Winter visitors'),
+  WP('Listen and count.',['10 cranes land on the lake. 4 fly on. {{6}} cranes stay.','2 ducks swim. 5 more land. That is {{7}} ducks.']));
+ mo(74,'Snow Animals',
+  CN(['polar-bear','penguin','leopard','goat'],'Some animals live where it snows a lot. The polar bear and the penguin live in icy lands. The snow leopard and the markhor live high in the snowy mountains of Pakistan.','Animals of snow and ice'),
+  CP('Where does it live? Circle.',[['polar-bear','polar bear',0],['penguin','penguin',0],['leopard','snow leopard',1],['goat','markhor',1]],['icy lands','snowy mountains']),
+  NO('<b>Did you know?</b><br>The markhor is the national animal of Pakistan.'));
+ mo(75,'How Do They Stay Warm?',
+  CP('How does it stay warm? Circle.',[['frog','frog',2],['ewe','sheep',0],['owl','owl',1],['fox','fox',0]],['thick fur or wool','fluffy feathers','sleeps all winter']),
+  CH('True or false? Circle.',[['Animals buy coats in winter.',1],['Fur keeps animals warm.',0],['Ducks have waterproof feathers.',0]],TF));
+ mo(76,'Storing Food',
+  CN(['honeybee','honey-pot','mouse'],'Other animals save food too. Bees store honey in their hive to eat in winter. Some mice store seeds in their burrow.','More food savers'),
+  CH('True or false? Circle.',[['Bees store honey for winter.',0],['There is lots of food in winter.',1],['Squirrels hide nuts in autumn.',0]],TF));
+ mo(77,'Sort the Animals',
+  CP('What does it do in winter? Circle.',[['hedgehog','hedgehog',0],['swan','swan',1],['wolf','wolf',2],['frog','frog',0]],WIN),
+  CH('Which one does not belong? Circle it.',[['sleep all winter',['bear','hedgehog','duck'],2],['fly away',['crane','duck','wolf'],2]]));
+ mo(78,'Helping Birds in Winter',
+  CN(['bird','sheaf-of-rice','potable-water','nest-with-eggs'],'Winter is hard for birds. Food is hard to find and water can freeze. We can help: put out grain and clean water, and never disturb a nest.','Helping birds'),
+  CP('Good for birds? Circle.',[['sheaf-of-rice','grain on the roof',0],['potable-water','a bowl of clean water',0],['nest-with-eggs','taking eggs from a nest',1],['cat','letting a cat chase birds',1]],GN),
+  DR('Draw a bird drinking from a water bowl.',110));
+ mo(79,'Winter Animal Sums',
+  WP('More winter sums.',['A penguin has 2 eggs. Another penguin has 1 egg. That is {{3}} eggs.','8 swans are on the lake. 4 fly away. {{4}} swans are left.','A polar bear catches 2 fish, then 3 more. It has {{5}} fish.','6 birds drink at the bowl. 1 more comes. Now {{7}} birds drink.']),
+  DR('Draw 5 snowflakes.',90));
+ mo(80,'My Winter Animal',
+  CH('Circle.',[['A long winter sleep is called ...',['hibernation','a holiday'],0],['Birds that fly to warm places ...',['travel','hide'],0],['A squirrel hides ... for winter.',['nuts','toys'],0]]),
+  BK(['winter','fur','feathers','fat','hibernate','nest','snow','cold']),
+  NO('<b>Talk about it</b><br>Which winter animal do you like best? How does it keep warm?'));
+ addPages(S,'Winter animals and birds',[
+  pg('Winter Animals Warm-up ★','Start here if these words are new. Look at animal pictures together and talk about fur and feathers.','Name winter animals and how they keep warm with help.',
+   CN(['polar-bear','penguin','duck','bear'],'polar bear · penguin · duck · bear','Look and say'),
+   FP('A. Say the word. Trace the first letter.',[['bear','{{b}}ear'],['duck','{{d}}uck'],['fox','{{f}}ox'],['penguin','{{p}}enguin']],2),
+   CP('B. Fur or feathers? Circle.',[['polar-bear','polar bear',0],['duck','duck',1],['fox','fox',0],['owl','owl',1]],['fur','feathers']),
+   DR('C. Draw a bear asleep in its den.',120)),
+  pg('Winter Animals Challenge ★★★','A grown-up reads each question. Think carefully.','Explain how animals and birds get through the winter.',
+   CH('A. Which one does not belong? Circle it.',[['have feathers',['duck','penguin','fox'],2],['sleep all winter',['bear','hedgehog','crane'],2],['live in snow and ice',['polar bear','penguin','camel'],2]]),
+   CH('B. What am I? Circle.',[['I sleep all winter in a den.',['a bear','a duck'],0],['I am a bird. I swim in icy seas but I cannot fly.',['a penguin','a crane'],0],['I hide nuts in autumn.',['a squirrel','a polar bear'],0],['I am the national animal of Pakistan.',['the markhor','the lion'],0]]),
+   CH('C. True or false? Circle.',[['Some birds fly to Pakistan in winter.',0],['Hibernation is a long sleep.',0],['A polar bear has thin fur.',1],['Animals wear coats from shops.',1]],TF),
+   WP('D. Listen and count.',['A squirrel hides 5 nuts. It finds 3 in winter. {{2}} nuts are still hidden.','4 swans and 4 ducks rest on the lake. That is {{8}} birds.'])),
+  pg('Topic Test: Winter Animals and Birds (1)','A grown-up reads each question and marks the test out of 20.','Check what animals do in winter and how they keep warm.',
+   SC(20,10,16),
+   CH('1. What does it do in winter? Circle. (6 marks)',[['bear',0],['duck',1],['wolf',2],['hedgehog',0],['swan',1],['fox',2]],['sleeps','flies away','grows fur']),
+   MA('2. Draw a line. (4 marks)',['sheep','duck','polar bear','squirrel'],['thick wool','waterproof feathers','thick white fur','hides nuts']),
+   DR('Draw and colour a penguin. (no marks)',100)),
+  pg('Topic Test: Winter Animals and Birds (2)','Add up your marks from both pages.','Check winter words and helping birds.',
+   CH('3. Circle. (4 marks)',[['A long winter sleep is called ...',['hibernation','a holiday'],0],['A squirrel collects nuts in ...',['autumn','winter'],0],['The markhor lives in the ...',['mountains','sea'],0],['A penguin has ...',['feathers','fur'],0]]),
+   CH('4. Good for birds in winter? Circle. (4 marks)',[['a bowl of clean water',0],['grain on the roof',0],['chasing birds',1],['taking eggs from a nest',1]],GN),
+   DR('5. Draw a winter animal keeping warm. (2 marks)',140),
+   HOW),
+  pg('Word Mat: Winter Animals and Birds','Keep this mat on the table. Point to each picture and say the word.','Know winter animals, winter birds and ways to keep warm.',
+   CN(['polar-bear','penguin','leopard','goat'],'polar bear · penguin · snow leopard · markhor','Animals of snow and ice'),
+   CN(['bear','hedgehog','frog'],'bear · hedgehog · frog','They sleep all winter'),
+   CN(['duck','swan'],'ducks · cranes · swans','Birds that travel'),
+   NO('<b>Ways to keep warm</b><br>thick fur · wool · fluffy feathers · a layer of fat · sleeping in a den · huddling together'),
+   BK(['winter','cold','snow','fur','feathers','fat','hibernate','travel','den','nest']),
+   DR('Draw your favourite winter animal.',90))]);
+});

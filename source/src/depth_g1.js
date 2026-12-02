@@ -4376,3 +4376,198 @@ DEPTH.push(({addPages})=>{const S='social';
    BK(['school','teacher','principal','library','playground','rules','share','learn']),
    DR('Draw your school.',110))]);
 });
+
+/* D82: Grade 1 Social Studies topics 5 to 8 (Community helpers; Pakistan, my country; Road safety; Maps and directions).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const SN=['safe','not safe'],DIR=['North','South','East','West'];
+ const TOWN={t:'map',rows:['bread:Bakery|mosque:Mosque|national-park:Park','school:School|house:My house|hospital:Hospital','convenience-store:Shop|fire-engine:Fire station|crocodile:Zoo']};
+
+ /* ---- Topic 5: Community helpers ---- */
+ mo(14,'Who Helps Us?',
+  CN(['health-worker','police-officer','firefighter','farmer'],'Community helpers are people whose work helps everyone around us. Every job is important.','Helpers'),
+  FP('Who is it? Use the words in the box.',[['health-worker','I make sick people well. I am a {{doctor}}.'],['firefighter','I put out fires. I am a {{firefighter}}.'],['farmer','I grow wheat and rice. I am a {{farmer}}.'],['cook','I cook food for people. I am a {{cook}}.']],2),
+  BK(['doctor','firefighter','farmer','cook']),
+  WR('Which helper would you like to be? Why?',['I would like to be a ______________ because ______________.']));
+ mo(15,'Where Do They Work?',
+  CN(['hospital','school','post-office','fire-engine'],'Helpers work in different places: a hospital, a school, a post office, a fire station, a farm or a shop.','Places of work'),
+  CP('Where does this helper work? Circle.',[['health-worker','doctor',0],['farmer','farmer',1],['woman-teacher','teacher',2],['firefighter','firefighter',3]],['hospital','farm','school','fire station']));
+ mo(16,'Thank You, Helpers',
+  CN(['clapping-hands','red-heart'],'We say thank you to helpers. We are polite to sweepers, guards, drivers and shopkeepers too.','Respect every helper'),
+  CH('Kind or not kind? Circle.',[['Saying thank you to the postman.',0],['Making fun of the sweeper.',1],['Giving water to a worker on a hot day.',0],['Throwing litter after the street is swept.',1]],['kind','not kind']),
+  DR('Draw a helper you saw this week.',120));
+ addPages(S,'Community helpers',[
+  pg('Community Helpers Warm-up ★','Start here if this topic is new. Talk about helpers you see every day.','Name helpers and say what they do.',
+   CN(['health-worker','police-officer'],'A doctor helps us when we are ill. A police officer keeps us safe.','Two helpers'),
+   CP('A. Who is it? Circle.',[['health-worker','',0],['police-officer','',1],['farmer','',2],['firefighter','',3]],['doctor','police officer','farmer','firefighter']),
+   MA('B. Match the helper to the job. Write the letter in the box.',['doctor','farmer','teacher'],['makes sick people well','grows food','teaches children']),
+   DR('C. Draw a helper.',90)),
+  pg('Community Helpers Challenge ★★★','Read each question on your own first. A grown-up can help.','Work out which helper is needed and explain why every job matters.',
+   CH('A. True or false? Circle.',[['A pilot flies an aeroplane.',0],['A farmer puts out fires.',1],['We call 1122 for Rescue.',0],['Only some jobs are important.',1],['A sweeper keeps our streets clean.',0]],TF),
+   CH('B. Who is the odd one out? Circle it.',[['',['doctor','nurse','pilot'],2],['',['baker','farmer','firefighter'],2],['',['hospital','fire station','swing'],2]]),
+   CH('C. Who do we need? Circle.',[['The kitchen is on fire.',['firefighter','baker'],0],['My tooth hurts.',['dentist','pilot'],0],['A letter must go to Nani.',['postman','farmer'],0],['The car will not start.',['mechanic','teacher'],0]]),
+   WR('D. What would happen if there were no farmers?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Community Helpers (1)','A grown-up reads the instructions and marks the test out of 20.','Check helpers and their jobs.',
+   SC(20,10,16),
+   MA('1. Match the helper to the job. Write the letter in the box. (6 marks)',['doctor','farmer','firefighter','postman','baker','police officer'],['treats sick people','grows our food','puts out fires','brings letters','bakes bread','keeps us safe']),
+   CH('2. Where do they work? Circle. (4 marks)',[['teacher',['school','farm'],0],['doctor',['hospital','bakery'],0],['pilot',['aeroplane','shop'],0],['farmer',['field','office'],0]]),
+   WR('Write the name of one helper near your home. (no marks)',['______________________________________'])),
+  pg('Topic Test: Community Helpers (2)','Add up your marks from both pages.','Check emergency numbers and respect for helpers.',
+   MA('3. Who do you call? Write the letter in the box. (3 marks)',['Police','Rescue','Fire brigade'],['15','1122','16']),
+   CH('4. Kind or not kind? Circle. (3 marks)',[['Saying thank you to the guard.',0],['Laughing at the sweeper.',1],['Waiting politely at the shop.',0]],['kind','not kind']),
+   BK(['helpers','respect','tools','uniform']),
+   F('5. Use the words in the box. (4 marks)',['People who help us are called {{helpers}}.','We show {{respect}} to every helper.','A doctor and a farmer use different {{tools}}.','A police officer wears a {{uniform}}.'],1),
+   HOW),
+  pg('Word Mat: Community Helpers','Keep this mat on the table. Read the words together.','Know helpers, their places and emergency numbers.',
+   CN(['health-worker','woman-teacher','farmer'],'<b>doctor</b>: makes us well · <b>teacher</b>: teaches us · <b>farmer</b>: grows our food','Helpers'),
+   CN(['police-officer','firefighter','pilot'],'<b>police officer</b>: keeps us safe · <b>firefighter</b>: puts out fires · <b>pilot</b>: flies a plane','More helpers'),
+   CN(['hospital','post-office','fire-engine'],'hospital · school · post office · fire station · farm · bakery · shop','Places of work'),
+   NO('<b>In an emergency</b>, ask a grown-up to call: Police <b>15</b> · Rescue <b>1122</b> · Fire brigade <b>16</b>'),
+   BK(['helper','doctor','teacher','farmer','postman','baker','sweeper','thank you']),
+   DR('Draw your favourite helper at work.',110))]);
+
+ /* ---- Topic 6: Pakistan, my country ---- */
+ mo(17,'National Symbols',
+  CN(['goat','bird','blossom','evergreen-tree','mango'],'Every country has special things called <b>national symbols</b>. Pakistan’s are the markhor, the chukar, jasmine, the deodar tree and the mango.','Our national symbols'),
+  BK(['markhor','chukar','jasmine','deodar','mango']),
+  F('Use the words in the box.',['Our national fruit is the {{mango}}.','Our national bird is the {{chukar}}.','Our national animal is the {{markhor}}.','Our national flower is {{jasmine}}.','Our national tree is the {{deodar}}.'],1));
+ mo(18,'Special Days',
+  CN(['triangular-flag','fireworks','party-popper'],'On <b>Independence Day</b>, 14 August, we put up flags and lights. Pakistan was made on 14 August 1947.','Independence Day'),
+  CH('Circle the answer.',[['Which day is Pakistan’s birthday?',['14 August','25 December'],0],['Whose birthday is 25 December?',['Quaid-e-Azam','Allama Iqbal'],0],['Whose birthday is 9 November?',['Allama Iqbal','Quaid-e-Azam'],0],['Which day is Pakistan Day?',['23 March','14 August'],0]]),
+  WR('How does your family celebrate 14 August?',['______________________________________']));
+ mo(19,'Our Leaders',
+  CN(['old-man','scroll'],'<b>Quaid-e-Azam Muhammad Ali Jinnah</b> is the founder of Pakistan. <b>Allama Iqbal</b> is our national poet. He dreamed of a free country for Muslims.','Our leaders'),
+  MA('Match. Write the letter in the box.',['Quaid-e-Azam','Allama Iqbal','Islamabad','Urdu'],['founder of Pakistan','national poet','capital city','national language']),
+  CH('True or false? Circle.',[['Quaid-e-Azam was born in Karachi.',0],['Allama Iqbal was born in Sialkot.',0],['Lahore is the capital of Pakistan.',1]],TF));
+ addPages(S,'Pakistan, my country',[
+  pg('Pakistan Warm-up ★','Start here if this topic is new. Look at the flag together.','Know our country, flag and capital.',
+   CN(['crescent-moon','star','triangular-flag'],'I live in <b>Pakistan</b>. Our flag is green and white with a crescent moon and a star.','My country'),
+   CH('A. Circle the answer.',[['My country is ...',['Pakistan','China'],0],['Our flag is ...',['green and white','red and blue'],0],['On our flag there is a ...',['crescent and star','sun'],0]]),
+   BK(['Pakistan','Islamabad','Urdu']),
+   F('B. Use the words in the box.',['My country is {{Pakistan}}.','Our capital city is {{Islamabad}}.','Our national language is {{Urdu}}.'],1),
+   DR('C. Colour or draw the flag of Pakistan.',140)),
+  pg('Pakistan Challenge ★★★','Read each question on your own first. A grown-up can help.','Remember facts about Pakistan and explain what the flag means.',
+   CH('A. True or false? Circle.',[['Pakistan was made in 1947.',0],['The national bird is the parrot.',1],['Allama Iqbal is our national poet.',0],['Karachi is the capital of Pakistan.',1],['Urdu is our national language.',0]],TF),
+   CH('B. Which is the odd one out? Circle it.',[['',['markhor','chukar','lion'],2],['',['14 August','23 March','1 January'],2],['',['mango','jasmine','pizza'],2]]),
+   NO('On our flag, the <b>green</b> part stands for Muslims and the <b>white</b> part stands for people of other religions living in Pakistan.'),
+   CH('C. Read and circle.',[['What does the white part stand for?',['other religions','snow'],0],['What colour is the bigger part?',['green','white'],0]]),
+   WR('D. Write one thing you love about Pakistan.',['______________________________________'])),
+  pg('Topic Test: Pakistan (1)','A grown-up reads the instructions and marks the test out of 20.','Check national symbols.',
+   SC(20,10,16),
+   MA('1. Match the symbol. Write the letter in the box. (5 marks)',['national animal','national bird','national flower','national tree','national fruit'],['markhor','chukar','jasmine','deodar','mango']),
+   CH('2. Circle the answer. (5 marks)',[['Capital of Pakistan',['Islamabad','Lahore'],0],['National language',['Urdu','English'],0],['Colours of our flag',['green and white','red and white'],0],['Founder of Pakistan',['Quaid-e-Azam','Allama Iqbal'],0],['National poet',['Allama Iqbal','Quaid-e-Azam'],0]]),
+   WR('Write the name of the city you live in. (no marks)',['______________________________________'])),
+  pg('Topic Test: Pakistan (2)','Add up your marks from both pages.','Check national days.',
+   MA('3. Match the day to the date. Write the letter in the box. (4 marks)',['Independence Day','Pakistan Day','Quaid-e-Azam Day','Iqbal Day'],['14 August','23 March','25 December','9 November']),
+   CH('4. True or false? Circle. (2 marks)',[['Pakistan was made in 1947.',0],['Quaid-e-Azam was born in Sialkot.',1]],TF),
+   BK(['flag','crescent','proud','Pakistan']),
+   F('5. Use the words in the box. (4 marks)',['We put up the {{flag}} on 14 August.','Our flag has a {{crescent}} and a star.','I am {{proud}} of my country.','I live in {{Pakistan}}.'],1),
+   HOW),
+  pg('Word Mat: Pakistan, My Country','Keep this mat on the table. Read the words together.','Know Pakistan’s symbols, days and leaders.',
+   CN(['goat','bird','blossom','evergreen-tree','mango'],'<b>markhor</b>: national animal · <b>chukar</b>: national bird · <b>jasmine</b>: national flower · <b>deodar</b>: national tree · <b>mango</b>: national fruit','National symbols'),
+   CN(['triangular-flag','crescent-moon','star'],'green and white flag with a crescent moon and a star · capital <b>Islamabad</b> · language <b>Urdu</b>','Our country'),
+   NO('<b>Special days</b>: Pakistan Day <b>23 March</b> · Independence Day <b>14 August</b> · Iqbal Day <b>9 November</b> · Quaid-e-Azam Day <b>25 December</b>'),
+   NO('<b>Leaders</b>: Quaid-e-Azam Muhammad Ali Jinnah, founder of Pakistan, born in Karachi · Allama Iqbal, national poet, born in Sialkot'),
+   BK(['Pakistan','flag','capital','founder','poet','symbol','independence','proud']),
+   DR('Draw something that makes you think of Pakistan.',110))]);
+
+ /* ---- Topic 7: Road safety ---- */
+ mo(20,'Traffic Lights',
+  CN(['vertical-traffic-light'],'<b>Red</b> means stop. <b>Yellow</b> means get ready. <b>Green</b> means go. Cars and people both follow traffic lights.','Traffic lights'),
+  CH('What should the car do? Circle.',[['The light is red.',['stop','go'],0],['The light is green.',['go','stop'],0],['The light is yellow.',['get ready','go fast'],0]]),
+  BK(['red','yellow','green']),
+  F('Use the words in the box.',['Stop at a {{red}} light.','Get ready at a {{yellow}} light.','Go at a {{green}} light.'],1),
+  DR('Colour the traffic light: red at the top, yellow in the middle, green at the bottom.',90));
+ mo(21,'Safe or Not Safe?',
+  CP('Safe or not safe? Circle.',[['motorcycle','riding a motorbike with no helmet',1],['automobile','sitting with a seatbelt on',0],['bus','putting hands out of the bus window',1],['person-walking','walking on the footpath',0]],SN),
+  CN(['bus-stop','bus'],'Wait at the bus stop. Get on and off only when the bus has stopped.','At the bus stop'),
+  WR('Write one road rule your family follows.',['______________________________________']));
+ mo(22,'Stop, Look, Listen',
+  CN(['stop-sign','eyes','ear'],'Before we cross: <b>stop</b> at the edge, <b>look</b> right, left and right again, <b>listen</b> for cars, then cross straight over when it is safe.','How to cross'),
+  CY('The safe way to cross. Say each step.',[['stop-sign','Stop at the edge'],['eyes','Look right, left, right'],['ear','Listen for cars'],['person-walking','Cross with a grown-up']]));
+ addPages(S,'Road safety',[
+  pg('Road Safety Warm-up ★','Start here if this topic is new. Talk about the roads near your home.','Know traffic light colours and hold a grown-up’s hand.',
+   CN(['vertical-traffic-light','person-walking'],'On the road, I hold a grown-up’s hand. I look at the traffic light.','Safe on the road'),
+   MA('A. Match the colour to what it means. Write the letter in the box.',['red','yellow','green'],['stop','get ready','go']),
+   CP('B. Safe or not safe? Circle.',[['person-walking','walking with Abbu',0],['person-running','running across the road',1],['soccer-ball','playing ball on the road',1],['automobile','wearing a seatbelt',0]],SN),
+   BK(['hand','stop']),
+   F('C. Use the words in the box.',['I hold a grown-up’s {{hand}}.','Red means {{stop}}.'],1),
+   DR('D. Draw a traffic light.',90)),
+  pg('Road Safety Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain road rules and choose the safe thing to do.',
+   CH('A. True or false? Circle.',[['We look right, then left, then right again.',0],['It is safe to cross between parked cars.',1],['A helmet keeps our head safe on a motorbike.',0],['We can play cricket on a busy road.',1],['A zebra crossing is a safe place to cross.',0]],TF),
+   PA('Hamza and his sister were going to school. The bus stopped. Hamza ran out and across the road to see his friend. A car honked loudly!'),
+   CH('B. Read and circle.',[['Was Hamza safe?',['yes','no'],1],['What should he have done?',['wait and cross with a grown-up','run faster'],0],['Where should he cross?',['zebra crossing','behind the bus'],0]]),
+   WR('C. Why should children sit in the back seat of a car?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Road Safety (1)','A grown-up reads the instructions and marks the test out of 20.','Check traffic lights and safe crossing.',
+   SC(20,10,16),
+   MA('1. Match. Write the letter in the box. (3 marks)',['red','yellow','green'],['stop','get ready','go']),
+   CH('2. Safe or not safe? Circle. (6 marks)',[['Crossing at the zebra crossing.',0],['Running across the road.',1],['Wearing a seatbelt.',0],['Playing on the road.',1],['Holding a grown-up’s hand.',0],['Putting my head out of the car window.',1]],SN),
+   BK(['Stop','Look','Listen']),
+   F('3. Put the rule in order. Use the words in the box. (3 marks)',['First {{Stop}} at the edge.','Then {{Look}} right and left.','Then {{Listen}} for cars.'],1)),
+  pg('Topic Test: Road Safety (2)','Add up your marks from both pages.','Check road safety words.',
+   CH('4. Circle the answer. (4 marks)',[['We walk on the ...',['footpath','road'],0],['On a motorbike we wear a ...',['helmet','cap'],0],['In a car we wear a ...',['seatbelt','scarf'],0],['We wait for the bus at the ...',['bus stop','crossing'],0]]),
+   BK(['zebra','warden','safe','bridge']),
+   F('5. Use the words in the box. (4 marks)',['A {{zebra}} crossing has black and white stripes.','A traffic {{warden}} helps cars and people move safely.','We cross when it is {{safe}}.','An overhead {{bridge}} goes over a busy road.'],1),
+   DR('Draw yourself wearing a seatbelt in the car. (no marks)',110),
+   HOW),
+  pg('Word Mat: Road Safety','Keep this mat on the table. Read the words together.','Know road safety rules and words.',
+   CN(['vertical-traffic-light'],'<b>red</b>: stop · <b>yellow</b>: get ready · <b>green</b>: go','Traffic lights'),
+   CN(['stop-sign','eyes','ear'],'<b>Stop</b> at the edge · <b>Look</b> right, left, right · <b>Listen</b> for cars · cross with a grown-up','Stop, look, listen'),
+   CN(['automobile','motorcycle','bus'],'seatbelt in the car · helmet on a motorbike · hands inside the bus · wait for the bus to stop','Riding safely'),
+   NO('<b>Safe places to cross</b>: zebra crossing · overhead bridge · where a traffic warden helps<br><b>Never</b>: play on the road · cross between parked cars · run across'),
+   BK(['traffic','zebra crossing','footpath','seatbelt','helmet','warden','safe','danger']),
+   DR('Draw yourself crossing the road safely.',100))]);
+
+ /* ---- Topic 8: Maps and directions ---- */
+ mo(23,'What Is a Map?',
+  CP('Is it a map? Circle yes or no.',[['world-map','a map of the world',0],['teddy-bear','a teddy bear',1],['compass','a compass',1],['round-pushpin','a pin showing a place on a map',1]],YN),
+  WR('Name two things a map can help you find.',['1. ____________________   2. ____________________']));
+ mo(24,'The Four Directions',
+  CH('Circle the answer.',[['Which direction is at the top of most maps?',DIR,0],['Which direction is on the left?',DIR,3],['Where does the Sun rise?',DIR,2]]),
+  DR('Draw a compass rose with N, S, E and W.',80));
+ mo(26,'Map Key',
+  MA('Match the symbol to the place. Write the letter in the box.',['a cross','a tree','a book','a slide'],['hospital','park','library','playground']));
+ mo(28,'Opposite Directions',
+  CH('Circle the opposite.',[['North',DIR,1],['East',DIR,3]]));
+ mo(29,'Places in Our Town',
+  CH('Where would you go? Circle.',[['I want to post a letter.',['post office','zoo'],0],['I want to see animals.',['zoo','bank'],0]]));
+ mo(30,'My Classroom Map',
+  CH('True or false? Circle.',[['The bookshelf is in the north.',0],['The bin is west of the door.',1]],TF));
+ mo(32,'Maps Review',
+  BK(['map','key','compass']),
+  F('Use the words in the box.',['A {{map}} shows a place from above.','The map {{key}} tells us what symbols mean.','A {{compass}} shows directions.'],1));
+ addPages(S,'Maps and directions',[
+  pg('Maps Warm-up ★','Start here if this topic is new. Point to each direction in your room.','Know that a map shows a place from above and name North, South, East and West.',
+   CN(['world-map','bird'],'A map is a picture of a place seen from above, like a bird sees it.','A map'),
+   CN(['compass'],'<b>N</b> North (top) · <b>S</b> South (bottom) · <b>E</b> East (right) · <b>W</b> West (left)','Four directions'),
+   BK(['North','South','East','West']),
+   F('A. Use the words in the box.',['At the top of the map is {{North}}.','At the bottom is {{South}}.','On the right is {{East}}.','On the left is {{West}}.'],1),
+   FP('B. Look at the Sun.',[['sunrise','The Sun rises in the {{East}}.'],['sunset','The Sun sets in the {{West}}.']],2),
+   DR('C. Draw a map of your table from above.',110)),
+  pg('Maps Challenge ★★★','Use the town map. North is at the top. Think carefully.','Solve two-step direction problems and spot mistakes.',
+   TOWN,
+   {...WP('A. Work it out.',['Start at the park. Walk 1 block west, then 1 block south. Where are you? {{My house}}','Start at the shop. Walk 2 blocks east. Where are you? The {{Zoo}}.','Start at the bakery. Walk 2 blocks south. Where are you? The {{Shop}}.']),nq:1},
+   CH('B. Spot the mistake. True or false? Circle.',[['The mosque is south of my house.',1],['The hospital is east of my house.',0],['The zoo is west of the shop.',1]],TF)),
+  pg('Topic Test: Maps (1)','A grown-up reads the instructions and marks the test out of 20.','Check directions and map words.',
+   SC(20,10,16),
+   BK(['North','South','East','West']),
+   F('1. Use the words in the box. (4 marks)',['The top of a map is {{North}}.','The opposite of North is {{South}}.','The Sun rises in the {{East}}.','The left of a map is {{West}}.'],2),
+   MA('2. Match. Write the letter in the box. (4 marks)',['map','compass','map key','symbol'],['a drawing from above','shows directions','explains the symbols','a small picture']),
+   CH('3. True or false? Circle. (2 marks)',[['A map shows a place from above.',0],['East is opposite to North.',1]],TF),
+   CH('4. Circle the answer. (4 marks)',[['The opposite of East',DIR,3],['The opposite of South',DIR,0],['Where does the Sun set?',DIR,3],['Which side of a map is East?',['left','right'],1]])),
+  pg('Topic Test: Maps (2)','Use the town map. North is at the top. Add up your marks from both pages.','Find places on a map using directions.',
+   TOWN,
+   {...F('5. Write the place. (6 marks)',['North of my house: the {{Mosque}}.','South of my house: the {{Fire station}}.','East of my house: the {{Hospital}}.','West of my house: the {{School}}.','East of the bakery: the {{Mosque}}.','West of the fire station: the {{Shop}}.'],2),nq:1},
+   HOW),
+  pg('Word Mat: Maps and Directions','Keep this mat on the table. Read the words together.','Know map words and the four directions.',
+   CN(['world-map','round-pushpin'],'<b>map</b>: a drawing of a place from above · <b>symbol</b>: a small picture for a place · <b>map key</b>: tells us what each symbol means','Map words'),
+   CN(['compass'],'<b>North</b> top · <b>South</b> bottom · <b>East</b> right · <b>West</b> left','Directions'),
+   CN(['sunrise','sunset'],'The Sun rises in the <b>East</b> and sets in the <b>West</b>.','The Sun helps us'),
+   NO('<b>Opposites</b>: North and South · East and West<br><b>Map key ideas</b>: a tree for a park · a book for a library · a slide for a playground · a cross for a hospital'),
+   BK(['map','compass','key','symbol','North','South','East','West']),
+   DR('Draw a map of your street with a map key.',110))]);
+});

@@ -1194,23 +1194,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## social (76 pages)
-- p14 0.30 Community helpers / Who Helps Us?
-- p15 0.25 Community helpers / Where Do They Work?
-- p16 0.23 Community helpers / Thank You, Helpers
-- p17 0.30 Pakistan, my country / National Symbols
-- p18 0.26 Pakistan, my country / Special Days
-- p19 0.20 Pakistan, my country / Our Leaders
-- p20 0.19 Road safety / Traffic Lights
-- p21 0.25 Road safety / Safe or Not Safe?
-- p22 0.19 Road safety / Stop, Look, Listen
-- p23 0.51 Maps and directions / What Is a Map?
-- p24 0.63 Maps and directions / The Four Directions
-- p26 0.62 Maps and directions / Map Key
-- p28 0.65 Maps and directions / Opposite Directions
-- p29 0.74 Maps and directions / Places in Our Town
-- p30 0.72 Maps and directions / My Classroom Map
-- p32 0.55 Maps and directions / Maps Review
+## social (60 pages)
 - p33 0.43 Learning at school / My School
 - p34 0.35 Learning at school / People at School
 - p35 0.26 Learning at school / Our Principal

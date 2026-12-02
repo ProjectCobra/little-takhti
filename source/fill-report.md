@@ -459,97 +459,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p149 0.31 My AI rules / Rule Words
 - p150 0.37 My AI rules / My AI Rules Poster
 
-## social (89 pages)
-- p1 0.63 Family / My Family
-- p2 0.67 Family / Family Words
-- p3 0.53 Family / Big and Small Families
-- p4 0.50 Family / Helping at Home
-- p5 0.38 Feelings / How Do They Feel?
-- p6 0.44 Feelings / Feelings Faces
-- p7 0.49 Feelings / What Can I Do?
-- p8 0.50 House rules / House Rules
-- p9 0.45 House rules / Safe at Home
-- p10 0.50 House rules / Social Studies Review
-- p11 0.30 My school / People at School
-- p12 0.30 My school / School Rules
-- p13 0.41 My school / All About My School
-- p14 0.30 Community helpers / Who Helps Us?
-- p15 0.25 Community helpers / Where Do They Work?
-- p16 0.23 Community helpers / Thank You, Helpers
-- p17 0.30 Pakistan, my country / National Symbols
-- p18 0.26 Pakistan, my country / Special Days
-- p19 0.20 Pakistan, my country / Our Leaders
-- p20 0.19 Road safety / Traffic Lights
-- p21 0.25 Road safety / Safe or Not Safe?
-- p22 0.19 Road safety / Stop, Look, Listen
-- p23 0.51 Maps and directions / What Is a Map?
-- p24 0.63 Maps and directions / The Four Directions
-- p26 0.62 Maps and directions / Map Key
-- p28 0.65 Maps and directions / Opposite Directions
-- p29 0.74 Maps and directions / Places in Our Town
-- p30 0.72 Maps and directions / My Classroom Map
-- p32 0.55 Maps and directions / Maps Review
-- p33 0.43 Learning at school / My School
-- p34 0.35 Learning at school / People at School
-- p35 0.26 Learning at school / Our Principal
-- p36 0.31 Learning at school / Places in School
-- p37 0.30 Learning at school / School Rules
-- p38 0.25 Learning at school / KG and Grade 1
-- p39 0.25 Learning at school / We Learn Everywhere
-- p40 0.40 Learning at school / Main Ideas
-- p41 0.24 Learning at school / My Day at School
-- p42 0.37 Learning at school / I Love My School
-- p43 0.35 Days, weeks and the calendar / Days of the Week
-- p44 0.24 Days, weeks and the calendar / Before and After
-- p45 0.30 Days, weeks and the calendar / Weekday or Weekend?
-- p46 0.28 Days, weeks and the calendar / Months of the Year
-- p47 0.28 Days, weeks and the calendar / Reading a Calendar
-- p48 0.19 Days, weeks and the calendar / How Many?
-- p49 0.21 Days, weeks and the calendar / Yesterday, Today, Tomorrow
-- p50 0.20 Days, weeks and the calendar / My Week
-- p51 0.39 Days, weeks and the calendar / Calendar Word Problems
-- p52 0.26 Days, weeks and the calendar / Special Days
-- p53 0.43 Our neighbourhood / What Is a Neighbourhood?
-- p54 0.43 Our neighbourhood / Places Near Home
-- p55 0.35 Our neighbourhood / Neighbourhood Helpers
-- p56 0.24 Our neighbourhood / Who Helps?
-- p57 0.68 Our neighbourhood / Read a Map
-- p58 0.26 Our neighbourhood / Where Is It?
-- p59 0.28 Our neighbourhood / Safe on the Street
-- p60 0.25 Our neighbourhood / Good Neighbours
-- p61 0.42 Our neighbourhood / Neighbourhood Sums
-- p62 0.44 Our neighbourhood / My Neighbourhood
-- p63 0.43 Transport then and now / What Is Transport?
-- p64 0.29 Transport then and now / Name the Transport
-- p65 0.30 Transport then and now / Then or Now?
-- p66 0.21 Transport then and now / Land, Water or Air?
-- p67 0.20 Transport then and now / Which Is Faster?
-- p68 0.40 Transport then and now / Trains in Pakistan
-- p69 0.30 Transport then and now / Who Uses It?
-- p70 0.30 Transport then and now / Travel Safely
-- p71 0.32 Transport then and now / Transport Sums
-- p72 0.43 Transport then and now / My Way to School
-- p73 0.40 Festivals and celebrations / Special Days
-- p74 0.25 Festivals and celebrations / Our National Days
-- p75 0.37 Festivals and celebrations / Independence Day
-- p76 0.40 Festivals and celebrations / Party Things
-- p77 0.34 Festivals and celebrations / Birthday or Independence Day?
-- p78 0.40 Festivals and celebrations / Eid at Home
-- p79 0.39 Festivals and celebrations / Celebration Sums
-- p80 0.34 Festivals and celebrations / Celebrate Safely
-- p81 0.40 Festivals and celebrations / Getting Ready for a Party
-- p82 0.43 Festivals and celebrations / My Favourite Celebration
-- p83 0.43 Saving water and electricity / Precious Things
-- p84 0.40 Saving water and electricity / Uses of Water
-- p85 0.29 Saving water and electricity / Uses of Electricity
-- p86 0.30 Saving water and electricity / Save or Waste?
-- p87 0.26 Saving water and electricity / Water or Electricity?
-- p88 0.45 Saving water and electricity / Hira's Saving Family
-- p89 0.30 Saving water and electricity / The Better Way
-- p90 0.42 Saving water and electricity / Saving Sums
-- p91 0.40 Saving water and electricity / Brushing the Saving Way
-- p92 0.43 Saving water and electricity / My Saving Promise
-
 ## g2-social (81 pages)
 - p1 0.30 Villages and cities / Village or City?
 - p2 0.26 Villages and cities / Jobs in Villages and Cities
@@ -1284,6 +1193,84 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.53 Reading atlases / Using the Scale
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
+
+## social (76 pages)
+- p14 0.30 Community helpers / Who Helps Us?
+- p15 0.25 Community helpers / Where Do They Work?
+- p16 0.23 Community helpers / Thank You, Helpers
+- p17 0.30 Pakistan, my country / National Symbols
+- p18 0.26 Pakistan, my country / Special Days
+- p19 0.20 Pakistan, my country / Our Leaders
+- p20 0.19 Road safety / Traffic Lights
+- p21 0.25 Road safety / Safe or Not Safe?
+- p22 0.19 Road safety / Stop, Look, Listen
+- p23 0.51 Maps and directions / What Is a Map?
+- p24 0.63 Maps and directions / The Four Directions
+- p26 0.62 Maps and directions / Map Key
+- p28 0.65 Maps and directions / Opposite Directions
+- p29 0.74 Maps and directions / Places in Our Town
+- p30 0.72 Maps and directions / My Classroom Map
+- p32 0.55 Maps and directions / Maps Review
+- p33 0.43 Learning at school / My School
+- p34 0.35 Learning at school / People at School
+- p35 0.26 Learning at school / Our Principal
+- p36 0.31 Learning at school / Places in School
+- p37 0.30 Learning at school / School Rules
+- p38 0.25 Learning at school / KG and Grade 1
+- p39 0.25 Learning at school / We Learn Everywhere
+- p40 0.40 Learning at school / Main Ideas
+- p41 0.24 Learning at school / My Day at School
+- p42 0.37 Learning at school / I Love My School
+- p43 0.35 Days, weeks and the calendar / Days of the Week
+- p44 0.24 Days, weeks and the calendar / Before and After
+- p45 0.30 Days, weeks and the calendar / Weekday or Weekend?
+- p46 0.28 Days, weeks and the calendar / Months of the Year
+- p47 0.28 Days, weeks and the calendar / Reading a Calendar
+- p48 0.19 Days, weeks and the calendar / How Many?
+- p49 0.21 Days, weeks and the calendar / Yesterday, Today, Tomorrow
+- p50 0.20 Days, weeks and the calendar / My Week
+- p51 0.39 Days, weeks and the calendar / Calendar Word Problems
+- p52 0.26 Days, weeks and the calendar / Special Days
+- p53 0.43 Our neighbourhood / What Is a Neighbourhood?
+- p54 0.43 Our neighbourhood / Places Near Home
+- p55 0.35 Our neighbourhood / Neighbourhood Helpers
+- p56 0.24 Our neighbourhood / Who Helps?
+- p57 0.68 Our neighbourhood / Read a Map
+- p58 0.26 Our neighbourhood / Where Is It?
+- p59 0.28 Our neighbourhood / Safe on the Street
+- p60 0.25 Our neighbourhood / Good Neighbours
+- p61 0.42 Our neighbourhood / Neighbourhood Sums
+- p62 0.44 Our neighbourhood / My Neighbourhood
+- p63 0.43 Transport then and now / What Is Transport?
+- p64 0.29 Transport then and now / Name the Transport
+- p65 0.30 Transport then and now / Then or Now?
+- p66 0.21 Transport then and now / Land, Water or Air?
+- p67 0.20 Transport then and now / Which Is Faster?
+- p68 0.40 Transport then and now / Trains in Pakistan
+- p69 0.30 Transport then and now / Who Uses It?
+- p70 0.30 Transport then and now / Travel Safely
+- p71 0.32 Transport then and now / Transport Sums
+- p72 0.43 Transport then and now / My Way to School
+- p73 0.40 Festivals and celebrations / Special Days
+- p74 0.25 Festivals and celebrations / Our National Days
+- p75 0.37 Festivals and celebrations / Independence Day
+- p76 0.40 Festivals and celebrations / Party Things
+- p77 0.34 Festivals and celebrations / Birthday or Independence Day?
+- p78 0.40 Festivals and celebrations / Eid at Home
+- p79 0.39 Festivals and celebrations / Celebration Sums
+- p80 0.34 Festivals and celebrations / Celebrate Safely
+- p81 0.40 Festivals and celebrations / Getting Ready for a Party
+- p82 0.43 Festivals and celebrations / My Favourite Celebration
+- p83 0.43 Saving water and electricity / Precious Things
+- p84 0.40 Saving water and electricity / Uses of Water
+- p85 0.29 Saving water and electricity / Uses of Electricity
+- p86 0.30 Saving water and electricity / Save or Waste?
+- p87 0.26 Saving water and electricity / Water or Electricity?
+- p88 0.45 Saving water and electricity / Hira's Saving Family
+- p89 0.30 Saving water and electricity / The Better Way
+- p90 0.42 Saving water and electricity / Saving Sums
+- p91 0.40 Saving water and electricity / Brushing the Saving Way
+- p92 0.43 Saving water and electricity / My Saving Promise
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

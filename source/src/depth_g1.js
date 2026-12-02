@@ -4198,3 +4198,181 @@ DEPTH.push(({addPages})=>{const S='science';
 
 /* Weekly Classroom topics (classroom_g1.js), added at the end so no page number moves */
 DEPTH.push(({addTopic})=>CLASSROOM_W48.forEach(([sid,t])=>addTopic(sid,t)));
+
+/* D81: Grade 1 Social Studies topics 1 to 4 (Family; Feelings; House rules; My school).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added after the Classroom topics so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const GN=['good','not good'],SN=['safe','not safe'],FEEL=['happy','sad','scared','angry'];
+
+ /* ---- Topic 1: Family ---- */
+ mo(1,'My Family',
+  CN(['woman','man','girl','baby'],'A family is a group of people who love and look after each other. Families can be big or small.','What is a family?'),
+  F('Fill in the blanks about your family.',['My mother is called ____________.','My father is called ____________.'],1));
+ mo(2,'Family Words',
+  CH('C. Circle the answer.',[['My mother’s mother is my ...',['Nani','Dadi'],0],['My father’s father is my ...',['Nana','Dada'],1],['My mother’s brother is my ...',['Mamoo','Chacha'],0],['My father’s sister is my ...',['Khala','Phuppo'],1]]));
+ mo(3,'Big and Small Families',
+  CN(['old-man','old-woman','man','woman','boy','girl'],'<b>Joint family</b>: grandparents, parents and children together. <b>Small family</b>: parents and children.','Two kinds of family'),
+  CH('D. Joint family or small family? Circle.',[['Ammi, Abbu and two children.',1],['Dada, Dadi, Chacha, Ammi, Abbu and three children.',0]],['joint family','small family']));
+ mo(4,'Helping at Home',
+  CP('Who is helping? Circle yes or no.',[['broom','sweeping the floor',0],['potted-plant','watering the plants',0],['television','watching TV all day',1],['bed','making my bed',0]],YN),
+  DR('Draw yourself helping at home.',60));
+ addPages(S,'Family',[
+  pg('Family Warm-up ★','Start here if this topic is new. Name the people in your home together.','Name family members and say who lives in our home.',
+   CN(['woman','man','girl','boy'],'My family loves me. Ammi, Abbu, brothers and sisters are my family.','My family'),
+   MA('A. Match the word to the family member. Write the letter in the box.',['Ammi','Abbu','Bhai','Behan'],['mother','father','brother','sister']),
+   CP('B. Is this person old or young? Circle.',[['old-man','Dada',0],['baby','baby brother',1],['old-woman','Nani',0],['child','little sister',1]],['old','young']),
+   BK(['love','help','family']),
+   F('C. Use the words in the box.',['I {{love}} my family.','I {{help}} Ammi at home.','We are a happy {{family}}.'],1)),
+  pg('Family Challenge ★★★','Read each question on your own first. A grown-up can help.','Work out family relations and explain why families help each other.',
+   CH('A. True or false? Circle.',[['My father’s brother is my Chacha.',0],['My mother’s sister is my Phuppo.',1],['Every family has the same number of people.',1],['Grandparents are our parents’ parents.',0],['Family members help each other.',0]],TF),
+   CH('B. Who is the odd one out? Circle it.',[['',['Dada','Dadi','teacher'],2],['',['Nana','Khala','guard'],2],['',['brother','sister','shopkeeper'],2]]),
+   PA('Sara lives with Ammi, Abbu, her two brothers and her Dadi.'),
+   F('C. Read and work it out.',['There are {{6}} people in Sara’s family.','Sara has {{2}} brothers.','Sara’s family is a {{joint}} family.'],1),
+   WR('D. Why should children help at home?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Family (1)','A grown-up reads the instructions and marks the test out of 20.','Check family words and relations.',
+   SC(20,10,16),
+   MA('1. Match. Write the letter in the box. (6 marks)',['mother','father','brother','sister','grandmother','grandfather'],['Ammi','Abbu','Bhai','Behan','Dadi / Nani','Dada / Nana']),
+   CH('2. Circle the answer. (4 marks)',[['My father’s brother is my ...',['Chacha','Mamoo'],0],['My mother’s sister is my ...',['Phuppo','Khala'],1],['My mother’s father is my ...',['Nana','Dada'],0],['My father’s sister is my ...',['Phuppo','Khala'],0]]),
+   WR('Write the names of two people in your family. (no marks)',['1. ____________________   2. ____________________'])),
+  pg('Topic Test: Family (2)','Add up your marks from both pages.','Check helping at home and kinds of family.',
+   CH('3. Good helper or not? Circle. (6 marks)',[['Folding my clothes.',0],['Leaving my plate on the floor.',1],['Watering the plants.',0],['Shouting when Ammi asks for help.',1],['Putting my shoes in the rack.',0],['Throwing toys around the room.',1]],GN),
+   BK(['joint','small','love','help']),
+   F('4. Use the words in the box. (4 marks)',['A family with grandparents is a {{joint}} family.','Parents and children only make a {{small}} family.','Families {{love}} and look after each other.','I {{help}} by laying the dastarkhwan.'],1),
+   HOW),
+  pg('Word Mat: Family','Keep this mat on the table. Read the words together.','Know the key family words.',
+   CN(['woman','man'],'<b>Ammi</b>: mother · <b>Abbu</b>: father','Parents'),
+   CN(['boy','girl','baby'],'<b>Bhai</b>: brother · <b>Behan</b>: sister','Brothers and sisters'),
+   CN(['old-man','old-woman'],'<b>Dada, Dadi</b>: father’s parents · <b>Nana, Nani</b>: mother’s parents','Grandparents'),
+   NO('<b>Chacha</b>: father’s brother · <b>Phuppo</b>: father’s sister · <b>Mamoo</b>: mother’s brother · <b>Khala</b>: mother’s sister<br><b>joint family</b>: grandparents, parents and children live together · <b>small family</b>: parents and children'),
+   NO('<b>How I help</b>: make my bed · fold my clothes · water the plants · lay the dastarkhwan · tidy my toys'),
+   BK(['family','parents','grandparents','joint','small','love','help','respect']),
+   DR('Draw your family.',90))]);
+
+ /* ---- Topic 2: Feelings ---- */
+ mo(5,'How Do They Feel?',
+  CN(['smiling-face-with-smiling-eyes','crying-face','fearful-face','pouting-face'],'We can feel happy, sad, scared or angry. All feelings are OK. What we do with them matters.','Feelings'),
+  CP('Look at the face. How does the person feel? Circle.',[['fearful-face','',2],['smiling-face-with-smiling-eyes','',0],['pouting-face','',3],['crying-face','',1]],FEEL),
+  WR('Write about a time you felt proud.',['______________________________________']));
+ mo(6,'Feelings Faces',
+  DR('A scared face',110),
+  BK(['happy','sad','angry','scared']),
+  F('Use the words in the box.',['When I get a gift, I feel {{happy}}.','When my friend moves away, I feel {{sad}}.','When someone breaks my toy on purpose, I feel {{angry}}.','When I see a big dog barking, I feel {{scared}}.'],1));
+ mo(7,'What Can I Do?',
+  CN(['relieved-face','raised-hand'],'When a big feeling comes: stop, take three deep breaths, and tell a grown-up how you feel.','Calm down'),
+  CH('Good choice or not? Circle.',[['I count to ten when I feel angry.',0],['I throw things when I am upset.',1],['I talk to Ammi when I feel scared.',0]],GN));
+ addPages(S,'Feelings',[
+  pg('Feelings Warm-up ★','Start here if this topic is new. Make each face with your grown-up.','Name four feelings from faces.',
+   CN(['smiling-face-with-smiling-eyes','crying-face'],'When I smile, I feel happy. When I cry, I feel sad.','Happy and sad'),
+   CP('A. How does the face feel? Circle.',[['smiling-face-with-smiling-eyes','',0],['crying-face','',1],['grinning-face-with-big-eyes','',0],['pensive-face','',1]],['happy','sad']),
+   MA('B. Match the feeling to the face. Write the letter in the box.',['I got a new kite.','My balloon popped.','I heard a loud bang.','My brother took my toy.'],['happy','sad','scared','angry']),
+   DR('C. Draw your face when you feel happy.',150)),
+  pg('Feelings Challenge ★★★','Read each question on your own first. A grown-up can help.','Read feelings in stories and choose kind ways to act.',
+   CH('A. True or false? Circle.',[['It is OK to feel angry sometimes.',0],['Hitting helps when we are angry.',1],['Two people can feel different about the same thing.',0],['We should laugh when a friend falls down.',1],['Talking about feelings can help.',0]],TF),
+   PA('Ali’s team lost the cricket match. Ali kicked the ball away and shouted. His friend Omar said, "Let us take deep breaths and play again tomorrow."'),
+   CH('B. Read and circle.',[['How did Ali feel?',['angry','happy'],0],['Was kicking the ball a good choice?',['yes','no'],1],['What did Omar want them to do?',['breathe and try again','go home and cry'],0]]),
+   WR('C. What would you say to a friend who is sad?',['______________________________________'])),
+  pg('Topic Test: Feelings (1)','A grown-up reads the instructions and marks the test out of 20.','Check naming feelings.',
+   SC(20,10,16),
+   {t:'match',faces:true,h:'1. How would you feel? Write the letter of the feeling in the box. (6 marks)',left:['I got a star for my work.','My fish died.','A big spider is on my bed.','Someone pushed me in the line.','We are going to Nani’s house tomorrow!','I finished a hard puzzle by myself.'],right:['happy','sad','scared','angry','excited','proud']},
+   CP('2. Look at the face. Circle the feeling. (4 marks)',[['crying-face','',1],['pouting-face','',3],['smiling-face-with-smiling-eyes','',0],['fearful-face','',2]],FEEL)),
+  pg('Topic Test: Feelings (2)','Add up your marks from both pages.','Check good ways to deal with feelings.',
+   CH('3. Good choice or not? Circle. (6 marks)',[['Taking deep breaths when angry.',0],['Hitting my sister when I am upset.',1],['Telling a grown-up when I am scared.',0],['Saying sorry when I make a mistake.',0],['Laughing at a crying friend.',1],['Asking a lonely child to play.',0]],GN),
+   BK(['feelings','calm','sorry','share']),
+   F('4. Use the words in the box. (4 marks)',['Happy and sad are {{feelings}}.','Deep breaths help me feel {{calm}}.','I say {{sorry}} when I hurt someone.','I {{share}} my feelings with a grown-up.'],1),
+   HOW),
+  pg('Word Mat: Feelings','Keep this mat on the table. Read the words together.','Know feeling words and ways to feel calm.',
+   CN(['smiling-face-with-smiling-eyes','grinning-face-with-big-eyes'],'<b>happy</b>: feeling good · <b>excited</b>: can’t wait! · <b>proud</b>: I did it!','Good feelings'),
+   CN(['crying-face','fearful-face','pouting-face'],'<b>sad</b>: feeling down · <b>scared</b>: feeling afraid · <b>angry</b>: feeling cross','Big feelings'),
+   CN(['relieved-face'],'<b>calm</b>: feeling still and peaceful','Calm'),
+   NO('<b>When a big feeling comes</b>: stop · take three deep breaths · count to ten · tell a grown-up · draw how you feel<br><b>Be kind</b>: ask a sad friend what is wrong · let a lonely child join your game · say sorry'),
+   BK(['feelings','happy','sad','scared','angry','excited','proud','calm']),
+   DR('Draw a face that shows how you feel today.',120))]);
+
+ /* ---- Topic 3: House rules ---- */
+ mo(8,'House Rules',
+  CN(['house','soap','bed'],'Rules tell us what to do. House rules keep us safe, clean and happy, and help everyone get along.','Why we have rules'),
+  F('Finish the rules.',['We wash our hands before we {{eat}}.','We put our toys back in the {{box}}.'],1));
+ mo(9,'Safe at Home',
+  CN(['warning','electric-plug','fire'],'Some things at home can hurt us: fire, hot pans, sockets, sharp knives and medicines. Leave them to grown-ups.','Danger at home'),
+  CP('Safe or not safe? Circle.',[['kitchen-knife','playing with a knife',1],['teddy-bear','playing with a teddy',0],['pill','eating pills as sweets',1],['books','reading a book',0]],SN));
+ mo(10,'Social Studies Review',
+  CH('C. True or false? Circle.',[['A joint family has grandparents living with us.',0],['It is OK to feel sad sometimes.',0],['We should open the door to strangers.',1],['We say salaam to guests.',0]],TF),
+  WR('D. Write one house rule you follow every day.',['______________________________________']));
+ addPages(S,'House rules',[
+  pg('House Rules Warm-up ★','Start here if this topic is new. Talk about the rules in your home.','Know simple house rules.',
+   CN(['soap','toothbrush','bed'],'At home we wash our hands, brush our teeth and go to bed on time.','Good habits'),
+   CP('A. Is it a good rule? Circle yes or no.',[['soap','Wash hands before eating.',0],['toothbrush','Brush teeth at night.',0],['couch-and-lamp','Jump on the sofa.',1],['wastebasket','Put rubbish in the bin.',0]],YN),
+   BK(['salaam','tidy','tap']),
+   F('B. Use the words in the box.',['We say {{salaam}} to guests.','We keep our room {{tidy}}.','We turn off the {{tap}}.'],1),
+   DR('C. Draw yourself following a house rule.',130)),
+  pg('House Rules Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why rules matter and what to do when something is unsafe.',
+   CH('A. True or false? Circle.',[['Rules help everyone at home.',0],['Matches are toys.',1],['We should take medicine only from a grown-up.',0],['It is fine to play with a hot iron.',1],['We call 1122 for Rescue in an emergency.',0]],TF),
+   CH('B. Which rule keeps us safe? Circle it.',[['',['hold the stair railing','run down the stairs'],0],['',['touch the switch with wet hands','dry your hands first'],1],['',['open the door to anyone','ask a grown-up first'],1]]),
+   WR('C. Why do we put toys away after playing?',['______________________________________','______________________________________'])),
+  pg('Topic Test: House Rules (1)','A grown-up reads the instructions and marks the test out of 20.','Check good house rules.',
+   SC(20,10,16),
+   CH('1. Good rule or not? Circle. (6 marks)',[['Wash your hands before eating.',0],['Leave the tap running.',1],['Go to bed on time.',0],['Shout at guests.',1],['Switch off the fan when you leave.',0],['Put things back in their place.',0]],GN),
+   CP('2. Safe or not safe? Circle. (4 marks)',[['fire','playing with fire',1],['books','reading in bed',0],['electric-plug','putting a pin in a socket',1],['soap','washing with soap',0]],SN),
+   WR('Write one rule you follow at bedtime. (no marks)',['______________________________________'])),
+  pg('Topic Test: House Rules (2)','Add up your marks from both pages.','Check emergency numbers and safety words.',
+   MA('3. Match. Write the letter in the box. (4 marks)',['Police','Rescue','fire','a stranger at the door'],['15','1122','tell a grown-up fast','do not open it']),
+   CH('4. True or false? Circle. (2 marks)',[['Medicine is safe to eat like sweets.',1],['We hold the railing on the stairs.',0]],TF),
+   BK(['rules','safe','tidy','time']),
+   F('5. Use the words in the box. (4 marks)',['{{Rules}} help us live together.','Rules keep us {{safe}}.','I keep my room {{tidy}}.','I go to bed on {{time}}.'],1),
+   HOW),
+  pg('Word Mat: House Rules','Keep this mat on the table. Read the words together.','Know house rules and safety at home.',
+   CN(['soap','toothbrush'],'wash hands before eating · brush teeth · go to bed on time','Clean and healthy'),
+   CN(['wastebasket','teddy-bear'],'put toys away · rubbish in the bin · keep my room tidy','Tidy'),
+   CN(['waving-hand','handshake'],'say salaam to guests · speak softly · share and take turns','Good manners'),
+   CN(['warning','fire','electric-plug'],'do not touch fire, hot pans, sockets, knives or medicines · never open the door to a stranger','Stay safe'),
+   NO('<b>In an emergency</b>, ask a grown-up to call: Police <b>15</b> · Rescue <b>1122</b>'),
+   BK(['rule','safe','danger','tidy','manners','emergency']),
+   DR('Draw one rule from your home.',110))]);
+
+ /* ---- Topic 4: My school ---- */
+ mo(11,'People at School',
+  CH('Who do you go to? Circle.',[['I want to borrow a book.',['librarian','guard'],0],['I do not understand my work.',['teacher','cleaner'],0],['Someone is at the gate.',['guard','librarian'],0],['Water spilled on the floor.',['cleaner','principal'],0]]),
+  BK(['teacher','principal','guard']),
+  F('Use the words in the box.',['The {{principal}} is the head of the school.','The {{guard}} keeps the gate safe.','My {{teacher}} helps me read and write.'],1),
+  WR('Write the name of one person who helps you at school.',['______________________________________']));
+ mo(12,'School Rules',
+  CP('Good or not good? Circle.',[['raised-hand','putting up my hand',0],['wastebasket','putting litter in the bin',0],['person-running','running in the corridor',1],['books','tearing library books',1]],GN),
+  BK(['line','hand','bin','time']),
+  F('Use the words in the box.',['We stand in a straight {{line}}.','We raise our {{hand}} to speak.','We put rubbish in the {{bin}}.','We come to school on {{time}}.'],1));
+ mo(13,'All About My School',
+  CH('Circle the answer.',[['Where do we read books?',['library','canteen'],0],['Where do we play?',['playground','office'],0],['Where does the principal sit?',['office','gate'],0],['Where do we buy snacks?',['canteen','classroom'],0]]),
+  F('Finish the sentences.',['My favourite place at school is the ____________.','At break I like to ____________.'],1));
+ addPages(S,'My school',[
+  pg('My School Warm-up ★','Start here if this topic is new. Talk about your school day.','Name people and things at school.',
+   CN(['school','woman-teacher'],'I go to school to learn. My teacher helps me learn.','My school'),
+   CP('A. Do we use it at school? Circle yes or no.',[['books','books',0],['pencil','a pencil',0],['bed','a bed',1],['backpack','a school bag',0]],YN),
+   MA('B. Match. Write the letter in the box.',['teacher','guard','cleaner'],['teaches us','keeps the gate safe','keeps the school clean']),
+   BK(['learn','play','read']),
+   F('C. Use the words in the box.',['We {{learn}} in the classroom.','We {{play}} in the playground.','We {{read}} in the library.'],1)),
+  pg('My School Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain school rules and match jobs to people.',
+   CH('A. True or false? Circle.',[['The principal is the head of the school.',0],['The librarian cooks food in the canteen.',1],['We should run in the corridor.',1],['We listen when the teacher speaks.',0],['Sharing crayons is kind.',0]],TF),
+   CH('B. Who is the odd one out? Circle it.',[['',['teacher','principal','pilot'],2],['',['library','classroom','airport'],2],['',['pencil','eraser','pillow'],2]]),
+   CH('C. What should you do? Circle.',[['You find a pencil that is not yours.',['give it to the teacher','keep it'],0],['A new child has no one to play with.',['ask them to play','walk away'],0]]),
+   WR('D. Why do we raise our hand to speak in class?',['______________________________________','______________________________________'])),
+  pg('Topic Test: My School (1)','A grown-up reads the instructions and marks the test out of 20.','Check people at school and their jobs.',
+   SC(20,10,16),
+   MA('1. Match the person to the job. Write the letter in the box. (5 marks)',['teacher','principal','guard','cleaner','librarian'],['teaches us','runs the school','keeps the gate safe','keeps the school clean','looks after the books']),
+   CH('2. Where do we do it? Circle. (5 marks)',[['read books',['library','canteen'],0],['play games',['playground','office'],0],['buy snacks',['canteen','library'],0],['learn with the teacher',['classroom','gate'],0],['meet the principal',['office','playground'],0]]),
+   WR('Write the name of your school. (no marks)',['______________________________________'])),
+  pg('Topic Test: My School (2)','Add up your marks from both pages.','Check school rules.',
+   CH('3. Good or not good? Circle. (6 marks)',[['Raising my hand to speak.',0],['Throwing litter on the floor.',1],['Sharing crayons.',0],['Pushing in the line.',1],['Coming to school on time.',0],['Shouting in the library.',1]],GN),
+   BK(['learn','rules','share','time']),
+   F('4. Use the words in the box. (4 marks)',['We go to school to {{learn}}.','School {{rules}} keep us safe.','We {{share}} our things with friends.','We come to school on {{time}}.'],1),
+   HOW),
+  pg('Word Mat: My School','Keep this mat on the table. Read the words together.','Know people, places and rules at school.',
+   CN(['woman-teacher','police-officer','broom'],'<b>teacher</b>: teaches us · <b>principal</b>: runs the school · <b>guard</b>: keeps the gate safe · <b>cleaner</b>: keeps the school clean · <b>librarian</b>: looks after the books','People'),
+   CN(['school','books','playground-slide'],'<b>classroom</b>: we learn · <b>library</b>: we read · <b>playground</b>: we play · <b>canteen</b>: we buy snacks · <b>office</b>: the principal sits','Places'),
+   CN(['raised-hand','wastebasket'],'raise your hand · walk, do not run · litter in the bin · be on time · share and take turns · listen to the teacher','Rules'),
+   NO('<b>Good manners at school</b>: say salaam to the teacher · say please and thank you · wait for your turn · help a friend who is new'),
+   BK(['school','teacher','principal','library','playground','rules','share','learn']),
+   DR('Draw your school.',110))]);
+});

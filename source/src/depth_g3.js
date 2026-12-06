@@ -5038,3 +5038,177 @@ DEPTH.push(({addPages})=>{const S='g3-history';
    CY('Sir Syed\'s life',[['old-woman','learns from his mother'],['balance-scale','works as a judge'],['books','writes and translates'],['school','opens Aligarh']]),
    BK(['education','translate','society','magazine','college','university','movement','judge','revolt','modern']))]);
 });
+
+/* ---- Depth batch D100: Grade 3 History topics 13 to 15 ---- */
+DEPTH.push(({addPages})=>{const S='g3-history';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+
+ /* ---- Topic 13: Fatima Jinnah ---- */
+ mo(51,'Who Was Fatima Jinnah?',
+  CN(['house','busts-in-silhouette','books'],"Fatima was one of seven children. Her father, <b>Jinnahbhai Poonja</b>, was a merchant in <b>Karachi</b>. Her eldest brother, Muhammad Ali Jinnah, was about <b>17 years</b> older than her. After their father died, her brother made sure she went to <b>school</b>.","Her family"),
+  CH('B. Circle the answer.',[['Her father was a',['merchant','pilot'],0],['Her eldest brother was',['Muhammad Ali Jinnah','Allama Iqbal'],0]]));
+ mo(52,'Her Timeline',
+  WP('B. Solve.',['She opened her clinic in 1923. Pakistan was made {{24}} years later.']));
+ mo(53,'A Dentist',
+  CN(['tooth','toothbrush','graduation-cap'],"A <b>dentist</b> is a doctor who looks after our <b>teeth</b> and gums. Fatima Jinnah finished her studies in <b>1922</b>. She was one of the first Muslim women in South Asia to become a dentist. In those days many girls left school very young, so her choice was <b>brave</b>.","What a dentist does"));
+ mo(54,'Beside the Quaid',
+  CN(['house','speech-balloon','airplane'],"The Quaid worked very long hours. Fatima Jinnah made sure he <b>ate well</b> and <b>rested</b>. She listened to his plans and gave honest <b>advice</b>. She sat beside him at many big meetings of the <b>Muslim League</b>. Later she wrote a book about him called <b>My Brother</b>.","Twenty years together"),
+  CH('B. True or false? Circle.',[['She closed her clinic to help her brother.',0],['She never travelled with the Quaid.',1]],TF));
+ mo(55,'Women in the Pakistan Movement',
+  CN(['woman','megaphone','woman-with-headscarf'],"Before 1947, many Muslim women rarely took part in politics. Fatima Jinnah showed them they could <b>help</b>. Women collected money, sewed <b>flags</b>, made posters, cared for the sick and spoke at meetings. When refugees arrived in 1947, women ran <b>camps</b>, gave out food and looked after children.","Women helped too"));
+ mo(56,'Madar-e-Millat',
+  CN(['ballot-box-with-ballot','woman','busts-in-silhouette'],"In <b>1965</b> Fatima Jinnah stood for <b>President</b> against <b>Ayub Khan</b>. She was over <b>70</b> years old, but she travelled all over the country. Huge crowds came to hear her. She did not win, but she showed that a woman could stand for the highest job in the land. She died in Karachi on <b>9 July 1967</b>.","The 1965 election"));
+ mo(57,'Places Named After Her',
+  CN(['classical-building','framed-picture','house'],"Fatima Jinnah lived her last years in <b>Mohatta Palace</b> in Karachi, which people then called <b>Qasr-e-Fatima</b>. Today it is a <b>museum</b>. Schools, colleges, hospitals, roads and parks across Pakistan carry her name, so that children will remember her.","Remembering her"),
+  WR('B. If you could name something after a hero, what would it be?',[L]));
+ mo(58,'Match the Facts',
+  CN(['woman','tooth','triangular-flag'],"<b>1893</b> born · <b>1923</b> dental clinic · <b>1929</b> joins her brother · <b>1947</b> Pakistan · <b>1965</b> stands for President · <b>1967</b> dies in Karachi","Quick facts"),
+  CH('B. Odd one out. Circle the one that is different.',[['',['Karachi','Bombay','Calcutta','London Zoo'],3],['',['dentist','sister','leader','astronaut'],3],['',['1893','1923','1947','2020'],3]]));
+ mo(59,'Timeline Maths',
+  CN(['spiral-calendar','straight-ruler'],"To find how long ago something happened, take the <b>old year</b> away from <b>this year</b>. To find someone's age in a year, take away the year they were <b>born</b>.","Working with years"),
+  WP('B. Solve.',['She died in 1967. That was {{59}} years before 2026.','The Quaid died in 1948. She lived {{19}} more years.']));
+ mo(60,'Be a Historian',
+  CN(['magnifying-glass-tilted-left','scroll','camera'],"Historians learn about Fatima Jinnah from <b>photos</b>, her <b>speeches</b>, <b>letters</b>, newspapers and her book <b>My Brother</b>. These are sources. A source from the time is called a <b>primary source</b>.","How we know"),
+  CH('B. Is it a primary source? Circle yes or no.',[['a photo of her with the Quaid in 1947',0],['a cartoon drawn last week',1]],YN));
+ addPages(S,'Fatima Jinnah',[
+  pg('Fatima Jinnah Warm-up ★','Start here if this topic is new. Look at a picture of Fatima Jinnah together.','Say who Fatima Jinnah was and why we remember her.',
+   CN(['woman','man','triangular-flag'],'<b>Fatima Jinnah</b> was the sister of the <b>Quaid-e-Azam</b>. She was a <b>dentist</b>. She helped her brother make <b>Pakistan</b>. We call her <b>Madar-e-Millat</b>, the Mother of the Nation.','Fatima Jinnah'),
+   CP('A. Is it true? Circle yes or no.',[['woman','Fatima Jinnah was the Quaid\'s sister.',0],['tooth','She was a dentist.',0],['triangular-flag','She helped make Pakistan.',0],['rocket','She flew to the Moon.',1],['house','She was born in Karachi.',0],['crown','She was a queen.',1]],YN),
+   BK(['sister','dentist','Mother']),
+   F('B. Use the words in the box.',['She was the Quaid\'s {{sister}}.','Her job was {{dentist}}.','Madar-e-Millat means {{Mother}} of the Nation.'],1),
+   DR('C. Draw Fatima Jinnah helping people.',40)),
+  pg('Fatima Jinnah Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how Fatima Jinnah helped Pakistan and why she was a role model.',
+   CH('A. True or false? Circle.',[['She studied dentistry in Calcutta.',0],['She won the 1965 election.',1],['She wrote a book called My Brother.',0],['She closed her clinic in 1929.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Fatima Jinnah was the Quaid\'s daughter."',1],['Hina says: "She helped refugees in 1947."',0],['Omar says: "She was born after Pakistan was made."',1]],YN),
+   CH('C. Which came first? Circle.',[['',['she becomes a dentist','she joins her brother'],0],['',['the 1965 election','Pakistan is created'],1],['',['she studies in Calcutta','she opens her clinic'],0]]),
+   WR('D. Why was it brave for a girl to study dentistry 100 years ago?',[L])),
+  pg('Topic Test: Fatima Jinnah (1)','A grown-up reads the instructions and marks the test out of 20.','Check key facts about Fatima Jinnah.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Fatima Jinnah was born in Karachi.',0],['She was a dentist.',0],['She was the Quaid\'s wife.',1],['She helped women join the Pakistan Movement.',0],['She died in 1947.',1]],TF),
+   BK(['1893','Bombay','1929','Madar-e-Millat','1965']),
+   F('2. Use the words in the box. (5 marks)',['She was born in {{1893}}.','She opened her dental clinic in {{Bombay}}.','She went to live with her brother in {{1929}}.','She stood for President in {{1965}}.','People call her {{Madar-e-Millat}}.'],1)),
+  pg('Topic Test: Fatima Jinnah (2)','Add up your marks from both pages.','Check Fatima Jinnah\'s life, dates and work.',
+   MA('3. Match. (4 marks)',['Calcutta','Mohatta Palace','My Brother','Madar-e-Millat'],['where she studied','her home in later life','a book she wrote','Mother of the Nation']),
+   CH('4. Before or after 1947? Circle. (3 marks)',[['she opens her clinic',0],['she stands for President',1],['she joins her brother',0]],['before','after']),
+   WP('5. Solve. (2 marks)',['She lived from 1893 to 1967: {{74}} years.','From 1923 to 1929 is {{6}} years.']),
+   WR('6. Write one reason Fatima Jinnah is a role model. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Fatima Jinnah','Keep this mat on the table. Read the words together.','Know the key words and dates of Fatima Jinnah\'s life.',
+   CN(['spiral-calendar'],'<b>1893</b> born in Karachi · <b>1922</b> finishes dentistry in Calcutta · <b>1923</b> clinic in Bombay · <b>1929</b> joins the Quaid · <b>1947</b> Pakistan · <b>1965</b> stands for President · <b>1967</b> dies in Karachi','Key dates'),
+   CN(['woman','tooth','megaphone'],'<b>dentist</b>: a doctor for teeth · <b>Madar-e-Millat</b>: Mother of the Nation · <b>refugee</b>: someone who has to leave home to stay safe · <b>election</b>: when people vote to choose a leader','Key words'),
+   CY('Fatima Jinnah\'s life',[['books','studies'],['tooth','dentist'],['handshake','helps the Quaid'],['triangular-flag','Pakistan'],['ballot-box-with-ballot','election']]),
+   BK(['sister','dentist','clinic','refugees','women','advice','election','President','museum','role model']))]);
+
+ /* ---- Topic 14: Ancient Persia ---- */
+ mo(61,'Where Was Ancient Persia?',
+  CN(['world-map','compass','desert'],"Persia was a land of high <b>plateaus</b>, dry <b>deserts</b> and tall <b>mountains</b>. It is next to <b>Balochistan</b>. The Persian kings ruled people of many lands: Egyptians, Greeks, Babylonians and the people of <b>Gandhara</b> and the <b>Indus</b>. They spoke many languages and wore many kinds of clothes.","A land of many peoples"),
+  CH('B. Circle the answer.',[['Which Pakistani province is next to Iran?',['Balochistan','Gilgit-Baltistan'],0],['The empire ruled',['many peoples','one village'],0]]));
+ mo(62,'Cyrus the Great',
+  CN(['crown','scroll','classical-building'],"In <b>539 BCE</b> Cyrus took the great city of <b>Babylon</b>. The <b>Cyrus Cylinder</b>, a clay object covered in cuneiform writing, was found at Babylon in <b>1879</b>. Today it is in the <b>British Museum</b> in London. Cyrus's simple stone tomb still stands at <b>Pasargadae</b> in Iran.","Cyrus and Babylon"),
+  WR('B. Cyrus let people keep their own customs. Why is that fair?',[L]));
+ mo(63,'Darius and Persepolis',
+  CN(['mountain','writing-hand','scroll'],"High on a cliff at <b>Behistun</b>, Darius carved a story of his rule in <b>three languages</b>: Old Persian, Elamite and Babylonian. Long after, scholars compared the three and learnt to <b>read cuneiform</b>. At Persepolis, the great hall had <b>72 columns</b>, some about <b>20 metres</b> tall.","Darius's carvings"),
+  WP('B. Solve.',['A hall has 6 rows of 12 columns. That is {{72}} columns.']));
+ mo(64,'Running a Big Empire',
+  CN(['coin','balance-scale','eye'],"Darius had about <b>20 satrapies</b>. Each paid <b>taxes</b> in silver, gold or goods such as horses and cloth. The land of <b>Hindush</b>, along the Indus, paid in <b>gold dust</b>. Darius also used standard <b>weights</b> so trade was fair everywhere.","Taxes and fair trade"),
+  WP('B. Solve.',['20 satrapies each send 5 horses. That is {{100}} horses.']));
+ mo(65,'The Royal Road',
+  CN(['envelope','post-office','person-running'],"A Greek writer called <b>Herodotus</b> said that nothing stopped the Persian riders: not <b>snow</b>, not <b>rain</b>, not <b>heat</b> and not <b>darkness</b>. The Royal Road ran from <b>Susa</b> in Persia to <b>Sardis</b> in today's Turkey. Walking it took about <b>90 days</b>. The riders did it in about <b>7</b>.","Faster than walking"));
+ mo(66,'Clever Persian Ideas',
+  CN(['droplet','desert','national-park'],"A <b>qanat</b> is a tunnel that carries water from under the hills to fields and towns, without pumps. In Balochistan the same kind of tunnel is called a <b>karez</b>, and some are still used today. The Persian word for a walled garden gave English the word <b>paradise</b>.","Water in the desert"),
+  CH('B. True or false? Circle.',[['Qanats bring water to dry land.',0],['Polo is played on bicycles.',1]],TF));
+ mo(67,'Persia and Our Land',
+  CN(['sailboat','water-wave','world-map'],"Darius wanted to know about the River Indus. He sent a sailor called <b>Skylax</b>, who sailed <b>down the Indus</b> to the sea and then all the way to Egypt. Gandhara and the Indus lands were two of the empire's <b>satrapies</b>. Soldiers from our land marched in the Persian army.","Skylax on the Indus"));
+ mo(68,'The End of the Empire',
+  CN(['horse','fire','water-wave'],"<b>Alexander the Great</b> came from <b>Macedonia</b>, near Greece. He beat the last Persian king, <b>Darius III</b>, and Persepolis burned in <b>330 BCE</b>. Then Alexander marched east. In <b>326 BCE</b> he reached <b>Taxila</b> and fought King <b>Porus</b> by the River <b>Jhelum</b>.","Alexander marches east"));
+ mo(69,'Timeline Maths',
+  CN(['straight-ruler','spiral-calendar'],"On a BCE number line, the <b>bigger</b> number is the <b>older</b> date. 550 BCE is older than 330 BCE. To count from a BCE year to a CE year, <b>add</b> the two numbers. From 500 BCE to 500 CE is about <b>1,000</b> years.","BCE number line"),
+  WP('B. Solve.',['Cyrus took Babylon in 539 BCE and Persepolis burned in 330 BCE: {{209}} years apart.']));
+ mo(70,'Be a Historian',
+  CN(['magnifying-glass-tilted-left','classical-building','coin'],"We know about Ancient Persia from <b>ruins</b> like Persepolis, <b>carvings</b> like Behistun, <b>coins</b>, clay tablets and the books of <b>Greek writers</b>. Historians compare many sources to find out what really happened.","Sources about Persia"),
+  CH('B. Is it a source about Ancient Persia? Circle yes or no.',[['a gold daric coin',0],['the ruins of Persepolis',0],['a cartoon film made last year',1]],YN));
+ addPages(S,'Ancient Persia',[
+  pg('Ancient Persia Warm-up ★','Start here if this topic is new. Find Iran next to Pakistan on a map.','Say where Ancient Persia was and name one king.',
+   CN(['crown','world-map','horse'],'Long ago, <b>kings</b> ruled a huge land called <b>Persia</b>. Today it is called <b>Iran</b>, and it is next to Pakistan. Two famous kings were <b>Cyrus</b> and <b>Darius</b>. Riders on fast <b>horses</b> carried their messages.','Ancient Persia'),
+   CP('A. Is it true? Circle yes or no.',[['crown','Persia had kings.',0],['world-map','Persia is next to Pakistan.',0],['horse','Riders carried messages on horses.',0],['mobile-phone','Persian kings used phones.',1],['classical-building','Persepolis was a palace city.',0],['snowman','Persia was at the North Pole.',1]],YN),
+   BK(['Iran','Cyrus','horses']),
+   F('B. Use the words in the box.',['Persia is now called {{Iran}}.','A famous king was {{Cyrus}}.','Riders rode fast {{horses}}.'],1),
+   DR('C. Draw a rider on a horse carrying a message.',40)),
+  pg('Ancient Persia Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how the Persians ran such a huge empire.',
+   CH('A. True or false? Circle.',[['Darius split the empire into satrapies.',0],['The Royal Road was about 27 km long.',1],['Cyrus let people keep their customs.',0],['Alexander conquered Persia in 330 BCE.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "550 BCE is older than 330 BCE."',0],['Hina says: "Cyrus built Persepolis."',1],['Omar says: "A karez is like a qanat."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Cyrus','Darius','Darius III','Babur'],3],['',['satrap','daric','qanat','laptop'],3],['',['Persepolis','Pasargadae','Susa','Lahore'],3]]),
+   WR('D. Why do you think the Royal Road helped the king rule a big empire?',[L,L])),
+  pg('Topic Test: Ancient Persia (1)','A grown-up reads the instructions and marks the test out of 20.','Check key facts about Ancient Persia.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Ancient Persia was in today\'s Iran.',0],['Darius built Persepolis.',0],['A daric was a silver spoon.',1],['The Royal Road had rest stations.',0],['Persia was a tiny village.',1]],TF),
+   BK(['Cyrus','satrapies','qanats','Indus','330 BCE']),
+   F('2. Use the words in the box. (5 marks)',['{{Cyrus}} the Great built the empire.','Darius split it into {{satrapies}}.','Tunnels called {{qanats}} carried water.','The empire reached the River {{Indus}}.','Alexander conquered Persia in {{330 BCE}}.'],1)),
+  pg('Topic Test: Ancient Persia (2)','Add up your marks from both pages.','Check the kings, ideas and dates of Ancient Persia.',
+   MA('3. Match. (4 marks)',['satrap','daric','Royal Road','Behistun'],['a governor','a gold coin','a long road with stations','a carving in three languages']),
+   CH('4. Which is older? Circle. (3 marks)',[['',['550 BCE','522 BCE'],0],['',['330 BCE','518 BCE'],1],['',['539 BCE','326 BCE'],0]]),
+   WP('5. Solve. (2 marks)',['From 550 BCE to 330 BCE is {{220}} years.','2,700 km at 300 km a day takes {{9}} days.']),
+   WR('6. Write one Urdu word that comes from Persian. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Ancient Persia','Keep this mat on the table. Read the words together.','Know the key words, people and dates of Ancient Persia.',
+   CN(['spiral-calendar'],'<b>550 BCE</b> Cyrus builds the empire · <b>539 BCE</b> Cyrus takes Babylon · <b>522 BCE</b> Darius becomes king · <b>518 BCE</b> Persepolis begun · <b>330 BCE</b> Alexander conquers Persia · <b>326 BCE</b> Alexander at Taxila','Key dates'),
+   CN(['crown','coin','droplet'],'<b>satrapy</b>: a province · <b>satrap</b>: a governor · <b>daric</b>: a gold coin · <b>qanat</b> or <b>karez</b>: a water tunnel · <b>BCE</b>: before the Common Era','Key words'),
+   CY('Ancient Persia',[['crown','Cyrus'],['classical-building','Darius'],['horse','Royal Road'],['fire','Alexander']]),
+   NO('<b>Remember</b>: on a BCE timeline the bigger number is the older date. 550 BCE came before 330 BCE.'),
+   BK(['empire','king','Persepolis','satrapy','daric','qanat','Royal Road','Behistun','Persian','BCE']))]);
+
+ /* ---- Topic 15: Explorers and maps ---- */
+ mo(71,'Who Are Explorers?',
+  CN(['snow-capped-mountain','footprints','triangular-flag'],"Explorers are still at work today. In <b>1977</b> <b>Ashraf Aman</b> became the first Pakistani to climb <b>K2</b>. In <b>2000</b> <b>Nazir Sabir</b> became the first Pakistani on top of <b>Mount Everest</b>, and in <b>2013</b> <b>Samina Baig</b> became the first Pakistani woman to do it. Scientists also explore deep oceans and space.","Explorers from Pakistan"));
+ mo(72,'Ibn Battuta',
+  CN(['camel','water-wave','mosque'],"He first set off for <b>Hajj</b>, then kept going, about <b>120,000 km</b> in all. On his way to Delhi he crossed the <b>Indus</b> in <b>Sindh</b> and visited <b>Multan</b>. When he came home, a writer called <b>Ibn Juzayy</b> wrote down his story.","His long journey"));
+ mo(73,"Al-Idrisi's Map",
+  CN(['scroll','globe-with-meridians','coin'],"Al-Idrisi worked for about <b>15 years</b> on his book of maps. It split the world into <b>seventy</b> parts. He also made a large round map of the world from <b>silver</b>. Because <b>south</b> was at the top, his map looks upside down to us today.","His great book"),
+  WP('B. Solve.',['Al-Idrisi made his map in 1154. In 2026 that was {{872}} years ago.']));
+ mo(74,'Famous Explorers',
+  CN(['ship','sailboat','globe-showing-americas'],"<b>Zheng He</b> made <b>7</b> voyages from China between 1405 and 1433, as far as <b>East Africa</b>. <b>Vasco da Gama</b> was guided across the Indian Ocean by a local <b>pilot</b> from East Africa. A ship from <b>Magellan</b>'s fleet was the first to sail <b>all the way round the world</b>, from 1519 to 1522.","More great journeys"),
+  WP('B. Solve.',['Magellan\'s fleet sailed from 1519 to 1522: {{3}} years.','Zheng He sailed from 1405 to 1433: {{28}} years.']));
+ mo(75,'Tools for the Journey',
+  CP('B. Old tool or new tool? Circle.',[['compass','compass',0],['satellite','GPS satellite',1],['hourglass-done','hourglass',0],['mobile-phone','map app',1],['sailboat','sails',0],['airplane','aeroplane',1]],['old','new']));
+ mo(76,'Old Maps and New Maps',
+  BK(['title','key','compass rose','scale']),
+  F('B. Use the words in the box.',['The {{title}} tells you what the map shows.','The {{key}} explains the symbols.','The {{compass rose}} shows north.','The {{scale}} shows distances.'],1));
+ mo(77,'The Spice Routes',
+  CN(['hot-pepper','ship','money-bag'],"Spices were used to <b>flavour</b> food and to make <b>medicines</b>. In Europe, a bag of pepper could cost as much as <b>gold</b>! Arab and Indian traders used the <b>monsoon</b> winds to sail: one way in summer and back in winter. Ports like <b>Debal</b>, near today's Karachi, were busy with trade.","Why spices mattered"));
+ mo(79,'Timeline Maths',
+  WP('B. Solve.',['Columbus crossed the Atlantic in 1492. Vasco da Gama reached India in 1498, {{6}} years later.','Ibn Battuta was born in 1304 and set off in 1325, aged {{21}}.','Samina Baig climbed Everest in 2013, {{13}} years before 2026.']));
+ mo(80,'Be an Explorer',
+  CP('B. Would you pack it? Circle yes or no.',[['potable-water','water bottle',0],['compass','compass',0],['television','television',1],['world-map','map',0],['couch-and-lamp','sofa',1],['notebook','notebook',0]],YN));
+ addPages(S,'Explorers and maps',[
+  pg('Explorers and Maps Warm-up ★','Start here if this topic is new. Look at a map together.','Say what an explorer does and name one tool.',
+   CN(['compass','world-map','sailboat'],'An <b>explorer</b> travels to learn about new places. Explorers use a <b>map</b> and a <b>compass</b>. Long ago they went by <b>ship</b>, <b>camel</b> or <b>horse</b>.','Explorers'),
+   CP('A. Is it true? Circle yes or no.',[['compass','A compass shows north.',0],['world-map','A map shows the way.',0],['camel','Explorers rode camels.',0],['unicorn','Explorers rode unicorns.',1],['sailboat','Some explorers sailed ships.',0],['television','Explorers took a TV.',1]],YN),
+   BK(['map','compass','ship']),
+   F('B. Use the words in the box.',['A {{map}} shows the way.','A {{compass}} shows north.','Sailors went by {{ship}}.'],1),
+   DR('C. Draw an explorer with a map.',40)),
+  pg('Explorers and Maps Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how explorers and maps changed what people knew about the world.',
+   CH('A. True or false? Circle.',[['Ibn Battuta travelled for about 29 years.',0],['Al-Idrisi put north at the top of his map.',1],['Vasco da Gama reached India in 1498.',0],['Zheng He was a Chinese admiral.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Explorers found empty lands with no people."',1],['Hina says: "A map key explains the symbols."',0],['Omar says: "Marco Polo came from Morocco."',1]],YN),
+   CH('C. Which came first? Circle.',[['',["Al-Idrisi's map","Ibn Battuta's journey"],0],['',['Vasco da Gama reaches India','Marco Polo sets off'],1],['',['Columbus crosses the Atlantic','Samina Baig climbs Everest'],0]]),
+   WR('D. Why do you think local guides were so important to explorers?',[L])),
+  pg('Topic Test: Explorers and Maps (1)','A grown-up reads the instructions and marks the test out of 20.','Check key facts about explorers and maps.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Ibn Battuta came from Morocco.',0],['A compass needle points north.',0],['Al-Idrisi made his map in 1954.',1],['Old maps were made from satellite photos.',1],['Marco Polo went to China.',0]],TF),
+   BK(['Rihla','1154','spices','stars','Everest']),
+   F('2. Use the words in the box. (5 marks)',['Ibn Battuta\'s book is the {{Rihla}}.','Al-Idrisi made his map in {{1154}}.','Europeans wanted {{spices}} from India.','Sailors used the {{stars}} at night.','Samina Baig climbed {{Everest}}.'],1)),
+  pg('Topic Test: Explorers and Maps (2)','Add up your marks from both pages.','Check explorers, tools and map skills.',
+   MA('3. Match. (4 marks)',['Zheng He','Vasco da Gama','key','scale'],['Chinese treasure ships','sailed round Africa to India','explains map symbols','shows distances on a map']),
+   CH('4. Which came first? Circle. (3 marks)',[['',['1154','1325'],0],['',['1498','1405'],1],['',['1271','1492'],0]]),
+   WP('5. Solve. (2 marks)',['From 1325 to 1354 is {{29}} years.','From 1271 to 1295 is {{24}} years.']),
+   WR('6. Name one tool an explorer used. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Explorers and Maps','Keep this mat on the table. Read the words together.','Know the key words, people and dates of this topic.',
+   CN(['spiral-calendar'],'<b>1154</b> Al-Idrisi\'s map · <b>1271</b> Marco Polo sets off · <b>1325</b> Ibn Battuta sets off · <b>1405</b> Zheng He\'s first voyage · <b>1492</b> Columbus · <b>1498</b> Vasco da Gama in India · <b>2013</b> Samina Baig on Everest','Key dates'),
+   CN(['compass','world-map','round-pushpin'],'<b>explorer</b>: someone who travels to learn about places · <b>compass rose</b>: shows N, S, E, W · <b>key</b>: explains symbols · <b>scale</b>: shows distance · <b>route</b>: the way you travel','Key words'),
+   CY('Tools for finding the way',[['glowing-star','stars'],['compass','compass'],['world-map','map'],['satellite','GPS']]),
+   NO('<b>Remember</b>: most places explorers reached already had people living there. Local guides and sailors showed them the way.'),
+   BK(['explorer','journey','route','compass','map','key','scale','voyage','spices','monsoon']))]);
+});

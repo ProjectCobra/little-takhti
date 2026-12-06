@@ -4820,3 +4820,222 @@ DEPTH.push(({addPages})=>{const S='g2-history';
    BK(['invention','inventor','problem','idea','model','test','wheel','telephone','engineer','Al-Jazari']),
    DR('Draw and label your own invention.',80))]);
 });
+
+/* D95: Grade 2 History topics 9 to 12. Old pages p25 to p50 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-history';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const LT=['long ago','today'];
+
+ /* ---- Topic 9: Pakistani heroes ---- */
+ mo(25,'Who Is It?',
+  CN(['ambulance','sports-medal','laptop','snow-capped-mountain'],'A <b>hero</b> is a person who does something brave, kind or great that helps others or makes us proud. <b>Abdul Sattar Edhi</b> built one of the biggest volunteer <b>ambulance</b> services in the world. <b>Arfa Karim</b> from Faisalabad passed a hard computer exam at just <b>9 years old</b>. <b>Samina Baig</b> from Hunza was the first Pakistani woman to climb <b>Mount Everest</b>, in <b>2013</b>.','Our heroes'),
+  CH('B. Circle the right hero.',[['climbed Mount Everest',['Samina Baig','Jahangir Khan'],0],['started a big ambulance service',['Abdul Sattar Edhi','Arfa Karim'],0],['was called Madar-e-Millat',['Fatima Jinnah','Samina Baig'],0]]));
+ mo(26,'Heroes Help',
+  CN(['health-worker','firefighter','woman-teacher','police-officer'],'Not every hero is famous. <b>Everyday heroes</b> help us all the time. <b>Doctors</b> and <b>nurses</b> care for the sick. <b>Firefighters</b> and <b>Rescue 1122</b> help in emergencies. <b>Teachers</b> help us learn. Heroes are <b>kind</b>, <b>brave</b>, <b>honest</b> and they <b>work hard</b>.','Everyday heroes'),
+  CP('B. Is this person being a hero? Circle yes or no.',[['firefighter','puts out a fire',0],['health-worker','cares for a sick child',0],['wastebasket','throws litter on the road',1],['handshake','helps a lost child find his mother',0],['pouting-face','laughs at a boy who fell',1],['woman-teacher','teaches children to read',0]],YN));
+ mo(27,'My Hero',
+  CN(['star','red-heart','thumbs-up'],'Your hero can be a famous person or someone you know, like a grandparent, a teacher or a neighbour. Think about what they <b>do</b>, what they are <b>like</b> and how they <b>help</b> others.','Choosing a hero'),
+  BK(['kind','brave','honest','helpful','hard-working','patient']),
+  WR('B. Use words from the box to describe your hero.',['My hero is ______________ and ______________.','One thing my hero does is ______________________.','I want to be like my hero because ______________.']),
+  DR('C. Draw your hero.',150));
+ addPages(S,'Pakistani heroes',[
+  pg('Pakistani Heroes Warm-up ★','Start here if this topic is new. Talk about someone who helped you.','Say what a hero is and name one Pakistani hero.',
+   CN(['star','ambulance','sports-medal'],'A <b>hero</b> helps others or does something great. <b>Edhi</b> helped the poor and the sick. <b>Arshad Nadeem</b> won a gold medal for Pakistan. Our <b>teachers</b> and <b>doctors</b> are heroes too.','What is a hero?'),
+   CP('A. Is it a hero thing to do? Circle yes or no.',[['ambulance','drive a sick person to hospital',0],['handshake','help a friend',0],['pouting-face','be rude to others',1],['sports-medal','win a medal for Pakistan',0],['broom','clean up the park',0],['wastebasket','throw litter',1]],YN),
+   BK(['hero','Edhi','medal','teacher']),
+   F('B. Use the words in the box.',['A {{hero}} helps other people.','{{Edhi}} started an ambulance service.','Arshad Nadeem won a gold {{medal}}.','A {{teacher}} helps us learn.'],1),
+   DR('C. Draw an everyday hero in your town.',40)),
+  pg('Pakistani Heroes Challenge ★★★','Read each question on your own first. A grown-up can help.','Link heroes to what they did and explain what makes a hero.',
+   CH('A. True or false? Circle.',[['Jahangir Khan was a squash champion.',0],['Samina Baig climbed Mount Everest.',0],['Fatima Jinnah was the Quaid\'s sister.',0],['Arshad Nadeem won his gold medal in cricket.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "Only famous people can be heroes."',1],['Zoya says: "Edhi helped people who were poor or sick."',0],['Omer says: "A hero is someone who is always the strongest."',1]],YN),
+   CH('C. Odd one out. Circle the one that is not a hero quality.',[['',['kind','brave','rude'],2],['',['honest','lazy','helpful'],1]]),
+   WR('D. Who is a hero in your family? What do they do?',[L,L])),
+  pg('Topic Test: Pakistani Heroes (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Pakistani heroes.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Abdul Sattar Edhi helped the poor.',0],['Arfa Karim loved computers.',0],['Samina Baig was a famous singer.',1],['Fatima Jinnah worked with the Quaid.',0],['Heroes are only people on TV.',1]],TF),
+   BK(['squash','Everest','javelin','ambulances','Madar-e-Millat']),
+   F('2. Use the words in the box. (5 marks)',['Jahangir Khan was a {{squash}} champion.','Samina Baig climbed Mount {{Everest}}.','Arshad Nadeem won gold in {{javelin}}.','Edhi\'s helpers drove {{ambulances}}.','Fatima Jinnah is called {{Madar-e-Millat}}.'],1)),
+  pg('Topic Test: Pakistani Heroes (2)','Add up your marks from both pages.','Check heroes and their qualities.',
+   MA('3. Match the hero to what they did. (4 marks)',['Edhi','Arfa Karim','Samina Baig','Arshad Nadeem'],['helped sick and poor people','passed a computer exam at 9','climbed Mount Everest','won Olympic gold in 2024']),
+   SO('4. Hero quality or not? (3 marks)',['hero quality','not a hero quality'],['brave','unkind','honest'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['3 nurses help 4 children each. They help {{12}} children.','A rescue team has 8 people. 5 more join. Now it has {{13}} people.']),
+   WR('6. Write one way you can help someone this week. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Pakistani Heroes','Keep this mat on the table. Read the words together.','Know the key words and heroes.',
+   CN(['ambulance','balance-scale','laptop'],'<b>Abdul Sattar Edhi</b>: ambulances and care for the poor · <b>Fatima Jinnah</b>: the Quaid\'s sister, Madar-e-Millat · <b>Arfa Karim</b>: young computer expert from Faisalabad','Heroes who helped'),
+   CN(['sports-medal','snow-capped-mountain','trophy'],'<b>Jahangir Khan</b>: squash, 555 wins in a row · <b>Samina Baig</b>: Mount Everest, 2013 · <b>Arshad Nadeem</b>: Olympic gold in javelin, 2024','Heroes who made us proud'),
+   NO('<b>Everyday heroes</b>: doctors, nurses, firefighters, Rescue 1122, police officers, teachers, parents. Heroes are <b>kind</b>, <b>brave</b>, <b>honest</b> and <b>hard-working</b>.'),
+   BK(['hero','brave','kind','honest','champion','volunteer','rescue','medal','proud','help']),
+   DR('Draw yourself as a hero helping someone.',110))]);
+
+ /* ---- Topic 10: Old places ---- */
+ mo(28,'Famous Old Places',
+  CN(['classical-building','castle','brick'],'Pakistan has <b>6 World Heritage Sites</b>, special places that the whole world helps to protect: <b>Mohenjo-daro</b> in Sindh, <b>Taxila</b> near Islamabad, <b>Takht-i-Bahi</b> near Mardan, <b>Lahore Fort and the Shalimar Gardens</b>, the old graves of <b>Makli</b> near Thatta and <b>Rohtas Fort</b> near Jhelum.','World Heritage Sites'),
+  CH('B. True or false? Circle.',[['Mohenjo-daro is in Sindh.',0],['Rohtas Fort is near Jhelum.',0],['Taxila is near Karachi.',1],['Lahore Fort is a World Heritage Site.',0]],TF),
+  CH('C. Circle the province.',[['Mohenjo-daro',['Sindh','Punjab'],0],['Takht-i-Bahi',['Khyber Pakhtunkhwa','Balochistan'],0]]));
+ mo(29,'Museums',
+  CN(['classical-building','framed-picture','magnifying-glass-tilted-left'],'A <b>museum</b> keeps old and special things safe so everyone can see them. These things are called <b>artefacts</b>. The <b>Lahore Museum</b> on the Mall is more than <b>150 years old</b>. Other big museums are the <b>National Museum</b> in Karachi, the <b>Peshawar Museum</b> and the <b>Taxila Museum</b>.','Museums'),
+  CP('B. Good museum manners? Circle yes or no.',[['eyes','look carefully',0],['speaking-head','shout and run',1],['memo','write what you learn',0],['raised-hand','touch the glass cases',1]],YN),
+  WR('C. What would you like to see in a museum?',[L]));
+ mo(30,'Time Capsule',
+  CN(['package','spiral-calendar','page-with-curl'],'A <b>time capsule</b> is a box of things from today, closed up and opened many years later. People in the future can learn how we live now, just like old things teach us about the past. You could add a <b>photo</b>, a <b>letter</b>, a <b>drawing</b> or a <b>coin</b>.','Time capsules'),
+  SO('B. Would it last in a time capsule for 20 years? Sort.',['yes, it would last','no, it would rot'],['a photo','a banana','a coin','a sandwich','a letter','a flower'],[0,1,0,1,0,1]),
+  WR('D. Write a short note to a child who opens your capsule.',[L]));
+ addPages(S,'Old places',[
+  pg('Old Places Warm-up ★','Start here if this topic is new. Look at a photo of an old fort together.','Say what an old place is and name one in Pakistan.',
+   CN(['castle','classical-building','brick'],'<b>Old places</b> were built long, long ago. Forts, old cities and old mosques teach us how people lived. We can visit them and must <b>take care</b> of them.','Old places'),
+   CP('A. Is it an old place? Circle yes or no.',[['castle','Lahore Fort',0],['brick','Mohenjo-daro',0],['convenience-store','a new shop',1],['castle','Rohtas Fort',0],['office-building','a new office',1],['classical-building','Taxila',0]],YN),
+   BK(['fort','museum','old','care']),
+   F('B. Use the words in the box.',['Rohtas is a big {{fort}}.','A {{museum}} keeps old things safe.','Mohenjo-daro is very {{old}}.','We must take {{care}} of old places.'],1),
+   DR('C. Draw an old fort with walls.',40)),
+  pg('Old Places Challenge ★★★','Read each question on your own first. A grown-up can help.','Locate old places and explain why we protect them.',
+   CH('A. True or false? Circle.',[['Pakistan has 6 World Heritage Sites.',0],['A time capsule is opened the next day.',1],['The Lahore Museum is on the Mall.',0],['Makli is near Thatta.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Hamza says: "It is fine to write my name on old walls."',1],['Iqra says: "Museums keep artefacts safe."',0],['Faraz says: "Rohtas Fort is in Balochistan."',1]],YN),
+   F('C. Order from oldest to newest, 1 to 3.',['Rohtas Fort (about 500 years ago) {{2}}','Mohenjo-daro (about 4500 years ago) {{1}}','Minar-e-Pakistan (about 60 years ago) {{3}}'],1),
+   WR('D. Why should we not take stones from old places?',[L,L])),
+  pg('Topic Test: Old Places (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about old places.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Mohenjo-daro is in Sindh.',0],['Museums throw old things away.',1],['Taxila is near Islamabad.',0],['We should scratch old walls.',1],['Lahore Fort is in Lahore.',0]],TF),
+   BK(['museum','artefact','Rohtas','time capsule','heritage']),
+   F('2. Use the words in the box. (5 marks)',['A {{museum}} keeps old things safe.','An old object is an {{artefact}}.','{{Rohtas}} Fort is near Jhelum.','A {{time capsule}} is opened years later.','Old places are our {{heritage}}.'],1)),
+  pg('Topic Test: Old Places (2)','Add up your marks from both pages.','Check places and how we care for them.',
+   MA('3. Match the place to where it is. (4 marks)',['Mohenjo-daro','Takht-i-Bahi','Makli','Rohtas Fort'],['Sindh, near Larkana','near Mardan','near Thatta','near Jhelum']),
+   SO('4. Good or not good at an old place? (3 marks)',['good','not good'],['take photos','climb on the walls','put rubbish in the bin'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A fort has 3 sides with 4 gates on each: {{12}} gates. 2 are shut, so {{10}} are open.']),
+   WR('6. Name one old place you would like to visit. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Old Places','Keep this mat on the table. Read the words together.','Know the key words and old places.',
+   CN(['brick','classical-building','castle'],'<b>Mohenjo-daro</b> (Sindh) · <b>Taxila</b> (near Islamabad) · <b>Takht-i-Bahi</b> (near Mardan) · <b>Lahore Fort</b> and <b>Shalimar Gardens</b> · <b>Makli</b> (Thatta) · <b>Rohtas Fort</b> (Jhelum)','Our 6 World Heritage Sites'),
+   CN(['framed-picture','magnifying-glass-tilted-left','package'],'<b>Lahore Museum</b> · <b>National Museum</b>, Karachi · <b>Peshawar Museum</b> · <b>Taxila Museum</b>. A <b>time capsule</b> keeps today\'s things for the future.','Museums and capsules'),
+   NO('<b>heritage</b>: old things and places passed down to us · <b>artefact</b>: an old object made by people · <b>ruins</b>: what is left of old buildings · <b>fort</b>: a strong building with thick walls'),
+   BK(['old','fort','museum','artefact','heritage','ruins','protect','visit','guide','time capsule']),
+   DR('Draw your favourite old place.',90))]);
+
+ /* ---- Topic 11: The Harappan city ---- */
+ mo(31,'A City by the River',
+  CN(['world-map','water-wave','sheaf-of-rice'],'Harappa is near <b>Sahiwal</b> in Punjab. Cities need <b>water</b>, so people built them next to rivers. The river gave water for drinking, for <b>farms</b> and for <b>boats</b> that carried goods. Mud from river floods made the land good for growing <b>wheat</b> and <b>barley</b>.','Why by a river?'),
+  CP('B. Did the river help with it? Circle yes or no.',[['potable-water','water to drink',0],['sheaf-of-rice','water for crops',0],['mobile-phone','phone calls',1]],YN));
+ mo(32,'Built with Bricks',
+  CN(['brick','straight-ruler','house'],'Harappan bricks were <b>baked</b> hard in a <b>kiln</b> (a big hot oven). Each brick was twice as wide as it was thick and twice as long as it was wide. Houses had rooms around an open <b>courtyard</b>. The doors opened onto side lanes, not the main street.','Harappan houses'),
+  CH('B. True or false? Circle.',[['Bricks were baked in a kiln.',0],['Houses had a courtyard.',0],['Harappan houses were made of glass.',1]],TF));
+ mo(33,'Clean Drains',
+  CN(['bathtub','droplet','brick'],'Many Harappan homes had a <b>bathroom</b> with a floor of bricks. Water ran from the bathroom into the <b>street drain</b>. The drains were covered with <b>bricks</b> that could be lifted, so workers could <b>clean</b> them. Very few places in the world had drains like these so long ago.','Bathrooms and drains'),
+  F('B. Fill in.',['Water ran from the bathroom to the street {{drain}}.','The drains were covered with {{bricks}}.','Workers lifted the covers to {{clean}} the drains.'],1),
+  WR('C. How do we keep our streets clean today?',[L]));
+ mo(34,'Seals and Signs',
+  CN(['label','ox','elephant'],'Harappan seals were about the size of a <b>stamp</b>. Many show a <b>bull</b>, an <b>elephant</b>, a <b>tiger</b> or a <b>rhino</b>. Pressed into soft <b>clay</b>, a seal left its picture behind, like a stamp. Experts have found about <b>400</b> different Harappan signs.','More about seals'),
+  WP('B. Solve.',['A trader pressed his seal on 6 bundles each day for 3 days. That is {{18}} bundles.','There are 4 seals in each box. 5 boxes hold {{20}} seals.']));
+ mo(35,'Life in Harappa',
+  CN(['farmer','amphora','gem-stone'],'People in Harappa had many <b>jobs</b>. <b>Farmers</b> grew wheat, barley and <b>cotton</b>. <b>Potters</b> made pots on a wheel. <b>Bead makers</b> drilled tiny beads from stones. <b>Traders</b> took goods by ox cart and boat, even to faraway lands. Children played with <b>clay carts</b>, <b>whistles</b> and <b>marbles</b>.','Jobs in Harappa'),
+  MA('B. Match the worker to the job.',['farmer','potter','bead maker','trader'],['grew wheat and cotton','made clay pots','made tiny stone beads','sold goods far away']));
+ mo(36,'Then and Now',
+  CN(['balance-scale','ox','light-bulb'],'Some Harappan ideas are like ours today. They used <b>stone weights</b> on a <b>balance</b> to weigh goods, like a shopkeeper\'s scale. Their <b>ox carts</b> look like carts still used in villages. But they had no <b>electricity</b>, no <b>engines</b> and no <b>plastic</b>.','Same and different'),
+  SO('B. Harappa long ago or today? Sort.',LT,['clay oil lamp','electric fan','ox cart','motorbike','stone weights','computer'],[0,1,0,1,0,1]));
+ mo(37,'How We Found It',
+  CN(['construction-worker','magnifying-glass-tilted-left','brick'],'An <b>archaeologist</b> digs very slowly with small tools and brushes. Each thing found is <b>photographed</b>, <b>measured</b> and <b>written down</b>. The city lay under <b>mounds</b> of earth. Today Harappa has its own <b>museum</b> next to the ruins.','How archaeologists work'),
+  WR('B. What tools would you take to a dig? Write two.',[L]));
+ mo(38,'Harappa Sums',
+  CN(['abacus','brick','balance-scale'],'Harappan traders were good at <b>maths</b>. Their stone weights went up in steps: <b>1, 2, 4, 8, 16</b>. Each weight was double the one before.','Counting in Harappa'),
+  WP('B. Solve.',['Double 8 is {{16}}.','A potter made 10 pots a day. In 5 days he made {{50}} pots.','A street had 9 houses on one side and 9 on the other. It had {{18}} houses.']),
+  F('C. Continue the doubling pattern.',['1, 2, 4, {{8}}, {{16}}'],1));
+ mo(39,'Facts Quiz',
+  CN(['brick','water-wave','label'],'Harappa was built about <b>4500 years ago</b> near the <b>Ravi River</b>. It had baked <b>bricks</b>, straight streets, covered <b>drains</b> and <b>seals</b>. People grew <b>cotton</b> and traded far away.','Quick facts'),
+  CH('B. Circle the right answer.',[['Harappa is in',['Punjab','Balochistan'],0],['Harappan bricks were',['baked','plastic'],0],['Seals showed',['animals','cars'],0],['Harappa is near',['Sahiwal','Quetta'],0]]));
+ mo(40,'A Day in Harappa',
+  CN(['sunrise','farmer','sunset'],'A Harappan day might start at <b>sunrise</b> with water from the <b>well</b>. Grown-ups went to the <b>farms</b>, <b>workshops</b> or <b>market</b>. At <b>sunset</b>, families ate bread and lentils by the light of a <b>clay lamp</b>.','A day long ago'),
+  CY('B. Order the day.',[['sunrise','get water from the {{well}}'],['farmer','work on the {{farm}}'],['candle','eat by a clay {{lamp}}']]));
+ addPages(S,'The Harappan city',[
+  pg('Harappan City Warm-up ★','Start here if this topic is new. Find Sahiwal on a map of Punjab.','Say what Harappa was and what it had.',
+   CN(['brick','house','water-wave'],'<b>Harappa</b> was a big city long, long ago. People made houses with <b>bricks</b>. They built the city near a <b>river</b>. It is in <b>Pakistan</b>.','Harappa'),
+   CP('A. Did Harappa have it? Circle yes or no.',[['brick','bricks',0],['ox','ox carts',0],['television','TV',1],['amphora','clay pots',0],['automobile','cars',1],['teddy-bear','clay toys',0]],YN),
+   BK(['bricks','river','drains','seals']),
+   F('B. Use the words in the box.',['Houses were made of {{bricks}}.','The city was near a {{river}}.','Dirty water went into {{drains}}.','Traders used {{seals}} on goods.'],1),
+   DR('C. Draw a Harappan house.',40)),
+  pg('Harappan City Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how Harappa worked and compare it with today.',
+   CH('A. True or false? Circle.',[['Harappa was built about 4500 years ago.',0],['Railway builders once took bricks from Harappa.',0],['Harappan weights went 1, 2, 3, 4, 5.',1],['People in Harappa grew cotton.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Talha says: "Harappa and Mohenjo-daro are the same city."',1],['Mahnoor says: "Harappan drains had lids you could lift."',0],['Yusuf says: "We can read the Harappan signs easily."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['seal','bead','laptop'],2],['',['wheat','barley','pizza'],2]]),
+   WR('D. Why were covered drains a clever idea?',[L,L])),
+  pg('Topic Test: The Harappan City (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Harappa.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Harappa is in Pakistan.',0],['Harappan bricks were baked.',0],['Harappa had covered drains.',0],['Harappan children played video games.',1],['Harappa was built near the sea.',1]],TF),
+   BK(['Ravi','kiln','seals','cotton','archaeologist']),
+   F('2. Use the words in the box. (5 marks)',['Harappa was built near the {{Ravi}} River.','Bricks were baked in a {{kiln}}.','Traders used {{seals}} to mark goods.','Farmers grew wheat and {{cotton}}.','An {{archaeologist}} digs up old things.'],1)),
+  pg('Topic Test: The Harappan City (2)','Add up your marks from both pages.','Check Harappan life and compare it with today.',
+   MA('3. Match. (4 marks)',['potter','bead maker','farmer','trader'],['made clay pots','drilled tiny beads','grew barley','took goods to sell']),
+   SO('4. Harappa or today? (3 marks)',['Harappa','today'],['clay lamp','electric light','ox cart'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['Double 4 is {{8}}.','A cart carried 7 jars on each of 2 trips. That is {{14}} jars.']),
+   WR('6. Write one thing you would like to see at Harappa. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: The Harappan City','Keep this mat on the table. Read the words together.','Know the key words and facts about Harappa.',
+   CN(['world-map','water-wave','spiral-calendar'],'near <b>Sahiwal</b>, Punjab · by the <b>Ravi River</b> · about <b>4500 years ago</b> · dug up in the <b>1920s</b>','Where and when'),
+   CN(['brick','droplet','label','balance-scale'],'baked <b>bricks</b> · straight <b>streets</b> · covered <b>drains</b> · <b>wells</b> · <b>seals</b> with animals · stone <b>weights</b> 1, 2, 4, 8, 16','What Harappa had'),
+   NO('<b>kiln</b>: a hot oven for baking bricks and pots · <b>seal</b>: a small stone stamp · <b>courtyard</b>: an open space in a house · <b>archaeologist</b>: a person who digs up the past'),
+   BK(['Harappa','Indus','brick','kiln','drain','well','seal','trader','potter','archaeologist']),
+   DR('Draw a Harappan seal with an animal on it.',110))]);
+
+ /* ---- Topic 12: Ancient India and Gandhara art ---- */
+ mo(41,'The Land of Gandhara',
+  CN(['world-map','mountain','water-wave'],'Gandhara lay in a green land of <b>valleys</b> and <b>rivers</b>, with high <b>mountains</b> around it. The old name of Peshawar was <b>Purushapura</b>. A famous king, <b>Kanishka</b>, ruled from there. People in Gandhara wrote in a script called <b>Kharosthi</b>, which was written from <b>right to left</b>, like Urdu.','Gandhara long ago'),
+  CH('B. Circle the right answer.',[['The old name of Peshawar',['Purushapura','Harappa'],0],['A famous king of Gandhara',['Kanishka','Babur'],0],['Kharosthi was written',['right to left','top to bottom'],0]]));
+ mo(42,'A Long Timeline',
+  CN(['spiral-calendar','right-arrow','hourglass-done'],'A <b>timeline</b> shows events in the order they happened. The <b>oldest</b> is on the left and the <b>newest</b> on the right. Harappa came first, about <b>4500</b> years ago. Gandhara came about <b>2000</b> years ago. The Mughals came about <b>500</b> years ago, and Pakistan in <b>1947</b>.','Reading a timeline'),
+  WP('B. Solve.',['Harappa was 4500 years ago. Gandhara was 2000 years ago. That is {{2500}} years apart.','Pakistan was made in 1947. In 2027 it will be {{80}} years old.']));
+ mo(43,'Visitors from Far Away',
+  CN(['camel','sailboat','coin'],'The <b>Silk Road</b> was a long line of trade routes linking <b>China</b> to <b>Persia</b> and lands further west. Traders crossed mountains and deserts on <b>camels</b> and horses. Old <b>coins</b> found in Gandhara have <b>Greek</b> writing on one side and local <b>Kharosthi</b> writing on the other.','The Silk Road'),
+  MA('B. Match.',['Silk Road','camel','coin'],['a trade route from China','an animal that crossed deserts','money with writing on it']));
+ mo(44,'Gandhara Art',
+  CN(['artist','hammer','framed-picture'],'Gandhara artists used a grey stone called <b>schist</b>, and <b>stucco</b>, a kind of plaster. They carved <b>panels</b> that told stories with many small figures. They also made <b>jewellery</b>, coins and pots. Many of these works are in our <b>museums</b> today.','How they made art'),
+  CP('B. Did Gandhara artists use it? Circle yes or no.',[['rock','grey stone',0],['hammer','small hammers and chisels',0],['laptop','a laptop',1]],YN));
+ mo(45,'Learning at Taxila',
+  CN(['books','scroll','teacher'],'Taxila was one of the oldest places of learning in the world. A famous scholar of grammar called <b>Panini</b> lived in Gandhara long ago and wrote rules for a language. Students learned from <b>scrolls</b> and by <b>remembering</b>. There were no printed books.','Scholars of Taxila'),
+  CH('B. True or false? Circle.',[['Taxila was a place of learning.',0],['Panini wrote rules about grammar.',0]],TF));
+ mo(46,'Places to Visit Today',
+  CN(['classical-building','mountain','framed-picture'],'At <b>Taxila</b> you can see the ruins of old cities, like <b>Sirkap</b>, with streets laid out in straight lines. <b>Takht-i-Bahi</b> sits on top of a hill near <b>Mardan</b>. The <b>Swat Valley</b> has old carvings on rocks. Taxila and Takht-i-Bahi are <b>World Heritage Sites</b>.','Gandhara today'),
+  CH('B. Circle.',[['Takht-i-Bahi is near',['Mardan','Multan'],0],['Sirkap is at',['Taxila','Karachi'],0],['Old rock carvings are in',['Swat','Thar'],0]]),
+  WR('C. Which place would you visit first? Why?',[L]));
+ mo(47,'Long Ago or Today?',
+  CN(['candle','light-bulb','scroll'],'Long ago in Gandhara, people lit <b>oil lamps</b>, wrote on <b>birch bark</b> and <b>palm leaves</b>, and travelled by <b>horse</b>, camel or on foot. Today we have <b>electric lights</b>, <b>paper</b> and <b>computers</b>, <b>cars</b> and <b>aeroplanes</b>.','Then and now'),
+  MA('B. Match the long ago thing to what we use today.',['oil lamp','scroll','horse','clay pot'],['electric light','book','car','steel pan']));
+ mo(48,'Caring for Old Places',
+  CN(['shield','classical-building','litter-in-bin-sign'],'Old places are our <b>heritage</b>. Once they break, they cannot be made again. Guards, <b>archaeologists</b> and <b>museums</b> look after them. We can help by <b>looking</b> but not touching, keeping places <b>clean</b> and telling others why they matter.','Protecting heritage'),
+  SO('B. Helps or harms an old place? Sort.',['helps','harms'],['keep it clean','write on walls','follow the guide','climb on carvings','take only photos','take stones home'],[0,1,0,1,0,1]));
+ mo(49,'History Sums',
+  CN(['coin','abacus','spiral-calendar'],'We can use <b>maths</b> to understand history. We <b>add</b> and <b>take away</b> years to find how long ago something was. We can <b>count</b> coins, carvings and visitors at a museum.','Maths in history'),
+  WP('B. Solve.',['A box has 10 old coins. A museum has 6 boxes. It has {{60}} coins.','Alexander came about 2300 years ago. Gandhara art was about 2000 years ago. That is {{300}} years apart.']));
+ mo(50,'Little Archaeologist',
+  CN(['magnifying-glass-tilted-left','construction-worker','memo'],'An <b>archaeologist</b> digs slowly with a small <b>trowel</b> and a soft <b>brush</b>. Every find is <b>photographed</b>, <b>measured</b> and <b>labelled</b>. Things found deep down are usually <b>older</b> than things near the top.','How to dig'),
+  F('B. Fill in the steps.',['1. {{dig}} slowly','2. {{brush}} off the soil','3. take a {{photo}}','4. {{label}} the find'],2));
+ addPages(S,'Ancient India and Gandhara art',[
+  pg('Gandhara Warm-up ★','Start here if this topic is new. Find Peshawar, Taxila and Swat on a map.','Say where Gandhara was and what its artists made.',
+   CN(['classical-building','artist','world-map'],'<b>Gandhara</b> was a land long ago around <b>Peshawar</b>, <b>Taxila</b> and <b>Swat</b>. Its artists carved beautiful figures from <b>stone</b>. We can see them in <b>museums</b> today.','Gandhara'),
+   CP('A. Is it from Gandhara long ago? Circle yes or no.',[['rock','stone carvings',0],['coin','old coins',0],['mobile-phone','mobile phones',1],['scroll','scrolls',0],['airplane','aeroplanes',1],['amphora','clay pots',0]],YN),
+   BK(['Taxila','stone','museum','Peshawar']),
+   F('B. Use the words in the box.',['Gandhara was around {{Peshawar}}.','{{Taxila}} was a place of learning.','Artists carved figures from {{stone}}.','We see old carvings in a {{museum}}.'],1),
+   DR('C. Draw an old coin.',40)),
+  pg('Gandhara Challenge ★★★','Read each question on your own first. A grown-up can help.','Place Gandhara on a timeline and explain its art and trade.',
+   CH('A. True or false? Circle.',[['Gandhara came before Harappa.',1],['Kharosthi was written from right to left.',0],['The Silk Road linked China to Persia.',0],['Gandhara art mixed ideas from many lands.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Rayan says: "Purushapura is the old name of Peshawar."',0],['Anaya says: "Gandhara is in Australia."',1],['Sameer says: "Things found deep down are usually older."',0]],YN),
+   F('C. Order from oldest to newest, 1 to 4.',['Gandhara {{2}}','Pakistan {{4}}','Harappa {{1}}','the Mughals {{3}}'],2),
+   WR('D. Traders brought new ideas as well as goods. What new idea could a visitor bring to your town?',[L,L])),
+  pg('Topic Test: Gandhara (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Gandhara.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Gandhara was near Peshawar.',0],['Taxila was a place of learning.',0],['Gandhara artists used plastic.',1],['Alexander came from Greece.',0],['The Silk Road was a river.',1]],TF),
+   BK(['Kanishka','schist','Silk Road','Kharosthi','Takht-i-Bahi']),
+   F('2. Use the words in the box. (5 marks)',['{{Kanishka}} was a famous king.','Artists carved grey {{schist}} stone.','Traders came along the {{Silk Road}}.','{{Kharosthi}} was written right to left.','{{Takht-i-Bahi}} is near Mardan.'],1)),
+  pg('Topic Test: Gandhara (2)','Add up your marks from both pages.','Check places, timelines and caring for heritage.',
+   MA('3. Match. (4 marks)',['Taxila','Swat','Peshawar Museum','Purushapura'],['old city near Islamabad','valley with rock carvings','museum with carvings','old name of Peshawar']),
+   SO('4. Helps or harms an old place? (3 marks)',['helps','harms'],['keep it clean','scratch the stone','listen to the guide'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['3 rooms with 20 carvings each: {{60}} carvings. 10 more come: {{70}} carvings.']),
+   WR('6. Write one thing you learnt about Gandhara. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Gandhara','Keep this mat on the table. Read the words together.','Know the key words and facts about Gandhara.',
+   CN(['world-map','classical-building','mountain'],'around <b>Peshawar</b> (Purushapura), <b>Taxila</b> and <b>Swat</b> · famous about <b>2000 years ago</b> · <b>Takht-i-Bahi</b> near Mardan · King <b>Kanishka</b>','Where and when'),
+   CN(['artist','coin','camel'],'carvings in grey <b>schist</b> and <b>stucco</b> · calm faces, <b>wavy folds</b> · coins with <b>Greek</b> and <b>Kharosthi</b> writing · traders on the <b>Silk Road</b>','Art and trade'),
+   CY('Our long timeline',[['brick','Harappa'],['classical-building','Gandhara'],['crown','Mughals'],['triangular-flag','Pakistan']]),
+   BK(['Gandhara','Taxila','carving','schist','Silk Road','trader','scholar','ruins','heritage','archaeologist']),
+   DR('Draw a carving with a wavy robe.',80))]);
+});

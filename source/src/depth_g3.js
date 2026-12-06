@@ -3892,3 +3892,179 @@ DEPTH.push(({addPages})=>{const S='g3-social';
    BK(['democracy','vote','voter','candidate','campaign','ballot','polling station','election','majority','result']),
    DR('Draw a voter putting a ballot in the box.',90))]);
 });
+
+/* D90: Grade 3 Social Studies topics 5 to 8. Old pages p13 to p24 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const IE=['import','export'],FO=['fact','opinion'],HH=['helps','harms'];
+
+ /* ---- Topic 5: Children's rights ---- */
+ mo(13,'Rights',
+  CN(['child','red-heart','school','hospital'],'A <b>right</b> is something every person should have, just because they are a person. In <b>1989</b> the United Nations agreed a list of rights for <b>every child</b> in the world. Every child has the right to a <b>name</b>, a <b>home and family</b>, <b>healthy food and clean water</b>, <b>school</b>, <b>play</b>, to be <b>safe from harm</b> and to be <b>listened to</b>.','What are rights?'),
+  CP('B. Is it a need (a right) or just a want? Circle.',[['potable-water','clean water',0],['video-game','a new video game',1],['books','going to school',0],['candy','sweets every day',1]],['need','want']));
+ mo(14,'Who Protects Rights?',
+  CN(['woman','teacher','police-officer','classical-building'],'Many people protect children\'s rights. <b>Parents and families</b> give care, food and love. <b>Teachers</b> help children learn. <b>Doctors and nurses</b> keep them healthy. The <b>police</b> keep them safe. The <b>government</b> makes laws: in Pakistan, school is free and compulsory for children aged <b>5 to 16</b>.','Who helps?'),
+  CH('B. True or false? Circle.',[['Only parents protect children\'s rights.',1],['The government makes laws to protect children.',0],['In Pakistan, school is free for children aged 5 to 16.',0]],TF),
+  CH('C. Who would help? Circle.',[['Zain has a high fever.',['a doctor','a shopkeeper'],0],['Sana cannot read a hard word.',['a teacher','a pilot'],0],['Bilal is lost in a market.',['a police officer','a stranger in a car'],0]]));
+ mo(15,'Speak Up',
+  CN(['speaking-head','raised-hand','hugging-face'],'If you feel <b>unsafe</b>, <b>worried</b> or someone hurts you, <b>speak up</b>. Tell a <b>trusted adult</b>: a parent, grandparent, teacher or school counsellor. If they do not listen, <b>keep telling</b> until someone helps. It is <b>never your fault</b>. In an emergency in Pakistan you can call the police on <b>15</b> or Rescue on <b>1122</b>.','Speak up'),
+  CH('B. Should you tell a trusted adult? Circle yes or no.',[['Someone at school keeps hitting you.',0],['A stranger online asks for your address.',0],['You got a gold star today.',1],['Someone says, "Keep this a secret, or else."',0],['A friend is being bullied.',0]],YN),
+  MA('C. Match the problem to who you can call.',['a fire or an accident','someone is in danger from a thief'],['Rescue 1122','Police 15']));
+ addPages(S,"Children's rights",[
+  pg('Children\'s Rights Warm-up ★','Start here if this topic is new. Talk about what every child needs to grow up happy and healthy.','Name some rights every child has.',
+   CN(['child','red-heart'],'A <b>right</b> is something <b>every</b> child should have. Every child should have <b>food</b>, <b>a home</b>, <b>school</b>, <b>play</b> and be <b>safe</b>.','Rights'),
+   CP('A. Is it a right every child should have? Circle yes or no.',[['bread','healthy food',0],['school','going to school',0],['soccer-ball','time to play',0],['factory','working in a factory',1],['house','a safe home',0],['crying-face','being hurt',1]],YN),
+   BK(['school','safe','play','trusted']),
+   F('B. Use the words in the box.',['Every child has the right to go to {{school}}.','Every child has the right to be {{safe}}.','Every child has the right to {{play}}.','If I feel unsafe, I tell a {{trusted}} adult.'],1)),
+  pg('Children\'s Rights Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain rights, responsibilities and who protects children.',
+   CH('A. True or false? Circle.',[['The UN agreed the rights of the child in 1989.',0],['A child who works all day in a shop is enjoying his rights.',1],['Rights come with responsibilities.',0],['Children have the right to be listened to.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "If a grown-up hurts me, it is my fault."',1],['Hira says: "My right to play means I should let others play too."',0],['Daniyal says: "Only children in Pakistan have rights."',1]],YN),
+   MA('C. Match the right to its responsibility.',['the right to learn','the right to be safe','the right to play','the right to be listened to'],['do my homework and listen in class','never hurt others','share and take turns','listen to others too']),
+   WR('D. Many children cannot go to school. How could your class help?',[L])),
+  pg('Topic Test: Children\'s Rights (1)','A grown-up reads the instructions and marks the test out of 20.','Check children\'s rights and who protects them.',
+   SC(20,10,16),
+   CH('1. A right or not a right? Circle. (6 marks)',[['to have a name',0],['to play',0],['to go to school',0],['to be hurt by others',1],['to have clean water',0],['to work instead of studying',1]],['a right','not a right']),
+   MA('2. Match the person to how they protect children. (5 marks)',['parents','teachers','doctors','police','government'],['care for us','help us learn','keep us healthy','keep us safe','make laws'])),
+  pg('Topic Test: Children\'s Rights (2)','Add up your marks from both pages.','Check speaking up and rights with responsibilities.',
+   BK(['1989','15','1122','trusted','16']),
+   F('3. Use the words in the box. (5 marks)',['The UN agreed the rights of the child in {{1989}}.','In Pakistan, school is free for children aged 5 to {{16}}.','To call the police in Pakistan, dial {{15}}.','To call Rescue, dial {{1122}}.','If I feel unsafe I tell a {{trusted}} adult.'],1),
+   CH('4. Speak up or not? Circle. (2 marks)',[['Someone says you must keep a bad secret.',['tell a grown-up','keep it secret'],0],['A friend is planning a surprise birthday party.',['keep the happy surprise','call the police'],0]]),
+   WR('5. Write one right and the responsibility that goes with it. (2 marks)',[L]),
+   HOW),
+  pg('Word Mat: Children\'s Rights','Keep this mat on the table. Read the words together.','Know the key words and facts about children\'s rights.',
+   CN(['child','red-heart'],'a name · a home and family · healthy food and clean water · health care · school · play · safety · to be listened to','Every child has the right to'),
+   CN(['woman','teacher','health-worker','police-officer','classical-building'],'parents and family · teachers · doctors and nurses · police · the government','Who protects rights?'),
+   CN(['speaking-head','telephone'],'Tell a <b>trusted adult</b>. Keep telling until someone helps. It is never your fault.<br>Police: <b>15</b> &nbsp; Rescue: <b>1122</b>','Speak up'),
+   NO('<b>1989</b>: the UN agreed the rights of the child. <b>Pakistan</b>: school is free and compulsory for ages 5 to 16. <b>Rights</b> come with <b>responsibilities</b>.'),
+   BK(['right','responsibility','need','want','protect','safe','trusted adult','United Nations','UNICEF']),
+   DR('Draw a poster: "Every child has the right to..."',80))]);
+
+ /* ---- Topic 6: Trade ---- */
+ mo(16,'Imports and Exports',
+  CN(['ship','package','globe-with-meridians','money-bag'],'<b>Trade</b> means buying and selling goods. Countries trade too. When Pakistan <b>sells</b> goods to other countries, it <b>exports</b> them. When Pakistan <b>buys</b> goods from other countries, it <b>imports</b> them. Most goods travel by <b>ship</b> through the ports of <b>Karachi</b>, <b>Port Qasim</b> and <b>Gwadar</b>.','Imports and exports'),
+  SO('B. Does Pakistan mostly import or export it?',IE,['petrol and oil','basmati rice','footballs from Sialkot','cotton cloth','big machines','tea from Kenya'],[0,1,1,1,0,0]));
+ mo(17,'Made Where?',
+  CN(['label','magnifying-glass-tilted-left','t-shirt'],'Many things have a <b>label</b> that says where they were made, for example <i>Made in Pakistan</i> or <i>Made in China</i>. Reading labels shows us that the things in our home come from <b>all over the world</b>.','Read the label'),
+  BK(['Sialkot','Faisalabad','rice','Kenya','mangoes']),
+  FP('B. Look at each picture. Fill in the blanks.',[['soccer-ball','Many footballs are made in {{Sialkot}}.'],['t-shirt','Cotton cloth is made in {{Faisalabad}}.'],['cooked-rice','Pakistan sells basmati {{rice}} abroad.'],['hot-beverage','Much of our tea comes from {{Kenya}}.'],['mango','Pakistani {{mangoes}} are sent abroad in summer.']]),
+  WR('C. Find one more thing at home. Write where it was made.',['______________ was made in ______________.']));
+ mo(18,'Trade Helps',
+  CN(['handshake','factory','ship','coin'],'No country can make everything it needs. Trade lets countries <b>get what they do not have</b>. Pakistan has cotton and makes cloth, but has little oil. So it <b>sells cloth</b> and <b>buys oil</b>. Trade also <b>makes jobs</b>: farmers, factory workers, drivers, sailors and shopkeepers. Long ago, people <b>swapped</b> goods without money. This is called <b>barter</b>.','Why trade?'),
+  WP('B. Solve.',['A shop buys 40 footballs and sells 25. It has {{15}} footballs left.','A ship carries 6 boxes of rice in each row. There are 8 rows. It carries {{48}} boxes.','Ali swaps 3 apples for 1 mango. For 4 mangoes he needs {{12}} apples.']));
+ addPages(S,'Trade',[
+  pg('Trade Warm-up ★','Start here if this topic is new. At the shop, read labels to see where things come from.','Say what trade, buying and selling mean.',
+   CN(['shopping-cart','coin','ship'],'<b>Trade</b> is <b>buying</b> and <b>selling</b>. Countries trade too. Ships carry goods from one country to another.','Trade'),
+   CH('A. Buy or sell? Circle.',[['Ammi pays for vegetables.',0],['The shopkeeper gives eggs for money.',1],['You pay for a pencil.',0],['A farmer gives wheat for money.',1]],['buy','sell']),
+   BK(['ship','Sialkot','label','export']),
+   F('B. Use the words in the box.',['Goods cross the sea by {{ship}}.','Many footballs are made in {{Sialkot}}.','A {{label}} tells us where a thing was made.','When we sell goods to other countries, we {{export}}.'],1),
+   DR('C. Draw a ship carrying goods.',100)),
+  pg('Trade Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why countries trade and how trade makes jobs.',
+   CH('A. True or false? Circle.',[['Pakistan buys a lot of oil from other countries.',0],['Every country makes everything it needs.',1],['Gwadar is a port in Balochistan.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "Exports are goods we buy from other countries."',1],['Sana says: "When Pakistan sells more footballs, more people get jobs in Sialkot."',0]],YN),
+   CY('C. The journey of a football. Read in order.',[['factory','made in Sialkot'],['package','packed in boxes'],['ship','sent from Karachi port'],['shopping-cart','sold in a shop abroad'],['soccer-ball','kicked by a child far away']]),
+   WP('D. Think it through.',['A factory makes 200 footballs a day. In 5 days it makes {{1000}}.'])),
+  pg('Topic Test: Trade (1)','A grown-up reads the instructions and marks the test out of 20.','Check imports, exports and trade words.',
+   SC(20,10,16),
+   BK(['trade','export','import','port','barter']),
+   F('1. Use the words in the box. (5 marks)',['Buying and selling is called {{trade}}.','When we sell to other countries, we {{export}}.','When we buy from other countries, we {{import}}.','Karachi is a big {{port}} where ships come and go.','Swapping goods without money is called {{barter}}.'],1),
+   SO('2. Import or export? (5 marks)',IE,['oil','basmati rice','cotton cloth','big machines','sports goods'],[0,1,1,0,1])),
+  pg('Topic Test: Trade (2)','Add up your marks from both pages.','Check where goods come from and why trade helps.',
+   MA('3. Match the goods to the place. (4 marks)',['footballs','cotton cloth','tea','a port'],['Sialkot','Faisalabad','Kenya','Karachi']),
+   CH('4. True or false? Circle. (3 marks)',[['Trade helps countries get what they do not have.',0],['Trade makes jobs for people.',0],['A label never says where a thing was made.',1]],TF),
+   WP('5. Solve. (3 marks)',['A shop has 90 mangoes and sells 55. {{35}} are left.','A lorry carries 7 boxes on each trip. In 6 trips it carries {{42}} boxes.','2 apples swap for 1 orange. 10 apples swap for {{5}} oranges.']),
+   HOW),
+  pg('Word Mat: Trade','Keep this mat on the table. Read the words together.','Know the key words and facts about trade.',
+   CN(['ship','package'],'<b>export</b>: sell goods to other countries<br><b>import</b>: buy goods from other countries','Imports and exports'),
+   CN(['soccer-ball','t-shirt','cooked-rice','mango'],'cotton cloth and clothes (Faisalabad) · footballs and sports goods (Sialkot) · basmati rice · mangoes · leather goods','Pakistan exports'),
+   CN(['oil-drum','gear','hot-beverage','mobile-phone'],'oil and petrol · big machines · tea · mobile phones','Pakistan imports'),
+   NO('<b>Ports</b>: Karachi · Port Qasim · Gwadar. <b>Barter</b>: swapping goods without money. Trade <b>makes jobs</b> for farmers, workers, drivers and sailors.'),
+   BK(['trade','buy','sell','goods','import','export','port','label','barter','jobs']),
+   DR('Draw something made in Pakistan and where it goes.',80))]);
+
+ /* ---- Topic 7: Media and news ---- */
+ mo(19,'Kinds of Media',
+  CN(['newspaper','radio','television','laptop'],'<b>Media</b> are the ways we get news and information. <b>Print media</b>: newspapers, magazines and books. <b>Broadcast media</b>: radio and television. <b>Digital media</b>: websites, apps and social media on phones and computers. <b>Radio Pakistan</b> began in <b>1947</b> and <b>PTV</b>, Pakistan Television, began in <b>1964</b>.','Kinds of media'),
+  SO('B. Sort the media.',['print','broadcast','digital'],['newspaper','radio','a website','magazine','television','a news app'],[0,1,2,0,1,2]),
+  WR('C. Which media does your family use most for news? Why?',[L]));
+ mo(20,'Fact or Opinion?',
+  CN(['check-mark-button','thinking-face'],'A <b>fact</b> is true and can be <b>checked</b>: "The match ended 2 to 1." An <b>opinion</b> is what someone <b>thinks or feels</b>: "That was a boring match." Opinion words: <i>best, worst, boring, beautiful, I think, should</i>. Good news reports give the facts. <b>Adverts</b> try to make us buy things, so they often use opinions.','Fact or opinion?'),
+  CH('B. Fact or opinion? Circle.',[['Pakistan won the 1992 Cricket World Cup.',0],['Mangoes are the nicest fruit.',1],['Islamabad is the capital of Pakistan.',0],['Everyone should love this new juice!',1]],FO),
+  WR('C. Write one fact and one opinion about your school.',['Fact: ________________________________________','Opinion: _____________________________________']));
+ mo(21,'Write a Headline',
+  CN(['rolled-up-newspaper','memo','pencil'],'A <b>headline</b> is the title of a news story. It is <b>short</b> and <b>catches your eye</b>. A good news report answers the <b>5 Ws</b>: <b>Who?</b> <b>What?</b> <b>Where?</b> <b>When?</b> <b>Why?</b>','Headlines and the 5 Ws'),
+  PA('Grade 3 Plants 50 Trees. On Monday morning, the children of Grade 3 planted 50 trees in the school garden. They did it to give shade and clean air. "We will water them every day," said the class monitor.'),
+  F('B. Answer the 5 Ws.',['Who? {{Grade 3}}','What? {{planted 50 trees}}','Where? {{in the school garden}}','When? {{on Monday morning}}','Why? {{to give shade and clean air}}'],1),
+  WR('C. Write a headline for something that happened at home this week.',[L]));
+ addPages(S,'Media and news',[
+  pg('Media Warm-up ★','Start here if this topic is new. Look at a newspaper or listen to the news together.','Name kinds of media and say what news is.',
+   CN(['newspaper','radio','television'],'<b>Media</b> bring us <b>news</b>. We <b>read</b> a newspaper. We <b>listen</b> to the radio. We <b>watch</b> television. We use the <b>internet</b> on a phone or computer.','Media'),
+   CP('A. Do we read, listen or watch? Circle.',[['newspaper','a newspaper',0],['radio','the radio',1],['television','television',2],['open-book','a magazine',0]],['read','listen','watch']),
+   BK(['headline','fact','opinion','news']),
+   F('B. Use the words in the box.',['A {{headline}} is the title of a news story.','A {{fact}} is true and can be checked.','An {{opinion}} is what someone thinks.','We watch the {{news}} on TV.'],1),
+   DR('C. Draw your family getting the news.',90)),
+  pg('Media Challenge ★★★','Read each question on your own first. A grown-up can help.','Check news, tell facts from opinions and spot adverts.',
+   CH('A. True or false? Circle.',[['Everything on the internet is true.',1],['PTV began in 1964.',0],['An advert wants you to buy something.',0],['A good reporter checks facts.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "A message says school is closed tomorrow. I will tell everyone now."',1],['Hira says: "I will check the news in two trusted places first."',0],['Bilal says: "\'This is the best toy ever\' is a fact."',1]],YN),
+   CH('C. Fact or opinion? Circle.',[['The school fair is on 10 March.',0],['The fair will be the most fun day ever.',1],['Tickets cost Rs 50.',0]],FO),
+   WR('D. Your friend shares a scary message on a phone. What should you do?',[L,L])),
+  pg('Topic Test: Media and News (1)','A grown-up reads the instructions and marks the test out of 20.','Check kinds of media and news words.',
+   SC(20,10,16),
+   MA('1. Match the media to what it is. (5 marks)',['newspaper','radio','television','website','advert'],['printed news','news we hear','news we watch','online news','wants you to buy']),
+   CH('2. Fact or opinion? Circle. (6 marks)',[['Karachi is by the sea.',0],['Karachi is the best city.',1],['It rained in Lahore today.',0],['Rainy days are boring.',1],['The news is at 9 o\'clock.',0],['News on TV is always boring.',1]],FO)),
+  pg('Topic Test: Media and News (2)','Add up your marks from both pages.','Check the 5 Ws and checking news.',
+   PA('Cat Saves Kittens. On Friday night, a brave cat carried her four kittens out of a burning shed in Multan. Firefighters came quickly. Everyone was safe.'),
+   F('3. Answer the 5 Ws. (5 marks)',['Who? {{a brave cat}}','What did she do? {{carried her kittens out}}','Where? {{in Multan}}','When? {{on Friday night}}','Why? {{the shed was on fire}}'],1),
+   CH('4. True or false? Circle. (2 marks)',[['We should check news in trusted places.',0],['Radio is broadcast media.',0]],TF),
+   WR('5. Write a headline for this story. (2 marks)',[L]),
+   HOW),
+  pg('Word Mat: Media and News','Keep this mat on the table. Read the words together.','Know the key words about media and news.',
+   CN(['newspaper','radio','television','laptop'],'<b>print</b>: newspapers, magazines · <b>broadcast</b>: radio, TV · <b>digital</b>: websites, apps, social media','Kinds of media'),
+   CN(['check-mark-button','thinking-face'],'<b>fact</b>: true, can be checked · <b>opinion</b>: what someone thinks or feels (best, worst, I think)','Fact or opinion'),
+   CN(['rolled-up-newspaper','magnifying-glass-tilted-left'],'Who? What? Where? When? Why? · Check news in two trusted places before you share it.','The 5 Ws'),
+   NO('<b>Radio Pakistan</b>: 1947 · <b>PTV</b>: 1964 · An <b>advert</b> tries to sell you something. A <b>reporter</b> finds and writes the news.'),
+   BK(['media','news','headline','reporter','fact','opinion','advert','print','broadcast','digital']),
+   DR('Draw the front page of your own newspaper.',80))]);
+
+ /* ---- Topic 8: Climate change ---- */
+ mo(22,'What Is It?',
+  CN(['sun','factory','automobile','thermometer'],'<b>Weather</b> is what the sky is like today. <b>Climate</b> is the usual weather of a place over many years. When we burn <b>coal, oil and gas</b> in cars, factories and power stations, gases like <b>carbon dioxide</b> go into the air. They trap heat like a blanket, so the Earth is getting <b>warmer</b>. This is <b>climate change</b>.','Weather and climate'),
+  CH('B. Weather or climate? Circle.',[['It is raining in Lahore today.',0],['Jacobabad is usually very hot in summer.',1],['It is windy this morning.',0],['The north of Pakistan has cold winters every year.',1]],['weather','climate']));
+ mo(23,'Helping the Planet',
+  CN(['snow-capped-mountain','water-wave','hot-face'],'Climate change affects <b>Pakistan</b> a lot. Pakistan has <b>thousands of glaciers</b> in the north. As they melt faster, rivers can flood. In <b>2022</b>, huge floods covered about <b>one third</b> of Pakistan. Summers bring more <b>heatwaves</b>. Pakistan makes less than <b>1%</b> of the world\'s heat-trapping gases, but it is one of the countries most affected.','Climate change in Pakistan'),
+  CP('B. Does it help or harm the planet? Circle.',[['bicycle','riding a bike to the shop',0],['light-bulb','leaving lights on all day',1],['seedling','planting a tree',0],['fire','burning plastic rubbish',1],['recycling-symbol','recycling paper',0],['sun','using solar panels',0]],HH));
+ mo(24,'My Promise',
+  CN(['sun','wind-face','droplet'],'<b>Clean energy</b> does not make heat-trapping gases. <b>Solar</b> power comes from the sun. <b>Wind</b> power comes from wind farms, like those at Jhimpir in Sindh. <b>Hydro</b> power comes from flowing water at dams, like <b>Tarbela Dam</b>. We can also <b>save energy</b>: switch off fans and lights, walk short distances and plant trees.','Clean energy'),
+  MA('B. Match the clean energy to where it comes from.',['solar power','wind power','hydro power'],['the sun','the wind','flowing water at a dam']),
+  WP('C. Solve.',['Our class planted 6 rows of 5 trees. We planted {{30}} trees.','A fan was left on for 8 hours. We cut it to 3 hours. We saved {{5}} hours.']));
+ addPages(S,'Climate change',[
+  pg('Climate Change Warm-up ★','Start here if this topic is new. Talk about how hot last summer was and how we keep cool.','Say what climate change is and one way to help.',
+   CN(['sun','thermometer','deciduous-tree'],'The Earth is getting <b>warmer</b>. This is <b>climate change</b>. It brings more <b>heatwaves</b> and <b>floods</b>. We can help by <b>planting trees</b> and <b>saving energy</b>.','Climate change'),
+   CP('A. Does it help the planet? Circle yes or no.',[['seedling','planting a tree',0],['person-walking','walking to a near shop',0],['light-bulb','switching off lights',0],['wastebasket','throwing litter in a river',1],['fire','burning rubbish',1],['potable-water','turning off the tap',0]],YN),
+   BK(['warmer','trees','floods','sun']),
+   F('B. Use the words in the box.',['The Earth is getting {{warmer}}.','Climate change can bring heavy {{floods}}.','Solar power comes from the {{sun}}.','We can plant {{trees}} for shade and clean air.'],1)),
+  pg('Climate Change Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain causes and effects of climate change and clean energy.',
+   CH('A. True or false? Circle.',[['Burning coal, oil and gas adds heat-trapping gases to the air.',0],['Weather and climate mean exactly the same thing.',1],['Tarbela Dam makes hydro power.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "One child cannot do anything to help the planet."',1],['Sana says: "Trees take in carbon dioxide, so planting trees helps."',0]],YN),
+   SO('C. Cause or effect of climate change?',['cause','effect'],['burning fuel in cars','melting glaciers','cutting down forests','more heatwaves','smoke from factories','big floods'],[0,1,0,1,0,1]),
+   WR('D. Pakistan makes very little of the world\'s heat-trapping gases but is badly affected. Is that fair? Why?',[L])),
+  pg('Topic Test: Climate Change (1)','A grown-up reads the instructions and marks the test out of 20.','Check what climate change is and its effects.',
+   SC(20,10,16),
+   BK(['climate','carbon dioxide','glaciers','2022','heatwave']),
+   F('1. Use the words in the box. (5 marks)',['The usual weather of a place over many years is its {{climate}}.','Burning fuel puts {{carbon dioxide}} into the air.','In the north of Pakistan, {{glaciers}} are melting faster.','Huge floods covered much of Pakistan in {{2022}}.','A long spell of very hot days is a {{heatwave}}.'],1),
+   CH('2. Helps or harms? Circle. (5 marks)',[['planting trees',0],['leaving the fan on in an empty room',1],['walking to school',0],['burning plastic',1],['recycling',0]],HH)),
+  pg('Topic Test: Climate Change (2)','Add up your marks from both pages.','Check clean energy and actions that help.',
+   MA('3. Match. (4 marks)',['solar','wind','hydro','weather'],['power from the sun','power from moving air','power from flowing water','what the sky is like today']),
+   CH('4. True or false? Circle. (3 marks)',[['Clean energy makes lots of smoke.',1],['Jhimpir in Sindh has wind farms.',0],['Saving energy helps the planet.',0]],TF),
+   WP('5. Solve. (3 marks)',['A school plants 25 trees each month. In 4 months it plants {{100}} trees.','Last summer had 12 heatwave days. This summer had 17. That is {{5}} more.','A family uses 9 bulbs. They switch off 4. {{5}} are still on.']),
+   HOW),
+  pg('Word Mat: Climate Change','Keep this mat on the table. Read the words together.','Know the key words and facts about climate change.',
+   CN(['factory','automobile','fire'],'burning coal, oil and gas · cutting down forests · smoke from factories and cars','Causes'),
+   CN(['hot-face','water-wave','snow-capped-mountain'],'hotter summers and heatwaves · melting glaciers · floods · less water in some places','Effects in Pakistan'),
+   CN(['sun','wind-face','droplet'],'<b>solar</b> (sun) · <b>wind</b> (Jhimpir wind farms) · <b>hydro</b> (Tarbela Dam)','Clean energy'),
+   NO('<b>Weather</b>: today. <b>Climate</b>: over many years. <b>2022</b>: huge floods in Pakistan. <b>We can help</b>: plant trees, save water and energy, walk, recycle.'),
+   BK(['climate','weather','climate change','carbon dioxide','glacier','flood','heatwave','solar','renewable','recycle']),
+   DR('Draw a green city with clean energy.',80))]);
+});

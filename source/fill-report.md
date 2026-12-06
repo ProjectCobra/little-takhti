@@ -1029,19 +1029,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g3-social (68 pages)
-- p13 0.25 Children's rights / Rights
-- p14 0.25 Children's rights / Who Protects Rights?
-- p15 0.09 Children's rights / Speak Up
-- p16 0.26 Trade / Imports and Exports
-- p17 0.09 Trade / Made Where?
-- p18 0.15 Trade / Trade Helps
-- p19 0.25 Media and news / Kinds of Media
-- p20 0.20 Media and news / Fact or Opinion?
-- p21 0.09 Media and news / Write a Headline
-- p22 0.30 Climate change / What Is It?
-- p23 0.25 Climate change / Helping the Planet
-- p24 0.15 Climate change / My Promise
+## g3-social (56 pages)
 - p25 0.25 Respect and tolerance / Respect
 - p26 0.25 Respect and tolerance / Many Faiths
 - p27 0.09 Respect and tolerance / Same and Different

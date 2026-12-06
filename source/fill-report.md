@@ -623,88 +623,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p80 0.37 Using a tablet camera safely / My Photo Rules
 - p84 0.65 Practice paper / ICT Practice Paper (4)
 
-## g3-social (80 pages)
-- p1 0.30 Our government / What Does Government Do?
-- p2 0.31 Our government / Levels of Government
-- p3 0.20 Our government / Taxes
-- p4 0.30 Jobs and professions / Who Makes What?
-- p5 0.30 Jobs and professions / Goods or Services?
-- p6 0.15 Jobs and professions / When I Grow Up
-- p7 0.30 Cultures of Pakistan / Provinces and Languages
-- p8 0.31 Cultures of Pakistan / Food and Dress
-- p9 0.19 Cultures of Pakistan / Unity in Diversity
-- p10 0.26 Democracy and voting / How We Choose Leaders
-- p11 0.20 Democracy and voting / Fair or Unfair?
-- p12 0.15 Democracy and voting / Class Election
-- p13 0.25 Children's rights / Rights
-- p14 0.25 Children's rights / Who Protects Rights?
-- p15 0.09 Children's rights / Speak Up
-- p16 0.26 Trade / Imports and Exports
-- p17 0.09 Trade / Made Where?
-- p18 0.15 Trade / Trade Helps
-- p19 0.25 Media and news / Kinds of Media
-- p20 0.20 Media and news / Fact or Opinion?
-- p21 0.09 Media and news / Write a Headline
-- p22 0.30 Climate change / What Is It?
-- p23 0.25 Climate change / Helping the Planet
-- p24 0.15 Climate change / My Promise
-- p25 0.25 Respect and tolerance / Respect
-- p26 0.25 Respect and tolerance / Many Faiths
-- p27 0.09 Respect and tolerance / Same and Different
-- p28 0.15 Saving and banks / Why Save?
-- p29 0.25 Saving and banks / Bank Words
-- p30 0.15 Saving and banks / Savings Plan
-- p31 0.43 Provinces and their capitals / Pakistan's Provinces
-- p32 0.35 Provinces and their capitals / Match the Capital
-- p33 0.68 Provinces and their capitals / Find It on the Map
-- p34 0.40 Provinces and their capitals / Punjab
-- p35 0.46 Provinces and their capitals / Sindh
-- p36 0.42 Provinces and their capitals / Khyber Pakhtunkhwa
-- p37 0.43 Provinces and their capitals / Balochistan
-- p38 0.26 Provinces and their capitals / Who Am I?
-- p39 0.46 Provinces and their capitals / Travel Maths
-- p40 0.47 Provinces and their capitals / My Province
-- p41 0.43 Our constitution / What Is a Constitution?
-- p42 0.38 Our constitution / Class Rules and Country Rules
-- p43 0.44 Our constitution / Pakistan's Constitutions
-- p44 0.52 Our constitution / Who Does What?
-- p45 0.57 Our constitution / Our Parliament
-- p46 0.53 Our constitution / Our Rights
-- p47 0.51 Our constitution / Our Duties
-- p48 0.44 Our constitution / Changing the Constitution
-- p49 0.35 Our constitution / Constitution Maths
-- p50 0.46 Our constitution / Our Class Constitution
-- p51 0.59 Taxes and public services / What Are Public Services?
-- p52 0.44 Taxes and public services / What Are Taxes?
-- p53 0.43 Taxes and public services / Where Does Tax Money Go?
-- p54 0.58 Taxes and public services / Kinds of Tax
-- p55 0.52 Taxes and public services / Public or Private?
-- p56 0.47 Taxes and public services / Emergency Helpers
-- p57 0.37 Taxes and public services / Looking After Public Things
-- p58 0.43 Taxes and public services / Who Decides?
-- p59 0.40 Taxes and public services / Tax Maths
-- p60 0.45 Taxes and public services / If I Spent the Taxes
-- p61 0.51 Volunteering / What Is Volunteering?
-- p62 0.43 Volunteering / Ways to Volunteer
-- p63 0.61 Volunteering / Abdul Sattar Edhi
-- p64 0.43 Volunteering / Why Volunteer?
-- p65 0.36 Volunteering / Skills to Share
-- p66 0.51 Volunteering / Helping in an Emergency
-- p67 0.37 Volunteering / Safe Helping
-- p68 0.71 Volunteering / Plan a Project
-- p69 0.47 Volunteering / Volunteer Maths
-- p70 0.42 Volunteering / My Volunteer Plan
-- p71 0.53 Global citizens / What Is a Global Citizen?
-- p72 0.49 Global citizens / A Connected World
-- p73 0.61 Global citizens / The United Nations
-- p74 0.55 Global citizens / Rights of the Child
-- p75 0.52 Global citizens / The Global Goals
-- p76 0.35 Global citizens / Hello, World!
-- p77 0.56 Global citizens / Respecting Cultures
-- p78 0.71 Global citizens / Small Actions, Big Change
-- p79 0.57 Global citizens / World Maths
-- p80 0.46 Global citizens / My Global Citizen Pledge
-
 ## g3-computer (80 pages)
 - p1 0.35 Hardware and software / Hardware or Software?
 - p2 0.26 Hardware and software / What Is It?
@@ -1110,6 +1028,76 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.53 Reading atlases / Using the Scale
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
+
+## g3-social (68 pages)
+- p13 0.25 Children's rights / Rights
+- p14 0.25 Children's rights / Who Protects Rights?
+- p15 0.09 Children's rights / Speak Up
+- p16 0.26 Trade / Imports and Exports
+- p17 0.09 Trade / Made Where?
+- p18 0.15 Trade / Trade Helps
+- p19 0.25 Media and news / Kinds of Media
+- p20 0.20 Media and news / Fact or Opinion?
+- p21 0.09 Media and news / Write a Headline
+- p22 0.30 Climate change / What Is It?
+- p23 0.25 Climate change / Helping the Planet
+- p24 0.15 Climate change / My Promise
+- p25 0.25 Respect and tolerance / Respect
+- p26 0.25 Respect and tolerance / Many Faiths
+- p27 0.09 Respect and tolerance / Same and Different
+- p28 0.15 Saving and banks / Why Save?
+- p29 0.25 Saving and banks / Bank Words
+- p30 0.15 Saving and banks / Savings Plan
+- p31 0.43 Provinces and their capitals / Pakistan's Provinces
+- p32 0.35 Provinces and their capitals / Match the Capital
+- p33 0.68 Provinces and their capitals / Find It on the Map
+- p34 0.40 Provinces and their capitals / Punjab
+- p35 0.46 Provinces and their capitals / Sindh
+- p36 0.42 Provinces and their capitals / Khyber Pakhtunkhwa
+- p37 0.43 Provinces and their capitals / Balochistan
+- p38 0.26 Provinces and their capitals / Who Am I?
+- p39 0.46 Provinces and their capitals / Travel Maths
+- p40 0.47 Provinces and their capitals / My Province
+- p41 0.43 Our constitution / What Is a Constitution?
+- p42 0.38 Our constitution / Class Rules and Country Rules
+- p43 0.44 Our constitution / Pakistan's Constitutions
+- p44 0.52 Our constitution / Who Does What?
+- p45 0.57 Our constitution / Our Parliament
+- p46 0.53 Our constitution / Our Rights
+- p47 0.51 Our constitution / Our Duties
+- p48 0.44 Our constitution / Changing the Constitution
+- p49 0.35 Our constitution / Constitution Maths
+- p50 0.46 Our constitution / Our Class Constitution
+- p51 0.59 Taxes and public services / What Are Public Services?
+- p52 0.44 Taxes and public services / What Are Taxes?
+- p53 0.43 Taxes and public services / Where Does Tax Money Go?
+- p54 0.58 Taxes and public services / Kinds of Tax
+- p55 0.52 Taxes and public services / Public or Private?
+- p56 0.47 Taxes and public services / Emergency Helpers
+- p57 0.37 Taxes and public services / Looking After Public Things
+- p58 0.43 Taxes and public services / Who Decides?
+- p59 0.40 Taxes and public services / Tax Maths
+- p60 0.45 Taxes and public services / If I Spent the Taxes
+- p61 0.51 Volunteering / What Is Volunteering?
+- p62 0.43 Volunteering / Ways to Volunteer
+- p63 0.61 Volunteering / Abdul Sattar Edhi
+- p64 0.43 Volunteering / Why Volunteer?
+- p65 0.36 Volunteering / Skills to Share
+- p66 0.51 Volunteering / Helping in an Emergency
+- p67 0.37 Volunteering / Safe Helping
+- p68 0.71 Volunteering / Plan a Project
+- p69 0.47 Volunteering / Volunteer Maths
+- p70 0.42 Volunteering / My Volunteer Plan
+- p71 0.53 Global citizens / What Is a Global Citizen?
+- p72 0.49 Global citizens / A Connected World
+- p73 0.61 Global citizens / The United Nations
+- p74 0.55 Global citizens / Rights of the Child
+- p75 0.52 Global citizens / The Global Goals
+- p76 0.35 Global citizens / Hello, World!
+- p77 0.56 Global citizens / Respecting Cultures
+- p78 0.71 Global citizens / Small Actions, Big Change
+- p79 0.57 Global citizens / World Maths
+- p80 0.46 Global citizens / My Global Citizen Pledge
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

@@ -3719,3 +3719,176 @@ DEPTH.push(({addPages})=>{const S='g3-science';
    BK(['planet','sphere','rotation','orbit','satellite','crater','phase','waxing','waning','gravity']),
    DR('Draw the Sun, Earth and the Moon. Add arrows to show what goes round what.',80))]);
 });
+
+/* D89: Grade 3 Social Studies topics 1 to 4. Old pages p1 to p12 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const LV=['federal','provincial','local'],GS=['goods','services'],FU=['fair','unfair'];
+
+ /* ---- Topic 1: Our government ---- */
+ mo(1,'What Does Government Do?',
+  CN(['classical-building','school','hospital','police-officer'],'A <b>government</b> is the group of people who run a country. It makes <b>laws</b> and gives us <b>public services</b>: schools, hospitals, roads, clean water, police and parks. Public services are for <b>everyone</b>.','What is a government?'),
+  CH('B. True or false? Circle.',[['Public services are only for rich people.',1],['The government makes laws.',0],['Government schools are public services.',0]],TF),
+  WR('C. Name one public service near your home. How does it help you?',[L]));
+ mo(2,'Levels of Government',
+  CN(['classical-building','office-building','houses'],'Pakistan has <b>three levels</b> of government.<br><b>Federal</b> (in Islamabad): the whole country. Head: the <b>Prime Minister</b>.<br><b>Provincial</b> (in each provincial capital): schools, hospitals and police in that province. Head: the <b>Chief Minister</b>.<br><b>Local</b> (in our city, town or union council): streets, rubbish, drains and parks.','Three levels'),
+  CH('B. Which level of government looks after it? Circle.',[['the army that guards the borders',0],['rubbish collection in our street',2],['schools and hospitals in Punjab',1],['the money (rupee notes) of Pakistan',0],['a broken drain on our road',2]],LV));
+ mo(3,'Taxes',
+  CN(['coin','receipt','classical-building','motorway'],'A <b>tax</b> is money that people and businesses pay to the government. The government uses taxes to pay for public services: teachers, doctors, roads, police and street lights. When we buy things in a shop, part of the price is often a <b>sales tax</b>. Adults who earn money may pay <b>income tax</b>.','Why do we pay taxes?'),
+  CP('B. Is it paid for by taxes? Circle yes or no.',[['school','a government school',0],['candy','sweets you buy for yourself',1],['hospital','a government hospital',0],['motorway','a motorway',0],['video-game','your own video game',1],['police-officer','police officers',0]],YN));
+ addPages(S,'Our government',[
+  pg('Our Government Warm-up ★','Start here if this topic is new. Walk or drive past a school, hospital or police station and talk about who runs it.','Say what a government does.',
+   CN(['classical-building','school','hospital'],'The <b>government</b> runs the country. It makes <b>laws</b> and gives us <b>services</b> like schools, hospitals and roads.','Government'),
+   CP('A. Does the government give this service? Circle yes or no.',[['school','government schools',0],['hospital','government hospitals',0],['motorway','roads',0],['police-officer','police',0],['teddy-bear','my toys',1],['birthday-cake','my birthday cake',1]],YN),
+   BK(['Islamabad','laws','taxes','Prime Minister']),
+   F('B. Use the words in the box.',['The capital of Pakistan is {{Islamabad}}.','The government makes {{laws}}.','People pay {{taxes}} to the government.','The head of the federal government is the {{Prime Minister}}.'],1),
+   DR('C. Draw a public service you use.',45)),
+  pg('Our Government Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain the levels of government and how taxes are used.',
+   CH('A. True or false? Circle.',[['The federal government is in Lahore.',1],['Each province has its own Chief Minister.',0],['Local government looks after rubbish and drains.',0],['Taxes pay for government schools.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "The Prime Minister fixes the drain in my street."',1],['Hira says: "If nobody paid taxes, there would be no money for hospitals."',0]],YN),
+   SO('C. Sort the jobs. Which level of government?',['federal','provincial','local'],['printing rupee notes','running hospitals in Sindh','collecting rubbish','talking to other countries','building schools in KP','cleaning the park'],[0,1,2,0,1,2]),
+   WR('D. The street light outside your house is broken. Which level of government would you tell? Why?',[L])),
+  pg('Topic Test: Our Government (1)','A grown-up reads the instructions and marks the test out of 20.','Check what government does and its levels.',
+   SC(20,10,16),
+   MA('1. Match the service to what it does. (5 marks)',['hospitals','police','schools','roads','fire brigade'],['treat sick people','keep us safe','help children learn','help us travel','put out fires']),
+   BK(['federal','provincial','local','Chief Minister','Prime Minister']),
+   F('2. Use the words in the box. (5 marks)',['The government in Islamabad is the {{federal}} government.','The government of Punjab is a {{provincial}} government.','Our union council is part of the {{local}} government.','The head of a provincial government is the {{Chief Minister}}.','The head of the federal government is the {{Prime Minister}}.'],1)),
+  pg('Topic Test: Our Government (2)','Add up your marks from both pages.','Check provinces, capitals and taxes.',
+   MA('3. Match the province to its capital. (4 marks)',['Sindh','Punjab','Balochistan','Khyber Pakhtunkhwa'],['Karachi','Lahore','Quetta','Peshawar']),
+   CH('4. True or false? Circle. (3 marks)',[['Taxes pay for roads and street lights.',0],['Only the Prime Minister pays taxes.',1],['Sales tax can be part of the price of things in shops.',0]],TF),
+   WP('5. Solve. (3 marks)',['A city spends Rs 700 on a park and Rs 300 on a drain. It spends Rs {{1000}}.','A council plants 8 trees on each of 5 roads. It plants {{40}} trees.','There were 60 broken street lights. 45 were fixed. {{15}} are still broken.']),
+   HOW),
+  pg('Word Mat: Our Government','Keep this mat on the table. Read the words together.','Know the key words and facts about our government.',
+   CN(['classical-building','office-building','houses'],'<b>Federal</b>: Islamabad · whole country · Prime Minister<br><b>Provincial</b>: Lahore, Karachi, Peshawar, Quetta · Chief Minister<br><b>Local</b>: our city, town or union council · streets, rubbish, drains, parks','Three levels of government'),
+   CN(['school','hospital','police-officer','fire-engine','motorway'],'schools · hospitals · police · fire brigade · roads · clean water · parks · street lights','Public services'),
+   CN(['coin','receipt'],'A <b>tax</b> is money paid to the government to pay for public services. <b>Income tax</b> is paid on money people earn. <b>Sales tax</b> is part of the price of things we buy.','Taxes'),
+   NO('<b>Parliament</b> makes laws for the whole country. It has two houses: the <b>National Assembly</b> and the <b>Senate</b>. Each province has a <b>Provincial Assembly</b>.'),
+   BK(['government','law','federal','provincial','local','Prime Minister','Chief Minister','tax','public service','Parliament']),
+   DR('Draw a public service and write who pays for it.',90))]);
+
+ /* ---- Topic 2: Jobs and professions ---- */
+ mo(4,'Who Makes What?',
+  CN(['cook','mechanic','scientist','farmer'],'A <b>job</b> or <b>profession</b> is the work a person does, often to earn money. Some people learn a <b>skill</b> from an elder, like a potter or a tailor. Others study for many years, like a doctor or an engineer. <b>Every job</b> is important and needs respect.','Jobs and skills'),
+  CH('B. Which tool does each worker use? Circle.',[['a tailor',['scissors','spade'],0],['a carpenter',['saw','stethoscope'],0],['a farmer',['plough','paintbrush'],0],['a dentist',['mirror and drill','hammer'],0]]));
+ mo(5,'Goods or Services?',
+  CN(['bread','scissors','hospital'],'<b>Goods</b> are things people make or grow that we can touch and buy, like bread, shoes and furniture. <b>Services</b> are jobs people do for us, like teaching, cutting hair or treating a sick person.','Goods and services'),
+  SO('B. Sort them. Goods or services?',GS,['a football from Sialkot','a haircut','a blue pot from Multan','a bus ride','a cotton shirt','fixing a car'],[0,1,0,1,0,1]));
+ mo(6,'When I Grow Up',
+  CN(['scientist','pilot','health-worker','technologist'],'To get a job, people need <b>skills</b>. Some skills come from school, like reading, writing and maths. Some come from practice, like sewing or cooking. Good workers are <b>honest</b>, <b>on time</b> and <b>work hard</b>.','Getting ready for work'),
+  MA('B. Match the job to the skill it needs most.',['pilot','tailor','teacher','cook'],['knowing how to fly safely','sewing neatly','explaining clearly','making tasty, clean food']),
+  DR('C. Draw yourself doing the job you want.',150));
+ addPages(S,'Jobs and professions',[
+  pg('Jobs Warm-up ★','Start here if this topic is new. Name the jobs of people you see on a busy street.','Name jobs and say what each worker does.',
+   CN(['farmer','teacher','police-officer'],'A <b>job</b> is the work a person does. A <b>farmer</b> grows food. A <b>teacher</b> helps us learn. A <b>police officer</b> keeps us safe.','Jobs'),
+   CP('A. Who is it? Circle.',[['farmer','grows food',0],['teacher','teaches children',1],['pilot','flies a plane',2],['mechanic','fixes cars',3]],['farmer','teacher','pilot','mechanic']),
+   BK(['baker','tailor','doctor','postman']),
+   F('B. Use the words in the box.',['A {{baker}} makes bread.','A {{tailor}} sews clothes.','A {{doctor}} helps sick people.','A {{postman}} brings letters.'],1)),
+  pg('Jobs Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain goods, services and why every job matters.',
+   CH('A. True or false? Circle.',[['A teacher gives a service.',0],['A farmer grows goods.',0],['Some jobs are not important.',1],['Sialkot is famous for making footballs.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "A sweeper\'s job is not important."',1],['Sana says: "A baker makes goods and a doctor gives a service."',0],['Bilal says: "Some workers make goods and sell them too."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['baker','tailor','barber'],2],['',['teaching','driving a bus','making shoes'],2],['',['bread','haircut','chair'],1]]),
+   WR('D. What would happen if there were no sweepers for a month? Write two things.',[L,L])),
+  pg('Topic Test: Jobs and Professions (1)','A grown-up reads the instructions and marks the test out of 20.','Check jobs and what workers do.',
+   SC(20,10,16),
+   MA('1. Match the worker to the work. (5 marks)',['carpenter','pharmacist','potter','engineer','tailor'],['makes furniture','gives medicines','makes clay pots','designs bridges','sews clothes']),
+   CP('2. Which job uses this tool? Circle. (5 marks)',[['stethoscope','stethoscope',0],['scissors','scissors and thread',1],['tractor','tractor',2],['hammer','hammer and bricks',3],['books','books and board',4]],['doctor','tailor','farmer','builder','teacher'])),
+  pg('Topic Test: Jobs and Professions (2)','Add up your marks from both pages.','Check goods, services and skills.',
+   SO('3. Goods or services? (4 marks)',GS,['naan','a haircut','a chair','a bus ride'],[0,1,0,1]),
+   CH('4. True or false? Circle. (3 marks)',[['Every job needs respect.',0],['A doctor makes goods.',1],['Good workers are honest and on time.',0]],TF),
+   WP('5. Solve. (3 marks)',['A potter makes 7 pots a day. In 5 days he makes {{35}} pots.','A farmer picks 120 mangoes and sells 90. {{30}} are left.','A bus driver drives 3 trips a day for 4 days. He drives {{12}} trips.']),
+   HOW),
+  pg('Word Mat: Jobs and Professions','Keep this mat on the table. Read the words together.','Know the key words about jobs, goods and services.',
+   CN(['bread','scissors','amphora','soccer-ball'],'things we can touch and buy: bread · clothes · furniture · pots · footballs · cars','Goods'),
+   CN(['teacher','health-worker','police-officer','bus'],'work people do for us: teaching · treating the sick · keeping us safe · driving a bus · cutting hair','Services'),
+   CN(['farmer','cook','mechanic','scientist','pilot'],'farmer · baker · tailor · carpenter · potter · doctor · nurse · engineer · pilot · mechanic · sweeper · shopkeeper','Jobs'),
+   NO('<b>Made in Pakistan</b>: footballs and sports goods from Sialkot · blue pottery from Multan · cloth from Faisalabad · ajrak from Sindh. <b>Every job matters</b>, from sweeper to surgeon.'),
+   BK(['job','profession','skill','goods','services','earn','tool','respect']),
+   DR('Draw a worker and the tool they use.',90))]);
+
+ /* ---- Topic 3: Cultures of Pakistan ---- */
+ mo(7,'Provinces and Languages',
+  CN(['world-map','speech-balloon','handshake'],'<b>Culture</b> is the way a group of people live: their language, food, dress, music, games and festivals. Pakistan has many cultures. <b>Urdu</b> is the <b>national language</b>, and <b>English</b> is also an official language. People also speak Punjabi, Sindhi, Pashto, Balochi, Saraiki, Hindko, Brahui, Shina, Balti and many more.','Many cultures, one country'),
+  CH('B. True or false? Circle.',[['Urdu is the national language of Pakistan.',0],['Only one language is spoken in each province.',1],['Pashto is spoken in Khyber Pakhtunkhwa.',0]],TF),
+  WR('C. Which languages are spoken in your home? Write how to say "hello" in one of them.',[L]));
+ mo(8,'Food and Dress',
+  CP('B. Which province or region is it famous in? Circle.',[['meat-on-bone','sajji',0],['scarf','ajrak',1],['flatbread','makki ki roti with saag',2],['thong-sandal','Peshawari chappal',3]],['Balochistan','Sindh','Punjab','Khyber Pakhtunkhwa']),
+  MA('C. Match the dance to where it is from.',['bhangra','Khattak dance','Lewa'],['Punjab','Khyber Pakhtunkhwa','Balochistan']));
+ mo(9,'Unity in Diversity',
+  CN(['triangular-flag','handshake','crescent-moon'],'<b>Diversity</b> means being different in many ways. <b>Unity</b> means standing together. Pakistanis speak different languages and wear different clothes, but we share <b>one flag</b>, <b>one national anthem</b>, <b>Urdu</b> as our national language and a love for our country. People of all faiths are citizens of Pakistan.','Unity in diversity'),
+  CH('B. Circle what all Pakistanis share.',[['',['the national flag','the same favourite food'],0],['',['the same home language','the national anthem'],1],['',['Independence Day','the same city'],0]]),
+  WR('C. Your class has children from Sindh, Punjab and KP. Plan a Cultural Day. Write two things you will do.',[L]));
+ addPages(S,'Cultures of Pakistan',[
+  pg('Cultures Warm-up ★','Start here if this topic is new. Talk about the food, clothes and language of your own family.','Name some cultures and languages of Pakistan.',
+   CN(['world-map','speech-balloon'],'<b>Culture</b> is how people live: their <b>language</b>, <b>food</b>, <b>clothes</b> and <b>festivals</b>. Pakistan has many cultures.','Culture'),
+   MA('A. Match the province to a language spoken there.',['Punjab','Sindh','Khyber Pakhtunkhwa','Balochistan'],['Punjabi','Sindhi','Pashto','Balochi']),
+   BK(['Urdu','shalwar kameez','flag','anthem']),
+   F('B. Use the words in the box.',['Our national language is {{Urdu}}.','Our national dress is {{shalwar kameez}}.','Our {{flag}} is green and white.','We stand still for the national {{anthem}}.'],1),
+   DR('C. Draw yourself in clothes you wear on a special day.',110)),
+  pg('Cultures Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain diversity and what unites Pakistan.',
+   CH('A. True or false? Circle.',[['Ajrak is a block-printed cloth from Sindh.',0],['Sajji is a famous dish from Gilgit-Baltistan.',1],['Shina is spoken in Gilgit-Baltistan.',0],['Every Pakistani speaks the same home language.',1],['Truck art is a famous Pakistani craft.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "People who speak a different language are not Pakistani."',1],['Hira says: "Learning about other cultures helps us respect each other."',0],['Omar says: "Peshawari chappals come from Khyber Pakhtunkhwa."',0]],YN),
+   SO('C. Sort them.',['food','dress','language'],['chapli kebab','ajrak','Balochi','sajji','Chitrali cap','Hindko'],[0,1,2,0,1,2]),
+   WR('D. What does "Unity in Diversity" mean? Give an example from your class.',[L])),
+  pg('Topic Test: Cultures of Pakistan (1)','A grown-up reads the instructions and marks the test out of 20.','Check the provinces, languages and food of Pakistan.',
+   SC(20,10,16),
+   MA('1. Match the province or region to a language. (5 marks)',['Punjab','Sindh','Khyber Pakhtunkhwa','Balochistan','Gilgit-Baltistan'],['Punjabi','Sindhi','Pashto','Balochi','Shina']),
+   BK(['Urdu','ajrak','sajji','chapli kebab','shalwar kameez']),
+   F('2. Use the words in the box. (5 marks)',['The national language of Pakistan is {{Urdu}}.','{{Ajrak}} is a printed cloth from Sindh.','{{Sajji}} is a roasted dish from Balochistan.','The {{chapli kebab}} is famous in Peshawar.','Our national dress is {{shalwar kameez}}.'],1)),
+  pg('Topic Test: Cultures of Pakistan (2)','Add up your marks from both pages.','Check crafts, dances and unity.',
+   MA('3. Match the craft or dance to its place. (4 marks)',['blue pottery','bhangra','Khattak dance','Lewa'],['Multan','Punjab','Khyber Pakhtunkhwa','Balochistan']),
+   CH('4. True or false? Circle. (3 marks)',[['All Pakistanis share one flag and one national anthem.',0],['Diversity means everyone is the same.',1],['People of all faiths are citizens of Pakistan.',0]],TF),
+   CH('5. Circle the kind thing to do. (3 marks)',[['A new girl speaks only Sindhi.',['help her learn Urdu words','laugh at her'],0],['A friend brings food from his province.',['try it politely','make faces'],0],['A class has many cultures.',['learn from each other','stay in small groups'],0]]),
+   HOW),
+  pg('Word Mat: Cultures of Pakistan','Keep this mat on the table. Read the words together.','Know the key words and facts about the cultures of Pakistan.',
+   CN(['speech-balloon','world-map'],'<b>Urdu</b> (national language) · English (official) · Punjabi · Saraiki · Sindhi · Pashto · Hindko · Balochi · Brahui · Shina · Balti · Kashmiri','Languages'),
+   CN(['meat-on-bone','flatbread','curry-rice'],'sajji (Balochistan) · chapli kebab (KP) · Sindhi biryani (Sindh) · saag and makki ki roti (Punjab)','Food'),
+   CN(['scarf','thong-sandal','dress'],'shalwar kameez (national dress) · ajrak and Sindhi cap (Sindh) · Peshawari chappal and Chitrali cap (KP) · Balochi embroidered dress','Dress'),
+   NO('<b>Dances</b>: bhangra (Punjab) · Khattak (KP) · Lewa (Balochistan) · Jhumar (Saraiki)<br><b>Crafts</b>: blue pottery (Multan) · ajrak printing (Sindh) · truck art<br><b>Unity in diversity</b>: one flag, one anthem, one nation'),
+   BK(['culture','language','diversity','unity','tradition','craft','national','respect']),
+   DR('Draw a food or dress from another province.',80))]);
+
+ /* ---- Topic 4: Democracy and voting ---- */
+ mo(10,'How We Choose Leaders',
+  CN(['ballot-box-with-ballot','identification-card','classical-building'],'<b>Democracy</b> means the people choose their leaders. In Pakistan, citizens aged <b>18 or more</b> can vote. They show their <b>CNIC</b> (identity card) at a <b>polling station</b>, mark a <b>ballot paper</b> in secret and put it in a <b>ballot box</b>. The <b>Election Commission of Pakistan</b> runs elections. A general election is held about every <b>5 years</b>.','How voting works'),
+  CY('B. The steps of voting.',[['identification-card','show your CNIC'],['page-with-curl','get a ballot paper'],['pencil','mark it in secret'],['ballot-box-with-ballot','put it in the box'],['check-mark-button','votes are counted']]));
+ mo(11,'Fair or Unfair?',
+  CN(['balance-scale','handshake'],'A <b>fair</b> election follows the rules. Every voter gets <b>one vote</b>. Nobody can see how you vote. Nobody can force or pay you to vote for someone. All votes are <b>counted honestly</b>. The candidate with the <b>most votes</b> wins, and everyone accepts the result.','Fair elections'),
+  CH('B. Fair or unfair? Circle.',[['A candidate gives people money for their votes.',1],['Voters stand in a line and wait their turn.',0],['A voter shows his ballot to everyone.',1],['The loser congratulates the winner.',0]],FU),
+  WP('C. Count the votes.',['Hira got 12 votes and Saad got 9. Hira won by {{3}} votes.','28 children voted. 15 voted for Ali. {{13}} voted for someone else.']));
+ mo(12,'Class Election',
+  CN(['raised-hand','speech-balloon','trophy'],'In a class election, <b>candidates</b> say what they will do for the class. This is called a <b>campaign</b>. Children vote in secret. The votes are counted in front of everyone, and the winner becomes class monitor.','Our class election'),
+  NO('<b>Vote count</b><br>Candidate A ✔✔✔✔✔ ✔✔✔ = ____ &nbsp;&nbsp; Candidate B ✔✔✔✔✔ ✔✔✔✔✔ = ____ &nbsp;&nbsp; Winner: ____________'),
+  WR('B. Write one promise you would make if you were a candidate.',[L]),
+  DR('C. Design a poster for your campaign.',120));
+ addPages(S,'Democracy and voting',[
+  pg('Democracy Warm-up ★','Start here if this topic is new. Hold a family vote on what to cook for dinner.','Say how people choose leaders by voting.',
+   CN(['ballot-box-with-ballot','raised-hand'],'In a <b>vote</b>, everyone gets to choose. The choice with the <b>most votes</b> wins. Choosing leaders by voting is called <b>democracy</b>.','Voting'),
+   CH('A. Is it fair? Circle yes or no.',[['Everyone gets one vote.',0],['One person votes three times.',1],['Votes are counted honestly.',0],['A big boy tells you who to vote for.',1],['You vote in secret.',0]],YN),
+   BK(['vote','18','most','secret']),
+   F('B. Use the words in the box.',['In Pakistan, people can vote at age {{18}}.','The person with the {{most}} votes wins.','We {{vote}} to choose our leaders.','Voting is done in {{secret}}.'],1),
+   DR('C. Draw a ballot box.',110)),
+  pg('Democracy Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain fair elections and how leaders are chosen.',
+   CH('A. True or false? Circle.',[['The Election Commission runs elections in Pakistan.',0],['A 12-year-old can vote in a general election.',1],['Members of the National Assembly choose the Prime Minister.',0],['Voters need their CNIC at the polling station.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "If I lose the class election, I should be angry with the winner."',1],['Sana says: "A secret vote means nobody can force you."',0]],YN),
+   WP('C. Think it through.',['Three candidates got 11, 9 and 7 votes. {{27}} votes were cast.','The winner got 11 votes. The second got 9. The winner won by {{2}} votes.','If 3 voters changed from the winner to the second, the second would have {{12}} votes and would win.']),
+   WR('D. Why should votes be secret? Write your reason.',[L])),
+  pg('Topic Test: Democracy and Voting (1)','A grown-up reads the instructions and marks the test out of 20.','Check how voting works.',
+   SC(20,10,16),
+   BK(['democracy','18','ballot paper','polling station','Election Commission']),
+   F('1. Use the words in the box. (5 marks)',['When people choose their leaders, it is called {{democracy}}.','In Pakistan you can vote at age {{18}}.','Voters go to a {{polling station}}.','Voters mark a {{ballot paper}} in secret.','The {{Election Commission}} runs elections.'],1),
+   CH('2. Fair or unfair? Circle. (5 marks)',[['one person, one vote',0],['counting votes in secret and changing them',1],['waiting in line to vote',0],['forcing people to vote for someone',1],['accepting the result',0]],FU)),
+  pg('Topic Test: Democracy and Voting (2)','Add up your marks from both pages.','Check counting votes and the steps of voting.',
+   WP('3. Count the votes. (4 marks)',['Amna got 14 votes and Raza got 10. Amna won by {{4}} votes.','There are 32 children. 29 voted. {{3}} did not vote.','Team Green got 8 votes on Monday and 7 on Tuesday. That is {{15}} votes.','Saad got 6 votes. Ali got twice as many. Ali got {{12}} votes.']),
+   CH('4. True or false? Circle. (3 marks)',[['A general election is held about every 5 years.',0],['The winner is the one with the fewest votes.',1],['Voters show their CNIC to vote.',0]],TF),
+   F('5. Number the steps of voting from 1 to 3. (3 marks)',['put the ballot in the box {{3}}','show your CNIC {{1}}','mark the ballot paper in secret {{2}}']),
+   HOW),
+  pg('Word Mat: Democracy and Voting','Keep this mat on the table. Read the words together.','Know the key words about democracy and voting.',
+   CN(['ballot-box-with-ballot','identification-card','page-with-curl'],'show your CNIC → get a ballot paper → mark it in secret → put it in the ballot box → votes are counted → most votes wins','How we vote'),
+   CN(['balance-scale','handshake'],'one person, one vote · secret vote · no forcing or paying · honest counting · everyone accepts the result','Fair elections'),
+   CN(['classical-building','office-building'],'The <b>Election Commission of Pakistan</b> runs elections. Citizens aged <b>18+</b> vote for members of the <b>National Assembly</b> and <b>Provincial Assemblies</b>. Members of the National Assembly choose the <b>Prime Minister</b>.','Elections in Pakistan'),
+   BK(['democracy','vote','voter','candidate','campaign','ballot','polling station','election','majority','result']),
+   DR('Draw a voter putting a ballot in the box.',90))]);
+});

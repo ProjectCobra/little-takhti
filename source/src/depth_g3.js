@@ -4472,3 +4472,179 @@ DEPTH.push(({addPages})=>{const S='g3-social';
    BK(['global','citizen','culture','respect','United Nations','peace','rights','goal','export','import']),
    DR('Draw children from three countries.',70))]);
 });
+
+/* D97: Grade 3 History topics 1 to 4. Old pages p1 to p12 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-history';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const LN=['long ago','today'];
+
+ /* ---- Topic 1: Mesopotamia ---- */
+ mo(1,'Land Between Two Rivers',
+  CN(['water-wave','sheaf-of-rice','classical-building'],'Every spring the <b>Tigris</b> and <b>Euphrates</b> flooded and left rich, wet soil behind. Farmers dug <b>canals</b> to carry river water to their fields of <b>barley</b>, <b>wheat</b> and <b>date palms</b>. With plenty of food, villages grew into the first <b>cities</b>, such as <b>Ur</b>, <b>Uruk</b> and later <b>Babylon</b>.','Rivers made it rich'),
+  CH('B. True or false? Circle.',[['Mesopotamia was between two rivers.',0],['Farmers dug canals to water their fields.',0],['Mesopotamia is in today\'s Pakistan.',1]],TF),
+  WR('C. Why did the first cities grow up beside rivers? Give two reasons.',[L,L]));
+ mo(2,'Great Inventions',
+  CN(['scroll','pen','wheel'],'About <b>5,000 years ago</b>, people in Mesopotamia pressed a cut <b>reed</b> into wet <b>clay</b> to make wedge-shaped marks. This writing is called <b>cuneiform</b>. At first they used it to count sheep and grain. They also used the <b>wheel</b> on carts and for making pots, and they counted in <b>60s</b>. That is why an hour has 60 minutes!','First writing and the wheel'),
+  FP('B. Fill in.',[['wheel','The {{wheel}} helped carts carry heavy loads.'],['alarm-clock','An hour has {{60}} minutes, an idea from Mesopotamia.']],2)
+  ,F('C. Fill in.',['Cuneiform was pressed into wet {{clay}} with a cut {{reed}}.'],1));
+ mo(3,'Then and Now',
+  CN(['classical-building','scroll','balance-scale'],'A <b>ziggurat</b> was a tall temple tower built in <b>steps</b>, like a giant staircase of mud bricks. King <b>Hammurabi</b> of Babylon wrote down one of the first sets of <b>laws</b> and carved them on a tall stone, so everyone knew the rules.','Ziggurats and laws'),
+  SO('B. Sort. Long ago in Mesopotamia or today?',LN,['clay tablet','tablet computer','reed pen','ballpoint pen'],[0,1,0,1]));
+ addPages(S,'Mesopotamia',[
+  pg('Mesopotamia Warm-up ★','Start here if this topic is new. Find Iraq on a map, west of Pakistan.','Say where Mesopotamia was and name one thing it gave us.',
+   CN(['water-wave','classical-building','wheel'],'<b>Mesopotamia</b> means "land between the rivers". It was between the <b>Tigris</b> and <b>Euphrates</b> rivers, in today\'s <b>Iraq</b>. People there built some of the first <b>cities</b> and used the <b>wheel</b>.','Mesopotamia'),
+   CP('A. Did people in Mesopotamia have it? Circle yes or no.',[['wheel','carts with wheels',0],['scroll','clay tablets',0],['mobile-phone','mobile phones',1],['sheaf-of-rice','barley farms',0],['airplane','aeroplanes',1],['brick','mud bricks',0]],YN),
+   BK(['rivers','Iraq','wheel']),
+   F('B. Use the words in the box.',['Mesopotamia means land between the {{rivers}}.','Today this land is in {{Iraq}}.','Carts moved on the {{wheel}}.'],1),
+   DR('C. Draw the two rivers with a city between them.',40)),
+  pg('Mesopotamia Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why Mesopotamian inventions still matter.',
+   CH('A. True or false? Circle.',[['Cuneiform was first used to count goods.',0],['A ziggurat was a kind of boat.',1],['Hammurabi wrote down laws.',0],['Mesopotamia and the Indus Valley lived at about the same time.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Cuneiform was written with a pencil on paper."',1],['Hina says: "Counting in 60s gave us 60 minutes in an hour."',0],['Omar says: "Canals carried river water to the fields."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Tigris','Euphrates','Thames'],2],['',['Ur','Uruk','Karachi'],2],['',['reed','clay','laptop'],2]]),
+   WR('D. Which invention from Mesopotamia do you think was most useful? Explain why.',[L,L])),
+  pg('Topic Test: Mesopotamia (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Mesopotamia.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Mesopotamia was between the Tigris and Euphrates.',0],['Mesopotamians wrote on clay tablets.',0],['They travelled in cars.',1],['A ziggurat was a temple tower built in steps.',0],['Mesopotamia is in today\'s China.',1]],TF),
+   BK(['cuneiform','wheel','canals','Babylon','Iraq']),
+   F('2. Use the words in the box. (5 marks)',['Wedge-shaped writing is called {{cuneiform}}.','The {{wheel}} helped carts and potters.','Farmers dug {{canals}} to water their crops.','Hammurabi was a king of {{Babylon}}.','Mesopotamia is in today\'s {{Iraq}}.'],1)),
+  pg('Topic Test: Mesopotamia (2)','Add up your marks from both pages.','Check Mesopotamian inventions and life.',
+   MA('3. Match. (4 marks)',['reed','ziggurat','clay tablet','Hammurabi'],['used to press marks','a stepped temple tower','something to write on','wrote down laws']),
+   CH('4. Mesopotamia or today? Circle. (3 marks)',[['mud-brick ziggurat',0],['electric fan',1],['reed pen',0]],['Mesopotamia','today']),
+   WP('5. Solve. (2 marks)',['There are 60 minutes in 1 hour. In 2 hours there are {{120}} minutes.','A ziggurat had 7 steps. A child climbed 4. {{3}} steps were left.']),
+   WR('6. Write one way the wheel helps your family today. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Mesopotamia','Keep this mat on the table. Read the words together.','Know the key words and facts about Mesopotamia.',
+   CN(['water-wave','sheaf-of-rice','classical-building'],'<b>Tigris</b> and <b>Euphrates</b>: its two rivers · today\'s <b>Iraq</b> · cities: <b>Ur</b>, <b>Uruk</b>, <b>Babylon</b>','Where and when'),
+   CN(['scroll','wheel','balance-scale'],'<b>cuneiform</b>: wedge-shaped writing · <b>clay tablet</b>: what they wrote on · <b>wheel</b>: for carts and pots · <b>laws</b> of Hammurabi','Gifts from Mesopotamia'),
+   CY('From river to city',[['water-wave','river floods'],['sheaf-of-rice','farmers grow food'],['houses','villages grow'],['classical-building','first cities']]),
+   BK(['Mesopotamia','Tigris','Euphrates','cuneiform','clay tablet','reed','wheel','ziggurat','canal','laws']),
+   DR('Write your name in wedge marks, like cuneiform.',70))]);
+
+ /* ---- Topic 2: Ancient China ---- */
+ mo(4,'Gifts from China',
+  CN(['roll-of-paper','kite','compass'],'About <b>2,000 years ago</b>, people in China made <b>paper</b> from tree bark, old rags and plants mashed with water and dried flat. Chinese inventors also gave us the magnetic <b>compass</b>, <b>printing</b> with carved wooden blocks, fine pots called <b>porcelain</b>, and <b>fireworks</b>.','Chinese inventions'),
+  FP('B. Fill in.',[['roll-of-paper','{{Paper}} was made from bark and rags.'],['compass','A {{compass}} points north.'],['teacup-without-handle','Fine pots are called {{porcelain}}.'],['fireworks','{{Fireworks}} were first made in China.']],2),
+  WR('C. Which Chinese invention do you use most? How?',[L]));
+ mo(5,'China Facts',
+  CN(['water-wave','crown','shield'],'Ancient China grew up beside the <b>Yellow River</b> and the <b>Yangtze</b>. It was ruled by <b>emperors</b>. The first emperor joined old walls together to make the <b>Great Wall</b>, which kept out raiders. It runs for thousands of kilometres. He was buried with an army of thousands of <b>clay soldiers</b>, found by farmers digging a well in <b>1974</b>.','Rivers, emperors and walls'),
+  MA('B. Match.',['Yellow River','emperor','Great Wall','clay soldiers'],['a great river of China','a ruler of China','built to keep out raiders','made for the first emperor']),
+  WP('C. Solve.',['4 rows of 10 clay soldiers make {{40}} soldiers.']));
+ mo(6,'The Silk Road',
+  CN(['camel','snow-capped-mountain','t-shirt'],'Silk is made from the <b>cocoons</b> of <b>silkworms</b>, which eat <b>mulberry</b> leaves. Traders took silk west on <b>camels</b> across deserts and over high <b>mountain passes</b>. Today the <b>Karakoram Highway</b> crosses into China at the <b>Khunjerab Pass</b>, near an old Silk Road route.','Silk and the Silk Road'),
+  CH('B. Circle.',[['Silk comes from',['silkworms','sheep'],0],['Traders crossed deserts on',['camels','trains'],0],['The Khunjerab Pass is on the border with',['China','Iran'],0]]));
+ addPages(S,'Ancient China',[
+  pg('Ancient China Warm-up ★','Start here if this topic is new. Find China on a map, next to Pakistan.','Say where China is and name two Chinese inventions.',
+   CN(['kite','roll-of-paper','compass'],'<b>China</b> is our neighbour to the north-east. Long ago, people in China invented <b>paper</b>, <b>kites</b> and the <b>compass</b>. They made soft cloth called <b>silk</b>.','Ancient China'),
+   CP('A. Was it first made in China? Circle yes or no.',[['roll-of-paper','paper',0],['kite','kites',0],['compass','the compass',0],['automobile','the car',1],['t-shirt','silk',0],['television','the television',1]],YN),
+   BK(['paper','silk','kites','wall']),
+   F('B. Use the words in the box.',['We write on {{paper}}.','Silkworms help make {{silk}}.','Children fly {{kites}} in spring.','The Great {{Wall}} is very long.'],1),
+   DR('C. Draw and colour a kite.',40)),
+  pg('Ancient China Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how China\'s inventions spread to other lands.',
+   CH('A. True or false? Circle.',[['Paper was made from bark and rags.',0],['Silkworms eat mango leaves.',1],['The Great Wall was built to keep out raiders.',0],['The clay soldiers were found by farmers.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "The Silk Road was one straight motorway."',1],['Bilal says: "Ideas and inventions travelled on the Silk Road too."',0],['Zara says: "China was ruled by pharaohs."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['paper','compass','aeroplane'],2],['',['Yellow River','Yangtze','Nile'],2],['',['silk','tea','petrol'],2]]),
+   WR('D. Traders took paper along the Silk Road. How did paper change the way people shared ideas?',[L,L])),
+  pg('Topic Test: Ancient China (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Ancient China.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Paper was invented in China.',0],['Silk is made from cotton.',1],['A compass shows which way is north.',0],['China is next to Pakistan.',0],['The Great Wall is only 1 kilometre long.',1]],TF),
+   BK(['emperors','Silk Road','silkworms','porcelain','Yellow River']),
+   F('2. Use the words in the box. (5 marks)',['China was ruled by {{emperors}}.','Silk comes from {{silkworms}}.','Traders used the {{Silk Road}}.','Fine Chinese pots are called {{porcelain}}.','The {{Yellow River}} is a great river of China.'],1)),
+  pg('Topic Test: Ancient China (2)','Add up your marks from both pages.','Check Chinese inventions and the Silk Road.',
+   MA('3. Match. (4 marks)',['compass','kite','paper','camel'],['shows north','flies in the wind','for writing on','carried goods across deserts']),
+   SO('4. Sort. From China or not? (3 marks)',['from China','not from China'],['porcelain','cuneiform','printing blocks'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['5 camels each carried 4 rolls of silk: {{20}} rolls.','12 kites were made and 7 sold: {{5}} left.']),
+   WR('6. Name one Chinese invention you used this week. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Ancient China','Keep this mat on the table. Read the words together.','Know the key words and facts about Ancient China.',
+   CN(['water-wave','crown','shield'],'<b>Yellow River</b> and <b>Yangtze</b>: its great rivers · ruled by <b>emperors</b> · the <b>Great Wall</b> kept out raiders · <b>clay soldiers</b> found in 1974','Ancient China'),
+   CN(['roll-of-paper','compass','kite'],'<b>paper</b> · <b>compass</b> · <b>kites</b> · <b>printing</b> · <b>porcelain</b> · <b>fireworks</b> · <b>silk</b>','Gifts from China'),
+   CN(['camel','snow-capped-mountain','t-shirt'],'the <b>Silk Road</b>: trade routes from China to the west · crossed deserts and mountains · the <b>Khunjerab Pass</b> links Pakistan and China','The Silk Road'),
+   BK(['China','emperor','Great Wall','silk','silkworm','paper','compass','porcelain','Silk Road','trader']),
+   DR('Draw a camel carrying goods on the Silk Road.',70))]);
+
+ /* ---- Topic 3: Gandhara ---- */
+ mo(7,'The Land of Gandhara',
+  CN(['rock','classical-building','books'],'Gandhara lasted for about a thousand years. Its early capital was <b>Pushkalavati</b>, near today\'s <b>Charsadda</b>. Later, under the <b>Kushan</b> king <b>Kanishka</b>, <b>Purushapura</b> (today\'s Peshawar) became a great city. Artists carved figures from grey <b>schist</b> stone and shaped others from <b>stucco</b>, a kind of plaster.','Cities and kings'),
+  CH('B. True or false? Circle.',[['Purushapura is the old name of Peshawar.',0],['Kanishka was a Kushan king.',0],['Gandhara artists worked in grey stone.',0],['Gandhara was in the south of Pakistan.',1]],TF));
+ mo(8,'Gandhara Places',
+  CN(['world-map','classical-building','mountain'],'Gandhara sat where trade routes met. Traders from China, Central Asia, Persia and Greece passed through. <b>Taxila</b> and <b>Takht-i-Bahi</b> are now <b>World Heritage Sites</b>. In <b>Swat</b> you can still see old <b>stupas</b> (dome-shaped buildings) and rock carvings.','Where roads met'),
+  FP('B. Fill in.',[['classical-building','{{Taxila}} was a famous place of learning.'],['mountain','{{Swat}} is a green valley with old ruins.'],['water-wave','The {{Indus}} River flows past Gandhara lands.'],['rock','Many carvings are made of grey {{stone}}.']],2));
+ mo(9,'A Museum Visit',
+  CN(['framed-picture','magnifying-glass-tilted-left','coin'],'In a <b>museum</b> we see <b>artefacts</b>: things made by people long ago. At the <b>Taxila Museum</b> you can see stone carvings, <b>coins</b>, jewellery, pots and tools dug up nearby. Label cards tell you what each object is, where it was found and how old it is.','What is in a museum?'),
+  CH('B. Good museum manners. Circle.',[['Touch the carvings.',['do','don\'t'],1],['Read the label cards.',['do','don\'t'],0],['Run and shout in the halls.',['do','don\'t'],1]]),
+  MA('C. Match the artefact to what it tells us.',['coin','pot','carving'],['how people paid for things','how they cooked and stored food','what their art looked like']));
+ addPages(S,'Gandhara',[
+  pg('Gandhara Warm-up ★','Start here if this topic is new. Find Peshawar and Taxila on a map.','Say where Gandhara was and what it was famous for.',
+   CN(['mountain','rock','books'],'<b>Gandhara</b> was an old kingdom in the <b>north-west</b> of Pakistan, around <b>Peshawar</b>, <b>Taxila</b> and <b>Swat</b>. It was famous for stone <b>carvings</b> and for learning.','Gandhara'),
+   CP('A. Is it linked to Gandhara? Circle yes or no.',[['rock','stone carvings',0],['books','Taxila\'s teachers',0],['coin','old coins',0],['rocket','rockets',1],['classical-building','old ruins',0],['video-game','video games',1]],YN),
+   BK(['Peshawar','Taxila','carvings','Swat']),
+   F('B. Use the words in the box.',['{{Peshawar}} is a big city in Gandhara lands.','{{Taxila}} was a place of learning.','Artists made stone {{carvings}}.','{{Swat}} is a green valley.'],1),
+   DR('C. Draw a stone carving you might see in a museum.',40)),
+  pg('Gandhara Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why Gandhara is part of our heritage.',
+   CH('A. True or false? Circle.',[['Taxila is a World Heritage Site.',0],['Stucco is a kind of plaster.',0],['Gandhara was far from any trade routes.',1],['Pushkalavati was near Charsadda.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "We can climb on old carvings for photos."',1],['Hina says: "Coins help us learn about old kings."',0],['Omar says: "Gandhara art was made of plastic."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Taxila','Peshawar','Quetta'],2],['',['schist','stucco','steel'],2],['',['Kanishka','Hammurabi','Kushan'],1]]),
+   WR('D. How can children help look after old places like Taxila? Write two ideas.',[L,L])),
+  pg('Topic Test: Gandhara (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Gandhara.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Gandhara was in north-west Pakistan.',0],['Taxila was a centre of learning.',0],['Gandhara is in Africa.',1],['Takht-i-Bahi is a World Heritage Site.',0],['Gandhara artists made carvings of stone.',0]],TF),
+   BK(['Kanishka','Purushapura','museum','artefacts','Swat']),
+   F('2. Use the words in the box. (5 marks)',['{{Kanishka}} was a great Kushan king.','The old name of Peshawar is {{Purushapura}}.','Old things are kept safe in a {{museum}}.','Things made long ago are called {{artefacts}}.','{{Swat}} has stupas and rock carvings.'],1)),
+  pg('Topic Test: Gandhara (2)','Add up your marks from both pages.','Check Gandhara places and art.',
+   MA('3. Match. (4 marks)',['Taxila','schist','stupa','Peshawar'],['old city of learning','grey stone for carving','a dome-shaped building','a big city in Khyber Pakhtunkhwa']),
+   CH('4. Gandhara times or today? Circle. (3 marks)',[['stone carving',0],['smartphone',1],['old coin with a king',0]],['Gandhara times','today']),
+   WP('5. Solve. (2 marks)',['A student walked 8 days to Taxila and 8 days back. He walked {{16}} days.','A shelf had 15 coins. 6 were gold. {{9}} were not gold.']),
+   WR('6. Write one thing you would like to see in the Taxila Museum. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Gandhara','Keep this mat on the table. Read the words together.','Know the key words and facts about Gandhara.',
+   CN(['mountain','world-map','water-wave'],'north-west Pakistan: <b>Peshawar</b>, <b>Taxila</b>, <b>Swat</b>, <b>Charsadda</b> · where trade routes met · lasted about a thousand years','Where'),
+   CN(['rock','paintbrush','coin'],'<b>schist</b>: grey stone for carving · <b>stucco</b>: a kind of plaster · <b>stupa</b>: a dome-shaped building · <b>artefact</b>: a thing made long ago','Gandhara art'),
+   NO('<b>Taxila</b>: one of the oldest places of learning, with teachers of maths, medicine and languages · <b>Kanishka</b>: Kushan king who ruled from <b>Purushapura</b> (Peshawar) · <b>Taxila</b> and <b>Takht-i-Bahi</b> are World Heritage Sites'),
+   BK(['Gandhara','Taxila','Peshawar','Swat','Kanishka','carving','schist','stupa','museum','artefact']),
+   DR('Draw a label card for a museum object.',120))]);
+
+ /* ---- Topic 4: Allama Iqbal ---- */
+ mo(10,'Life of Iqbal',
+  CN(['books','graduation-cap','fountain-pen'],'Iqbal\'s first great teacher was <b>Mir Hasan</b> in Sialkot. He went on to study at <b>Government College Lahore</b>, then in <b>Cambridge</b> in England and <b>Munich</b> in Germany. He became a lawyer, a teacher and a famous <b>poet</b>. He died in Lahore on <b>21 April 1938</b>, nine years before Pakistan was made.','Iqbal\'s life'),
+  WP('B. Solve.',['Iqbal spoke at Allahabad in 1930. Pakistan was made in 1947, {{17}} years later.']));
+ mo(11,'Iqbal\'s Dream',
+  CN(['thought-balloon','speaking-head','envelope'],'In <b>1930</b>, at <b>Allahabad</b>, Iqbal said the Muslims of north-west India should have their own homeland. In <b>1936 and 1937</b> he wrote <b>letters</b> to <b>Quaid-e-Azam</b> asking him to lead the Muslims. That is why Iqbal is called the <b>Thinker of Pakistan</b> (Mufakkir-e-Pakistan) and the <b>Poet of the East</b>.','A dream of a homeland'),
+  MA('B. Match.',['1877','1930','1938','9 November'],['Iqbal was born','the Allahabad speech','Iqbal died','Iqbal Day']),
+  WR('C. Why do we call Iqbal the Thinker of Pakistan?',[L,L]));
+ mo(12,'The Falcon',
+  CN(['eagle','snow-capped-mountain','chipmunk'],'Iqbal also wrote poems for <b>children</b>. In "<b>Ek Pahar aur Gilehri</b>", a proud mountain laughs at a tiny squirrel, but the squirrel says it can climb trees and crack nuts, which the mountain cannot do. Everyone has their own worth! In "<b>Hamdardi</b>", a <b>firefly</b> lights the way home for a lost nightingale.','Iqbal\'s poems for children'),
+  CH('B. Circle.',[['The shaheen never',['gives up','flies'],0],['In the poem, the squirrel can',['crack nuts','carry forests'],0],['The firefly helps the nightingale find',['its home','food'],0],['Iqbal wrote in Urdu and',['Persian','Chinese'],0]]),
+  WR('C. Write one way you can be like a shaheen at school.',[L]));
+ addPages(S,'Allama Iqbal',[
+  pg('Allama Iqbal Warm-up ★','Start here if this topic is new. Find Sialkot and Lahore on a map.','Say who Allama Iqbal was and why we remember him.',
+   CN(['fountain-pen','books','eagle'],'<b>Allama Muhammad Iqbal</b> is the <b>national poet</b> of Pakistan. He was born in <b>Sialkot</b> in <b>1877</b>. He dreamed of a homeland for Muslims. We remember him on <b>Iqbal Day</b>, <b>9 November</b>.','Allama Iqbal'),
+   CP('A. Is it true about Iqbal? Circle yes or no.',[['fountain-pen','He was a poet.',0],['books','He loved reading.',0],['soccer-ball','He was a football star.',1],['eagle','He wrote about the shaheen.',0],['rocket','He flew to the Moon.',1],['house','He was born in Sialkot.',0]],YN),
+   BK(['poet','Sialkot','shaheen']),
+   F('B. Use the words in the box.',['Iqbal is our national {{poet}}.','He was born in {{Sialkot}}.','He wrote about a falcon called the {{shaheen}}.'],1),
+   DR('C. Draw a shaheen flying high over mountains.',40)),
+  pg('Allama Iqbal Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain Iqbal\'s ideas and his part in making Pakistan.',
+   CH('A. True or false? Circle.',[['Iqbal died before Pakistan was made.',0],['Iqbal studied in England and Germany.',0],['The Allahabad speech was in 1947.',1],['Iqbal wrote letters to the Quaid.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "Iqbal was the first Prime Minister."',1],['Bilal says: "Iqbal wrote in Urdu and Persian."',0],['Zara says: "Iqbal Day is on 14 August."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Sialkot','Lahore','Munich','Beijing'],3],['',['poet','thinker','lawyer','pilot'],3],['',['shaheen','squirrel','firefly','car'],3]]),
+   WR('D. The squirrel says everyone has their own worth. What is something you are good at?',[L,L])),
+  pg('Topic Test: Allama Iqbal (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Allama Iqbal.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Iqbal was born in Sialkot.',0],['Iqbal is the national poet of Pakistan.',0],['Iqbal wrote only in English.',1],['Iqbal\'s tomb is near the Badshahi Mosque.',0],['Iqbal Day is on 25 December.',1]],TF),
+   BK(['1877','Mir Hasan','Allahabad','Quaid-e-Azam','1938']),
+   F('2. Use the words in the box. (5 marks)',['Iqbal was born in {{1877}}.','His first great teacher was {{Mir Hasan}}.','He gave a famous speech at {{Allahabad}} in 1930.','He wrote letters to {{Quaid-e-Azam}}.','He died in {{1938}}.'],1)),
+  pg('Topic Test: Allama Iqbal (2)','Add up your marks from both pages.','Check Iqbal\'s ideas and poems.',
+   MA('3. Match. (4 marks)',['shaheen','Hamdardi','Mufakkir-e-Pakistan','Sialkot'],['a brave falcon','a poem about a firefly','Thinker of Pakistan','where Iqbal was born']),
+   SO('4. Sort. Before or after 1930? (3 marks)',['before 1930','after 1930'],['his birth','letters to the Quaid','studies in Germany'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['From 1877 to 1947 is {{70}} years.','3 poems a week for 4 weeks is {{12}} poems.']),
+   WR('6. Write one thing you learnt about Iqbal. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Allama Iqbal','Keep this mat on the table. Read the words together.','Know the key words and facts about Allama Iqbal.',
+   CN(['house','graduation-cap','speaking-head'],'born <b>9 November 1877</b>, <b>Sialkot</b> · studied in <b>Lahore</b>, <b>Cambridge</b> and <b>Munich</b> · <b>Allahabad</b> speech, 1930 · died <b>21 April 1938</b>, Lahore','Iqbal\'s life'),
+   CN(['eagle','fountain-pen','thought-balloon'],'<b>national poet</b> · <b>Poet of the East</b> · <b>Thinker of Pakistan</b> · wrote in <b>Urdu</b> and <b>Persian</b> · the <b>shaheen</b>: be brave and never give up','Iqbal\'s ideas'),
+   CY('Iqbal\'s life',[['baby','1877 born'],['fountain-pen','poet'],['speaking-head','1930 speech'],['envelope','letters to the Quaid']]),
+   BK(['Iqbal','poet','thinker','Sialkot','Lahore','Allahabad','shaheen','homeland','Iqbal Day','Mazar-e-Iqbal']),
+   DR('Draw Mazar-e-Iqbal or a shaheen.',70))]);
+});

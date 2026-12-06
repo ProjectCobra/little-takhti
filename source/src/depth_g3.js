@@ -4286,3 +4286,189 @@ DEPTH.push(({addPages})=>{const S='g3-social';
    BK(['constitution','article','amendment','Parliament','National Assembly','Senate','right','duty','federation','citizen']),
    DR('Draw yourself doing a duty of a good citizen.',70))]);
 });
+
+/* D92: Grade 3 Social Studies topics 13 to 15. Old pages p51 to p80 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const PP=['public','private'],HH=['helps','harms'],SN=['safe','not safe'],RS=['respectful','not respectful'];
+
+ /* ---- Topic 13: Taxes and public services ---- */
+ mo(51,'What Are Public Services?',
+  MA('B. Match the public service to what it does.',['police','fire brigade','rubbish collection','public library'],['keep people safe from crime','put out fires','keep streets clean','lend books for free']));
+ mo(52,'What Are Taxes?',
+  CN(['coin','classical-building','school'],'One family alone cannot build a <b>road</b>, a <b>hospital</b> or a <b>motorway</b>. When <b>millions</b> of people each pay a little tax, the money adds up and the government can build things for <b>everyone</b>. Paying tax honestly is a <b>duty</b> of every citizen who earns money.','Why do we pay taxes?'),
+  CH('B. True or false? Circle.',[['Tax money helps pay for roads and schools.',0],['Paying tax is a duty of citizens who earn money.',0],['One family can pay for a whole hospital by itself.',1],['Tax money is only for the people who pay the most.',1]],TF));
+ mo(53,'Where Does Tax Money Go?',
+  CN(['office-building','classical-building','house'],'Tax money is spent at three levels. <b>Federal</b>: the army and motorways. <b>Provincial</b>: many schools and hospitals. <b>Local</b>: streets, drains, parks and rubbish collection.','Three levels'),
+  WP('B. Solve.',['A town spends Rs 500 on a park and Rs 300 on streetlights. That is Rs {{800}} in all.','A city has Rs 1000 for repairs. It spends Rs 650. Rs {{350}} is left.']));
+ mo(54,'Kinds of Tax',
+  CH('B. Which kind of tax? Circle.',[['Abbu pays tax from his salary.',['income tax','property tax'],0],['Tax is added to the price of a new fridge.',['sales tax','income tax'],0],['Nani pays tax on her house.',['property tax','sales tax'],0],['A shopkeeper adds tax to a phone bill.',['sales tax','property tax'],0],['A doctor pays tax on what she earns.',['income tax','sales tax'],0]]));
+ mo(55,'Public or Private?',
+  CN(['hospital','money-bag','receipt'],'<b>Public</b> services are already paid for by <b>taxes</b>. At a <b>private</b> service we pay the owner <b>directly</b>, like school fees.','Who pays?'),
+  CH('B. Public or private? Circle.',[['The motorway',0],['A family-owned bakery',1],['A government school',0],['A private hospital',1]],PP));
+ mo(56,'Emergency Helpers',
+  CN(['telephone','ambulance','police-car'],'Learn these numbers. <b>15</b>: Police. <b>1122</b>: Rescue (ambulance and fire). <b>16</b>: Fire brigade. <b>115</b>: Edhi ambulance. Rescue 1122 started in <b>Lahore</b> in <b>2004</b>.','Emergency numbers'),
+  MA('B. Match the number to the service.',['15','1122','16','115'],['Police','Rescue (ambulance and fire)','Fire brigade','Edhi ambulance']));
+ mo(57,'Looking After Public Things',
+  CN(['national-park','bus','books'],'Public things like <b>parks</b>, <b>buses</b>, <b>libraries</b>, <b>benches</b> and <b>taps</b> belong to <b>all of us</b>. Fixing broken things uses tax money that could build new schools.','Ours to look after'),
+  SO('B. Sort the actions.',HH,['turning off a dripping public tap','scratching names on a bench','picking up litter in the park','pulling up flowers in a park'],[0,1,0,1]));
+ mo(58,'Who Decides?',
+  CN(['spiral-calendar','classical-building','memo'],'Pakistan\'s money year starts on <b>1 July</b>. Each <b>June</b>, the <b>Finance Minister</b> presents the <b>federal budget</b> in the <b>National Assembly</b>. Members talk about it and then <b>vote</b>. Each province makes its own budget in its <b>Provincial Assembly</b> too.','How the budget is made'),
+  CH('B. True or false? Circle.',[['The federal budget is presented in June.',0],['The money year starts on 1 January.',1],['Provinces make their own budgets too.',0]],TF));
+ mo(59,'Tax Maths',
+  CN(['receipt','coin'],'<b>Adding tax</b>: price + tax = what you pay. Example: a book costs Rs 200 and the tax is Rs 20. You pay 200 + 20 = <b>Rs 220</b>. <b>Sharing money</b>: divide the total by the number of places. Rs 600 for 3 schools = 600 ÷ 3 = <b>Rs 200</b> each.','Tax maths tips'),
+  F('B. Add the tax. Find what you pay.',['Rs 100 + tax Rs 10 = Rs {{110}}','Rs 250 + tax Rs 25 = Rs {{275}}','Rs 400 + tax Rs 40 = Rs {{440}}','Rs 1000 + tax Rs 100 = Rs {{1100}}'],2),
+  WP('C. Solve.',['A town has Rs 1200 to share between 4 parks. Each park gets Rs {{300}}.']));
+ mo(60,'If I Spent the Taxes',
+  CN(['balance-scale','thinking-face'],'A good budget thinks about what people <b>need most</b>. Ask: Is it <b>safe</b>? Does it help <b>many people</b>? Does it help people who have <b>the least</b>? Will it <b>last</b> a long time?','Good budget questions'),
+  CH('B. Which should come first? Circle.',[['a broken bridge or a new fountain',['the bridge','the fountain'],0],['clean water or a statue',['clean water','a statue'],0]]));
+ addPages(S,'Taxes and public services',[
+  pg('Taxes Warm-up ★','Start here if this topic is new. Walk around your street and spot public services.','Say what public services and taxes are.',
+   CN(['classical-building','coin','school'],'<b>Public services</b> are things the government gives to <b>everyone</b>, like roads, government schools, hospitals, the police and parks. People pay <b>taxes</b> to the government, and that money pays for public services.','Public services and taxes'),
+   CP('A. Is it a public service? Circle yes or no.',[['school','a government school',0],['police-car','the police',0],['pizza','a pizza shop',1],['national-park','a public park',0],['fire-engine','the fire brigade',0],['shopping-bags','a toy shop',1]],YN),
+   BK(['taxes','roads','police','everyone']),
+   F('B. Use the words in the box.',['People pay {{taxes}} to the government.','Tax money builds {{roads}}.','The {{police}} keep us safe.','Public services are for {{everyone}}.'],1)),
+  pg('Taxes Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about taxes, budgets and public services.',
+   CH('A. True or false? Circle.',[['Public services are free because nobody pays for them.',1],['Sales tax is added to the price of things we buy.',0],['If people break public things, less money is left for new schools.',0],['The federal budget is voted on in the National Assembly.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "Rescue 1122 is a private company you must pay first."',1],['Sana says: "Taxes pay for government hospitals."',0],['Bilal says: "A private school is paid for only by taxes."',1]],YN),
+   WP('C. Solve.',['A Rs 300 bag has Rs 30 tax added. You pay Rs {{330}}.','5 streetlights cost Rs 400 each. Total: Rs {{2000}}.']),
+   WR('D. Why is it unfair if some people do not pay their taxes?',[L])),
+  pg('Topic Test: Taxes and Public Services (1)','A grown-up reads the instructions and marks the test out of 20.','Check public services and taxes.',
+   SC(20,10,16),
+   CH('1. Public or private? Circle. (5 marks)',[['a government hospital',0],['a family shop',1],['the motorway police',0],['a private tuition centre',1],['a public library',0]],PP),
+   BK(['tax','budget','FBR','1122','services']),
+   F('2. Use the words in the box. (5 marks)',['Money paid to the government is a {{tax}}.','A plan for spending money is a {{budget}}.','The {{FBR}} collects many taxes in Pakistan.','Call {{1122}} for an ambulance.','Tax money pays for public {{services}}.'],1)),
+  pg('Topic Test: Taxes and Public Services (2)','Add up your marks from both pages.','Check kinds of tax, caring for public things and tax maths.',
+   MA('3. Match. (4 marks)',['income tax','sales tax','property tax','15'],['paid from money people earn','added to things we buy','paid on houses and land','call the police']),
+   CH('4. Helps or harms? Circle. (3 marks)',[['writing on bus seats',1],['putting rubbish in the bin',0],['breaking a park swing',1]],HH),
+   WP('5. Solve. (2 marks)',['Rs 500 + Rs 50 tax = Rs {{550}}.','Rs 900 shared by 3 schools: each gets Rs {{300}}.']),
+   WR('6. Write one public service and why it is important. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Taxes and Public Services','Keep this mat on the table. Read the words together.','Know the key words and facts about taxes.',
+   CN(['classical-building','school','hospital'],'<b>public service</b>: given by the government for everyone, paid with taxes · <b>private service</b>: run by people or companies, paid directly','Public and private'),
+   CN(['coin','receipt'],'<b>income tax</b>: from money earned · <b>sales tax</b>: added to things we buy · <b>property tax</b>: on houses and land · <b>FBR</b>: Federal Board of Revenue','Kinds of tax'),
+   CN(['telephone','ambulance'],'<b>15</b> Police · <b>1122</b> Rescue · <b>16</b> Fire brigade · <b>115</b> Edhi ambulance','Emergency numbers'),
+   NO('<b>Budget</b>: a plan for spending. The federal budget is presented in <b>June</b> in the National Assembly; the money year starts on <b>1 July</b>. Public things belong to all of us, so we look after them.'),
+   BK(['tax','public','private','service','budget','income','sales tax','property','citizen','duty']),
+   DR('Draw three things tax money pays for.',70))]);
+
+ /* ---- Topic 14: Volunteering ---- */
+ mo(61,'What Is Volunteering?',
+  CP('B. Is it volunteering? Circle yes or no.',[['seedling','planting trees in a park for free',0],['dog','helping at an animal shelter',0],['money-bag','a shopkeeper selling things',1],['open-book','reading to little children',0],['package','packing food boxes for flood families',0],['bus','a bus driver doing a paid job',1]],YN));
+ mo(62,'Ways to Volunteer',
+  CN(['school','house','national-park'],'We can volunteer in many places. At <b>school</b>, at <b>home</b> and in the <b>community</b>.','Where can I help?'),
+  SO('B. Sort the ways to help.',['at school','at home','in the community'],['help a younger child read','carry Nani\'s bags','join a park clean-up','tidy the class library','water the plants for a busy neighbour','collect clothes for a camp'],[0,1,2,0,1,2]));
+ mo(63,'Abdul Sattar Edhi',
+  CN(['spiral-calendar','ambulance','red-heart'],'Abdul Sattar Edhi was born in <b>1928</b> and died in <b>2016</b>. He started his first small <b>dispensary</b> in Karachi in <b>1951</b>. His wife, <b>Bilquis Edhi</b>, worked with him and looked after many children.','Edhi facts'),
+  CH('B. True or false? Circle.',[['Edhi lived a very rich, fancy life.',1],['Bilquis Edhi worked with her husband.',0]],TF));
+ mo(64,'Why Volunteer?',
+  SO('B. Who does it help?',['helps others','helps the volunteer'],['a family gets food','I learn a new skill','the park is clean','I make new friends','a child learns to read','I feel happy and proud'],[0,1,0,1,0,1]));
+ mo(65,'Skills to Share',
+  CN(['artist-palette','open-book','soccer-ball'],'Everyone has a <b>skill</b> to share. A skill is something you are <b>good at</b> or <b>enjoy</b>. When we match our skills to what other people <b>need</b>, our help works best. Even being a good <b>listener</b> is a skill.','Everyone has a skill'),
+  FP('B. Which skill helps? Fill in.',[['artist-palette','Making a clean-up poster needs {{drawing}}.'],['open-book','Reading to a little child needs {{reading}}.'],['soccer-ball','Coaching younger children needs {{sport}}.'],['ear','Cheering up a sad friend needs {{listening}}.']],2));
+ mo(66,'Helping in an Emergency',
+  NO('Flood camps need <b>water</b>, <b>food</b>, <b>blankets</b>, <b>clothes</b> and <b>soap</b>. Give through school or a trusted group like the <b>Pakistan Red Crescent</b>.'),
+  CP('B. Useful to give after a flood? Circle yes or no.',[['potable-water','clean drinking water',0],['soap','soap',0],['video-game','a video game',1],['t-shirt','clean clothes',0]],YN));
+ mo(67,'Safe Helping',
+  CN(['busts-in-silhouette','gloves','telephone'],'Rules for <b>safe helping</b>: Always help <b>with a grown-up</b> you know. Wear <b>gloves</b>. Keep away from <b>sharp</b> things, <b>water</b>, <b>fire</b> and <b>traffic</b>.','Safe helping rules'),
+  SO('B. Sort.',SN,['helping a teacher tidy books','climbing a tree to save a kite','collecting toys with Ammi','swimming out to help someone'],[0,1,0,1]));
+ mo(68,'Plan a Project',
+  MA('B. Match the project to the need.',['a book drive','a clean-up day','a water bowl corner','a winter clothes box'],['children with no books','a park full of litter','birds in hot summer','families who feel cold']));
+ mo(69,'Volunteer Maths',
+  CN(['package','straight-ruler'],'Use <b>×</b> when many people give the <b>same</b> amount. Use <b>÷</b> to <b>share</b> things equally. Use <b>+</b> to find a <b>total</b>.','Which sum?'),
+  WP('B. Solve.',['A class has 25 children. Each brings 2 tins of food. That is {{50}} tins.','60 water bottles are shared by 6 families. Each family gets {{10}}.','On Monday 35 books were given and on Tuesday 48. That is {{83}} books.']));
+ mo(70,'My Volunteer Plan',
+  CN(['memo','check-mark-button'],'A good plan answers five questions: <b>What</b> is the need? <b>How</b> will I help? <b>Who</b> will help me? <b>When</b> will I do it? How will I stay <b>safe</b>?','Plan checklist'),
+  CH('B. Is this a good plan? Circle yes or no.',[['Collect old books with my teacher on Friday.',0],['Go alone at night to give food to strangers.',1]],YN));
+ addPages(S,'Volunteering',[
+  pg('Volunteering Warm-up ★','Start here if this topic is new. Talk about a time someone helped you.','Say what a volunteer is and find small ways to help.',
+   CN(['handshake','red-heart'],'A <b>volunteer</b> helps others <b>without being paid</b>. Children can help in <b>small</b> ways, with a <b>grown-up</b>: sharing, tidying, planting and being kind.','Volunteer'),
+   CP('A. Is it helping? Circle yes or no.',[['seedling','planting a tree',0],['wastebasket','picking up litter',0],['crying-face','pushing in the line',1],['open-book','reading to a little child',0],['dog','giving water to a cat',0],['pouting-face','not sharing',1]],YN),
+   BK(['help','free','grown-up','kind']),
+   F('B. Use the words in the box.',['A volunteer likes to {{help}}.','Volunteers work for {{free}}.','I help with a {{grown-up}}.','Helping is {{kind}}.'],1)),
+  pg('Volunteering Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about volunteering, safety and planning.',
+   CH('A. True or false? Circle.',[['A volunteer is someone who is paid to help.',1],['Edhi started his work in Karachi.',0],['Volunteering only helps the people who get help.',1],['International Volunteer Day is on 5 December.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "I will go into the flood water to help."',1],['Hira says: "I can collect clean clothes at school."',0],['Zain says: "Only adults can volunteer, never children."',1]],YN),
+   WP('C. Solve.',['30 children each plant 3 trees. That is {{90}} trees.','A camp needs 200 blankets. 145 are given. {{55}} more are needed.','Sana volunteers 3 hours each week for 6 weeks: {{18}} hours.']),
+   WR('D. Your school wants to help a flood camp. Plan it in two lines.',[L,L])),
+  pg('Topic Test: Volunteering (1)','A grown-up reads the instructions and marks the test out of 20.','Check what volunteering is and ways to help.',
+   SC(20,10,16),
+   CH('1. Is it volunteering? Circle yes or no. (5 marks)',[['cleaning a beach for free',0],['a doctor\'s paid job',1],['reading to children in a library',0],['selling sweets for money',1],['packing food boxes for families',0]],YN),
+   BK(['Edhi','115','1951','free','Karachi','5 December']),
+   F('2. Use the words in the box. (6 marks)',['Volunteers help for {{free}}.','The Edhi Foundation was started by Abdul Sattar {{Edhi}}.','He started his work in {{Karachi}}.','His first dispensary opened in {{1951}}.','The Edhi ambulance number is {{115}}.','International Volunteer Day is on {{5 December}}.'],1)),
+  pg('Topic Test: Volunteering (2)','Add up your marks from both pages.','Check safe helping, skills and volunteer maths.',
+   CH('3. Safe or not safe? Circle. (3 marks)',[['picking up glass with bare hands',1],['wearing gloves for litter',0],['trying to put out a fire alone',1]],SN),
+   MA('4. Match the skill to the help. (3 marks)',['drawing','reading','sport'],['make a poster','read to children','coach young players']),
+   WP('5. Solve. (2 marks)',['8 children bring 4 books each: {{32}} books.','40 food packs for 5 families: {{8}} each.']),
+   WR('6. Write one way you could volunteer. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Volunteering','Keep this mat on the table. Read the words together.','Know the key words and facts about volunteering.',
+   CN(['handshake','red-heart'],'<b>volunteer</b>: someone who chooses to help without being paid · <b>community</b>: the people and places around us · <b>donate</b>: give things to help','Big words'),
+   CN(['ambulance','spiral-calendar'],'<b>Abdul Sattar Edhi</b> (1928 to 2016): Edhi Foundation, Karachi, 1951 · ambulance <b>115</b> · <b>Bilquis Edhi</b> worked with him · <b>5 December</b>: International Volunteer Day','People and dates'),
+   CN(['gloves','busts-in-silhouette','warning'],'Help with a grown-up · wear gloves · never touch sharp things · keep away from water, fire and traffic · tell a grown-up','Safe helping'),
+   NO('<b>Project steps</b>: find a need, think of an idea, make a team, choose a day, say thank you.'),
+   BK(['volunteer','help','donate','community','skill','team','project','safe','kind','share']),
+   DR('Draw a volunteer project for your school.',70))]);
+
+ /* ---- Topic 15: Global citizens ---- */
+ mo(71,'What Is a Global Citizen?',
+  CP('B. Is it what a global citizen does? Circle yes or no.',[['potable-water','saving water',0],['speech-balloon','learning a new language',0],['thumbs-down','laughing at other countries',1],['recycling-symbol','recycling',0],['wastebasket','throwing plastic in the river',1],['books','reading about other countries',0]],YN));
+ mo(72,'A Connected World',
+  CN(['ship','airplane','globe-with-meridians'],'Countries are <b>connected</b>. <b>Ships</b> and <b>planes</b> carry goods around the world. Pakistan <b>exports</b> (sends out) and <b>imports</b> (brings in) goods.','Linked by trade'),
+  SO('B. Export or import?',['Pakistan sends out (export)','Pakistan brings in (import)'],['basmati rice','oil from abroad','footballs from Sialkot','machines from abroad'],[0,1,0,1]));
+ mo(73,'The United Nations',
+  CN(['dove','globe-with-meridians'],'The UN <b>headquarters</b> is in <b>New York</b>. <b>UN Day</b> is on <b>24 October</b>. Its flag has <b>olive branches</b> for peace.','More about the UN'),
+  CH('B. True or false? Circle.',[['UN Day is on 24 October.',0],['The UN headquarters is in Karachi.',1],['Olive branches stand for peace.',0]],TF));
+ mo(74,'Rights of the Child',
+  CP('B. Is it a child\'s right? Circle yes or no.',[['school','to go to school',0],['soccer-ball','to play',0],['hospital','to get medical care',0],['construction','to work in a factory',1]],YN),
+  NO('Pakistan agreed to the UN list of children\'s rights in <b>1990</b>.'));
+ mo(75,'The Global Goals',
+  CN(['globe-with-meridians','check-mark-button'],'Some of the 17 goals: <b>Goal 1</b> no poverty · <b>Goal 2</b> zero hunger · <b>Goal 3</b> good health · <b>Goal 4</b> quality education · <b>Goal 6</b> clean water · <b>Goal 13</b> climate action · <b>Goal 14</b> life below water · <b>Goal 15</b> life on land.','Goal numbers'),
+  CH('B. Which goal? Circle.',[['Every child goes to school.',['quality education','life on land'],0],['Nobody goes to bed hungry.',['zero hunger','clean energy'],0],['Fish live in clean seas.',['life below water','good health'],0]]));
+ mo(76,'Hello, World!',
+  CN(['speech-balloon','globe-with-meridians'],'In Pakistan we say <b>Assalam-o-Alaikum</b>. People all over the world have their own ways to say <b>hello</b> and <b>thank you</b>. Learning a few words in a friend\'s language is a kind way to show <b>respect</b>.','Hello and thank you'),
+  MA('B. Match "thank you" to its language.',['Shukriya','Gracias','Merci','Xie xie','Arigato','Asante'],['Urdu','Spanish','French','Chinese','Japanese','Swahili']));
+ mo(77,'Respecting Cultures',
+  CN(['busts-in-silhouette','red-heart'],'Every country has its own <b>culture</b>: food, clothes, festivals, music and language. Cultures are <b>different</b>, not better or worse.','Different, not better or worse'),
+  CH('B. What would you do? Circle.',[['A new girl from Turkey joins your class.',['say merhaba and show her around','stare at her'],0]]));
+ mo(78,'Small Actions, Big Change',
+  CH('B. Circle the small action that helps.',[['Too much plastic in the sea',['use a cloth bag','buy more plastic bags'],0],['Water is running out',['turn off the tap','leave the tap on'],0]]));
+ mo(79,'World Maths',
+  CN(['globe-with-meridians','straight-ruler'],'There are about <b>8 billion</b> people in the world and <b>7</b> continents. Pakistan is in <b>Asia</b>, the biggest continent. Read big numbers carefully and check your answer makes sense.','World facts'),
+  F('C. Fill in.',['7 continents − 1 = {{6}} continents','17 goals + 3 = {{20}}'],2));
+ mo(80,'My Global Citizen Pledge',
+  CN(['raised-hand','globe-with-meridians'],'A <b>pledge</b> is a promise. A good pledge is <b>small</b> enough to do every day and is something <b>you</b> can do.','Make a pledge'),
+  CH('B. Is it a good pledge? Circle yes or no.',[['I will turn off the lights when I leave a room.',0],['I will stop all wars by myself tomorrow.',1]],YN));
+ addPages(S,'Global citizens',[
+  pg('Global Citizens Warm-up ★','Start here if this topic is new. Look at a globe or a world map together.','Say what a global citizen is and show care for the world.',
+   CN(['globe-with-meridians','handshake'],'We live in <b>Pakistan</b>, and Pakistan is part of the <b>world</b>. A <b>global citizen</b> cares about <b>people</b> everywhere and about our <b>planet</b>.','Global citizen'),
+   CP('A. Good for the world? Circle yes or no.',[['potable-water','saving water',0],['recycling-symbol','recycling',0],['wastebasket','littering',1],['handshake','being friendly',0],['seedling','planting a tree',0],['thumbs-down','being unkind',1]],YN),
+   BK(['world','planet','respect','share']),
+   F('B. Use the words in the box.',['Pakistan is part of the {{world}}.','We look after our {{planet}}.','We {{respect}} other cultures.','We {{share}} what we have.'],1),
+   DR('C. Draw the Earth with a smile.',60)),
+  pg('Global Citizens Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about the UN, the Global Goals and cultures.',
+   CH('A. True or false? Circle.',[['The UN was started in 1945.',0],['There are 71 Global Goals.',1],['Pakistan joined the UN in 1947.',0],['One culture is better than all the others.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "Bonjour is Spanish for hello."',1],['Sana says: "UNICEF helps children."',0],['Omar says: "What I do in Pakistan cannot affect anyone else."',1]],YN),
+   WP('C. Solve.',['There are 193 UN members. 51 started it. {{142}} joined later.','The goals run from 2015 to 2030: {{15}} years.','From 2015 to 2026 is {{11}} years.']),
+   WR('D. Choose one Global Goal. Write how your class could help.',[L,L])),
+  pg('Topic Test: Global Citizens (1)','A grown-up reads the instructions and marks the test out of 20.','Check global citizens and the UN.',
+   SC(20,10,16),
+   CH('1. Respectful or not? Circle. (4 marks)',[['learning a greeting in a new language',0],['laughing at an accent',1],['trying food from another country',0],['saying all people from a country are the same',1]],RS),
+   BK(['1945','193','UNICEF','New York','1989','17']),
+   F('2. Use the words in the box. (6 marks)',['The UN was started in {{1945}}.','The UN has {{193}} member countries.','The UN headquarters is in {{New York}}.','{{UNICEF}} helps children around the world.','The UN list of children\'s rights was agreed in {{1989}}.','There are {{17}} Global Goals.'],1)),
+  pg('Topic Test: Global Citizens (2)','Add up your marks from both pages.','Check greetings, goals and world maths.',
+   MA('3. Match the greeting to the language. (4 marks)',['Hola','Bonjour','Merhaba','Konnichiwa'],['Spanish','French','Turkish','Japanese']),
+   CH('4. Which Global Goal? Circle. (2 marks)',[['Planting trees and saving energy',['climate action','zero hunger'],0],['Every child learns to read',['quality education','life below water'],0]]),
+   WP('5. Solve. (2 marks)',['120 books shared by 4 schools: {{30}} each.','A class of 25 each saves 2 litres: {{50}} litres.']),
+   WR('6. Write your pledge as a global citizen. (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Global Citizens','Keep this mat on the table. Read the words together.','Know the key words and facts about global citizens.',
+   CN(['globe-with-meridians','handshake'],'<b>global citizen</b>: cares about people and the planet everywhere · <b>culture</b>: a people\'s food, clothes, festivals and language · <b>export</b>: send out · <b>import</b>: bring in','Big words'),
+   CN(['dove','spiral-calendar'],'<b>UN</b>: started 1945, 193 members, headquarters New York, UN Day 24 October · Pakistan joined 1947 · <b>UNICEF</b> helps children · children\'s rights 1989 · <b>17 Global Goals</b> (2015 to 2030)','The United Nations'),
+   CN(['speech-balloon'],'Hola (Spanish) · Bonjour (French) · Ni hao (Chinese) · Merhaba (Turkish) · Jambo (Swahili) · Konnichiwa (Japanese)','Hello, world'),
+   BK(['global','citizen','culture','respect','United Nations','peace','rights','goal','export','import']),
+   DR('Draw children from three countries.',70))]);
+});

@@ -1111,39 +1111,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g2-social (31 pages)
-- p51 0.40 Markets and shops / Buyers and Sellers
-- p52 0.34 Markets and shops / Kinds of Markets
-- p53 0.46 Markets and shops / Goods and Services
-- p54 0.47 Markets and shops / What Do They Sell?
-- p55 0.56 Markets and shops / From Farm to Shop
-- p56 0.30 Markets and shops / Famous Bazaars
-- p57 0.38 Markets and shops / At the Shop
-- p58 0.30 Markets and shops / Honest Shopping
-- p59 0.25 Markets and shops / Shopping Lists
-- p60 0.42 Markets and shops / My Own Shop
-- p61 0.45 Caring for animals / Animals Need Care
-- p62 0.43 Caring for animals / What Do They Eat?
-- p63 0.37 Caring for animals / Kind or Unkind?
-- p64 0.48 Caring for animals / Who Helps Animals?
-- p65 0.40 Caring for animals / Pet Care Every Day
-- p66 0.35 Caring for animals / Pets and Wild Animals
-- p67 0.38 Caring for animals / Stay Safe With Animals
-- p68 0.46 Caring for animals / Animals in Winter
-- p69 0.32 Caring for animals / Animal Sums
-- p70 0.42 Caring for animals / My Animal Promise
-- p71 0.48 Being a good neighbour / Who Are Neighbours?
-- p72 0.63 Being a good neighbour / Kind Neighbours
-- p73 0.43 Being a good neighbour / Good or Not Good?
-- p74 0.52 Being a good neighbour / Helping Out
-- p75 0.35 Being a good neighbour / Respect and Peace
-- p76 0.40 Being a good neighbour / A Good Neighbourhood
-- p77 0.33 Being a good neighbour / Neighbours Help Each Other
-- p78 0.51 Being a good neighbour / Neighbours in Our Country
-- p79 0.35 Being a good neighbour / Neighbour Sums
-- p80 0.40 Being a good neighbour / My Neighbour Plan
-- p84 0.68 Practice paper / Social Studies Practice Paper (4)
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -1343,4 +1310,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 
 ## g2-science (1 pages)
 - p84 0.72 Practice paper / Science Practice Paper (4)
+
+## g2-social (1 pages)
+- p84 0.68 Practice paper / Social Studies Practice Paper (4)
 

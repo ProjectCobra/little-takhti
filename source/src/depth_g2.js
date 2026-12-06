@@ -4269,3 +4269,202 @@ DEPTH.push(({addPages})=>{const S='g2-social';
    BK(['rupee','coin','note','save','spend','budget','change','goal']),
    DR('Draw your money box and your saving goal.',90))]);
 });
+
+/* D88: Grade 2 Social Studies topics 13 to 15. Old pages p51 to p80 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const BS=['buyer','seller'],GS=['goods','service'],GN=['good','not good'],KU=['kind','unkind'],PW=['pet','wild animal'],NW=['need','want'],GB=['good neighbour','not good'];
+
+ /* ---- Topic 13: Markets and shops ---- */
+ mo(51,'Buyers and Sellers',
+  CH('B. Buyer or seller? Circle.',[['Ammi pays for two kilos of onions.',0],['The fruit seller weighs the mangoes.',1],['Hamza chooses a new pencil box.',0],['The baker puts naan in a bag.',1],['Dadi hands over a Rs 100 note.',0],['The shopkeeper gives back the change.',1]],BS),
+  WP('C. Solve.',['A seller has 30 oranges. He sells 18. He has {{12}} left.']));
+ mo(52,'Kinds of Markets',
+  CN(['convenience-store','shopping-cart','mobile-phone'],'A <b>bazaar</b> has many small shops. A <b>supermarket</b> is one big shop where we push a trolley. A <b>weekly market</b>, like the Sunday or Itwar bazaar, comes on one day only. An <b>online shop</b> brings things to our door.','Many kinds of market'),
+  CH('B. True or false? Circle.',[['A weekly market comes every day.',1],['In a supermarket we can push a trolley.',0],['We can order online on a phone.',0]],TF));
+ mo(53,'Goods and Services',
+  CP('B. Goods or service? Circle.',[['red-apple','a bag of apples',0],['scissors','a haircut at the barber',1],['t-shirt','a new shirt',0],['mechanic','fixing a car',1],['books','a storybook',0],['health-worker','a check-up at the doctor',1]],GS));
+ mo(54,'What Do They Sell?',
+  MA('B. Match the shopkeeper to what they sell.',['baker','fruit seller','chemist','bookseller'],['bread and rusks','mangoes and bananas','medicine and plasters','copies and storybooks']),
+  CH('C. Circle the right shop.',[['Where do we buy eggs?',['general store','tailor'],0],['Where do we get a shirt stitched?',['tailor','chemist'],0]]));
+ mo(55,'From Farm to Shop',
+  CH('B. True or false? Circle.',[['Farmers grow fruit and vegetables.',0],['Shopkeepers grow all the food they sell.',1],['Trucks carry food from farms to towns.',0],['Food goes from our home to the farm.',1]],TF),
+  WP('C. Solve.',['A truck carries 20 boxes of tomatoes. It drops 12 at the market. {{8}} boxes are left.']));
+ mo(56,'Famous Bazaars',
+  CN(['convenience-store','cityscape','shopping-bags'],'Old bazaars are full of colour and noise. <b>Anarkali</b> in Lahore sells clothes and shoes. <b>Qissa Khwani</b> in Peshawar means "the storytellers\' bazaar". ','Old bazaars'),
+  MA('B. Match the bazaar to its city.',['Anarkali Bazaar','Empress Market','Raja Bazaar','Qissa Khwani Bazaar'],['Lahore','Karachi','Rawalpindi','Peshawar']),
+  WR('C. Name a bazaar or market near your home. What can you buy there?',['The market is called ______________________.','We can buy ______________________ there.']));
+ mo(57,'At the Shop',
+  NO('Bill 2: 1 dozen eggs Rs 300, 1 litre milk Rs 220, 1 packet biscuits Rs 50.'),
+  WP('B. Read bill 2. Solve.',['Milk and biscuits cost Rs {{270}}.','All three things cost Rs {{570}}.','Abbu pays with Rs 1000. His change is Rs {{430}}.']),
+  CH('C. Circle the right answer.',[['A bill tells us',['what we bought and the price','the weather'],0],['Change is the money',['we get back','we lose'],0]]));
+ mo(58,'Honest Shopping',
+  CN(['balance-scale','receipt','handshake'],'An <b>honest</b> shopkeeper uses a fair scale and asks a fair price. An honest buyer pays for everything and gives back extra change. Honesty makes people <b>trust</b> each other.','Honesty'),
+  CH('B. Is this honest? Circle yes or no.',[['Giving back extra change.',0],['Hiding rotten fruit under fresh fruit.',1],['Eating grapes in the shop without paying.',1]],YN),
+  WR('C. You get Rs 20 too much change. What will you do? Why?',['I will ______________________________.','because ______________________________.']));
+ mo(59,'Shopping Lists',
+  NO('Ammi\'s list: flour, rice, milk, eggs, soap, tomatoes.'),
+  CP('B. Need or want? Circle.',[['bread','flour for roti',0],['candy','a big bag of sweets',1],['soap','soap',0],['video-game','a video game',1],['glass-of-milk','milk',0],['balloon','a balloon',1]],NW),
+  F('C. Read the list. Fill in.',['Ammi will buy {{6}} things.','We make roti from {{flour}}.'],1));
+ mo(60,'My Own Shop',
+  CN(['label','coin','smiling-face'],'A good shop has clear <b>price tags</b>, fresh goods, a fair scale and a <b>friendly</b> shopkeeper who says thank you.','A good shop'),
+  WP('Price my goods.',['I sell 3 toffees for Rs 5 each. That is Rs {{15}}.','I have 10 kites and sell 4. I have {{6}} left.']));
+ addPages(S,'Markets and shops',[
+  pg('Markets and Shops Warm-up ★','Start here if this topic is new. Take your child to a shop and name what is sold.','Name shops and tell buyers from sellers.',
+   CN(['shopping-cart','convenience-store'],'At a <b>market</b>, the <b>seller</b> sells things and the <b>buyer</b> pays money for them.','The market'),
+   FP('A. Name the shop.',[['bread','the {{bakery}}'],['mango','the {{fruit}} shop'],['pill','the {{chemist}}'],['pencil','the {{stationery}} shop'],['scissors','the {{tailor}}'],['shopping-cart','the {{supermarket}}']],2),
+   BK(['buy','sell','money','shop']),
+   F('B. Use the words in the box.',['A buyer pays {{money}}.','A seller likes to {{sell}} things.','We {{buy}} bread at the bakery.','A small {{shop}} is near our home.'],1),
+   DR('Draw a shop you have visited.',45)),
+  pg('Markets and Shops Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about markets, bills and honesty.',
+   CH('A. True or false? Circle.',[['A tailor gives a service.',0],['A supermarket and a bazaar are the same thing.',1],['Food travels from the farm to the shop.',0],['A fair scale helps buyers trust a shop.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Shopkeepers grow all their own vegetables."',1],['Hira says: "Empress Market is in Karachi."',0],['Omar says: "A haircut is goods."',1]],YN),
+   CY('C. Put the steps in order. Fill in.',[['memo','Make a shopping {{list}}'],['shopping-cart','Choose the {{goods}}'],['receipt','Pay and check the {{bill}}'],['coin','Count your {{change}}']]),
+   WP('D. Solve.',['Ammi has Rs 500. She spends Rs 430. She has Rs {{70}} left.'])),
+  pg('Topic Test: Markets and Shops (1)','A grown-up reads the instructions and marks the test out of 20.','Check goods, services, buyers and sellers.',
+   SC(20,10,16),
+   CP('1. Goods or service? Circle. (6 marks)',[['tomato','tomatoes',0],['scissors','a haircut',1],['running-shoe','shoes',0],['mechanic','fixing a bicycle',1],['bread','bread',0],['teacher','teaching',1]],GS),
+   BK(['buyer','seller','bill','change']),
+   F('2. Use the words in the box. (4 marks)',['The person who pays is the {{buyer}}.','The person who sells is the {{seller}}.','A {{bill}} shows what we bought.','Money we get back is {{change}}.'],1)),
+  pg('Topic Test: Markets and Shops (2)','Add up your marks from both pages.','Check kinds of markets, bazaars and honest shopping.',
+   MA('3. Match the bazaar to its city. (3 marks)',['Anarkali Bazaar','Empress Market','Qissa Khwani Bazaar'],['Lahore','Karachi','Peshawar']),
+   WP('4. Solve. (3 marks)',['Eggs cost Rs 300 and bread costs Rs 120. Together they cost Rs {{420}}.','Abbu pays Rs 500 for a Rs 420 bill. His change is Rs {{80}}.','A stall has 25 melons. 17 are sold. {{8}} are left.']),
+   CH('5. Honest or not? Circle. (4 marks)',[['Giving back extra change.',['honest','not honest'],0],['Using a broken scale on purpose.',['honest','not honest'],1],['Paying for what we take.',['honest','not honest'],0],['Hiding bad fruit under good fruit.',['honest','not honest'],1]]),
+   HOW),
+  pg('Word Mat: Markets and Shops','Keep this mat on the table. Read the words together.','Know the key words about markets and shops.',
+   CN(['convenience-store','shopping-cart','mobile-phone'],'bazaar · supermarket · weekly market · corner shop · online shop','Kinds of market'),
+   CN(['bread','pill','pencil','scissors'],'bakery: bread · chemist: medicine · stationery shop: pencils · tailor: stitches clothes · butcher: meat','Shops'),
+   CN(['farmer','automobile','convenience-store','house'],'farmer grows it → truck carries it → big market → shop near us → home','From farm to shop'),
+   NO('<b>Goods</b> are things we buy. <b>Services</b> are jobs people do for us. Famous bazaars: Anarkali (Lahore), Empress Market (Karachi), Raja Bazaar (Rawalpindi), Qissa Khwani (Peshawar).'),
+   BK(['buyer','seller','goods','services','bill','change','price','honest']),
+   DR('Draw your own market stall.',90))]);
+
+ /* ---- Topic 14: Caring for animals ---- */
+ mo(61,'Animals Need Care',
+  CP('B. What does the animal need? Circle.',[['droplet','a bowl of clean water',0],['house','a kennel to sleep in',1],['bone','a bone to eat',0],['bed','a warm bed',1]],['food or water','shelter']),
+  WP('C. Solve.',['A dog drinks 2 bowls of water a day. In 5 days it drinks {{10}} bowls.']));
+ mo(62,'What Do They Eat?',
+  MA('B. Match the animal to its home.',['bird','horse','dog','fish'],['a nest or cage','a stable','a kennel','a tank or pond']),
+  CH('C. True or false? Circle.',[['Cows eat grass.',0],['Fish need water to live.',0],['Rabbits eat bones.',1]],TF));
+ mo(63,'Kind or Unkind?',
+  CN(['red-heart','cat','dog'],'Animals feel <b>pain</b> and <b>fear</b> just like us. Being <b>kind</b> means we feed them, give water, never hurt them and leave them in peace when they rest.','Animals have feelings'),
+  CH('B. Is the child kind? Circle yes or no.',[['Bilal fills the birds\' water pot every morning.',0],['Zain throws stones at a stray dog.',1],['Sara keeps her rabbit\'s cage clean.',0],['Ali keeps a bird in a tiny box all day.',1]],YN),
+  WR('C. Write one kind thing you can do for an animal.',['I can ______________________________.']));
+ mo(64,'Who Helps Animals?',
+  MA('B. Match the helper to the job.',['vet','zookeeper','farmer','shelter worker'],['makes sick animals better','feeds animals at the zoo','looks after cows and goats','finds homes for stray animals']),
+  CH('C. Circle the right answer.',[['A sick cat should go to the',['vet','baker'],0],['A lost puppy can stay at a',['shelter','bank'],0]]));
+ mo(65,'Pet Care Every Day',
+  CH('B. Every day or sometimes? Circle.',[['give fresh water',['every day','sometimes'],0],['give food',['every day','sometimes'],0],['visit the vet for a check-up',['every day','sometimes'],1],['give the dog a bath',['every day','sometimes'],1]]),
+  WP('C. Solve.',['Hira walks her dog 2 times a day. In 7 days that is {{14}} walks.','A cat eats 3 small meals a day. In 3 days it eats {{9}} meals.']));
+ mo(66,'Pets and Wild Animals',
+  CN(['cat','lion'],'<b>Pets</b> live with people and need us to care for them. <b>Wild animals</b> live in forests, deserts, rivers and mountains and find their own food. We should never keep a wild animal as a pet.','Pets and wild animals'),
+  CP('B. Pet or wild? Circle.',[['dog','dog',0],['tiger','tiger',1],['parrot','parrot',0],['crocodile','crocodile',1]],PW));
+ mo(67,'Stay Safe With Animals',
+  CP('B. Safe or not safe? Circle.',[['soap','washing hands after stroking a cat',0],['dog','pulling a dog\'s ears',1],['raised-hand','asking before touching a pet',0],['monkey','feeding a wild monkey by hand',1]],['safe','not safe']),
+  WR('C. Write one safety rule.',['Always ______________________________.']));
+ mo(68,'Animals in Winter',
+  CH('B. True or false? Circle.',[['A blanket in a box helps a cat in winter.',0],['Animals do not feel the cold.',1],['Water bowls should be filled with fresh water.',0]],TF),
+  WP('C. Solve.',['We put 4 old blankets in each of 3 boxes. That is {{12}} blankets.']));
+ mo(69,'Animal Sums',
+  NO('At the shelter: 8 dogs, 6 cats, 4 rabbits and 2 parrots.'),
+  WP('B. Read the note. Solve.',['There are {{14}} dogs and cats.','There are {{20}} animals in all.','There are {{2}} more dogs than cats.','Each rabbit eats 2 carrots. The rabbits eat {{8}} carrots.']),
+  CH('C. Circle the right answer.',[['Which animal has the most?',['dogs','parrots'],0],['Which animal has the fewest?',['parrots','cats'],0]]));
+ mo(70,'My Animal Promise',
+  CN(['paw-prints','red-heart','handshake'],'A <b>promise</b> is something we say we will always do. Caring for animals means feeding them, giving water, keeping them clean and never hurting them.','My promise'),
+  CH('B. Is it a good promise? Circle yes or no.',[['I will fill the water bowl every day.',0],['I will tease the cat when I am bored.',1],['I will be gentle with animals.',0]],YN));
+ addPages(S,'Caring for animals',[
+  pg('Caring for Animals Warm-up ★','Start here if this topic is new. Watch a pet or a bird together and talk about what it needs.','Name what animals need and be kind to them.',
+   CN(['dog','droplet','house'],'Animals need <b>food</b>, <b>water</b>, a <b>home</b> and <b>care</b>.','What animals need'),
+   CP('A. Kind or unkind? Circle.',[['droplet','giving water to a bird',0],['rock','throwing stones',1],['bowl-with-spoon','feeding a cat',0],['megaphone','shouting at a dog',1],['sponge','cleaning a cage',0],['cat','pulling a tail',1]],KU),
+   BK(['food','water','vet','pet']),
+   F('B. Use the words in the box.',['A cat is a {{pet}}.','Animals drink {{water}}.','A sick dog goes to the {{vet}}.','Pets need {{food}} every day.'],1),
+   DR('Draw a pet you like.',70)),
+  pg('Caring for Animals Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about kind care and safety with animals.',
+   CH('A. True or false? Circle.',[['Animals can feel pain and fear.',0],['A lion makes a good pet.',1],['A vet is an animal doctor.',0],['Pets only need food once a week.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "If a dog growls, I run and shout."',1],['Hira says: "I wash my hands after I touch my rabbit."',0],['Omar says: "Wild animals should live in small boxes."',1]],YN),
+   MA('C. Match the problem to the best help.',['a bird is thirsty in summer','a kitten is cold in winter','a dog has a hurt paw','a puppy has no home'],['put out a bowl of water','give it a box with a blanket','take it to the vet','ask a shelter to find it a home']),
+   WP('D. Solve.',['A shelter had 15 puppies. 9 found homes. {{6}} are still waiting.','A parrot eats 3 chillies a day. In 6 days it eats {{18}} chillies.'])),
+  pg('Topic Test: Caring for Animals (1)','A grown-up reads the instructions and marks the test out of 20.','Check kind care and pets and wild animals.',
+   SC(20,10,16),
+   CP('1. Pet or wild animal? Circle. (6 marks)',[['cat','cat',0],['lion','lion',1],['rabbit','rabbit',0],['crocodile','crocodile',1],['parrot','parrot',0],['leopard','leopard',1]],PW),
+   BK(['vet','shelter','zookeeper','water']),
+   F('2. Use the words in the box. (4 marks)',['An animal doctor is a {{vet}}.','A {{zookeeper}} looks after zoo animals.','Lost animals can stay at a {{shelter}}.','Animals need clean {{water}}.'],1)),
+  pg('Topic Test: Caring for Animals (2)','Add up your marks from both pages.','Check pet care, safety and winter care.',
+   CH('3. Kind or unkind? Circle. (4 marks)',[['Filling a bird\'s water pot',0],['Throwing stones at a dog',1],['Cleaning a pet\'s cage',0],['Waking a sleeping cat for fun',1]],KU),
+   CY('4. Fill in the pet care steps. (3 marks)',[['bowl-with-spoon','Give fresh {{food}}'],['droplet','Fill the {{water}} bowl'],['dog','Take the dog for a {{walk}}']]),
+   CH('5. Circle the safe answer. (3 marks)',[['Before stroking a dog you do not know,',['ask a grown-up','run at it'],0],['After touching a pet,',['wash your hands','lick your fingers'],0],['If a dog growls,',['move away slowly','shout at it'],0]]),
+   HOW),
+  pg('Word Mat: Caring for Animals','Keep this mat on the table. Read the words together.','Know the key words about caring for animals.',
+   CN(['bowl-with-spoon','droplet','house','red-heart'],'food · clean water · shelter · care','What animals need'),
+   CN(['dog','cat','rabbit','parrot'],'<b>pets</b>: cat, dog, rabbit, parrot, hamster · <b>wild</b>: lion, tiger, leopard, crocodile, snake','Pets and wild animals'),
+   CN(['stethoscope','paw-prints','farmer'],'vet: animal doctor · zookeeper · shelter worker · farmer','Animal helpers'),
+   NO('<b>Be safe</b>: ask before touching, be calm and gentle, wash your hands after. <b>In winter</b>: a box with a blanket, food and fresh water.'),
+   BK(['pet','wild','vet','shelter','kind','care','feed','gentle']),
+   DR('Draw yourself caring for an animal.',120))]);
+
+ /* ---- Topic 15: Being a good neighbour ---- */
+ mo(71,'Who Are Neighbours?',
+  CP('B. Good neighbour or not? Circle.',[['waving-hand','saying salaam',0],['speaker-high-volume','shouting at night',1],['pot-of-food','sharing food',0],['wastebasket','throwing rubbish at their gate',1]],GB),
+  WP('C. Solve.',['There are 6 houses on each side of our street. That is {{12}} houses.']));
+ mo(72,'Kind Neighbours',
+  CH('B. True or false? Circle.',[['Good neighbours greet each other.',0],['We only help neighbours who give us gifts.',1],['Visiting an old neighbour is kind.',0]],TF));
+ mo(73,'Good or Not Good?',
+  CN(['houses','shushing-face','broom'],'A good neighbour keeps the street <b>clean</b>, keeps the noise <b>low</b> at night, parks <b>carefully</b> and asks before using things that are not theirs.','Good habits'),
+  WR('B. Write one good habit you have as a neighbour.',['I ______________________________.']),
+  CH('C. True or false? Circle.',[['Parking in front of a gate is a good habit.',1],['A clean street is good for everyone.',0]],TF));
+ mo(74,'Helping Out',
+  MA('B. Match the neighbour to the help.',['a sick neighbour','a new family','an old neighbour','a family on holiday'],['send soup','take tea and biscuits','help with shopping','watch the house']));
+ mo(75,'Respect and Peace',
+  CN(['sleeping-face','baby','shushing-face'],'<b>Respect</b> means caring about how others feel. We keep quiet when people rest, we say <b>sorry</b> when we make a mistake, and we ask <b>politely</b>.','Respect'),
+  CH('B. Polite or not polite? Circle.',[['"May I please get my ball?"',0],['"Give it back now!"',1],['"Sorry, I broke your pot."',0],['"Move your car, it is in my way!"',1]],['polite','not polite']),
+  WR('C. Your ball broke a neighbour\'s window. What will you say?',['I will say: "______________________________."']));
+ mo(76,'A Good Neighbourhood',
+  CH('B. True or false? Circle.',[['Neighbours can clean the street together.',0],['Litter makes a street look nice.',1],['Planting trees helps everyone.',0],['A clean street is safer for children.',0]],TF),
+  WP('C. Solve.',['8 children picked up 2 bags of litter each. That is {{16}} bags.']));
+ mo(77,'Neighbours Help Each Other',
+  CN(['candle','flashlight','handshake'],'When something goes wrong, like a power cut, a storm or a flood, good neighbours <b>check</b> on each other, <b>share</b> what they have and <b>call for help</b> if needed.','Helping in hard times'),
+  CH('B. Is this a good way to help? Circle yes or no.',[['Lend a torch in a power cut.',0],['Laugh when a neighbour is in trouble.',1],['Call a grown-up when a child is lost.',0],['Check on an old neighbour in a storm.',0]],YN),
+  WR('C. How could you help a neighbour in a power cut?',['I could ______________________________.']));
+ mo(78,'Neighbours in Our Country',
+  CH('B. Circle the right answer.',[['Which country is to the east of Pakistan?',['India','Iran'],0],['Which sea is to the south of Pakistan?',['the Arabian Sea','the Red Sea'],0]]),
+  CH('C. True or false? Circle.',[['Pakistan has four neighbour countries.',0],['China is to the south of Pakistan.',1],['Neighbour countries can trade with each other.',0]],TF));
+ mo(79,'Neighbour Sums',
+  NO('Eid sharing: Ammi made 30 sweets. She sent 6 to each of 4 neighbours.'),
+  WP('B. Read the note. Solve.',['Ammi sent {{24}} sweets.','She had {{6}} sweets left.']),
+  CH('C. Circle the right answer.',[['3 houses with 4 people each is',['12 people','7 people'],0],['10 kebabs shared by 2 families is',['5 each','8 each'],0]]));
+ mo(80,'My Neighbour Plan',
+  CN(['houses','red-heart','waving-hand'],'Good neighbours <b>greet</b>, <b>share</b>, <b>help</b>, keep the street <b>clean</b> and keep the <b>peace</b>.','Five neighbour habits'),
+  CH('B. Will this make a good neighbour? Circle yes or no.',[['Saying salaam every morning.',0],['Throwing litter over the wall.',1],['Helping an old neighbour with bags.',0],['Shouting when the baby next door is asleep.',1]],YN));
+ addPages(S,'Being a good neighbour',[
+  pg('Good Neighbour Warm-up ★','Start here if this topic is new. Name the families who live next to you.','Know who neighbours are and name kind actions.',
+   CN(['houses','handshake'],'<b>Neighbours</b> live near us. Good neighbours are <b>kind</b> and <b>help</b> each other.','Neighbours'),
+   CP('A. Good neighbour or not? Circle.',[['waving-hand','saying salaam',0],['speaker-high-volume','loud music at night',1],['pot-of-food','sharing food',0],['soccer-ball','breaking a window',1],['broom','sweeping the street',0],['package','carrying heavy bags',0]],GB),
+   BK(['greet','share','help','kind']),
+   F('B. Use the words in the box.',['We {{greet}} neighbours with salaam.','We {{share}} food on Eid.','We {{help}} carry bags.','Good neighbours are {{kind}}.'],1),
+   DR('Draw your house and your neighbour\'s house.',70)),
+  pg('Good Neighbour Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about respect, helping and neighbour countries.',
+   CH('A. True or false? Circle.',[['Being quiet at night is part of being a good neighbour.',0],['Pakistan has four neighbour countries.',0],['Good neighbours only help on Eid.',1],['Saying sorry helps keep the peace.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Iran is to the east of Pakistan."',1],['Hira says: "I knock and ask politely for my ball."',0],['Omar says: "Parking in front of a gate is fine."',1]],YN),
+   MA('C. Match the problem to the best help.',['a neighbour is ill','the lights go out','a new family moves in','a neighbour is away'],['send soup and check on them','lend a torch or candles','take a welcome card','water their plants']),
+   WR('D. Plan a street clean-up. Write two steps.',['1. ____________________________________','2. ____________________________________'])),
+  pg('Topic Test: Being a Good Neighbour (1)','A grown-up reads the instructions and marks the test out of 20.','Check good neighbour habits.',
+   SC(20,10,16),
+   CP('1. Good neighbour or not? Circle. (6 marks)',[['pot-of-food','sending food on Eid',0],['automobile','parking in front of their gate',1],['old-man','visiting an old neighbour',0],['speaker-high-volume','loud music late at night',1],['potted-plant','watering their plants',0],['wastebasket','dumping rubbish at their door',1]],GB),
+   BK(['neighbours','respect','peace','visit']),
+   F('2. Use the words in the box. (4 marks)',['People who live near us are {{neighbours}}.','Caring how others feel is {{respect}}.','Good neighbours live in {{peace}}.','We {{visit}} a neighbour who lives alone.'],1)),
+  pg('Topic Test: Being a Good Neighbour (2)','Add up your marks from both pages.','Check helping, respect and neighbour countries.',
+   MA('3. Match the problem to the help. (3 marks)',['a lost child','heavy shopping','a power cut'],['help find the parents','carry the bags','lend a torch']),
+   F('4. Fill in Pakistan\'s neighbours. (4 marks)',['To the north-east is {{China}}.','To the east is {{India}}.','To the west is {{Iran}}.','To the north-west is {{Afghanistan}}.'],1),
+   CH('5. Polite or not polite? Circle. (3 marks)',[['"Sorry, I broke your pot."',0],['"Go away!"',1],['"May I please have my ball?"',0]],['polite','not polite']),
+   DR('Draw yourself helping a neighbour. (no marks)',50),
+   HOW),
+  pg('Word Mat: Being a Good Neighbour','Keep this mat on the table. Read the words together.','Know the key words about being a good neighbour.',
+   CN(['waving-hand','pot-of-food','package','old-man'],'greet with salaam · share food · help carry bags · visit people who live alone','Kind actions'),
+   CN(['shushing-face','broom','automobile'],'keep quiet at night · keep the street clean · park carefully · say sorry','Respect and peace'),
+   CN(['world-map','handshake'],'China (north-east) · India (east) · Iran (west) · Afghanistan (north-west) · Arabian Sea (south)','Pakistan\'s neighbours'),
+   NO('When neighbours are <b>sick</b>, <b>new</b>, <b>old</b> or <b>away</b>, we help. In a power cut or a storm, we check on each other.'),
+   BK(['neighbour','greet','share','help','respect','peace','polite','community']),
+   DR('Draw your street with its neighbours.',90))]);
+});

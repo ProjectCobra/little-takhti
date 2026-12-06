@@ -947,19 +947,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g2-history (68 pages)
-- p13 0.31 Quaid-e-Azam / Life of the Quaid
-- p14 0.21 Quaid-e-Azam / Unity, Faith, Discipline
-- p15 0.19 Quaid-e-Azam / Order the Events
-- p16 0.26 Ancient Greece / Greek Facts
-- p17 0.19 Ancient Greece / Then and Now
-- p18 0.34 Ancient Greece / My Olympic Event
-- p19 0.27 The Mughals / Mughal Buildings
-- p20 0.26 The Mughals / Mughal Facts
-- p21 0.34 The Mughals / Design a Garden
-- p22 0.14 Inventions / Old and New
-- p23 0.25 Inventions / What Did It Change?
-- p24 0.34 Inventions / Invent Something
+## g2-history (59 pages)
 - p25 0.27 Pakistani heroes / Who Is It?
 - p26 0.15 Pakistani heroes / Heroes Help
 - p27 0.09 Pakistani heroes / My Hero
@@ -1016,6 +1004,9 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.43 How we learn about the past / Make a Timeline
 - p79 0.32 How we learn about the past / History Sums
 - p80 0.37 How we learn about the past / My Family History
+- p115 0.70 Quaid-e-Azam / Word Mat: Quaid-e-Azam
+- p120 0.73 Ancient Greece / Word Mat: Ancient Greece
+- p124 0.73 The Mughals / Topic Test: The Mughals (2)
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

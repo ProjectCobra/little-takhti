@@ -4642,3 +4642,181 @@ DEPTH.push(({addPages})=>{const S='g2-history';
    NO('Ways to learn about the past: <b>look</b> at old things, <b>ask</b> elders, <b>visit</b> a museum such as the Lahore Museum, and <b>read</b> history books.'),
    DR('Draw a timeline of your life with three pictures.',90))]);
 });
+
+/* D94: Grade 2 History topics 5 to 8. Old pages p13 to p24 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-history';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const GT=['Ancient Greece','today'];
+
+ /* ---- Topic 5: Quaid-e-Azam ---- */
+ mo(13,'Life of the Quaid',
+  CN(['house','books','balance-scale'],'Muhammad Ali Jinnah was born on <b>25 December 1876</b> in <b>Karachi</b>. The house where he was born, <b>Wazir Mansion</b>, is a museum today. At 16 he sailed to <b>England</b> to study <b>law</b> in <b>London</b>. He became a lawyer when he was only <b>19</b>. He loved reading and always dressed neatly.','Early life'),
+  CH('B. True or false? Circle.',[['The Quaid was born in Lahore.',1],['He studied law in London.',0],['His birthday is on 25 December.',0],['Wazir Mansion is a museum today.',0]],TF),
+  WR('C. Write one thing you would ask the Quaid if you could meet him.',[L]));
+ mo(14,'Unity, Faith, Discipline',
+  CN(['handshake','red-heart','check-mark-button'],'The Quaid gave Pakistan a <b>motto</b>: <b>Unity, Faith, Discipline</b>. In Urdu we say <b>Ittehad, Yaqeen-e-Muhkam, Nazm-o-Zabt</b>. <b>Unity</b> means we stand together. <b>Faith</b> means we believe in ourselves and our goal. <b>Discipline</b> means we follow rules and work hard.','Our motto'),
+  SO('B. Which part of the motto is it? Sort.',['Unity','Faith','Discipline'],['the class cleans the room together','doing homework on time','"I believe I can learn to swim."','standing in a straight line','helping a new friend join the game','trying again after a mistake'],[0,2,1,2,0,1]),
+  WR('C. How can you show discipline at school? Write one way.',[L]));
+ mo(15,'Order the Events',
+  CN(['spiral-calendar','triangular-flag','scroll'],'The Quaid joined the <b>All-India Muslim League</b> in <b>1913</b> and became its leader. On <b>23 March 1940</b>, in <b>Lahore</b>, the Muslim League asked for a separate homeland. On <b>14 August 1947</b>, <b>Pakistan</b> was born and the Quaid became its first <b>Governor-General</b>. He passed away on <b>11 September 1948</b>.','The road to Pakistan'),
+  MA('B. Match the date to the event.',['25 December 1876','23 March 1940','14 August 1947','11 September 1948'],['the Quaid was born','the Lahore Resolution','Pakistan was born','the Quaid passed away']),
+  WP('C. Solve.',['The Lahore Resolution was in 1940. Pakistan was made in 1947. That is {{7}} years later.']));
+ addPages(S,'Quaid-e-Azam',[
+  pg('Quaid-e-Azam Warm-up ★','Start here if this topic is new. Look at a picture of the Quaid on a banknote.','Say who the Quaid was and what he did for Pakistan.',
+   CN(['triangular-flag','books','house'],'<b>Quaid-e-Azam</b> means <b>"Great Leader"</b>. His name was <b>Muhammad Ali Jinnah</b>. He led the Muslims of the subcontinent and Pakistan was made in <b>1947</b>. We call him the <b>founder of Pakistan</b>.','Our Great Leader'),
+   CP('A. Is it true about the Quaid? Circle yes or no.',[['house','He was born in Karachi.',0],['books','He loved reading.',0],['balance-scale','He was a lawyer.',0],['airplane','He was a pilot.',1],['triangular-flag','He led the way to Pakistan.',0],['cricket-game','He was a cricket captain.',1]],YN),
+   BK(['Karachi','lawyer','Pakistan','25 December']),
+   F('B. Use the words in the box.',['The Quaid was born in {{Karachi}}.','His birthday is on {{25 December}}.','He worked as a {{lawyer}}.','He is the founder of {{Pakistan}}.'],1)),
+  pg('Quaid-e-Azam Challenge ★★★','Read each question on your own first. A grown-up can help.','Order the Quaid\'s life and explain his motto.',
+   CH('A. True or false? Circle.',[['The Quaid became a lawyer at a young age.',0],['Pakistan was made in 1940.',1],['The Lahore Resolution was passed in Lahore.',0],['The Quaid was Pakistan\'s first Governor-General.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Hira says: "Quaid-e-Azam means Great Leader."',0],['Danish says: "The Mazar-e-Quaid is in Islamabad."',1],['Saad says: "Discipline means doing whatever you like."',1]],YN),
+   F('C. Number the events 1 to 4.',['He joined the Muslim League. {{2}}','He sailed to England to study. {{1}}','Pakistan was born. {{4}}','The Lahore Resolution was passed. {{3}}'],1),
+   WR('D. Which word of the motto does your class need most? Why?',[L,L])),
+  pg('Topic Test: Quaid-e-Azam (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about the Quaid\'s life.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['The Quaid was born in Karachi.',0],['He studied law in England.',0],['He was a famous singer.',1],['Pakistan was made on 14 August 1947.',0],['The Mazar-e-Quaid is in Lahore.',1]],TF),
+   BK(['1876','Governor-General','Muslim League','motto','Wazir Mansion']),
+   F('2. Use the words in the box. (5 marks)',['The Quaid was born in {{1876}}.','He was born in {{Wazir Mansion}}.','He became the leader of the {{Muslim League}}.','He was Pakistan\'s first {{Governor-General}}.','Unity, Faith, Discipline is our {{motto}}.'],1)),
+  pg('Topic Test: Quaid-e-Azam (2)','Add up your marks from both pages.','Check dates and the motto.',
+   MA('3. Match the year to the event. (4 marks)',['1876','1940','1947','1948'],['the Quaid was born','Lahore Resolution','Pakistan was born','the Quaid passed away']),
+   SO('4. Unity, Faith or Discipline? (3 marks)',['Unity','Faith','Discipline'],['working as a team','coming to school on time','believing you can do it'],[0,2,1]),
+   WP('5. Solve. (2 marks)',['He went to London at 16. He was a lawyer at 19. That is {{3}} years.','25 December is {{11}} days after 14 December.']),
+   WR('6. Write one way you can be like the Quaid. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Quaid-e-Azam','Keep this mat on the table. Read the words together.','Know the key words and dates about the Quaid.',
+   CN(['house','books','balance-scale'],'born <b>25 December 1876</b> in <b>Karachi</b> (Wazir Mansion) · studied law in <b>London</b> · became a <b>lawyer</b> at 19','Early life'),
+   CN(['triangular-flag','scroll','spiral-calendar'],'<b>1913</b> joined the Muslim League · <b>23 March 1940</b> Lahore Resolution · <b>14 August 1947</b> Pakistan born · <b>11 September 1948</b> passed away','The road to Pakistan'),
+   NO('Our motto: <b>Unity</b> (stand together) · <b>Faith</b> (believe in our goal) · <b>Discipline</b> (follow rules, work hard). The Quaid rests at the <b>Mazar-e-Quaid</b> in Karachi.'),
+   BK(['Quaid-e-Azam','founder','lawyer','Muslim League','resolution','Governor-General','motto','unity','faith','discipline']),
+   DR('Draw the Mazar-e-Quaid or your favourite thing about Pakistan.',90))]);
+
+ /* ---- Topic 6: Ancient Greece ---- */
+ mo(16,'Greek Facts',
+  CN(['classical-building','scroll','shield'],'About <b>2,500 years ago</b>, Greece was made up of many <b>city-states</b>. <b>Athens</b> and <b>Sparta</b> were the most famous. Athens loved <b>learning</b>, <b>art</b> and <b>plays</b>. Sparta trained strong <b>soldiers</b>.','Cities of Greece'),
+  CH('B. True or false? Circle.',[['Athens and Sparta were Greek cities.',0],['Greek temples had tall columns.',0],['Sparta was famous for its soldiers.',0],['The Greeks watched plays on television.',1]],TF));
+ mo(17,'Then and Now',
+  CN(['ballot-box-with-ballot','input-latin-letters','person-running'],'Many things we use today began in Ancient Greece. <b>Democracy</b> is a Greek word that means <b>"rule by the people"</b>. In Athens, citizens <b>voted</b> to decide things. The word <b>alphabet</b> comes from the first two Greek letters, <b>alpha</b> and <b>beta</b>. The <b>marathon</b> race is named after a Greek place called <b>Marathon</b>.','Gifts from Greece'),
+  SO('B. Ancient Greece or today? Sort.',GT,['chariot races','cricket on TV','olive-leaf crowns','plays in stone theatres','films in cinemas','video calls'],[0,1,0,0,1,1]),
+  WR('C. Write one Greek idea we still use today.',[L]));
+ mo(18,'My Olympic Event',
+  CN(['sports-medal','person-running','trophy'],'The first <b>Olympic Games</b> were held at <b>Olympia</b> in Greece about <b>2,800 years ago</b>. The Games came every <b>4 years</b>. Athletes ran races, <b>wrestled</b>, threw the <b>discus</b> and the <b>javelin</b>, and raced <b>chariots</b>. Winners got a crown of <b>olive leaves</b>. The modern Olympics began in <b>Athens</b> in <b>1896</b>.','The first Olympics'),
+  WP('B. Solve.',['The Olympics come every 4 years. In 12 years there are {{3}} Games.','A runner ran 5 laps each day for 4 days. She ran {{20}} laps.','The modern Olympics began in 1896. In 1996 they were {{100}} years old.']));
+ addPages(S,'Ancient Greece',[
+  pg('Ancient Greece Warm-up ★','Start here if this topic is new. Find Greece on a map of Europe.','Say what the Ancient Greeks built and enjoyed.',
+   CN(['classical-building','sports-medal','globe-showing-europe-africa'],'<b>Ancient Greece</b> was in <b>Europe</b>, long, long ago. The Greeks built <b>temples</b> with tall <b>columns</b>, watched <b>plays</b> and started the <b>Olympic Games</b>.','Ancient Greece'),
+   CP('A. Did the Ancient Greeks have it? Circle yes or no.',[['classical-building','temples',0],['person-running','running races',0],['mobile-phone','mobile phones',1],['sailboat','sailing ships',0],['airplane','aeroplanes',1],['scroll','scrolls to write on',0]],YN),
+   BK(['Greece','columns','Olympic','plays']),
+   F('B. Use the words in the box.',['{{Greece}} is a country in Europe.','Greek temples had tall {{columns}}.','The Greeks started the {{Olympic}} Games.','People watched {{plays}} in open theatres.'],1),
+   DR('C. Draw a Greek temple with columns.',40)),
+  pg('Ancient Greece Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain ideas from Ancient Greece that we still use.',
+   CH('A. True or false? Circle.',[['The Olympic Games came every 4 years.',0],['Democracy means "rule by one king".',1],['Olympic winners in old Greece got gold medals.',1],['The modern Olympics began in Athens.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ayaan says: "The word alphabet comes from alpha and beta."',0],['Noor says: "In Athens, even small children voted."',1],['Taha says: "Sparta trained strong soldiers."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Athens','Sparta','Karachi'],2],['',['discus','javelin','video game'],2],['',['temple','theatre','shopping mall'],2]]),
+   WR('D. Your class votes for a class monitor. Why is voting a fair way to choose?',[L,L])),
+  pg('Topic Test: Ancient Greece (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Ancient Greece.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Athens was a Greek city.',0],['The Greeks built temples with columns.',0],['The first Olympics were held in Pakistan.',1],['Greek plays were shown on TV.',1],['Democracy is a Greek word.',0]],TF),
+   BK(['Olympia','olive','Sparta','alphabet','marathon']),
+   F('2. Use the words in the box. (5 marks)',['The first Olympic Games were at {{Olympia}}.','Winners got a crown of {{olive}} leaves.','{{Sparta}} trained strong soldiers.','The word {{alphabet}} comes from alpha and beta.','The {{marathon}} race is named after a Greek place.'],1)),
+  pg('Topic Test: Ancient Greece (2)','Add up your marks from both pages.','Check Greek words and then and now.',
+   MA('3. Match. (4 marks)',['democracy','theatre','column','discus'],['rule by the people','a place to watch plays','a tall stone post that holds up a roof','a heavy disc thrown in a sport']),
+   SO('4. Ancient Greece or today? (3 marks)',GT,['chariot race','car race','olive crown'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['The Games came every 4 years. In 20 years there were {{5}} Games.','A theatre had 10 rows with 8 people in each row. It held {{80}} people.']),
+   WR('6. Write one thing you learnt about Ancient Greece. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Ancient Greece','Keep this mat on the table. Read the words together.','Know the key words and facts about Ancient Greece.',
+   CN(['classical-building','shield','scroll'],'<b>city-state</b>: a city with its own rulers · <b>Athens</b>: learning, art and plays · <b>Sparta</b>: strong soldiers · <b>temple</b> with <b>columns</b>','Greek cities'),
+   CN(['sports-medal','person-running','trophy'],'first Games at <b>Olympia</b>, about 2,800 years ago · every <b>4 years</b> · running, wrestling, <b>discus</b>, <b>javelin</b>, chariots · an <b>olive</b> crown for winners','The Olympics'),
+   NO('<b>democracy</b>: rule by the people · <b>alphabet</b>: from alpha and beta · <b>marathon</b>: a long race. About 2,300 years ago, <b>Alexander the Great</b>, a king from Macedonia next to Greece, led his army as far as the <b>Jhelum River</b> in Punjab.'),
+   BK(['Greece','Athens','Sparta','temple','column','Olympics','democracy','vote','theatre','alphabet']),
+   DR('Draw yourself winning an olive crown.',90))]);
+
+ /* ---- Topic 7: The Mughals ---- */
+ mo(19,'Mughal Buildings',
+  CN(['mosque','castle','fountain'],'The Mughals ruled much of South Asia for over <b>300 years</b>. In <b>Lahore</b> they left us the <b>Lahore Fort</b>, the <b>Badshahi Mosque</b>, the <b>Shalimar Gardens</b> and the <b>Wazir Khan Mosque</b>, famous for its bright <b>tile work</b>. They built with red <b>sandstone</b>, white <b>marble</b> and bricks.','Mughal buildings in Pakistan'),
+  CH('B. Circle.',[['The Badshahi Mosque was built by',['Aurangzeb','Babur'],0],['The Shalimar Gardens were built by',['Shah Jahan','Akbar'],0],['Lahore Fort is in',['Lahore','Karachi'],0],['The Wazir Khan Mosque is famous for its',['tiles','glass walls'],0]]),
+  WR('C. Which Mughal building would you like to visit? Why?',[L]));
+ mo(20,'Mughal Facts',
+  CN(['crown','spiral-calendar','right-arrow'],'<b>Babur</b> started the Mughal Empire in <b>1526</b>. After him came his son <b>Humayun</b>, then <b>Akbar</b>, <b>Jahangir</b>, <b>Shah Jahan</b> and <b>Aurangzeb</b>. These six are called the <b>Great Mughals</b>. The court spoke <b>Persian</b>, and <b>Urdu</b> grew from the languages people spoke in those times.','The Great Mughals'),
+  F('B. Put the emperors in order, 1 to 6.',['Shah Jahan {{5}}','Babur {{1}}','Akbar {{3}}','Aurangzeb {{6}}','Humayun {{2}}','Jahangir {{4}}'],2),
+  MA('C. Match.',['Babur','Jahangir','Shah Jahan'],['the first Mughal emperor','built Hiran Minar for his pet antelope','built the Taj Mahal']));
+ mo(21,'Design a Garden',
+  CN(['fountain','deciduous-tree','water-wave'],'Mughal gardens were often split into <b>four parts</b> by <b>water channels</b>. This is called a <b>char bagh</b> (four gardens). They had <b>fountains</b>, <b>fruit trees</b> and <b>flowers</b>. The <b>Shalimar Gardens</b> in Lahore, built by Shah Jahan, have more than <b>400 fountains</b>.','Mughal gardens'),
+  CH('B. True or false? Circle.',[['Mughal gardens had fountains.',0],['Char bagh means four gardens.',0],['The Shalimar Gardens are in Peshawar.',1]],TF),
+  WP('C. Solve.',['A garden had 4 parts with 5 trees in each part. It had {{20}} trees.']));
+ addPages(S,'The Mughals',[
+  pg('Mughals Warm-up ★','Start here if this topic is new. Look at photos of Lahore Fort together.','Say who the Mughals were and name one thing they built.',
+   CN(['crown','mosque','fountain'],'The <b>Mughals</b> were <b>emperors</b> who ruled long ago. They built big <b>forts</b>, <b>mosques</b> and <b>gardens</b>. Many are in <b>Lahore</b>, and we can visit them today.','The Mughals'),
+   CP('A. Did the Mughals build it? Circle yes or no.',[['castle','Lahore Fort',0],['mosque','Badshahi Mosque',0],['fountain','Shalimar Gardens',0],['mosque','Faisal Mosque',1],['motorway','the Motorway',1],['mosque','Wazir Khan Mosque',0]],YN),
+   BK(['emperor','Lahore','gardens','Babur']),
+   F('B. Use the words in the box.',['A Mughal king was called an {{emperor}}.','The first Mughal emperor was {{Babur}}.','Lahore Fort is in {{Lahore}}.','The Mughals loved {{gardens}} with fountains.'],1),
+   DR('C. Draw a fountain in a Mughal garden.',40)),
+  pg('Mughals Challenge ★★★','Read each question on your own first. A grown-up can help.','Order the emperors and link them to their buildings.',
+   CH('A. True or false? Circle.',[['Babur was the last Mughal emperor.',1],['The Faisal Mosque was built by the Mughals.',1],['Hiran Minar is near Sheikhupura.',0],['The Mughal court spoke Persian.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Rida says: "Shah Jahan built the Taj Mahal and the Shalimar Gardens."',0],['Hamid says: "Akbar came before Babur."',1],['Asad says: "Lahore Fort is a Mughal building."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Babur','Akbar','Quaid-e-Azam'],2],['',['Lahore Fort','Badshahi Mosque','Minar-e-Pakistan'],2]]),
+   WR('D. Lahore is hot in summer. Why do you think Mughal gardens had water and shady trees?',[L,L])),
+  pg('Topic Test: The Mughals (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about the Mughals.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['The Mughals were emperors.',0],['Babur started the Mughal Empire.',0],['The Badshahi Mosque is in Lahore.',0],['The Mughals built the Faisal Mosque.',1],['Mughal gardens had no water.',1]],TF),
+   BK(['1526','Aurangzeb','Shah Jahan','Persian','fountains']),
+   F('2. Use the words in the box. (5 marks)',['Babur started the empire in {{1526}}.','{{Aurangzeb}} built the Badshahi Mosque.','{{Shah Jahan}} built the Shalimar Gardens.','The Mughal court spoke {{Persian}}.','Mughal gardens had many {{fountains}}.'],1)),
+  pg('Topic Test: The Mughals (2)','Add up your marks from both pages.','Check Mughal buildings and the order of emperors.',
+   MA('3. Match. (4 marks)',['Lahore Fort','Hiran Minar','Taj Mahal','Wazir Khan Mosque'],['a big fort in Lahore','a tower for a pet antelope','a white marble tomb in Agra','a mosque with bright tiles']),
+   F('4. Put the emperors in order, 1 to 3. (3 marks)',['Aurangzeb {{3}}','Babur {{1}}','Akbar {{2}}'],3),
+   WP('5. Solve. (2 marks)',['The empire began in 1526. 100 years later it was the year {{1626}}.','A wall had 6 rows of 5 tiles. It had {{30}} tiles.']),
+   WR('6. Write one thing the Mughals left for us in Pakistan. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: The Mughals','Keep this mat on the table. Read the words together.','Know the key words and facts about the Mughals.',
+   CN(['crown','spiral-calendar'],'<b>Babur</b> (began 1526) · <b>Humayun</b> · <b>Akbar</b> · <b>Jahangir</b> · <b>Shah Jahan</b> · <b>Aurangzeb</b>','The six Great Mughals'),
+   CN(['castle','mosque','fountain'],'<b>Lahore Fort</b> · <b>Badshahi Mosque</b> (Aurangzeb) · <b>Shalimar Gardens</b> (Shah Jahan) · <b>Wazir Khan Mosque</b> · <b>Hiran Minar</b>, Sheikhupura (Jahangir) · <b>Shah Jahan Mosque</b>, Thatta','Mughal places in Pakistan'),
+   NO('<b>emperor</b>: a ruler of many lands · <b>char bagh</b>: a garden in four parts · <b>marble</b>: smooth white stone · <b>Persian</b>: the language of the Mughal court. The <b>Taj Mahal</b> in Agra was built by Shah Jahan.'),
+   BK(['Mughal','emperor','empire','fort','mosque','garden','fountain','tiles','marble','Persian']),
+   DR('Draw a tile pattern like the Wazir Khan Mosque.',90))]);
+
+ /* ---- Topic 8: Inventions ---- */
+ mo(22,'Old and New',
+  CN(['wheel','roll-of-paper','light-bulb','mobile-phone'],'An <b>invention</b> is something new that a person makes to solve a problem. The person is an <b>inventor</b>. The <b>wheel</b> was invented about <b>5,500 years ago</b>. <b>Paper</b> was first made in <b>China</b> about <b>2,000 years ago</b>. The <b>light bulb</b> came about <b>150 years ago</b>, and the <b>mobile phone</b> about <b>50 years ago</b>.','Inventions through time'),
+  F('B. Order these from oldest to newest, 1 to 4.',['the aeroplane {{3}}','paper {{1}}','the computer {{4}}','the printing press {{2}}'],2),
+  CP('C. Very old or new? Circle.',[['wheel','the wheel',0],['laptop','a laptop',1],['candle','a candle',0],['mobile-phone','a mobile phone',1]],['very old','new']));
+ mo(23,'What Did It Change?',
+  CN(['telephone','airplane','printer'],'Inventions change how we live. The <b>telephone</b> (<b>Alexander Graham Bell</b>, 1876) let people talk far away. The <b>aeroplane</b> (the <b>Wright brothers</b>, 1903) let people fly. The <b>printing press</b> made books quick to copy, so many more people could read.','Inventors and inventions'),
+  BK(['faster','pictures','songs','radio']),
+  FP('B. Use the words in the box.',[['bicycle','A bicycle gets us to school {{faster}} than walking.'],['camera','A camera keeps {{pictures}} of special days.'],['radio','A radio brings us news and {{songs}}.'],['television','Before TV, families listened to the {{radio}}.']],2));
+ mo(24,'Invent Something',
+  CN(['gear','light-bulb','thinking-face'],'Inventors find a <b>problem</b>, think of an <b>idea</b>, make a <b>model</b>, <b>test</b> it and make it <b>better</b>. About <b>800 years ago</b>, the engineer <b>Al-Jazari</b> made clever water clocks.','Think like an inventor'),
+  CY('B. How inventors work. Fill in.',[['thinking-face','find a {{problem}}'],['light-bulb','think of an {{idea}}'],['hammer','make a {{model}}'],['check-mark-button','{{test}} it']]));
+ addPages(S,'Inventions',[
+  pg('Inventions Warm-up ★','Start here if this topic is new. Find three inventions in your kitchen.','Say what an invention is and name some.',
+   CN(['wheel','light-bulb','telephone'],'An <b>invention</b> is a new thing someone makes to help people. The <b>wheel</b>, the <b>light bulb</b> and the <b>telephone</b> are all inventions. The person who makes it is an <b>inventor</b>.','Inventions'),
+   CP('A. Was it made by people? Circle yes or no.',[['wheel','a wheel',0],['bicycle','a bicycle',0],['sun','the sun',1],['light-bulb','a light bulb',0],['deciduous-tree','a tree',1],['telephone','a telephone',0]],YN),
+   BK(['wheel','light bulb','inventor','telephone']),
+   F('B. Use the words in the box.',['A {{light bulb}} helps us see at night.','A {{telephone}} lets us talk far away.','The {{wheel}} helps carts move.','An {{inventor}} makes new things.'],1),
+   DR('C. Draw one invention in your home.',40)),
+  pg('Inventions Challenge ★★★','Read each question on your own first. A grown-up can help.','Order inventions in time and think like an inventor.',
+   CH('A. True or false? Circle.',[['Paper was first made in China.',0],['The wheel is newer than the mobile phone.',1],['Alexander Graham Bell invented the telephone.',0],['The Wright brothers flew the first aeroplane in 1903.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Inventors never make mistakes."',1],['Sana says: "Every invention solves a problem."',0]],YN),
+   CH('C. Odd one out. Circle the one that is not an invention.',[['',['wheel','light bulb','rainbow'],2],['',['telephone','radio','mango'],2]]),
+   WP('D. Solve.',['The telephone was invented in 1876. In 2026 it is {{150}} years old.','The first aeroplane flew in 1903. That was {{27}} years after 1876.']),
+   WR('E. Name a problem at home. What could you invent to solve it?',[L,L])),
+  pg('Topic Test: Inventions (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about inventions.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['The wheel is a very old invention.',0],['The mobile phone is older than the wheel.',1],['An inventor makes new things.',0],['Paper was first made in China.',0],['The light bulb was invented last year.',1]],TF),
+   BK(['inventor','Bell','Wright','printing press','Al-Jazari']),
+   F('2. Use the words in the box. (5 marks)',['A person who makes a new thing is an {{inventor}}.','Alexander Graham {{Bell}} invented the telephone.','The {{Wright}} brothers flew the first aeroplane.','The {{printing press}} made books quick to copy.','{{Al-Jazari}} made clever water clocks.'],1)),
+  pg('Topic Test: Inventions (2)','Add up your marks from both pages.','Check what inventions do and when they came.',
+   MA('3. Match. (4 marks)',['wheel','light bulb','telephone','aeroplane'],['moves heavy things','lights up the night','lets us talk far away','lets us fly']),
+   F('4. Order from oldest to newest, 1 to 3. (3 marks)',['the light bulb {{2}}','the laptop {{3}}','paper {{1}}'],3),
+   WP('5. Solve. (2 marks)',['The mobile phone is about 50 years old. In 10 more years it will be about {{60}}.','A car has 4 wheels. 5 cars have {{20}} wheels.']),
+   WR('6. Which invention could you not live without? (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Inventions','Keep this mat on the table. Read the words together.','Know the key words and dates about inventions.',
+   CN(['wheel','roll-of-paper','printer'],'<b>wheel</b>: about 5,500 years ago · <b>paper</b>: China, about 2,000 years ago · <b>printing press</b>: about 600 years ago','Very old inventions'),
+   CN(['telephone','light-bulb','airplane','mobile-phone'],'<b>telephone</b>: Bell, 1876 · <b>light bulb</b>: about 150 years ago · <b>aeroplane</b>: Wright brothers, 1903 · <b>mobile phone</b>: about 50 years ago','Newer inventions'),
+   CY('How inventors work',[['thinking-face','problem'],['light-bulb','idea'],['hammer','model'],['check-mark-button','test']]),
+   BK(['invention','inventor','problem','idea','model','test','wheel','telephone','engineer','Al-Jazari']),
+   DR('Draw and label your own invention.',80))]);
+});

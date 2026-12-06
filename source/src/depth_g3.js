@@ -4648,3 +4648,182 @@ DEPTH.push(({addPages})=>{const S='g3-history';
    BK(['Iqbal','poet','thinker','Sialkot','Lahore','Allahabad','shaheen','homeland','Iqbal Day','Mazar-e-Iqbal']),
    DR('Draw Mazar-e-Iqbal or a shaheen.',70))]);
 });
+
+/* D98: Grade 3 History topics 5 to 8. Old pages p13 to p24 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-history';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+
+ /* ---- Topic 5: The Pakistan Movement ---- */
+ mo(13,'Key Events',
+  CN(['handshake','speaking-head','crescent-moon'],'In <b>1906</b> Muslim leaders met in <b>Dhaka</b> and formed the <b>All-India Muslim League</b>. In <b>1930</b> <b>Allama Iqbal</b> spoke of a separate Muslim state at <b>Allahabad</b>. In <b>1940</b> the League passed the <b>Pakistan Resolution</b> in Lahore. On <b>14 August 1947</b> Pakistan came into being.','From 1906 to 1947'),
+  WP('B. Solve.',['From 1906 to 1947 is {{41}} years.','From the Allahabad address in 1930 to 1947 is {{17}} years.','From 1940 to 1947 is {{7}} years.']));
+ mo(14,'23 March 1940',
+  CN(['speaking-head','scroll','classical-building'],'The meeting was held at <b>Minto Park</b>, now called <b>Iqbal Park</b>. The Quaid-e-Azam spoke to a huge crowd. <b>A. K. Fazlul Haq</b> from Bengal presented the resolution. Later the tall <b>Minar-e-Pakistan</b> was built at that spot. It was finished in <b>1968</b>.','The Pakistan Resolution'),
+  CH('B. True or false? Circle.',[['The Pakistan Resolution was passed in Lahore.',0],['Pakistan Day is on 14 August.',1],['Minar-e-Pakistan stands in Iqbal Park.',0],['The resolution asked for a separate homeland.',0]],TF));
+ mo(15,'Leaders of the Movement',
+  CN(['man','woman','fountain-pen'],'<b>Quaid-e-Azam Muhammad Ali Jinnah</b> led the Muslim League. <b>Allama Iqbal</b> shared the dream in his poems and speeches. <b>Liaquat Ali Khan</b> was the Quaid\'s right hand. <b>Fatima Jinnah</b> stood beside her brother. Many ordinary <b>men, women and students</b> worked hard too.','Teamwork made Pakistan'),
+  MA('B. Match the leader to the fact.',['Quaid-e-Azam','Allama Iqbal','Liaquat Ali Khan','Fatima Jinnah'],['first Governor-General','national poet','first Prime Minister','Madar-e-Millat']));
+ addPages(S,'The Pakistan Movement',[
+  pg('The Pakistan Movement Warm-up ★','Start here if this topic is new. Look at a picture of Minar-e-Pakistan.','Say what the Pakistan Movement was and name one leader.',
+   CN(['crescent-moon','handshake','star'],'Long ago, Muslims in the subcontinent wanted a <b>homeland</b> of their own. Many people worked together for years. Their leader was the <b>Quaid-e-Azam</b>. Pakistan was made on <b>14 August 1947</b>.','The Pakistan Movement'),
+   CP('A. Is it true? Circle yes or no.',[['man','The Quaid-e-Azam was our leader.',0],['fountain-pen','Iqbal was a poet.',0],['airplane','Pakistan was made in 2020.',1],['handshake','People worked together.',0],['crescent-moon','Our flag has a crescent.',0],['rocket','The leaders lived on the Moon.',1]],YN),
+   BK(['Quaid-e-Azam','1947','Lahore']),
+   F('B. Use the words in the box.',['Pakistan was made in {{1947}}.','Our great leader was the {{Quaid-e-Azam}}.','Minar-e-Pakistan is in {{Lahore}}.'],1),
+   DR('C. Draw and colour the flag of Pakistan.',40)),
+  pg('The Pakistan Movement Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how the Pakistan Movement grew step by step.',
+   CH('A. True or false? Circle.',[['The Muslim League was formed in Dhaka.',0],['Iqbal gave the Allahabad address in 1947.',1],['Fazlul Haq presented the Pakistan Resolution.',0],['Liaquat Ali Khan was the first Prime Minister.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Pakistan Day is on 23 March."',0],['Hina says: "The Pakistan Resolution was passed in Karachi."',1],['Omar says: "The Quaid was the first Governor-General."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['1906','1930','1940','1990'],3],['',['Quaid-e-Azam','Iqbal','Liaquat Ali Khan','Julius Caesar'],3],['',['Lahore','Dhaka','Allahabad','Rome'],3]]),
+   WR('D. The leaders never gave up. Why does that matter when work is hard?',[L])),
+  pg('Topic Test: The Pakistan Movement (1)','A grown-up reads the instructions and marks the test out of 20.','Check key events of the Pakistan Movement.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['The Muslim League was formed in 1906.',0],['The Pakistan Resolution was passed in 1940.',0],['Pakistan was made on 25 December.',1],['Minar-e-Pakistan is in Lahore.',0],['Iqbal was the first Prime Minister.',1]],TF),
+   BK(['Dhaka','Allahabad','Minto Park','14 August','Quaid-e-Azam']),
+   F('2. Use the words in the box. (5 marks)',['The Muslim League was formed in {{Dhaka}}.','Iqbal spoke of a Muslim state at {{Allahabad}}.','The 1940 meeting was held at {{Minto Park}}.','Pakistan came into being on {{14 August}} 1947.','The {{Quaid-e-Azam}} led the Muslim League.'],1)),
+  pg('Topic Test: The Pakistan Movement (2)','Add up your marks from both pages.','Check the leaders and dates of the Pakistan Movement.',
+   MA('3. Match. (4 marks)',['1906','1930','1940','1947'],['Muslim League formed','Allahabad address','Pakistan Resolution','Pakistan made']),
+   CH('4. Who was it? Circle. (3 marks)',[['The first Prime Minister',['Liaquat Ali Khan','Allama Iqbal'],0],['The national poet',['Allama Iqbal','Fazlul Haq'],0],['Madar-e-Millat',['Fatima Jinnah','Benazir Bhutto'],0]]),
+   WP('5. Solve. (2 marks)',['From 1940 to 1947 is {{7}} years.','From 1906 to 1930 is {{24}} years.']),
+   WR('6. Write one reason we celebrate 14 August. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: The Pakistan Movement','Keep this mat on the table. Read the words together.','Know the key words and dates of the Pakistan Movement.',
+   CN(['calendar','scroll','crescent-moon'],'<b>1906</b> Muslim League, Dhaka · <b>1930</b> Allahabad address · <b>23 March 1940</b> Pakistan Resolution, Lahore · <b>14 August 1947</b> Pakistan','Key dates'),
+   CN(['man','fountain-pen','woman'],'<b>Quaid-e-Azam</b>: leader, first Governor-General · <b>Iqbal</b>: national poet · <b>Liaquat Ali Khan</b>: first Prime Minister · <b>Fatima Jinnah</b>: Madar-e-Millat','Key people'),
+   CY('Steps to Pakistan',[['handshake','1906 League'],['speaking-head','1930 speech'],['scroll','1940 Resolution'],['crescent-moon','1947 Pakistan']]),
+   BK(['homeland','Muslim League','resolution','Pakistan Day','Independence Day','Minar-e-Pakistan','leader','Governor-General','Unity','Discipline']))]);
+
+ /* ---- Topic 6: Mehrgarh ---- */
+ mo(16,'The First Farmers',
+  CN(['sheaf-of-rice','goat','brick'],'Mehrgarh is near the <b>Bolan Pass</b> in Balochistan. People lived there about <b>9,000 years ago</b>, long before the Indus Valley cities. Archaeologists began digging there in <b>1974</b>. They found grains of <b>barley</b>, bones of <b>goats</b>, <b>sheep</b> and <b>cattle</b>, and rooms made of <b>mud bricks</b>.','Digging up the past'),
+  CH('B. True or false? Circle.',[['Mehrgarh is in Balochistan.',0],['Mehrgarh is newer than Mohenjo-daro.',1],['Their houses were made of glass.',1]],TF),
+  WR('C. How do we know about people who lived so long ago?',[L]));
+ mo(17,'Hunters to Farmers',
+  CN(['deer','footprints','house'],'Before farming, people <b>hunted</b> animals and <b>gathered</b> fruit and seeds. They moved often to find food. When people learnt to <b>plant seeds</b> and keep <b>tame animals</b>, they could stay in one place. They built <b>villages</b> and stored grain for later.','Why farming changed life'),
+  CP('B. Hunter or farmer? Circle.',[['deer','chases deer',0],['sheaf-of-rice','grows barley',1],['goat','keeps goats',1],['footprints','moves from place to place',0]],['hunter','farmer']),
+  WR('C. Would you rather be a hunter or a farmer? Why?',[L]));
+ mo(18,'Timeline',
+  CN(['hourglass-done','brick','classical-building'],'<b>Mehrgarh</b> farmers lived about <b>9,000 years ago</b>. The <b>Indus Valley</b> city of <b>Mohenjo-daro</b> was built about <b>4,500 years ago</b>. <b>Pakistan</b> was made in <b>1947</b>. A timeline shows the oldest things first.','A long, long time'),
+  SO('B. Sort. Very long ago or in the last 100 years?',['very long ago','last 100 years'],['Mehrgarh village','Mohenjo-daro','Pakistan made','Karakoram Highway'],[0,0,1,1]),
+  WP('C. Solve.',['Mehrgarh began about 9,000 years ago. Mohenjo-daro was about 4,500 years ago. The gap is about {{4,500}} years.','They stored 5 jars of barley each month. In 3 months they stored {{15}} jars.']));
+ addPages(S,'Mehrgarh',[
+  pg('Mehrgarh Warm-up ★','Start here if this topic is new. Find Balochistan on a map of Pakistan.','Say where Mehrgarh is and how people lived there.',
+   CN(['sheaf-of-rice','goat','house'],'<b>Mehrgarh</b> is a very old village in <b>Balochistan</b>. People there were some of the first <b>farmers</b>. They grew <b>wheat</b> and <b>barley</b>, kept <b>goats</b> and lived in <b>mud-brick</b> houses.','Mehrgarh'),
+   CP('A. Did people at Mehrgarh have it? Circle yes or no.',[['sheaf-of-rice','barley',0],['goat','goats',0],['television','television',1],['brick','mud bricks',0],['automobile','cars',1],['ewe','sheep',0]],YN),
+   BK(['Balochistan','farmers','goats']),
+   F('B. Use the words in the box.',['Mehrgarh is in {{Balochistan}}.','The people were early {{farmers}}.','They kept {{goats}} and sheep.'],1),
+   DR('C. Draw a mud-brick house with a goat outside.',40)),
+  pg('Mehrgarh Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why Mehrgarh is important in our history.',
+   CH('A. True or false? Circle.',[['Mehrgarh is older than Mohenjo-daro.',0],['Mehrgarh is near the Bolan Pass.',0],['Farmers had to move every day.',1],['Digging at Mehrgarh began in 1974.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "People at Mehrgarh hunted with guns."',1],['Bilal says: "Farming let people stay in one place."',0],['Zara says: "Mehrgarh is in Sindh."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['barley','wheat','plastic'],2],['',['goat','sheep','tiger'],2],['',['mud brick','clay pot','mobile phone'],2]]),
+   WP('D. Solve.',['A farmer planted 4 rows with 9 seeds in each row. That is {{36}} seeds.']),
+   WR('E. Why did farming help villages grow bigger?',[L])),
+  pg('Topic Test: Mehrgarh (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Mehrgarh.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Mehrgarh is in Balochistan.',0],['People at Mehrgarh grew barley.',0],['Mehrgarh is about 100 years old.',1],['They lived in mud-brick houses.',0],['They kept lions as pets.',1]],TF),
+   BK(['Bolan Pass','barley','mud bricks','archaeologists','goats']),
+   F('2. Use the words in the box. (5 marks)',['Mehrgarh is near the {{Bolan Pass}}.','A crop grown there was {{barley}}.','Houses were made of {{mud bricks}}.','{{Archaeologists}} dig to find old things.','Farmers kept {{goats}} and sheep.'],1)),
+  pg('Topic Test: Mehrgarh (2)','Add up your marks from both pages.','Check how life changed with farming.',
+   MA('3. Match. (4 marks)',['hunter','farmer','archaeologist','timeline'],['chases wild animals','grows crops','digs up old things','shows events in order']),
+   SO('4. Sort. Hunter or farmer? (3 marks)',['hunter','farmer'],['moves to find food','stores grain','plants seeds'],[0,1,1]),
+   WP('5. Solve. (2 marks)',['3 houses with 4 people in each house is {{12}} people.','8 goats and 7 sheep make {{15}} animals.']),
+   WR('6. Write one thing that farmers at Mehrgarh grew or kept. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Mehrgarh','Keep this mat on the table. Read the words together.','Know the key words and facts about Mehrgarh.',
+   CN(['mountain','hourglass-done','pick'],'near the <b>Bolan Pass</b>, <b>Balochistan</b> · about <b>9,000 years ago</b> · older than <b>Mohenjo-daro</b> · digging began in <b>1974</b>','Where and when'),
+   CN(['sheaf-of-rice','goat','brick'],'crops: <b>wheat</b>, <b>barley</b> · animals: <b>goats</b>, <b>sheep</b>, <b>cattle</b> · homes: <b>mud bricks</b> · <b>beads</b> of shell and stone','Life at Mehrgarh'),
+   CY('From hunters to a village',[['deer','hunting'],['seedling','planting seeds'],['goat','keeping animals'],['house','building a village']]),
+   BK(['Mehrgarh','Balochistan','Bolan Pass','farmer','hunter','barley','wheat','mud brick','archaeologist','village']),
+   DR('Draw the Mehrgarh village.',65))]);
+
+ /* ---- Topic 7: Ancient Rome ---- */
+ mo(19,'Roman Facts',
+  CN(['classical-building','stadium','shield'],'<b>Rome</b> is a city in <b>Italy</b> on the <b>River Tiber</b>. About <b>2,000 years ago</b> it ruled a huge empire around the <b>Mediterranean Sea</b>. Rome was ruled by <b>emperors</b>, such as <b>Augustus</b>. Roman soldiers carried big <b>shields</b>. The <b>Colosseum</b> could hold about <b>50,000</b> people.','The Roman Empire'),
+  CH('B. True or false? Circle.',[['Rome is in Italy.',0],['Romans spoke Urdu.',1],['Rome was ruled by emperors.',0],['The Colosseum was a big arena.',0]],TF),
+  WP('C. Solve.',['A road was 100 km long. Romans built 25 km more. Now it is {{125}} km long.']));
+ mo(20,'Rome Today',
+  CN(['spiral-calendar','writing-hand','bridge-at-night'],'Romans counted with letters: <b>I</b> = 1, <b>V</b> = 5, <b>X</b> = 10, <b>L</b> = 50, <b>C</b> = 100. Many English words come from <b>Latin</b>, like <b>aqua</b> (water). The months <b>July</b> and <b>August</b> are named after <b>Julius Caesar</b> and <b>Augustus</b>.','Roman ideas we still use'),
+  F('B. Write the number.',['III = {{3}}','VI = {{6}}','IX = {{9}}','XII = {{12}}','XX = {{20}}','XV = {{15}}'],3),
+  CH('C. Circle the Roman number.',[['7',['VII','XI'],0],['11',['XI','IX'],0],['4',['IV','VI'],0]]),
+  WR('D. Where can you see Roman numbers today? Name one place.',[L]));
+ mo(21,'Design an Arch',
+  CN(['bridge-at-night','brick','potable-water'],'An <b>arch</b> is a curved shape made of stones. The middle stone at the top is the <b>keystone</b>. It locks the others in place, so the arch is very strong. Romans used arches for <b>bridges</b>, gates and <b>aqueducts</b>.','Strong Roman arches'),
+  F('B. Fill in.',['The top stone of an arch is the {{keystone}}.','Aqueducts carried {{water}} to cities.'],1),
+  WP('C. Solve.',['An aqueduct had 3 rows of 8 arches. That is {{24}} arches.']));
+ addPages(S,'Ancient Rome',[
+  pg('Ancient Rome Warm-up ★','Start here if this topic is new. Find Italy on a world map.','Say where Rome is and name two Roman ideas.',
+   CN(['classical-building','stadium','bridge-at-night'],'<b>Rome</b> is a city in <b>Italy</b>. Long ago the Romans built <b>roads</b>, <b>bridges</b> and a giant arena called the <b>Colosseum</b>. They spoke <b>Latin</b>.','Ancient Rome'),
+   CP('A. Did the Romans have it? Circle yes or no.',[['bridge-at-night','stone bridges',0],['stadium','a big arena',0],['laptop','laptops',1],['shield','shields',0],['airplane','aeroplanes',1],['horse','horses',0]],YN),
+   BK(['Italy','roads','Latin']),
+   F('B. Use the words in the box.',['Rome is in {{Italy}}.','Romans built long, straight {{roads}}.','Romans spoke {{Latin}}.'],1),
+   DR('C. Draw a Roman soldier with a shield.',40)),
+  pg('Ancient Rome Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how Roman ideas are still used today.',
+   CH('A. True or false? Circle.',[['X is 10 in Roman numbers.',0],['August is named after Augustus.',0],['The keystone is at the bottom of an arch.',1],['Aqueducts carried water.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "IV is six."',1],['Hina says: "Many English words come from Latin."',0],['Omar says: "Rome is in Egypt."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['I','V','X','7'],3],['',['Colosseum','aqueduct','arch','Minar-e-Pakistan'],3],['',['Augustus','Julius Caesar','Akbar'],2]]),
+   F('D. Work it out. Write the number.',['XI + V = {{16}}','X − III = {{7}}','XX + X = {{30}}'],3),
+   WR('E. Which Roman idea is the most useful today? Why?',[L])),
+  pg('Topic Test: Ancient Rome (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Ancient Rome.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Rome is on the River Tiber.',0],['Romans built aqueducts.',0],['Romans had mobile phones.',1],['The Colosseum was a huge arena.',0],['Romans spoke Chinese.',1]],TF),
+   BK(['Italy','emperors','keystone','Latin','July']),
+   F('2. Use the words in the box. (5 marks)',['Rome is a city in {{Italy}}.','Rome was ruled by {{emperors}}.','The {{keystone}} holds an arch together.','The Romans spoke {{Latin}}.','The month {{July}} is named after Julius Caesar.'],1)),
+  pg('Topic Test: Ancient Rome (2)','Add up your marks from both pages.','Check Roman numbers and Roman ideas.',
+   MA('3. Match. (4 marks)',['aqueduct','Colosseum','arch','road'],['carried water','a big arena','a strong curved shape','long and straight']),
+   F('4. Write the number. (3 marks)',['V = {{5}}','VIII = {{8}}','X = {{10}}'],3),
+   WP('5. Solve. (2 marks)',['A soldier walked 20 km a day for 3 days. He walked {{60}} km.','XII children and V more make {{17}} children.']),
+   WR('6. Write one Roman idea we still use today. (1 mark)',[L,L]),
+   HOW),
+  pg('Word Mat: Ancient Rome','Keep this mat on the table. Read the words together.','Know the key words and facts about Ancient Rome.',
+   CN(['classical-building','water-wave','crown'],'<b>Rome</b>, <b>Italy</b>, on the <b>River Tiber</b> · about <b>2,000 years ago</b> · ruled by <b>emperors</b> · around the <b>Mediterranean Sea</b>','Where and when'),
+   CN(['stadium','bridge-at-night','writing-hand'],'<b>Colosseum</b>: arena · <b>aqueduct</b>: water bridge · <b>arch</b> and <b>keystone</b> · <b>Latin</b> · Roman numbers: <b>I</b> 1, <b>V</b> 5, <b>X</b> 10, <b>L</b> 50, <b>C</b> 100','Roman ideas'),
+   CY('How water reached Rome',[['mountain','hills'],['potable-water','aqueduct'],['bridge-at-night','arches'],['classical-building','city fountains']]),
+   BK(['Rome','Italy','emperor','Latin','Colosseum','aqueduct','arch','keystone','road','Roman numerals']),
+   DR('Write your age in Roman numbers.',40))]);
+
+ /* ---- Topic 8: The Silk Road ---- */
+ mo(22,'Trade Routes',
+  CN(['camel','desert','snow-capped-mountain'],'The Silk Road began about <b>2,000 years ago</b>. Traders travelled in long lines of camels called <b>caravans</b>. They crossed hot <b>deserts</b> and high <b>mountains</b>. At night they rested at inns called <b>caravanserais</b>. Few traders went all the way. Goods were passed from city to city, like <b>Samarkand</b> and <b>Kashgar</b>.','Life on the road'),
+  CH('B. True or false? Circle.',[['A caravan is a line of camels and traders.',0],['Traders rested at caravanserais.',0],['Every trader went from China to Europe.',1]],TF),
+  WR('C. Why did traders travel together in caravans?',[L]));
+ mo(23,'What Travelled?',
+  CN(['t-shirt','teacup-without-handle','horse'],'From <b>China</b> came <b>silk</b>, <b>tea</b>, <b>paper</b> and fine pots called <b>porcelain</b>. From the west came <b>glass</b>, <b>gold</b>, <b>wool</b> and strong <b>horses</b>. <b>Spices</b> such as pepper came from South Asia. <b>Ideas</b>, stories and new ways of making things travelled too.','Goods and ideas'),
+  CP('B. Did it come from China? Circle yes or no.',[['t-shirt','silk',0],['teacup-without-handle','porcelain cups',0],['horse','strong horses',1],['gem-stone','glass beads',1]],YN),
+  WP('C. Solve.',['A caravan had 5 rows of 6 camels. That is {{30}} camels.']));
+ mo(24,"Trader's Diary",
+  CN(['camel','snow-capped-mountain','motorway'],'Some Silk Road routes passed through <b>Gandhara</b> and <b>Taxila</b> in today\'s Pakistan. Today the <b>Karakoram Highway</b> joins Pakistan and China at the <b>Khunjerab Pass</b>, one of the highest border crossings in the world. Trucks now carry goods where camels once walked.','The Silk Road and Pakistan'),
+  SO('B. Sort. Silk Road long ago or today?',['long ago','today'],['camel caravan','truck','caravanserai','highway hotel'],[0,1,0,1]),
+  WP('C. Solve.',['A caravan walked 30 km a day. In 5 days it walked {{150}} km.','A truck carries 40 boxes. 3 trucks carry {{120}} boxes.']));
+ addPages(S,'The Silk Road',[
+  pg('The Silk Road Warm-up ★','Start here if this topic is new. Find China and Pakistan on a map.','Say what the Silk Road was and name two things traders carried.',
+   CN(['camel','t-shirt','world-map'],'The <b>Silk Road</b> was a set of long trade routes. It joined <b>China</b> to lands far to the west. Traders rode <b>camels</b> and carried <b>silk</b>, <b>spices</b> and <b>paper</b>.','The Silk Road'),
+   CP('A. Did it travel on the Silk Road? Circle yes or no.',[['t-shirt','silk',0],['hot-pepper','spices',0],['mobile-phone','mobile phones',1],['roll-of-paper','paper',0],['television','televisions',1],['teapot','tea',0]],YN),
+   BK(['China','camels','silk']),
+   F('B. Use the words in the box.',['The Silk Road started in {{China}}.','Traders rode {{camels}}.','Soft cloth from silkworms is {{silk}}.'],1),
+   DR('C. Draw a camel carrying bags of silk.',40)),
+  pg('The Silk Road Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how the Silk Road joined people and ideas.',
+   CH('A. True or false? Circle.',[['The Silk Road was one single road.',1],['Paper travelled west on the Silk Road.',0],['Horses came to China from the west.',0],['The Karakoram Highway is near an old route.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "Traders drove trucks on the old Silk Road."',1],['Bilal says: "Ideas travelled as well as goods."',0],['Zara says: "Caravanserais were inns for traders."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['silk','tea','porcelain','petrol'],3],['',['Samarkand','Kashgar','Taxila','London'],3],['',['camel','horse','donkey','aeroplane'],3]]),
+   WR('D. How is trade today different from the Silk Road?',[L])),
+  pg('Topic Test: The Silk Road (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about the Silk Road.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Silk came from China.',0],['Traders used camels.',0],['The Silk Road was built last year.',1],['Spices travelled on the Silk Road.',0],['Traders flew in aeroplanes.',1]],TF),
+   BK(['caravan','caravanserai','porcelain','Khunjerab','ideas']),
+   F('2. Use the words in the box. (5 marks)',['A line of camels and traders is a {{caravan}}.','Traders rested at a {{caravanserai}}.','Fine Chinese pots are called {{porcelain}}.','The {{Khunjerab}} Pass joins Pakistan and China.','Stories and {{ideas}} travelled too.'],1)),
+  pg('Topic Test: The Silk Road (2)','Add up your marks from both pages.','Check goods, places and journeys on the Silk Road.',
+   MA('3. Match. (4 marks)',['silk','horses','Taxila','Karakoram Highway'],['soft cloth from China','came from the west','an old city in Pakistan','a road to China today']),
+   SO('4. Sort. Long ago or today? (3 marks)',['long ago','today'],['camel caravan','container truck','caravanserai'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['4 camels each carry 5 bags. That is {{20}} bags.','A trader had 50 coins and spent 20. He had {{30}} coins left.']),
+   WR('6. Write one thing that travelled on the Silk Road. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: The Silk Road','Keep this mat on the table. Read the words together.','Know the key words and facts about the Silk Road.',
+   CN(['world-map','camel','snow-capped-mountain'],'began about <b>2,000 years ago</b> · from <b>China</b> to lands in the west · <b>deserts</b> and <b>mountains</b> · <b>Gandhara</b>, <b>Taxila</b> · today the <b>Karakoram Highway</b>','Where and when'),
+   CN(['t-shirt','teacup-without-handle','hot-pepper'],'east to west: <b>silk</b>, <b>tea</b>, <b>paper</b>, <b>porcelain</b> · west to east: <b>horses</b>, <b>glass</b>, <b>gold</b>, <b>wool</b> · <b>spices</b> and <b>ideas</b>','What travelled'),
+   CY('A trader\'s journey',[['camel','load camels'],['desert','cross deserts'],['snow-capped-mountain','climb passes'],['handshake','trade goods']]),
+   BK(['Silk Road','trade','trader','caravan','caravanserai','silk','spices','porcelain','Karakoram','Khunjerab']),
+   DR('Draw your own Silk Road journey.',45))]);
+});

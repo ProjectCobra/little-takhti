@@ -866,19 +866,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g3-history (67 pages)
-- p13 0.26 The Pakistan Movement / Key Events
-- p14 0.35 The Pakistan Movement / 23 March 1940
-- p15 0.33 The Pakistan Movement / Leaders of the Movement
-- p16 0.35 Mehrgarh / The First Farmers
-- p17 0.25 Mehrgarh / Hunters to Farmers
-- p18 0.14 Mehrgarh / Timeline
-- p19 0.26 Ancient Rome / Roman Facts
-- p20 0.25 Ancient Rome / Rome Today
-- p21 0.34 Ancient Rome / Design an Arch
-- p22 0.35 The Silk Road / Trade Routes
-- p23 0.25 The Silk Road / What Travelled?
-- p24 0.15 The Silk Road / Trader's Diary
+## g3-history (55 pages)
 - p25 0.25 Muslim scientists / Who Did What?
 - p26 0.30 Muslim scientists / Al-Biruni in Pakistan
 - p27 0.09 Muslim scientists / Be a Scientist

@@ -4057,3 +4057,215 @@ DEPTH.push(({addPages})=>{const S='g2-social';
    BK(['rule','law','safe','fair','Parliament','Constitution','police','judge']),
    DR('Draw a rule sign for your classroom.',90))]);
 });
+
+/* D87: Grade 2 Social Studies topics 9 to 12. Old pages p25 to p50 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const HU=['helpful','unhelpful'],GS=['goods','services'],LF=['local government','my family'],SS=['saving','spending'],NW=['need','want'];
+
+ /* ---- Topic 9: Helping others ---- */
+ mo(25,'Ways to Help',
+  CN(['handshake','red-heart','wrapped-gift'],'We can <b>help</b> others with our <b>time</b>, our <b>things</b> and our <b>kind words</b>. Helping does not need money. A smile, a share or a hand with a job can make someone\'s day better.','Helping others'),
+  CP('B. Helpful or unhelpful? Circle.',[['old-woman','holding the door for Nani',0],['books','sharing a book with a new friend',0],['crying-face','laughing when someone falls',1],['broom','helping to sweep the classroom',0],['wastebasket','dropping litter on the floor',1],['teddy-bear','giving old toys to children in need',0]],HU));
+ mo(26,'Abdul Sattar Edhi',
+  CN(['ambulance','house','bread'],'Abdul Sattar Edhi was born in <b>1928</b> and died in <b>2016</b>. He lived in <b>Karachi</b>. He started the <b>Edhi Foundation</b>, which runs ambulances all over Pakistan, homes for children with no parents, and food for the poor. You can call an Edhi ambulance on <b>115</b>.','A great helper'),
+  CH('B. True or false? Circle.',[['Edhi helped poor people.',0],['Edhi lived a life of fancy cars and big houses.',1],['The Edhi Foundation runs ambulances.',0],['Edhi lived in Karachi.',0],['We can only help others if we are rich.',1]],TF));
+ mo(27,'My Helping Plan',
+  CN(['house','school','houses'],'We can help <b>at home</b> (set the table, fold clothes), <b>at school</b> (share, tidy up, help a new child) and <b>in our street</b> (greet elders, keep it clean, give to people in need).','Places to help'),
+  SO('A. Where can you do it?',['at home','at school','in my street'],['fold the clothes','help a new classmate','carry bags for an elder','water the plants','tidy the book corner','pick up litter outside'],[0,1,2,0,1,2]),
+  WP('B. Solve.',['Class 2 collected 25 old books and 18 old toys for a children\'s home. They gave {{43}} things.','Zara helped her mother for 10 minutes every day for 6 days. She helped for {{60}} minutes.','There were 30 food packs. The children gave away 22. {{8}} packs were left.']));
+ addPages(S,'Helping others',[
+  pg('Helping Others Warm-up ★','Start here if this topic is new. Talk about the ways your family helps others.','Say ways we can help other people.',
+   CN(['handshake','red-heart'],'We <b>help</b> when we share, when we are kind and when we do a job for someone.','Helping'),
+   CP('A. Helpful or unhelpful? Circle.',[['bread','sharing my lunch',0],['old-man','helping Dada with his bag',0],['pouting-face','pushing in the line',1],['broom','sweeping the floor',0],['thumbs-down','saying unkind words',1],['teddy-bear','sharing my toys',0]],HU),
+   BK(['share','kind','help','smile']),
+   F('B. Use the words in the box.',['I {{share}} my crayons.','I say {{kind}} words.','I {{help}} my mother cook.','A {{smile}} makes people happy.'],1),
+   DR('Draw something you can share.',60)),
+  pg('Helping Others Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why helping matters and choose good ways to help.',
+   CH('A. True or false? Circle.',[['Helping does not always need money.',0],['Edhi started a big ambulance service.',0],['We should only help our friends.',1],['Giving our time is a way to help.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Only grown-ups can help others."',1],['Hira says: "I can help a new child find the library."',0],['Omar says: "Edhi helped people only in one street."',1]],YN),
+   MA('C. Match the problem to the best help.',['a friend has no pencil','a classmate fell down','an old man cannot cross the road','a family lost their home in a flood'],['lend a pencil','help them up and call the teacher','ask a grown-up to help him cross','give food and clothes']),
+   WR('D. Your class wants to help a children\'s home. Write a plan with two steps.',['1. ____________________________________','2. ____________________________________'])),
+  pg('Topic Test: Helping Others (1)','A grown-up reads the instructions and marks the test out of 20.','Check helpful acts.',
+   SC(20,10,16),
+   CP('1. Helpful or unhelpful? Circle. (6 marks)',[['handshake','making a new friend feel welcome',0],['crying-face','teasing a child who is sad',1],['wrapped-gift','giving clothes to the needy',0],['broom','cleaning up after a party',0],['wastebasket','throwing rubbish on the road',1],['old-woman','reading to Nani',0]],HU),
+   BK(['help','volunteer','kind','share']),
+   F('2. Use the words in the box. (4 marks)',['Someone who helps for free is a {{volunteer}}.','To give part of what we have is to {{share}}.','Saying nice things is being {{kind}}.','We {{help}} when we do a job for someone.'],1)),
+  pg('Topic Test: Helping Others (2)','Add up your marks from both pages.','Check what you know about Edhi and helping.',
+   F('3. Fill in about Edhi. (4 marks)',['Edhi lived in the city of {{Karachi}}.','He started the Edhi {{Foundation}}.','His service has many {{ambulances}}.','He lived a {{simple}} life.'],1),
+   SO('4. Where can you help? (3 marks)',['at home','at school','in my street'],['lay the table','help a new child','greet the neighbours'],[0,1,2]),
+   CH('5. True or false? Circle. (3 marks)',[['Time and kind words are ways to help.',0],['We should laugh at people who need help.',1],['Helping makes people feel happy.',0]],TF),
+   DR('Draw yourself helping at home. (no marks)',60),
+   HOW),
+  pg('Word Mat: Helping Others','Keep this mat on the table. Read the words together.','Know the key words about helping others.',
+   CN(['house','school','houses'],'<b>home</b>: set the table, fold clothes · <b>school</b>: share, tidy up, help a new child · <b>street</b>: greet elders, keep it clean','Places to help'),
+   CN(['ambulance','house','bread'],'Abdul Sattar Edhi (1928 to 2016) · Karachi · Edhi Foundation · ambulances · homes for children · food for the poor · call 115','A great helper'),
+   CN(['alarm-clock','red-heart','wrapped-gift'],'<b>time</b>: help with a job · <b>things</b>: give clothes, books, toys · <b>words</b>: say thank you, say well done','Ways to help'),
+   NO('Helping does not need money. A <b>volunteer</b> helps for free. When many people give a little, a lot gets done.'),
+   BK(['help','share','kind','volunteer','needy','give','care','thank you']),
+   DR('Draw a helper in your town.',90))]);
+
+ /* ---- Topic 10: Goods and services ---- */
+ mo(28,'Goods or Services?',
+  CN(['bread','running-shoe','health-worker','mechanic'],'<b>Goods</b> are things we can buy, touch and take home, like bread, shoes and books. <b>Services</b> are jobs people do for us, like a doctor checking us, a teacher teaching us or a mechanic fixing a car.','Goods and services'),
+  CP('B. Goods or service? Circle.',[['red-apple','apples',0],['firefighter','putting out a fire',1],['bus','a bus ride to school',1]],GS));
+ mo(29,'At the Bazaar',
+  CN(['convenience-store','shopping-bags','basket'],'A <b>bazaar</b> is a market street with many shops and stalls. Each shop sells its own kind of goods. Some shops also give a service, like the barber and the tailor.','The bazaar'),
+  CP('B. Which shop would you go to? Circle.',[['pill','medicine for a cough',1],['bread','a loaf of bread',0],['notebook','a new copy for school',2],['cookie','biscuits for tea',0],['adhesive-bandage','plasters',1],['pencil','pencils and rubbers',2]],['bakery','pharmacy','bookshop']));
+ mo(30,'Buyers and Sellers',
+  CN(['shopping-cart','coin','receipt'],'The <b>buyer</b> wants goods. The <b>seller</b> has goods to sell. The buyer pays <b>money</b> and gets the goods. The seller may give back <b>change</b> and a <b>receipt</b>.','Buying and selling'),
+  CH('B. Buyer or seller? Circle.',[['Ammi pays for vegetables.',0],['The shopkeeper puts eggs in a bag.',1],['Sara gives Rs 50 for a pen.',0],['The baker counts out the change.',1]],['buyer','seller']),
+  WP('C. Solve.',['A pen costs Rs 30. Sara pays Rs 50. Her change is Rs {{20}}.','A seller has 20 kites. He sells 12. He has {{8}} kites left.']));
+ addPages(S,'Goods and services',[
+  pg('Goods and Services Warm-up ★','Start here if this topic is new. Look at things at home and name the goods.','Tell goods and services apart.',
+   CN(['bread','health-worker'],'<b>Goods</b> are <b>things</b> we buy. <b>Services</b> are <b>jobs</b> people do for us.','Things and jobs'),
+   CP('A. Goods or service? Circle.',[['bread','bread',0],['teacher','teaching',1],['running-shoe','shoes',0],['health-worker','a check-up',1],['books','books',0],['mechanic','fixing a car',1]],GS),
+   BK(['buy','sell','shop','money']),
+   F('B. Use the words in the box.',['We {{buy}} things at a shop.','A shopkeeper likes to {{sell}} things.','We pay with {{money}}.','A baker has a bread {{shop}}.'],1),
+   DR('Draw something you can buy.',80)),
+  pg('Goods and Services Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain goods, services, buyers and sellers.',
+   CH('A. True or false? Circle.',[['A haircut is a service.',0],['A football is a service.',1],['A seller can also be a buyer at another shop.',0],['Services cannot be touched and taken home.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "A doctor sells goods."',1],['Sana says: "Sialkot makes footballs that go all over the world."',0],['Zain says: "The buyer gets the money."',1]],YN),
+   SO('C. Sort the jobs.',['makes goods','gives a service'],['baker','postman','farmer','nurse','potter','bus driver'],[0,1,0,1,0,1]),
+   WP('D. Solve.',['A barber gives 8 haircuts in the morning and 7 in the evening. He gives {{15}} haircuts.'])),
+  pg('Topic Test: Goods and Services (1)','A grown-up reads the instructions and marks the test out of 20.','Check goods and services.',
+   SC(20,10,16),
+   CP('1. Goods or service? Circle. (6 marks)',[['red-apple','apples',0],['firefighter','putting out a fire',1],['t-shirt','a shirt',0],['teacher','teaching',1],['soccer-ball','a football',0],['police-officer','keeping us safe',1]],GS),
+   BK(['goods','services','buyer','seller']),
+   F('2. Use the words in the box. (4 marks)',['Things we buy are {{goods}}.','Jobs people do for us are {{services}}.','The person who pays is the {{buyer}}.','The person who sells is the {{seller}}.'],1)),
+  pg('Topic Test: Goods and Services (2)','Add up your marks from both pages.','Check shops, buying and selling.',
+   MA('3. Match the shop to what it sells. (4 marks)',['bakery','pharmacy','bookshop','shoe shop'],['bread and cake','medicine','copies and books','sandals and shoes']),
+   WP('4. Solve. (3 marks)',['A book costs Rs 70. Ali pays Rs 100. His change is Rs {{30}}.','2 pencils cost Rs 15 each. Together they cost Rs {{30}}.','A seller has 40 eggs. He sells 25. {{15}} are left.']),
+   CH('5. True or false? Circle. (3 marks)',[['A bus ride is a service.',0],['Bread is a service.',1],['A bazaar has many shops.',0]],TF),
+   HOW),
+  pg('Word Mat: Goods and Services','Keep this mat on the table. Read the words together.','Know the key words about goods and services.',
+   CN(['bread','running-shoe','books','red-apple'],'bread · fruit · shoes · clothes · books · toys · footballs from Sialkot','Goods: things we buy'),
+   CN(['health-worker','teacher','mechanic','firefighter'],'doctor · nurse · teacher · mechanic · barber · postman · bus driver · firefighter','Services: jobs people do'),
+   CN(['shopping-cart','coin','receipt'],'buyer pays money → seller gives goods → change and receipt','Buying and selling'),
+   NO('A <b>bazaar</b> has many shops: bakery, pharmacy, bookshop, fruit stall, shoe shop. Every job is valuable, whether it makes goods or gives a service.'),
+   BK(['goods','services','buyer','seller','price','change','bazaar','receipt']),
+   DR('Draw a shop and what it sells.',90))]);
+
+ /* ---- Topic 11: Our local government ---- */
+ mo(31,'Who Looks After Our Town?',
+  CN(['classical-building','office-building','houses'],'<b>National</b> government runs the whole country from Islamabad. <b>Provincial</b> government runs a province, like Punjab or Sindh. <b>Local</b> government runs a town, city or village.','Three levels'),
+  CH('B. Which level looks after it? Circle.',[['the whole of Pakistan',0],['the province of Sindh',1],['the park in our town',2],['street lights in our village',2]],['national','provincial','local']));
+ mo(32,'Local Services',
+  CN(['fire-engine','ambulance','potable-water'],'Local services help us every day. Bins are emptied, roads are mended, taps get clean water and street lights come on at night. In an emergency, the <b>fire brigade</b> and ambulances like <b>Rescue 1122</b> come to help.','Services near us'),
+  MA('B. Match the problem to the service.',['a fire in a shop','rubbish on the street','a dark street at night','a hole in the road'],['the fire brigade','rubbish collection','street lights','road repair']),
+  CH('C. True or false? Circle.',[['Rescue 1122 helps in an emergency.',0],['Parks are only for grown-ups.',1]],TF));
+ mo(33,'Our Leaders',
+  CH('B. Who is it? Circle.',[['leads a big city',0],['speaks for the people of a small area',1],['chooses leaders by voting',2]],['mayor','councillor','the people']),
+  WR('C. If you were a councillor, what would you ask for first?',['I would ask for ______________________________.','because ______________________________.']));
+ mo(34,'How Voting Works',
+  NO('In Pakistan you must be <b>18 years</b> or older to vote. Each voter shows their <b>ID card</b> and votes in <b>secret</b>. The <b>Election Commission of Pakistan</b> makes sure elections are fair.'),
+  CH('B. True or false? Circle.',[['Children of 7 can vote.',1],['Votes are counted after the voting ends.',0],['The person with the most votes wins.',0]],TF));
+ mo(35,'Who Should Fix It?',
+  CN(['construction-worker','wastebasket','light-bulb'],'Some problems are for <b>our family</b> to fix at home. Problems in <b>shared places</b>, like roads, parks and street lights, are for the <b>local government</b>. We can tell them about it.','Whose job is it?'),
+  CP('B. Who should fix it? Circle.',[['construction','a broken road',0],['bed','an unmade bed',1],['playground-slide','a broken park slide',0]],LF));
+ mo(36,'Paying for Services',
+  CH('B. True or false? Circle.',[['Taxes help pay for roads and parks.',0],['Services are free to make.',1],['Shops and families pay bills and taxes.',0]],TF));
+ mo(37,'Helping Our Town',
+  CN(['litter-in-bin-sign','seedling','potable-water'],'Good <b>citizens</b> help the local government. They use bins, save water, look after parks and tell the council when something is broken.','Good citizens'),
+  CH('B. Good citizen or not? Circle.',[['Drawing on a public wall',1],['Switching off the tap after washing',0],['Picking up a wrapper in the park',0],['Breaking branches off a young tree',1],['Waiting for the bin lorry with the rubbish bag',0]],['good citizen','not good']));
+ mo(38,'The Council Meeting',
+  CN(['busts-in-silhouette','speech-balloon','ballot-box-with-ballot'],'At a <b>council meeting</b> the councillors listen to people, talk about each problem and <b>vote</b> on what to do first. Money is limited, so they must choose.','Making choices'),
+  CH('B. Circle the right answer.',[['Who meets every month?',['the councillors','the children'],0],['Why did the park lights come first?',['children play there in the evening','they were cheap'],0],['What will come next month?',['the water pump','a new school'],0]]));
+ mo(39,'A Letter to the Councillor',
+  CH('B. Polite or not polite? Circle.',[['Dear Councillor,',0],['Fix it now or else!',1],['Please could you help us?',0],['Thank you for reading my letter.',0],['You never do anything.',1]],['polite','not polite']),
+  MA('C. Match the part of the letter.',['Dear Councillor,','The street light is broken.','Please send someone to fix it.','Thank you, Ali'],['greeting','the problem','what you would like','ending']));
+ mo(40,'If I Were Mayor',
+  CN(['cityscape','trophy','handshake'],'A <b>mayor</b> leads a big city. A good mayor listens to people, plans services, uses money carefully and is fair to everyone.','A good mayor'),
+  CH('B. Is this a good idea for a mayor? Circle yes or no.',[['Listen to what people need.',0],['Spend all the money on one party.',1],['Plant more trees.',0],['Help only friends.',1]],YN));
+ addPages(S,'Our local government',[
+  pg('Local Government Warm-up ★','Start here if this topic is new. Walk down your street and spot bins, lights and roads.','Name local services.',
+   CN(['light-bulb','wastebasket','national-park'],'The <b>local government</b> looks after our town. It gives us <b>services</b>: street lights, rubbish collection, roads, parks and clean water.','Local services'),
+   FP('A. Name the service.',[['light-bulb','street {{lights}}'],['wastebasket','collecting {{rubbish}}'],['national-park','a public {{park}}'],['potable-water','clean {{water}}'],['construction','mending {{roads}}'],['fire-engine','the {{fire}} brigade']],3),
+   BK(['vote','mayor','town','help']),
+   F('B. Use the words in the box.',['The local government looks after our {{town}}.','A big city has a {{mayor}}.','Grown-ups {{vote}} to choose leaders.','I can {{help}} by using the bin.'],1)),
+  pg('Local Government Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain local government, voting and taxes.',
+   CH('A. True or false? Circle.',[['Pakistan has three levels of government.',0],['A mayor runs the whole country.',1],['Taxes pay for services.',0],['Voting is done in secret.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "The Prime Minister fixes every street light."',1],['Hira says: "We can write to a councillor about a problem."',0],['Omar says: "Children vote for the mayor."',1]],YN),
+   CY('C. Put the voting steps in order. Fill in.',[['identification-card','Show your {{ID card}}'],['ballot-box-with-ballot','Put your vote in the {{box}}'],['input-numbers','The votes are {{counted}}'],['trophy','The winner is {{announced}}']])),
+  pg('Topic Test: Our Local Government (1)','A grown-up reads the instructions and marks the test out of 20.','Check local services and who fixes what.',
+   SC(20,10,16),
+   CP('1. Who should fix it? Circle. (6 marks)',[['construction','a hole in the road',0],['bed','a messy bed',1],['light-bulb','a broken street light',0],['teddy-bear','a torn toy',1],['wastebasket','rubbish piling up in the street',0],['door','a stuck kitchen cupboard',1]],LF),
+   BK(['councillor','mayor','taxes','vote']),
+   F('2. Use the words in the box. (4 marks)',['A big city is led by a {{mayor}}.','A {{councillor}} speaks for a small area.','People pay {{taxes}} for services.','Grown-ups {{vote}} to choose leaders.'],1)),
+  pg('Topic Test: Our Local Government (2)','Add up your marks from both pages.','Check voting, leaders and good citizens.',
+   CH('3. Which level? Circle. (3 marks)',[['the whole of Pakistan',0],['Punjab',1],['our town park',2]],['national','provincial','local']),
+   MA('4. Match. (4 marks)',['Rescue 1122','fire brigade','rubbish collection','Election Commission'],['helps in an emergency','puts out fires','empties the bins','makes sure elections are fair']),
+   CH('5. True or false? Circle. (3 marks)',[['You must be 18 or older to vote in Pakistan.',0],['Good citizens draw on public walls.',1],['We can tell the council about a problem.',0]],TF),
+   HOW),
+  pg('Word Mat: Our Local Government','Keep this mat on the table. Read the words together.','Know the key words about local government.',
+   CN(['classical-building','office-building','houses'],'<b>national</b>: the whole country · <b>provincial</b>: a province, like Punjab or Sindh · <b>local</b>: a town, city or village','Three levels of government'),
+   CN(['light-bulb','wastebasket','potable-water','fire-engine'],'street lights · rubbish collection · clean water · roads · parks · fire brigade · Rescue 1122','Local services'),
+   CN(['ballot-box-with-ballot','identification-card','trophy'],'18 or older · ID card · secret vote · votes counted · most votes wins · Election Commission','Voting'),
+   NO('<b>Leaders</b>: a <b>mayor</b> leads a big city, <b>councillors</b> speak for a union council. <b>Taxes</b> pay for services. <b>Good citizens</b> use bins, save water and report problems politely.'),
+   BK(['government','council','councillor','mayor','vote','taxes','service','citizen']),
+   DR('Draw one service in your town.',90))]);
+
+ /* ---- Topic 12: Money and saving ---- */
+ mo(41,'Our Money',
+  CN(['bank','coin'],'Long ago people <b>swapped</b> things, like wheat for a goat. This is called <b>barter</b>. Money made buying easier. Our notes show <b>Quaid-e-Azam Muhammad Ali Jinnah</b>. 100 paisa make 1 rupee.','Before money'),
+  CH('B. Circle the right answer.',[['Our money is called the',['rupee','dollar'],0],['Our notes show',['Quaid-e-Azam','a cricket player'],0],['Swapping things is called',['barter','saving'],0],['Our money comes from the',['State Bank of Pakistan','post office'],0]]));
+ mo(42,'Coins and Notes',
+  CN(['coin','money-bag'],'Our coins are <b>Rs 1, Rs 2, Rs 5</b> and <b>Rs 10</b>. Our notes go from Rs 10 up to <b>Rs 5000</b>. Bigger numbers buy more.','Coins and notes'),
+  CH('B. Which is worth more? Circle.',[['Rs 5 or Rs 50',['Rs 5','Rs 50'],1],['Rs 500 or Rs 100',['Rs 500','Rs 100'],0],['five Rs 1 coins or one Rs 10 coin',['five Rs 1 coins','one Rs 10 coin'],1]]));
+ mo(43,'Needs and Wants',
+  CP('B. Need or want? Circle.',[['house','a home',0],['video-game','a video game',1],['potable-water','clean water',0],['lollipop','a lollipop',1],['coat','a warm coat in winter',0],['kite','a new kite',1]],NW));
+ mo(44,'Saving or Spending?',
+  CN(['money-bag','shopping-bags'],'When we <b>save</b>, we keep money for later. When we <b>spend</b>, we use money to buy things. It is good to save some and spend some, and to spend on <b>needs</b> before <b>wants</b>.','Save and spend'),
+  CH('B. Saving or spending? Circle.',[['Hira puts Rs 20 in her money box.',0],['Ali buys a comic.',1],['Ammi keeps money in the bank.',0],['Zain pays for a bus ticket.',1]],SS),
+  WP('C. Solve.',['Sara saves Rs 10 a day for 7 days. She saves Rs {{70}}.','Bilal had Rs 90 and spent Rs 40. He saved Rs {{50}}.']));
+ mo(45,'The Bank',
+  CH('B. True or false? Circle.',[['A bank keeps money safe.',0],['To deposit is to take money out.',1],['The State Bank of Pakistan is in Karachi.',0],['Money in a bank can be stolen easily from under a bed.',1]],TF),
+  MA('C. Match.',['deposit','withdraw','bank card','cashier'],['put money in','take money out','a card to pay with','the person at the bank counter']));
+ mo(46,'My Saving Goal',
+  CN(['bullseye','calendar','money-bag'],'A <b>saving goal</b> is something you save up for. Find the <b>price</b>, save the same amount each <b>week</b> and count how many weeks you need.','Saving up'),
+  WP('B. How many weeks?',['A book costs Rs 100. Saving Rs 20 a week takes {{5}} weeks.','A ball costs Rs 60. Saving Rs 10 a week takes {{6}} weeks.']),
+  WR('C. My goal.',['I want to save for ______________. It costs Rs ______.']));
+ mo(47,'Money Problems',
+  CN(['coin','receipt'],'To find <b>change</b>, take the price away from the money you pay. To find the <b>total</b>, add the prices together.','Total and change'),
+  WP('B. Solve.',['A juice costs Rs 40. Ali pays Rs 50. His change is Rs {{10}}.','A pen is Rs 25 and a copy is Rs 35. Together they cost Rs {{60}}.','Mama has Rs 500. She buys fruit for Rs 230. She has Rs {{270}} left.','4 samosas cost Rs 20 each. They cost Rs {{80}}.']));
+ mo(48,'The School Fair',
+  CN(['balloon','cup-with-straw','open-book'],'A <b>budget</b> is a plan for spending. Before we buy, we add up the prices and check we have <b>enough</b> money.','A budget'),
+  CH('B. Can Zain buy it with Rs 100? Circle yes or no.',[['two storybooks',1],['juice and two samosas',0],['three juices',0],['a storybook and two balloons',0],['a storybook and two juices',1]],YN),
+  WR('C. Plan your own Rs 100 at the fair.',['I will buy ______________________ for Rs ______.','I will have Rs ______ left.']));
+ mo(49,'Good Money Habits',
+  CN(['money-bag','locked','check-mark-button'],'Good habits: <b>save</b> a little each week, keep money in a <b>safe place</b>, check your <b>change</b>, buy <b>needs</b> first, and <b>share</b> with people in need.','Money habits'),
+  CP('B. Good habit or not? Circle.',[['money-bag','saving some pocket money',0],['money-with-wings','wasting money on things we do not need',1],['locked','keeping money locked away safely',0],['candy','spending it all on sweets',1],['receipt','checking the change',0],['wrapped-gift','giving some to charity',0]],['good habit','not good']));
+ mo(50,'My Money Box',
+  CH('A. True or false? Circle.',[['A money box helps us save.',0],['We should open it every day to buy sweets.',1],['Counting our savings shows how much we have.',0]],TF),
+  WP('B. Solve.',['Zain puts Rs 10 in his money box every day for 9 days. He has Rs {{90}}.','A money box has Rs 120. Sara adds Rs 30. Now it has Rs {{150}}.']));
+ addPages(S,'Money and saving',[
+  pg('Money and Saving Warm-up ★','Start here if this topic is new. Look at some real coins and notes together.','Know our money and tell needs from wants.',
+   CN(['coin','money-bag'],'Our money is the <b>rupee</b>. We have <b>coins</b> and <b>notes</b>. We use money to buy things and we <b>save</b> some for later.','Our money'),
+   CP('A. Need or want? Circle.',[['bread','food',0],['video-game','a video game',1],['potable-water','water',0],['candy','sweets',1],['coat','warm clothes',0],['teddy-bear','a new teddy',1]],NW),
+   BK(['rupee','coin','note','save']),
+   F('B. Use the words in the box.',['Our money is the {{rupee}}.','Rs 5 is a {{coin}}.','Rs 100 is a {{note}}.','I {{save}} money in my money box.'],1)),
+  pg('Money and Saving Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about money, saving and budgets.',
+   CH('A. True or false? Circle.',[['More coins always means more money.',1],['One Rs 100 note is worth more than five Rs 10 coins.',0],['A budget is a plan for spending.',0],['Wants are more important than needs.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Rs 50 + Rs 50 = Rs 100."',0],['Hira says: "To withdraw is to put money in the bank."',1]],YN),
+   WP('C. Solve.',['A cricket bat costs Rs 300. Zain saves Rs 50 a week. He needs {{6}} weeks.','Sara has Rs 200. She buys a book for Rs 120 and a pen for Rs 30. She has Rs {{50}} left.']),
+   WR('D. You get Rs 100 for Eid. How much will you save and how much will you spend? Why?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Money and Saving (1)','A grown-up reads the instructions and marks the test out of 20.','Check our money, needs and wants.',
+   SC(20,10,16),
+   CP('1. Need or want? Circle. (6 marks)',[['house','a home',0],['lollipop','a lollipop',1],['potable-water','clean water',0],['video-game','a video game',1],['bread','bread',0],['kite','a kite',1]],NW),
+   BK(['rupee','bank','deposit','withdraw']),
+   F('2. Use the words in the box. (4 marks)',['Pakistan\'s money is the {{rupee}}.','A {{bank}} keeps money safe.','To put money in the bank is to {{deposit}} it.','To take it out is to {{withdraw}} it.'],1)),
+  pg('Topic Test: Money and Saving (2)','Add up your marks from both pages.','Check money sums, saving and habits.',
+   WP('3. Solve. (4 marks)',['Rs 50 + Rs 20 + Rs 10 = Rs {{80}}','A toy costs Rs 70. Ali pays Rs 100. His change is Rs {{30}}.','Hira saves Rs 15 a week for 4 weeks. She saves Rs {{60}}.','A ball costs Rs 90. Sana has Rs 50. She needs Rs {{40}} more.']),
+   CH('4. Saving or spending? Circle. (3 marks)',[['putting coins in a money box',0],['buying a comic',1],['keeping money in the bank',0]],SS),
+   CH('5. Good habit or not? Circle. (3 marks)',[['Check your change.',['good habit','not good'],0],['Spend everything at once.',['good habit','not good'],1],['Keep money in a safe place.',['good habit','not good'],0]]),
+   HOW),
+  pg('Word Mat: Money and Saving','Keep this mat on the table. Read the words together.','Know the key words about money and saving.',
+   CN(['coin','money-bag'],'coins: Rs 1 · Rs 2 · Rs 5 · Rs 10 &nbsp; notes: Rs 10 · Rs 20 · Rs 50 · Rs 100 · Rs 500 · Rs 1000 · Rs 5000','Pakistani money'),
+   CN(['bread','house','video-game','candy'],'<b>needs</b>: food, water, clothes, a home · <b>wants</b>: toys, sweets, games','Needs and wants'),
+   CN(['bank','credit-card'],'deposit: put money in · withdraw: take money out · State Bank of Pakistan · bank card','The bank'),
+   NO('<b>Saving goal</b>: choose a goal → find the price → save each week → buy it. <b>Total</b>: add the prices. <b>Change</b>: money paid take away the price. <b>Budget</b>: a plan for spending.'),
+   BK(['rupee','coin','note','save','spend','budget','change','goal']),
+   DR('Draw your money box and your saving goal.',90))]);
+});

@@ -3881,3 +3881,179 @@ DEPTH.push(({addPages})=>{const S='g2-social';
    BK(['need','want','basic needs','shelter','save','spend','rupee','bank']),
    DR('Draw something you are saving for.',90))]);
 });
+
+/* D86: Grade 2 Social Studies topics 5 to 8. Old pages p13 to p24 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const LWA=['land','water','air'],TN=['long ago','now'],CD=['clean','dirty'],SW=['speaking','writing'];
+
+ /* ---- Topic 5: Transport ---- */
+ mo(13,'Land, Water, Air',
+  CN(['bus','ship','airplane'],'<b>Transport</b> is how we move people and goods from one place to another. We travel on <b>land</b> by road and rail, on <b>water</b> by boat and ship, and in the <b>air</b> by aeroplane and helicopter.','Three kinds of transport'),
+  CP('B. Land, water or air? Circle.',[['auto-rickshaw','a rickshaw',0],['canoe','a canoe',1],['rocket','a rocket',2],['motorcycle','a motorbike',0],['sailboat','a sailing boat',1],['locomotive','a train',0]],LWA));
+ mo(14,'Then and Now',
+  CN(['horse','camel','automobile','airplane'],'Long ago people <b>walked</b> or rode <b>horses</b>, <b>camels</b> and <b>donkeys</b>. They used bullock carts and the <b>tanga</b> (horse cart). Long journeys took many days. Today cars, buses, trains and aeroplanes make long journeys take only hours.','Transport long ago and today'),
+  CH('B. Which came first? Circle.',[['To travel by road:',['tanga','car'],0],['To cross the sea:',['sailing boat','ship with an engine'],0],['To go up in the sky:',['aeroplane','hot-air balloon'],1],['To go around a city:',['metro bus','bullock cart'],1]]),
+  WR('C. Ask a grown-up how they went to school. Write it.',['They went to school by ______________________.','It took ______________ minutes.']));
+ mo(15,'Pakistani Transport',
+  CN(['locomotive','motorway','ship'],'Pakistan has <b>motorways</b> (the M-2 joins Lahore and Islamabad), <b>Pakistan Railways</b> trains, big <b>seaports</b> at Karachi and Gwadar, and airports in big cities. The <b>Karakoram Highway</b> goes over high mountains to China.','Transport in Pakistan'),
+  MA('B. Match.',['Orange Line','Karachi Port','Karakoram Highway','PIA'],['metro train in Lahore','ships on the Arabian Sea','road to China','aeroplanes']),
+  CH('C. True or false? Circle.',[['Trains run on railway tracks.',0],['Ships can sail into Lahore from the sea.',1],['A motorway is a big, fast road.',0]],TF));
+ addPages(S,'Transport',[
+  pg('Transport Warm-up ★','Start here if this topic is new. Name the vehicles you see outside together.','Say if transport goes on land, on water or in the air.',
+   CN(['bus','sailboat','airplane'],'We go on <b>land</b> in a bus or car. We go on <b>water</b> in a boat. We go in the <b>air</b> in an aeroplane.','Land, water, air'),
+   CP('A. Land, water or air? Circle.',[['bus','a bus',0],['sailboat','a boat',1],['airplane','an aeroplane',2],['bicycle','a bicycle',0],['ship','a ship',1],['train','a train',0]],LWA),
+   BK(['road','water','sky','track']),
+   F('B. Use the words in the box.',['A car goes on the {{road}}.','A boat goes on the {{water}}.','An aeroplane flies in the {{sky}}.','A train runs on a {{track}}.'],1)),
+  pg('Transport Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how transport has changed and choose the best transport.',
+   CH('A. True or false? Circle.',[['A tanga is pulled by a horse.',0],['Walking and cycling make no smoke.',0],['Aeroplanes travel on railway tracks.',1],['Gwadar is a seaport in Pakistan.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "A ship is land transport."',1],['Hira says: "Long ago journeys took much longer."',0],['Omar says: "A bus can carry more people than a car."',0]],YN),
+   SO('C. Sort them. Needs fuel or no fuel?',['needs fuel','no fuel'],['car','bicycle','bus','sailing boat','aeroplane','horse cart'],[0,1,0,1,0,1]),
+   WR('D. Which transport is best for a clean city? Why?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Transport (1)','A grown-up reads the instructions and marks the test out of 20.','Check kinds of transport.',
+   SC(20,10,16),
+   CP('1. Land, water or air? Circle. (6 marks)',[['taxi','a taxi',0],['canoe','a canoe',1],['airplane','an aeroplane',2],['locomotive','a train',0],['ship','a ship',1],['auto-rickshaw','a rickshaw',0]],LWA),
+   BK(['transport','tanga','motorway','port']),
+   F('2. Use the words in the box. (4 marks)',['Moving people and goods is called {{transport}}.','A horse cart is called a {{tanga}}.','A big, fast road is a {{motorway}}.','Ships stop at a {{port}}.'],1)),
+  pg('Topic Test: Transport (2)','Add up your marks from both pages.','Check transport then and now, and transport in Pakistan.',
+   MA('3. Match the old to the new. (3 marks)',['tanga','sailing boat','walking'],['car','ship with an engine','bicycle']),
+   SO('4. Sort them. (4 marks)',['long ago','now'],['camel caravan','metro bus','bullock cart','electric car'],[0,1,0,1]),
+   CH('5. True or false? Circle. (3 marks)',[['PIA is our national airline.',0],['The M-2 joins Lahore and Islamabad.',0],['A rocket is water transport.',1]],TF),
+   DR('Draw how you come to school. (no marks)',70),
+   HOW),
+  pg('Word Mat: Transport','Keep this mat on the table. Read the words together.','Know the key words and facts about transport.',
+   CN(['bus','automobile','auto-rickshaw','locomotive'],'car · bus · van · rickshaw · motorbike · bicycle · truck · train · tanga','Land transport'),
+   CN(['ship','sailboat','canoe'],'boat · ship · ferry · canoe · sailing boat · Karachi Port · Gwadar Port','Water transport'),
+   CN(['airplane','rocket'],'aeroplane · helicopter · hot-air balloon · rocket · PIA · airports in big cities','Air transport'),
+   NO('<b>Long ago</b>: walking, horses, camels, bullock carts, tangas. <b>Now</b>: cars, buses, trains, aeroplanes, Metro bus, Orange Line, Green Line. <b>Safe travel</b>: seat belt in a car, helmet on a motorbike.'),
+   BK(['transport','vehicle','passenger','driver','pilot','motorway','port','station']),
+   DR('Draw your favourite kind of transport.',90))]);
+
+ /* ---- Topic 6: Communication ---- */
+ mo(16,'Ways to Talk',
+  CN(['speech-balloon','envelope','mobile-phone','hand-with-fingers-splayed'],'<b>Communication</b> means sharing messages, ideas and feelings. We can <b>speak</b>, <b>write</b>, <b>draw</b>, use <b>signs</b>, and use machines like phones and computers.','Communication'),
+  CP('B. Is the message spoken or written? Circle.',[['envelope','a letter',1],['telephone','a phone call',0],['newspaper','a newspaper',1],['radio','the radio',0],['speaking-head','talking face to face',0],['memo','a note on the fridge',1]],SW));
+ mo(17,'Then or Now?',
+  CN(['dove','scroll','telephone','laptop'],'Long ago messages were carried by <b>runners</b>, <b>horse riders</b> and <b>pigeons</b>, or sent as <b>telegrams</b>. The <b>telephone</b> came in 1876. Today messages take seconds.','Messages then and now'),
+  MA('B. Match the old way to the new way.',['letter by post','telegram','landline phone'],['email','text message','mobile phone']),
+  WP('C. Solve.',['Hira sent 6 messages in the morning and 9 in the evening. She sent {{15}} messages.','A postman has 50 letters. He delivers 35. {{15}} are left.','Dada wrote 3 letters every week for 4 weeks. He wrote {{12}} letters.']));
+ mo(18,'Write a Message',
+  CN(['envelope','post-office'],'A <b>letter</b> has a <b>greeting</b> (Dear ...), the <b>message</b>, and an <b>ending</b> (From ...). On the <b>envelope</b> we write the <b>address</b> and stick a <b>stamp</b>. Pakistan Post takes it to the right house.','Parts of a letter'),
+  BK(['envelope','address','stamp']),
+  F('B. Use the words in the box.',['We put the letter in an {{envelope}}.','We write the {{address}} on it.','We stick a {{stamp}} on it.'],1),
+  CH('C. Kind and safe messages. Circle yes or no.',[['Say thank you in a message.',0],['Send your home address to a stranger online.',1],['Ask a grown-up before using a phone.',0],['Write unkind words about a friend.',1]],YN));
+ addPages(S,'Communication',[
+  pg('Communication Warm-up ★','Start here if this topic is new. Talk about the ways your family sends messages.','Name ways we send messages.',
+   CN(['speech-balloon','mobile-phone','envelope'],'We can <b>talk</b>, <b>phone</b> or <b>write</b> to share a message.','Sending messages'),
+   CP('A. Spoken or written? Circle.',[['telephone','a phone call',0],['envelope','a letter',1],['speaking-head','talking',0],['memo','a note',1],['radio','the radio',0],['newspaper','a newspaper',1]],SW),
+   BK(['phone','letter','talk','computer']),
+   F('B. Use the words in the box.',['We {{talk}} with our mouth.','We call on a {{phone}}.','We post a {{letter}}.','We send an email on a {{computer}}.'],1)),
+  pg('Communication Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how communication has changed and how to stay safe.',
+   CH('A. True or false? Circle.',[['Pigeons once carried messages.',0],['A letter is faster than a text message.',1],['Sign language uses the hands.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "We should share our password with friends."',1],['Sana says: "A letter needs an address and a stamp."',0],['Bilal says: "Long ago there were mobile phones."',1]],YN),
+   SO('C. Sort them.',['long ago','now'],['telegram','video call','pigeon post','email','runner','text message'],[0,1,0,1,0,1]),
+   WR('D. Your friend in Quetta is ill. How will you send a get-well message? Why?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Communication (1)','A grown-up reads the instructions and marks the test out of 20.','Check ways of communicating.',
+   SC(20,10,16),
+   CP('1. Spoken or written? Circle. (6 marks)',[['envelope','a letter',1],['telephone','a phone call',0],['newspaper','a newspaper',1],['speaking-head','talking',0],['memo','a note',1],['radio','the radio',0]],SW),
+   BK(['message','stamp','telephone','sign language']),
+   F('2. Use the words in the box. (4 marks)',['Something we share with others is a {{message}}.','We stick a {{stamp}} on a letter.','Talking with our hands is {{sign language}}.','We call people on a {{telephone}}.'],1)),
+  pg('Topic Test: Communication (2)','Add up your marks from both pages.','Check messages then and now, and safe messages.',
+   SO('3. Long ago or now? (4 marks)',['long ago','now'],['telegram','email','pigeon post','video call'],[0,1,0,1]),
+   MA('4. Match. (3 marks)',['letter','television','mobile phone'],['written on paper and posted','shows news to many people','call or text from anywhere']),
+   CH('5. Safe or not safe? Circle. (3 marks)',[['Tell a stranger online where you live.',1],['Ask a grown-up before using a phone.',0],['Send kind messages.',0]],['safe','not safe']),
+   WR('Write a two-line message to a friend. (no marks)',['______________________________________']),
+   HOW),
+  pg('Word Mat: Communication','Keep this mat on the table. Read the words together.','Know the key words about communication.',
+   CN(['speaking-head','telephone','mobile-phone','radio'],'talking · phone call · video call · voice note · radio','Spoken messages'),
+   CN(['envelope','newspaper','memo','laptop'],'letter · card · note · newspaper · email · text message','Written messages'),
+   CN(['dove','scroll','telephone'],'runners · horse riders · pigeons · telegrams → telephone (1876) → mobile phones and the internet','Then and now'),
+   NO('<b>A letter</b>: Dear ... · message · From ... · envelope · address · stamp. <b>Safe messages</b>: be kind · never share your address or password · ask a grown-up.'),
+   BK(['communication','message','letter','envelope','stamp','address','telephone','internet']),
+   DR('Draw yourself sending a message.',90))]);
+
+ /* ---- Topic 7: A clean environment ---- */
+ mo(19,'Clean or Dirty?',
+  CN(['deciduous-tree','litter-in-bin-sign','wastebasket'],'Our <b>environment</b> is everything around us: air, water, land, plants and animals. A clean environment keeps us <b>healthy</b>. Rubbish brings flies and germs.','Our environment'),
+  CP('B. Keeps it clean or makes it dirty? Circle.',[['litter-in-bin-sign','using the bin',0],['factory','black smoke',1],['seedling','planting a tree',0],['recycling-symbol','recycling bottles',0],['fire','burning rubbish',1],['broom','sweeping the street',0]],CD),
+  WR('C. Write one thing you do to keep your home clean.',['______________________________________']));
+ mo(20,'Pollution',
+  CN(['fog','water-wave','loudspeaker','wastebasket'],'<b>Pollution</b> is when air, water or land gets dirty and harmful. In winter, smoke and dust can mix with fog to make <b>smog</b>, which hurts our eyes and lungs.','Pollution'),
+  CH('B. Which kind of pollution? Circle.',[['plastic bags in a canal',1],['smoke from a factory',0],['loud music late at night',2],['wrappers in the park',3]],['air','water','noise','land']),
+  CH('C. True or false? Circle.',[['Trees help to clean the air.',0],['Smog is good for our lungs.',1],['We should not throw rubbish in rivers.',0]],TF));
+ mo(21,'Clean-up Plan',
+  CN(['recycling-symbol','package','newspaper'],'The <b>3 Rs</b> help us make less rubbish. <b>Reduce</b>: use less, like taking a cloth bag to the shop. <b>Reuse</b>: use things again, like a jar for pencils. <b>Recycle</b>: old paper, glass and cans are made into new things.','Reduce, Reuse, Recycle'),
+  SO('B. Reduce, reuse or recycle?',['reduce','reuse','recycle'],['turn off the tap','use a jar as a pencil pot','old paper to the paper mill','take a cloth bag to the shop','give old clothes to someone','put cans in the recycling bin'],[0,1,2,0,1,2]),
+  WP('C. Solve.',['Class 2 picked up 18 wrappers and 14 bottles. They picked up {{32}} things.','The school planted 40 trees. 25 were neem trees. {{15}} were other trees.']));
+ addPages(S,'A clean environment',[
+  pg('Clean Environment Warm-up ★','Start here if this topic is new. Walk around your home or street and look for clean and dirty places.','Say what keeps a place clean.',
+   CN(['litter-in-bin-sign','deciduous-tree'],'Put rubbish in the <b>bin</b>. Plant <b>trees</b>. Keep our home, school and street <b>clean</b>.','Keep it clean'),
+   CP('A. Clean or dirty? Circle.',[['litter-in-bin-sign','rubbish in the bin',0],['wastebasket','rubbish on the road',1],['seedling','a new tree',0],['factory','black smoke',1],['broom','a swept floor',0],['fire','burning rubbish',1]],CD),
+   BK(['bin','tree','clean','water']),
+   F('B. Use the words in the box.',['Put wrappers in the {{bin}}.','Plant a {{tree}}.','Keep the park {{clean}}.','Do not waste {{water}}.'],1)),
+  pg('Clean Environment Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain pollution and the 3 Rs.',
+   CH('A. True or false? Circle.',[['Smog is smoke and dust mixed with fog.',0],['Burning rubbish keeps the air clean.',1],['Old paper can be recycled.',0],['Loud horns cause noise pollution.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "One wrapper on the road does not matter."',1],['Hira says: "A cloth bag is better than many plastic bags."',0],['Omar says: "Trees give us clean air."',0]],YN),
+   MA('C. Match the problem to the fix.',['litter in the park','smoke from old cars','water left running','plastic bags'],['use the bin','walk, cycle or take a bus','turn off the tap','carry a cloth bag']),
+   WR('D. Your street is full of rubbish. Write two things your family can do.',['1. ____________________________________','2. ____________________________________'])),
+  pg('Topic Test: A Clean Environment (1)','A grown-up reads the instructions and marks the test out of 20.','Check clean and dirty habits and pollution.',
+   SC(20,10,16),
+   CP('1. Keeps it clean or makes it dirty? Circle. (6 marks)',[['litter-in-bin-sign','using the bin',0],['fire','burning rubbish',1],['seedling','planting a tree',0],['factory','black smoke',1],['recycling-symbol','recycling cans',0],['wastebasket','litter on the road',1]],CD),
+   BK(['environment','pollution','smog','recycle']),
+   F('2. Use the words in the box. (4 marks)',['Everything around us is our {{environment}}.','Dirty, harmful air, water or land is {{pollution}}.','Smoke and dust mixed with fog is {{smog}}.','To make old things into new things is to {{recycle}}.'],1)),
+  pg('Topic Test: A Clean Environment (2)','Add up your marks from both pages.','Check kinds of pollution and the 3 Rs.',
+   MA('3. Match the pollution to its cause. (4 marks)',['air pollution','water pollution','noise pollution','land pollution'],['smoke from cars','rubbish in rivers','loud horns','litter on the ground']),
+   SO('4. Reduce, reuse or recycle? (3 marks)',['reduce','reuse','recycle'],['use less water','use a jar again','make old cans into new cans'],[0,1,2]),
+   CH('5. True or false? Circle. (3 marks)',[['Trees help to clean the air.',0],['Rubbish brings flies and germs.',0],['It is fine to throw plastic in a canal.',1]],TF),
+   HOW),
+  pg('Word Mat: A Clean Environment','Keep this mat on the table. Read the words together.','Know the key words about keeping our environment clean.',
+   CN(['deciduous-tree','droplet','sun'],'air · water · land · plants · animals: everything around us','Environment'),
+   CN(['fog','water-wave','loudspeaker','wastebasket'],'<b>air</b>: smoke, smog · <b>water</b>: rubbish in rivers and canals · <b>noise</b>: loud horns, loud music · <b>land</b>: litter on the ground','Kinds of pollution'),
+   CN(['recycling-symbol','package','newspaper'],'<b>Reduce</b>: use less · <b>Reuse</b>: use again · <b>Recycle</b>: make old things into new things','The 3 Rs'),
+   NO('<b>Good habits</b>: use the bin · plant trees · carry a cloth bag · turn off taps and lights · walk or cycle for short trips · never burn rubbish.'),
+   BK(['environment','pollution','smog','litter','reduce','reuse','recycle','healthy']),
+   DR('Draw a clean park.',90))]);
+
+ /* ---- Topic 8: Rules and laws ---- */
+ mo(22,'Why Rules?',
+  CN(['stop-sign','vertical-traffic-light','balance-scale'],'A <b>rule</b> tells us what we should or should not do. Families, schools and games have rules. A <b>law</b> is a rule for the whole country. Rules and laws keep us <b>safe</b> and help everyone be treated <b>fairly</b>.','Rules and laws'),
+  CH('B. What could happen without this rule? Circle.',[['No pushing in the line.',['someone may fall','nothing at all'],0],['Stop at a red light.',['an accident','more fun'],0],['Wash your hands before eating.',['germs make us ill','food tastes better'],0]]),
+  WR('C. Write one rule in your home and why you have it.',['Rule: ______________________________','Why: ______________________________']));
+ mo(23,'Where Is the Rule?',
+  CN(['vertical-traffic-light','police-officer'],'<b>Traffic lights</b>: <b>red</b> means stop, <b>yellow</b> means get ready, <b>green</b> means go. Cross the road at a <b>zebra crossing</b>. Wear a <b>seat belt</b> in a car and a <b>helmet</b> on a motorbike.','Road rules'),
+  CP('B. Where is the rule? Circle.',[['school','raise your hand to speak',0],['vertical-traffic-light','use the zebra crossing',1],['books','return books on time',2],['backpack','wear your uniform',0],['automobile','wear a seat belt',1],['shushing-face','speak softly',2]],['school','road','library']));
+ mo(24,'Class Rules',
+  CN(['classical-building','scroll','police-officer'],'In Pakistan, laws are made by <b>Parliament</b> in Islamabad. The <b>Constitution</b> of 1973 is the most important law of Pakistan. The <b>police</b> help people follow the law and <b>judges</b> in courts decide what is fair.','Who makes laws?'),
+  CH('B. Who does this? Circle.',[['makes laws for the country',0],['helps keep roads and people safe',1],['decides cases in a court',2]],['Parliament','police','judge']),
+  MA('C. Match the rule to the reason.',['wash your hands','wait your turn','keep to the left on the road','do not litter'],['to stop germs','to be fair','to stay safe','to keep places clean']));
+ addPages(S,'Rules and laws',[
+  pg('Rules and Laws Warm-up ★','Start here if this topic is new. Talk about the rules in your home.','Say why we have rules.',
+   CN(['stop-sign','school'],'A <b>rule</b> tells us what to do. Rules keep us <b>safe</b> and help us be <b>fair</b>.','Rules'),
+   CP('A. Is it a good rule? Circle yes or no.',[['vertical-traffic-light','stop at a red light',0],['soap','wash your hands',0],['wastebasket','throw litter anywhere',1],['raised-hand','raise your hand to speak',0],['person-running','run on the road',1],['handshake','be kind to others',0]],YN),
+   BK(['red','line','bin','turn']),
+   F('B. Use the words in the box.',['Stop at a {{red}} light.','Stand in a {{line}}.','Put litter in the {{bin}}.','Wait for your {{turn}}.'],1)),
+  pg('Rules and Laws Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why rules and laws matter and who makes them.',
+   CH('A. True or false? Circle.',[['Rules are only for children.',1],['A law is a rule for the whole country.',0],['Yellow light means go fast.',1],['Parliament makes laws in Pakistan.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "If no one is looking, I can break the rule."',1],['Sana says: "Rules help everyone be treated fairly."',0],['Bilal says: "We cross at the zebra crossing."',0]],YN),
+   SO('C. Sort the rules. Where do they belong?',['home','school','road'],['make your bed','wear your uniform','wear a helmet','help set the table','raise your hand','stop at a red light'],[0,1,2,0,1,2]),
+   WR('D. Your team is playing cricket with no rules. What will happen? What should you do?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Rules and Laws (1)','A grown-up reads the instructions and marks the test out of 20.','Check rules in different places.',
+   SC(20,10,16),
+   CP('1. Where is the rule? Circle. (6 marks)',[['school','line up quietly',0],['vertical-traffic-light','use the zebra crossing',1],['books','keep quiet',2],['backpack','do your homework',0],['automobile','wear a seat belt',1],['open-book','return books on time',2]],['school','road','library']),
+   BK(['rule','law','safe','fair']),
+   F('2. Use the words in the box. (4 marks)',['Something that tells us what to do is a {{rule}}.','A rule for the whole country is a {{law}}.','Traffic rules keep us {{safe}}.','Taking turns is {{fair}}.'],1)),
+  pg('Topic Test: Rules and Laws (2)','Add up your marks from both pages.','Check road rules and who makes laws.',
+   CH('3. Circle the right meaning. (3 marks)',[['red light',['stop','go'],0],['green light',['stop','go'],1],['yellow light',['get ready','go fast'],0]]),
+   MA('4. Match. (4 marks)',['Parliament','police','judge','Constitution'],['makes laws','helps people follow the law','decides what is fair in a court','the most important law of Pakistan']),
+   CH('5. True or false? Circle. (3 marks)',[['Wear a helmet on a motorbike.',0],['Rules are only for school.',1],['Washing hands stops germs.',0]],TF),
+   HOW),
+  pg('Word Mat: Rules and Laws','Keep this mat on the table. Read the words together.','Know the key words about rules and laws.',
+   CN(['house','school','books'],'<b>home</b>: help out, be polite · <b>school</b>: raise your hand, wear your uniform · <b>library</b>: keep quiet, return books on time','Rules in different places'),
+   CN(['vertical-traffic-light','stop-sign','automobile','motorcycle'],'red: stop · yellow: get ready · green: go · zebra crossing · seat belt · helmet · keep to the left','Road rules'),
+   CN(['classical-building','scroll','police-officer','balance-scale'],'<b>Parliament</b> makes laws · the <b>Constitution</b> (1973) is the most important law · the <b>police</b> help us follow the law · <b>judges</b> decide what is fair','Laws in Pakistan'),
+   NO('Rules and laws keep us <b>safe</b>, help us be <b>fair</b> and keep places <b>clean</b>. A good citizen follows them even when no one is looking.'),
+   BK(['rule','law','safe','fair','Parliament','Constitution','police','judge']),
+   DR('Draw a rule sign for your classroom.',90))]);
+});

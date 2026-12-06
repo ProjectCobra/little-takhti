@@ -212,6 +212,7 @@ Earlier note: Next in sequence if the Classroom task stays paused: Maths Week 15
 
 - 6 Dec 2026: depth batch D84. Grade 1 Social Studies topics 13 and 14 (Festivals and celebrations; Saving water and electricity): all 20 old pages (social p73 to p92) topped up to 0.75 full or more (concept boxes on national days, birthday and Independence Day, celebrating safely, where water and electricity come from, electricity safety, things that use water, electricity or both; date and month questions, picture choices, odd one out, an invitation, save or waste and more word problems), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test (20 marks, star bands) and Word Mat for each topic (social p173 to p182, added at the end so no page number moves). Social PDFs rebuilt; zoom, check (answer keys too), fill, overlap and test_site ALL OK. File: depth_g1.js.
 - 6 Dec 2026: depth batch D85. Grade 2 Social Studies topics 1 to 4 (Villages and cities; Rights and responsibilities; Festivals of Pakistan; Needs and wants): all 12 old pages (g2-social p1 to p12) topped up to 0.75 full or more (concept boxes on village, town and city, how villages and cities need each other, my address, children's rights, rights and responsibilities, religious festivals and national days, festival dates and the moon calendar, needs and wants, basic needs, saving and Pakistani money; true or false, provinces, right or responsibility, good citizen picture choices, festival sorting and matching, word problems), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test (20 marks, star bands) and Word Mat for each topic (g2-social p91 to p110, added at the end so no page number moves). No religious texts quoted. g2-social PDFs (t1 to t4, rev) rebuilt; zoom, check (answer keys too), fill, overlap and test_site ALL OK. File: depth_g2.js.
+- 6 Dec 2026: depth batch D86. Grade 2 Social Studies topics 5 to 8 (Transport; Communication; A clean environment; Rules and laws): all 12 old pages (g2-social p13 to p24) topped up to 0.75 full or more (concept boxes on land, water and air transport, transport then and now, transport in Pakistan, ways to communicate, messages then and now, parts of a letter, pollution and smog, the 3 Rs, road rules, who makes laws), plus a Warm-up, Challenge, 2-page Topic Test (out of 20, star bands) and Word Mat for each topic (20 new pages, g2-social p111 to p130). PDFs t5 to t8 and rev rebuilt.
 
 ## Status
 - 21 Nov 2026: term plan finished (all batches ticked). Sumbul has been told. The content builder could not switch itself to weekly (changing a scheduled task needs Sumbul's approval in a live chat), so it may still fire every 2 hours; weekly-mode runs simply stop when every subject already has topics up to (current week + 2).
@@ -319,7 +320,7 @@ Depth batches. For each topic: fill every existing page to 0.75 or more (fill-re
 - [x] D83. Grade 1 Social Studies (`social`), topics 9 to 12
 - [x] D84. Grade 1 Social Studies (`social`), topics 13 to 14
 - [x] D85. Grade 2 Social Studies (`g2-social`), topics 1 to 4
-- [ ] D86. Grade 2 Social Studies (`g2-social`), topics 5 to 8
+- [x] D86. Grade 2 Social Studies (`g2-social`), topics 5 to 8
 - [ ] D87. Grade 2 Social Studies (`g2-social`), topics 9 to 12
 - [ ] D88. Grade 2 Social Studies (`g2-social`), topics 13 to 15
 - [ ] D89. Grade 3 Social Studies (`g3-social`), topics 1 to 4

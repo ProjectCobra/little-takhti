@@ -1111,19 +1111,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g2-social (69 pages)
-- p13 0.21 Transport / Land, Water, Air
-- p14 0.19 Transport / Then and Now
-- p15 0.26 Transport / Pakistani Transport
-- p16 0.25 Communication / Ways to Talk
-- p17 0.20 Communication / Then or Now?
-- p18 0.20 Communication / Write a Message
-- p19 0.20 A clean environment / Clean or Dirty?
-- p20 0.25 A clean environment / Pollution
-- p21 0.09 A clean environment / Clean-up Plan
-- p22 0.20 Rules and laws / Why Rules?
-- p23 0.25 Rules and laws / Where Is the Rule?
-- p24 0.15 Rules and laws / Class Rules
+## g2-social (57 pages)
 - p25 0.20 Helping others / Ways to Help
 - p26 0.31 Helping others / Abdul Sattar Edhi
 - p27 0.04 Helping others / My Helping Plan

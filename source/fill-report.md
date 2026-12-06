@@ -947,41 +947,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g2-history (33 pages)
-- p51 0.43 Islamic golden age scholars / A Golden Age of Learning
-- p52 0.30 Islamic golden age scholars / Meet the Scholars
-- p53 0.48 Islamic golden age scholars / Al-Khwarizmi, Maths Master
-- p54 0.49 Islamic golden age scholars / Ibn Sina, the Doctor
-- p55 0.40 Islamic golden age scholars / Ibn al-Haytham and Light
-- p56 0.48 Islamic golden age scholars / Al-Biruni Visits Our Land
-- p57 0.51 Islamic golden age scholars / Old Ideas, New Things
-- p58 0.35 Islamic golden age scholars / How Scholars Learned
-- p59 0.35 Islamic golden age scholars / History Sums
-- p60 0.44 Islamic golden age scholars / My Big Question
-- p61 0.48 Allama Iqbal's dream / Who Was Allama Iqbal?
-- p62 0.24 Allama Iqbal's dream / His Life Story
-- p63 0.31 Allama Iqbal's dream / Iqbal Facts
-- p64 0.48 Allama Iqbal's dream / The Dream
-- p65 0.49 Allama Iqbal's dream / Poet of the East
-- p66 0.33 Allama Iqbal's dream / Places in His Life
-- p67 0.37 Allama Iqbal's dream / Iqbal's Message
-- p68 0.25 Allama Iqbal's dream / Remembering Iqbal
-- p69 0.39 Allama Iqbal's dream / History Sums
-- p70 0.37 Allama Iqbal's dream / My Dream
-- p71 0.48 How we learn about the past / Clues from the Past
-- p72 0.63 How we learn about the past / Kinds of Sources
-- p73 0.46 How we learn about the past / Artefacts
-- p74 0.56 How we learn about the past / Archaeologists
-- p75 0.55 How we learn about the past / Mohenjo-daro Clues
-- p76 0.30 How we learn about the past / Then and Now
-- p77 0.30 How we learn about the past / Old or New?
-- p78 0.43 How we learn about the past / Make a Timeline
-- p79 0.32 How we learn about the past / History Sums
-- p80 0.37 How we learn about the past / My Family History
-- p115 0.70 Quaid-e-Azam / Word Mat: Quaid-e-Azam
-- p120 0.73 Ancient Greece / Word Mat: Ancient Greece
-- p124 0.73 The Mughals / Topic Test: The Mughals (2)
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -1156,6 +1121,11 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p103 0.62 States of matter / Topic Test: States of Matter (1)
 - p104 0.55 States of matter / Topic Test: States of Matter (2)
 - p109 0.65 Life cycles / Topic Test: Life Cycles (2)
+
+## g2-history (3 pages)
+- p115 0.70 Quaid-e-Azam / Word Mat: Quaid-e-Azam
+- p120 0.73 Ancient Greece / Word Mat: Ancient Greece
+- p124 0.73 The Mughals / Topic Test: The Mughals (2)
 
 ## g1-english (2 pages)
 - p116 0.69 Writing practice / Story: The Thirsty Crow

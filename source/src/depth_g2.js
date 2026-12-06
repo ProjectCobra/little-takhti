@@ -5039,3 +5039,200 @@ DEPTH.push(({addPages})=>{const S='g2-history';
    BK(['Gandhara','Taxila','carving','schist','Silk Road','trader','scholar','ruins','heritage','archaeologist']),
    DR('Draw a carving with a wavy robe.',80))]);
 });
+
+/* D96: Grade 2 History topics 13 to 15. Old pages p51 to p80 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-history';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const LT=['long ago','today'];
+
+ /* ---- Topic 13: Islamic golden age scholars ---- */
+ mo(51,'A Golden Age of Learning',
+  CN(['books','scroll','globe-showing-europe-africa'],'Scholars in the <b>House of Wisdom</b> translated old books from <b>Greek</b>, <b>Persian</b> and <b>Sanskrit</b> into <b>Arabic</b> so good ideas were not lost. In <b>Fez</b>, a woman called <b>Fatima al-Fihri</b> started a place of learning in the year <b>859</b>. It is still open today.','Books and learning'),
+  CH('B. Circle the right answer.',[['The House of Wisdom was in',['Baghdad','Lahore'],0],['Scholars translated books into',['Arabic','English'],0],['Paper making first came from',['China','Australia'],0],['Fatima al-Fihri started a place of learning in',['Fez','Karachi'],0]]));
+ mo(52,'Meet the Scholars',
+  CN(['scientist','telescope','globe-showing-asia-australia'],'Scholars came from many lands. <b>Al-Khwarizmi</b> came from Khwarazm in Central Asia. <b>Ibn Sina</b> was born near <b>Bukhara</b>. <b>Ibn al-Haytham</b> was born in <b>Basra</b> and worked in <b>Cairo</b>. <b>Mariam al-Ijliya</b> of <b>Aleppo</b> made <b>astrolabes</b>, clever tools that used the stars to find the time.','Scholars from many lands'),
+  BK(['Al-Khwarizmi','Ibn Sina','Ibn al-Haytham','Al-Jazari','Mariam al-Ijliya']),
+  F('B. Who am I? Use the box.',['I wrote about algebra. I am {{Al-Khwarizmi}}.','I wrote a big book on medicine. I am {{Ibn Sina}}.','I tested light in a dark room. I am {{Ibn al-Haytham}}.','I built machines that used water. I am {{Al-Jazari}}.','I made astrolabes in Aleppo. I am {{Mariam al-Ijliya}}.'],1));
+ mo(53,'Al-Khwarizmi, Maths Master',
+  CN(['input-numbers','abacus','memo'],'The digits <b>0 to 9</b> first came from <b>India</b>, and Al-Khwarizmi\'s book helped them spread. With <b>place value</b>, the place of a digit gives its value. Zero holds an empty place, so <b>105</b> and <b>15</b> are different numbers.','Numbers we use today'),
+  CH('B. True or false? Circle.',[['We still use the digits 0 to 9.',0],['Zero helps show an empty place.',0],['105 and 15 are the same number.',1],['An algorithm is a set of steps.',0]],TF));
+ mo(54,'Ibn Sina, the Doctor',
+  CN(['books','stethoscope','health-worker'],'Ibn Sina was born near <b>Bukhara</b>. He was helping sick people while still a <b>teenager</b>. His big book, <b>The Canon of Medicine</b>, was used to teach doctors in many lands for about <b>600 years</b>. He said good <b>food</b>, <b>rest</b>, <b>exercise</b> and fresh <b>air</b> help keep us well.','More about Ibn Sina'),
+  CH('B. Healthy or not? Circle.',[['wash your hands',0],['eat only sweets',1],['play outside',0]],['healthy','not healthy']));
+ mo(55,'Ibn al-Haytham and Light',
+  CN(['candle','eye','camera'],'Ibn al-Haytham made a <b>dark room</b> with a tiny hole in one wall. Light from outside came through the hole and made an <b>upside-down picture</b> on the opposite wall. A <b>camera</b> works in the same way. He wrote the <b>Book of Optics</b> and said: test your ideas, do not just believe them.','The dark room'),
+  BK(['light','hole','upside-down','test','eyes']),
+  F('B. Use the words in the box.',['We see when {{light}} goes into our {{eyes}}.','His dark room had a tiny {{hole}}.','The picture on the wall was {{upside-down}}.','A scientist should {{test}} ideas.'],1));
+ mo(56,'Al-Biruni Visits Our Land',
+  CN(['mountain','triangular-ruler','world-map'],'Al-Biruni was born in <b>Khwarazm</b> in Central Asia. At <b>Nandana</b> he measured the <b>height</b> of the hill, then looked at the <b>horizon</b>, where the sky seems to meet the land. With <b>maths</b> he worked out the size of the Earth, and his answer was very <b>close</b> to the one we know today.','How he did it'),
+  CH('B. Circle the right answer.',[['Nandana Fort is near',['Jhelum','Karachi'],0],['Al-Biruni measured the size of',['the Earth','the sea'],0],['Nandana is in the',['Salt Range','Thar Desert'],0]]));
+ mo(57,'Old Ideas, New Things',
+  CN(['gear','alarm-clock','elephant'],'<b>Al-Jazari</b> lived about <b>800 years ago</b>. He wrote a book of <b>clever machines</b>. His famous <b>elephant clock</b> used water to keep time, and every half hour something moved and made a sound.','Al-Jazari\'s machines'),
+  MA('B. Match the scholar to the idea.',['Al-Khwarizmi','Ibn al-Haytham','Al-Jazari'],['steps that computers follow','how light makes pictures','machines that work with water']));
+ mo(58,'How Scholars Learned',
+  CN(['books','speech-balloon','test-tube'],'Scholars <b>read</b> old books and <b>wrote</b> new ones. They <b>asked</b> questions and <b>talked</b> with other scholars. They did <b>experiments</b> and <b>wrote down</b> what happened. They copied books <b>by hand</b>, because there were no printers.','Good learning habits'),
+  SO('B. Good learning habit or not? Sort.',['good habit','not a good habit'],['ask questions','copy a friend\'s answers','read every day','give up quickly'],[0,1,0,1]));
+ mo(59,'History Sums',
+  CN(['abacus','books','spiral-calendar'],'Scholars loved <b>maths</b>. We can use maths too, to work out how many <b>years ago</b> something happened, or how many <b>books</b> a library holds. Read each problem carefully and show your working.','Maths with history'),
+  WP('B. Solve.',['A copier wrote 6 pages a day for 5 days. He wrote {{30}} pages.','A shelf held 20 scrolls. 8 were taken to read. {{12}} were left.','4 scholars each had 5 students. That is {{20}} students.']),
+  F('C. Continue the doubling pattern.',['2, 4, 8, {{16}}, {{32}}'],1));
+ mo(60,'My Big Question',
+  CN(['thinking-face','red-question-mark','magnifying-glass-tilted-left'],'Every scholar began with a <b>question</b>: How do we see? How big is the Earth? A good question makes you want to <b>find out</b>. Good questions often start with <b>why</b>, <b>how</b>, <b>what</b> or <b>where</b>.','Asking big questions'),
+  CH('B. Which is a good question to investigate? Circle.',[['',['Why does ice melt?','Ice.'],0],['',['I like plants.','How do plants drink?'],1]]));
+ addPages(S,'Islamic golden age scholars',[
+  pg('Golden Age Warm-up ★','Start here if this topic is new. Look at pictures of old books and tools together.','Say what a scholar is and name one.',
+   CN(['books','scientist','telescope'],'A <b>scholar</b> is a person who learns a lot and shares it. Long ago, scholars in cities like <b>Baghdad</b> studied <b>maths</b>, <b>medicine</b> and the <b>stars</b>.','Scholars'),
+   CP('A. Did these scholars study it? Circle yes or no.',[['input-numbers','numbers',0],['stethoscope','medicine',0],['video-game','video games',1],['star','stars',0],['eye','light and seeing',0],['television','television',1]],YN),
+   BK(['scholar','books','doctor','maths']),
+   F('B. Use the words in the box.',['A {{scholar}} loves to learn.','Scholars read many {{books}}.','Ibn Sina was a {{doctor}}.','Al-Khwarizmi was good at {{maths}}.'],1),
+   DR('C. Draw a scholar reading a book.',40)),
+  pg('Golden Age Challenge ★★★','Read each question on your own first. A grown-up can help.','Link scholars to their work and explain why testing ideas matters.',
+   CH('A. True or false? Circle.',[['Al-Biruni measured the Earth at Nandana.',0],['Al-Khwarizmi invented the mobile phone.',1],['Ibn al-Haytham tested his ideas.',0],['The House of Wisdom was in Baghdad.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Ibn Sina was a famous doctor."',0],['Hira says: "Scholars printed their books on printers."',1],['Saad says: "Al-Jazari built a clock that used water."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['algebra','algorithm','football'],2],['',['Ibn Sina','Al-Biruni','Mount Everest'],2]]),
+   WR('D. Ibn al-Haytham said: test your ideas. Why is testing better than guessing?',[L,L])),
+  pg('Topic Test: Golden Age Scholars (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about the scholars.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Al-Khwarizmi wrote about algebra.',0],['Ibn Sina was a famous doctor.',0],['Ibn al-Haytham studied only sound.',1],['Al-Biruni came to the land that is now Pakistan.',0],['Scholars never read books.',1]],TF),
+   BK(['Baghdad','algorithm','Canon','camera','Nandana']),
+   F('2. Use the words in the box. (5 marks)',['The House of Wisdom was in {{Baghdad}}.','A set of steps is an {{algorithm}}.','Ibn Sina wrote The {{Canon}} of Medicine.','The dark room helped lead to the {{camera}}.','Al-Biruni measured the Earth at {{Nandana}}.'],1)),
+  pg('Topic Test: Golden Age Scholars (2)','Add up your marks from both pages.','Check scholars, their work and good learning habits.',
+   MA('3. Match the scholar to the work. (4 marks)',['Al-Khwarizmi','Ibn Sina','Ibn al-Haytham','Al-Jazari'],['algebra','medicine','light','machines']),
+   SO('4. Good learning habit or not? (3 marks)',['good habit','not a good habit'],['ask questions','give up','test ideas'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A library has 5 shelves of 10 books: {{50}} books. 20 more books come: {{70}} books.']),
+   WR('6. Write one thing a scholar found out. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Golden Age Scholars','Keep this mat on the table. Read the words together.','Know the key words and scholars.',
+   CN(['books','classical-building','globe-showing-europe-africa'],'about <b>800 to 1200 years ago</b> · <b>Baghdad</b>, <b>Cairo</b>, <b>Cordoba</b>, <b>Fez</b> · the <b>House of Wisdom</b> · books <b>translated</b> into Arabic','Where and when'),
+   CN(['input-numbers','stethoscope','eye','gear'],'<b>Al-Khwarizmi</b>: algebra and algorithms · <b>Ibn Sina</b>: medicine · <b>Ibn al-Haytham</b>: light and seeing · <b>Al-Biruni</b>: the size of the Earth · <b>Al-Jazari</b>: machines','The scholars'),
+   NO('<b>scholar</b>: a person who learns a lot · <b>experiment</b>: a test to check an idea · <b>translate</b>: change words into another language · <b>algorithm</b>: a set of steps'),
+   BK(['scholar','library','translate','algebra','algorithm','medicine','light','experiment','machine','astrolabe']),
+   DR('Draw a scholar\'s tool: a book, an astrolabe or a dark room.',150))]);
+
+ /* ---- Topic 14: Allama Iqbal's dream ---- */
+ mo(61,'Who Was Allama Iqbal?',
+  CN(['old-man','house','school'],'Iqbal\'s father was <b>Sheikh Noor Muhammad</b> and his mother was <b>Imam Bibi</b>. In Sialkot, his teacher <b>Mir Hasan</b> saw that the boy was very clever and helped him love <b>poetry</b> and <b>languages</b>. The word <b>Allama</b> means a very learned person.','Young Iqbal'),
+  F('B. Fill in.',['Iqbal\'s teacher in Sialkot was {{Mir Hasan}}.','His father was {{Sheikh Noor Muhammad}}.','Allama means a very {{learned}} person.'],1));
+ mo(62,'His Life Story',
+  CN(['spiral-calendar','graduation-cap','fountain-pen'],'<b>1877</b> born in Sialkot · <b>1905</b> went to study in Europe · <b>1908</b> came home to work as a lawyer and teacher · <b>1924</b> his Urdu book <b>Bang-e-Dra</b> came out · <b>1930</b> Allahabad speech · <b>1938</b> died in Lahore','Iqbal\'s timeline'),
+  CH('B. True or false? Circle.',[['Iqbal studied in Europe.',0],['Bang-e-Dra is a book of his poems.',0],['Iqbal was born after Pakistan was made.',1]],TF),
+  WP('C. Solve.',['Iqbal went to Europe in 1905 and came home in 1908. He was away {{3}} years.','Bang-e-Dra came out in 1924. In 2024 it was {{100}} years old.']));
+ mo(63,'Iqbal Facts',
+  CN(['books','eagle','fountain-pen'],'Iqbal wrote many books of poems. <b>Bang-e-Dra</b> (The Sound of the Caravan Bell) was his first book of <b>Urdu</b> poems. <b>Asrar-e-Khudi</b> was in <b>Persian</b>. He wrote about <b>khudi</b>, which means believing in yourself and having self-respect. Iqbal was also a <b>lawyer</b>, a <b>teacher</b> and a <b>thinker</b>.','His books and ideas'),
+  MA('B. Match.',['Sialkot','Lahore','9 November','shaheen'],['his birthplace','his tomb','Iqbal Day','the eagle in his poems']));
+ mo(64,'The Dream',
+  CN(['envelope','handshake','triangular-flag'],'After 1930, Iqbal wrote <b>letters</b> to Quaid-e-Azam. The two great men worked for the same dream: Iqbal gave the <b>idea</b>, and the Quaid led the <b>work</b> that made Pakistan.','Two great men'),
+  SO('B. Iqbal or the Quaid? Sort.',['Allama Iqbal','Quaid-e-Azam'],['National Poet','first Governor-General','born in Sialkot','born in Karachi'],[0,1,0,1]));
+ mo(65,'Poet of the East',
+  CN(['bird','candle','mountain'],'Iqbal also wrote poems for <b>children</b>. In <b>Hamdardi</b>, a sad nightingale cannot find its way home at night, and a little <b>firefly</b> lights the way. In another poem, a little <b>squirrel</b> tells a proud <b>mountain</b> that everyone has a special job of their own. His poems teach us to be <b>kind</b> and to <b>help</b> others.','Poems for children'),
+  CH('B. Circle the right answer.',[['In Hamdardi, who helps the nightingale?',['a firefly','a lion'],0],['The squirrel talks to a',['mountain','river'],0],['These poems teach us to be',['kind','rude'],0]]));
+ mo(66,'Places in His Life',
+  CN(['world-map','school','classical-building'],'In <b>Sialkot</b> Iqbal went to the Scotch Mission School and Murray College. In <b>Lahore</b> he studied and later taught at <b>Government College</b>. In England he studied at <b>Cambridge</b> and became a lawyer in <b>London</b>. In Germany he earned a <b>doctorate</b> in <b>Munich</b>. He knew Urdu, Punjabi, Persian, Arabic, English and German.','A traveller and learner'),
+  SO('B. In Pakistan or not? Sort.',['in Pakistan','not in Pakistan'],['Sialkot','Lahore','Cambridge','Munich'],[0,0,1,1]));
+ mo(67,'Iqbal\'s Message',
+  CN(['eagle','books','sunrise'],'Iqbal wanted children to be like the <b>shaheen</b>: brave, hard-working and aiming high. He believed in <b>khudi</b>, knowing your own worth and doing your best. He wanted young people to <b>learn</b>, to be <b>honest</b> and to <b>work together</b> to make their country strong.','Be a shaheen'),
+  SO('B. Would Iqbal like it? Sort.',['he would like it','he would not'],['try again after a mistake','tell lies','help a classmate','waste time'],[0,1,0,1]));
+ mo(68,'Remembering Iqbal',
+  CN(['classical-building','airplane','school'],'<b>Mazar-e-Iqbal</b> is next to the <b>Badshahi Mosque</b> in Lahore, and guards stand on duty there. Many places carry his name: <b>Allama Iqbal International Airport</b> in Lahore, <b>Allama Iqbal Open University</b> in Islamabad and <b>Iqbal Park</b> around Minar-e-Pakistan. On <b>Iqbal Day</b>, 9 November, many schools read his poems.','His name lives on'),
+  MA('B. Match.',['Mazar-e-Iqbal','Allama Iqbal International Airport','Allama Iqbal Open University','Iqbal Park'],['his tomb in Lahore','an airport in Lahore','a university in Islamabad','a park around Minar-e-Pakistan']),
+  WR('C. How does your school remember Iqbal Day?',[L]));
+ mo(69,'History Sums',
+  CN(['abacus','spiral-calendar','books'],'Iqbal\'s dates: born <b>1877</b>, Allahabad speech <b>1930</b>, died <b>1938</b>, Pakistan made <b>1947</b>. To find the years between two dates, <b>take away</b> the smaller year from the bigger year.','Working with dates'),
+  WP('B. Solve.',['A poem has 4 verses with 2 lines each. It has {{8}} lines.','In 2027 it will be {{150}} years since Iqbal was born.','From the speech in 1930 to Pakistan in 1947 is {{17}} years.']));
+ mo(70,'My Dream',
+  CN(['thought-balloon','eagle','triangular-flag'],'A <b>dream</b> is a big hope for the future. Iqbal\'s dream came true because many people <b>worked hard</b> together. Your dream can be for your <b>family</b>, your <b>school</b>, your <b>town</b> or your <b>country</b>. Small steps every day help a dream come true.','Dreams and steps'),
+  CH('B. Is it a good step towards a dream? Circle yes or no.',[['Practise a little every day.',0],['Give up after one try.',1],['Ask for help when it is hard.',0]],YN));
+ addPages(S,'Allama Iqbal\'s dream',[
+  pg('Allama Iqbal Warm-up ★','Start here if this topic is new. Find Sialkot and Lahore on a map.','Say who Allama Iqbal was and why we remember him.',
+   CN(['fountain-pen','eagle','books'],'<b>Allama Iqbal</b> was a great <b>poet</b>. He was born in <b>Sialkot</b>. He dreamed of a homeland for Muslims, which became <b>Pakistan</b>. We call him our <b>National Poet</b>.','Allama Iqbal'),
+   CP('A. Is it true about Iqbal? Circle yes or no.',[['fountain-pen','he wrote poems',0],['eagle','he wrote about the shaheen',0],['soccer-ball','he was a footballer',1],['books','he loved to read',0],['rocket','he flew to the moon',1],['spiral-calendar','Iqbal Day is 9 November',0]],YN),
+   BK(['poet','Sialkot','dream','Lahore']),
+   F('B. Use the words in the box.',['Iqbal was a great {{poet}}.','He was born in {{Sialkot}}.','He had a {{dream}} of a homeland.','His tomb is in {{Lahore}}.'],1),
+   DR('C. Draw a shaheen flying high.',40)),
+  pg('Allama Iqbal Challenge ★★★','Read each question on your own first. A grown-up can help.','Order Iqbal\'s life and explain his ideas.',
+   CH('A. True or false? Circle.',[['Iqbal gave his Allahabad speech in 1930.',0],['Iqbal lived to see Pakistan made.',1],['Bang-e-Dra is a book of Urdu poems.',0],['Iqbal studied in Germany.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Nida says: "Iqbal and the Quaid were the same person."',1],['Adeel says: "Iqbal wrote letters to the Quaid."',0],['Mehak says: "Iqbal only wrote in English."',1]],YN),
+   F('C. Order from first to last, 1 to 4.',['Allahabad speech {{3}}','born in Sialkot {{1}}','Pakistan made {{4}}','studied in Europe {{2}}'],2),
+   WR('D. Iqbal said young people should be like the shaheen. What does that mean?',[L,L,L])),
+  pg('Topic Test: Allama Iqbal (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Allama Iqbal.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Iqbal was born in Sialkot.',0],['Iqbal Day is on 14 August.',1],['Iqbal is called Shair-e-Mashriq.',0],['Iqbal\'s tomb is in Karachi.',1],['Iqbal wrote poems for children.',0]],TF),
+   BK(['1877','Allahabad','Persian','shaheen','Mazar-e-Iqbal']),
+   F('2. Use the words in the box. (5 marks)',['Iqbal was born in {{1877}}.','He gave a famous speech in {{Allahabad}}.','He wrote in Urdu and {{Persian}}.','The {{shaheen}} is a brave eagle.','His tomb is called {{Mazar-e-Iqbal}}.'],1)),
+  pg('Topic Test: Allama Iqbal (2)','Add up your marks from both pages.','Check places in Iqbal\'s life and his message.',
+   MA('3. Match the place. (4 marks)',['Sialkot','Cambridge','Munich','Lahore'],['his birthplace','studied in England','his doctorate','his tomb']),
+   SO('4. Would Iqbal like it? (3 marks)',['he would like it','he would not'],['work hard','give up','help others'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['Iqbal died 9 years before 1947, in {{1938}}.','2 poems a week for 3 weeks is {{6}} poems.']),
+   WR('6. Write one thing Iqbal wanted children to do. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Allama Iqbal','Keep this mat on the table. Read the words together.','Know the key words and facts about Allama Iqbal.',
+   CN(['spiral-calendar','house','classical-building'],'born <b>9 November 1877</b>, Sialkot · studied in Lahore, <b>Cambridge</b> and <b>Munich</b> · <b>1930</b> Allahabad speech · died <b>1938</b>, Lahore','His life'),
+   CN(['fountain-pen','eagle','books'],'<b>National Poet</b> · <b>Shair-e-Mashriq</b>, Poet of the East · <b>Mufakkir-e-Pakistan</b> · books: <b>Bang-e-Dra</b>, <b>Asrar-e-Khudi</b> · the <b>shaheen</b> and <b>khudi</b>','Names and ideas'),
+   NO('<b>poet</b>: a person who writes poems · <b>khudi</b>: believing in yourself · <b>homeland</b>: a country of your own · <b>tomb</b>: a building where a great person is buried'),
+   BK(['poet','poem','dream','homeland','speech','shaheen','khudi','lawyer','tomb','Iqbal Day']),
+   DR('Draw Mazar-e-Iqbal or a shaheen.',110))]);
+
+ /* ---- Topic 15: How we learn about the past ---- */
+ mo(71,'Clues from the Past',
+  CN(['detective','footprints','magnifying-glass-tilted-left'],'A <b>historian</b> is like a <b>detective</b>. A detective looks at clues to find out what happened. A historian looks at <b>sources</b> to find out how people lived. One clue is not enough, so historians check many sources and ask: Who made this? When? Why?','Be a history detective'),
+  CH('B. Circle the right answer.',[['A person who studies the past is a',['historian','dentist'],0],['Clues about the past are',['sources','recipes'],0],['A good historian checks',['many sources','one guess'],0]]));
+ mo(72,'Kinds of Sources',
+  CN(['newspaper','world-map','coin'],'There are many more sources: old <b>newspapers</b>, <b>maps</b>, <b>coins</b>, <b>diaries</b>, <b>clothes</b>, <b>toys</b> and <b>songs</b>. Some sources we can <b>hold</b>, some we <b>read</b>, some we <b>look at</b> and some we <b>listen to</b>.','More sources'));
+ mo(73,'Artefacts',
+  CN(['coin','teddy-bear','pick'],'Each artefact is a clue. A <b>coin</b> tells us people <b>bought and sold</b> things. A <b>toy</b> tells us children <b>played</b>. A <b>tool</b> tells us what <b>work</b> people did. A <b>bead</b> tells us people liked to look <b>nice</b>.','What artefacts tell us'),
+  MA('B. Match the artefact to what it tells us.',['a coin','a clay toy','a farm tool','a necklace'],['people traded','children played','people grew food','people wore jewellery']));
+ mo(74,'Archaeologists',
+  CN(['construction-worker','rock','down-arrow'],'The ground is made of <b>layers</b>, like a stack of chapatis. New layers form on top of old ones over many years. So things found <b>deep down</b> are usually <b>older</b> than things near the <b>top</b>.','Digging through layers'),
+  CH('B. True or false? Circle.',[['Deeper things are usually older.',0],['Archaeologists dig fast with big machines.',1]],TF));
+ mo(75,'Mohenjo-daro Clues',
+  CN(['bathtub','brick','spiral-calendar'],'Mohenjo-daro means <b>Mound of the Dead</b>. It is near <b>Larkana</b> and was dug up in the <b>1920s</b>. Its most famous building is the <b>Great Bath</b>, a big pool made of bricks. The <b>Priest-King</b> figure was found there.','More clues'),
+  F('B. Fill in.',['Mohenjo-daro is near {{Larkana}}.','Its big brick pool is the {{Great Bath}}.','It was dug up in the {{1920s}}.'],1));
+ mo(76,'Then and Now',
+  CN(['candle','light-bulb','telephone'],'Things <b>change</b> over time. Long ago people lit <b>clay lamps</b>; now we use <b>bulbs</b>. They wrote on a <b>takhti</b> with a <b>qalam</b>; now we use notebooks and tablets. A <b>letter</b> took weeks; now a <b>message</b> takes a second. Some things stay the same: families still eat together and children still play.','Change over time'),
+  SO('B. Long ago or today? Sort.',LT,['takhti and qalam','tablet','oxcart','aeroplane','clay lamp','electric fan'],[0,1,0,1,0,1]));
+ mo(77,'Old or New?',
+  CN(['magnifying-glass-tilted-left','scroll','mobile-phone'],'How can we tell if something is <b>old</b>? Look for clues: old things may be <b>faded</b>, <b>rusty</b> or <b>worn</b>. Old photos are often <b>black and white</b>. New things are often <b>shiny</b> and may use <b>plastic</b> or <b>batteries</b>.','Spotting old things'),
+  CH('B. Which is older? Circle.',[['',['black and white photo','colour selfie'],0],['',['plastic bottle','clay pot'],1],['',['radio','smartphone'],0],['',['text message','letter by post'],1]]),
+  WR('C. Find an old thing at home. What clue shows it is old?',[L]));
+ mo(78,'Make a Timeline',
+  CN(['hourglass-done','calendar','right-arrow'],'Time words help us: a <b>decade</b> is <b>10 years</b> and a <b>century</b> is <b>100 years</b>. On a timeline, the <b>oldest</b> event goes on the <b>left</b> and the <b>newest</b> on the <b>right</b>. Events close in time sit close together.','Time words'),
+  F('B. Fill in.',['10 years is a {{decade}}.','100 years is a {{century}}.','2 decades is {{20}} years.','The oldest event goes on the {{left}}.'],1));
+ mo(79,'History Sums',
+  CN(['abacus','coin','spiral-calendar'],'Historians use <b>maths</b> to find <b>how long ago</b> something happened: take the old year away from <b>this year</b>. They also <b>count</b> and <b>sort</b> the artefacts they find.','Counting the past'),
+  WP('B. Solve.',['A coin is from 1926. In 2026 it is {{100}} years old.','3 boxes hold 10 beads each. That is {{30}} beads.','An archaeologist found 14 pots. 6 were broken. {{8}} were whole.']));
+ mo(80,'My Family History',
+  CN(['old-woman','old-man','house'],'Grandparents are living <b>sources</b>. Their <b>memories</b> tell us about the past. When you ask them, listen carefully, ask <b>open questions</b> like "What games did you play?" and write down what they say. This is called <b>oral history</b>.','Oral history'),
+  CH('B. Is it a good interview question? Circle yes or no.',[['What games did you play?',0],['Why are you so old?',1],['What was your school like?',0]],YN));
+ addPages(S,'How we learn about the past',[
+  pg('Learning about the Past Warm-up ★','Start here if this topic is new. Look at an old family photo together.','Say what history is and name one clue about the past.',
+   CN(['magnifying-glass-tilted-left','amphora','old-woman'],'<b>History</b> is about the <b>past</b>, the things that happened before now. We learn about it from <b>clues</b>: old things, old photos, old buildings and stories from <b>grandparents</b>.','The past'),
+   CP('A. Is it a clue about the past? Circle yes or no.',[['amphora','an old pot',0],['framed-picture','an old photo',0],['castle','an old fort',0],['old-woman','Nani\'s story',0],['ice','an ice cube',1],['soft-ice-cream','today\'s ice cream',1]],YN),
+   BK(['past','clue','museum','old']),
+   F('B. Use the words in the box.',['History is about the {{past}}.','An old coin is a {{clue}}.','We see old things in a {{museum}}.','The fort is very {{old}}.'],1),
+   DR('C. Draw an old thing in your home.',40)),
+  pg('Learning about the Past Challenge ★★★','Read each question on your own first. A grown-up can help.','Use sources, layers and time words to reason about the past.',
+   CH('A. True or false? Circle.',[['Things found deep down are usually older.',0],['A century is 10 years.',1],['A diary can be a source.',0],['Mohenjo-daro is near Larkana.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Fahad says: "One clue tells us everything."',1],['Rida says: "Grandparents\' memories are a source."',0],['Umar says: "Old photos are often black and white."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['coin','pot','tablet computer'],2],['',['diary','letter','football'],2]]),
+   WR('D. If you buried one thing for a future historian, what would it be? What would it tell them?',[L,L])),
+  pg('Topic Test: Learning about the Past (1)','A grown-up reads the instructions and marks the test out of 20.','Check what sources are and how we use them.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['History is the story of the past.',0],['An artefact is made by people.',0],['Archaeologists dig fast with big machines.',1],['A photo can be a source.',0],['A decade is 100 years.',1]],TF),
+   BK(['source','artefact','archaeologist','timeline','decade']),
+   F('2. Use the words in the box. (5 marks)',['A clue about the past is a {{source}}.','An old pot is an {{artefact}}.','An {{archaeologist}} digs up the past.','A {{timeline}} shows events in order.','A {{decade}} is 10 years.'],1)),
+  pg('Topic Test: Learning about the Past (2)','Add up your marks from both pages.','Check what sources tell us and work with dates.',
+   MA('3. Match the source to what it tells us. (4 marks)',['an old coin','a clay toy','a diary','a fort'],['people bought and sold','children played','what a person did each day','how people kept safe']),
+   SO('4. Old source or new thing? (3 marks)',['old source','new thing'],['an old map','a new phone','a Mughal coin'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A photo is from 1976. In 2026 it is {{50}} years old.','4 trays have 5 beads each. That is {{20}} beads.']),
+   WR('6. Name one source in your home. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Learning about the Past','Keep this mat on the table. Read the words together.','Know the key words for studying the past.',
+   CN(['scroll','amphora','framed-picture','old-woman'],'<b>objects</b> · <b>writing</b> · <b>photos</b> · <b>buildings</b> · <b>memories</b> · <b>maps</b> · <b>coins</b> · <b>newspapers</b>','Kinds of sources'),
+   CN(['pick','paintbrush','memo','classical-building'],'<b>dig</b> carefully · <b>brush</b> off the soil · <b>record</b> where it was found · <b>study</b> it · show it in a <b>museum</b>. Deeper layers are usually older.','How archaeologists work'),
+   NO('<b>source</b>: a clue about the past · <b>artefact</b>: an object made by people · <b>historian</b>: a person who studies the past · <b>decade</b>: 10 years · <b>century</b>: 100 years'),
+   BK(['past','history','source','artefact','historian','archaeologist','layer','museum','timeline','century']),
+   DR('Draw your own timeline with 3 events.',150))]);
+});

@@ -459,89 +459,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p149 0.31 My AI rules / Rule Words
 - p150 0.37 My AI rules / My AI Rules Poster
 
-## g2-social (81 pages)
-- p1 0.30 Villages and cities / Village or City?
-- p2 0.26 Villages and cities / Jobs in Villages and Cities
-- p3 0.19 Villages and cities / Where I Live
-- p4 0.25 Rights and responsibilities / Rights
-- p5 0.30 Rights and responsibilities / Responsibilities
-- p6 0.16 Rights and responsibilities / Good Citizens
-- p7 0.31 Festivals of Pakistan / Which Festival?
-- p8 0.31 Festivals of Pakistan / Festival Facts
-- p9 0.30 Festivals of Pakistan / My Favourite Festival
-- p10 0.30 Needs and wants / Need or Want?
-- p11 0.26 Needs and wants / Basic Needs
-- p12 0.09 Needs and wants / Saving Money
-- p13 0.21 Transport / Land, Water, Air
-- p14 0.19 Transport / Then and Now
-- p15 0.26 Transport / Pakistani Transport
-- p16 0.25 Communication / Ways to Talk
-- p17 0.20 Communication / Then or Now?
-- p18 0.20 Communication / Write a Message
-- p19 0.20 A clean environment / Clean or Dirty?
-- p20 0.25 A clean environment / Pollution
-- p21 0.09 A clean environment / Clean-up Plan
-- p22 0.20 Rules and laws / Why Rules?
-- p23 0.25 Rules and laws / Where Is the Rule?
-- p24 0.15 Rules and laws / Class Rules
-- p25 0.20 Helping others / Ways to Help
-- p26 0.31 Helping others / Abdul Sattar Edhi
-- p27 0.04 Helping others / My Helping Plan
-- p28 0.30 Goods and services / Goods or Services?
-- p29 0.25 Goods and services / At the Bazaar
-- p30 0.26 Goods and services / Buyers and Sellers
-- p31 0.40 Our local government / Who Looks After Our Town?
-- p32 0.32 Our local government / Local Services
-- p33 0.46 Our local government / Our Leaders
-- p34 0.56 Our local government / How Voting Works
-- p35 0.30 Our local government / Who Should Fix It?
-- p36 0.61 Our local government / Paying for Services
-- p37 0.30 Our local government / Helping Our Town
-- p38 0.44 Our local government / The Council Meeting
-- p39 0.34 Our local government / A Letter to the Councillor
-- p40 0.39 Our local government / If I Were Mayor
-- p41 0.40 Money and saving / Our Money
-- p42 0.40 Money and saving / Coins and Notes
-- p43 0.54 Money and saving / Needs and Wants
-- p44 0.30 Money and saving / Saving or Spending?
-- p45 0.41 Money and saving / The Bank
-- p46 0.40 Money and saving / My Saving Goal
-- p47 0.32 Money and saving / Money Problems
-- p48 0.25 Money and saving / The School Fair
-- p49 0.25 Money and saving / Good Money Habits
-- p50 0.45 Money and saving / My Money Box
-- p51 0.40 Markets and shops / Buyers and Sellers
-- p52 0.34 Markets and shops / Kinds of Markets
-- p53 0.46 Markets and shops / Goods and Services
-- p54 0.47 Markets and shops / What Do They Sell?
-- p55 0.56 Markets and shops / From Farm to Shop
-- p56 0.30 Markets and shops / Famous Bazaars
-- p57 0.38 Markets and shops / At the Shop
-- p58 0.30 Markets and shops / Honest Shopping
-- p59 0.25 Markets and shops / Shopping Lists
-- p60 0.42 Markets and shops / My Own Shop
-- p61 0.45 Caring for animals / Animals Need Care
-- p62 0.43 Caring for animals / What Do They Eat?
-- p63 0.37 Caring for animals / Kind or Unkind?
-- p64 0.48 Caring for animals / Who Helps Animals?
-- p65 0.40 Caring for animals / Pet Care Every Day
-- p66 0.35 Caring for animals / Pets and Wild Animals
-- p67 0.38 Caring for animals / Stay Safe With Animals
-- p68 0.46 Caring for animals / Animals in Winter
-- p69 0.32 Caring for animals / Animal Sums
-- p70 0.42 Caring for animals / My Animal Promise
-- p71 0.48 Being a good neighbour / Who Are Neighbours?
-- p72 0.63 Being a good neighbour / Kind Neighbours
-- p73 0.43 Being a good neighbour / Good or Not Good?
-- p74 0.52 Being a good neighbour / Helping Out
-- p75 0.35 Being a good neighbour / Respect and Peace
-- p76 0.40 Being a good neighbour / A Good Neighbourhood
-- p77 0.33 Being a good neighbour / Neighbours Help Each Other
-- p78 0.51 Being a good neighbour / Neighbours in Our Country
-- p79 0.35 Being a good neighbour / Neighbour Sums
-- p80 0.40 Being a good neighbour / My Neighbour Plan
-- p84 0.68 Practice paper / Social Studies Practice Paper (4)
-
 ## g2-history (80 pages)
 - p1 0.30 Early people / How Early People Lived
 - p2 0.30 Early people / Then and Now
@@ -1193,6 +1110,77 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.53 Reading atlases / Using the Scale
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
+
+## g2-social (69 pages)
+- p13 0.21 Transport / Land, Water, Air
+- p14 0.19 Transport / Then and Now
+- p15 0.26 Transport / Pakistani Transport
+- p16 0.25 Communication / Ways to Talk
+- p17 0.20 Communication / Then or Now?
+- p18 0.20 Communication / Write a Message
+- p19 0.20 A clean environment / Clean or Dirty?
+- p20 0.25 A clean environment / Pollution
+- p21 0.09 A clean environment / Clean-up Plan
+- p22 0.20 Rules and laws / Why Rules?
+- p23 0.25 Rules and laws / Where Is the Rule?
+- p24 0.15 Rules and laws / Class Rules
+- p25 0.20 Helping others / Ways to Help
+- p26 0.31 Helping others / Abdul Sattar Edhi
+- p27 0.04 Helping others / My Helping Plan
+- p28 0.30 Goods and services / Goods or Services?
+- p29 0.25 Goods and services / At the Bazaar
+- p30 0.26 Goods and services / Buyers and Sellers
+- p31 0.40 Our local government / Who Looks After Our Town?
+- p32 0.32 Our local government / Local Services
+- p33 0.46 Our local government / Our Leaders
+- p34 0.56 Our local government / How Voting Works
+- p35 0.30 Our local government / Who Should Fix It?
+- p36 0.61 Our local government / Paying for Services
+- p37 0.30 Our local government / Helping Our Town
+- p38 0.44 Our local government / The Council Meeting
+- p39 0.34 Our local government / A Letter to the Councillor
+- p40 0.39 Our local government / If I Were Mayor
+- p41 0.40 Money and saving / Our Money
+- p42 0.40 Money and saving / Coins and Notes
+- p43 0.54 Money and saving / Needs and Wants
+- p44 0.30 Money and saving / Saving or Spending?
+- p45 0.41 Money and saving / The Bank
+- p46 0.40 Money and saving / My Saving Goal
+- p47 0.32 Money and saving / Money Problems
+- p48 0.25 Money and saving / The School Fair
+- p49 0.25 Money and saving / Good Money Habits
+- p50 0.45 Money and saving / My Money Box
+- p51 0.40 Markets and shops / Buyers and Sellers
+- p52 0.34 Markets and shops / Kinds of Markets
+- p53 0.46 Markets and shops / Goods and Services
+- p54 0.47 Markets and shops / What Do They Sell?
+- p55 0.56 Markets and shops / From Farm to Shop
+- p56 0.30 Markets and shops / Famous Bazaars
+- p57 0.38 Markets and shops / At the Shop
+- p58 0.30 Markets and shops / Honest Shopping
+- p59 0.25 Markets and shops / Shopping Lists
+- p60 0.42 Markets and shops / My Own Shop
+- p61 0.45 Caring for animals / Animals Need Care
+- p62 0.43 Caring for animals / What Do They Eat?
+- p63 0.37 Caring for animals / Kind or Unkind?
+- p64 0.48 Caring for animals / Who Helps Animals?
+- p65 0.40 Caring for animals / Pet Care Every Day
+- p66 0.35 Caring for animals / Pets and Wild Animals
+- p67 0.38 Caring for animals / Stay Safe With Animals
+- p68 0.46 Caring for animals / Animals in Winter
+- p69 0.32 Caring for animals / Animal Sums
+- p70 0.42 Caring for animals / My Animal Promise
+- p71 0.48 Being a good neighbour / Who Are Neighbours?
+- p72 0.63 Being a good neighbour / Kind Neighbours
+- p73 0.43 Being a good neighbour / Good or Not Good?
+- p74 0.52 Being a good neighbour / Helping Out
+- p75 0.35 Being a good neighbour / Respect and Peace
+- p76 0.40 Being a good neighbour / A Good Neighbourhood
+- p77 0.33 Being a good neighbour / Neighbours Help Each Other
+- p78 0.51 Being a good neighbour / Neighbours in Our Country
+- p79 0.35 Being a good neighbour / Neighbour Sums
+- p80 0.40 Being a good neighbour / My Neighbour Plan
+- p84 0.68 Practice paper / Social Studies Practice Paper (4)
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

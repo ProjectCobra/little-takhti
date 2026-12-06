@@ -3711,3 +3711,173 @@ DEPTH.push(({addPages})=>{const S='g2-science';
    BK(['weather','season','temperature','forecast','monsoon','cloud','wind','rainbow']),
    DR('Draw the weather today.',60))]);
 });
+
+/* D85: Grade 2 Social Studies topics 1 to 4. Old pages p1 to p12 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const VC=['village','city'],RR=['right','responsibility'],NW=['need','want'],GN=['good','not good'];
+
+ /* ---- Topic 1: Villages and cities ---- */
+ mo(1,'Village or City?',
+  CN(['hut','tractor','cityscape','office-building'],'A <b>village</b> is a small place with fields, farms and not many people. A <b>city</b> is a big place with many people, tall buildings, shops and busy roads. A <b>town</b> is in between: bigger than a village, smaller than a city.','Village, town and city'),
+  CH('B. True or false? Circle.',[['More people in Pakistan live in villages than in cities.',0],['Karachi is the biggest city in Pakistan.',0],['A village has more traffic than a city.',1],['A town is bigger than a village.',0]],TF));
+ mo(2,'Jobs in Villages and Cities',
+  CN(['farmer','factory','handshake'],'Villages and cities <b>need each other</b>. Farmers in villages grow wheat, rice, fruit and vegetables and keep cows and buffaloes for milk. Factories and shops in cities make and sell clothes, medicines, tools and machines.','Villages and cities need each other'),
+  WP('B. Solve.',['A farmer sends 12 sacks of wheat to the city on Monday and 9 sacks on Tuesday. He sends {{21}} sacks.','A milkman takes 30 litres of milk to the city. He sells 24 litres. {{6}} litres are left.','A bus to the city has 40 seats. 28 are full. {{12}} seats are empty.']));
+ mo(3,'Where I Live',
+  CN(['houses','round-pushpin'],'Our <b>address</b> tells people where we live: house number, street, area, city or village, and province.','My address'),
+  CH('B. Which province is the city in? Circle.',[['Lahore',['Punjab','Sindh'],0],['Karachi',['Sindh','Balochistan'],0],['Peshawar',['Khyber Pakhtunkhwa','Punjab'],0],['Quetta',['Punjab','Balochistan'],1]]),
+  DR('C. Draw your street or village. Show your home.',170));
+ addPages(S,'Villages and cities',[
+  pg('Villages and Cities Warm-up ★','Start here if this topic is new. Look at pictures of a village and a city together.','Say how a village and a city are different.',
+   CN(['hut','cityscape'],'A <b>village</b> is small and quiet, with fields and farms. A <b>city</b> is big and busy, with tall buildings and lots of cars.','Village and city'),
+   CP('A. Village or city? Circle.',[['tractor','a tractor',0],['office-building','a tall building',1],['cow','cows in a field',0],['automobile','lots of cars',1],['hut','a mud house',0],['shopping-bags','big shops',1]],VC),
+   BK(['village','city','farmer','fields']),
+   F('B. Use the words in the box.',['A {{farmer}} grows wheat.','Cows and goats live in a {{village}}.','A {{city}} has tall buildings.','Wheat grows in {{fields}}.'],1)),
+  pg('Villages and Cities Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how villages and cities are different and need each other.',
+   CH('A. True or false? Circle.',[['Islamabad is the capital of Pakistan.',0],['All the food in a city is grown in the city.',1],['A town is smaller than a village.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Cities do not need villages."',1],['Hira says: "Our wheat flour comes from farms."',0],['Omar says: "Cities have more traffic and smoke than villages."',0]],YN),
+   SO('C. Sort them. Village or city?',VC,['tube well','metro bus','wheat fields','airport','dera of a farmer','shopping mall'],[0,1,0,1,0,1]),
+   WR('D. Would you like to live in a village or a city? Why?',['______________________________________'])),
+  pg('Topic Test: Villages and Cities (1)','A grown-up reads the instructions and marks the test out of 20.','Check village and city life.',
+   SC(20,10,16),
+   CP('1. Village or city? Circle. (6 marks)',[['tractor','a tractor',0],['office-building','office blocks',1],['water-buffalo','buffaloes',0],['bus','a metro bus',1],['sheaf-of-rice','rice fields',0],['shopping-cart','a supermarket',1]],VC),
+   BK(['village','city','town','farmer']),
+   F('2. Use the words in the box. (4 marks)',['A small place with farms is a {{village}}.','A very big, busy place is a {{city}}.','A place bigger than a village but smaller than a city is a {{town}}.','A {{farmer}} grows our food.'],1)),
+  pg('Topic Test: Villages and Cities (2)','Add up your marks from both pages.','Check jobs, cities of Pakistan and how places help each other.',
+   SO('3. Sort the jobs. (4 marks)',['Mostly village','Mostly city'],['shepherd','office worker','rice grower','airline pilot'],[0,1,0,1]),
+   MA('4. Match the city to its province. (3 marks)',['Lahore','Karachi','Peshawar'],['Punjab','Sindh','Khyber Pakhtunkhwa']),
+   CH('5. True or false? Circle. (3 marks)',[['Karachi is the biggest city in Pakistan.',0],['Villages send wheat and milk to cities.',0],['A village has more tall buildings than a city.',1]],TF),
+   DR('Draw one thing you would see in a village. (no marks)',70),
+   HOW),
+  pg('Word Mat: Villages and Cities','Keep this mat on the table. Read the words together.','Know the key words and facts about villages and cities.',
+   CN(['hut','tractor','water-buffalo','sheaf-of-rice'],'fields · farms · tube well · mud houses · tractors · cows and buffaloes · fresh air · quiet','Village'),
+   CN(['cityscape','office-building','bus','factory'],'tall buildings · offices · factories · hospitals · universities · busy roads · traffic · noise','City'),
+   CN(['farmer','handshake','factory'],'Villages send <b>wheat, rice, milk, fruit and vegetables</b> to cities. Cities send <b>clothes, medicines, tools and machines</b> to villages.','We need each other'),
+   NO('<b>Big cities of Pakistan</b>: Karachi (biggest) · Lahore · Islamabad (the capital) · Faisalabad · Rawalpindi · Peshawar · Quetta · Multan'),
+   BK(['village','town','city','farmer','factory','address','province','capital']),
+   DR('Draw a village on one side and a city on the other.',110))]);
+
+ /* ---- Topic 2: Rights and responsibilities ---- */
+ mo(4,'Rights',
+  CN(['child','school','shield'],'A <b>right</b> is something every child should have, so they can grow up safe, healthy and happy. Every child has the right to a <b>name</b>, <b>food</b>, <b>clean water</b>, a <b>home</b>, <b>school</b>, <b>play</b> and to be <b>safe</b>. In Pakistan the law says children aged 5 to 16 should get free schooling.','Children\'s rights'),
+  CP('B. Which right does the picture show? Circle.',[['books','reading in class',0],['soccer-ball','playing in the park',1],['stethoscope','seeing a doctor when ill',2]],['school','play','health']),
+  WR('C. Which right matters most to you? Why?',['______________________________________','______________________________________']));
+ mo(5,'Responsibilities',
+  CN(['broom','raised-hand'],'A <b>responsibility</b> is something we <b>should do</b>. Rights and responsibilities go together. If I have the right to a clean park, my responsibility is to put my rubbish in the bin.','Rights and responsibilities'),
+  CH('B. Right or responsibility? Circle.',[['to go to school',0],['to do my homework',1],['to be safe',0],['to look after my books',1],['to have clean water',0],['to save water',1]],RR));
+ mo(6,'Good Citizens',
+  CP('A. Is this a good citizen? Circle.',[['litter-in-bin-sign','putting litter in the bin',0],['vertical-traffic-light','crossing on a red light',1],['potable-water','turning off the tap',0],['old-woman','helping an old lady',0],['paintbrush','writing on walls',1],['handshake','being kind to everyone',0]],GN),
+  CH('B. Circle the right one.',[['A good citizen ... the law.',['obeys','breaks'],0],['When we see litter, we',['pick it up','kick it'],0],['We should ... people of all faiths.',['respect','laugh at'],0],['A good citizen ... public property.',['looks after','breaks'],0]]));
+ addPages(S,'Rights and responsibilities',[
+  pg('Rights and Responsibilities Warm-up ★','Start here if this topic is new. Talk about what children need and what they can do to help.','Say one right and one responsibility.',
+   CN(['child','red-heart'],'A <b>right</b> is something every child should <b>have</b>. A <b>responsibility</b> is something we should <b>do</b>.','Rights and responsibilities'),
+   CP('A. Is it a right every child should have? Circle yes or no.',[['school','to go to school',0],['potable-water','clean water',0],['soccer-ball','time to play',0],['house','a safe home',0],['crying-face','to be hurt',1],['flatbread','food to eat',0]],YN),
+   BK(['school','bin','tap']),
+   F('B. Use the words in the box.',['I have the right to go to {{school}}.','I put litter in the {{bin}}.','I turn off the {{tap}}.'],1)),
+  pg('Rights and Responsibilities Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how rights and responsibilities go together.',
+   CH('A. True or false? Circle.',[['Every child has the right to be safe.',0],['Only some children have the right to go to school.',1],['Rights and responsibilities go together.',0],['Good citizens follow the law.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "Playing is not a right."',1],['Sana says: "If I have a clean park, I must keep it clean."',0],['Bilal says: "Saving water is a responsibility."',0]],YN),
+   MA('C. Match the right to the responsibility that goes with it.',['to go to school','to have clean water','to use the park','to be safe on the road'],['do my homework and listen','do not waste water','put rubbish in the bin','follow traffic rules']),
+   WR('D. A boy is breaking the swings in the park. What would a good citizen do?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Rights and Responsibilities (1)','A grown-up reads the instructions and marks the test out of 20.','Check rights and responsibilities.',
+   SC(20,10,16),
+   CH('1. Right or responsibility? Circle. (6 marks)',[['to go to school',0],['to tidy my room',1],['to have food',0],['to save water',1],['to be safe',0],['to look after my books',1]],RR),
+   BK(['right','responsibility','citizen','law']),
+   F('2. Use the words in the box. (4 marks)',['Something every child should have is a {{right}}.','Something we should do is a {{responsibility}}.','A person who belongs to a country is a {{citizen}}.','A rule for the whole country is a {{law}}.'],1)),
+  pg('Topic Test: Rights and Responsibilities (2)','Add up your marks from both pages.','Check being a good citizen.',
+   CP('3. Is this a good citizen? Circle. (4 marks)',[['litter-in-bin-sign','using the bin',0],['paintbrush','writing on walls',1],['potable-water','turning off the tap',0],['vertical-traffic-light','crossing on red',1]],GN),
+   MA('4. Match the place to the responsibility. (3 marks)',['at home','at school','on the road'],['help with chores','listen to the teacher','follow traffic rules']),
+   CH('5. True or false? Circle. (3 marks)',[['Every child has the right to play.',0],['It is fine to waste water.',1],['Good citizens help others.',0]],TF),
+   WR('Write one way you were a good citizen this week. (no marks)',['______________________________________']),
+   HOW),
+  pg('Word Mat: Rights and Responsibilities','Keep this mat on the table. Read the words together.','Know the key words about rights and responsibilities.',
+   CN(['school','soccer-ball','stethoscope','house','shield'],'a name · food · clean water · a home · school · play · health care · to be safe · to be loved','Rights: what every child should have'),
+   CN(['broom','books','potable-water','litter-in-bin-sign'],'help at home · do homework · look after books · save water · use the bin · follow rules','Responsibilities: what we should do'),
+   CN(['handshake','triangular-flag'],'A <b>good citizen</b> follows rules and laws, helps others, respects people of all faiths and looks after the country.','Good citizens'),
+   NO('Rights and responsibilities <b>go together</b>: the right to a clean park → my responsibility to keep it clean.'),
+   BK(['right','responsibility','citizen','law','rule','respect','safe','fair']),
+   DR('Draw yourself being a good citizen.',110))]);
+
+ /* ---- Topic 3: Festivals of Pakistan ---- */
+ mo(7,'Which Festival?',
+  CN(['crescent-moon','triangular-flag','blossom'],'Pakistan has <b>religious festivals</b>, like the two Eids, Christmas, Holi and Diwali, and <b>national days</b>, like Pakistan Day on 23 March and Independence Day on 14 August. People of many faiths live in Pakistan.','Two kinds of festivals'),
+  SO('B. Religious festival or national day?',['religious festival','national day'],['Eid-ul-Fitr','Independence Day','Christmas','Pakistan Day','Holi','Quaid-e-Azam Day'],[0,1,0,1,0,1]));
+ mo(8,'Festival Facts',
+  CN(['spiral-calendar','crescent-moon'],'The <b>Eids</b> follow the <b>Islamic calendar</b>, which goes by the moon. So Eid comes about 10 or 11 days earlier every year. National days come on the <b>same date</b> every year.','Festival dates'),
+  WP('B. Solve.',['Ali got Rs 100 Eidi from Nana and Rs 50 from Chachu. He got Rs {{150}}.','Ammi made 24 bowls of sheer khurma. Guests ate 18 bowls. {{6}} bowls were left.','Independence Day is 2 weeks away. That is {{14}} days.']));
+ mo(9,'My Favourite Festival',
+  MA('B. Match the festival to its special thing.',['Eid-ul-Fitr','Eid-ul-Adha','Christmas','Diwali','Independence Day'],['sheer khurma and Eidi','sharing meat with the poor','a decorated tree and cake','small oil lamps called diyas','green and white flags']),
+  WR('C. Write one way to make a festival happy for others.',['______________________________________']),
+  CH('D. Circle the right one.',[['On festivals we',['share with others','keep everything'],0],['We wish our neighbours on',['their festivals','no days'],0]]));
+ addPages(S,'Festivals of Pakistan',[
+  pg('Festivals Warm-up ★','Start here if this topic is new. Talk about the festivals your family celebrates.','Name some festivals of Pakistan.',
+   CN(['crescent-moon','triangular-flag','sparkles'],'A <b>festival</b> is a happy day that people celebrate together. We wear new clothes, eat special food and visit family.','Festivals'),
+   CP('A. Which festival? Circle.',[['wrapped-gift','Eidi money',0],['goat','a goat for sacrifice',1],['triangular-flag','green and white flags',2]],['Eid-ul-Fitr','Eid-ul-Adha','Independence Day']),
+   BK(['Eid','flags','clothes','share']),
+   F('B. Use the words in the box.',['On {{Eid}} children get Eidi.','We put up {{flags}} on 14 August.','We wear new {{clothes}} on festivals.','We {{share}} food with neighbours.'],1)),
+  pg('Festivals Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain festival dates and why we respect all festivals.',
+   CH('A. True or false? Circle.',[['Eid-ul-Adha comes after Eid-ul-Fitr in the same year.',0],['25 December is also the birthday of Quaid-e-Azam.',0],['Pakistan Day is on 14 August.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Eid is on the same date every year."',1],['Hira says: "We should wish our neighbours on their festivals."',0],['Omar says: "Only Muslims live in Pakistan."',1]],YN),
+   SO('C. Sort them. Religious festival or national day?',['religious festival','national day'],['Diwali','Defence Day','Eid-ul-Adha','Iqbal Day','Easter','Kashmir Day'],[0,1,0,1,0,1]),
+   WR('D. Why is it good to learn about festivals of other faiths?',['______________________________________'])),
+  pg('Topic Test: Festivals of Pakistan (1)','A grown-up reads the instructions and marks the test out of 20.','Check the main festivals of Pakistan.',
+   SC(20,10,16),
+   MA('1. Match the festival to what people do. (5 marks)',['Eid-ul-Fitr','Eid-ul-Adha','Christmas','Holi','Independence Day'],['celebrate after Ramadan','sacrifice an animal','decorate a tree','throw colours','put up flags']),
+   BK(['Ramadan','moon','spring','lights','Eidi']),
+   F('2. Use the words in the box. (5 marks)',['Eid-ul-Fitr comes after the month of {{Ramadan}}.','Eid dates follow the {{moon}}.','Jashn-e-Baharaan welcomes {{spring}}.','Diwali is the festival of {{lights}}.','Money given on Eid is {{Eidi}}.'],1)),
+  pg('Topic Test: Festivals of Pakistan (2)','Add up your marks from both pages.','Check national days and festival facts.',
+   SO('3. Religious festival or national day? (4 marks)',['religious festival','national day'],['Christmas','Pakistan Day','Eid-ul-Fitr','Independence Day'],[0,1,0,1]),
+   CH('4. Circle the right date. (3 marks)',[['Independence Day',['14 August','23 March'],0],['Pakistan Day',['25 December','23 March'],1],['Quaid-e-Azam Day',['25 December','14 August'],0]]),
+   WP('5. Solve. (3 marks)',['Sara got Rs 50, Rs 100 and Rs 20 as Eidi. She got Rs {{170}}.','A street had 30 flags. 12 more were put up. Now there are {{42}} flags.','There were 20 diyas. 5 went out. {{15}} were still lit.']),
+   HOW),
+  pg('Word Mat: Festivals of Pakistan','Keep this mat on the table. Read the words together.','Know the key words and dates of festivals in Pakistan.',
+   CN(['crescent-moon','wrapped-gift','bowl-with-spoon','goat'],'<b>Eid-ul-Fitr</b>: after Ramadan · Eid prayer · Eidi · sheer khurma<br><b>Eid-ul-Adha</b>: sacrifice of an animal · meat shared with family, friends and the poor','Muslim festivals'),
+   CN(['candle','artist-palette','wrapped-gift'],'<b>Christmas</b> (Christians, 25 December) · <b>Easter</b> (Christians, spring) · <b>Holi</b> (Hindus, colours) · <b>Diwali</b> (Hindus, lights) · <b>Baisakhi</b> (Sikhs, harvest)','Festivals of other faiths'),
+   CN(['triangular-flag','spiral-calendar'],'5 February Kashmir Day · 23 March Pakistan Day · 14 August Independence Day · 6 September Defence Day · 9 November Iqbal Day · 25 December Quaid-e-Azam Day','National days'),
+   NO('Eid dates follow the <b>moon</b>, so they move about 10 or 11 days earlier each year. On every festival we <b>share</b>, <b>respect</b> each other and wish our neighbours.'),
+   BK(['festival','celebrate','Eid','Eidi','national day','faith','respect','share']),
+   DR('Draw your family on a festival.',90))]);
+
+ /* ---- Topic 4: Needs and wants ---- */
+ mo(10,'Need or Want?',
+  CN(['bread','potable-water','video-game','candy'],'A <b>need</b> is something we must have to live and stay healthy. A <b>want</b> is something nice to have, but we can live without it.','Needs and wants'),
+  CH('B. True or false? Circle.',[['Wants are things we must have to live.',1],['Clean water is a need.',0],['We should take care of needs first.',0],['A family can buy every want.',1],['Medicine when we are ill is a need.',0]],TF));
+ mo(11,'Basic Needs',
+  CN(['bread','potable-water','t-shirt','house'],'The four <b>basic needs</b> are <b>food</b>, <b>water</b>, <b>clothes</b> and <b>shelter</b> (a home). Children also need <b>love</b>, <b>care</b>, <b>health care</b> and <b>school</b>.','Basic needs'),
+  CP('B. Which basic need is it? Circle.',[['flatbread','roti',0],['potable-water','a glass of water',1],['coat','a jacket',2],['house','a house',3],['banana','a banana',0],['hut','a hut',3]],['food','water','clothes','shelter']));
+ mo(12,'Saving Money',
+  CN(['money-bag','coin','bank'],'To <b>save</b> is to keep some money for later instead of spending it all now. We can keep savings in a money box or in a <b>bank</b>. Saving helps us buy a big want or help in an emergency.','Saving'),
+  NO('Pakistan\'s money is the <b>rupee</b> (Rs). Coins: Rs 1, Rs 2, Rs 5, Rs 10. Notes: Rs 10, 20, 50, 100, 500, 1000, 5000.'),
+  WP('B. Saving sums.',['Hira saves Rs 10 every day. In 7 days she saves Rs {{70}}.','A cricket bat costs Rs 500. Saad has saved Rs 350. He needs Rs {{150}} more.','Zara had Rs 200. She spent Rs 80 and saved the rest. She saved Rs {{120}}.']));
+ addPages(S,'Needs and wants',[
+  pg('Needs and Wants Warm-up ★','Start here if this topic is new. Look in the kitchen together and talk about what we need.','Say if something is a need or a want.',
+   CN(['bread','teddy-bear'],'A <b>need</b> is something we must have, like food. A <b>want</b> is something nice to have, like a toy.','Needs and wants'),
+   CP('A. Need or want? Circle.',[['bread','bread',0],['balloon','a balloon',1],['potable-water','water',0],['candy','sweets',1],['house','a home',0],['kite','a kite',1]],NW),
+   BK(['food','water','home']),
+   F('B. Use the words in the box.',['We eat {{food}}.','We drink {{water}}.','We live in a {{home}}.'],1)),
+  pg('Needs and Wants Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain needs, wants and wise choices with money.',
+   CH('A. True or false? Circle.',[['Shelter means a home.',0],['A mobile phone is a basic need.',1],['A want can be bought later if we save.',0],['Money grows on trees.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "Sweets are a need."',1],['Sana says: "A warm coat in winter is a need."',0],['Bilal says: "Saving a little each week helps."',0]],YN),
+   WP('C. Think it through.',['Ayan has Rs 300. Shoes for school cost Rs 250 and a toy costs Rs 200. He should buy the {{shoes}}.','He then has Rs {{50}} left to save.','If he saves Rs 50 every week, in 3 more weeks he will have Rs {{200}} for the toy.']),
+   WR('D. A need for one person can be a want for another. Give an example.',['______________________________________'])),
+  pg('Topic Test: Needs and Wants (1)','A grown-up reads the instructions and marks the test out of 20.','Check needs and wants.',
+   SC(20,10,16),
+   CP('1. Need or want? Circle. (6 marks)',[['flatbread','roti',0],['video-game','a video game',1],['potable-water','clean water',0],['lollipop','a lollipop',1],['coat','a warm coat',0],['balloon','a balloon',1]],NW),
+   BK(['food','water','clothes','shelter']),
+   F('2. Name the basic need. (4 marks)',['We eat {{food}} to grow.','We drink {{water}} to live.','We wear {{clothes}} to keep warm.','A home gives us {{shelter}}.'],1)),
+  pg('Topic Test: Needs and Wants (2)','Add up your marks from both pages.','Check money and saving.',
+   WP('3. Solve. (4 marks)',['Ali saves Rs 20 a week. In 5 weeks he saves Rs {{100}}.','A book costs Rs 150. Hira has Rs 90. She needs Rs {{60}} more.','Sana had Rs 50. She spent Rs 15. She has Rs {{35}} left.','Two Rs 10 coins and one Rs 50 note make Rs {{70}}.']),
+   CH('4. Save or spend? Circle the wiser choice. (3 marks)',[['You need a new school shirt.',['buy it','buy a toy instead'],0],['You want a bicycle next month.',['save','spend it all now'],0],['You have money left after buying lunch.',['save it','throw it away'],0]]),
+   CH('5. True or false? Circle. (3 marks)',[['Needs come before wants.',0],['A bank keeps money safe.',0],['Toys are a basic need.',1]],TF),
+   HOW),
+  pg('Word Mat: Needs and Wants','Keep this mat on the table. Read the words together.','Know the key words about needs, wants and saving.',
+   CN(['bread','potable-water','t-shirt','house'],'<b>food · water · clothes · shelter</b> (a home)<br>Children also need love, care, health care and school.','Needs: we must have them'),
+   CN(['video-game','teddy-bear','candy','balloon'],'toys · games · sweets · a new bike · a party','Wants: nice to have'),
+   CN(['coin','money-bag','bank'],'Our money is the <b>rupee</b> (Rs). Coins: Rs 1, 2, 5, 10. Notes: Rs 10, 20, 50, 100, 500, 1000, 5000.','Money'),
+   NO('<b>Wise choices</b>: needs first, wants later · save a little each week · keep money in a money box or a bank · think before you buy.'),
+   BK(['need','want','basic needs','shelter','save','spend','rupee','bank']),
+   DR('Draw something you are saving for.',90))]);
+});

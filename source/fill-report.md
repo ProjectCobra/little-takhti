@@ -866,63 +866,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g3-history (55 pages)
-- p25 0.25 Muslim scientists / Who Did What?
-- p26 0.30 Muslim scientists / Al-Biruni in Pakistan
-- p27 0.09 Muslim scientists / Be a Scientist
-- p28 0.35 Independence in 1947 / 1947
-- p29 0.15 Independence in 1947 / Then and Now
-- p30 0.15 Independence in 1947 / Ask an Elder
-- p31 0.43 The Mughal empire / Who Were the Mughals?
-- p32 0.45 The Mughal empire / The Great Mughals
-- p33 0.44 The Mughal empire / Akbar the Great
-- p34 0.36 The Mughal empire / Mughal Buildings in Pakistan
-- p35 0.46 The Mughal empire / Mughal Gardens
-- p36 0.37 The Mughal empire / Arts and Crafts
-- p37 0.41 The Mughal empire / Life at Court
-- p38 0.42 The Mughal empire / Mughal Timeline Maths
-- p39 0.71 The Mughal empire / The End of the Empire
-- p40 0.39 The Mughal empire / Be a Historian
-- p41 0.40 Sir Syed Ahmad Khan / Who Was Sir Syed?
-- p42 0.56 Sir Syed Ahmad Khan / Sir Syed's Timeline
-- p43 0.44 Sir Syed Ahmad Khan / After 1857
-- p44 0.47 Sir Syed Ahmad Khan / Aligarh College
-- p45 0.47 Sir Syed Ahmad Khan / Books for Everyone
-- p46 0.61 Sir Syed Ahmad Khan / The Aligarh Movement
-- p47 0.39 Sir Syed Ahmad Khan / Match the Facts
-- p48 0.40 Sir Syed Ahmad Khan / Then and Now
-- p49 0.35 Sir Syed Ahmad Khan / Timeline Maths
-- p50 0.39 Sir Syed Ahmad Khan / Be a Historian
-- p51 0.46 Fatima Jinnah / Who Was Fatima Jinnah?
-- p52 0.71 Fatima Jinnah / Her Timeline
-- p53 0.57 Fatima Jinnah / A Dentist
-- p54 0.43 Fatima Jinnah / Beside the Quaid
-- p55 0.47 Fatima Jinnah / Women in the Pakistan Movement
-- p56 0.55 Fatima Jinnah / Madar-e-Millat
-- p57 0.50 Fatima Jinnah / Places Named After Her
-- p58 0.39 Fatima Jinnah / Match the Facts
-- p59 0.42 Fatima Jinnah / Timeline Maths
-- p60 0.43 Fatima Jinnah / Be a Historian
-- p61 0.48 Ancient Persia / Where Was Ancient Persia?
-- p62 0.57 Ancient Persia / Cyrus the Great
-- p63 0.43 Ancient Persia / Darius and Persepolis
-- p64 0.47 Ancient Persia / Running a Big Empire
-- p65 0.56 Ancient Persia / The Royal Road
-- p66 0.53 Ancient Persia / Clever Persian Ideas
-- p67 0.55 Ancient Persia / Persia and Our Land
-- p68 0.56 Ancient Persia / The End of the Empire
-- p69 0.55 Ancient Persia / Timeline Maths
-- p70 0.42 Ancient Persia / Be a Historian
-- p71 0.54 Explorers and maps / Who Are Explorers?
-- p72 0.66 Explorers and maps / Ibn Battuta
-- p73 0.51 Explorers and maps / Al-Idrisi's Map
-- p74 0.42 Explorers and maps / Famous Explorers
-- p75 0.49 Explorers and maps / Tools for the Journey
-- p76 0.52 Explorers and maps / Old Maps and New Maps
-- p77 0.61 Explorers and maps / The Spice Routes
-- p79 0.54 Explorers and maps / Timeline Maths
-- p80 0.46 Explorers and maps / Be an Explorer
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -1049,6 +992,37 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p27 0.28 Sentences about me / Picture Story
 - p33 0.69 Writing practice / Story: The Red Kite
 - p34 0.69 Writing practice / Story: Eid Day
+
+## g3-history (29 pages)
+- p51 0.46 Fatima Jinnah / Who Was Fatima Jinnah?
+- p52 0.71 Fatima Jinnah / Her Timeline
+- p53 0.57 Fatima Jinnah / A Dentist
+- p54 0.43 Fatima Jinnah / Beside the Quaid
+- p55 0.47 Fatima Jinnah / Women in the Pakistan Movement
+- p56 0.55 Fatima Jinnah / Madar-e-Millat
+- p57 0.50 Fatima Jinnah / Places Named After Her
+- p58 0.39 Fatima Jinnah / Match the Facts
+- p59 0.42 Fatima Jinnah / Timeline Maths
+- p60 0.43 Fatima Jinnah / Be a Historian
+- p61 0.48 Ancient Persia / Where Was Ancient Persia?
+- p62 0.57 Ancient Persia / Cyrus the Great
+- p63 0.43 Ancient Persia / Darius and Persepolis
+- p64 0.47 Ancient Persia / Running a Big Empire
+- p65 0.56 Ancient Persia / The Royal Road
+- p66 0.53 Ancient Persia / Clever Persian Ideas
+- p67 0.55 Ancient Persia / Persia and Our Land
+- p68 0.56 Ancient Persia / The End of the Empire
+- p69 0.55 Ancient Persia / Timeline Maths
+- p70 0.42 Ancient Persia / Be a Historian
+- p71 0.54 Explorers and maps / Who Are Explorers?
+- p72 0.66 Explorers and maps / Ibn Battuta
+- p73 0.51 Explorers and maps / Al-Idrisi's Map
+- p74 0.42 Explorers and maps / Famous Explorers
+- p75 0.49 Explorers and maps / Tools for the Journey
+- p76 0.52 Explorers and maps / Old Maps and New Maps
+- p77 0.61 Explorers and maps / The Spice Routes
+- p79 0.54 Explorers and maps / Timeline Maths
+- p80 0.46 Explorers and maps / Be an Explorer
 
 ## urdu (24 pages)
 - p1 0.41 چھوٹی اشکال / حروف کی چھوٹی اشکال

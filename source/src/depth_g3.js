@@ -4827,3 +4827,214 @@ DEPTH.push(({addPages})=>{const S='g3-history';
    BK(['Silk Road','trade','trader','caravan','caravanserai','silk','spices','porcelain','Karakoram','Khunjerab']),
    DR('Draw your own Silk Road journey.',45))]);
 });
+
+/* ---- Depth batch D99: Grade 3 History topics 9 to 12 ---- */
+DEPTH.push(({addPages})=>{const S='g3-history';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+
+ /* ---- Topic 9: Muslim scientists ---- */
+ mo(25,'Who Did What?',
+  CN(['books','globe-showing-europe-africa','scroll'],"About 1,200 years ago, <b>Baghdad</b> was a great city of learning. Its library, the <b>House of Wisdom</b>, gathered books from Greece, Persia and India. Scholars <b>translated</b> them into Arabic, tested the ideas and added new ones.","The golden age of learning"),
+  BK(['Al-Khwarizmi','Ibn Sina','Ibn al-Haytham','Al-Biruni']),
+  FP('B. Who am I? Write the name.',[['abacus','My book gave us the word algebra. {{Al-Khwarizmi}}'],['pill','I wrote the Canon of Medicine. {{Ibn Sina}}'],['eye','I showed that light goes into our eyes. {{Ibn al-Haytham}}'],['globe-with-meridians','I measured the Earth in Punjab. {{Al-Biruni}}']],2));
+ mo(26,'Al-Biruni in Pakistan',
+  CN(['snow-capped-mountain','triangular-ruler','globe-with-meridians'],"Al-Biruni was born in <b>973</b> in Central Asia. He came to our land with Sultan <b>Mahmud of Ghazni</b> and learnt <b>Sanskrit</b>. At <b>Nandana Fort</b> in the Salt Range, he measured the <b>height</b> of a hill. From the top he measured how far down the <b>horizon</b> dipped. Then with clever <b>maths</b> he worked out the size of the Earth.","How he did it"),
+  BK(['height','top','horizon','maths']),
+  F('B. His method, step by step. Use the words in the box.',['First, measure the {{height}} of the hill.','Next, climb to the {{top}}.','Then measure the angle down to the {{horizon}}.','Last, use {{maths}} to work out the size of the Earth.'],1));
+ mo(27,'Be a Scientist',
+  CN(['eye','light-bulb','candle'],"Long ago many people thought our eyes sent out rays to see things. <b>Ibn al-Haytham</b>, born in <b>Basra</b> about 1,000 years ago, did not just believe it. He <b>tested</b> it. In a dark room with a tiny hole in the wall, light from outside made an <b>upside-down picture</b> on the opposite wall. He showed that we see because <b>light goes into our eyes</b>. Testing ideas like this is called the <b>scientific method</b>.","Ibn al-Haytham tested ideas"),
+  BK(['question','guess','test','record','found']),
+  CY('B. The steps of a scientist. Fill in the missing words.',[['red-question-mark','Ask a {{question}}'],['thought-balloon','Make a {{guess}}'],['test-tube','Do a fair {{test}}'],['eyes','Watch and {{record}}'],['check-mark-button','Say what you {{found}}']]));
+ addPages(S,'Muslim scientists',[
+  pg('Muslim Scientists Warm-up ★','Start here if this topic is new. Talk about what a scientist does.','Name one Muslim scientist and say what he found out.',
+   CN(['scientist','books','light-bulb'],'Long ago, Muslim scientists asked questions about <b>numbers</b>, the <b>body</b>, <b>light</b> and the <b>Earth</b>. They read many books and did careful tests. Their ideas still help us today.','Scientists of long ago'),
+   CP('A. Is it true? Circle yes or no.',[['scientist','Scientists ask questions.',0],['test-tube','Scientists test their ideas.',0],['books','They read many books.',0],['sleeping-face','Scientists never think.',1],['eye','Ibn al-Haytham studied light.',0],['pizza','Ibn Sina wrote about pizza.',1]],YN),
+   BK(['algebra','medicine','Earth']),
+   F('B. Use the words in the box.',['Al-Khwarizmi gave us {{algebra}}.','Ibn Sina wrote about {{medicine}}.','Al-Biruni measured the {{Earth}}.'],1),
+   DR('C. Draw a scientist doing a test.',40)),
+  pg('Muslim Scientists Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how Muslim scientists tested and shared ideas.',
+   CH('A. True or false? Circle.',[['Al-Biruni measured the Earth at Nandana Fort.',0],['Ibn al-Haytham said our eyes send out rays.',1],['The House of Wisdom was a big library.',0],['Al-Biruni wrote Kitab al-Hind about India.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Ibn Sina wrote the Canon of Medicine."',0],['Hina says: "Al-Khwarizmi studied light and eyes."',1],['Omar says: "A scientist tests an idea before believing it."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Ibn Sina','Al-Biruni','Ibn al-Haytham','Babur'],3],['',['Baghdad','Cordoba','Bukhara','Islamabad'],3],['',['question','guess','test','nap'],3]]),
+   WR('D. Why is it better to test an idea than just believe it?',[L])),
+  pg('Topic Test: Muslim Scientists (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Muslim scientists.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Al-Khwarizmi worked in Baghdad.',0],['Ibn Sina was a doctor.',0],['Al-Biruni measured the Earth in Punjab.',0],['Ibn al-Haytham studied sound only.',1],['The House of Wisdom was a hospital.',1]],TF),
+   BK(['algebra','Canon','light','Nandana','Sanskrit']),
+   F('2. Use the words in the box. (5 marks)',['Al-Khwarizmi\'s book gave us the word {{algebra}}.','Ibn Sina wrote the {{Canon}} of Medicine.','Ibn al-Haytham showed that {{light}} goes into our eyes.','Al-Biruni measured the Earth at {{Nandana}} Fort.','Al-Biruni learnt {{Sanskrit}} to read Indian books.'],1)),
+  pg('Topic Test: Muslim Scientists (2)','Add up your marks from both pages.','Check the scientists, their work and the scientific method.',
+   MA('3. Match. (4 marks)',['Al-Khwarizmi','Ibn Sina','Ibn al-Haytham','Al-Biruni'],['numbers and algebra','medicine','light and eyes','size of the Earth']),
+   CH('4. Which step comes first? Circle. (3 marks)',[['',['ask a question','say what you found'],0],['',['make a guess','do a test'],0],['',['do a test','ask a question'],1]]),
+   WP('5. Solve. (2 marks)',['Al-Biruni was born in 973 and Ibn Sina in 980: {{7}} years apart.','A scientist tests 4 plants for 5 days: {{20}} checks.']),
+   WR('6. Write one question you would like to test. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Muslim Scientists','Keep this mat on the table. Read the words together.','Know the key words and people of this topic.',
+   CN(['abacus','pill','eye','globe-with-meridians'],'<b>Al-Khwarizmi</b>: algebra, Baghdad · <b>Ibn Sina</b>: Canon of Medicine · <b>Ibn al-Haytham</b>: light and the eye, born in Basra · <b>Al-Biruni</b> (born 973): measured the Earth at Nandana Fort, wrote Kitab al-Hind','Key people'),
+   CN(['books','classical-building'],'<b>House of Wisdom</b>: a great library in Baghdad · <b>translate</b>: change words into another language · <b>experiment</b>: a fair test of an idea','Key ideas'),
+   CY('The scientific method',[['red-question-mark','question'],['thought-balloon','guess'],['test-tube','test'],['eyes','record'],['check-mark-button','result']]),
+   NO('<b>Remember</b>: Ibn al-Haytham taught that we should check what we read, not just believe it. Ask, test and share!'),
+   BK(['scientist','experiment','algebra','medicine','light','measure','horizon','translate','library','question']))]);
+
+ /* ---- Topic 10: Independence in 1947 ---- */
+ mo(28,'1947',
+  CN(['spiral-calendar','scroll','crescent-moon'],"On <b>3 June 1947</b> the British announced a plan to divide British India. Pakistan came into being on <b>14 August 1947</b>. At first Pakistan had two parts, <b>West Pakistan</b> and <b>East Pakistan</b>, about 1,600 km apart. <b>Liaquat Ali Khan</b> became the first Prime Minister. The new country had to set up offices, a bank and an army almost from nothing.","A new country"),
+  MA('B. Match.',['3 June 1947','14 August 1947','Liaquat Ali Khan','Karachi'],['the plan was announced','Pakistan came into being','first Prime Minister','first capital']));
+ mo(29,'Then and Now',
+  CN(['triangular-flag','crescent-moon','star'],"Our flag was chosen on <b>11 August 1947</b>. The <b>dark green</b> part stands for the Muslim majority and the <b>white</b> stripe for minorities. The <b>crescent</b> stands for progress and the <b>star</b> for light and knowledge. Our national anthem, written by <b>Hafeez Jalandhari</b>, was approved in <b>1954</b>.","Signs of a new nation"),
+  CP('B. Circle 1947 or now.',[['ship','Karachi is the capital.',0],['classical-building','Islamabad is the capital.',1],['locomotive','Families crowd onto trains to reach new homes.',0],['mobile-phone','News comes on mobile phones.',1],['radio','People hear the news on the radio.',0],['motorway','Motorways join big cities.',1]],['1947','now']));
+ mo(30,'Ask an Elder',
+  CN(['old-woman','speech-balloon','memo'],"History is not only in books. When a grandparent tells you what they saw, that is called <b>oral history</b>. Their story is a <b>primary source</b>: it comes from someone who was there. Old photos, letters and tickets are primary sources too. Ask kindly, listen well and write down what you hear.","Oral history"),
+  CH('B. Is it a good interview question? Circle yes or no.',[['What games did you play as a child?',0],['What was your school like?',0],['What do you remember about 14 August?',0],['Can I have your phone now?',1]],YN),
+  CH('C. Is it a primary source? Circle yes or no.',[['an old train ticket',0],['a cartoon made last year',1],['a letter written in 1947',0]],YN));
+ addPages(S,'Independence in 1947',[
+  pg('Independence in 1947 Warm-up ★','Start here if this topic is new. Look at the flag of Pakistan together.','Say when Pakistan was made and how we celebrate it.',
+   CN(['crescent-moon','triangular-flag','party-popper'],'Pakistan was made on <b>14 August 1947</b>. Our leader was the <b>Quaid-e-Azam</b>. Every year on 14 August we raise the <b>flag</b>, sing the <b>national anthem</b> and celebrate <b>Independence Day</b>.','Our Independence Day'),
+   CP('A. Is it true? Circle yes or no.',[['triangular-flag','Our flag is green and white.',0],['crescent-moon','Our flag has a crescent.',0],['snowman','Independence Day is in December.',1],['man','The Quaid-e-Azam was our leader.',0],['locomotive','Many families moved by train in 1947.',0],['rocket','In 1947 people flew in rockets.',1]],YN),
+   BK(['14 August','green','Karachi']),
+   F('B. Use the words in the box.',['Independence Day is on {{14 August}}.','Our flag is dark {{green}} and white.','The first capital was {{Karachi}}.'],1),
+   DR('C. Draw how your family celebrates 14 August.',40)),
+  pg('Independence in 1947 Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why 1947 was a time of hope and hardship.',
+   CH('A. True or false? Circle.',[['The 3 June Plan came before independence.',0],['Liaquat Ali Khan was the first Governor-General.',1],['Pakistan once had an East and a West part.',0],['The star on our flag stands for light and knowledge.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Islamabad was our first capital."',1],['Hina says: "Hafeez Jalandhari wrote our national anthem."',0],['Omar says: "The flag was chosen on 11 August 1947."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['crescent','star','white stripe','tiger'],3],['',['letter','old photo','ticket','video game'],3]]),
+   WR('D. Why was 1947 a time of both hope and hardship?',[L])),
+  pg('Topic Test: Independence in 1947 (1)','A grown-up reads the instructions and marks the test out of 20.','Check key facts about 1947.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Pakistan was made on 14 August 1947.',0],['Karachi was the first capital.',0],['The Quaid-e-Azam was the first Governor-General.',0],['Our flag is red and blue.',1],['Nobody moved home in 1947.',1]],TF),
+   BK(['Liaquat Ali Khan','3 June','minorities','Hafeez Jalandhari','primary source']),
+   F('2. Use the words in the box. (5 marks)',['The plan to divide British India came on {{3 June}} 1947.','The first Prime Minister was {{Liaquat Ali Khan}}.','The white stripe stands for {{minorities}}.','{{Hafeez Jalandhari}} wrote the national anthem.','A letter from 1947 is a {{primary source}}.'],1)),
+  pg('Topic Test: Independence in 1947 (2)','Add up your marks from both pages.','Check the flag, dates and oral history.',
+   MA('3. Match the part of the flag. (4 marks)',['dark green','white','crescent','star'],['Muslim majority','minorities','progress','light and knowledge']),
+   CH('4. Circle 1947 or now. (3 marks)',[['Islamabad is the capital.',1],['Karachi is the capital.',0],['News on mobile phones.',1]],['1947','now']),
+   WP('5. Solve. (2 marks)',['Pakistan was made in 1947. It turned 75 in {{2022}}.','From 1947 to 2026 is {{79}} years.']),
+   WR('6. Write one question to ask an elder about the past. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Independence in 1947','Keep this mat on the table. Read the words together.','Know the key words and dates of 1947.',
+   CN(['spiral-calendar','scroll','crescent-moon'],'<b>3 June 1947</b>: the plan · <b>11 August 1947</b>: flag chosen · <b>14 August 1947</b>: Pakistan · <b>1954</b>: national anthem approved','Key dates'),
+   CN(['man','triangular-flag','classical-building'],'<b>Quaid-e-Azam</b>: first Governor-General · <b>Liaquat Ali Khan</b>: first Prime Minister · <b>Karachi</b>: first capital · <b>Islamabad</b>: capital today','Key people and places'),
+   CY('Our flag',[['green-square','green: Muslim majority'],['white-circle','white: minorities'],['crescent-moon','crescent: progress'],['star','star: light and knowledge']]),
+   BK(['independence','freedom','capital','migrate','refugee','flag','anthem','oral history','primary source','celebrate']))]);
+
+ /* ---- Topic 11: The Mughal empire ---- */
+ mo(31,'Who Were the Mughals?',
+  CN(['horse','crown','scroll'],"Babur came from <b>Fergana</b> in Central Asia (now in Uzbekistan). He was related to the great conquerors <b>Timur</b> and <b>Genghis Khan</b>. At the First Battle of <b>Panipat</b> in 1526 he defeated <b>Ibrahim Lodi</b>, the Sultan of Delhi. Babur wrote the story of his own life, the <b>Baburnama</b>, and he loved gardens.","Babur"),
+  WP('B. Solve.',['Babur won at Panipat in 1526 and died in 1530. He ruled for {{4}} years.','The Battle of Panipat was {{500}} years before 2026.']));
+ mo(32,'The Great Mughals',
+  CN(['crown','castle','deer'],"<b>Humayun</b> lost his throne to <b>Sher Shah Suri</b> in 1540 and won it back in 1555. Sher Shah built <b>Rohtas Fort</b> near Jhelum and made a silver coin called the <b>rupiya</b>; our rupee gets its name from it. <b>Jahangir</b> built the <b>Hiran Minar</b> in Sheikhupura in memory of his pet antelope.","More about the emperors"),
+  MA('B. Match the emperor to the fact.',['Humayun','Akbar','Jahangir','Shah Jahan'],['lost and won back his throne','became emperor at 13','built Hiran Minar','built the Taj Mahal']));
+ mo(33,'Akbar the Great',
+  CN(['books','musical-notes','classical-building'],"Akbar could not read well, but he loved books and had them <b>read aloud</b> to him. His library had thousands of books. His court had nine famous people called the <b>Nine Jewels</b>, such as <b>Abul Fazl</b>, who wrote the Akbarnama, <b>Birbal</b>, famous for his wit, and the singer <b>Tansen</b>. Akbar also built a new city, <b>Fatehpur Sikri</b>.","Akbar's court"),
+  CH('B. True or false? Circle.',[['Akbar loved having books read to him.',0],['Tansen was a famous singer.',0],['Abul Fazl wrote the Akbarnama.',0],['Akbar built Islamabad.',1]],TF));
+ mo(34,'Mughal Buildings in Pakistan',
+  CN(['mosque','castle','classical-building'],"For more than 300 years the <b>Badshahi Mosque</b> was the biggest mosque in the world. The <b>Wazir Khan Mosque</b> in Lahore is famous for its colourful tiles. The <b>Shah Jahan Mosque</b> in Thatta has 93 domes.","Famous buildings"),
+  BK(['Lahore','Thatta','Sheikhupura']),
+  FP('B. Write the city.',[['mosque','Badshahi Mosque: {{Lahore}}'],['mosque','Shah Jahan Mosque: {{Thatta}}'],['deer','Hiran Minar: {{Sheikhupura}}'],['mosque','Wazir Khan Mosque: {{Lahore}}']],2));
+ mo(35,'Mughal Gardens',
+  CN(['droplet','national-park','sunflower'],"The Persian words <b>char bagh</b> mean \"four gardens\". The <b>Shalimar Gardens</b> in Lahore were built for <b>Shah Jahan</b> in 1641 and 1642. They have <b>three terraces</b>, one above the other, and about <b>410 fountains</b>. A canal brought the water. The gardens cooled the air on hot summer days.","Shalimar Gardens"),
+  WP('B. Solve.',['A garden has 4 parts. Each part has 6 trees. There are {{24}} trees.','A pool has 3 rows of 9 fountains. There are {{27}} fountains.']));
+ mo(36,'Arts and Crafts',
+  CN(['artist-palette','paintbrush','gem-stone'],"Mughal painters made tiny pictures called <b>miniatures</b>, with brushes of just a few squirrel hairs. Colours came from <b>stones, plants and minerals</b>. <b>Calligraphers</b> wrote beautiful letters. Builders set coloured stones into white marble; this is called <b>pietra dura</b>. Tile makers made bright glazed <b>kashi</b> tiles.","Mughal arts"),
+  MA('B. Match the craft to what it is.',['miniature','calligraphy','pietra dura','kashi tiles'],['a tiny detailed painting','beautiful handwriting','coloured stones set in marble','bright glazed tiles']));
+ mo(37,'Life at Court',
+  CN(['classical-building','crown','bell'],"In the <b>Diwan-e-Aam</b> (Hall of Public Audience) the emperor listened to ordinary people. In the <b>Diwan-e-Khas</b> he met important guests. Each morning he showed himself at a window called the <b>jharokha</b>. Jahangir wrote that he hung a <b>Chain of Justice</b> with bells that anyone could ring to ask for help.","At the emperor's court"),
+  MA('B. Match.',['Diwan-e-Aam','Diwan-e-Khas','jharokha','Chain of Justice'],['hall for ordinary people','hall for important guests','window where the emperor appeared','bells anyone could ring']));
+ mo(38,'Mughal Timeline Maths',
+  NO("Akbar ruled from 1556 to 1605. Jahangir ruled from 1605 to 1627. Shah Jahan ruled from 1628 to 1658. Aurangzeb ruled from 1658 to 1707."),
+  WP('B. Solve.',['Akbar ruled for {{49}} years.','Jahangir ruled for {{22}} years.','Shah Jahan ruled for {{30}} years.','Aurangzeb ruled for {{49}} years.','Who ruled longer, Shah Jahan or Jahangir? {{Shah Jahan}}']));
+ mo(39,'The End of the Empire',
+  NO("<b>Bahadur Shah Zafar</b> was also a poet who wrote in Urdu. After 1857 the British sent him far away to <b>Rangoon</b> (now Yangon in Myanmar), where he died in 1862."));
+ mo(40,'Be a Historian',
+  CN(['crown','mosque','artist-palette'],"The Mughals ruled from <b>1526</b> to <b>1857</b>. Persian at their court mixed with local languages and helped <b>Urdu</b> grow.","Why the Mughals matter"),
+  CH('B. Odd one out. Circle the one that is different.',[['',['Babur','Akbar','Aurangzeb','Iqbal'],3],['',['Badshahi Mosque','Shalimar Gardens','Lahore Fort','Faisal Mosque'],3]]));
+ addPages(S,'The Mughal empire',[
+  pg('The Mughal Empire Warm-up ★','Start here if this topic is new. Look at a picture of the Badshahi Mosque.','Say who the Mughals were and name one Mughal building.',
+   CN(['crown','mosque','national-park'],'The <b>Mughals</b> were kings called <b>emperors</b>. They ruled our land for more than 300 years. They built beautiful <b>mosques</b>, <b>forts</b> and <b>gardens</b>. Many of them are in <b>Lahore</b>.','The Mughals'),
+   CP('A. Is it true? Circle yes or no.',[['crown','The Mughals were emperors.',0],['mosque','They built the Badshahi Mosque.',0],['national-park','Mughal gardens had fountains.',0],['airplane','Babur came by aeroplane.',1],['elephant','Mughals rode elephants in parades.',0],['robot','Robots painted Mughal pictures.',1]],YN),
+   BK(['Babur','Lahore','Shalimar']),
+   F('B. Use the words in the box.',['The first Mughal emperor was {{Babur}}.','The Badshahi Mosque is in {{Lahore}}.','The {{Shalimar}} Gardens have many fountains.'],1),
+   DR('C. Draw a Mughal dome or a fountain.',40)),
+  pg('The Mughal Empire Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain what the Mughals did and put the emperors in order.',
+   CH('A. True or false? Circle.',[['Babur defeated Ibrahim Lodi at Panipat.',0],['Akbar became emperor when he was 30.',1],['Sher Shah Suri built Rohtas Fort.',0],['Bahadur Shah Zafar was the last Mughal emperor.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "The Taj Mahal is in Lahore."',1],['Hina says: "Jahangir built Hiran Minar for his pet antelope."',0],['Omar says: "Aurangzeb came after Shah Jahan."',0]],YN),
+   CH('C. Who came first? Circle. (Think about the order.)',[['',['Akbar','Jahangir'],0],['',['Aurangzeb','Humayun'],1],['',['Shah Jahan','Babur'],1]]),
+   WR('D. Which Mughal building would you like to visit, and why?',[L,L])),
+  pg('Topic Test: The Mughal Empire (1)','A grown-up reads the instructions and marks the test out of 20.','Check key facts about the Mughal empire.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Babur won at Panipat in 1526.',0],['Akbar became emperor at 13.',0],['Shah Jahan built the Shalimar Gardens.',0],['The Mughals spoke Chinese at court.',1],['Aurangzeb was the first Mughal emperor.',1]],TF),
+   BK(['Badshahi','char bagh','miniature','Diwan-e-Aam','Rangoon']),
+   F('2. Use the words in the box. (5 marks)',['Aurangzeb built the {{Badshahi}} Mosque.','A garden in four parts is a {{char bagh}}.','A tiny, detailed painting is a {{miniature}}.','Ordinary people met the emperor in the {{Diwan-e-Aam}}.','Bahadur Shah Zafar was sent to {{Rangoon}}.'],1)),
+  pg('Topic Test: The Mughal Empire (2)','Add up your marks from both pages.','Check the emperors, buildings and arts.',
+   MA('3. Match the emperor to the building. (4 marks)',['Akbar','Jahangir','Shah Jahan','Aurangzeb'],['rebuilt Lahore Fort','Hiran Minar','Shalimar Gardens','Badshahi Mosque']),
+   CH('4. Mughal or modern? Circle. (3 marks)',[['a miniature painting',0],['a video game',1],['a jharokha window',0]],['Mughal','modern']),
+   WP('5. Solve. (2 marks)',['Jahangir ruled from 1605 to 1627: {{22}} years.','3 rows of 8 fountains: {{24}} fountains.']),
+   WR('6. Write one thing the Mughals left for us. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: The Mughal Empire','Keep this mat on the table. Read the words together.','Know the key words, people and places of the Mughal empire.',
+   CN(['crown'],'<b>Babur</b> 1526 · <b>Humayun</b> · <b>Akbar</b> 1556 to 1605 · <b>Jahangir</b> 1605 to 1627 · <b>Shah Jahan</b> 1628 to 1658 · <b>Aurangzeb</b> 1658 to 1707 · last emperor <b>Bahadur Shah Zafar</b>','The emperors'),
+   CN(['mosque','castle','national-park'],'<b>Badshahi Mosque</b>, <b>Lahore Fort</b>, <b>Shalimar Gardens</b>, <b>Wazir Khan Mosque</b>, <b>Tomb of Jahangir</b> (all in or near Lahore) · <b>Shah Jahan Mosque</b>, Thatta · <b>Hiran Minar</b>, Sheikhupura','Mughal places in Pakistan'),
+   CY('Mughal arts',[['artist-palette','miniature'],['writing-hand','calligraphy'],['gem-stone','pietra dura'],['national-park','char bagh']]),
+   NO('<b>Timeline</b>: 1526 Panipat · 1556 Akbar · 1641 Shalimar Gardens · 1673 Badshahi Mosque · 1857 end of the empire'),
+   BK(['emperor','empire','court','noble','Persian','miniature','calligraphy','fountain','terrace','dome']))]);
+
+ /* ---- Topic 12: Sir Syed Ahmad Khan ---- */
+ mo(41,'Who Was Sir Syed?',
+  CN(['old-woman','books','balance-scale'],"Sir Syed's mother, <b>Aziz-un-Nisa</b>, taught him to be honest, kind and hard-working. In <b>1838</b> he began work in the courts of the East India Company and later became a <b>judge</b>. In <b>1847</b> he wrote <b>Asar-us-Sanadid</b>, a book about the old buildings of Delhi.","Growing up"),
+  WP('B. Solve.',['He began work in 1838. He was {{21}} years old.','He wrote Asar-us-Sanadid in 1847, when he was {{30}}.']));
+ mo(42,"Sir Syed's Timeline",
+  MA('B. Match the year to the event.',['1869','1870','1877','1888'],['visits England','starts Tahzib-ul-Akhlaq','the school becomes a college','is given the title Sir']));
+ mo(43,'After 1857',
+  CN(['scroll','handshake','fountain-pen'],"In <b>1857</b> Sir Syed was a judge at <b>Bijnor</b>, and during the fighting he helped save lives. In <b>1859</b> he wrote <b>Asbab-e-Baghawat-e-Hind</b> (The Causes of the Indian Revolt). He said the war happened partly because the rulers did not understand the people, and the people had no voice in the government.","A brave book"),
+  CH('B. True or false? Circle.',[['Sir Syed wrote a book about the causes of the war.',0],['He thought rulers and people should understand each other.',0],['He said Muslims should stop learning.',1]],TF));
+ mo(44,'Aligarh College',
+  CN(['school','calendar','cricket-game'],"The school opened on <b>24 May 1875</b>. In <b>1877</b> it became the <b>Muhammadan Anglo-Oriental College</b>. Students lived in hostels, played <b>sports</b> such as cricket and took part in <b>debates</b>. Sir Syed asked many people to give money to help build it.","College life"),
+  WP('B. Solve.',['The school opened in 1875 and became a college in 1877, {{2}} years later.','40 people each give 5 rupees. That is {{200}} rupees.']));
+ mo(45,'Books for Everyone',
+  CN(['books','globe-showing-europe-africa','newspaper'],"Sir Syed went to England in <b>1869</b> and stayed for more than a year. He visited <b>Cambridge</b> and <b>Oxford</b> universities and dreamt of a college like them for the Muslims of India. He also stood up for the <b>Urdu</b> language and wrote in a simple, clear style so that more people could read.","Learning from the world"),
+  CH('B. Circle.',[['The Scientific Society translated books into',['Urdu','French'],0],['In England he visited',['Cambridge and Oxford','Paris and Rome'],0]]));
+ mo(46,'The Aligarh Movement',
+  CN(['busts-in-silhouette','graduation-cap'],"Famous Aligarh students include <b>Liaquat Ali Khan</b>, Pakistan's first Prime Minister, and <b>Maulana Muhammad Ali Jauhar</b>. In <b>1886</b> Sir Syed started the <b>Muhammadan Educational Conference</b>, which met every year to plan more schools.","Aligarh students"));
+ mo(47,'Match the Facts',
+  BK(['1817','Aziz-un-Nisa','1875','1920']),
+  F('B. Use the words in the box.',['Sir Syed was born in {{1817}}.','His mother was {{Aziz-un-Nisa}}.','He opened his school in {{1875}}.','It became a university in {{1920}}.'],1),
+  CH('C. True or false? Circle.',[['Sir Syed started a magazine.',0],['He opened his school in Lahore.',1],['Liaquat Ali Khan studied at Aligarh.',0]],TF));
+ mo(48,'Then and Now',
+  CN(['school','laptop'],"In Sir Syed's time very few children went to school, and even fewer learnt <b>science</b> or <b>English</b>. Books cost a lot and lessons were by lamp light. Today there are schools, colleges and universities all over Pakistan, such as the <b>Sir Syed University of Engineering and Technology</b> in Karachi.","School then and now"),
+  WR('B. Write one way your school is different from a school in 1875.',[L,L]));
+ mo(49,'Timeline Maths',
+  WP('B. Solve.',['Sir Syed visited England in 1869. He was {{52}} years old.','He was given the title Sir in 1888, {{71}} years after he was born.','He died in 1898. Pakistan was made {{49}} years later.','The university began in 1920. In 2026 it is {{106}} years old.']),
+  CH('C. Before or after 1857? Circle.',[['Sir Syed is born',0],['The Aligarh school opens',1],['He writes Asar-us-Sanadid',0],['Tahzib-ul-Akhlaq begins',1]],['before','after']));
+ mo(50,'Be a Historian',
+  CN(['old-man','school','graduation-cap'],"Sir Syed lived from <b>1817</b> to <b>1898</b>. He believed that <b>education</b> would lift up the Muslims of South Asia. His college and the students it trained helped lead to <b>Pakistan</b>.","Why Sir Syed matters"),
+  CH('B. Odd one out. Circle the one that is different.',[['',['Aligarh','Delhi','Bijnor','Paris'],3],['',['Tahzib-ul-Akhlaq','Asar-us-Sanadid','Asbab-e-Baghawat-e-Hind','Bang-e-Dra'],3]]));
+ addPages(S,'Sir Syed Ahmad Khan',[
+  pg('Sir Syed Ahmad Khan Warm-up ★','Start here if this topic is new. Find Delhi and Aligarh on a map.','Say who Sir Syed was and why he is important.',
+   CN(['old-man','school','books'],'<b>Sir Syed Ahmad Khan</b> was born in <b>Delhi</b> in <b>1817</b>. He loved learning. He opened a school at <b>Aligarh</b> so that Muslim children could learn science and English. He is remembered as a great <b>teacher</b> and leader.','Sir Syed'),
+   CP('A. Is it true? Circle yes or no.',[['old-man','Sir Syed was born in Delhi.',0],['school','He opened a school at Aligarh.',0],['books','He thought learning was important.',0],['video-game','He made video games.',1],['newspaper','He started a magazine.',0],['rocket','He flew to the Moon.',1]],YN),
+   BK(['Delhi','Aligarh','English']),
+   F('B. Use the words in the box.',['Sir Syed was born in {{Delhi}}.','He opened a school at {{Aligarh}}.','Students learnt science and {{English}}.'],1),
+   DR('C. Draw a school building with students.',40)),
+  pg('Sir Syed Ahmad Khan Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how Sir Syed\'s work helped the Muslims of South Asia.',
+   CH('A. True or false? Circle.',[['Sir Syed wrote Asbab-e-Baghawat-e-Hind in 1859.',0],['The Scientific Society translated books into English.',1],['The school became a college in 1877.',0],['Sir Syed lived to see Pakistan made.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Sir Syed\'s magazine was Tahzib-ul-Akhlaq."',0],['Hina says: "Aligarh became a university in 1875."',1],['Omar says: "Sir Syed visited England in 1869."',0]],YN),
+   CH('C. Which came first? Circle.',[['',['Scientific Society','Aligarh school'],0],['',['title Sir','visit to England'],1],['',['Asbab-e-Baghawat-e-Hind','Educational Conference'],0]]),
+   WR('D. Sir Syed said education was the key to a better future. Do you agree? Why?',[L,L])),
+  pg('Topic Test: Sir Syed Ahmad Khan (1)','A grown-up reads the instructions and marks the test out of 20.','Check key facts about Sir Syed.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Sir Syed was born in 1817.',0],['He opened his school at Aligarh.',0],['He started the Scientific Society.',0],['He died in 1947.',1],['He thought only games were important.',1]],TF),
+   BK(['Bijnor','Tahzib-ul-Akhlaq','1875','Liaquat Ali Khan','1920']),
+   F('2. Use the words in the box. (5 marks)',['In 1857 Sir Syed was a judge at {{Bijnor}}.','His magazine was {{Tahzib-ul-Akhlaq}}.','The school at Aligarh opened in {{1875}}.','It became a university in {{1920}}.','{{Liaquat Ali Khan}} studied at Aligarh.'],1)),
+  pg('Topic Test: Sir Syed Ahmad Khan (2)','Add up your marks from both pages.','Check Sir Syed\'s books, dates and ideas.',
+   MA('3. Match. (4 marks)',['Asar-us-Sanadid','Asbab-e-Baghawat-e-Hind','Scientific Society','Aziz-un-Nisa'],['book about buildings of Delhi','book about the causes of 1857','translated books into Urdu','Sir Syed\'s mother']),
+   CH('4. Before or after 1857? Circle. (3 marks)',[['Sir Syed is born',0],['The Aligarh school opens',1],['He visits England',1]],['before','after']),
+   WP('5. Solve. (2 marks)',['He lived from 1817 to 1898: {{81}} years.','From 1875 to 1877 is {{2}} years.']),
+   WR('6. Write one reason Sir Syed is important. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Sir Syed Ahmad Khan','Keep this mat on the table. Read the words together.','Know the key words and dates of Sir Syed\'s life.',
+   CN(['spiral-calendar'],'<b>1817</b> born in Delhi · <b>1857</b> War of Independence · <b>1859</b> Asbab-e-Baghawat-e-Hind · <b>1864</b> Scientific Society · <b>1869</b> England · <b>1875</b> Aligarh school · <b>1877</b> college · <b>1886</b> Educational Conference · <b>1898</b> died · <b>1920</b> university','Key dates'),
+   CN(['books','newspaper','school'],'<b>Asar-us-Sanadid</b>: old buildings of Delhi · <b>Tahzib-ul-Akhlaq</b>: his magazine · <b>Muhammadan Anglo-Oriental College</b>: Aligarh · <b>Aligarh Movement</b>: his students spreading his ideas','Books and work'),
+   CY('Sir Syed\'s life',[['old-woman','learns from his mother'],['balance-scale','works as a judge'],['books','writes and translates'],['school','opens Aligarh']]),
+   BK(['education','translate','society','magazine','college','university','movement','judge','revolt','modern']))]);
+});

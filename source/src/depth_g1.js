@@ -4868,3 +4868,154 @@ DEPTH.push(({addPages})=>{const S='social';
    BK(['transport','travel','wheels','land','water','air','then','now']),
    DR('Draw a vehicle of the future.',130))]);
 });
+
+/* D84: Grade 1 Social Studies topics 13 and 14 (Festivals and celebrations; Saving water and electricity).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const SN=['safe','not safe'],SW=['save','waste'],FN=['family day','national day'];
+
+ /* ---- Topic 13: Festivals and celebrations ---- */
+ mo(73,'Special Days',
+  CP('What do we do on special days? Circle yes or no.',[['dress','wear nice clothes',0],['houses','visit family and friends',0],['balloon','decorate the house',0],['cross-mark','fight with our cousins',1]],YN),
+  CH('Family day or national day? Circle.',[['my birthday',0],['Independence Day',1]],FN));
+ mo(74,'Our National Days',
+  CN(['triangular-flag','spiral-calendar'],'National days are special days for the whole country. On these days we remember the people and events that made Pakistan.','National days'),
+  BK(['August','March','December','November']),
+  F('Use the words in the box.',['Independence Day is in {{August}}.','Pakistan Day is in {{March}}.','Quaid-e-Azam’s birthday is in {{December}}.','Iqbal Day is in {{November}}.'],2),
+  CH('True or false? Circle.',[['The Quaid-e-Azam is the founder of Pakistan.',0],['National days are only for one family.',1]],TF));
+ mo(75,'Independence Day',
+  CH('True or false? Circle.',[['Pakistan was born on 14 August 1947.',0],['Our flag is green and white.',0],['On Independence Day we put up flags.',0],['Independence Day is in winter.',1]],TF),
+  WR('How does your family celebrate 14 August?',['We ______________________________.','We ______________________________.']),
+  DR('Draw your street on Independence Day.',80));
+ mo(76,'Party Things',
+  CH('Which is the odd one out? Circle it.',[['',['balloons','cake','pencil'],2],['',['presents','card','bucket'],2],['',['kite','flags','toothbrush'],2]]),
+  WR('What do you need for a birthday party? Write three things.',['1. ____________   2. ____________   3. ____________']),
+  DR('Draw a party table.',110));
+ mo(77,'Birthday or Independence Day?',
+  CN(['birthday-cake','triangular-flag'],'A <b>birthday</b> is a family day for one person. <b>Independence Day</b> is a national day for the whole country.','Two kinds of special days'),
+  CH('Birthday or Independence Day? Circle.',[['Everyone in Pakistan celebrates it.',['birthday','Independence Day'],1],['It is on a different day for each person.',['birthday','Independence Day'],0],['We wear green and white.',['birthday','Independence Day'],1],['We blow out candles.',['birthday','Independence Day'],0]]),
+  WR('When is your birthday?',['My birthday is on ______________________.']));
+ mo(78,'Eid at Home',
+  FP('Fill in the missing word. Use the words in the box.',[['dress','We wear {{new}} clothes.'],['old-woman','We visit {{Nani}} and Nana.'],['pot-of-food','We {{share}} food.'],['wrapped-gift','Children get {{Eidi}}.']],2),
+  BK(['new','Nani','share','Eidi']),
+  WR('What do you like best about Eid?',['______________________________________']),
+  DR('Draw your family on Eid.',50));
+ mo(79,'Celebration Sums',
+  WP('Solve these too.',['There are 5 guests. 4 more come. Now there are {{9}} guests.','A cake has 10 slices. 6 are eaten. {{4}} slices are left.','Sara has 3 cards and gets 3 more. She has {{6}} cards.']),
+  WR('Make up your own party sum.',['______________________________________','______________________________________']));
+ mo(80,'Celebrate Safely',
+  CN(['fire','sparkler'],'Special days are fun, but we must stay safe. We keep away from fire, fly kites only in open safe places, and stay with a grown-up in crowds.','Safe and happy'),
+  CH('True or false? Circle.',[['We stay with a grown-up in a big crowd.',0],['We fly kites near electric wires.',1],['We keep away from candles and fire.',0],['We eat too many sweets at once.',1]],TF),
+  WR('Write one safety rule for a party.',['______________________________________']));
+ mo(81,'Getting Ready for a Party',
+  CH('Which comes first? Circle.',[['',['send the invitations','cut the cake'],0],['',['blow up balloons','say goodbye to guests'],0],['',['buy a present','give the present'],0]]),
+  WR('Write an invitation to your party.',['Dear ______________,','Please come to my party on ______________.','From ______________']),
+  DR('Draw your party decorations.',40));
+ mo(82,'My Favourite Celebration',
+  CH('On my favourite day ... Circle yes or no.',[['I see my cousins.',0],['I wear new clothes.',0],['I eat special food.',0],['I give a present.',0]],YN),
+  WR('Who do you celebrate with?',['______________________________________']));
+ addPages(S,'Festivals and celebrations',[
+  pg('Celebrations Warm-up ★','Start here if this topic is new. Talk about a special day your family enjoys.','Name special days and things we do on them.',
+   CN(['party-popper','birthday-cake','triangular-flag'],'Special days make us happy. We celebrate them with family, friends and our country.','Special days'),
+   CP('A. Do we use it on a special day? Circle yes or no.',[['balloon','balloons',0],['birthday-cake','a cake',0],['broom','a broom',1],['wrapped-gift','a present',0]],YN),
+   MA('B. Match. Write the letter in the box.',['birthday','Independence Day','Eid'],['cake and candles','green and white flags','Eidi and new clothes']),
+   BK(['flag','cake']),
+   F('C. Use the words in the box.',['On 14 August I wave a {{flag}}.','On my birthday I cut a {{cake}}.'],1),
+   DR('D. Draw a balloon and a present.',70)),
+  pg('Celebrations Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about special days and dates.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Pakistan Day is on 14 August.',1],['Iqbal Day is on 9 November.',0],['Quaid-e-Azam’s birthday is in March.',1],['Independence Day is in August.',0],['A birthday is a national day.',1]],TF),
+   {t:'boxes',h:'B. Put the national days in order through the year.',rows:['{{Pakistan Day}}|{{Independence Day}}|{{Iqbal Day}}|{{Quaid-e-Azam’s birthday}}']},
+   {...WP('C. Work it out.',['Today is 10 August. Independence Day is in {{4}} days.','Today is 20 December. Quaid-e-Azam’s birthday is in {{5}} days.','Iqbal Day is in November. The next national day is in {{December}}.']),nq:1},
+   WR('D. Why do we celebrate national days?',['______________________________________','______________________________________'])),
+  pg('Topic Test: Celebrations (1)','A grown-up reads the instructions and marks the test out of 20.','Check national days and their dates.',
+   SC(20,10,16),
+   MA('1. Match the day to its date. Write the letter in the box. (4 marks)',['Independence Day','Pakistan Day','Iqbal Day','Quaid-e-Azam’s birthday'],['14 August','23 March','9 November','25 December']),
+   CH('2. Family day or national day? Circle. (4 marks)',[['a birthday',0],['Pakistan Day',1],['a wedding',0],['Independence Day',1]],FN),
+   CH('3. Circle the answer. (2 marks)',[['The colours of our flag are ...',['green and white','red and yellow'],0],['On Eid children get ...',['Eidi','homework'],0]]),
+   WR('Write your favourite special day. (no marks)',['______________________________________'])),
+  pg('Topic Test: Celebrations (2)','Add up your marks from both pages.','Check party words and celebrating safely.',
+   BK(['balloons','presents','invite','thank']),
+   F('4. Use the words in the box. (4 marks)',['We blow up {{balloons}}.','We open {{presents}}.','We {{invite}} our friends to the party.','We {{thank}} the guests for coming.'],1),
+   CH('5. Safe or not safe? Circle. (4 marks)',[['Flying a kite in an open park.',0],['Lighting firecrackers alone.',1],['Holding a grown-up’s hand in a crowd.',0],['Playing near candles.',1]],SN),
+   WP('6. Solve. (2 marks)',['Ammi makes 8 laddoos and 2 more. She has {{10}} laddoos.','There are 7 balloons. 3 pop. {{4}} balloons are left.']),
+   HOW),
+  pg('Word Mat: Festivals and Celebrations','Keep this mat on the table. Read the words together.','Know special days, dates and party words.',
+   CN(['triangular-flag','spiral-calendar'],'Pakistan Day <b>23 March</b> · Independence Day <b>14 August</b> · Iqbal Day <b>9 November</b> · Quaid-e-Azam’s birthday <b>25 December</b>','National days'),
+   CN(['birthday-cake','crescent-moon','wrapped-gift'],'birthday · Eid · wedding · visiting family · new clothes · Eidi','Family days'),
+   CN(['balloon','envelope','fireworks','kite'],'balloons · cake · presents · card · fireworks · kite · flags','Party things'),
+   NO('<b>Celebrate safely</b>: stay with a grown-up in crowds · keep away from fire · fly kites in open places, never near wires or on roofs with no wall'),
+   BK(['festival','celebrate','national','flag','invite','share','thank','present']),
+   DR('Draw a card for a special day.',110))]);
+
+ /* ---- Topic 14: Saving water and electricity ---- */
+ mo(83,'Precious Things',
+  CN(['cloud-with-rain','water-wave','droplet'],'Our water comes from rain, rivers and wells under the ground. Some of our electricity is made by water at big dams, like Tarbela and Mangla.','Where they come from'),
+  CH('Water or electricity? Circle.',[['It comes from rain and rivers.',['water','electricity'],0],['It makes the light bulb glow.',['water','electricity'],1],['Plants need it to grow.',['water','electricity'],0],['It charges a phone.',['water','electricity'],1]]));
+ mo(84,'Uses of Water',
+  CH('Do we use water for it? Circle yes or no.',[['washing hands',0],['reading a book',1],['cooking rice',0],['watering plants',0],['watching TV',1]],YN),
+  WR('Write two ways you used water today.',['1. ______________________________','2. ______________________________']),
+  DR('Draw one way you use water.',25));
+ mo(85,'Uses of Electricity',
+  CP('Does it need electricity? Circle yes or no.',[['television','television',0],['kite','kite',1],['laptop','computer',0],['bicycle','bicycle',1],['light-bulb','light bulb',0]],YN),
+  CN(['electric-plug','high-voltage'],'Electricity is useful but it can hurt us. Never touch a switch with wet hands. Never put fingers in a socket.','Be safe with electricity'),
+  WR('Write two things at home that use electricity.',['1. ______________________________','2. ______________________________']));
+ mo(86,'Save or Waste?',
+  CH('Save or waste? Circle.',[['Using a cup to rinse after brushing.',0],['Leaving the fridge door open.',1],['Turning off the fan when you go out.',0],['Playing with the hose pipe.',1],['Closing the tap tightly.',0]],SW),
+  WR('Write one way you saved water or electricity today.',['______________________________________']),
+  DR('Draw someone saving water.',90));
+ mo(87,'Water or Electricity?',
+  CN(['droplet','high-voltage'],'Some things at home use <b>water</b>, like taps and showers. Some use <b>electricity</b>, like lights, fans and fridges. A washing machine uses both!','Which does it use?'),
+  CH('Water, electricity or both? Circle.',[['a tap',['water','electricity','both'],0],['a television',['water','electricity','both'],1],['a washing machine',['water','electricity','both'],2],['a light bulb',['water','electricity','both'],1],['a watering can',['water','electricity','both'],0]]),
+  DR('Draw something that uses electricity.',80));
+ mo(88,'Hira\'s Saving Family',
+  WR('What does your family do to save?',['In my family we ______________________________.']),
+  DR('Draw your family saving water or electricity.',158));
+ mo(89,'The Better Way',
+  CH('More ways. Circle the better way.',[['Watering plants',['in the evening','at noon in the hot sun'],0],['Leaving a room',['switch off the light','leave the light on'],0],['Washing hands',['turn off the tap while you soap','let the tap run'],0],['A cold day',['close the door and wear a sweater','turn the heater up high with the door open'],0]]),
+  DR('Draw a dripping tap and a grown-up fixing it.',90));
+ mo(90,'Saving Sums',
+  WP('Solve these too.',['There are 4 rooms. Each has 2 lights. There are {{8}} lights.','We had 10 buckets of water. We used 3. {{7}} buckets are left.','Ali saves 2 glasses of water each day. In 5 days he saves {{10}} glasses.']),
+  WR('Make up your own saving sum.',['______________________________________']));
+ mo(91,'Brushing the Saving Way',
+  CH('True or false? Circle.',[['We leave the tap running while we brush.',1],['We use a cup of water to rinse.',0],['A running tap wastes lots of water.',0]],TF),
+  WR('Write the steps for washing your hands the saving way.',['1. ______________________________','2. ______________________________','3. ______________________________']));
+ mo(92,'My Saving Promise',
+  CH('I promise to ... Circle yes or no.',[['switch off lights I am not using.',0],['turn off the tap tightly.',0],['use a bucket, not a pipe.',0],['tell a grown-up about a drip.',0]],YN),
+  WR('Who will you tell about saving?',['I will tell ______________ to ______________________.']));
+ addPages(S,'Saving water and electricity',[
+  pg('Saving Warm-up ★','Start here if this topic is new. Find a tap and a light switch at home.','Know that we must not waste water and electricity.',
+   CN(['potable-water','light-bulb'],'We need water and electricity every day. We must not waste them.','Do not waste'),
+   CP('A. Save or waste? Circle.',[['light-bulb','light off in an empty room',0],['shower','shower running for a long time',1],['toothbrush','tap off while brushing',0]],SW),
+   CP('B. Water or electricity? Circle.',[['bathtub','bath',0],['television','TV',1],['potted-plant','plants',0],['laptop','computer',1]],['water','electricity']),
+   BK(['off','tap']),
+   F('C. Use the words in the box.',['Switch the light {{off}}.','Close the {{tap}}.'],1),
+   DR('D. Draw a tap with no drips.',48)),
+  pg('Saving Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain ways to save and solve saving problems.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Water will never run out.',1],['A dripping tap wastes water.',0],['We can touch switches with wet hands.',1],['Some electricity is made at dams.',0]],TF),
+   CH('B. Which uses less water? Circle.',[['',['a bucket to wash the car','a running pipe'],0],['',['a cup to rinse','a running tap'],0]]),
+   {...WP('C. Work it out.',['A tap drips 2 cups each hour. In 3 hours it drips {{6}} cups.','Brushing with a running tap uses 10 glasses. With a cup it uses 2. We save {{8}} glasses.']),nq:1},
+   WR('D. Why should we water plants in the evening?',['______________________________________'])),
+  pg('Topic Test: Saving (1)','A grown-up reads the instructions and marks the test out of 20.','Check uses of water and electricity.',
+   SC(20,10,16),
+   SO('1. Water or electricity? Write each one. (6 marks)',['uses water','uses electricity'],['tap','light','shower','fridge','watering can','phone charger'],[0,1,0,1,0,1]),
+   CH('2. Circle the answer. (4 marks)',[['Where does water come from?',['rain and rivers','the TV'],0],['What makes a fan go round?',['electricity','water'],0],['What do plants need?',['water','a light bulb'],0],['Is water precious?',['yes','no'],0]]),
+   DR('Draw a raindrop and a river. (no marks)',85)),
+  pg('Topic Test: Saving (2)','Add up your marks from both pages.','Check ways to save and stay safe.',
+   CH('3. Save or waste? Circle. (4 marks)',[['Fixing a dripping tap.',0],['Leaving the TV on in an empty room.',1],['Using a cup when you brush.',0],['Washing the car with a running pipe.',1]],SW),
+   CH('4. Safe or not safe? Circle. (2 marks)',[['Touching a switch with wet hands.',1],['Asking a grown-up to plug things in.',0]],SN),
+   BK(['off','drip','cup','bucket']),
+   F('5. Use the words in the box. (4 marks)',['Switch the fan {{off}} when you leave.','Tell a grown-up about a {{drip}}.','Rinse with a {{cup}} of water.','Wash the car with a {{bucket}}.'],1),
+   DR('Draw yourself switching off a light. (no marks)',60),
+   HOW),
+  pg('Word Mat: Saving Water and Electricity','Keep this mat on the table. Read the words together.','Know water and electricity words and ways to save.',
+   CN(['droplet','cloud-with-rain','water-wave'],'drink · cook · wash · bath · clean · water plants<br>Water comes from rain, rivers and under the ground.','Water'),
+   CN(['light-bulb','television','laptop','mobile-phone'],'lights · fans · fridge · TV · computer · phone charger','Electricity'),
+   NO('<b>Ways to save</b>: close taps tightly · use a cup to rinse · use a bucket, not a pipe · fix drips · switch off lights and fans · open curtains on sunny days'),
+   NO('<b>Be safe</b>: never touch a switch with wet hands · never put fingers in a socket'),
+   BK(['water','electricity','save','waste','tap','switch','drip','precious']),
+   DR('Draw a “Switch me off!” sign.',150))]);
+});

@@ -1347,28 +1347,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p23 0.30 جملے بنائیں / خالی جگہ
 - p24 0.13 جملے بنائیں / اپنا جملہ
 
-## social (20 pages)
-- p73 0.40 Festivals and celebrations / Special Days
-- p74 0.25 Festivals and celebrations / Our National Days
-- p75 0.37 Festivals and celebrations / Independence Day
-- p76 0.40 Festivals and celebrations / Party Things
-- p77 0.34 Festivals and celebrations / Birthday or Independence Day?
-- p78 0.40 Festivals and celebrations / Eid at Home
-- p79 0.39 Festivals and celebrations / Celebration Sums
-- p80 0.34 Festivals and celebrations / Celebrate Safely
-- p81 0.40 Festivals and celebrations / Getting Ready for a Party
-- p82 0.43 Festivals and celebrations / My Favourite Celebration
-- p83 0.43 Saving water and electricity / Precious Things
-- p84 0.40 Saving water and electricity / Uses of Water
-- p85 0.29 Saving water and electricity / Uses of Electricity
-- p86 0.30 Saving water and electricity / Save or Waste?
-- p87 0.26 Saving water and electricity / Water or Electricity?
-- p88 0.45 Saving water and electricity / Hira's Saving Family
-- p89 0.30 Saving water and electricity / The Better Way
-- p90 0.42 Saving water and electricity / Saving Sums
-- p91 0.40 Saving water and electricity / Brushing the Saving Way
-- p92 0.43 Saving water and electricity / My Saving Promise
-
 ## g3-english (11 pages)
 - p40 0.68 Adverbs and adverbials / Write with Adverbials
 - p50 0.48 Figurative language / Write with Figurative Language

@@ -4571,3 +4571,300 @@ DEPTH.push(({addPages})=>{const S='social';
    BK(['map','compass','key','symbol','North','South','East','West']),
    DR('Draw a map of your street with a map key.',110))]);
 });
+
+/* D83: Grade 1 Social Studies topics 9 to 12 (Learning at school; Days, weeks and the calendar; Our neighbourhood; Transport then and now).
+   Old pages topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const SN=['safe','not safe'],GB=['good choice','bad choice'];
+ const DAYS='Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday';
+ const CAL=h=>({t:'boxes',h,rows:['Sun|Mon|Tue|Wed|Thu|Fri|Sat','1|2|3|4|5|6|7','8|9|10|11|12|13|14','15|16|17|18|19|20|21','22|23|24|25|26|27|28','29|30']});
+ const NMAP={t:'map',rows:['post-office:Post office|school:School|national-park:Park','convenience-store:Shop|house:My house|mosque:Mosque','hospital:Clinic|bread:Bakery|station:Station']};
+
+ /* ---- Topic 9: Learning at school ---- */
+ mo(33,'My School',
+  CP('What do we do at school? Circle yes or no.',[['books','read books',0],['pencil','write and draw',0],['bed','sleep all day',1],['soccer-ball','play with friends at break',0],['television','watch TV in class all day',1]],YN),
+  WR('What did you learn at school today?',['Today I learnt ______________________________.']));
+ mo(34,'People at School',
+  CN(['woman-teacher','books','health-worker','broom'],'Many people work at school. Each one has a job that helps us learn and stay safe.','School helpers'),
+  CH('Who do you go to? Circle.',[['I fell and hurt my knee.',['nurse','librarian'],0],['I want a new storybook.',['librarian','guard'],0],['I do not understand my sum.',['teacher','cleaner'],0],['Water has spilt on the floor.',['cleaner','principal'],0],['A stranger is at the gate.',['guard','librarian'],0]]),
+  WR('Write the name of one person who helps at your school.',['______________________________________']));
+ mo(35,'Our Principal',
+  CN(['office-building','clipboard'],'The <b>principal</b> is the head of the school. The principal looks after teachers, children and the whole building.','The head of the school'),
+  CH('True or false? Circle.',[['The principal is the head of the school.',0],['The principal wants children to be safe.',0],['The principal never talks to the teachers.',1],['We greet the principal politely.',0]],TF),
+  WR('If I were the principal, I would ...',['______________________________________','______________________________________']),
+  DR('Draw your principal’s office.',60));
+ mo(36,'Places in School',
+  FP('Look at the picture. Name the place.',[['books','We borrow books in the {{library}}.'],['playground-slide','We slide in the {{playground}}.'],['artist-palette','We paint in the {{art room}}.'],['sandwich','We buy a snack in the {{canteen}}.']],2),
+  CH('Where should you go? Circle.',[['It is lunch break and you are hungry.',['canteen','library'],0],['You want to read quietly.',['library','playground'],0],['It is time for maths.',['classroom','canteen'],0]]),
+  WR('My favourite place in school is ...',['______________________________________']));
+ mo(37,'School Rules',
+  CN(['raised-hand','handshake','litter-in-bin-sign'],'Rules help everyone learn, play fairly and stay safe. When we follow rules, school is a happy place.','Why we have rules'),
+  CH('Which rule keeps us safe? Circle.',[['Walk in the corridor.',['safe','unsafe'],0],['Push in the line.',['safe','unsafe'],1],['Hold the rail on the stairs.',['safe','unsafe'],0],['Climb on the desks.',['safe','unsafe'],1]]),
+  WR('Write one more good school rule.',['______________________________________']));
+ mo(38,'KG and Grade 1',
+  CN(['baby-chick','hatching-chick'],'We grow every year. In Grade 1 we read more, write more and do harder sums than in KG.','Growing up'),
+  CH('True or false? Circle.',[['In Grade 1 we can read more words than in KG.',0],['We are smaller now than in KG.',1],['In Grade 1 we write in notebooks.',0],['We still play and make friends in Grade 1.',0]],TF),
+  WR('Write two new things you can do in Grade 1.',['1. ______________________________________','2. ______________________________________']));
+ mo(39,'We Learn Everywhere',
+  MA('What can we learn here? Write the letter in the box.',['park','kitchen','market','museum','mosque'],['names of birds and trees','measuring flour and water','counting money','things from long ago','to be quiet and polite']),
+  FP('Who teaches us at home? Fill in.',[['old-woman','{{Dadi}} tells me stories.'],['man','{{Abbu}} helps me count.']],2),
+  WR('Write one thing you learnt at home.',['______________________________________']),
+  DR('Draw a place where you learnt something new.',55));
+ mo(40,'Main Ideas',
+  CH('True or false? Circle.',[['We learn only at school.',1],['The guard keeps the gate safe.',0],['Rules make school unfair.',1],['Teachers help us learn.',0],['A library has books.',0]],TF),
+  WR('Write the most important thing you learnt in this topic.',['______________________________________','______________________________________']));
+ mo(41,'My Day at School',
+  CY('A school day. Say each step.',[['backpack','Pack my bag'],['school','Assembly'],['books','Lessons'],['sandwich','Lunch break'],['house','Home time']]),
+  CH('Morning or afternoon? Circle.',[['We line up for assembly.',['morning','afternoon'],0],['We go home after school.',['morning','afternoon'],1],['We have our first lesson.',['morning','afternoon'],0]]),
+  WR('What is the best part of your school day?',['______________________________________']),
+  DR('Draw yourself at lunch break.',120));
+ mo(42,'I Love My School',
+  BK(['friends','teacher','books','playground']),
+  F('Use the words in the box.',['I play with my {{friends}}.','My {{teacher}} is kind.','I read {{books}} in the library.','I run in the {{playground}}.'],2),
+  WR('Write a thank-you note to someone at school.',['Dear ______________, thank you for ______________________.']),
+  CH('What do you like at school? Circle yes or no.',[['reading stories',0],['art and colouring',0],['playing at break',0]],YN));
+ addPages(S,'Learning at school',[
+  pg('School Warm-up ★','Start here if this topic is new. Talk about your school together.','Name things and people at school.',
+   CN(['school','woman-teacher','books'],'At school I learn, I play and I make friends. My teacher helps me.','My school'),
+   CP('A. What do we find at school? Circle yes or no.',[['books','books',0],['pencil','pencils',0],['bathtub','a bathtub',1],['woman-teacher','a teacher',0]],YN),
+   MA('B. Match. Write the letter in the box.',['teacher','guard','librarian'],['teaches us','keeps the gate safe','looks after books']),
+   BK(['learn','play']),
+   F('C. Use the words in the box.',['At school we {{learn}}.','At break we {{play}}.'],1),
+   DR('D. Draw your classroom.',70)),
+  pg('School Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain school rules and solve school problems.',
+   CH('A. True or false? Circle.',[['The principal is the head of the school.',0],['We can only learn from books.',1],['Rules help us stay safe.',0],['The canteen is for reading.',1],['A nurse helps when we feel ill.',0]],TF),
+   CH('B. Which is the odd one out? Circle it.',[['',['library','classroom','kitchen at home'],2],['',['teacher','guard','pilot'],2],['',['line up','share','push'],2]]),
+   PA('Zara saw a new girl sitting alone in the playground. Zara went and said, "Hello! Do you want to play with us?" The new girl smiled.'),
+   CH('C. Read and circle.',[['Who was alone?',['a new girl','Zara'],0],['Was Zara kind?',['yes','no'],0],['What can you do for a new child?',['play with them','laugh at them'],0]])),
+  pg('Topic Test: Learning at School (1)','A grown-up reads the instructions and marks the test out of 20.','Check school helpers and places.',
+   SC(20,10,16),
+   MA('1. Match the helper to the job. Write the letter in the box. (5 marks)',['principal','teacher','librarian','nurse','guard'],['head of the school','teaches the class','looks after books','helps when we are hurt','keeps the gate safe']),
+   CH('2. Where do we go? Circle. (4 marks)',[['to borrow a book',['library','canteen'],0],['to buy a snack',['canteen','office'],0],['to run and play',['playground','library'],0],['to have lessons',['classroom','canteen'],0]]),
+   WR('Write the name of your school. (no marks)',['______________________________________'])),
+  pg('Topic Test: Learning at School (2)','Add up your marks from both pages.','Check school rules and learning everywhere.',
+   CH('3. Good choice or bad choice? Circle. (4 marks)',[['Raise your hand to speak.',0],['Run on the stairs.',1],['Share with a friend.',0],['Throw litter on the floor.',1]],GB),
+   CH('4. Can we learn here? Circle yes or no. (3 marks)',[['at home',0],['at the market',0],['at the park',0]],YN),
+   BK(['learn','rules','friends','safe']),
+   F('5. Use the words in the box. (4 marks)',['We go to school to {{learn}}.','Schools have {{rules}}.','We make {{friends}} at school.','The guard keeps us {{safe}}.'],1),
+   HOW),
+  pg('Word Mat: Learning at School','Keep this mat on the table. Read the words together.','Know school words, helpers and places.',
+   CN(['woman-teacher','health-worker','books'],'<b>principal</b>: head of the school · <b>teacher</b>: teaches us · <b>librarian</b>: looks after books · <b>nurse</b>: helps when we are hurt · <b>guard</b>: keeps the gate safe · <b>cleaner</b>: keeps school clean','People at school'),
+   CN(['school','playground-slide','sandwich'],'classroom · library · playground · canteen · art room · office','Places at school'),
+   NO('<b>Good school rules</b>: raise your hand · walk, do not run · share · line up quietly · put litter in the bin'),
+   NO('<b>We learn everywhere</b>: at school · at home · at the park · at the market · at a museum'),
+   BK(['school','learn','rules','friends','principal','library','playground','share']),
+   DR('Draw your favourite place at school.',110))]);
+
+ /* ---- Topic 10: Days, weeks and the calendar ---- */
+ mo(43,'Days of the Week',
+  {t:'boxes',h:'Write the missing days in order.',rows:['Monday|{{Tuesday}}|Wednesday|{{Thursday}}','Friday|{{Saturday}}|{{Sunday}}']},
+  CH('Circle the answer.',[['Which day comes after Sunday?',['Monday','Saturday'],0],['Which day comes before Saturday?',['Friday','Sunday'],0],['How many days are in a week?',['7','5'],0]]),
+  WR('My favourite day is ...',['My favourite day is ____________ because ____________.']));
+ mo(44,'Before and After',
+  CN(['left-arrow','right-arrow'],'The day <b>before</b> comes first. The day <b>after</b> comes next. Tuesday is before Wednesday. Thursday is after Wednesday.','Before and after'),
+  {t:'boxes',h:'Write the day before and the day after.',rows:['{{Monday}}|Tuesday|{{Wednesday}}','{{Thursday}}|Friday|{{Saturday}}','{{Saturday}}|Sunday|{{Monday}}','{{Tuesday}}|Wednesday|{{Thursday}}']},
+  F('Which day is between?',['Monday, {{Tuesday}}, Wednesday','Friday, {{Saturday}}, Sunday','Wednesday, {{Thursday}}, Friday'],1));
+ mo(45,'Weekday or Weekend?',
+  CN(['school','house'],'<b>Weekdays</b> are Monday to Friday. Most children go to school on weekdays. <b>Weekend</b> days are Saturday and Sunday.','Weekdays and weekend'),
+  F('Fill in the numbers.',['There are {{5}} weekdays.','There are {{2}} weekend days.','5 + 2 = {{7}} days in a week.'],1),
+  WR('What do you do at the weekend?',['On Saturday I ______________________.','On Sunday I ______________________.']),
+  DR('Draw something you like to do at the weekend.',65));
+ mo(46,'Months of the Year',
+  {t:'boxes',h:'Write the missing months.',rows:['January|{{February}}|March|{{April}}','May|{{June}}|July|{{August}}','{{September}}|October|{{November}}|December']},
+  CH('Circle the answer.',[['The first month of the year is ...',['January','December'],0],['The last month of the year is ...',['December','June'],0],['Which month comes after March?',['April','May'],0],['Which month comes before August?',['July','September'],0]]),
+  WR('My birthday is in ...',['______________________________________']));
+ mo(47,'Reading a Calendar',
+  CAL('Look at this month.'),
+  F('Use the calendar to answer.',['The 3rd is a {{Tuesday}}.','The 10th is a {{Tuesday}}.','The last day of the month is the {{30th}}.','The 30th is a {{Monday}}.','The first Friday is the {{6th}}.'],2));
+ mo(48,'How Many?',
+  CN(['spiral-calendar','calendar'],'7 days make <b>one week</b>. 12 months make <b>one year</b>. Most months have 30 or 31 days.','Time words'),
+  F('Fill in the numbers.',['Days in two weeks: {{14}}','Weekdays in two weeks: {{10}}','Months in half a year: {{6}}','Days in January: {{31}}'],1),
+  CH('Circle the longer time.',[['',['1 day','1 week'],1],['',['1 month','1 week'],0],['',['1 year','1 month'],0],['',['2 days','1 week'],1]]),
+  WR('How old are you? How many years is that?',['I am ______ years old.']));
+ mo(49,'Yesterday, Today, Tomorrow',
+  CY('Today is Wednesday.',[['left-arrow','yesterday: Tuesday'],['spiral-calendar','today: Wednesday'],['right-arrow','tomorrow: Thursday']]),
+  F('Fill in the day.',['If today is Friday, yesterday was {{Thursday}}.','If today is Friday, tomorrow is {{Saturday}}.','If today is Sunday, tomorrow is {{Monday}}.','If today is Monday, yesterday was {{Sunday}}.'],1),
+  WR('Write about yesterday and tomorrow.',['Yesterday I ______________________.','Tomorrow I will ______________________.']));
+ mo(50,'My Week',
+  WR('Write some more days.',['Tuesday: ________________________','Thursday: ________________________','Saturday: ________________________']),
+  CH('Every day or once a week? Circle.',[['I brush my teeth.',['every day','once a week'],0],['I sleep at night.',['every day','once a week'],0],['Friday is the last school day of the week.',['every day','once a week'],1]]),
+  DR('Draw the best day of your week.',130));
+ mo(51,'Calendar Word Problems',
+  WP('Solve these too.',['Today is Wednesday. In 2 days it will be {{Friday}}.','Nani comes in 3 days. Today is Saturday. She comes on {{Tuesday}}.','Hamza reads a book every day for one week. He reads on {{7}} days.']),
+  WR('Make up your own calendar problem.',['______________________________________','______________________________________']));
+ mo(52,'Special Days',
+  CN(['triangular-flag','birthday-cake','party-popper'],'A calendar helps us remember special days, like national days, birthdays and holidays.','Special days'),
+  MA('Match. Write the letter in the box.',['Pakistan Day','Independence Day','Quaid-e-Azam Day'],['23 March','14 August','25 December']),
+  CH('Circle the month.',[['Which month comes first in the year?',['March','August'],0],['Which month is the last of the year?',['December','August'],0]]),
+  DR('Draw how you celebrate your birthday.',120));
+ addPages(S,'Days, weeks and the calendar',[
+  pg('Calendar Warm-up ★','Start here if this topic is new. Say the days of the week together.','Say the days of the week and know there are 7.',
+   CN(['spiral-calendar'],'A week has <b>7 days</b>: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.','Days of the week'),
+   {t:'boxes',h:'A. Copy the days in order.',rows:['Monday|{{Tuesday}}|{{Wednesday}}','{{Thursday}}|{{Friday}}','{{Saturday}}|{{Sunday}}']},
+   CH('B. Weekday or weekend? Circle.',[['Monday',0],['Sunday',1],['Thursday',0],['Saturday',1]],['weekday','weekend']),
+   BK(['7','today']),
+   F('C. Use the words in the box.',['A week has {{7}} days.','The day happening now is {{today}}.'],1),
+   DR('D. Draw what you do on Sunday.',50)),
+  pg('Calendar Challenge ★★★','Read each question on your own first. A grown-up can help.','Solve calendar puzzles and spot mistakes.',
+   CH('A. True or false? Circle.',[['There are 12 months in a year.',0],['Saturday comes after Sunday.',1],['December is the first month.',1]],TF),
+   CAL('B. Look at this month.'),
+   {...WP('C. Work it out.',['Sara’s party is on the 18th. It is a {{Wednesday}}.','Today is the 8th. In one week it will be the {{15th}}.','How many Saturdays are in this month? {{4}}']),nq:1}),
+  pg('Topic Test: Calendar (1)','A grown-up reads the instructions and marks the test out of 20.','Check days and months in order.',
+   SC(20,10,16),
+   {t:'boxes',h:'1. Write the missing days. (4 marks)',rows:['Monday|{{Tuesday}}|Wednesday|{{Thursday}}','Friday|{{Saturday}}|{{Sunday}}']},
+   {t:'boxes',h:'2. Write the missing months. (4 marks)',rows:['January|{{February}}|March','April|{{May}}|June','{{July}}|August|September','October|November|{{December}}']},
+   CH('3. Weekday or weekend? Circle. (2 marks)',[['Saturday',1],['Tuesday',0]],['weekday','weekend']),
+   WR('Write today’s day. (no marks)',['Today is ______________________.'])),
+  pg('Topic Test: Calendar (2)','Add up your marks from both pages.','Check time words and calendar facts.',
+   F('4. Fill in the numbers. (4 marks)',['Days in a week: {{7}}','Months in a year: {{12}}','Weekdays: {{5}}','Weekend days: {{2}}'],2),
+   F('5. Fill in the day. (3 marks)',['If today is Monday, tomorrow is {{Tuesday}}.','If today is Monday, yesterday was {{Sunday}}.','The day after Thursday is {{Friday}}.'],1),
+   MA('6. Match the special day to its month. Write the letter in the box. (3 marks)',['Independence Day','Pakistan Day','Quaid-e-Azam Day'],['August','March','December']),
+   DR('Draw your favourite day of the week. (no marks)',110),
+   HOW),
+  pg('Word Mat: Days, Weeks and the Calendar','Keep this mat on the table. Read the words together.','Know the days, the months and time words.',
+   CN(['spiral-calendar'],DAYS.split('|').join(' · '),'7 days in a week'),
+   NO('<b>12 months in a year</b>: January · February · March · April · May · June · July · August · September · October · November · December'),
+   CN(['left-arrow','calendar','right-arrow'],'<b>yesterday</b>: the day before today · <b>today</b>: now · <b>tomorrow</b>: the day after today','Time words'),
+   NO('<b>Weekdays</b>: Monday to Friday · <b>Weekend</b>: Saturday and Sunday<br><b>Special days</b>: Pakistan Day 23 March · Independence Day 14 August · Quaid-e-Azam Day 25 December'),
+   BK(['day','week','month','year','calendar','date','weekday','weekend']),
+   DR('Draw a special day on your calendar.',110))]);
+
+ /* ---- Topic 11: Our neighbourhood ---- */
+ mo(53,'What Is a Neighbourhood?',
+  FP('What is near your home? Name the place.',[['mosque','We pray at the {{mosque}}.'],['bread','We buy bread at the {{bakery}}.'],['hospital','The doctor works at the {{clinic}}.'],['national-park','We play at the {{park}}.']],2),
+  WR('Who is your neighbour?',['My neighbour is ______________________.']));
+ mo(54,'Places Near Home',
+  CH('Where do you go? Circle.',[['I want to post a card to Nani.',['post office','park'],0],['I want to catch a train.',['station','shop'],0],['I need medicine.',['clinic','school'],0],['I want to buy eggs.',['shop','post office'],0]]),
+  WR('Write two places near your home.',['1. ________________   2. ________________']));
+ mo(55,'Neighbourhood Helpers',
+  CN(['police-officer','health-worker','firefighter','broom'],'Many helpers work in our neighbourhood. They keep us safe, healthy and clean.','Helpers near home'),
+  FP('Who am I? Use the words in the box.',[['police-officer','I keep the streets safe. I am a {{police officer}}.'],['envelope','I bring the letters. I am a {{postman}}.'],['broom','I keep the streets clean. I am a {{sweeper}}.'],['convenience-store','I sell milk and eggs. I am a {{shopkeeper}}.']],2),
+  BK(['police officer','postman','sweeper','shopkeeper']));
+ mo(56,'Who Helps?',
+  CH('Who do you need? Circle.',[['A letter must go to Lahore.',['postman','doctor'],0],['The street is dirty.',['sweeper','pilot'],0],['A tap is leaking.',['plumber','baker'],0],['I want bread.',['baker','guard'],0]]),
+  NO('In an emergency, a grown-up calls: Police <b>15</b> · Rescue <b>1122</b> · Fire brigade <b>16</b>'),
+  WR('Which helper do you see most often near home?',['______________________________________']),
+  DR('Draw a helper in your neighbourhood.',120));
+ mo(57,'Read a Map',
+  F('Look at the map. Write the place.',['The place north of my house is the {{School}}.','The place in the top left corner is the {{Post office}}.'],1));
+ mo(58,'Where Is It?',
+  NMAP,
+  F('Use the map. Write the place.',['North of the mosque is the {{Park}}.','South of the mosque is the {{Station}}.','West of the school is the {{Post office}}.','North of the clinic is the {{Shop}}.'],2));
+ mo(59,'Safe on the Street',
+  CN(['vertical-traffic-light','person-walking'],'On the street we walk on the footpath, hold a grown-up’s hand and cross only when it is safe.','Street safety'),
+  CH('True or false? Circle.',[['We cross at the zebra crossing.',0],['We go with a stranger who offers sweets.',1],['We stay with our grown-up in the market.',0],['We play on the road.',1]],TF),
+  WR('If you get lost in the market, what should you do?',['______________________________________']),
+  DR('Draw yourself crossing the road safely.',80));
+ mo(60,'Good Neighbours',
+  CN(['handshake','red-heart'],'Good neighbours are kind and helpful. They say salaam, share and keep the street clean.','Good neighbours'),
+  PA('Old Uncle Karim next door was ill. Bilal and his Ammi took him soup. Bilal also watered Uncle Karim’s plants for a week.'),
+  CH('Read and circle.',[['Who was ill?',['Uncle Karim','Bilal'],0],['What did they take him?',['soup','a ball'],0],['Was Bilal a good neighbour?',['yes','no'],0]]),
+  WR('How can you help your neighbour?',['______________________________________']));
+ mo(61,'Neighbourhood Sums',
+  WP('Solve these too.',['The baker makes 10 naans. He sells 6. {{4}} naans are left.','3 children and 4 children play in the park. {{7}} children play in all.','The postman brings 2 letters each day. In 3 days he brings {{6}} letters.']),
+  WR('Make up your own neighbourhood sum.',['______________________________________']));
+ mo(62,'My Neighbourhood',
+  CH('Is it in your neighbourhood? Circle yes or no.',[['a mosque',0],['a park',0],['a bakery',0],['a hospital',0],['a school',0],['a post office',0]],YN));
+ addPages(S,'Our neighbourhood',[
+  pg('Neighbourhood Warm-up ★','Start here if this topic is new. Name the places you pass on the way home.','Name places and people near home.',
+   CN(['houses','convenience-store','national-park'],'A neighbourhood is the area around my home. It has houses, shops and a park. My neighbours live near me.','My neighbourhood'),
+   CP('A. Is it in a neighbourhood? Circle yes or no.',[['house','houses',0],['convenience-store','a shop',0],['rocket','a rocket',1],['national-park','a park',0]],YN),
+   MA('B. Match. Write the letter in the box.',['shop','park','mosque'],['we buy things','we play','we pray']),
+   BK(['neighbours','street']),
+   F('C. Use the words in the box.',['People who live near us are our {{neighbours}}.','I live on a {{street}}.'],1),
+   DR('D. Draw your house.',70)),
+  pg('Neighbourhood Challenge ★★★','Use the map. North is at the top. Think carefully.','Use a map and solve neighbourhood problems.',
+   NMAP,
+   {...WP('A. Work it out.',['Start at my house. Walk 1 block north, then 1 block east. You are at the {{Park}}.','Start at the clinic. Walk 2 blocks east. You are at the {{Station}}.','Start at the post office. Walk 1 block south. You are at the {{Shop}}.']),nq:1},
+   CH('B. Spot the mistake. True or false? Circle.',[['The mosque is west of my house.',1],['The bakery is south of my house.',0],['The station is north of the park.',1]],TF)),
+  pg('Topic Test: Neighbourhood (1)','A grown-up reads the instructions and marks the test out of 20.','Check places and helpers in a neighbourhood.',
+   SC(20,10,16),
+   MA('1. Match the place to what we do there. Write the letter in the box. (5 marks)',['clinic','post office','bakery','park','station'],['see a doctor','send a letter','buy bread','play','catch a train']),
+   MA('2. Match the helper to the job. Write the letter in the box. (4 marks)',['police officer','sweeper','postman','shopkeeper'],['keeps us safe','cleans the street','brings letters','sells things']),
+   CH('3. Circle the answer. (3 marks)',[['Number for Rescue',['1122','16'],0],['Number for Police',['15','1122'],0],['Number for Fire brigade',['16','15'],0]])),
+  pg('Topic Test: Neighbourhood (2)','Use the map. North is at the top. Add up your marks from both pages.','Use a map and know how to be a good neighbour.',
+   NMAP,
+   F('4. Write the place. (4 marks)',['North of my house: the {{School}}.','South of my house: the {{Bakery}}.','East of my house: the {{Mosque}}.','West of my house: the {{Shop}}.'],2),
+   CH('5. Kind or unkind? Circle. (4 marks)',[['Saying salaam to a neighbour.',0],['Throwing litter in the street.',1],['Sharing food on Eid.',0],['Shouting late at night.',1]],['kind','unkind']),
+   HOW),
+  pg('Word Mat: Our Neighbourhood','Keep this mat on the table. Read the words together.','Know neighbourhood places, helpers and map words.',
+   CN(['house','convenience-store','mosque','hospital'],'home · shop · bakery · mosque · clinic · school · park · post office · station','Places'),
+   CN(['police-officer','broom','envelope'],'<b>police officer</b>: keeps us safe · <b>sweeper</b>: cleans the street · <b>postman</b>: brings letters · <b>shopkeeper</b>: sells things','Helpers'),
+   CN(['compass'],'<b>North</b> top · <b>South</b> bottom · <b>East</b> right · <b>West</b> left','Map words'),
+   NO('<b>Good neighbours</b>: say salaam · share · help · keep the street clean · stay quiet at night<br><b>Emergency</b>: Police 15 · Rescue 1122 · Fire brigade 16'),
+   BK(['neighbour','neighbourhood','street','map','helper','shop','park','kind']),
+   DR('Draw a map of your street.',110))]);
+
+ /* ---- Topic 12: Transport then and now ---- */
+ mo(63,'What Is Transport?',
+  FP('Name the transport.',[['camel','long ago: {{camel}}'],['ox','long ago: {{ox cart}}'],['bus','now: {{bus}}'],['airplane','now: {{aeroplane}}']],2),
+  WR('How did you travel last time you went out?',['I went by ______________________.']));
+ mo(64,'Name the Transport',
+  F('How many wheels? Fill in.',['A bicycle has {{2}} wheels.','A rickshaw has {{3}} wheels.','A car has {{4}} wheels.','A motorbike has {{2}} wheels.'],2),
+  CH('Which is the odd one out? Circle it.',[['',['bus','car','ship'],2],['',['boat','ship','train'],2],['',['aeroplane','bicycle','rickshaw'],0],['',['camel','horse','tractor'],2]]),
+  WR('Write the name of a transport you would like to ride.',['______________________________________']));
+ mo(65,'Then or Now?',
+  CN(['horse','automobile'],'Long ago people travelled on animals and in carts. It was slow. Now we have cars, trains and aeroplanes. They are much faster.','Then and now'),
+  CH('True or false? Circle.',[['Long ago people rode horses to the bazaar.',0],['Long ago people flew in aeroplanes to school.',1],['Today many people use buses.',0]],TF),
+  DR('Draw transport long ago and transport now.',150));
+ mo(66,'Land, Water or Air?',
+  CN(['bus','ship','airplane'],'Some transport goes on <b>land</b>, like buses and trains. Some goes on <b>water</b>, like boats and ships. Some flies in the <b>air</b>, like aeroplanes.','Where does it go?'),
+  CP('Circle land, water or air.',[['locomotive','train',0],['canoe','canoe',1],['airplane','aeroplane',2],['taxi','taxi',0],['sailboat','sailboat',1]],['land','water','air']),
+  WR('Which kind of transport would you take to cross the sea?',['______________________________________']));
+ mo(67,'Which Is Faster?',
+  CN(['person-walking','bicycle','automobile','airplane'],'Walking is slow. A bicycle is faster. A car is faster still. An aeroplane is the fastest of these.','Slow to fast'),
+  CH('Circle the slower one.',[['',['ox cart','car'],0],['',['aeroplane','bus'],1],['',['bicycle','walking'],1],['',['train','camel'],1]]),
+  {t:'boxes',h:'Write them from slowest to fastest: car, walking, aeroplane, bicycle.',rows:['{{walking}}|{{bicycle}}|{{car}}|{{aeroplane}}']},
+  WR('Why do people use aeroplanes to go far?',['______________________________________']));
+ mo(68,'Trains in Pakistan',
+  CN(['locomotive','train'],'Old trains used <b>steam</b> from burning coal. Most trains in Pakistan today use <b>diesel</b>. Trains carry people and goods like wheat and cotton.','Trains then and now'),
+  BK(['Karachi','steam','goods','station']),
+  F('Use the words in the box.',['The first train in our land started from {{Karachi}}.','Old trains used {{steam}}.','Trains also carry {{goods}}.','We wait for the train at the {{station}}.'],1));
+ mo(69,'Who Uses It?',
+  CP('Who uses it? Circle.',[['fire-engine','fire engine',0],['ambulance','ambulance',1],['police-car','police car',2],['tractor','tractor',3]],['firefighters','sick people','police','farmers']),
+  WR('Which special vehicle have you seen? Where?',['______________________________________']));
+ mo(70,'Travel Safely',
+  CH('True or false? Circle.',[['We sit still in a moving rickshaw.',0],['We stand near the edge of the railway platform.',1],['We wear a helmet on a motorbike.',0],['We get off the bus before it stops.',1]],TF),
+  WR('Write one safety rule for the bus.',['______________________________________']),
+  DR('Draw yourself wearing a seat belt.',120));
+ mo(71,'Transport Sums',
+  WP('Solve these too.',['A car has 4 wheels. 2 cars have {{8}} wheels.','A train has 6 coaches. 2 more are added. Now it has {{8}} coaches.','There are 8 boats on the lake. 3 sail away. {{5}} boats are left.','A van carries 5 children. 2 vans carry {{10}} children.','A plane flies 2 hours to Karachi and 2 hours back. That is {{4}} hours.']),
+  WR('Make up your own transport sum.',['______________________________________']));
+ mo(72,'My Way to School',
+  CH('Circle yes or no.',[['I come to school by car.',0],['I come to school by van or bus.',0],['I walk to school.',0],['I come by rickshaw.',0],['I wear a seat belt.',0],['I hold a grown-up’s hand to cross.',0]],YN));
+ addPages(S,'Transport then and now',[
+  pg('Transport Warm-up ★','Start here if this topic is new. Name transport you see on the road.','Name kinds of transport.',
+   CN(['bus','automobile','bicycle'],'Transport takes people and things from one place to another.','Transport'),
+   FP('A. Name it. Use the words in the box.',[['bus','{{bus}}'],['automobile','{{car}}'],['bicycle','{{bicycle}}'],['airplane','{{aeroplane}}']],2),
+   BK(['bus','car','bicycle','aeroplane']),
+   CP('B. Does it fly? Circle yes or no.',[['airplane','',0],['bus','',1],['ship','',1]],YN),
+   DR('C. Draw your favourite transport.',100)),
+  pg('Transport Challenge ★★★','Read each question on your own first. A grown-up can help.','Compare transport and explain choices.',
+   CH('A. True or false? Circle.',[['An aeroplane travels in the air.',0],['A ship travels on land.',1],['A camel was used long ago.',0],['A bicycle is faster than an aeroplane.',1],['A tractor helps farmers.',0]],TF),
+   CH('B. Which is best? Circle.',[['To cross a river',['boat','bicycle'],0],['To go to another country far away',['aeroplane','rickshaw'],0],['To carry a sick person quickly',['ambulance','ox cart'],0],['To go to the shop next door',['walking','aeroplane'],0]]),
+   SO('C. Sort them.',['land','water','air'],['train','ship','aeroplane','camel','boat','hot air balloon'],[0,1,2,0,1,2]),
+   WR('D. Why is a bus better than many cars for the planet?',['______________________________________'])),
+  pg('Topic Test: Transport (1)','A grown-up reads the instructions and marks the test out of 20.','Check kinds of transport.',
+   SC(20,10,16),
+   SO('1. Land, water or air? Write each one. (6 marks)',['land','water','air'],['bus','boat','aeroplane','rickshaw','ship','hot air balloon'],[0,1,2,0,1,2]),
+   CH('2. Then or now? Circle. (4 marks)',[['ox cart',['long ago','now'],0],['aeroplane',['long ago','now'],1],['camel caravan',['long ago','now'],0],['electric car',['long ago','now'],1]]),
+   WR('How do you come to school? (no marks)',['______________________________________']),
+   DR('Draw your school transport. (no marks)',100)),
+  pg('Topic Test: Transport (2)','Add up your marks from both pages.','Check special vehicles and travelling safely.',
+   MA('3. Match. Write the letter in the box. (4 marks)',['fire engine','ambulance','tractor','school bus'],['firefighters','sick people','farmers','children']),
+   CH('4. Safe or not safe? Circle. (3 marks)',[['Wearing a seat belt.',0],['Hands out of the window.',1],['Standing in a moving rickshaw.',1]],SN),
+   BK(['transport','steam','wheels']),
+   F('5. Use the words in the box. (3 marks)',['A car has four {{wheels}}.','Old trains used {{steam}}.','Moving people from place to place is {{transport}}.'],1),
+   HOW),
+  pg('Word Mat: Transport Then and Now','Keep this mat on the table. Read the words together.','Know kinds of transport, then and now.',
+   CN(['camel','horse','ox'],'camel · horse · tonga · ox cart · sailing boat','Long ago'),
+   CN(['automobile','bus','locomotive','airplane'],'car · bus · rickshaw · train · ship · aeroplane','Now'),
+   CN(['taxi','ship','airplane'],'<b>land</b>: bus, car, train · <b>water</b>: boat, ship · <b>air</b>: aeroplane, hot air balloon','Where it goes'),
+   NO('<b>Special vehicles</b>: fire engine · ambulance · police car · tractor · school bus<br><b>Travel safely</b>: seat belt · helmet · hands inside · wait for the bus to stop'),
+   BK(['transport','travel','wheels','land','water','air','then','now']),
+   DR('Draw a vehicle of the future.',130))]);
+});

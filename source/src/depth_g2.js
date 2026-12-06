@@ -4468,3 +4468,177 @@ DEPTH.push(({addPages})=>{const S='g2-social';
    BK(['neighbour','greet','share','help','respect','peace','polite','community']),
    DR('Draw your street with its neighbours.',90))]);
 });
+
+/* D93: Grade 2 History topics 1 to 4. Old pages p1 to p12 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-history';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const LN=['long ago','today'],PN=['past','present'];
+
+ /* ---- Topic 1: Early people ---- */
+ mo(1,'How Early People Lived',
+  CN(['rock','fire','deer','hut'],'Long, long ago, before farms and towns, people lived in small groups. They <b>hunted</b> animals and <b>gathered</b> fruit, nuts and roots. They made <b>tools</b> from stone, bone and wood, and lived in <b>caves</b> or in huts made of branches and skins. We call this time the <b>Stone Age</b>.','The Stone Age'),
+  FP('B. Fill in.',[['rock','Early tools were made of {{stone}}.'],['fire','{{Fire}} kept them warm and cooked their food.'],['deer','They hunted animals like {{deer}}.'],['hut','Some lived in {{huts}} made of branches.']],2));
+ mo(2,'Then and Now',
+  CN(['sheaf-of-rice','goat','house'],'Later, people learnt to <b>farm</b>. They planted <b>wheat</b> and <b>barley</b> and kept <b>sheep</b>, <b>goats</b> and <b>cattle</b>. Now they could stay in one place, so they built <b>villages</b>. One of the oldest farming villages in the world is <b>Mehrgarh</b> in <b>Balochistan</b>, Pakistan.','From hunters to farmers'),
+  SO('B. Sort. Long ago or today?',LN,['stone axe','tractor','cave','flat with a lift','spear for hunting','supermarket'],[0,1,0,1,0,1]));
+ mo(3,'Cave Painting',
+  CN(['artist-palette','deer','rock'],'Early people painted <b>animals</b>, <b>hunters</b> and <b>handprints</b> on cave walls. They made paint from coloured <b>earth</b>, <b>charcoal</b> and <b>chalk</b> mixed with water or fat. These paintings are <b>clues</b> that tell us how they lived.','Paintings on rock'),
+  CH('B. True or false? Circle.',[['Early people bought paint from a shop.',1],['Cave paintings often show animals.',0]],TF));
+ addPages(S,'Early people',[
+  pg('Early People Warm-up ★','Start here if this topic is new. Imagine a day with no shops, lights or cars.','Say how early people found food and kept safe.',
+   CN(['rock','fire','hut'],'<b>Early people</b> lived long, long ago. They had no shops and no electricity. They <b>hunted</b> for food, made <b>stone tools</b> and sat round a <b>fire</b> to keep warm.','Early people'),
+   CP('A. Did early people have it? Circle yes or no.',[['rock','a stone tool',0],['fire','a campfire',0],['mobile-phone','a mobile phone',1],['hut','a hut of branches',0],['television','a television',1],['bone','a bone needle',0]],YN),
+   BK(['caves','stone','fire','hunted']),
+   F('B. Use the words in the box.',['Some early people lived in {{caves}}.','Their tools were made of {{stone}}.','They cooked food on a {{fire}}.','They {{hunted}} animals for meat.'],1),
+   DR('C. Draw an early family by their fire.',40)),
+  pg('Early People Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how life changed when people began to farm.',
+   CH('A. True or false? Circle.',[['Hunters stayed in one place all year.',1],['Farming let people build villages.',0],['Mehrgarh is in Balochistan.',0],['The first tools were made of metal.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Early people kept warm with heaters."',1],['Hina says: "Cave paintings help us learn about the past."',0],['Omar says: "Hunters followed animals from place to place."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['spear','stone axe','tractor'],2],['',['cave','hut','skyscraper'],2],['',['wheat','barley','pizza'],2]]),
+   WR('D. Why was fire so important to early people? Write two reasons.',[L,L])),
+  pg('Topic Test: Early People (1)','A grown-up reads the instructions and marks the test out of 20.','Check how early people lived.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Early people hunted and gathered food.',0],['Early people watched television.',1],['They made tools from stone and bone.',0],['Fire helped them cook and keep warm.',0],['They bought food from supermarkets.',1]],TF),
+   BK(['farm','villages','Mehrgarh','charcoal','Stone Age']),
+   F('2. Use the words in the box. (5 marks)',['The time of stone tools is called the {{Stone Age}}.','Later, people learnt to {{farm}}.','Farmers built {{villages}}.','{{Mehrgarh}} is an old farming village in Balochistan.','Cave painters drew with {{charcoal}}.'],1)),
+  pg('Topic Test: Early People (2)','Add up your marks from both pages.','Check then and now, and early farming.',
+   MA('3. Match long ago to today. (4 marks)',['cave','stone tool','walking','oil lamp'],['house','knife','car','electric bulb']),
+   SO('4. Hunting or farming? (3 marks)',['hunting','farming'],['chasing deer','planting wheat','keeping goats'],[0,1,1]),
+   WP('5. Solve. (2 marks)',['A hunter made 4 stone tools each day for 3 days. He made {{12}} tools.','A group had 15 people. 6 went hunting. {{9}} stayed at the cave.']),
+   WR('6. Write one way your life is different from an early child\'s life. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Early People','Keep this mat on the table. Read the words together.','Know the key words and facts about early people.',
+   CN(['rock','deer','fire'],'<b>Stone Age</b>: the long time when tools were made of stone · <b>hunter</b>: catches animals for food · <b>gatherer</b>: collects fruit, nuts and roots','Hunters and gatherers'),
+   CN(['sheaf-of-rice','goat','house'],'<b>farming</b>: growing crops and keeping animals · <b>village</b>: a small group of homes · <b>Mehrgarh</b>: an old farming village in Balochistan','Farmers'),
+   CY('First people to farmers',[['deer','hunting and gathering'],['fire','using fire'],['sheaf-of-rice','farming'],['house','living in villages']]),
+   BK(['Stone Age','hunt','gather','tool','cave','fire','farm','village','cave painting','charcoal']),
+   DR('Draw a stone tool and say what it was for.',70))]);
+
+ /* ---- Topic 2: The Indus Valley ---- */
+ mo(4,'Mohenjo-daro',
+  CN(['brick','water-wave','house'],'Mohenjo-daro was built about <b>4,500 years ago</b>. Its streets were laid out in a <b>grid</b>, like the squares on a chessboard. Houses had <b>wells</b>, <b>bathrooms</b> and flat roofs. The <b>Great Bath</b> was a big pool made of tightly fitted bricks so that it did not leak.','A planned city'),
+  CH('B. True or false? Circle.',[['Mohenjo-daro is about 4,500 years old.',0],['Its streets were straight.',0],['The Great Bath was made of wood.',1],['People still live in Mohenjo-daro today.',1]],TF));
+ mo(5,'Indus Valley Facts',
+  CN(['ear-of-corn','t-shirt','ox'],'Indus farmers grew <b>wheat</b>, <b>barley</b> and <b>cotton</b>. They were among the first people in the world to make <b>cloth</b> from cotton. They used <b>ox carts</b> and <b>boats</b>, and traded beads and cloth with faraway lands.','Farmers and traders'),
+  MA('B. Match.',['Mohenjo-daro','Harappa','the Indus River','cotton'],['a city in Sindh','a city in Punjab','gave water for the farms','made into cloth']),
+  WR('C. Why did the Indus people build their cities near a river?',[L]));
+ mo(6,'Design a Seal',
+  CN(['rock','ox','magnifying-glass-tilted-left'],'Indus <b>seals</b> were small squares of carved <b>stone</b>. Many show an animal, such as a <b>bull</b>, an <b>elephant</b>, a <b>tiger</b> or a one-horned animal, with a few <b>signs</b> above it. Nobody can read the Indus writing yet! Traders may have pressed seals into soft clay to mark their goods.','Indus seals'),
+  CH('B. Circle.',[['Seals were made of',['stone','plastic'],0],['Can we read Indus writing today?',['yes','not yet'],1]]));
+ addPages(S,'The Indus Valley',[
+  pg('Indus Valley Warm-up ★','Start here if this topic is new. Find the Indus River on a map of Pakistan.','Say who the Indus people were and where they lived.',
+   CN(['water-wave','brick','house'],'Long ago, people built big <b>cities</b> beside the <b>Indus River</b>, in what is now <b>Pakistan</b>. Two famous cities are <b>Mohenjo-daro</b> and <b>Harappa</b>. Their houses were made of <b>bricks</b>.','The Indus Valley'),
+   CP('A. Did the Indus people have it? Circle yes or no.',[['brick','brick houses',0],['teddy-bear','clay toys',0],['automobile','cars',1],['ox','ox carts',0],['laptop','laptops',1],['ear-of-corn','wheat farms',0]],YN),
+   BK(['Indus','bricks','Sindh','toys']),
+   F('B. Use the words in the box.',['The cities were near the {{Indus}} River.','Houses were made of {{bricks}}.','Mohenjo-daro is in {{Sindh}}.','Children played with clay {{toys}}.'],1),
+   DR('C. Draw a brick house from Mohenjo-daro.',40)),
+  pg('Indus Valley Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain what made the Indus cities special.',
+   CH('A. True or false? Circle.',[['Harappa is in Punjab.',0],['The Indus people grew cotton.',0],['We can read Indus writing easily.',1],['The streets were planned in a grid.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "The Indus cities had covered drains."',0],['Bilal says: "Mohenjo-daro was built last century."',1],['Zara says: "The river gave water to the farms."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Mohenjo-daro','Harappa','Islamabad'],2],['',['wheat','cotton','plastic'],2],['',['seal','clay toy','mobile phone'],2]]),
+   WR('D. The Indus cities had covered drains. Why were drains good for the people?',[L,L])),
+  pg('Topic Test: The Indus Valley (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about the Indus Valley.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Mohenjo-daro is in Sindh.',0],['The Indus people had aeroplanes.',1],['Their houses were made of bricks.',0],['The Great Bath was a big pool.',0],['The Indus cities were built last year.',1]],TF),
+   BK(['Indus','Harappa','cotton','seals','grid']),
+   F('2. Use the words in the box. (5 marks)',['The cities were beside the {{Indus}} River.','{{Harappa}} is an Indus city in Punjab.','Farmers grew {{cotton}} to make cloth.','Small stone {{seals}} had animals on them.','The streets were planned in a {{grid}}.'],1)),
+  pg('Topic Test: The Indus Valley (2)','Add up your marks from both pages.','Check Indus words and Indus life.',
+   MA('3. Match. (4 marks)',['Great Bath','seal','drain','ox cart'],['a big brick pool','a carved stone with an animal','carries dirty water away','pulled by animals']),
+   CH('4. Indus times or today? Circle. (3 marks)',[['clay whistle',0],['electric train',1],['ox cart',0]],['Indus times','today']),
+   WP('5. Solve. (2 marks)',['A street had 9 houses on each side. There were {{18}} houses.','A trader had 20 beads. He sold 8. He had {{12}} left.']),
+   WR('6. Write one thing you would like to see at Mohenjo-daro. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: The Indus Valley','Keep this mat on the table. Read the words together.','Know the key words and facts about the Indus Valley.',
+   CN(['water-wave','brick','house'],'<b>Mohenjo-daro</b>: Indus city in Sindh · <b>Harappa</b>: Indus city in Punjab · built about <b>4,500 years ago</b>','Indus cities'),
+   CN(['ear-of-corn','t-shirt','ox'],'farmers grew <b>wheat</b>, <b>barley</b> and <b>cotton</b> · travelled by <b>ox cart</b> and <b>boat</b> · traded <b>beads</b> and <b>cloth</b>','Indus life'),
+   NO('<b>Great Bath</b>: a big brick pool · <b>grid</b>: straight streets that cross · <b>drain</b>: a channel for dirty water · <b>seal</b>: a carved stone square with an animal and signs'),
+   BK(['Indus','Mohenjo-daro','Harappa','brick','drain','Great Bath','seal','cotton','trade','ruins']),
+   NO('Mohenjo-daro was found in the <b>1920s</b>. Today its <b>ruins</b> are a World Heritage Site near <b>Larkana</b> in Sindh, and visitors can walk along its old streets.'),
+   DR('Draw an Indus seal with your own animal.',110))]);
+
+ /* ---- Topic 3: Ancient Egypt ---- */
+ mo(7,'Life by the Nile',
+  CN(['water-wave','sheaf-of-rice','desert'],'Most of Egypt is <b>desert</b>. Every year the Nile <b>flooded</b> and left rich black <b>mud</b> on its banks. When the water went down, farmers planted <b>wheat</b> and <b>barley</b> in the mud. Without the Nile there would have been no food, so Egypt is called the <b>"gift of the Nile"</b>.','Gift of the Nile'),
+  CY('B. The farming year by the Nile. Fill in.',[['water-wave','The river {{floods}}'],['seedling','Farmers {{plant}} seeds in the mud'],['sheaf-of-rice','They {{harvest}} the crops']],true));
+ mo(8,'Egypt Words',
+  CN(['crown','desert','camel'],'The <b>Great Pyramid</b> at <b>Giza</b> was built about <b>4,500 years ago</b> for a pharaoh called <b>Khufu</b>. For thousands of years it was the tallest building in the world. The <b>Sphinx</b> nearby has the body of a <b>lion</b> and the head of a <b>person</b>.','The pyramids of Giza'),
+  CH('B. True or false? Circle.',[['The Great Pyramid is at Giza.',0],['Pyramids were tombs for pharaohs.',0],['The Sphinx has the body of a lion.',0],['The pyramids were built last year.',1]],TF));
+ mo(9,'Picture Writing',
+  CN(['scroll','eye','bird'],'Hieroglyphs were made of hundreds of little <b>pictures</b>. Some stood for <b>sounds</b> and some for <b>words</b>. <b>Scribes</b> wrote on <b>papyrus</b> with reed pens. For a long time nobody could read them. Then the <b>Rosetta Stone</b>, with the same message in three scripts, helped people read hieroglyphs again in <b>1822</b>.','Reading hieroglyphs'),
+  CH('B. Circle.',[['Egyptians wrote on',['papyrus','computers'],0],['A person who wrote for a living was a',['scribe','pharaoh'],0],['The stone that helped us read hieroglyphs is the',['Rosetta Stone','Great Bath'],0]]));
+ addPages(S,'Ancient Egypt',[
+  pg('Ancient Egypt Warm-up ★','Start here if this topic is new. Find Egypt and the Nile on a world map.','Say where Ancient Egypt was and name its kings.',
+   CN(['water-wave','crown','desert'],'<b>Ancient Egypt</b> grew along the <b>Nile</b> River in <b>Africa</b>. Its kings were called <b>pharaohs</b>. They built huge stone <b>pyramids</b>.','Ancient Egypt'),
+   CP('A. Is it part of Ancient Egypt? Circle yes or no.',[['crown','a pharaoh',0],['water-wave','the Nile River',0],['camel','camels in the desert',0],['television','a television',1],['scroll','papyrus paper',0],['video-game','a video game',1]],YN),
+   BK(['Nile','pharaoh','pyramids','desert']),
+   F('B. Use the words in the box.',['Egypt grew along the {{Nile}}.','A king of Egypt was a {{pharaoh}}.','The {{pyramids}} are made of stone.','Most of Egypt is hot, dry {{desert}}.'],1),
+   DR('C. Draw a pyramid in the desert.',40)),
+  pg('Ancient Egypt Challenge ★★★','Read each question on your own first. A grown-up can help.','Compare Egypt with the Indus Valley and explain the Nile\'s role.',
+   CH('A. True or false? Circle.',[['The Nile flooded every year.',0],['Egypt is in Asia.',1],['The Rosetta Stone helped people read hieroglyphs.',0],['Mohenjo-daro and the Great Pyramid are both about 4,500 years old.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ahmed says: "Pharaohs were the kings of Egypt."',0],['Maryam says: "Hieroglyphs are written with English letters."',1]],YN),
+   SO('C. Indus Valley or Ancient Egypt?',['Indus Valley','Ancient Egypt'],['pyramids','Mohenjo-daro','pharaoh','the Great Bath','hieroglyphs','stone seals'],[1,0,1,0,1,0]),
+   WR('D. The Indus and the Nile were both rivers. How did both rivers help people?',[L])),
+  pg('Topic Test: Ancient Egypt (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about Ancient Egypt.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Egypt grew along the Nile.',0],['Pharaohs were kings.',0],['The pyramids are made of plastic.',1],['Hieroglyphs were picture writing.',0],['Egypt has no desert.',1]],TF),
+   BK(['Giza','papyrus','Sphinx','flooded','scribe']),
+   F('2. Use the words in the box. (5 marks)',['The Great Pyramid is at {{Giza}}.','Egyptians wrote on {{papyrus}}.','The {{Sphinx}} has the body of a lion.','Every year the Nile {{flooded}}.','A {{scribe}} wrote for a living.'],1)),
+  pg('Topic Test: Ancient Egypt (2)','Add up your marks from both pages.','Check Egypt words and the farming year.',
+   MA('3. Match. (4 marks)',['pyramid','pharaoh','papyrus','mummy'],['a huge stone tomb','a king of Egypt','paper made from reeds','a body kept safe for a long time']),
+   CY('4. The farming year. Fill in. (3 marks)',[['water-wave','The Nile {{floods}}'],['seedling','Farmers {{plant}}'],['sheaf-of-rice','Farmers {{harvest}}']],true),
+   WP('5. Solve. (2 marks)',['A scribe wrote 5 lines each day for 4 days. He wrote {{20}} lines.','There were 30 workers. 12 went home. {{18}} were left.']),
+   WR('6. Write one thing you learnt about Ancient Egypt. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Ancient Egypt','Keep this mat on the table. Read the words together.','Know the key words and facts about Ancient Egypt.',
+   CN(['water-wave','sheaf-of-rice','desert'],'<b>Nile</b>: a very long river in Africa · it <b>flooded</b> every year and left rich mud · farmers grew <b>wheat</b> and <b>barley</b>','The Nile'),
+   CN(['crown','camel','scroll'],'<b>pharaoh</b>: a king · <b>pyramid</b>: a stone tomb · <b>Sphinx</b>: lion body, human head · <b>hieroglyphs</b>: picture writing · <b>papyrus</b>: paper from reeds · <b>scribe</b>: a writer','Egypt words'),
+   NO('The <b>Great Pyramid</b> at <b>Giza</b> is about <b>4,500 years</b> old. The <b>Rosetta Stone</b> helped people read hieroglyphs in <b>1822</b>.'),
+   BK(['Egypt','Nile','pharaoh','pyramid','Sphinx','mummy','hieroglyphs','papyrus','scribe','tomb']),
+   DR('Write your name in your own picture writing.',130))]);
+
+ /* ---- Topic 4: Then and now ---- */
+ mo(10,'Past or Present?',
+  CN(['hourglass-done','spiral-calendar','house'],'The <b>past</b> is everything that has already happened. The <b>present</b> is now. <b>History</b> is the story of the past. Many things change over time: how we <b>travel</b>, how we <b>talk</b> to each other and how we <b>light</b> our homes.','Past and present'),
+  CP('B. Past or present? Circle.',[['candle','reading by candlelight',0],['laptop','doing homework on a laptop',1],['horse','riding a tonga to the market',0],['mobile-phone','sending a voice note',1]],PN));
+ mo(11,'Timeline',
+  CN(['spiral-calendar','right-arrow','hourglass-done'],'A <b>timeline</b> shows events in the <b>order</b> they happened, from the oldest to the newest. A <b>decade</b> is <b>10 years</b>. A <b>century</b> is <b>100 years</b>.','Timelines'),
+  F('B. Put these events in order. 1 is the oldest.',['Pakistan became a country (1947) {{2}}','Mohenjo-daro was built (about 4,500 years ago) {{1}}','you were born {{4}}','the first mobile phones (about 50 years ago) {{3}}'],1),
+  WP('C. Solve.',['Hamza was born in 2018. In 2026 he is {{8}} years old.','Pakistan became a country in 1947. In 2047 it will be {{100}} years old.','3 decades is {{30}} years.']));
+ mo(12,'Ask an Elder',
+  CN(['old-woman','framed-picture','scroll','amphora'],'We learn about the past from <b>sources</b>. Sources are clues such as <b>old photos</b>, <b>objects</b>, <b>letters</b>, <b>buildings</b> and the <b>stories</b> elders tell us. A story told by someone who was there is called <b>oral history</b>.','Clues from the past'),
+  CP('B. Is it a clue about the past? Circle yes or no.',[['framed-picture','Dada\'s old photo',0],['scroll','an old letter',0],['old-woman','Nani\'s story about her school',0],['unicorn','a made-up cartoon',1]],YN),
+  DR('C. Draw something your elder used when they were young.',110));
+ addPages(S,'Then and now',[
+  pg('Then and Now Warm-up ★','Start here if this topic is new. Look at an old family photo together.','Say what past and present mean.',
+   CN(['hourglass-done','old-man','child'],'The <b>past</b> is long ago. The <b>present</b> is now. Our grandparents can tell us what life was like in the past.','Past and present'),
+   CP('A. Past or present? Circle.',[['candle','oil lamps and candles',0],['light-bulb','electric lights',1],['horse','a horse cart',0],['automobile','a car',1],['envelope','a letter by post',0],['laptop','a video call',1]],PN),
+   BK(['past','present','elders','photos']),
+   F('B. Use the words in the box.',['Long ago is the {{past}}.','Now is the {{present}}.','Old {{photos}} show us the past.','Our {{elders}} can tell us stories.'],1),
+   DR('C. Draw yourself now and as a baby.',40)),
+  pg('Then and Now Challenge ★★★','Read each question on your own first. A grown-up can help.','Use timelines and sources to reason about the past.',
+   CH('A. True or false? Circle.',[['A decade is 10 years.',0],['A century is 50 years.',1],['On a timeline the oldest event comes first.',0],['An old photo is a source.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Areeba says: "Long ago means only the time of the dinosaurs."',1],['Usman says: "My grandmother\'s story is a source about the past."',0],['Fatima says: "1947 comes after 2000 on a timeline."',1]],YN),
+   WP('C. Solve.',['Nana was born in 1960. In 1970 he was {{10}} years old.','A tree is 2 decades old. It is {{20}} years old.']),
+   WR('D. What will be different when you are a grandparent?',[L])),
+  pg('Topic Test: Then and Now (1)','A grown-up reads the instructions and marks the test out of 20.','Check past, present and timelines.',
+   SC(20,10,16),
+   CP('1. Past or present? Circle. (5 marks)',[['candle','candles for light',0],['mobile-phone','mobile phones',1],['horse','horse carts on every road',0],['laptop','laptops',1],['envelope','letters sent by pigeon',0]],PN),
+   BK(['timeline','decade','century','history','source']),
+   F('2. Use the words in the box. (5 marks)',['A {{decade}} is 10 years.','A {{century}} is 100 years.','A {{timeline}} shows events in order.','{{History}} is the story of the past.','An old photo is a {{source}}.'],1)),
+  pg('Topic Test: Then and Now (2)','Add up your marks from both pages.','Check timelines and sources.',
+   MA('3. Match then to now. (4 marks)',['oil lamp','letter by post','tonga','well'],['electric bulb','text message','car','tap']),
+   F('4. Put the life events in order, 1 to 3. (3 marks)',['going to school {{2}}','being born {{1}}','starting a job {{3}}'],3),
+   WP('5. Solve. (2 marks)',['Zain was born in 2019. In 2026 he is {{7}} years old.','2 centuries is {{200}} years.']),
+   WR('6. Write one question you would ask an elder about the past. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Then and Now','Keep this mat on the table. Read the words together.','Know the key words about time and history.',
+   CN(['hourglass-done','spiral-calendar'],'<b>past</b>: what has already happened · <b>present</b>: now · <b>future</b>: what has not happened yet · <b>history</b>: the story of the past','Time words'),
+   CN(['spiral-calendar','right-arrow'],'<b>timeline</b>: events in order, oldest first · <b>decade</b>: 10 years · <b>century</b>: 100 years','Timelines'),
+   CN(['framed-picture','scroll','old-woman','amphora'],'old <b>photos</b> · <b>letters</b> · <b>objects</b> · <b>buildings</b> · <b>oral history</b> (stories from elders)','Sources'),
+   BK(['past','present','future','history','timeline','decade','century','source','elder','change']),
+   NO('Ways to learn about the past: <b>look</b> at old things, <b>ask</b> elders, <b>visit</b> a museum such as the Lahore Museum, and <b>read</b> history books.'),
+   DR('Draw a timeline of your life with three pictures.',90))]);
+});

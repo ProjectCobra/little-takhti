@@ -459,88 +459,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p149 0.31 My AI rules / Rule Words
 - p150 0.37 My AI rules / My AI Rules Poster
 
-## g2-history (80 pages)
-- p1 0.30 Early people / How Early People Lived
-- p2 0.30 Early people / Then and Now
-- p3 0.48 Early people / Cave Painting
-- p4 0.31 The Indus Valley / Mohenjo-daro
-- p5 0.25 The Indus Valley / Indus Valley Facts
-- p6 0.45 The Indus Valley / Design a Seal
-- p7 0.31 Ancient Egypt / Life by the Nile
-- p8 0.31 Ancient Egypt / Egypt Words
-- p9 0.41 Ancient Egypt / Picture Writing
-- p10 0.30 Then and now / Past or Present?
-- p11 0.24 Then and now / Timeline
-- p12 0.15 Then and now / Ask an Elder
-- p13 0.31 Quaid-e-Azam / Life of the Quaid
-- p14 0.21 Quaid-e-Azam / Unity, Faith, Discipline
-- p15 0.19 Quaid-e-Azam / Order the Events
-- p16 0.26 Ancient Greece / Greek Facts
-- p17 0.19 Ancient Greece / Then and Now
-- p18 0.34 Ancient Greece / My Olympic Event
-- p19 0.27 The Mughals / Mughal Buildings
-- p20 0.26 The Mughals / Mughal Facts
-- p21 0.34 The Mughals / Design a Garden
-- p22 0.14 Inventions / Old and New
-- p23 0.25 Inventions / What Did It Change?
-- p24 0.34 Inventions / Invent Something
-- p25 0.27 Pakistani heroes / Who Is It?
-- p26 0.15 Pakistani heroes / Heroes Help
-- p27 0.09 Pakistani heroes / My Hero
-- p28 0.25 Old places / Famous Old Places
-- p29 0.26 Old places / Museums
-- p30 0.15 Old places / Time Capsule
-- p31 0.40 The Harappan city / A City by the River
-- p32 0.44 The Harappan city / Built with Bricks
-- p33 0.39 The Harappan city / Clean Drains
-- p34 0.48 The Harappan city / Seals and Signs
-- p35 0.37 The Harappan city / Life in Harappa
-- p36 0.30 The Harappan city / Then and Now
-- p37 0.56 The Harappan city / How We Found It
-- p38 0.35 The Harappan city / Harappa Sums
-- p39 0.33 The Harappan city / Facts Quiz
-- p40 0.42 The Harappan city / A Day in Harappa
-- p41 0.40 Ancient India and Gandhara art / The Land of Gandhara
-- p42 0.40 Ancient India and Gandhara art / A Long Timeline
-- p43 0.48 Ancient India and Gandhara art / Visitors from Far Away
-- p44 0.40 Ancient India and Gandhara art / Gandhara Art
-- p45 0.54 Ancient India and Gandhara art / Learning at Taxila
-- p46 0.35 Ancient India and Gandhara art / Places to Visit Today
-- p47 0.35 Ancient India and Gandhara art / Long Ago or Today?
-- p48 0.30 Ancient India and Gandhara art / Caring for Old Places
-- p49 0.42 Ancient India and Gandhara art / History Sums
-- p50 0.46 Ancient India and Gandhara art / Little Archaeologist
-- p51 0.43 Islamic golden age scholars / A Golden Age of Learning
-- p52 0.30 Islamic golden age scholars / Meet the Scholars
-- p53 0.48 Islamic golden age scholars / Al-Khwarizmi, Maths Master
-- p54 0.49 Islamic golden age scholars / Ibn Sina, the Doctor
-- p55 0.40 Islamic golden age scholars / Ibn al-Haytham and Light
-- p56 0.48 Islamic golden age scholars / Al-Biruni Visits Our Land
-- p57 0.51 Islamic golden age scholars / Old Ideas, New Things
-- p58 0.35 Islamic golden age scholars / How Scholars Learned
-- p59 0.35 Islamic golden age scholars / History Sums
-- p60 0.44 Islamic golden age scholars / My Big Question
-- p61 0.48 Allama Iqbal's dream / Who Was Allama Iqbal?
-- p62 0.24 Allama Iqbal's dream / His Life Story
-- p63 0.31 Allama Iqbal's dream / Iqbal Facts
-- p64 0.48 Allama Iqbal's dream / The Dream
-- p65 0.49 Allama Iqbal's dream / Poet of the East
-- p66 0.33 Allama Iqbal's dream / Places in His Life
-- p67 0.37 Allama Iqbal's dream / Iqbal's Message
-- p68 0.25 Allama Iqbal's dream / Remembering Iqbal
-- p69 0.39 Allama Iqbal's dream / History Sums
-- p70 0.37 Allama Iqbal's dream / My Dream
-- p71 0.48 How we learn about the past / Clues from the Past
-- p72 0.63 How we learn about the past / Kinds of Sources
-- p73 0.46 How we learn about the past / Artefacts
-- p74 0.56 How we learn about the past / Archaeologists
-- p75 0.55 How we learn about the past / Mohenjo-daro Clues
-- p76 0.30 How we learn about the past / Then and Now
-- p77 0.30 How we learn about the past / Old or New?
-- p78 0.43 How we learn about the past / Make a Timeline
-- p79 0.32 How we learn about the past / History Sums
-- p80 0.37 How we learn about the past / My Family History
-
 ## g2-computer (80 pages)
 - p1 0.35 Input and output / Input or Output?
 - p2 0.26 Input and output / What Does It Do?
@@ -1028,6 +946,76 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.53 Reading atlases / Using the Scale
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
+
+## g2-history (68 pages)
+- p13 0.31 Quaid-e-Azam / Life of the Quaid
+- p14 0.21 Quaid-e-Azam / Unity, Faith, Discipline
+- p15 0.19 Quaid-e-Azam / Order the Events
+- p16 0.26 Ancient Greece / Greek Facts
+- p17 0.19 Ancient Greece / Then and Now
+- p18 0.34 Ancient Greece / My Olympic Event
+- p19 0.27 The Mughals / Mughal Buildings
+- p20 0.26 The Mughals / Mughal Facts
+- p21 0.34 The Mughals / Design a Garden
+- p22 0.14 Inventions / Old and New
+- p23 0.25 Inventions / What Did It Change?
+- p24 0.34 Inventions / Invent Something
+- p25 0.27 Pakistani heroes / Who Is It?
+- p26 0.15 Pakistani heroes / Heroes Help
+- p27 0.09 Pakistani heroes / My Hero
+- p28 0.25 Old places / Famous Old Places
+- p29 0.26 Old places / Museums
+- p30 0.15 Old places / Time Capsule
+- p31 0.40 The Harappan city / A City by the River
+- p32 0.44 The Harappan city / Built with Bricks
+- p33 0.39 The Harappan city / Clean Drains
+- p34 0.48 The Harappan city / Seals and Signs
+- p35 0.37 The Harappan city / Life in Harappa
+- p36 0.30 The Harappan city / Then and Now
+- p37 0.56 The Harappan city / How We Found It
+- p38 0.35 The Harappan city / Harappa Sums
+- p39 0.33 The Harappan city / Facts Quiz
+- p40 0.42 The Harappan city / A Day in Harappa
+- p41 0.40 Ancient India and Gandhara art / The Land of Gandhara
+- p42 0.40 Ancient India and Gandhara art / A Long Timeline
+- p43 0.48 Ancient India and Gandhara art / Visitors from Far Away
+- p44 0.40 Ancient India and Gandhara art / Gandhara Art
+- p45 0.54 Ancient India and Gandhara art / Learning at Taxila
+- p46 0.35 Ancient India and Gandhara art / Places to Visit Today
+- p47 0.35 Ancient India and Gandhara art / Long Ago or Today?
+- p48 0.30 Ancient India and Gandhara art / Caring for Old Places
+- p49 0.42 Ancient India and Gandhara art / History Sums
+- p50 0.46 Ancient India and Gandhara art / Little Archaeologist
+- p51 0.43 Islamic golden age scholars / A Golden Age of Learning
+- p52 0.30 Islamic golden age scholars / Meet the Scholars
+- p53 0.48 Islamic golden age scholars / Al-Khwarizmi, Maths Master
+- p54 0.49 Islamic golden age scholars / Ibn Sina, the Doctor
+- p55 0.40 Islamic golden age scholars / Ibn al-Haytham and Light
+- p56 0.48 Islamic golden age scholars / Al-Biruni Visits Our Land
+- p57 0.51 Islamic golden age scholars / Old Ideas, New Things
+- p58 0.35 Islamic golden age scholars / How Scholars Learned
+- p59 0.35 Islamic golden age scholars / History Sums
+- p60 0.44 Islamic golden age scholars / My Big Question
+- p61 0.48 Allama Iqbal's dream / Who Was Allama Iqbal?
+- p62 0.24 Allama Iqbal's dream / His Life Story
+- p63 0.31 Allama Iqbal's dream / Iqbal Facts
+- p64 0.48 Allama Iqbal's dream / The Dream
+- p65 0.49 Allama Iqbal's dream / Poet of the East
+- p66 0.33 Allama Iqbal's dream / Places in His Life
+- p67 0.37 Allama Iqbal's dream / Iqbal's Message
+- p68 0.25 Allama Iqbal's dream / Remembering Iqbal
+- p69 0.39 Allama Iqbal's dream / History Sums
+- p70 0.37 Allama Iqbal's dream / My Dream
+- p71 0.48 How we learn about the past / Clues from the Past
+- p72 0.63 How we learn about the past / Kinds of Sources
+- p73 0.46 How we learn about the past / Artefacts
+- p74 0.56 How we learn about the past / Archaeologists
+- p75 0.55 How we learn about the past / Mohenjo-daro Clues
+- p76 0.30 How we learn about the past / Then and Now
+- p77 0.30 How we learn about the past / Old or New?
+- p78 0.43 How we learn about the past / Make a Timeline
+- p79 0.32 How we learn about the past / History Sums
+- p80 0.37 How we learn about the past / My Family History
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

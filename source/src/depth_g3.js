@@ -4068,3 +4068,221 @@ DEPTH.push(({addPages})=>{const S='g3-social';
    BK(['climate','weather','climate change','carbon dioxide','glacier','flood','heatwave','solar','renewable','recycle']),
    DR('Draw a green city with clean energy.',80))]);
 });
+
+/* D91: Grade 3 Social Studies topics 9 to 12. Old pages p25 to p50 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-social';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const RS=['respectful','not respectful'],NW=['need','want'],PR=['Punjab','Sindh','KP','Balochistan'];
+
+ /* ---- Topic 9: Respect and tolerance ---- */
+ mo(25,'Respect',
+  CN(['handshake','busts-in-silhouette','ear'],'<b>Respect</b> means treating other people the way we would like to be treated. <b>Tolerance</b> means accepting that other people may have a different <b>faith</b>, <b>language</b>, <b>dress</b>, <b>food</b> or <b>opinion</b>, and still being kind to them. We can <b>disagree politely</b> without being rude.','Respect and tolerance'),
+  CP('B. Is it respectful? Circle.',[['ear','listening to a classmate',0],['crying-face','making fun of clothes',1],['waving-hand','greeting a neighbour',0],['pouting-face','leaving someone out',1]],RS));
+ mo(26,'Many Faiths',
+  CN(['mosque','church','hindu-temple','triangular-flag'],'Most people in Pakistan are <b>Muslims</b>. Pakistan is also home to <b>Christians</b>, <b>Hindus</b>, <b>Sikhs</b> and people of other faiths. The <b>white</b> part of our flag stands for these <b>minorities</b>. The constitution says everyone is <b>equal</b> and free to follow their faith. <b>11 August</b> is National Minorities Day in Pakistan.','People of many faiths'),
+  BK(['white','equal','Kartarpur','Katas Raj','11 August']),
+  F('B. Use the words in the box.',['The {{white}} part of our flag stands for minorities.','The constitution says all citizens are {{equal}}.','The {{Katas Raj}} temples are near Chakwal in Punjab.','Sikh visitors come to the gurdwara at {{Kartarpur}} in Narowal.','National Minorities Day is on {{11 August}}.'],1)
+  );
+ mo(27,'Same and Different',
+  CN(['child','girl','boy','red-heart'],'We are all <b>different</b> in some ways: we may speak <b>Urdu, Punjabi, Sindhi, Pashto, Balochi, Saraiki</b> or another language at home, wear different clothes and eat different food. We are also the <b>same</b> in many ways: we all need <b>love</b>, <b>friends</b>, <b>food</b> and <b>school</b>, and we are all <b>Pakistanis</b>. Differences make our country colourful.','Same and different'),
+  SO('B. Sort the ideas.',['same for everyone','can be different'],['needing food and water','home language','favourite colour','needing to feel safe','faith','needing friends'],[0,1,1,0,1,0]),
+  CH('C. What would you do? Circle.',[['A new boy speaks only a little Urdu.',['help him learn words','laugh at him'],0]]));
+ addPages(S,'Respect and tolerance',[
+  pg('Respect Warm-up ★','Start here if this topic is new. Talk about friends who are different from you.','Say what respect means and show it in small ways.',
+   CN(['handshake','smiling-face-with-smiling-eyes'],'<b>Respect</b> means being <b>kind</b> and <b>fair</b> to everyone. We <b>listen</b>, we <b>share</b> and we do not <b>laugh at</b> people who are different.','Respect'),
+   CP('A. Kind or unkind? Circle.',[['ear','listening',0],['handshake','sharing',0],['crying-face','name-calling',1],['waving-hand','saying salam',0],['pouting-face','leaving someone out',1],['hugging-face','helping a new child',0]],['kind','unkind']),
+   BK(['listen','share','different','kind']),
+   F('B. Use the words in the box.',['When someone speaks, I {{listen}}.','I {{share}} my colours with my friends.','My friends can be {{different}} from me.','I am {{kind}} to everyone.'],1),
+   DR('C. Draw yourself being kind to someone.',60)),
+  pg('Respect Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain tolerance and solve problems about respect.',
+   CH('A. True or false? Circle.',[['Tolerance means everyone must think the same.',1],['We can disagree with someone and still respect them.',0],['The white in our flag stands for minorities.',0],['Making fun of an accent is just a joke, so it is fine.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "She is from another province, so she cannot be my friend."',1],['Hira says: "I can learn a few words of my friend\'s language."',0],['Bilal says: "If I do not agree, I should stay quiet and walk away angry."',1]],YN),
+   MA('C. Match the problem to a respectful answer.',['someone is left out at break','two friends disagree','a new child is shy','someone is teased'],['invite them to play','talk it out calmly','show them around','tell a teacher and stand by them']),
+   WR('D. Why is it good for a country to have many languages and faiths?',[L])),
+  pg('Topic Test: Respect and Tolerance (1)','A grown-up reads the instructions and marks the test out of 20.','Check what respect and tolerance mean.',
+   SC(20,10,16),
+   CH('1. Respectful or not? Circle. (6 marks)',[['waiting for your turn',0],['laughing at someone\'s clothes',1],['learning about a friend\'s festival',0],['name-calling',1],['helping a new student',0],['breaking a friend\'s toy on purpose',1]],RS),
+   BK(['tolerance','minorities','equal','Urdu','listen']),
+   F('2. Use the words in the box. (5 marks)',['Accepting people who are different is called {{tolerance}}.','The white in our flag stands for {{minorities}}.','The constitution says all citizens are {{equal}}.','The national language of Pakistan is {{Urdu}}.','When others speak, we {{listen}}.'],1)),
+  pg('Topic Test: Respect and Tolerance (2)','Add up your marks from both pages.','Check places of worship and showing respect.',
+   MA('3. Match the place of worship to the faith. (4 marks)',['mosque','church','temple','gurdwara'],['Muslims','Christians','Hindus','Sikhs']),
+   CH('4. What should you do? Circle. (3 marks)',[['A friend has a different festival.',['wish them a happy festival','ignore them'],0],['Someone is bullied for their accent.',['tell a teacher','join in'],0],['You disagree with a friend.',['explain politely','call them names'],0]]),
+   WR('5. Write one way you are the same as a friend and one way you are different. (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Respect and Tolerance','Keep this mat on the table. Read the words together.','Know the key words and facts about respect and tolerance.',
+   CN(['handshake','ear'],'<b>respect</b>: treat others as you want to be treated · <b>tolerance</b>: accept people who are different and stay kind','Big words'),
+   CN(['mosque','church','hindu-temple'],'Muslims: mosque · Christians: church · Hindus: temple (mandir) · Sikhs: gurdwara','Places of worship'),
+   CN(['speaking-head','busts-in-silhouette'],'Urdu (national language) · Punjabi · Sindhi · Pashto · Balochi · Saraiki · Brahui · Shina and more','Languages of Pakistan'),
+   NO('<b>White in the flag</b>: minorities. <b>11 August</b>: National Minorities Day. <b>Katas Raj</b> (Chakwal) and <b>Kartarpur</b> (Narowal) are famous places of worship in Punjab.'),
+   BK(['respect','tolerance','faith','minority','equal','culture','language','disagree politely','include','kind']),
+   DR('Draw children of many backgrounds holding hands.',80))]);
+
+ /* ---- Topic 10: Saving and banks ---- */
+ mo(28,'Why Save?',
+  CN(['money-bag','calendar','bicycle'],'<b>Saving</b> means keeping some money now to use <b>later</b>. We save for something we want, like a bicycle, or for an <b>emergency</b>. Good rule: <b>save some first</b>, then spend. A <b>need</b> is something we must have (food, clothes, school books). A <b>want</b> is nice to have (toys, sweets).','Why save?'),
+  CP('B. Need or want? Circle.',[['bread','bread',0],['video-game','a video game',1],['books','school books',0],['candy','sweets',1],['t-shirt','a school shirt',0],['kite','a new kite',1]],NW),
+  WP('C. Solve.',['Sana saves Rs 20 every week. In 6 weeks she has Rs {{120}}.']));
+ mo(29,'Bank Words',
+  CN(['bank','credit-card','locked'],'A <b>bank</b> keeps people\'s money <b>safe</b>. You open an <b>account</b> and <b>deposit</b> (put in) money. Later you <b>withdraw</b> (take out) money at the counter or from an <b>ATM</b> with a card. Keep your card\'s <b>PIN</b> a secret. Pakistan\'s main bank is the <b>State Bank of Pakistan</b>. It makes our notes and coins and was opened by Quaid-e-Azam on <b>1 July 1948</b>.','What banks do'),
+  BK(['ATM','PIN','State Bank of Pakistan','cheque','balance']),
+  F('B. Use the words in the box.',['A machine that gives out cash is an {{ATM}}.','The secret number for a bank card is a {{PIN}}.','The {{State Bank of Pakistan}} makes our notes and coins.','A written note telling a bank to pay someone is a {{cheque}}.','The money left in your account is your {{balance}}.'],1)
+  );
+ mo(30,'Savings Plan',
+  CN(['spiral-calendar','money-bag','check-mark-button'],'A <b>savings plan</b> has three steps. <b>1. Goal</b>: what do I want and how much does it cost? <b>2. Amount</b>: how much can I save each week? <b>3. Time</b>: how many weeks will it take? Example: a book costs Rs 300. I save Rs 50 a week. 300 ÷ 50 = <b>6 weeks</b>.','Make a plan'),
+  WP('B. Work out how long it takes.',['A bat costs Rs 400. Save Rs 100 a week. It takes {{4}} weeks.','Colours cost Rs 240. Save Rs 40 a week. It takes {{6}} weeks.','A bag costs Rs 900. Save Rs 150 a week. It takes {{6}} weeks.']),
+  F('C. Week 1: Rs 50. Week 2: Rs 100. Add Rs 50 each week.',['Week 3: Rs {{150}}','Week 4: Rs {{200}}','Week 5: Rs {{250}}','Week 6: Rs {{300}}'],2)
+  );
+ addPages(S,'Saving and banks',[
+  pg('Saving Warm-up ★','Start here if this topic is new. Count some coins and notes together.','Say what saving is and know Pakistani notes and coins.',
+   CN(['coin','money-bag','bank'],'<b>Saving</b> means keeping money for <b>later</b>. We can save in a money box or in a <b>bank</b>. Pakistani coins: Rs 1, 2, 5 and 10. Notes: Rs 10, 20, 50, 100, 500, 1000 and 5000.','Saving'),
+   CP('A. Need or want? Circle.',[['potable-water','clean water',0],['candy','a lollipop',1],['house','a home',0],['teddy-bear','a new teddy',1],['bread','food',0],['balloon','a balloon',1]],NW),
+   BK(['save','bank','spend','coins']),
+   F('B. Use the words in the box.',['When I keep money for later, I {{save}}.','A {{bank}} keeps money safe.','When I buy something, I {{spend}} money.','Rs 1, 2, 5 and 10 are {{coins}}.'],1)),
+  pg('Saving Challenge ★★★','Read each question on your own first. A grown-up can help.','Plan savings and explain how banks help.',
+   CH('A. True or false? Circle.',[['The State Bank of Pakistan makes our notes and coins.',0],['You should tell your friends your PIN.',1],['Withdraw means put money in.',1],['Saving a little each week adds up.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "I save Rs 30 a week, so in 5 weeks I have Rs 150."',0],['Hira says: "A want is something I must have to live."',1]],YN),
+   WP('C. Solve.',['Zain has Rs 500. He spends Rs 175 on a book. He has Rs {{325}} left.','Sana wants a Rs 1000 watch. She has Rs 400 and saves Rs 100 a week. It takes {{6}} weeks.','A bank account has Rs 2000. Rs 750 is withdrawn. The balance is Rs {{1250}}.']),
+   WR('D. You get Rs 1000 as Eidi. How much will you save, spend and share?',['Save Rs ____ · Spend Rs ____ · Share Rs ____'])),
+  pg('Topic Test: Saving and Banks (1)','A grown-up reads the instructions and marks the test out of 20.','Check saving, needs and wants, and bank words.',
+   SC(20,10,16),
+   CH('1. Need or want? Circle. (6 marks)',[['medicine',0],['a toy car',1],['school uniform',0],['chips',1],['clean water',0],['a new phone game',1]],NW),
+   MA('2. Match the word to its meaning. (5 marks)',['deposit','withdraw','account','ATM','PIN'],['put money in','take money out','your record at the bank','machine that gives cash','secret card number'])),
+  pg('Topic Test: Saving and Banks (2)','Add up your marks from both pages.','Check savings plans and money problems.',
+   CH('3. True or false? Circle. (3 marks)',[['Banks keep money safe.',0],['The State Bank of Pakistan opened in 1948.',0],['It is wise to spend all your money at once.',1]],TF),
+   WP('4. Solve. (4 marks)',['Save Rs 25 a week. In 4 weeks you have Rs {{100}}.','A game costs Rs 600. Save Rs 100 a week. It takes {{6}} weeks.','You have Rs 350 and spend Rs 120. You have Rs {{230}} left.','Ali saves Rs 80. Hira saves Rs 65. Together they save Rs {{145}}.']),
+   WR('5. Write your own savings plan. (2 marks)',['I want ____________ that costs Rs ______. I will save Rs ______ a week for ______ weeks.']),
+   HOW),
+  pg('Word Mat: Saving and Banks','Keep this mat on the table. Read the words together.','Know the key words and facts about saving and banks.',
+   CN(['coin','money-bag'],'Coins: Rs 1 · 2 · 5 · 10 &nbsp; Notes: Rs 10 · 20 · 50 · 100 · 500 · 1000 · 5000','Pakistani money'),
+   CN(['bank','credit-card','locked'],'<b>deposit</b>: put in · <b>withdraw</b>: take out · <b>balance</b>: money left · <b>ATM</b>: cash machine · <b>PIN</b>: secret number, never share it','At the bank'),
+   CN(['spiral-calendar','check-mark-button'],'1. Goal and price · 2. Save each week · 3. Price ÷ weekly saving = number of weeks','Savings plan'),
+   NO('<b>Need</b>: must have (food, water, home, school). <b>Want</b>: nice to have (toys, sweets). <b>State Bank of Pakistan</b>: opened 1 July 1948, makes our money. Save first, then spend.'),
+   BK(['save','spend','need','want','bank','account','deposit','withdraw','balance','budget']),
+   DR('Draw your savings goal and a money box.',80))]);
+
+ /* ---- Topic 11: Provinces and their capitals ---- */
+ mo(31,"Pakistan's Provinces",
+  F('B. Complete the fact file.',['Sindh: capital {{Karachi}}, language Sindhi','Khyber Pakhtunkhwa: capital Peshawar, language {{Pashto}}','Balochistan: capital {{Quetta}}, language Balochi'],1),
+  CN(['classical-building','busts-in-silhouette'],'Each province has its own <b>Provincial Assembly</b>, which makes laws for that province, and a <b>Chief Minister</b>, who leads the provincial government. The <b>federal</b> government in <b>Islamabad</b> looks after the whole country.','How provinces are run'),
+  F('C. Fill in the blanks.',['Each province has a Provincial {{Assembly}}.','The provincial government is led by the Chief {{Minister}}.'],1));
+ mo(32,'Match the Capital',
+  MA('B. Match the place to its capital.',['Punjab','Sindh','Khyber Pakhtunkhwa','Balochistan','Gilgit-Baltistan','Azad Jammu and Kashmir'],['Lahore','Karachi','Peshawar','Quetta','Gilgit','Muzaffarabad']),
+  CH('C. Capital or not? Circle.',[['Karachi is the capital of Sindh.',0],['Multan is the capital of Punjab.',1],['Quetta is the capital of Balochistan.',0]],TF));
+ mo(33,'Find It on the Map',
+  CH('B. Use the map. Circle the answer.',[['Which is further north?',['Gilgit-Baltistan','Karachi'],0],['Which is by the sea?',['Gwadar','Islamabad'],0]]));
+ mo(34,'Punjab',
+  CN(['water-wave','sheaf-of-rice','classical-building'],'The five rivers of Punjab are the <b>Jhelum</b>, <b>Chenab</b>, <b>Ravi</b>, <b>Sutlej</b> and <b>Beas</b>. Lahore stands on the Ravi. Other big cities are <b>Faisalabad</b>, <b>Rawalpindi</b>, <b>Multan</b> and <b>Gujranwala</b>. Punjab is called the <b>food basket</b> of Pakistan. Favourite foods include <b>saag</b> with <b>makki ki roti</b> and <b>lassi</b>.','More about Punjab'),
+  CH('B. True or false? Circle.',[['Lahore stands on the Ravi river.',0],['Punjab grows a lot of wheat.',0],['Multan is in Punjab.',0],['Punjab has no rivers.',1]],TF));
+ mo(35,'Sindh',
+  CN(['desert','sheaf-of-rice','t-shirt'],'Other cities in Sindh are <b>Hyderabad</b>, <b>Sukkur</b> and <b>Larkana</b>. The <b>Thar</b> desert is in the south east. Many people speak <b>Sindhi</b>. Sindhis are known for the <b>ajrak</b> (a block-printed shawl) and the <b>Sindhi topi</b>. The great poet <b>Shah Abdul Latif Bhittai</b> lived in Sindh.','More about Sindh'),
+  CH('B. True or false? Circle.',[['Hyderabad is a city in Sindh.',0],['The ajrak is a famous Sindhi shawl.',0],['The Thar desert is in Gilgit-Baltistan.',1],['Mohenjo-daro is a modern city.',1]],TF));
+ mo(36,'Khyber Pakhtunkhwa',
+  CN(['mountain','water-wave','meat-on-bone'],'Other cities in KP are <b>Abbottabad</b>, <b>Mardan</b> and <b>Mingora</b> in Swat. The <b>Tarbela Dam</b> on the Indus is in this province. Peshawar is famous for the <b>Qissa Khwani Bazaar</b>, <b>chapli kebab</b> and green tea called <b>qahwa</b>.','More about KP'),
+  BK(['Tarbela','Abbottabad','chapli kebab','Khyber Pass']),
+  F('B. Use the words in the box.',['The {{Tarbela}} Dam is in Khyber Pakhtunkhwa.','{{Abbottabad}} is a hill city in KP.','A famous Peshawar food is {{chapli kebab}}.','The {{Khyber Pass}} links Pakistan and Afghanistan.'],1));
+ mo(37,'Balochistan',
+  CN(['camel','gem-stone','fire'],'Balochistan covers almost <b>half</b> the land of Pakistan. Natural gas was found at <b>Sui</b> in Balochistan in <b>1952</b>. <b>Ziarat</b> has old juniper forests and the Quaid-e-Azam Residency. Quetta is called the <b>fruit garden</b> of Pakistan for its apples, grapes and dates. People speak <b>Balochi</b>, <b>Brahui</b> and <b>Pashto</b>. <b>Sajji</b> is a famous food.','More about Balochistan'),
+  F('B. Fill in the blanks.',['Natural gas was found at {{Sui}} in 1952.','{{Ziarat}} has juniper forests.','Quetta is called the fruit {{garden}} of Pakistan.'],1));
+ mo(38,'Who Am I?',
+  CN(['world-map','thinking-face'],'Read each clue carefully. Think about the <b>capital</b>, the <b>place</b> (north, south, east or west), the <b>famous places</b> and the <b>language</b>.','Clue detective'),
+  F('B. Who am I? Write the place.',['I am the capital of the whole country. {{Islamabad}}','I have K2, the second highest mountain in the world. {{Gilgit-Baltistan}}','My capital is Muzaffarabad. {{Azad Jammu and Kashmir}}','I am the biggest city in Pakistan. {{Karachi}}','I have the port of Gwadar. {{Balochistan}}','I have the Lahore Fort. {{Punjab}}'],1),
+  WR('C. Write your own Who Am I? clue for a city.',[L]));
+ mo(39,'Travel Maths',
+  CN(['bus','train','straight-ruler'],'To find the <b>total distance</b>, add the parts of the journey. A <b>return trip</b> means there and back, so double it. To find the <b>difference</b>, take away the shorter from the longer.','Travel maths tips'),
+  WP('B. Solve.',['Lahore to Multan is about 340 km. Multan to Karachi is about 880 km. Lahore to Karachi through Multan is about {{1220}} km.','A coach goes 60 km each hour. In 5 hours it goes {{300}} km.','A train ticket costs Rs 1,500. A family of 4 pays Rs {{6000}}.']));
+ mo(40,'My Province',
+  CN(['house','round-pushpin','red-heart'],'Every province is different, but all of us are <b>Pakistanis</b>. Each province gives something special to the country: Punjab its <b>wheat</b>, Sindh its <b>port</b>, Khyber Pakhtunkhwa its <b>dams</b> and <b>valleys</b>, Balochistan its <b>gas</b> and <b>minerals</b>.','Together we are Pakistan'),
+  WP('B. Solve.',['Our province has 3 places I want to visit. My friend\'s has 4. That is {{7}} places in all.']));
+ addPages(S,'Provinces and their capitals',[
+  pg('Provinces Warm-up ★','Start here if this topic is new. Look at a map of Pakistan together.','Name the four provinces and their capitals.',
+   CN(['world-map','round-pushpin'],'Pakistan has <b>four provinces</b>. Each has a <b>capital</b> city. <b>Punjab</b>: Lahore · <b>Sindh</b>: Karachi · <b>Khyber Pakhtunkhwa</b>: Peshawar · <b>Balochistan</b>: Quetta. The capital of Pakistan is <b>Islamabad</b>.','Provinces'),
+   BK(['Lahore','Karachi','Peshawar','Quetta']),
+   F('A. Use the words in the box.',['The capital of Punjab is {{Lahore}}.','The capital of Sindh is {{Karachi}}.','The capital of KP is {{Peshawar}}.','The capital of Balochistan is {{Quetta}}.'],1),
+   CP('B. Which province? Circle.',[['ship','Karachi port',1],['sheaf-of-rice','five rivers and wheat',0],['mountain','the Khyber Pass',2],['gem-stone','Gwadar port and gas',3]],PR)),
+  pg('Provinces Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about provinces, capitals and the map.',
+   CH('A. True or false? Circle.',[['Karachi was Pakistan\'s first capital.',0],['Balochistan has the most people.',1],['Punjab has the most people.',0],['Gilgit-Baltistan is in the south.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zain says: "Peshawar is the capital of Pakistan."',1],['Sana says: "Quetta is in the west of Pakistan."',0],['Bilal says: "Gwadar and Karachi are both on the coast."',0]],YN),
+   SO('C. Sort the cities into provinces.',PR,['Multan','Hyderabad','Mardan','Gwadar','Faisalabad','Sukkur','Abbottabad','Ziarat'],[0,1,2,3,0,1,2,3]),
+   WP('D. Solve.',['Islamabad to Peshawar is about 190 km and Peshawar to Quetta is about 820 km. Islamabad to Quetta through Peshawar is about {{1010}} km.'])),
+  pg('Topic Test: Provinces (1)','A grown-up reads the instructions and marks the test out of 20.','Check provinces and capitals.',
+   SC(20,10,16),
+   MA('1. Match the place to its capital. (6 marks)',['Punjab','Sindh','Khyber Pakhtunkhwa','Balochistan','Gilgit-Baltistan','Pakistan'],['Lahore','Karachi','Peshawar','Quetta','Gilgit','Islamabad']),
+   CH('2. Which province? Circle. (5 marks)',[['Mohenjo-daro',['Sindh','Punjab'],0],['Swat valley',['Khyber Pakhtunkhwa','Balochistan'],0],['Ziarat',['Balochistan','Sindh'],0],['Badshahi Mosque',['Punjab','Khyber Pakhtunkhwa'],0],['Thar desert',['Sindh','Punjab'],0]])),
+  pg('Topic Test: Provinces (2)','Add up your marks from both pages.','Check facts about each province and travel maths.',
+   BK(['north','five','biggest','Gwadar','Muzaffarabad']),
+   F('3. Use the words in the box. (5 marks)',['Punjab means land of {{five}} rivers.','Balochistan is the {{biggest}} province by land.','{{Gwadar}} is a port in Balochistan.','Gilgit-Baltistan is in the far {{north}}.','The capital of Azad Jammu and Kashmir is {{Muzaffarabad}}.'],1),
+   WP('4. Solve. (2 marks)',['Lahore to Islamabad is about 380 km. A return trip is about {{760}} km.','A bus leaves Karachi at 8 am and takes 3 hours to reach Hyderabad. It arrives at {{11}} am.']),
+   WR('5. Write two facts about your own province. (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Provinces and Capitals','Keep this mat on the table. Read the words together.','Know the provinces, capitals and key facts.',
+   CN(['world-map','round-pushpin'],'<b>Punjab</b> · Lahore: five rivers, wheat, Lahore Fort<br><b>Sindh</b> · Karachi: Indus, port, Mohenjo-daro, ajrak<br><b>Khyber Pakhtunkhwa</b> · Peshawar: Khyber Pass, Swat, Tarbela Dam<br><b>Balochistan</b> · Quetta: biggest by land, Gwadar, Sui gas','Provinces at a glance'),
+   NO('<b>Islamabad</b>: capital of Pakistan · <b>Gilgit-Baltistan</b>: Gilgit (K2 is here) · <b>Azad Jammu and Kashmir</b>: Muzaffarabad. <b>Karachi</b> was the first capital. Each province has a <b>Provincial Assembly</b> and a <b>Chief Minister</b>.'),
+   {t:'map',rows:['round-pushpin:Peshawar|round-pushpin:Islamabad|snow-capped-mountain:Gilgit','round-pushpin:Quetta|sheaf-of-rice:Punjab|round-pushpin:Lahore','ship:Gwadar|round-pushpin:Karachi|desert:Thar']},
+   BK(['province','capital','federal','Provincial Assembly','Chief Minister','north','south','east','west','border']))]);
+
+ /* ---- Topic 12: Our constitution ---- */
+ mo(41,'What Is a Constitution?',
+  CN(['scroll','books','balance-scale'],'Pakistan\'s constitution has <b>280 articles</b> (rules) in many parts. It says Pakistan is a <b>federation</b>: the country is made up of provinces that work together. It names <b>Islamabad</b> as the capital and <b>Urdu</b> as the national language. It is the <b>highest law</b>: no other law may go against it.','More about the constitution'),
+  CH('B. Circle the right answer.',[['The rules in the constitution are called ...',['articles','chapters of a story'],0],['The national language is ...',['Urdu','English'],0],['The highest law of Pakistan is ...',['the constitution','a school rule'],0]])
+  );
+ mo(42,'Class Rules and Country Rules',
+  CN(['school','classical-building','memo'],'Class rules help a class run <b>fairly</b> and <b>safely</b>. The constitution does the same for the whole <b>country</b>. Both say what people <b>may</b> do, what they <b>must</b> do, and what happens when there is a <b>disagreement</b>. Both work best when everyone <b>agrees</b> to them.','Rules everywhere'),
+  CH('B. Is this rule fair? Circle yes or no.',[['Everyone takes turns on the swings.',0],['Only tall children can use the library.',1],['Everyone is equal before the law.',0],['Only some children may speak in class.',1]],YN)
+  );
+ mo(43,"Pakistan's Constitutions",
+  CY('B. Put the story in order.',[['triangular-flag','1947: Pakistan is born'],['page-with-curl','1956: first constitution'],['scroll','1962: second constitution'],['classical-building','1973: today\'s constitution']]),
+  WP('C. Solve.',['From 1962 to 1973 was {{11}} years.']));
+ mo(44,'Who Does What?',
+  CN(['classical-building','office-building','balance-scale'],'The government has <b>three branches</b>. The <b>legislature</b> (Parliament) <b>makes</b> laws. The <b>executive</b> (Prime Minister and ministers) <b>runs</b> the country using those laws. The <b>judiciary</b> (the courts) <b>checks</b> that laws are fair and followed.','Three branches'),
+  SO('B. Which branch?',['makes laws','runs the country','courts'],['Parliament','the Prime Minister','a judge'],[0,1,2]));
+ mo(45,'Our Parliament',
+  CN(['ballot-box-with-ballot','busts-in-silhouette'],'The <b>National Assembly</b> has <b>336</b> seats. The <b>Senate</b> has <b>96</b>; senators serve <b>6 years</b>. A new law must be passed by <b>both houses</b> and then signed by the <b>President</b>.','How Parliament works'),
+  CH('B. True or false? Circle.',[['The National Assembly has 336 seats.',0],['Senators serve for 6 years.',0],['A law needs only one person to agree.',1]],TF));
+ mo(46,'Our Rights',
+  CN(['school','balance-scale'],'<b>Article 25-A</b> of the constitution says the state must give <b>free and compulsory education</b> to every child aged <b>5 to 16</b>. Article 25 says all citizens are <b>equal</b>. These are called <b>fundamental rights</b>: the most basic rights, which no law may take away.','Fundamental rights'),
+  CH('B. Which right is it? Circle.',[['Sana goes to school free of cost.',['education','vote'],0],['Ali writes a polite letter to the newspaper.',['speech','property'],0],['Ammi votes in the election.',['vote','movement'],0]]));
+ mo(47,'Our Duties',
+  MA('B. Match the right to the duty that goes with it.',['the right to education','the right to vote','freedom of speech','the right to use public parks'],['go to school and learn','vote carefully when you are 18','speak politely and truthfully','keep the park clean']),
+  WR('C. Write one duty you can do now as a child.',[L]));
+ mo(48,'Changing the Constitution',
+  CN(['memo','raised-hand'],'Pakistan\'s constitution has been changed by many amendments. The <b>18th Amendment</b> in <b>2010</b> gave the provinces more powers and added the right to education (Article 25-A). Amendments must be agreed by two thirds of each house, so a change only happens when <b>most</b> members agree.','Amendments'),
+  CH('B. True or false? Circle.',[['An amendment is a change to the constitution.',0],['The 18th Amendment gave provinces more powers.',0],['Half of the members are enough to change the constitution.',1]],TF));
+ mo(49,'Constitution Maths',
+  CN(['spiral-calendar','straight-ruler'],'To find how many <b>years</b> between two dates, take the earlier year from the later year. Example: 2026 − 1973 = <b>53</b>.','Counting years'),
+  WP('B. Solve.',['The National Assembly has 336 seats and the Senate has 96. Together they have {{432}} seats.','Senators serve 6 years. Two terms is {{12}} years.','The 18th Amendment was in 2010. That was {{37}} years after 1973.']),
+  F('C. Two thirds. Fill in.',['Two thirds of 9 = {{6}}','Two thirds of 12 = {{8}}','Two thirds of 60 = {{40}}'],3));
+ mo(50,'Our Class Constitution',
+  CH('B. Would this be a good class rule? Circle yes or no.',[['Everyone gets a turn to speak.',0],['Only the monitor can choose games.',1],['We look after class books.',0]],YN),
+  WP('C. Solve.',['A class of 24 votes on a rule. Two thirds is {{16}}.']));
+ addPages(S,'Our constitution',[
+  pg('Constitution Warm-up ★','Start here if this topic is new. Talk about the rules in your home and class.','Say what a constitution is and name some rights.',
+   CN(['scroll','balance-scale'],'A <b>constitution</b> is the <b>big rule book</b> of a country. Pakistan\'s constitution is from <b>1973</b>. It gives us <b>rights</b> and asks us to do our <b>duties</b>.','Constitution'),
+   CP('A. Is it a right we have? Circle yes or no.',[['school','to go to school',0],['speech-balloon','to share our views politely',0],['wastebasket','to throw litter anywhere',1],['balance-scale','to be treated equally',0],['person-walking','to travel in Pakistan',0],['crying-face','to hurt others',1]],YN),
+   BK(['1973','rights','duties','laws']),
+   F('B. Use the words in the box.',['Our constitution is from {{1973}}.','The constitution gives us {{rights}}.','Citizens also have {{duties}}.','Parliament makes {{laws}}.'],1)),
+  pg('Constitution Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about the constitution, rights and duties.',
+   CH('A. True or false? Circle.',[['The President makes all the laws by himself.',1],['Courts check that laws are fair.',0],['Today\'s constitution came into force on 14 August 1973.',0],['A law can go against the constitution.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "Rights come with duties."',0],['Hira says: "Children aged 5 to 16 have the right to free school."',0],['Daniyal says: "I can vote when I am 12."',1]],YN),
+   WP('C. Solve.',['A class of 21 votes on a new rule. Two thirds is {{14}}. 15 children agree, so the rule {{passes}}.','The Senate has 96 seats and the National Assembly has 336. The National Assembly has {{240}} more seats.']),
+   WR('D. Why is it good that one group cannot make, run and judge the laws all by itself?',[L,L])),
+  pg('Topic Test: Our Constitution (1)','A grown-up reads the instructions and marks the test out of 20.','Check what the constitution is and how government works.',
+   SC(20,10,16),
+   BK(['1973','amendment','Parliament','Islamabad','280']),
+   F('1. Use the words in the box. (5 marks)',['Today\'s constitution was passed in {{1973}}.','A change to the constitution is an {{amendment}}.','{{Parliament}} makes laws.','Parliament meets in {{Islamabad}}.','The constitution has {{280}} articles.'],1),
+   MA('2. Match. (5 marks)',['National Assembly','Senate','Prime Minister','Supreme Court','Election Commission'],['336 seats, chosen by voters','96 seats, same for each province','leads the government','the highest court','runs fair elections'])),
+  pg('Topic Test: Our Constitution (2)','Add up your marks from both pages.','Check rights, duties and amendments.',
+   SO('3. Right or duty? (6 marks)',['right','duty'],['free education','obey the law','freedom of speech','respect others\' rights','to vote at 18','keep public places clean'],[0,1,0,1,0,1]),
+   WP('4. Solve. (2 marks)',['In 2026 the constitution is {{53}} years old.','Two thirds of 30 is {{20}}.']),
+   WR('5. Write one right and the duty that goes with it. (2 marks)',['Right: ________________________________','Duty: _________________________________']),
+   HOW),
+  pg('Word Mat: Our Constitution','Keep this mat on the table. Read the words together.','Know the key words and facts about our constitution.',
+   CN(['scroll','spiral-calendar'],'1956 first · 1962 second · <b>1973</b> today\'s: passed 10 April, in force 14 August · 280 articles · changed by <b>amendments</b> (two thirds of each house)','Our constitutions'),
+   CN(['classical-building','office-building','balance-scale'],'<b>legislature</b>: Parliament makes laws (National Assembly 336, Senate 96) · <b>executive</b>: Prime Minister and ministers run the country · <b>judiciary</b>: courts check the laws · <b>President</b>: head of state','Who does what'),
+   CN(['school','ballot-box-with-ballot','speech-balloon'],'education (5 to 16, Article 25-A) · equality · speech · vote at 18 · property · movement','Rights'),
+   NO('<b>Duties</b>: be loyal to Pakistan, obey the law, respect others\' rights, look after public places, vote when you are 18.'),
+   BK(['constitution','article','amendment','Parliament','National Assembly','Senate','right','duty','federation','citizen']),
+   DR('Draw yourself doing a duty of a good citizen.',70))]);
+});

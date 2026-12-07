@@ -5776,3 +5776,188 @@ DEPTH.push(({addPages})=>{const S='g3-geography';
    BK(['resource','renewable','non-renewable','mineral','dam','canal','mine','forest','solar','recycle']),
    DR('Draw a dam and a canal carrying water to a farm.',60))]);
 });
+
+/* D108: Grade 3 Geography topics 13 to 15. Old pages p51 to p80 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-geography';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const VTC=['village','town','city'];
+ const AQ=['good','fair','unhealthy'];
+ const RRR=['reduce','reuse','recycle'];
+
+ /* ---- Topic 13: Population and cities ---- */
+ mo(51,'What Is Population?',
+  CN(['clipboard','house'],"In a <b>census</b>, workers visit every home and write down how many people live there. Pakistan's 2023 census was its first <b>digital census</b>, done on tablets. Census numbers help plan <b>schools</b>, <b>hospitals</b> and <b>roads</b>.","How a census works"),
+  CH('B. Circle.',[['A census counts',['people','cars'],0],['Census numbers help us plan',['schools and hospitals','birthday parties'],0],['The 2023 census was done on',['tablets','postcards'],0]]));
+ mo(52,'Village, Town or City?',
+  CH('B. Village, town or city? Circle.',[['Millions of people, an airport and a metro bus',VTC,2],['Fields, a well and a few hundred people',VTC,0],['Universities, factories and tall towers',VTC,2]]),
+  WR('C. Write one thing you would find in a village.',[L]));
+ mo(53,"Pakistan's Biggest Cities",
+  MA('B. Match the city to what it is known for.',['Karachi','Lahore','Faisalabad','Sialkot','Multan'],['the biggest port','the Badshahi Mosque and gardens','cloth factories','footballs and sports goods','mangoes and old shrines']));
+ mo(54,'City Map',
+  CH('B. Use the map. Circle.',[['Which city is in the middle of the map?',['Multan','Gwadar'],0],['Which city is west of Islamabad?',['Peshawar','Lahore'],0],['Which city is on the coast in the south-west?',['Gwadar','Faisalabad'],0],['Lahore is ___ of Islamabad.',['east','west'],0]]));
+ mo(55,'Why Do Cities Grow?',
+  BK(['port','migration','jobs','railway']),
+  F('B. Use the words in the box.',['Karachi grew around its busy {{port}}.','Moving to live in a new place is {{migration}}.','Many people move to cities to find {{jobs}}.','Some towns grew up along the {{railway}} line.'],1));
+ mo(56,'City Life',
+  CN(['bus','vertical-traffic-light','factory'],"Cities give people <b>jobs</b>, <b>colleges</b>, <b>hospitals</b> and places to have fun. But crowds bring <b>traffic jams</b>, smoky air, noise and rubbish. Lahore, Islamabad, Multan and Karachi now have <b>metro buses</b> that carry many people at once.","Good things and problems"),
+  SO('B. Sort. A good thing or a problem?',['good thing','problem'],['a big library','noisy horns','a clean park','blocked drains'],[0,1,0,1]));
+ mo(57,'Busy and Empty Places',
+  CN(['desert','houses'],"<b>Balochistan</b> is Pakistan's biggest province by land, but it has the fewest people of the four provinces, because much of it is dry mountains and desert. <b>Punjab</b> is smaller but has the most people, because it has flat, rich farmland and many rivers.","Big land, few people"),
+  CH('B. True or false? Circle.',[['Punjab has the most people.',0],['Balochistan has the most people.',1]],TF));
+ mo(58,'Solving City Problems',
+  CN(['bus','deciduous-tree','recycling-symbol'],"City planners and the people who live in a city work together to solve problems. <b>Metro buses</b> carry many people, so fewer cars are on the road. <b>Parks and trees</b> clean the air and keep streets cool. <b>Bins and recycling</b> keep streets clean. <b>Fixing leaks</b> saves water for everyone.","Better cities"),
+  CP('B. Does it make a city better? Circle yes or no.',[['bus','taking the metro bus',0],['fire','burning rubbish',1],['deciduous-tree','planting trees',0],],YN));
+ mo(59,'Population Maths',
+  WP('B. More to solve.',['A class has 32 children. 4 classes have {{128}} children.','A town had 5000 people. 1500 more came. Now it has {{6500}} people.','A building has 10 floors with 4 flats on each. It has {{40}} flats.']),
+  CH('C. Circle the bigger number.',[['',['24000','42000'],1],['',['9500','5900'],0]]));
+ mo(60,'My City or Village',
+  CN(['round-pushpin','world-map'],'Think like a geographer. Is your place <b>rural</b> or <b>urban</b>? Is it on flat land, near a river, in the hills or by the sea? What jobs do people do there?','Look around you'),
+  WR('B. My place in numbers.',['People in my home: ______','Schools near my home: ______','Minutes it takes me to get to school: ______']));
+ addPages(S,'Population and cities',[
+  pg('Population Warm-up ★','Start here if this topic is new. Count the people in your home together.','Say what population means and tell a village from a city.',
+   CN(['busts-in-silhouette','houses'],'<b>Population</b> means how many people live in a place. A <b>village</b> has a small population. A <b>city</b> has a very big population. Pakistan has more than 240 million people.','How many people?'),
+   CP('A. Village or city? Circle.',[['tractor','tractors in fields',0],['office-building','tall office towers',1],['water-buffalo','buffaloes by a pond',0],['bus','metro buses',1],['hut','a few small houses',0],['stadium','a big cricket stadium',1]],['village','city']),
+   BK(['population','census','city','village']),
+   F('B. Use the words in the box.',['The number of people in a place is its {{population}}.','Counting all the people in a country is a {{census}}.','A small place with fields is a {{village}}.','A very big, busy place is a {{city}}.'],1),
+   DR('C. Draw the people who live in your home.',35)),
+  pg('Population Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why people live where they do and how cities change.',
+   CH('A. True or false? Circle.',[['A census counts the people in a country.',0],['Balochistan has more people than Punjab.',1],['Most people live on flat land near water.',0],['Cities never grow.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Faisalabad is famous for cloth factories."',0],['Hina says: "A village is an urban place."',1],['Omar says: "Many people move to cities to find jobs."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Karachi','Lahore','Thar'],2],['',['village','farm','metro bus'],2],['',['census','count','holiday'],2]]),
+   WR('E. Few people live in the high mountains. Explain why.',[L,L])),
+  pg('Topic Test: Population and Cities (1)','A grown-up reads the instructions and marks the test out of 20.','Check population, census and big cities.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Population is the number of people in a place.',0],['Karachi is Pakistan\'s biggest city.',0],['A census counts the trees in a country.',1],['Islamabad is the capital city.',0],['Deserts are always crowded.',1]],TF),
+   BK(['census','rural','urban','migration','Sialkot']),
+   F('2. Use the words in the box. (5 marks)',['Counting all the people is a {{census}}.','Villages and farms are {{rural}} places.','Towns and cities are {{urban}} places.','Moving from a village to a city is {{migration}}.','{{Sialkot}} makes footballs and sports goods.'],1)),
+  pg('Topic Test: Population and Cities (2)','Add up your marks from both pages.','Check why cities grow and how to solve city problems.',
+   MA('3. Match the problem to a way to help. (4 marks)',['traffic jams','dirty air','too much rubbish','wasted water'],['metro buses','planting trees','bins and recycling','fixing leaks']),
+   SO('4. Sort. A good thing or a problem in a city? (3 marks)',['good thing','problem'],['big hospitals','smoky air','many colleges'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A street has 9 houses with 6 people in each. {{54}} people live there.','A town had 2000 people. 500 moved away. Now it has {{1500}} people.']),
+   WR('6. Give one reason why Punjab has many people. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Population and Cities','Keep this mat on the table. Read the words together.','Know the key words for population and cities.',
+   CN(['busts-in-silhouette','clipboard'],'<b>population</b>: how many people live in a place · <b>census</b>: counting all the people (Pakistan, 2023: more than 240 million) · <b>crowded</b>: many people close together · <b>empty</b>: very few people','Counting people'),
+   CN(['cityscape','house'],'<b>rural</b>: villages and farms · <b>urban</b>: towns and cities · <b>migration</b>: moving to live in a new place · <b>Karachi</b>: biggest city and port · <b>Faisalabad</b>: cloth · <b>Sialkot</b>: sports goods · <b>Multan</b>: mangoes','Places'),
+   CY('Village to city',[['hut','village'],['convenience-store','town'],['cityscape','city']]),
+   BK(['population','census','village','town','city','rural','urban','migration','crowded','metro bus']),
+   DR('Draw a crowded place and an empty place.',60))]);
+
+ /* ---- Topic 14: Pollution and the environment ---- */
+ mo(61,'What Is Pollution?',
+  CN(['fire','factory','automobile'],'A little pollution comes from nature, such as <b>dust storms</b> and smoke from <b>forest fires</b>. Most pollution comes from people: <b>cars</b>, <b>factories</b>, burning rubbish and <b>litter</b>. Because people cause it, people can also stop it.','Where does pollution come from?'),
+  CP('B. Is it pollution? Circle yes or no.',[['factory','smoke from a chimney',0],['deciduous-tree','a tall green tree',1],['wastebasket','litter in the street',0],['loudspeaker','loud horns all day',0]],YN));
+ mo(62,'Kinds of Pollution',
+  CN(['fog','water-wave','wastebasket','loudspeaker'],'<b>Air</b>: smoke from brick kilns and old buses · <b>Water</b>: factory waste in the River Ravi and the sea near Karachi · <b>Land</b>: plastic bags in fields and by roads · <b>Noise</b>: pressure horns, generators and loudspeakers. Loudness is measured in <b>decibels</b>.','Pollution in Pakistan'),
+  MA('B. Match the kind of pollution to a way to stop it.',['air','water','land','noise'],['walk, cycle or share a ride','keep rubbish out of rivers','put litter in a bin','use the horn only when needed']));
+ mo(63,'Smog in Our Cities',
+  CP('B. Good idea on a smog day? Circle yes or no.',[['face-with-medical-mask','wear a mask outside',0],['person-running','run a race outside',1],['window','keep the windows shut',0],['fire','burn leaves in the garden',1]],YN),
+  WR('C. Write one way to make less smog.',[L]));
+ mo(64,'Air Quality',
+  CH('B. Good, fair or unhealthy? Circle.',[['AQI 20',AQ,0],['AQI 75',AQ,1],['AQI 190',AQ,2]]),
+  WP('C. Solve.',['The AQI was 180 in the morning and 120 at night. It went down by {{60}}.']));
+ mo(65,'Who Is Harmed?',
+  CN(['dolphin','fish','water-wave'],'Pollution travels. Plastic in a canal flows on to the sea, where fish swallow tiny bits of it. The <b>Indus river dolphin</b>, which lives mostly in Pakistan, is harmed by dirty water.','Pollution travels'),
+  SO('B. Sort. Who is harmed?',['people','animals','plants'],['coughing in smog','a turtle eats a bag','dusty leaves','fish in dirty water','no sleep in the noise','crops in dirty water'],[0,1,2,1,0,2]));
+ mo(66,'Reduce, Reuse, Recycle',
+  CH('B. Reduce, reuse or recycle? Circle.',[['Turn an old tyre into a swing.',RRR,1],['Print on both sides of the paper.',RRR,0],['Melt old glass bottles to make new ones.',RRR,2],['Switch off lights you are not using.',RRR,0]]),
+  WR('C. Write one thing you can reuse at home and how.',[L]));
+ mo(67,'Helps or Harms?',
+  CN(['bicycle','deciduous-tree','shopping-bags'],'Small actions add up. In 2019 <b>Islamabad</b> banned plastic shopping bags. Pakistan has also planted millions of trees to clean the air.','Small actions, big change'),
+  SO('B. Sort. Helps or harms?',['helps','harms'],['switching off a fan','dumping rubbish in a drain','taking a cloth bag','leaving a tap running'],[0,1,0,1]));
+ mo(69,'Pollution Maths',
+  WP('B. More to solve.',['A school recycles 25 kg of paper each month. In 4 months it recycles {{100}} kg.','Class 3 collects 120 cans and Class 4 collects 95. Together they collect {{215}} cans.','A street had 60 pieces of litter. Children picked up 45. {{15}} pieces are left.']),
+  CH('C. Circle the cleaner air.',[['',['AQI 40','AQI 140'],0],['',['AQI 260','AQI 90'],1]]));
+ mo(70,'My Clean Earth Pledge',
+  CN(['globe-showing-asia-australia','seedling'],'<b>World Environment Day</b> is on <b>5 June</b> every year. In 2021 Pakistan was the world host of World Environment Day. <b>Earth Day</b> is on <b>22 April</b>. On these days people plant trees, clean up parks and learn about nature.','Days for our Earth'),
+  CH('B. Circle.',[['World Environment Day is on',['5 June','25 December'],0],['In 2021 the host country was',['Pakistan','Japan'],0],['Earth Day is on',['22 April','1 January'],0]]));
+ addPages(S,'Pollution and the environment',[
+  pg('Pollution Warm-up ★','Start here if this topic is new. Look for litter on a walk together.','Say what pollution is and name its kinds.',
+   CN(['factory','water-wave','wastebasket','loudspeaker'],'<b>Pollution</b> makes our air, water and land dirty. Smoke makes <b>air pollution</b>. Rubbish in rivers makes <b>water pollution</b>. Litter makes <b>land pollution</b>. Very loud sound is <b>noise pollution</b>.','Four kinds'),
+   CP('A. Air, water or land? Circle.',[['factory','smoke from a chimney',0],['fish','plastic in a river',1],['wastebasket','litter in a park',2],['automobile','smoke from a car',0]],['air','water','land']),
+   BK(['bin','tree','clean','smoke']),
+   F('B. Use the words in the box.',['Put litter in a {{bin}}.','Plant a {{tree}} for cleaner air.','Keep our rivers {{clean}}.','Cars and factories make {{smoke}}.'],1),
+   DR('C. Draw a clean park.',35)),
+  pg('Pollution Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain the causes of pollution and the best ways to reduce it.',
+   CH('A. True or false? Circle.',[['Smog is worst in winter.',0],['A higher AQI means cleaner air.',1],['Reducing comes before recycling.',0],['Noise cannot be pollution.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Burning crop waste adds to smog."',0],['Hina says: "Plastic in a canal stays in the canal for ever."',1],['Omar says: "Reuse means using things again."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['smoke','dust','fresh air'],2],['',['reduce','reuse','litter'],2],['',['horns','generators','birdsong'],2]]),
+   WR('D. Reducing is better than recycling. Explain why.',[L,L])),
+  pg('Topic Test: Pollution (1)','A grown-up reads the instructions and marks the test out of 20.','Check kinds of pollution and smog.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Pollution makes the environment dirty or unsafe.',0],['Smog is smoke mixed with fog.',0],['An AQI of 30 is very unhealthy.',1],['Pollution only harms people.',1],['Most pollution is caused by people.',0]],TF),
+   BK(['smog','decibels','recycle','AQI','environment']),
+   F('2. Use the words in the box. (5 marks)',['Air, water, land, plants and animals make the {{environment}}.','Winter smoke and fog together are {{smog}}.','Loudness is measured in {{decibels}}.','We measure how clean the air is with the {{AQI}}.','To turn old things into new things is to {{recycle}}.'],1)),
+  pg('Topic Test: Pollution (2)','Add up your marks from both pages.','Check how pollution harms living things and how to stop it.',
+   MA('3. Match the kind to an example. (4 marks)',['air','water','land','noise'],['smoke from brick kilns','oil in the sea','litter in a field','pressure horns']),
+   SO('4. Sort. Helps or harms? (3 marks)',['helps','harms'],['planting a tree','burning rubbish','taking a cloth bag'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A family uses 4 plastic bags a day. In 7 days that is {{28}} bags.','The AQI was 250. It fell by 100. Now it is {{150}}.']),
+   WR('6. Write one way to keep a river clean. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Pollution','Keep this mat on the table. Read the words together.','Know the key words for pollution and the environment.',
+   CN(['fog','water-wave','wastebasket','loudspeaker'],'<b>air pollution</b>: smoke and dust · <b>water pollution</b>: rubbish and chemicals in water · <b>land pollution</b>: litter and waste · <b>noise pollution</b>: too much loud sound · <b>smog</b>: smoke and fog in winter','Kinds of pollution'),
+   CN(['recycling-symbol','face-with-medical-mask'],'<b>reduce</b>: use less · <b>reuse</b>: use again · <b>recycle</b>: make old things into new · <b>AQI</b>: 0 to 50 good, 51 to 100 fair, 101 to 200 unhealthy, over 200 very unhealthy','Key ideas'),
+   CY('Where plastic goes',[['shopping-bags','bag dropped'],['water-wave','canal and river'],['fish','sea animals harmed'],['recycling-symbol','better: recycle it']]),
+   BK(['environment','pollution','smog','litter','decibel','reduce','reuse','recycle','AQI','pledge']),
+   DR('Draw a poster: Keep Pakistan clean!',60))]);
+
+ /* ---- Topic 15: Reading atlases ---- */
+ mo(71,'What Is an Atlas?',
+  CN(['open-book','world-map'],'The mapmaker <b>Gerardus Mercator</b> named a book of maps an <b>atlas</b> more than 400 years ago. Atlases also show <b>weather</b>, <b>crops</b> and <b>population</b>.','A book of maps'),
+  BK(['atlas','contents','index','key']),
+  F('B. Use the words in the box.',['A book of maps is an {{atlas}}.','The {{index}} is an A to Z list at the back.','The {{key}} explains the symbols on a map.'],1));
+ mo(72,'Parts of an Atlas Map',
+  CH('B. Which part would you use? Circle.',[['To find the page for Lahore',['index','scale'],0],['To find how far apart two towns are',['scale','title'],0],['To find which way is north',['compass rose','key'],0],['To know what a blue line means',['key','index'],0],['To know what the map is about',['title','grid'],0]]),
+  DR('C. Draw a key with three map symbols: a mosque, a river and a road.',45));
+ mo(74,'Continents and Oceans',
+  CH('B. True or false? Circle.',[['Asia is the biggest continent.',0],['Australia is the smallest continent.',0],['The Arabian Sea is part of the Indian Ocean.',0],['Antarctica is at the North Pole.',1]],TF));
+ mo(75,'Lines on the Globe',
+  CN(['globe-showing-asia-australia','compass'],'Pakistan is north of the equator, in the <b>Northern Hemisphere</b>. It is also east of the <b>Prime Meridian</b>, the line through <b>Greenwich</b> in London.','Where is Pakistan on the globe?'),
+  CH('B. True or false? Circle.',[['Pakistan is north of the equator.',0],['The Prime Meridian goes through Greenwich.',0]],TF));
+ mo(76,'Grid References',
+  F('B. More.',['The mosque is in square {{B1}}.','The post office is in square {{C3}}.'],1));
+ mo(77,'Physical or Political?',
+  CH('B. On a physical map, which colour shows it? Circle.',[['the sea',['blue','brown'],0],['high mountains',['brown','green'],0],['low, flat plains',['green','blue'],0]]),
+  WR('C. Which map would you use to find the border with China? Why?',[L,L]));
+ mo(78,'Using the Scale',
+  NO('On a city map the scale is 1 cm = 2 km.'),
+  WP('B. Use 1 cm = 2 km.',['The school is 4 cm from the park on the map. That is {{8}} km.','The station is 7 cm from the mosque. That is {{14}} km.','Two shops are 10 km apart. On the map they are {{5}} cm apart.']));
+ mo(79,'Using the Index',
+  PA('Index\nGilgit ........ page 12, square D1\nHyderabad ........ page 19, square C6\nMultan ........ page 16, square C4\nSialkot ........ page 15, square F2'),
+  F('B. Use the second index.',['Multan is on page {{16}}.','Gilgit is in square {{D1}}.','Sialkot is in square {{F2}}.'],1));
+ mo(80,'My Atlas Quest',
+  CY('How to find a place in an atlas',[['bookmark-tabs','look in the index'],['open-book','turn to the page'],['world-map','find the grid square'],['magnifying-glass-tilted-left','spot the place']]),
+  WR('B. Find more in the atlas.',['The country north-east of Pakistan is ____________________.']));
+ addPages(S,'Reading atlases',[
+  pg('Atlas Warm-up ★','Start here if this topic is new. Open an atlas or a map app together.','Say what an atlas is and find north on a map.',
+   CN(['world-map','compass'],'An <b>atlas</b> is a book of <b>maps</b>. A map shows a place from above. The <b>compass rose</b> shows <b>north</b>, south, east and west. The <b>key</b> tells us what the symbols mean.','Maps and atlases'),
+   CP('A. Would you find it in an atlas? Circle yes or no.',[['world-map','a map of the world',0],['red-apple','a recipe for apple pie',1],['globe-showing-asia-australia','a map of Asia',0],['soccer-ball','football rules',1]],YN),
+   BK(['north','key','atlas','map']),
+   F('B. Use the words in the box.',['A book of maps is an {{atlas}}.','A drawing of a place from above is a {{map}}.','The {{key}} explains the symbols.','The top of most maps is {{north}}.'],1),
+   DR('C. Draw a compass rose and label N, S, E and W.',35)),
+  pg('Atlas Challenge ★★★','Read each question on your own first. A grown-up can help.','Use scale, grid references and the index together.',
+   CH('A. True or false? Circle.',[['Grid references give the letter first, then the number.',0],['A political map shows mountains in brown.',1],['The index is at the back of an atlas.',0],['North-west is between north and east.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Pakistan is in Asia."',0],['Hina says: "The equator is a real painted line."',1],['Omar says: "A key explains the symbols."',0]],YN),
+   WP('C. The scale is 1 cm = 50 km. Solve.',['Two towns are 5 cm apart on the map. They are {{250}} km apart.','A road is 400 km long. On the map it is {{8}} cm long.']),
+   WR('D. Why do atlases have an index? Explain.',[L,L])),
+  pg('Topic Test: Reading Atlases (1)','A grown-up reads the instructions and marks the test out of 20.','Check the parts of an atlas and a map.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['An atlas is a book of maps.',0],['There are 7 continents.',0],['The Pacific is the smallest ocean.',1],['Pakistan is north of the equator.',0],['A scale shows which way is north.',1]],TF),
+   BK(['index','compass rose','scale','equator','political']),
+   F('2. Use the words in the box. (5 marks)',['An A to Z list of places is the {{index}}.','North, south, east and west are on the {{compass rose}}.','Real distances are shown by the {{scale}}.','The line around the middle of the Earth is the {{equator}}.','A map of borders and cities is a {{political}} map.'],1)),
+  pg('Topic Test: Reading Atlases (2)','Add up your marks from both pages.','Check compass points, scale and grid references.',
+   MA('3. Match. (4 marks)',['NE','SW','NW','SE'],['north-east','south-west','north-west','south-east']),
+   SO('4. Sort. Physical or political map? (3 marks)',['physical','political'],['mountains and rivers','borders of provinces','deserts and seas'],[0,1,0]),
+   WP('5. The scale is 1 cm = 10 km. Solve. (2 marks)',['3 cm on the map is {{30}} km.','70 km is {{7}} cm on the map.']),
+   WR('6. Write the grid reference of a square: letter, then number. (1 mark)',['Square: ______']),
+   HOW),
+  pg('Word Mat: Reading Atlases','Keep this mat on the table. Read the words together.','Know the key words for atlases and maps.',
+   CN(['world-map','open-book'],'<b>atlas</b>: a book of maps · <b>title</b>: what the map shows · <b>key</b>: what the symbols mean · <b>scale</b>: real distances · <b>compass rose</b>: directions · <b>grid</b>: squares with letters and numbers · <b>index</b>: A to Z list at the back','Parts of an atlas'),
+   CN(['compass','globe-with-meridians'],'<b>N, NE, E, SE, S, SW, W, NW</b>: eight compass points · <b>equator</b>: middle line of the Earth · <b>latitude</b>: lines across · <b>longitude</b>: lines from pole to pole · <b>physical map</b>: land and water · <b>political map</b>: borders and cities','Key ideas'),
+   CY('Find a place',[['bookmark-tabs','index'],['open-book','page'],['world-map','grid square'],['round-pushpin','found it']]),
+   BK(['atlas','map','key','scale','index','grid','compass rose','equator','continent','hemisphere']),
+   DR('Draw a treasure map with a key and a compass rose.',60))]);
+});

@@ -5662,3 +5662,216 @@ DEPTH.push(({addPages})=>{const S='g1-computer';
    BK(['tablet','touch screen','icon','app','tap','swipe','pinch','battery','charger','Home']),
    DR('Draw a home screen with four app icons.',140))]);
 });
+
+/* D112: Grade 1 ICT topics 13 to 15 (Pictures and sounds on a computer; Asking a grown-up online; Coding with arrows).
+   Old pages p51 to p80 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g1-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const IO=['puts in','gives out'],LQ=['loud','quiet'],SN=['safe','not safe'],AF=['ask first','carry on'],SA=['safe','ask first'],PS=['keep private','OK to share'],SH=['see','hear'];
+ const GRID={t:"map",rows:["house:Home|deciduous-tree:Tree|star:Star","red-apple:Apple|rock:Rock|cat:Cat","robot:Start|blossom:Flower|soccer-ball:Ball"]};
+
+ /* ---- Topic 13: Pictures and sounds on a computer ---- */
+ mo(51,'Seeing and Hearing',
+  FP('B. Do we see it or hear it? Write see or hear.',[['television','We {{see}} a cartoon.'],['musical-note','We {{hear}} a song.'],['framed-picture','We {{see}} a photo.'],['bell','We {{hear}} a bell.']],2),
+  CH('C. Which part does the job? Circle.',[['shows pictures',['screen','speakers'],0],['plays sounds',['speakers','mouse'],0]]));
+ mo(52,'Name the Device',
+  MA('B. Match the device to its job. Write the letter in the box.',['camera','microphone','headphones','printer'],['takes photos','records my voice','let me listen quietly','puts a picture on paper']),
+  CH('C. True or false? Circle.',[['Speakers let everyone in the room hear.',0],['Headphones are for taking photos.',1],['A printer uses paper.',0]],TF));
+ mo(53,'In or Out?',
+  CH('B. Does it put in or give out? Circle.',[['a mouse',0],['headphones',1],['a camera',0],['a printer',1],['a microphone',0]],IO));
+ mo(54,'Loud and Quiet',
+  CP('B. Loud or quiet? Circle.',[['drum','a big drum',0],['cat','a cat purring',1],['lion','a lion roaring',0],['leaf-fluttering-in-wind','leaves in the wind',1]],LQ),
+  WP('C. Work it out.',['The volume is at 4. Hamza turns it up by 2. Now it is at {{6}}.','The volume is at 10. Iqra turns it down to 7. She turned it down by {{3}}.']));
+ mo(55,'Take a Photo',
+  CN(['camera','raised-hand','eye'],'Hold the tablet <b>still</b> with two hands. Keep your finger off the lens. <b>Ask</b> before you take a photo of a person, and ask before you share it.','Good photos'),
+  F('B. Number the steps: 1 to 4.',['Tap the round button. {{3}}','Open the camera app. {{1}}','Look at your photo. {{4}}','Point the camera at the flower. {{2}}']));
+ mo(56,'Which Device?',
+  BK(['microphone','printer','headphones','camera']),
+  FP('B. Write the device from the box.',[['microphone','I sing into a {{microphone}}.'],['printer','I print my card on the {{printer}}.'],['headphone','I listen quietly with {{headphones}}.'],['camera','I take a photo with a {{camera}}.']],2),
+  CH('C. Which device do you need? Circle.',[['Make a birthday card on paper.',['printer','speakers'],0],['Talk to Nani on a video call.',['camera and microphone','printer'],0]]),
+  WR('D. Which device would you use to record a story?',[L]));
+ mo(57,'Look After Your Ears',
+  BK(['low','break','off','own']),
+  F('B. Use the words in the box.',['I keep the volume {{low}}.','After a while I take a {{break}}.','If it hurts, I take the headphones {{off}}.','I use my {{own}} headphones.'],1),
+  CH('C. True or false? Circle.',[['Very loud music in headphones is good for our ears.',1],['Starting with the volume low is safe.',0],['We can tell a grown-up if a sound hurts.',0]],TF));
+ mo(58,'Drawing App Tools',
+  CN(['artist-palette','paintbrush','pencil'],'A drawing app has <b>tools</b>. Tap a tool, then draw on the screen with your finger. Pick a <b>colour</b> first. If you make a mistake, use <b>undo</b>.','Drawing on a computer'),
+  CH('B. Which tool? Circle.',[['I want to colour in a big circle.',['fill','pencil'],0],['I drew a line by mistake.',['undo','brush'],0],['I want thin lines for whiskers.',['pencil','fill'],0],['I want a thick red line.',['brush','eraser'],0]]));
+ mo(59,'Picture and Sound Sums',
+  WP('More sums.',['Hamza prints 5 pictures and 5 more. He prints {{10}} pictures.','A song is 3 minutes long. Iqra plays it 2 times. That is {{6}} minutes.','The tablet has 12 photos. Noor deletes 4. {{8}} photos are left.']),
+  CH('Circle the answer.',[['2 photos on Monday and 3 on Tuesday make ...',['5 photos','6 photos'],0],['The volume goes from 9 down to 5. It went down by ...',['4','14'],0]]),
+  F('Count on.',['Photos: 2, 4, 6, {{8}}, {{10}}','Volume: 10, 9, 8, {{7}}, {{6}}'],1));
+ mo(60,'My Computer Picture',
+  CN(['artist-palette','speaker-high-volume'],'A computer project can have a <b>picture</b> and a <b>sound</b>. Plan first: what will you draw, which tool, and which sound?','Plan it'),
+  WR('My plan.',['My picture is of ______________.','I would print it: yes / no']),
+  CH('Circle the answer.',[['To record the sound I use a ...',['microphone','printer'],0]]));
+ addPages(S,'Pictures and sounds on a computer',[
+  pg('Pictures and Sounds Warm-up ★','Start here if this topic is new. Look at a computer or tablet together.','Know the screen, speakers and camera.',
+   CN(['desktop-computer','speaker-high-volume'],'We <b>see</b> pictures on the <b>screen</b>. We <b>hear</b> sounds from the <b>speakers</b>.','See and hear'),
+   FP('A. See or hear? Write it.',[['framed-picture','a photo: {{see}}'],['musical-note','a song: {{hear}}'],['television','a cartoon: {{see}}'],['bell','a ring: {{hear}}']],2),
+   MA('B. Match. Write the letter in the box.',['camera','speakers','microphone'],['takes photos','play sounds','records my voice']),
+   BK(['screen','loud']),
+   F('C. Use the words in the box.',['I see pictures on the {{screen}}.','A drum is {{loud}}.'],1),
+   DR('D. Draw a speaker playing music.',80)),
+  pg('Pictures and Sounds Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about devices, volume and drawing tools.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A printer puts sound into a computer.',1],['A microphone puts my voice in.',0],['Mute makes a sound louder.',1],['Undo takes back the last step.',0]],TF),
+   CH('B. Odd one out. Circle it.',[['',['speakers','headphones','camera'],2],['',['pencil','brush','printer'],2],['',['keyboard','mouse','screen'],2]]),
+   WR('C. Sana cannot hear the video. Write two things she can check.',[L,L]),
+   WP('D. Work it out.',['The volume was 3. Ali turned it up 4 times by 1. Now it is {{7}}.','Iqra took 9 photos. 3 were blurry. {{6}} were clear.'])),
+  pg('Topic Test: Pictures and Sounds (1)','A grown-up reads the instructions and marks the test out of 20.','Check devices for pictures and sounds.',
+   SC(20,10,16),
+   MA('1. Match the device to its job. Write the letter in the box. (5 marks)',['camera','microphone','speakers','printer','headphones'],['takes photos','records a voice','play sounds aloud','puts pictures on paper','let me listen quietly']),
+   CH('2. Does it put in or give out? Circle. (4 marks)',[['a keyboard',0],['a screen',1],['a camera',0],['a printer',1]],IO),
+   CH('3. Loud or quiet? Circle. (1 mark)',[['a whisper',1]],LQ),
+   WR('Which device do you like best? (no marks)',[L])),
+  pg('Topic Test: Pictures and Sounds (2)','Add up your marks from both pages.','Check volume, safe ears and drawing tools.',
+   BK(['up','down','mute','low']),
+   F('4. Use the words in the box. (4 marks)',['Too quiet? Turn it {{up}}.','Too loud? Turn it {{down}}.','No sound at all? Press {{mute}}.','In headphones keep the volume {{low}}.'],1),
+   MA('5. Match the tool to its job. Write the letter in the box. (4 marks)',['pencil','brush','fill','undo'],['thin lines','thick lines','colours a whole shape','takes back a step']),
+   CP('6. Safe or not safe? Circle. (2 marks)',[['headphone','very loud music for an hour',1],['raised-hand','taking a break from headphones',0]],SN),
+   HOW),
+  pg('Word Mat: Pictures and Sounds','Keep this mat next to the computer. Read the words together.','Know words for pictures, sounds and devices.',
+   CN(['microphone','camera','keyboard'],'<b>puts in</b>: microphone · camera · keyboard · mouse','Input devices'),
+   CN(['speaker-high-volume','headphone','printer'],'<b>gives out</b>: speakers · headphones · screen · printer','Output devices'),
+   CN(['speaker-low-volume','speaker-high-volume','muted-speaker'],'<b>volume</b>: how loud · turn up · turn down · <b>mute</b>: sound off','Volume'),
+   CY('Drawing app tools',[['pencil','pencil: thin'],['paintbrush','brush: thick'],['artist-palette','fill: colour a shape'],['left-arrow','undo: go back']]),
+   BK(['screen','speakers','headphones','microphone','camera','printer','volume','mute','photo','record']),
+   DR('Draw a computer with speakers and a microphone. Label them.',95))]);
+
+ /* ---- Topic 14: Asking a grown-up online ---- */
+ mo(61,'Ask First',
+  CP('B. Ask first or carry on? Circle.',[['video-game','a new game you have never played',0],['artist-palette','the drawing app you always use',1],['wrapped-gift',"a pop-up: 'You won!'",0],['credit-card','a button that says Buy',0]],AF),
+  WR('C. Who is your trusted grown-up at home?',[L]));
+ mo(62,'Stop, Think, Ask',
+  CN(['stop-sign','thinking-face','raised-hand'],'When something online is new or strange, take your hands off the screen. <b>Stop</b>. <b>Think</b>: is this OK? Then <b>ask</b> a grown-up.','Three steps'),
+  CH('B. Which step comes next? Circle.',[['First I ...',['stop','ask'],0],['After I stop, I ...',['think','click'],0],['After I think, I ...',['ask a grown-up','tap the button'],0]]));
+ mo(63,'Ask or Carry On?',
+  CN(['raised-hand','thumbs-up'],'We can <b>carry on</b> with things a grown-up has already said yes to. We <b>ask first</b> for anything <b>new</b>, anything that wants <b>money</b>, and any <b>message</b> from someone we do not know.','When to ask'),
+  CP('B. Ask first or carry on? Circle.',[['video-game','the game Abbu put on for you',1],['mobile-phone','a new app you want to get',0],['speech-balloon','a message from a stranger',0],['books','the reading app you use every day',1]],AF));
+ mo(64,'Who Can Help?',
+  CN(['woman','man','woman-teacher'],'A <b>trusted grown-up</b> is someone we know well who keeps us safe, like Ammi, Abbu, Nani, Khala or our teacher. A person we only meet online is <b>not</b> a trusted grown-up.','Trusted grown-ups'),
+  CH('B. Can this person help me online? Circle yes or no.',[['my teacher at school',0],['someone in a game chat I do not know',1],['Nani at home',0],['a pop-up that says it is a helper',1]],YN),
+  WR('C. Write the name of a trusted grown-up.',[L]));
+ mo(65,'Private Things',
+  CP('B. Keep private or OK to share? Circle.',[['house','my home address',0],['red-apple','I like apples',1],['key','my password',0],['mobile-phone','my phone number',0]],PS),
+  F('C. Finish the rule.',['I never share my {{password}} online.','I keep my {{address}} private.'],1));
+ mo(66,'Pop-ups and Prizes',
+  CN(['warning','wrapped-gift','raised-hand'],'A <b>pop-up</b> is a box that jumps onto the screen. Some pop-ups say we won a prize or that something is broken. They are often <b>tricks</b>. Do not click. Ask a grown-up to close it.','Pop-ups'),
+  CH('B. True or false? Circle.',[['A pop-up prize is always real.',1],['We ask a grown-up to close a pop-up.',0],['Some pop-ups want our money.',0],['We click a pop-up to see what happens.',1]],TF),
+  WP('C. Work it out.',['4 pop-ups came. Abbu closed 3. {{1}} is left to close.']));
+ mo(67,'What Should I Do?',
+  CN(['raised-hand','speech-balloon','thumbs-up'],'If something online feels <b>scary</b>, <b>strange</b> or <b>wrong</b>, we do not keep it a secret. We <b>tell</b> a grown-up. We will not be in trouble for telling.','Always tell'),
+  CH('B. What should you do? Circle.',[['A game says "Tell me where you live."',['do not answer, tell a grown-up','type your address'],0],['You tapped Buy by mistake.',['tell a grown-up straight away','hide the tablet'],0],['A video shows something scary.',['close it and tell','watch it again'],0],['A friend says "Share your password."',['say no','share it'],0]]));
+ mo(68,'Good Words to Say',
+  CN(['speech-balloon','raised-hand'],'Polite words help grown-ups help us: <b>please</b>, <b>thank you</b>, <b>excuse me</b>, <b>can you help me?</b>','Polite words'),
+  F('B. Fill in the polite word.',['{{Please}} can you look at this?','{{Thank}} you, Ammi.','{{Excuse}} me, Abbu, I need help.'],1),
+  CH('C. Kind or unkind words online? Circle.',[['Well done!',0],['You are silly.',1],['Can I help?',0]],['kind','unkind']));
+ mo(69,'Screen Time Sums',
+  WP('More sums.',['Hamza reads for 5 minutes, then 5, then 5. That is {{15}} minutes.','Iqra may play for 20 minutes. She has played 12. She has {{8}} minutes left.','Ali asked Ammi 2 times on Monday and 4 times on Tuesday. He asked {{6}} times.']),
+  CH('Circle the answer.',[['10 minutes and 10 minutes make ...',['20 minutes','12 minutes'],0],['5 pop-ups, all closed by a grown-up. Clicked by me: ...',['0','5'],0]]));
+ mo(70,'My Ask Card',
+  CN(['raised-hand','stop-sign','thinking-face'],'Keep your card near the screen. When you are not sure: <b>stop</b>, <b>think</b>, <b>ask</b>.','My card'),
+  CH('Circle the answer.',[['My Ask Card helps me remember to ...',['ask a grown-up','click quickly'],0],['A trusted grown-up is someone I ...',['know well','met in a game'],0]]));
+ addPages(S,'Asking a grown-up online',[
+  pg('Asking Online Warm-up ★','Start here if this topic is new. Talk about who helps at home.','Know who to ask and when.',
+   CN(['raised-hand','woman'],'Something <b>new</b> or <b>strange</b> online? <b>Ask</b> a grown-up.','Ask first'),
+   CP('A. Ask first or carry on? Circle.',[['wrapped-gift','a pop-up prize',0],['artist-palette','my usual drawing app',1],['credit-card','a Buy button',0]],AF),
+   MA('B. Match. Write the letter in the box.',['stop','think','ask'],['hands off the screen','is this OK?','a grown-up']),
+   BK(['ask','tell']),
+   F('C. Use the words in the box.',['I {{ask}} before I download.','I {{tell}} if I feel scared.'],1),
+   DR('D. Draw a grown-up you can ask.',90)),
+  pg('Asking Online Challenge ★★★','Read each question on your own first. A grown-up can help.','Decide what to do online and explain why.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A pop-up prize is a gift we must click.',1],['It is OK to tell a grown-up about a mistake.',0],['Anyone in a game chat is a trusted grown-up.',1],['We ask before we pay for anything.',0]],TF),
+   CH('B. Odd one out. Circle the one that does NOT need asking first.',[['',['a new app','a Buy button','the app Ammi set up for me'],2],['',['a stranger says hi','a scary video','a song Abbu chose'],2]]),
+   WR('C. A game says "Type your school name to win". What should you do? Why?',[L,L]),
+   WP('D. Work it out.',['Saad has 30 minutes of screen time. He uses 10 for reading and 10 for a game. He has {{10}} minutes left.'])),
+  pg('Topic Test: Asking a Grown-up Online (1)','A grown-up reads the instructions and marks the test out of 20.','Check when to ask and who to ask.',
+   SC(20,10,16),
+   CP('1. Ask first or carry on? Circle. (4 marks)',[['mobile-phone','getting a new app',0],['books','my usual reading app',1],['speech-balloon','a message from a stranger',0],['credit-card','buying game coins',0]],AF),
+   CH('2. Can this person help me online? Circle yes or no. (3 marks)',[['Ammi',0],['a stranger in a game',1],['my teacher',0]],YN),
+   F('3. Number the steps: 1 to 3. (3 marks)',['Think: is this OK? {{2}}','Ask a grown-up. {{3}}','Stop. {{1}}']),
+   WR('Who is on your Ask Card? (no marks)',[L])),
+  pg('Topic Test: Asking a Grown-up Online (2)','Add up your marks from both pages.','Check private things, pop-ups and telling.',
+   CP('4. Keep private or OK to share? Circle. (4 marks)',[['house','my address',0],['red-heart','my favourite colour',1],['key','my password',0],['mobile-phone','my phone number',0]],PS),
+   BK(['pop-up','tell','please','trick']),
+   F('5. Use the words in the box. (4 marks)',['A box that jumps onto the screen is a {{pop-up}}.','A free prize is often a {{trick}}.','If I feel scared, I {{tell}} a grown-up.','I say {{please}} when I ask for help.'],1),
+   CH('6. True or false? Circle. (2 marks)',[['I will be in trouble for telling.',1],['A trusted grown-up keeps me safe.',0]],TF),
+   HOW),
+  pg('Word Mat: Asking a Grown-up Online','Keep this mat next to the screen. Read the words together.','Know words and steps for asking online.',
+   CY('When I am not sure',[['stop-sign','stop'],['thinking-face','think'],['raised-hand','ask'],['thumbs-up','carry on safely']]),
+   CN(['woman','man','woman-teacher'],'<b>trusted grown-up</b>: Ammi, Abbu, Nani, my teacher · <b>stranger</b>: someone I do not know','Who to ask'),
+   CN(['warning','wrapped-gift','credit-card'],'<b>pop-up</b>: a box that jumps onto the screen · <b>download</b>: getting a new app · <b>buy</b>: costs money. Ask first!','Ask about these'),
+   CN(['locked','key','house'],'address · phone number · password · school name','Keep private'),
+   BK(['ask','tell','stop','think','trusted','stranger','pop-up','download','private','please','thank you']),
+   DR('Draw your Ask Card.',90))]);
+
+ /* ---- Topic 15: Coding with arrows ---- */
+ mo(71,'What Is Code?',
+  BK(['code','robot','arrow','order']),
+  F('B. Use the words in the box.',['A list of instructions is called {{code}}.','A {{robot}} follows the code.','An {{arrow}} shows which way to move.','The steps must be in the right {{order}}.'],1),
+  WR('C. Write arrow words to get from your bed to the door.',[L]));
+ mo(72,'Arrow Words',
+  CN(['up-arrow','down-arrow','left-arrow','right-arrow'],'Four arrows tell a robot where to go: <b>up</b>, <b>down</b>, <b>left</b> and <b>right</b>. Each arrow is <b>one step</b>.','Four arrows'),
+  F('B. Write the opposite.',['up and {{down}}','left and {{right}}','down and {{up}}','right and {{left}}'],2),
+  MA('C. Match. Write the letter in the box.',['up-arrow','down-arrow','left-arrow','right-arrow'].map(a=>a.replace('-arrow','')+' arrow'),['go one step up','go one step down','go one step left','go one step right']));
+ mo(73,'Robot on the Grid',
+  F('More moves. Start at the robot each time. Where does it stop?',['up, up, right → {{Tree}}','right, right, up, up → {{Star}}'],1));
+ mo(74,'Write the Code',
+  F('B. Write the missing arrow word. Start at the robot.',['Start to Rock: up, {{right}}','Start to Cat: right, right, {{up}}','Start to Tree: up, up, {{right}}'],1),
+  CH('C. Circle the code that works.',[['to the Ball',['right, right','up, up'],0],['to the Rock',['up, right','right, right'],0]]),
+  WP('D. Count the arrows.',['The code to Star is up, up, right, right. It has {{4}} arrows.']));
+ mo(75,'Step by Step',
+  CN(['memo','robot'],'A <b>program</b> is code in order. The robot does the <b>first</b> step, then the <b>next</b>, all the way to the <b>last</b>. If we swap two steps, the robot can end up somewhere else.','A program'),
+  F('B. Follow the program on the Robot on the Grid page. Start at the robot. Where does it stop?',['right, up → {{Rock}}','up, up, right, right → {{Star}}','right, up, up → {{Tree}}'],1),
+  CH('C. True or false? Circle.',[['The robot can skip a step.',1],['The robot starts with the first step.',0],['Order matters in code.',0]],TF));
+ mo(76,'Find the Bug',
+  F('B. Fix the bug. Use the grid on the Robot on the Grid page. Start at the robot.',['To reach the Apple, Bilal wrote: right. Fix: {{up}}','To reach the Star, Noor wrote: up, up, right. Add one more: {{right}}'],1),
+  WR('C. What do good coders do when the robot goes the wrong way?',[L]),
+  CH('D. True or false? Circle.',[['A bug is a mistake in code.',0],['We test code to find bugs.',0]],TF));
+ mo(77,'Say It Shorter',
+  F('B. Write the long code.',['repeat up 2 times = up, {{up}}','repeat right 3 times = right, {{right}}, {{right}}'],1),
+  CH('C. Which code is shorter? Circle.',[['',['repeat down 4 times','down, down, down, down'],0],['',['right, right, right, right, right','repeat right 5 times'],1]]));
+ mo(78,'Code Words',
+  CN(['robot','bug','repeat-button'],'<b>code</b>: instructions · <b>bug</b>: a mistake · <b>debug</b>: fix the mistake · <b>repeat</b>: do it again','Coding words'),
+  BK(['code','bug','debug','repeat','arrow']),
+  F('B. Use the words in the box.',['The robot follows the {{code}}.','The robot went the wrong way. There is a {{bug}}.','We {{debug}} to fix it.','We {{repeat}} a step to make code shorter.','An {{arrow}} shows the way.'],1));
+ mo(79,'Robot Sums',
+  WP('More sums.',['The robot moves up 2 and down 2. It moves {{4}} steps and ends where it {{started}}.','Iqra writes 3 arrows and Hamza writes 5. They write {{8}} arrows.','The grid has 3 rows of 3 squares. It has {{9}} squares.']),
+  CH('Circle the answer.',[['repeat right 3 times, then repeat up 2 times. Steps: ...',['5','6'],0],['A code has 6 arrows. 2 are bugs. Good arrows: ...',['4','8'],0]]));
+ mo(80,'My Robot Game',
+  CN(['robot','star','memo'],'Plan your game: draw the grid, put the robot on <b>Start</b>, put a <b>prize</b> on another square, then write the code and test it with a finger.','Make a game'),
+  CH('Circle the answer.',[['After I write my code I ...',['test it','throw it away'],0],['If my robot goes the wrong way, I ...',['debug','give up'],0]]));
+ addPages(S,'Coding with arrows',[
+  pg('Coding Warm-up ★','Start here if this topic is new. Play robot in the room first.','Know the four arrows and one step.',
+   CN(['robot','up-arrow'],'<b>Code</b> tells a robot what to do. One arrow is <b>one step</b>.','Code'),
+   FP('A. Write the arrow word.',[['up-arrow','{{up}}'],['down-arrow','{{down}}'],['left-arrow','{{left}}'],['right-arrow','{{right}}']],2),
+   MA('B. Match. Write the letter in the box.',['code','bug','robot'],['a list of instructions','a mistake','follows the code']),
+   BK(['one','exactly']),
+   F('C. Use the words in the box.',['Each arrow moves {{one}} step.','A robot does {{exactly}} what the code says.'],1),
+   DR('D. Draw a robot.',85)),
+  pg('Coding Challenge ★★★','Read each question on your own first. A grown-up can help.','Write, fix and shorten code.',
+   GRID,
+   F('A. Start at the robot. Write the shortest code.',['to the Cat: right, right, {{up}}','to the Star: up, up, {{right}}, {{right}}'],1),
+   WR('B. Hira wants the robot at the Home. She wrote: up, right, up. Where does it stop? Fix the code.',['It stops at the ______________.','Fixed code: ______________________'])),
+  pg('Topic Test: Coding with Arrows (1)','A grown-up reads the instructions and marks the test out of 20.','Check arrow words and following code.',
+   SC(20,10,16),
+   FP('1. Write the arrow word. (4 marks)',[['up-arrow','{{up}}'],['down-arrow','{{down}}'],['left-arrow','{{left}}'],['right-arrow','{{right}}']],2),
+   GRID,
+   F('2. Start at the robot each time. Where does it stop? (4 marks)',['right → {{Flower}}','up, up → {{Home}}','right, right, up → {{Cat}}','up, right → {{Rock}}'],2)),
+  pg('Topic Test: Coding with Arrows (2)','Add up your marks from both pages.','Check bugs, repeat and coding words.',
+   CH('3. True or false? Circle. (2 marks)',[['A robot can guess what we mean.',1],['Code is a list of instructions.',0]],TF),
+   F('4. Write it shorter: how many times? (3 marks)',['right, right = repeat right {{2}}','up, up, up = repeat up {{3}}','left, left, left, left = repeat left {{4}}'],2),
+   MA('5. Match. Write the letter in the box. (4 marks)',['code','bug','debug','repeat'],['instructions','a mistake','fix a mistake','do it again']),
+   CH('6. Is there a bug? Use the test grid. Circle. (3 marks)',[['To the Apple: up',1],['To the Ball: right, up',0],['To the Home: up, up',1]],YN),
+   HOW),
+  pg('Word Mat: Coding with Arrows','Keep this mat on the table. Read the words together.','Know coding words and the four arrows.',
+   CY('Four arrows',[['up-arrow','up'],['down-arrow','down'],['left-arrow','left'],['right-arrow','right']]),
+   CN(['robot','memo'],'<b>code</b>: a list of instructions · <b>program</b>: code in order · a robot does <b>exactly</b> what the code says','Code'),
+   CN(['bug','magnifying-glass-tilted-left','repeat-button'],'<b>bug</b>: a mistake · <b>debug</b>: find and fix it · <b>repeat</b>: do a step again','Bugs and repeat'),
+   BK(['code','program','robot','arrow','up','down','left','right','step','bug','debug','repeat']),
+   DR('Draw a 3 by 3 grid. Draw a path with arrows.',110))]);
+});

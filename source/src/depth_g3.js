@@ -5387,3 +5387,176 @@ DEPTH.push(({addPages})=>{const S='g3-geography';
    BK(['river','source','tributary','delta','dam','canal','electricity','pollution','Indus','dolphin']),
    DR('Draw the Indus with one dam and one city.',70))]);
 });
+
+/* D106: Grade 3 Geography topics 5 to 8. Old pages p13 to p24 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-geography';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const GRID={t:"map",rows:["3|hospital:hospital|water-wave:lake|tractor:farm","2|houses:houses|deciduous-tree:park|convenience-store:shop","1|school:school|bus-stop:bus stop|mosque:mosque","&nbsp;|A|B|C"]};
+
+ /* ---- Topic 5: Crops and resources ---- */
+ mo(13,'Crops of Pakistan',
+  CN(['sheaf-of-rice','ear-of-corn','tractor'],'Pakistan has two crop seasons. <b>Rabi</b> crops are sown in autumn and grow through the cool winter, such as <b>wheat</b>, <b>gram</b> and <b>mustard</b>. <b>Kharif</b> crops are sown in spring and grow in the hot, wet summer, such as <b>rice</b>, <b>cotton</b>, <b>maize</b> and <b>sugarcane</b>. Wheat is our main food crop and cotton is our main crop for cloth.','Two crop seasons'),
+  CH('B. Rabi or Kharif? Circle.',[['wheat',0],['cotton',1],['rice',1],['mustard',0]],['Rabi','Kharif']));
+ mo(14,'Where Is It Found?',
+  CN(['fire','rock','gem-stone','oil-drum'],'<b>Natural resources</b> are useful things we get from nature. Natural gas was found at <b>Sui</b> in Balochistan in 1952. The <b>Khewra Salt Mine</b> in Punjab is one of the biggest salt mines in the world. <b>Thar</b> in Sindh has huge stores of <b>coal</b>. Oil comes from wells in the <b>Potohar Plateau</b>. Copper and gold are found in <b>Chagai</b>, Balochistan, and emeralds in <b>Swat</b>.','Treasures under the ground'),
+  CH('B. Circle the right place.',[['Coal',['Thar','Murree'],0],['Natural gas',['Sui','Hunza'],0],['Emeralds',['Swat','Karachi'],0],['Oil',['Potohar','Thar desert'],0]]));
+ mo(15,'Uses of Resources',
+  CN(['t-shirt','bread','high-voltage','fuel-pump'],'We turn resources into things we use every day. <b>Cotton</b> becomes thread and cloth in factories in Faisalabad. <b>Wheat</b> is ground into flour for roti. <b>Oil</b> becomes petrol for cars. <b>Coal</b>, <b>gas</b> and <b>water</b> make <b>electricity</b>. <b>Marble</b> and <b>stone</b> are used to build houses.','From nature to home'),
+  MA('B. Match the resource to what we make.',['cotton','wheat','oil','marble'],['shirts and bedsheets','flour for roti','petrol for cars','floors and buildings']));
+ addPages(S,'Crops and resources',[
+  pg('Crops Warm-up ★','Start here if this topic is new. Look in the kitchen for food made from crops.','Name crops and resources we use every day.',
+   CN(['sheaf-of-rice','mango','potato'],'A <b>crop</b> is a plant that farmers grow for food or to make things. <b>Wheat</b> gives us roti. <b>Rice</b> gives us biryani. <b>Cotton</b> gives us cloth. A <b>resource</b> is anything useful from nature, like water, gas and salt.','Crops and resources'),
+   CP('A. Is it a crop? Circle yes or no.',[['sheaf-of-rice','rice',0],['automobile','car',1],['mango','mango',0],['television','television',1]],YN),
+   BK(['roti','cloth','sugar','cooking']),
+   F('B. Use the words in the box.',['Wheat is made into {{roti}}.','Cotton is made into {{cloth}}.','Sugarcane is made into {{sugar}}.','We use gas for {{cooking}}.'],1),
+   DR('C. Draw a farmer in a field of wheat.',35)),
+  pg('Crops Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain where crops and resources come from and how we use them.',
+   CH('A. True or false? Circle.',[['Wheat is a Rabi crop.',0],['Cotton grows in the cold winter.',1],['Natural gas was found at Sui.',0],['Coal is a crop.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Salt comes from Khewra in Punjab."',0],['Hina says: "Rice is sown in winter."',1],['Omar says: "Oil is used to make petrol."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['wheat','rice','coal'],2],['',['gas','oil','mango'],2],['',['Sui','Khewra','Mars'],2]]),
+   WR('D. Gas and coal will run out one day. Write two ways we can save them.',[L,L])),
+  pg('Topic Test: Crops and Resources (1)','A grown-up reads the instructions and marks the test out of 20.','Check crops and their seasons.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Rabi crops grow in winter.',0],['Rice is a Kharif crop.',0],['Mangoes grow well in Multan.',0],['Cotton is used to make bread.',1],['Kinnow oranges grow around Sargodha.',0]],TF),
+   BK(['wheat','cotton','Kharif','Rabi','sugarcane']),
+   F('2. Use the words in the box. (5 marks)',['Our main food crop is {{wheat}}.','Cloth is made from {{cotton}}.','Summer crops are called {{Kharif}} crops.','Winter crops are called {{Rabi}} crops.','Sugar comes from {{sugarcane}}.'],1)),
+  pg('Topic Test: Crops and Resources (2)','Add up your marks from both pages.','Check natural resources and their uses.',
+   MA('3. Match. (4 marks)',['Sui','Khewra','Thar','Swat'],['natural gas','salt','coal','emeralds']),
+   SO('4. Sort. Crop or resource from the ground? (3 marks)',['crop','from the ground'],['gram','coal','maize'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A farmer has 8 sacks of wheat. He sells 3. He has {{5}} sacks left.','One bale holds 20 kg of cotton. 4 bales hold {{80}} kg.']),
+   WR('6. Name one thing in your home made from a crop. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Crops and Resources','Keep this mat on the table. Read the words together.','Know the key words for crops and resources.',
+   CN(['snowflake','sheaf-of-rice'],'<b>Rabi</b> (winter): wheat, gram, mustard · <b>Kharif</b> (summer): rice, cotton, maize, sugarcane · fruit: mangoes (Multan), kinnow (Sargodha), apples (Balochistan)','Crops'),
+   CN(['fire','rock','gem-stone'],'<b>gas</b>: Sui · <b>salt</b>: Khewra · <b>coal</b>: Thar · <b>oil</b>: Potohar · <b>copper, gold</b>: Chagai · <b>emeralds</b>: Swat','Resources'),
+   CY('Cotton to clothes',[['seedling','cotton plant'],['tractor','picked'],['factory','spun into thread'],['t-shirt','cloth and clothes']]),
+   BK(['crop','harvest','Rabi','Kharif','resource','mine','natural gas','coal','salt','factory']),
+   DR('Draw one crop and one resource. Label them.',60))]);
+
+ /* ---- Topic 6: Mountain ranges ---- */
+ mo(16,'Three Great Ranges',
+  CN(['snow-capped-mountain','mountain','compass'],'Three great mountain ranges meet in the north of Pakistan. The <b>Karakoram</b> has <b>K2</b> (8,611 m), the second highest mountain in the world. The <b>Himalayas</b> have <b>Nanga Parbat</b> (8,126 m). The <b>Hindu Kush</b> has <b>Tirich Mir</b> (7,708 m) in Chitral. Lower ranges, the <b>Sulaiman</b> and <b>Kirthar</b>, run down the west.','Where the giants meet'),
+  CH('B. Circle.',[['K2 is in the',['Karakoram','Kirthar'],0],['Tirich Mir is in',['Chitral','Karachi'],0],['The highest of these three is',['K2','Tirich Mir'],0],['The Kirthar Range is in the',['west','north'],0]]),
+  F('C. Order the mountains from highest to lowest.',['1st: {{K2}}','2nd: {{Nanga Parbat}}','3rd: {{Tirich Mir}}'],3));
+ mo(17,'Mountain Facts',
+  CN(['ice','thermometer','water-wave'],'The higher you climb, the <b>colder</b> it gets and the thinner the air. That is why mountain tops have snow all year. Pakistan has some of the longest <b>glaciers</b> outside the poles, such as <b>Siachen</b>, <b>Biafo</b> and <b>Baltoro</b>. In summer they melt and feed the <b>Indus</b> and its rivers. Pakistan has five of the world\'s fourteen mountains over 8,000 m.','Snow, ice and rivers'),
+  BK(['colder','glacier','Indus','8,000']),
+  F('B. Use the words in the box.',['High up, the air is {{colder}}.','Baltoro is a long {{glacier}}.','Melting ice feeds the {{Indus}}.','Five of our peaks are over {{8,000}} m.'],1),
+  CH('C. Circle.',[['A glacier is made of',['ice','sand'],0],['At the top of K2 it is',['freezing','hot'],0]]));
+ mo(18,'Mountain Life',
+  CN(['house','goat','cherries','snow-capped-mountain'],'Life in the mountains is different. Farmers cut <b>terraces</b>, flat steps in the hillside, to grow crops. People dry <b>apricots</b> and <b>cherries</b> in Hunza. Houses of <b>stone</b> and <b>wood</b> have thick walls to keep warm. Families keep <b>goats</b> and <b>yaks</b>, and <b>tourists</b> come to see the peaks.','Living high up'),
+  CH('B. True or false? Circle.',[['Terraces are flat steps for farming.',0],['Mountain houses have thin walls.',1],['Yaks can live in cold places.',0],['Snow can block mountain roads in winter.',0]],TF),
+  CN(['leopard','deer'],'Mountain animals have thick fur. The <b>snow leopard</b> hunts on rocky slopes. The <b>markhor</b>, our national animal, is a wild goat with long twisted horns.','Mountain animals'));
+ addPages(S,'Mountain ranges',[
+  pg('Mountains Warm-up ★','Start here if this topic is new. Find the north of Pakistan on a map.','Name Pakistan\'s mountain ranges and highest peak.',
+   CN(['snow-capped-mountain','mountain'],'A <b>mountain range</b> is a long line of mountains. The north of Pakistan has three ranges: the <b>Karakoram</b>, the <b>Himalayas</b> and the <b>Hindu Kush</b>. <b>K2</b> is our highest mountain. It is covered in snow.','Mountains of the north'),
+   CP('A. Would you see it on a high mountain? Circle yes or no.',[['snowflake','snow',0],['ice','ice',0],['palm-tree','palm trees',1],['goat','goats',0],['beach-with-umbrella','a beach',1],['cold-face','cold wind',0]],YN),
+   BK(['K2','snow','cold','glacier']),
+   F('B. Use the words in the box.',['Our highest mountain is {{K2}}.','Mountain tops are covered in {{snow}}.','It is very {{cold}} at the top.','A river of ice is a {{glacier}}.'],1),
+   DR('C. Draw a mountain with snow on top.',35)),
+  pg('Mountains Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how mountains affect weather, rivers and people.',
+   CH('A. True or false? Circle.',[['Nanga Parbat is in the Himalayas.',0],['It gets warmer as you climb higher.',1],['Glaciers feed our rivers.',0],['Tirich Mir is in the Hindu Kush.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "K2 is the highest mountain in the world."',1],['Hina says: "Farmers use terraces on steep hills."',0],['Omar says: "The Karakoram Highway goes to China."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Karakoram','Himalayas','Thar'],2],['',['K2','Nanga Parbat','Clifton'],2],['',['Siachen','Baltoro','Sui'],2]]),
+   WR('D. Why do many rivers start in the mountains? Explain.',[L,L])),
+  pg('Topic Test: Mountain Ranges (1)','A grown-up reads the instructions and marks the test out of 20.','Check mountain ranges and peaks.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['K2 is in the Karakoram.',0],['Nanga Parbat is in the Hindu Kush.',1],['Pakistan has five peaks over 8,000 m.',0],['Mountain tops are warm.',1],['The Kirthar Range is in the west.',0]],TF),
+   BK(['K2','Tirich Mir','glacier','terraces','markhor']),
+   F('2. Use the words in the box. (5 marks)',['The second highest mountain in the world is {{K2}}.','{{Tirich Mir}} is the highest peak in the Hindu Kush.','Siachen is a long {{glacier}}.','Farmers grow crops on {{terraces}}.','Our national animal, the {{markhor}}, lives in the mountains.'],1)),
+  pg('Topic Test: Mountain Ranges (2)','Add up your marks from both pages.','Check mountain facts and mountain life.',
+   MA('3. Match. (4 marks)',['K2','Nanga Parbat','Tirich Mir','Khunjerab Pass'],['Karakoram','Himalayas','Hindu Kush','road to China']),
+   CH('4. Circle. (3 marks)',[['Mountain houses are made of',['stone and wood','glass and steel'],0],['Hunza is famous for',['apricots','camels'],0],['Glaciers melt most in',['summer','winter'],0]]),
+   WP('5. Solve. (2 marks)',['A climber is at 6,000 m. The top is at 8,000 m. He has {{2,000}} m to go.','A glacier moves 2 m a day. In 10 days it moves {{20}} m.']),
+   WR('6. Name one animal that lives in the mountains. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Mountain Ranges','Keep this mat on the table. Read the words together.','Know the key words and facts about mountains.',
+   CN(['snow-capped-mountain','mountain'],'<b>Karakoram</b>: K2 (8,611 m) · <b>Himalayas</b>: Nanga Parbat (8,126 m) · <b>Hindu Kush</b>: Tirich Mir (7,708 m) · western ranges: <b>Sulaiman</b>, <b>Kirthar</b>','Ranges and peaks'),
+   CN(['ice','goat','house'],'<b>range</b>: a line of mountains · <b>peak</b>: the top · <b>glacier</b>: a river of ice · <b>pass</b>: a way through mountains · <b>terrace</b>: flat steps for farming','Key words'),
+   NO('Glaciers: <b>Siachen</b>, <b>Biafo</b>, <b>Baltoro</b> · Animals: <b>markhor</b>, <b>snow leopard</b>, <b>yak</b> · Road: <b>Karakoram Highway</b> to China'),
+   BK(['range','peak','glacier','pass','valley','terrace','K2','Karakoram','Himalayas','Hindu Kush']),
+   DR('Draw three mountains and label K2, Nanga Parbat and Tirich Mir.',125))]);
+
+ /* ---- Topic 7: Deserts and coasts ---- */
+ mo(19,'Deserts of Pakistan',
+  CN(['desert','camel','cactus','peacock'],'A <b>desert</b> gets very little rain. Pakistan has four big deserts: <b>Thar</b> in Sindh, <b>Cholistan</b> and <b>Thal</b> in Punjab, and <b>Kharan</b> in Balochistan. Days are very hot and nights can be cold. People keep <b>camels</b>, goats and cows, and get water from deep <b>wells</b>. Peacocks live in the Thar, and <b>Derawar Fort</b> stands in Cholistan.','Hot, dry lands'),
+  CH('B. True or false? Circle.',[['Deserts get lots of rain.',1],['Camels can walk far without water.',0],['Thar is in Sindh.',0],['Desert nights can be cold.',0]],TF),
+  FP('C. Fill in.',[['camel','The {{camel}} is the ship of the desert.'],['peacock','Many {{peacocks}} live in the Thar.']],2));
+ mo(20,'The Coast',
+  CN(['water-wave','ship','fish','turtle'],'Pakistan\'s <b>coast</b> on the Arabian Sea is about <b>1,000 km</b> long, from Sindh to Balochistan. Ships come to the ports of <b>Karachi</b>, <b>Port Qasim</b> and <b>Gwadar</b>. <b>Mangrove</b> forests grow in the salty water of the Indus delta and protect the coast from storms. <b>Green turtles</b> lay their eggs on Karachi\'s beaches.','Our coastline'),
+  CH('B. Circle.',[['Mangroves grow in',['salty water','sand dunes'],0],['A port is a place for',['ships','planes'],0]]),
+  MA('C. Match.',['Clifton','Gwadar','Indus delta','Astola'],['a beach in Karachi','a port in Balochistan','mangrove forests','an island']));
+ mo(21,'Desert or Coast?',
+  CN(['desert','beach-with-umbrella'],'A <b>desert</b> is dry, with sand, rocks and very little rain. The <b>coast</b> is where the land meets the sea. It has waves, beaches and a damp, salty wind. People in the desert raise animals. Many people on the coast work as <b>fishermen</b> or at the <b>ports</b>.','Two very different places'),
+  SO('B. Sort. Desert or coast?',['desert','coast'],['sand dunes','fishing boats','camels','mangroves','deep wells','crabs'],[0,1,0,1,0,1]));
+ addPages(S,'Deserts and coasts',[
+  pg('Deserts and Coasts Warm-up ★','Start here if this topic is new. Look at pictures of a desert and a beach.','Say what deserts and coasts are like.',
+   CN(['desert','water-wave'],'A <b>desert</b> is a dry, sandy place with very little rain. The <b>coast</b> is where the land meets the <b>sea</b>. Pakistan has deserts like the <b>Thar</b>, and a coast on the <b>Arabian Sea</b>.','Desert and coast'),
+   CP('A. Desert or coast? Circle.',[['camel','camel',0],['fish','fish',1],['cactus','cactus',0],['sailboat','boat',1],['desert','sand dunes',0],['spiral-shell','shell',1]],['desert','coast']),
+   BK(['dry','sea','camel','fish']),
+   F('B. Use the words in the box.',['A desert is hot and {{dry}}.','The coast is next to the {{sea}}.','A {{camel}} can live in the desert.','Fishermen catch {{fish}}.'],1),
+   DR('C. Draw a beach with a boat.',35)),
+  pg('Deserts and Coasts Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how people live in deserts and on the coast.',
+   CH('A. True or false? Circle.',[['Kharan is a desert in Balochistan.',0],['Mangroves protect the coast.',0],['Gwadar is in the Thar.',1],['Pakistan\'s coast is about 1,000 km long.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Deserts are hot at night too."',1],['Hina says: "Karachi is a big port."',0],['Omar says: "Cholistan is in Sindh."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Thar','Thal','Gwadar'],2],['',['crab','fish','camel'],2],['',['Karachi','Gwadar','Bahawalpur'],2]]),
+   WR('D. Water is hard to find in the Thar. Write two ways people can save water there.',[L,L])),
+  pg('Topic Test: Deserts and Coasts (1)','A grown-up reads the instructions and marks the test out of 20.','Check Pakistan\'s deserts.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Thar is in Sindh.',0],['Deserts get a lot of rain.',1],['Cholistan is in Punjab.',0],['Camels are useful in the desert.',0],['Kharan is in Punjab.',1]],TF),
+   BK(['Thal','wells','camel','Derawar','cactus']),
+   F('2. Use the words in the box. (5 marks)',['{{Thal}} is a desert in Punjab.','In the desert people get water from {{wells}}.','The {{camel}} is called the ship of the desert.','{{Derawar}} Fort is in Cholistan.','A {{cactus}} stores water in its stem.'],1)),
+  pg('Topic Test: Deserts and Coasts (2)','Add up your marks from both pages.','Check Pakistan\'s coast.',
+   MA('3. Match. (4 marks)',['Karachi','Gwadar','mangroves','green turtles'],['our biggest port','a port in Balochistan','trees in salty water','lay eggs on beaches']),
+   SO('4. Sort. Desert or coast? (3 marks)',['desert','coast'],['sand dunes','fishing boats','camels'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A camel walks 30 km a day. In 3 days it walks {{90}} km.','A boat caught 25 fish in the morning and 15 later. It caught {{40}} fish.']),
+   WR('6. Name one job people do on the coast. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Deserts and Coasts','Keep this mat on the table. Read the words together.','Know the key words for deserts and coasts.',
+   CN(['desert','camel'],'<b>Thar</b> (Sindh) · <b>Cholistan</b>, <b>Thal</b> (Punjab) · <b>Kharan</b> (Balochistan) · hot days, cold nights · camels, wells, peacocks','Deserts'),
+   CN(['water-wave','ship'],'about <b>1,000 km</b> on the Arabian Sea · ports: <b>Karachi</b>, <b>Port Qasim</b>, <b>Gwadar</b> · <b>mangroves</b> in the Indus delta · <b>Astola</b> island','Coast'),
+   NO('<b>desert</b>: dry land · <b>dune</b>: a hill of sand · <b>well</b>: a deep hole for water · <b>coast</b>: where land meets sea · <b>port</b>: a place for ships · <b>delta</b>: river mouth with many channels'),
+   BK(['desert','dune','well','camel','coast','port','beach','mangrove','fishing','delta']),
+   DR('Draw a desert on one side and the coast on the other.',190))]);
+
+ /* ---- Topic 8: Map skills ---- */
+ mo(22,'Grid References',
+  GRID,
+  F('B. Read along for the letter, then up for the number.',['What is at C3? {{farm}}','Where is the bus stop? {{B1}}'],2));
+ mo(23,'Compass Points',
+  CN(['compass','sunrise','sunset'],'A <b>compass</b> needle always points <b>north</b>. The four main points are north, east, south and west: remember "<b>N</b>ever <b>E</b>at <b>S</b>oggy <b>W</b>affles". Between them are north-east, south-east, south-west and north-west. The sun <b>rises in the east</b> and <b>sets in the west</b>.','Eight points'),
+  CH('B. Circle.',[['The sun rises in the',['east','west'],0],['Opposite north is',['south','east'],0],['Opposite north-east is',['south-west','north-west'],0],['A compass needle points',['north','south'],0]]));
+ mo(24,'Scale',
+  CN(['straight-ruler','world-map'],'A map is much smaller than the real land. The <b>scale</b> tells us how far 1 cm on the map is in real life. If <b>1 cm = 10 km</b>, then 4 cm on the map is 40 km on the ground. Measure with a <b>ruler</b>, then multiply.','Using a scale'),
+  WP('B. Now use this scale: 1 cm = 5 km.',['2 cm on the map = {{10}} km','6 cm on the map = {{30}} km','A road is 20 km long. On the map it is {{4}} cm.']),
+  CH('C. Scale: 1 cm = 10 km. Circle the longer trip.',[['',['3 cm','50 km'],1],['',['7 cm','60 km'],0],['',['2 cm','15 km'],0]]));
+ addPages(S,'Map skills',[
+  pg('Map Skills Warm-up ★','Start here if this topic is new. Look at a map of your city with a grown-up.','Use a simple grid and the four compass points.',
+   CN(['compass','world-map'],'A <b>map</b> shows a place from above. <b>North</b> is at the top.','Maps'),
+   GRID,
+   CH('A. Use the grid map. Circle.',[['The lake is',['north of the park','south of the park'],0],['The school is in',['A1','C3'],0]])),
+  pg('Map Skills Challenge ★★★','Read each question on your own first. A grown-up can help.','Use grids, eight compass points and scale together.',
+   GRID,
+   CH('A. Use the grid map. True or false? Circle.',[['The farm is north-east of the park.',0],['The school is north-west of the park.',1],['The hospital is at A3.',0]],TF),
+   WR('B. Write directions from the houses to the lake. Use compass words.',[L])),
+  pg('Topic Test: Map Skills (1)','A grown-up reads the instructions and marks the test out of 20.','Check grid references and compass points.',
+   SC(20,10,16),
+   GRID,
+   F('1. Use the grid map. Write the place or the grid reference. (6 marks)',['A3: {{hospital}}','C2: {{shop}}','C1: {{mosque}}','B2: {{park}}','lake: {{B3}}','houses: {{A2}}'],3),
+   CH('2. Opposites. Circle. (2 marks)',[['Opposite east is',['west','north'],0],['Opposite south-west is',['north-east','south-east'],0]])),
+  pg('Topic Test: Map Skills (2)','Add up your marks from both pages.','Check compass points, scale, keys and symbols.',
+   F('3. Fill in the compass words. (5 marks)',['A compass points {{north}}.','The sun rises in the {{east}}.','The sun sets in the {{west}}.','South and east: {{south-east}}','North and west: {{north-west}}'],2),
+   MA('4. Match. (4 marks)',['key','scale','grid','compass rose'],['explains the symbols','shows real distance','squares with letters and numbers','shows directions']),
+   WP('5. Scale 1 cm = 10 km. Solve. (2 marks)',['6 cm on the map = {{60}} km','A 90 km road is {{9}} cm on the map.']),
+   WR('6. Draw or describe a map symbol for a hospital. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Map Skills','Keep this mat on the table. Read the words together.','Know the key words for using maps.',
+   {t:"map",rows:["NW|N|NE","W|compass:centre|E","SW|S|SE"]},
+   CN(['world-map','round-pushpin','straight-ruler'],'<b>grid reference</b>: letter along, then number up (B2) · <b>scale</b>: 1 cm on the map = a real distance · <b>key</b>: explains the symbols · <b>compass rose</b>: shows directions','Map words'),
+   NO('Remember the order: <b>N</b>ever <b>E</b>at <b>S</b>oggy <b>W</b>affles. The sun rises in the <b>east</b> and sets in the <b>west</b>.'),
+   BK(['map','grid','reference','compass','north','south','east','west','scale','key','symbol']),
+   DR('Draw a map of your room with a key.',60))]);
+});

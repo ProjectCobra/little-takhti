@@ -705,19 +705,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.35 Coding with arrows / Robot Sums
 - p80 0.44 Coding with arrows / My Robot Game
 
-## g3-geography (66 pages)
-- p13 0.26 Crops and resources / Crops of Pakistan
-- p14 0.25 Crops and resources / Where Is It Found?
-- p15 0.31 Crops and resources / Uses of Resources
-- p16 0.19 Mountain ranges / Three Great Ranges
-- p17 0.20 Mountain ranges / Mountain Facts
-- p18 0.09 Mountain ranges / Mountain Life
-- p19 0.19 Deserts and coasts / Deserts of Pakistan
-- p20 0.26 Deserts and coasts / The Coast
-- p21 0.20 Deserts and coasts / Desert or Coast?
-- p22 0.20 Map skills / Grid References
-- p23 0.26 Map skills / Compass Points
-- p24 0.14 Map skills / Scale
+## g3-geography (54 pages)
 - p25 0.25 Cities and population / Biggest Cities
 - p26 0.15 Cities and population / City Life
 - p27 0.15 Cities and population / My City

@@ -6162,3 +6162,200 @@ DEPTH.push(({addPages})=>{const S='g2-computer';
    BK(['file','folder','subfolder','save','Save As','rename','delete','recycle bin','organise','file name']),
    DR('Draw your own folders for school work.',90))]);
 });
+
+/* D114: Grade 2 ICT topics 5 to 8 (Paint tools; Algorithms; Searching online; Email).
+   Old pages p13 to p24 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g2-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const KU=['kind','unkind'],GB=['good search','weak search'];
+
+ /* ---- Topic 5: Paint tools ---- */
+ mo(13,'Tool Jobs',
+  CN(['artist-palette','paintbrush','pencil'],'A <b>paint program</b> lets us draw on the computer. We pick a <b>tool</b> and a <b>colour</b>, then drag on the white <b>canvas</b>.','Drawing on a computer'),
+  BK(['brush','fill','eraser','shapes']),
+  FP('B. Which tool? Use the box.',[['paintbrush','paints soft lines: {{brush}}'],['droplet','colours a whole space: {{fill}}'],['sponge','rubs out a mistake: {{eraser}}'],['blue-square','draws a neat square: {{shapes}}']],2),
+  CH('C. Circle the tool you need.',[['I want to write "Eid Mubarak" on my card.',['text tool','eraser'],0],['I want the sky all blue at once.',['fill','pencil'],0]]));
+ mo(14,'Make a Poster',
+  CN(['framed-picture','memo','artist-palette'],'A good poster has a <b>big title</b> we can read from far away, <b>one main picture</b>, and only a few <b>bright colours</b>. Plan it on paper first, then make it on the computer.','A good poster'),
+  DR('B. Plan your poster here. Draw a box for the title and a box for the picture.',105),
+  CH('C. Good poster or not? Circle yes or no.',[['The title is tiny.',1],['The words are easy to read.',0],['There are twenty pictures.',1],['The colours stand out.',0]],YN),
+  WR('D. My poster is about: ______________________. One thing I will check before I print it:',[L]));
+ mo(15,'Undo Helps',
+  CN(['left-arrow','right-arrow','pencil'],'<b>Undo</b> takes back the last thing we did. We click the <b>back arrow</b> or press <b>Ctrl + Z</b>. We can undo more than once. <b>Redo</b> brings it back if we change our mind.','Undo and redo'),
+  BK(['Ctrl + Z','redo','eraser','save']),
+  F('B. Use the words in the box.',['A quick way to undo is {{Ctrl + Z}}.','To bring back what I undid, I click {{redo}}.','To rub out a small part, I use the {{eraser}}.','When my picture is finished, I {{save}} it.'],1),
+  CH('C. What should Saad do? Circle.',[['The fill went into the whole page by mistake.',['undo','start again'],0],['He wants to keep his picture for tomorrow.',['save it','close it'],0]]),
+  WP('D. Work it out.',['Zara made 6 mistakes. She clicked undo 4 times. {{2}} mistakes are still there.']));
+ addPages(S,'Paint tools',[
+  pg('Paint Tools Warm-up ★','Start here if this topic is new. Open a paint program together.','Know the main paint tools.',
+   CN(['paintbrush','artist-palette'],'We pick a <b>tool</b>, then a <b>colour</b>, then draw on the <b>canvas</b>.','Pick, then draw'),
+   FP('A. Name the tool. Use the box.',[['pencil','the {{pencil}}'],['paintbrush','the {{brush}}'],['droplet','the {{fill}} bucket'],['sponge','the {{eraser}}']],2),
+   BK(['pencil','brush','fill','eraser']),
+   CH('B. True or false? Circle.',[['The fill tool colours a whole space.',0],['Undo takes back the last thing we did.',0],['The eraser adds colour.',1]],TF),
+   DR('C. Draw a house with a sun. Colour it like you would on the computer.',120)),
+  pg('Paint Tools Challenge ★★★','Read each question on your own first. A grown-up can help.','Choose tools and explain mistakes.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "Ctrl + Z is undo."',0],['Hira says: "Use the fill tool to write words."',1],['Omar says: "The colour picker copies a colour from the picture."',0],['Sana says: "Undo works only once."',1]],YN),
+   WR('B. Sana used fill on a circle with a gap in its line. The whole page went red. Why? How can she fix it?',[L,L]),
+   F('C. Number the steps to draw a yellow sun: 1 to 4.',['Click on the canvas and drag. {{3}}','Choose the circle shape. {{1}}','Use fill to colour it in. {{4}}','Pick yellow. {{2}}']),
+   WP('D. Work it out.',['A poster has 3 flowers. Each has 5 petals. That is {{15}} petals.','Omar clicked undo 7 times, then redo 2 times. He undid {{5}} steps in the end.'])),
+  pg('Topic Test: Paint Tools (1)','A grown-up reads the instructions and marks the test out of 20.','Check paint tools and their jobs.',
+   SC(20,10,16),
+   MA('1. Match the tool to its job. (6 marks)',['pencil','brush','fill','eraser','text tool','colour picker'],['draws thin lines','paints soft, thick lines','colours a whole space','rubs out','adds words','copies a colour']),
+   CH('2. Circle the tool you need. (4 marks)',[['A neat circle',['shapes tool','eraser'],0],['A whole green field',['fill','pencil'],0],['The word "Welcome"',['text tool','brush'],0],['Take back a mistake',['undo','save'],0]]),
+   WR('Which tool do you like best? (no marks)',[L])),
+  pg('Topic Test: Paint Tools (2)','Add up your marks from both pages.','Check undo, saving and planning a poster.',
+   BK(['canvas','undo','Ctrl + Z','title']),
+   F('3. Use the words in the box. (4 marks)',['We draw on the white {{canvas}}.','{{undo}} takes back the last step.','A quick key for undo is {{Ctrl + Z}}.','A poster needs a big {{title}}.'],1),
+   CH('4. True or false? Circle. (4 marks)',[['We plan a poster on paper first.',0],['A poster should have tiny words.',1],['Redo brings back what we undid.',0],['We should save our picture.',0]],TF),
+   WP('5. Work it out. (2 marks)',['A picture has 4 trees and 3 birds. That is {{7}} things.','Hira made 9 stars. She erased 4. {{5}} stars are left.']),
+   HOW),
+  pg('Word Mat: Paint Tools','Keep this mat next to the computer. Read the words together.','Know paint tool words.',
+   CN(['pencil','paintbrush','droplet'],'<b>pencil</b>: thin lines · <b>brush</b>: soft lines · <b>fill</b>: colours a whole space · <b>eraser</b>: rubs out','Drawing tools'),
+   CN(['blue-square','input-latin-letters','artist-palette'],'<b>shapes</b>: neat circles, squares, lines · <b>text tool</b>: adds words · <b>colour picker</b>: copies a colour','More tools'),
+   CN(['left-arrow','right-arrow'],'<b>undo</b> (Ctrl + Z): take back · <b>redo</b>: bring back','Changed my mind'),
+   CY('Make a poster',[['memo','plan'],['blue-square','shapes'],['artist-palette','colours'],['input-latin-letters','title'],['check-mark-button','save']]),
+   BK(['paint program','canvas','tool','colour','pencil','brush','fill','eraser','shapes','text','undo','redo']))]);
+
+ /* ---- Topic 6: Algorithms ---- */
+ mo(16,'What Is an Algorithm?',
+  CN(['clipboard','right-arrow','robot'],'An <b>algorithm</b> is a list of <b>steps</b> to do a job. The steps must be <b>clear</b> and in the right <b>order</b>. People, computers and robots follow algorithms.','Algorithms'),
+  CH('B. Is it an algorithm? Circle yes or no.',[['1. Put on socks. 2. Put on shoes. 3. Tie the laces.',0],['A picture of a cat.',1],['1. Open the tap. 2. Wet your hands. 3. Use soap. 4. Rinse.',0]],YN),
+  FP('C. Everyday algorithms. What is the job? Use the box.',[['toothbrush','brushing {{teeth}}'],['cooking','making an {{egg}}'],['seedling','planting a {{seed}}'],['envelope','sending a {{letter}}']],2),
+  BK(['teeth','egg','seed','letter']));
+ mo(17,'Fix the Algorithm',
+  CN(['bug','magnifying-glass-tilted-left','check-mark-button'],'A mistake in an algorithm is called a <b>bug</b>. Finding and fixing it is called <b>debugging</b>. ','Bugs'),
+  F('B. Number the steps for making a cup of tea: 1 to 5.',['Pour the hot water into the cup. {{3}}','Boil the water. {{1}}','Add milk and stir. {{5}}','Take the tea bag out. {{4}}','Put a tea bag in the cup. {{2}}']),
+  CH('C. Find the bug. Which step is wrong? Circle.',[['Brushing teeth: 1. Rinse your mouth. 2. Put toothpaste on the brush. 3. Brush.',['step 1','step 3'],0],['Putting on a jumper: 1. Put your arms in. 2. Pull it over your head. 3. Fly a kite.',['step 1','step 3'],1]]),
+  WR('D. Fix it. Write the correct order for "1. Eat the banana. 2. Peel the banana. 3. Put the peel in the bin."',[L]));
+ mo(18,'Write an Algorithm',
+  CN(['robot','up-arrow','right-arrow'],'A robot only does <b>exactly</b> what we say. So we use clear words like <b>forward 2</b>, <b>turn left</b>, <b>turn right</b> and <b>stop</b>.','Instructions for a robot'),
+  WR('B. Write an algorithm for getting ready for school.',['1. ______________________','2. ______________________','3. ______________________']),
+  CH('C. Clear or not clear? Circle.',[['Move forward 3 squares.',['clear','not clear'],0],['Go somewhere.',['clear','not clear'],1],['Do the thing.',['clear','not clear'],1]]));
+ addPages(S,'Algorithms',[
+  pg('Algorithms Warm-up ★','Start here if this topic is new. Act out the steps together.','Know that an algorithm is steps in order.',
+   CN(['clipboard','right-arrow'],'An <b>algorithm</b> is <b>steps</b> in the right <b>order</b>.','Steps in order'),
+   CY('Washing hands',[['potable-water','wet'],['soap','soap'],['bubbles','rub'],['droplet','rinse'],['roll-of-paper','dry']]),
+   F('A. Number the steps: 1 to 3.',['Eat the sandwich. {{3}}','Wash your hands. {{1}}','Make the sandwich. {{2}}']),
+   BK(['steps','order','bug']),
+   F('B. Use the words in the box.',['An algorithm is a list of {{steps}}.','The steps must be in the right {{order}}.','A mistake in an algorithm is a {{bug}}.'],1),
+   DR('C. Draw the first step of getting dressed.',85)),
+  pg('Algorithms Challenge ★★★','Read each question on your own first. A grown-up can help.','Debug and write precise algorithms.',
+   NO('The robot starts on START facing right. One square at a time.'),
+   CH('A. Where does the robot stop? Circle.',[['forward 2, forward 1',['3 squares right','2 squares right'],0],['forward 4, back 1',['3 squares right','5 squares right'],0],['forward 2, turn left, forward 1',['2 right and 1 up','1 right and 2 up'],0]]),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "A robot guesses what I mean."',1],['Zara says: "Order matters in an algorithm."',0],['Saad says: "Debugging means fixing mistakes."',0]],YN),
+   WR('C. Write an algorithm a friend could follow to draw a square on paper.',[L,L,L]),
+   WP('D. Work it out.',['A robot needs 3 steps to cross one mat. 4 mats need {{12}} steps.'])),
+  pg('Topic Test: Algorithms (1)','A grown-up reads the instructions and marks the test out of 20.','Check what an algorithm is.',
+   SC(20,10,16),
+   BK(['algorithm','order','bug','debug','robot']),
+   F('1. Use the words in the box. (5 marks)',['A list of steps to do a job is an {{algorithm}}.','Steps must be in the right {{order}}.','A mistake is a {{bug}}.','To fix a mistake is to {{debug}}.','A {{robot}} does exactly what we say.'],1),
+   F('2. Number the steps for planting a seed: 1 to 5. (5 marks)',['Water it every day. {{5}}','Fill the pot with soil. {{1}}','Cover the seed with soil. {{4}}','Make a hole. {{2}}','Drop the seed in. {{3}}']),
+   WR('Which algorithm do you follow every morning? (no marks)',[L])),
+  pg('Topic Test: Algorithms (2)','Add up your marks from both pages.','Check debugging and clear instructions.',
+   CH('3. Clear or not clear? Circle. (4 marks)',[['Forward 2 squares.',['clear','not clear'],0],['Go a bit.',['clear','not clear'],1],['Turn left.',['clear','not clear'],0],['Do it nicely.',['clear','not clear'],1]]),
+   CH('4. Find the bug. Circle the step in the wrong place. (2 marks)',[['1. Put on shoes. 2. Put on socks. 3. Walk out.',['step 1','step 3'],0],['1. Open the book. 2. Read it. 3. Pick a book.',['step 3','step 2'],0]]),
+   WR('5. Write 3 steps for brushing your teeth. (3 marks)',['1. ______________________','2. ______________________','3. ______________________']),
+   WP('6. Work it out. (1 mark)',['A robot goes forward 5, then back 2. It is {{3}} squares from the start.']),
+   HOW),
+  pg('Word Mat: Algorithms','Keep this mat on the table. Read the words together.','Know algorithm words.',
+   CN(['clipboard','right-arrow'],'<b>algorithm</b>: a list of steps to do a job · <b>step</b>: one thing to do · <b>order</b>: which step comes first, next, last','Algorithms'),
+   CN(['bug','magnifying-glass-tilted-left'],'<b>bug</b>: a mistake in the steps · <b>debug</b>: find and fix the mistake','Bugs'),
+   CN(['robot','up-arrow','left-arrow'],'<b>forward</b> · <b>back</b> · <b>turn left</b> · <b>turn right</b> · <b>stop</b>','Robot words'),
+   CY('First, next, then, last',[['seedling','first'],['right-arrow','next'],['right-arrow','then'],['check-mark-button','last']]),
+   BK(['algorithm','step','order','first','next','last','bug','debug','robot','instruction','clear','repeat']))]);
+
+ /* ---- Topic 7: Searching online ---- */
+ mo(19,'Search Words',
+  CN(['magnifying-glass-tilted-left','laptop','globe-with-meridians'],'A <b>search engine</b> helps us find things on the internet. We type <b>key words</b> into the search box. Good key words are short and say exactly what we want.','Searching'),
+  CH('B. Circle the better search words.',[['How tall is a giraffe?',['giraffe height','animals'],0],['Which planet is the biggest?',['biggest planet','space stuff'],0],['How do caterpillars change?',['caterpillar life cycle','green'],0],['What do pandas eat?',['panda food','black and white'],0]]),
+  WR('C. Write key words for each question.',['Where do penguins live? ______________________','How many legs does a spider have? ______________________','What is the longest river in Pakistan? ______________________']),
+  CH('D. True or false? Circle.',[['Short key words work well.',0],['We should search with a grown-up nearby.',0]],TF));
+ mo(20,'Is It True?',
+  CN(['thinking-face','books','check-mark-button'],'Not everything online is true. Anyone can put things on the internet. We <b>check</b> facts in a book, on a <b>trusted site</b> or with a grown-up. If two good places say the same thing, it is more likely to be true.','Check it'),
+  CH('B. Fact or not likely? Circle.',[['Cows can fly to the moon.',['fact','not likely'],1],['Water freezes when it is very cold.',['fact','not likely'],0],['Eat 100 sweets to grow tall!',['fact','not likely'],1],['The sun is a star.',['fact','not likely'],0]]),
+  CH('C. Where is a good place to check? Circle.',[['',['a school library book','a pop-up advert'],0],['',['a random comment','a trusted learning site'],1],['',['my teacher','a stranger in a game'],0]]));
+ mo(21,'My Search',
+  CN(['magnifying-glass-tilted-left','raised-hand','memo'],'Before you search, <b>ask a grown-up</b>. Read the <b>results</b> slowly. Click only results that look safe. If you see something that worries you, <b>close it and tell</b>.','Search safely'),
+  F('B. Number the steps for a search: 1 to 4.',['Read the results. {{3}}','Ask a grown-up. {{1}}','Type key words in the search box. {{2}}','Check the answer in a book. {{4}}']),
+  WR('C. Search a second question and write the answer.',['My question: ______________________','Key words I typed: ______________________','Answer: ______________________','Where I checked it: ______________________']),
+  CH('D. Circle.',[['A scary picture comes up.',['close it and tell','keep looking'],0]]));
+ addPages(S,'Searching online',[
+  pg('Searching Warm-up ★','Start here if this topic is new. Search one question together.','Choose simple key words and search safely.',
+   CN(['magnifying-glass-tilted-left','laptop'],'We type <b>key words</b> in the <b>search box</b> to find things online.','Searching'),
+   CP('A. Good search words or weak? Circle.',[['camel','camel facts',0],['cat','animal stuff please help',1],['sun','sun facts for kids',0],['thinking-face','I want to know a thing',1]],GB),
+   BK(['search','grown-up','check']),
+   F('B. Use the words in the box.',['I {{search}} with short key words.','I ask a {{grown-up}} before I search.','I {{check}} facts in a book too.'],1),
+   DR('C. Draw a search box. Write key words for an animal you like.',85)),
+  pg('Searching Challenge ★★★','Read each question on your own first. A grown-up can help.','Choose key words and judge what is true.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "The first result is always true."',1],['Hira says: "I can check a fact in two places."',0],['Saad says: "Adverts are sometimes at the top of results."',0],['Zara says: "Long sentences are the best key words."',1]],YN),
+   WR('B. Turn each question into 2 or 3 key words.',['Why do leaves fall in autumn? ______________________','What is the capital city of Pakistan? ______________________']),
+   WR('C. A site says "Drinking juice makes you fly." How do you know it is not true? What do you do?',[L,L]),
+   WP('D. Work it out.',['A search shows 10 results on a page. 3 pages show {{30}} results.']),
+   CH('E. Where is a good place to check? Circle.',[['',['an encyclopedia','a pop-up game'],0],['',['a chat message','my teacher'],1]])),
+  pg('Topic Test: Searching Online (1)','A grown-up reads the instructions and marks the test out of 20.','Check key words and search words.',
+   SC(20,10,16),
+   MA('1. Match the word to its meaning. (5 marks)',['search engine','key words','results','trusted site','advert'],['helps us find things online','short words we type','the list we get back','a site we can believe','tries to sell us something']),
+   CH('2. Circle the better key words. (5 marks)',[['',['elephant facts','big grey thing'],0],['',['stuff about rain','rain facts for kids'],1],['',['Lahore weather','is it hot'],0],['',['planets of the solar system','space'],0],['',['ummm help','tiger food'],1]]),
+   WR('What would you like to search for? (no marks)',[L])),
+  pg('Topic Test: Searching Online (2)','Add up your marks from both pages.','Check true facts and safe searching.',
+   CH('3. Fact or not likely? Circle. (4 marks)',[['Plants need water.',['fact','not likely'],0],['Fish can ride bicycles.',['fact','not likely'],1],['The moon goes round the Earth.',['fact','not likely'],0],['Chocolate is a vegetable.',['fact','not likely'],1]]),
+   CH('4. True or false? Circle. (4 marks)',[['We ask a grown-up before we search.',0],['Everything online is true.',1],['A book can help us check a fact.',0],['If we see something scary, we close it and tell.',0]],TF),
+   WR('5. Write key words to find out what koalas eat. (2 marks)',[L]),
+   WR('Write one place where you can check a fact. (no marks)',[L]),
+   HOW),
+  pg('Word Mat: Searching Online','Keep this mat next to the computer. Read the words together.','Know words for searching safely.',
+   CN(['magnifying-glass-tilted-left','globe-with-meridians'],'<b>search engine</b>: finds things online · <b>search box</b>: where we type · <b>key words</b>: short words for what we want · <b>results</b>: the list we get back','Search words'),
+   CN(['books','check-mark-button','thinking-face'],'<b>fact</b>: something true · <b>check</b>: look in a book or a trusted site · <b>advert</b>: tries to sell us something','Is it true?'),
+   CY('How to search',[['raised-hand','ask'],['keyboard','type key words'],['magnifying-glass-tilted-left','read results'],['books','check']]),
+   NO('Good key words: <b>panda food</b> &nbsp; Weak key words: <b>I want to know about the black and white bear thing</b>'),
+   BK(['internet','search engine','search box','key words','results','link','fact','check','trusted','advert','safe','tell']))]);
+
+ /* ---- Topic 8: Email ---- */
+ mo(22,'Email Parts',
+  CN(['envelope','laptop','memo'],'An <b>email</b> is a message we send on a computer or phone. It has an <b>email address</b> (who it goes to), a <b>subject</b> (what it is about), a <b>greeting</b>, the <b>message</b> and a <b>sign-off</b> with our name.','Email'),
+  F('B. Label the parts of this email. Use: greeting, subject, sign-off, To.',['{{To}}: nani@family.pk','{{subject}}: Thank you for the book','{{greeting}}: Dear Nani,','I love the book about stars. I read it every night.','{{sign-off}}: Love from Omar'],1),
+  CH('C. Circle the better subject line.',[['',['Hi','Party on Saturday'],1],['',['Thank you for the gift','Hello'],0],['',['My science project','stuff'],0]]));
+ mo(23,'Kind Emails',
+  CN(['red-heart','envelope','smiling-face'],'We write emails <b>kindly</b>, like we talk to someone face to face. We use <b>please</b> and <b>thank you</b>. We do not write in ALL CAPITAL LETTERS, because it looks like shouting.','Be kind in emails'),
+  CH('B. Kind or unkind? Circle.',[['Thank you for helping me with my homework.',0],['YOU ARE SO SLOW.',1],['Please can you send me the photos?',0],['Your drawing is silly.',1],['I hope you feel better soon.',0]],KU),
+  WR('C. Make this email kind. "Give me my book back now."',[L]),
+  CH('D. What should you do? Circle.',[['You get an unkind email.',['tell a grown-up','send an unkind one back'],0]]));
+ mo(24,'Write an Email',
+  CN(['writing-hand','envelope','check-mark-button'],'Before we press <b>Send</b>, we <b>check</b>: Is the address right? Is the subject clear? Is it kind? Is the spelling right? A grown-up checks too.','Check before you send'),
+  F('B. Number the steps to send an email: 1 to 5.',['Write the message. {{4}}','Type the email address. {{2}}','Click New email. {{1}}','Press Send. {{5}}','Write the subject. {{3}}']),
+  CH('C. True or false? Circle.',[['Once it is sent, we cannot take an email back.',0],['We share our password in emails.',1]],TF));
+ addPages(S,'Email',[
+  pg('Email Warm-up ★','Start here if this topic is new. Look at an email with a grown-up.','Know the main parts of an email.',
+   CN(['envelope','laptop'],'An <b>email</b> is a message sent on a computer. It has an <b>address</b>, a <b>subject</b> and a <b>message</b>.','Email'),
+   MA('A. Match. Write the letter in the box.',['To','Subject','Send'],['who gets the email','what it is about','the button to post it']),
+   BK(['kind','subject','Send']),
+   F('B. Use the words in the box.',['I write a clear {{subject}}.','My email is {{kind}}.','When it is ready, I press {{Send}}.'],1),
+   CH('C. Kind or unkind? Circle.',[['Thank you, Nani!',0],['GO AWAY.',1]],KU),
+   DR('D. Draw an envelope and write who you would email.',85)),
+  pg('Email Challenge ★★★','Read each question on your own first. A grown-up can help.','Write clear, kind and safe emails.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "All capital letters looks like shouting."',0],['Hira says: "Subject: hi is a clear subject."',1],['Bilal says: "I open every link in every email."',1],['Sana says: "I check the address before I send."',0]],YN),
+   WR('B. Write a clear subject line for each email.',['inviting a cousin to your birthday: ______________________','asking your teacher about homework: ______________________']),
+   WR('C. An email says "You won a tablet! Send your address." What is wrong? What do you do?',[L,L]),
+   WP('D. Work it out.',['Zara emails 3 friends. Each friend replies 2 times. She gets {{6}} replies.']),
+   CH('E. Circle the better sign-off.',[['',['Love from Hira','bye.'],0],['',['whatever','Thank you, Saad'],1]])),
+  pg('Topic Test: Email (1)','A grown-up reads the instructions and marks the test out of 20.','Check the parts of an email.',
+   SC(20,10,16),
+   MA('1. Match the part to its job. (5 marks)',['To','Subject','greeting','message','sign-off'],['the email address it goes to','what the email is about','Dear Nani,','what we want to say','Love from Saad']),
+   CH('2. Circle the better subject line. (3 marks)',[['',['Football match on Friday','hello'],0],['',['ok','Photos from the trip'],1],['',['Thank you for the card','yes'],0]]),
+   CH('3. Kind or unkind? Circle. (2 marks)',[['Please may I borrow your book?',0],['THAT IS WRONG.',1]],KU)),
+  pg('Topic Test: Email (2)','Add up your marks from both pages.','Check safe and kind emails.',
+   CH('4. True or false? Circle. (4 marks)',[['We check an email before we press Send.',0],['We send our password by email.',1],['Writing in all capitals looks like shouting.',0],['We open links from people we do not know.',1]],TF),
+   WR('5. Write a short email to a friend. (4 marks: address, subject, greeting, message)',['To: ______________________','Subject: ______________________','______________________','______________________']),
+   WP('6. Work it out. (2 marks)',['Omar got 8 emails. He deleted 3. He has {{5}} emails.','A class sends 2 emails a day for 5 days. That is {{10}} emails.']),
+   HOW),
+  pg('Word Mat: Email','Keep this mat next to the computer. Read the words together.','Know email words.',
+   CN(['envelope','laptop'],'<b>email</b>: a message sent online · <b>email address</b>: where it goes, like name@school.pk · <b>inbox</b>: where emails arrive','Email words'),
+   CN(['memo','writing-hand'],'<b>To</b> · <b>Subject</b>: what it is about · <b>greeting</b>: Dear ... · <b>message</b> · <b>sign-off</b>: From ...','Parts of an email'),
+   CY('Check before Send',[['envelope','address'],['label','subject'],['red-heart','kind'],['pencil','spelling'],['check-mark-button','Send']]),
+   CN(['warning','link'],'Do not open links or files from people you do not know. Tell a grown-up about any unkind or strange email.','Stay safe'),
+   BK(['email','address','inbox','subject','greeting','message','sign-off','Send','reply','kind','link','check']))]);
+});

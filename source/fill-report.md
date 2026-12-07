@@ -541,19 +541,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.54 Cyberbullying and kindness / Kindness Maths
 - p80 0.42 Cyberbullying and kindness / My Kindness Pledge
 
-## g2-computer (71 pages)
-- p13 0.25 Paint tools / Tool Jobs
-- p14 0.15 Paint tools / Make a Poster
-- p15 0.10 Paint tools / Undo Helps
-- p16 0.21 Algorithms / What Is an Algorithm?
-- p17 0.19 Algorithms / Fix the Algorithm
-- p18 0.20 Algorithms / Write an Algorithm
-- p19 0.10 Searching online / Search Words
-- p20 0.15 Searching online / Is It True?
-- p21 0.09 Searching online / My Search
-- p22 0.25 Email / Email Parts
-- p23 0.10 Email / Kind Emails
-- p24 0.20 Email / Write an Email
+## g2-computer (59 pages)
 - p25 0.20 Screen time balance / Healthy Habits
 - p26 0.15 Screen time balance / My Day
 - p27 0.34 Screen time balance / Fun Without Screens

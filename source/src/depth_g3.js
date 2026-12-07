@@ -6340,3 +6340,230 @@ DEPTH.push(({addPages})=>{const S='g3-computer';
    CY('If someone is unkind',[['stop-sign','stop'],['memo','save'],['raised-hand','tell'],['shield','block or report']]),
    BK(['kind','unkind','respect','message','post','cyberbullying','block','report','trusted grown-up','THINK']))]);
 });
+
+/* D119: Grade 3 ICT topics 9 to 12 (Digital footprint; Robots and AI; Spreadsheets: totals; Making a poster).
+   Old pages p25 to p50 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now and one thing to practise.',['I can ______________________________.','I will practise ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const TBL=rows=>NO('<table style="border-collapse:collapse;margin:2px auto">'+rows.map((r,i)=>'<tr>'+r.split('|').map((c,j)=>`<td style="border:1.5px solid #555;padding:2px 12px;text-align:center;${i===0||j===0?'background:#E8F3EC;font-weight:700':''}">${c}</td>`).join('')+'</tr>').join('')+'</table>');
+ const PO=['private','OK to share'];
+
+ /* ---- Topic 9: Digital footprint ---- */
+ mo(25,'What Is It?',
+  CN(['footprints','globe-with-meridians','laptop'],'A <b>digital footprint</b> is the trail we leave when we use the internet. Every post, photo, comment, search and game chat can be saved. Other people may see it, copy it or share it, even after we delete it.','Digital footprints'),
+  CH('B. Does it leave a digital footprint? Circle yes or no.',[['posting a photo',0],['reading a paper book',1],['sending a message in an online game',0],['drawing with crayons on paper',1]],YN),
+  F('C. Fill in.',['A digital footprint is made when we go {{online}}.','A deleted post may still be {{saved}} by someone else.'],1));
+ mo(26,'Post or Not?',
+  CN(['locked','shield'],'<b>Private</b> information tells strangers who we are or where to find us: full name, home address, phone number, school name, birthday and passwords. We keep it private. With a grown-up\'s OK we can share things like our drawings, kind comments and ideas.','Private or OK to share?'),
+  CH('B. Circle private or OK to share.',[['my password',0],['my favourite colour',1],['my home address',0],['a drawing of my cat',1]],PO),
+  WR('C. Ali wants to post a photo of himself in his school uniform, outside his house. Why is this not safe?',[L]));
+ mo(27,'Think First',
+  CY('Before you post',[['stop-sign','stop'],['thinking-face','think: is it kind, true and safe?'],['raised-hand','ask a grown-up'],['check-mark-button','then decide']]),
+  CH('B. The grandparent test: would you be happy for your grandparents, your teacher and the whole school to see it? Circle yes or no.',[['a photo of your science project',0],['a rude joke about a classmate',1],['a video of your friend crying',1],['a picture you painted',0]],YN));
+ addPages(S,'Digital footprint',[
+  pg('Digital Footprint Warm-up ★','Start here if this topic is new. Read the big idea together.','Know what a digital footprint is.',
+   CN(['footprints','laptop'],'When we walk on sand we leave <b>footprints</b>. When we use the internet we leave a <b>digital footprint</b>. It is everything we post, send or search online.','Footprints online'),
+   BK(['footprint','online','private','grown-up']),
+   F('A. Use the words in the box.',['We leave a {{footprint}} when we walk on sand.','A digital footprint is made {{online}}.','My address is {{private}}.','I ask a {{grown-up}} before I post.'],1),
+   CH('B. Circle post or don\'t post.',[['a kind comment',0],['my phone number',1],['a picture of a flower I drew',0]],['post','don\'t post']),
+   FP('C. Fill in.',[['locked','Keep passwords {{secret}}.'],['thinking-face','{{Think}} before you post.'],['raised-hand','{{Ask}} a grown-up first.'],['red-heart','Be {{kind}} online.']],2)),
+  pg('Digital Footprint Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about what we share online.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Hamza says: "If I delete a post, nobody can ever see it again."',1],['Mahnoor says: "A friend can take a screenshot of my message."',0],['Usman says: "My password is fine to share with my best friend."',1],['Iqra says: "Kind posts make a good digital footprint."',0]],YN),
+   WR('B. Sana posted: "Going to Murree with my family for a week! Our house will be empty." Write two reasons why this post is not safe.',[L,L]),
+   WP('C. Work it out.',['Sara posted 3 photos a day for 5 days. She posted {{15}} photos.','A photo is sent to 4 friends. Each friend sends it to 4 more people. That is {{16}} more people.','Bilal made 12 comments. 9 were kind. {{3}} were not kind.']),
+   WR('D. Write a better post Sana could share after the trip.',[L])),
+  pg('Topic Test: Digital Footprint (1)','A grown-up reads the instructions and marks the test out of 22.','Check digital footprint words and private information.',
+   SC(22,11,18),
+   MA('1. Match the word to its meaning. (5 marks)',['digital footprint','private','post','screenshot','permission'],['the trail we leave online','kept secret, not shared','to put something online','a saved picture of a screen','saying yes']),
+   CH('2. Circle private or OK to share. (7 marks)',[['a kind comment on a friend\'s drawing',1],['my full name and address',0],['a picture I painted',1],['my password',0],['my favourite animal',1],['my school name and class',0],['my phone number',0]],PO)),
+  pg('Topic Test: Digital Footprint (2)','Add up your marks from both pages.','Check thinking before posting.',
+   CH('3. True or false? Circle. (5 marks)',[['Things online can stay there for a long time.',0],['Others can copy and share what we post.',0],['It is safe to post where we live.',1],['We should ask a grown-up before posting a photo.',0],['A deleted post can never be found.',1]],TF),
+   F('4. Number the steps before posting: 1 to 4. (4 marks)',['Ask a grown-up. {{3}}','Stop. {{1}}','Then decide. {{4}}','Think: is it kind, true and safe? {{2}}']),
+   WR('5. Write one thing that is safe to post. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Digital Footprint','Keep this mat next to the screen. Read the words together.','Know digital footprint words.',
+   CN(['footprints','globe-with-meridians'],'<b>digital footprint</b>: the trail we leave online · <b>post</b>: put something online · <b>private</b>: kept secret · <b>screenshot</b>: a saved picture of a screen · <b>permission</b>: saying yes','Footprint words'),
+   CN(['locked','shield'],'full name · home address · phone number · school name · birthday · passwords','Keep these private'),
+   CN(['thumbs-up','red-heart'],'kind comments · your own drawings · ideas and projects · photos a grown-up says are OK','OK to share (ask first)'),
+   CY('Before you post',[['stop-sign','stop'],['thinking-face','think'],['raised-hand','ask'],['check-mark-button','decide']]),
+   BK(['online','post','share','private','password','forever','screenshot','permission','grown-up','think']))]);
+
+ /* ---- Topic 10: Robots and AI ---- */
+ mo(28,'Robots Around Us',
+  CN(['robot','mechanical-arm','gear'],'A <b>robot</b> is a machine that can <b>sense</b>, <b>think</b> and <b>act</b>. <b>Sensors</b>, like a camera or a touch sensor, help it notice things. A <b>program</b> written by people tells it what to do. <b>Motors</b> help it move.','What is a robot?'),
+  CH('B. Circle robot or not a robot.',[['a robot vacuum that turns when it bumps a wall',0],['a wooden chair',1],['a robot arm that paints cars',0],['a pencil',1],['a self-driving car',0]],['robot','not a robot']));
+ mo(29,'Smart Machines',
+  CN(['brain','robot','laptop'],'<b>AI</b> means <b>artificial intelligence</b>. AI is a computer program that learns from lots of <b>examples</b>. After seeing thousands of cat photos, it can learn to spot a cat. AI can be quick and helpful, but it can make <b>mistakes</b>, so people must check its answers.','What is AI?'),
+  CH('B. Does it use AI? Circle yes or no.',[['a phone that unlocks when it sees your face',0],['a map app that finds the fastest road',0],['a light switch',1],['a voice assistant that answers questions',0]],YN),
+  BK(['examples','mistakes','people']),
+  F('C. Fill in.',['AI learns from lots of {{examples}}.','AI can make {{mistakes}}.','{{people}} design robots and check AI answers.'],1));
+ mo(30,'Design a Robot',
+  CN(['robot','gear','light-bulb'],'Engineers plan a robot by asking: What <b>job</b> will it do? Which <b>sensors</b> does it need? How will it <b>move</b>? How will it keep people <b>safe</b>?','Plan like an engineer'),
+  CH('B. Circle the best part for each job.',[['to see a wall',['camera','speaker'],0],['to hear a voice',['microphone','wheel'],0],['to feel a bump',['touch sensor','light'],0],['to move across the floor',['wheels','screen'],0]]));
+ addPages(S,'Robots and AI',[
+  pg('Robots and AI Warm-up ★','Start here if this topic is new. Talk about robots you have seen.','Know what robots do.',
+   CN(['robot','house'],'A <b>robot</b> is a machine that does a job. People <b>build</b> it and write a <b>program</b> to tell it what to do.','Robots'),
+   FP('A. Fill in what each robot does.',[['broom','A robot vacuum {{cleans}} floors.'],['automobile','A factory robot arm {{builds}} cars.'],['rocket','A Mars rover {{explores}} space.'],['speaking-head','A voice assistant {{answers}} questions.']],2),
+   BK(['cleans','builds','explores','answers']),
+   CH('B. Circle true or false.',[['People make robots.',0],['A robot can think on its own with no program.',1],['Some robots have wheels.',0],['A chair is a robot.',1]],TF),
+   DR('Draw a robot you have seen',120)),
+  pg('Robots and AI Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about robots and AI.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Saad says: "AI is always right."',1],['Ayeza says: "AI learns from lots of examples."',0],['Taha says: "Robots need a program from people."',0],['Rida says: "A robot can feel sad like us."',1]],YN),
+   WR('B. A robot is trained with photos of red apples only. Then it sees a green apple. What might go wrong? Why?',[L,L]),
+   WP('C. Work it out.',['A robot arm builds 6 cars an hour. In 4 hours it builds {{24}} cars.','A robot vacuum cleans 3 rooms a day. In a week it cleans {{21}} rooms.','An AI looked at 50 photos and got 4 wrong. It got {{46}} right.']),
+   WR('D. Name one job a robot can do and one job only a person should do.',['Robot: ______________ Person: ______________'])),
+  pg('Topic Test: Robots and AI (1)','A grown-up reads the instructions and marks the test out of 23.','Check robot and AI words.',
+   SC(23,12,19),
+   MA('1. Match the robot to its job. (5 marks)',['robot vacuum','Mars rover','factory robot arm','voice assistant','delivery drone'],['cleans floors','explores space','builds cars','answers questions','flies parcels to homes']),
+   CH('2. Circle robot or not a robot. (6 marks)',[['a self-driving car',0],['a spoon',1],['a robot that packs boxes',0],['a teddy bear',1],['a drone that follows a program',0],['a toy robot that follows a line',0]],['robot','not a robot']),
+   WR('3. Name one sensor a robot could have. (1 mark)',[L])),
+  pg('Topic Test: Robots and AI (2)','Add up your marks from both pages.','Check what AI can and cannot do.',
+   BK(['sensor','program','examples','check']),
+   F('4. Fill in. (4 marks)',['A camera is a kind of {{sensor}}.','A {{program}} tells a robot what to do.','AI learns from {{examples}}.','People must {{check}} AI answers.'],1),
+   CH('5. True or false? Circle. (5 marks)',[['AI can make mistakes.',0],['Robots design themselves.',1],['A microphone helps a robot hear.',0],['A face unlock on a phone can use AI.',0],['Robots never need people.',1]],TF),
+   WR('6. Write one way a robot could help at school. (2 marks)',[L]),
+   HOW),
+  pg('Word Mat: Robots and AI','Keep this mat next to the computer. Read the words together.','Know words about robots and AI.',
+   CN(['robot','gear'],'<b>robot</b>: a machine that senses, thinks and acts · <b>sensor</b>: helps a robot notice things · <b>motor</b>: makes it move · <b>program</b>: instructions from people','Robot words'),
+   CN(['brain','laptop'],'<b>AI</b>: artificial intelligence, a program that learns from <b>examples</b> · it can be quick and helpful · it can make <b>mistakes</b> · people <b>check</b> its answers','AI words'),
+   CN(['light-bulb','raised-hand'],'Robots are good at jobs that are boring, dirty, heavy or dangerous. People are good at caring, being kind, making choices and checking.','Robots and people'),
+   CY('How a robot works',[['eye','sense'],['brain','think'],['mechanical-arm','act']],1),
+   BK(['robot','sensor','camera','motor','program','engineer','AI','examples','mistake','check']))]);
+
+ /* ---- Topic 11: Spreadsheets: totals ---- */
+ const MARKS=TBL([' |A|B|C|D','1|Name|Maths|English|Urdu','2|Usman|8|7|9','3|Fatima|9|6|8']);
+ mo(31,'Cells, Rows and Columns',
+  MARKS,
+  F('B. Look at the spreadsheet. Fill in.',['B3 = {{9}}','D2 = {{9}}','C3 = {{6}}','The word English is in cell {{C1}}.','Usman\'s Urdu mark is in cell {{D2}}.','Fatima\'s two marks in Maths and English add up to {{15}}.'],2));
+ mo(32,'Cell Addresses',
+  TBL([' |A|B|C','1|Fruit|Monday|Tuesday','2|Apples|5|7','3|Bananas|8|6','4|Mangoes|4|9']),
+  F('B. Use the grid. Fill in.',['B4 = {{4}}','The cell with Apples is {{A2}}.','Bananas on Tuesday: {{6}}','Mangoes on both days: {{13}}'],2),
+  CH('C. Circle the right answer.',[['A cell address names',['the column first','the row first'],0],['The cell to the right of B2 is',['C2','B3'],0],['The cell below B2 is',['B3','C2'],0],['The cell above C3 is',['C2','B3'],0]]));
+ mo(33,'Formulas',
+  CH('B. Formula or just text? Circle.',[['=B2+B3',0],['B2+B3',1],['=SUM(A1:A4)',0]],['formula','just text']),
+  WP('C. Work it out.',['A1 is 20 and A2 is 15. =A1-A2 shows {{5}}.','D1 is 30 and D2 is 5. =D1/D2 shows {{6}}.']));
+ mo(34,'The SUM Function',
+  F('B. C1 = 3, C2 = 7, C3 = 10, C4 = 6, C5 = 4',['=SUM(C1:C2) shows {{10}}','=SUM(C1:C5) shows {{30}}','=SUM(C2:C4) shows {{23}}','=SUM(C3:C5) shows {{20}}'],2),
+  F('C. Write the SUM formula.',['Add A1 to A8: {{=SUM(A1:A8)}}','Add D2 to D6: {{=SUM(D2:D6)}}'],1),
+  CH('D. How many cells does each range add?',[['=SUM(B1:B4)',['4','2'],0],['=SUM(A2:A6)',['5','6'],0],['=SUM(C3:C10)',['8','7'],0]]));
+ mo(35,'Pocket Money Tracker',
+  TBL([' |A|B','1|Week|Saved (Rs)','2|Week 1|50','3|Week 2|30','4|Week 3|70','5|Week 4|40','6|Total|=SUM(B2:B5)']),
+  F('B. Use the spreadsheet.',['=B4-B3 shows {{40}}','=B2+B5 shows {{90}}','The least was saved in Week {{2}}.','Weeks 1 and 2 together: Rs {{80}}'],2),
+  WR('C. Write a formula to add Week 3 and Week 4.',['Formula: ______________ It shows: ______']));
+ mo(36,'Fix the Formula',
+  CN(['magnifying-glass-tilted-left','laptop'],'Common mistakes: forgetting the <b>=</b> sign, using <b>x</b> instead of <b>*</b> to multiply, using <b>÷</b> instead of <b>/</b> to divide, and using a dash instead of a <b>colon</b> in a range.','Formula mistakes'),
+  F('B. Fix each formula.',['SUM(A1:A5) → {{=SUM(A1:A5)}}','=A1 x A2 → {{=A1*A2}}','=SUM(B1-B6) → {{=SUM(B1:B6)}}','=C1÷2 → {{=C1/2}}'],2),
+  CH('C. Circle the right answer.',[['A cell shows the words A1+A2. What is missing?',['the = sign','a picture'],0],['Which sign means multiply?',['*','x'],0],['Which sign means divide?',['/','÷'],0]]));
+ mo(37,'Tools of a Spreadsheet',
+  CH('B. Which tool would you use? Circle.',[['to put names in ABC order',['Sort A to Z','Bold'],0],['to make a bar graph',['Chart','Undo'],0],['to add up a column quickly',['AutoSum','Bold'],0],['to copy a formula to the cells below',['fill handle','Sort A to Z'],0],['to make the headings stand out',['Bold','Chart'],0]]),
+  BK(['AutoSum','fill handle','Undo','Chart']),
+  F('C. Fill in.',['Σ is the {{AutoSum}} button.','Dragging the {{fill handle}} copies a formula down.','{{Undo}} takes back the last change.','The {{Chart}} button turns numbers into a graph.'],1));
+ mo(38,'Class Survey',
+  TBL([' |A|B|C|D','1|Sport|Boys|Girls|Total','2|Cricket|9|6|?','3|Football|5|4|?','4|Badminton|2|7|?']),
+  WP('B. Work it out.',['{{3}} more boys than girls chose Cricket.','{{5}} more girls than boys chose Badminton.','The formula in D3 is {{=B3+C3}}.']),
+  CH('C. True or false? Circle.',[['More girls than boys took part.',0],['=SUM(B2:B4) adds up all the girls.',1]],TF));
+ mo(39,'Plan Your Spreadsheet',
+  TBL([' |A|B','1|Day|Minutes read','2|Monday|&nbsp;','3|Tuesday|&nbsp;','4|Wednesday|&nbsp;','5|Total|&nbsp;']),
+  WR('B. Write your reading minutes for 3 days. Then write the formula for B5.',['Monday ______ Tuesday ______ Wednesday ______','Formula in B5: ______________ Total: ______']),
+  F('C. Fill in.',['Headings go in row {{1}}.','Every formula starts with {{=}}.'],2));
+ mo(40,'My Spending Sheet',
+  CN(['money-bag','laptop'],'A <b>budget</b> is a plan for money. A spreadsheet can add up the prices for us. If one price changes, the total changes by itself.','Budgets'),
+  WP('Picnic list: juice Rs 120, chips Rs 80, sandwiches Rs 250, fruit Rs 150.',['=SUM(B2:B5) shows Rs {{600}}.','With Rs 700, Rs {{100}} is left.','If juice goes up to Rs 150, the new total is Rs {{630}}.']));
+ addPages(S,'Spreadsheets: totals',[
+  pg('Spreadsheet Totals Warm-up ★','Start here if this topic is new. Draw a small grid together first.','Read cells and add totals.',
+   CN(['laptop','input-numbers'],'A <b>formula</b> starts with <b>=</b>. It does a sum for us. =A1+A2 adds the numbers in cells A1 and A2.','Formulas add for us'),
+   TBL([' |A|B','1|Toy|How many','2|balls|4','3|cars|3','4|dolls|2']),
+   F('A. Use the little table.',['B2 = {{4}}','B3 = {{3}}','Balls and cars: {{7}}','All the toys: {{9}}','The word cars is in cell {{A3}}.','The number 2 is in cell {{B4}}.'],2),
+   CH('B. Circle.',[['A formula starts with',['=','?'],0],['=B2+B3 shows',['7','6'],0],['Columns are named with',['letters','numbers'],0]]),
+   BK(['=','total','cell']),
+   F('C. Fill in.',['One box is a {{cell}}.','All the numbers added is the {{total}}.'],2)),
+  pg('Spreadsheet Totals Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about formulas and totals.',
+   TBL([' |A|B|C|D','1|Child|Mon|Tue|Total','2|Hira|15|20|?','3|Ahmed|25|10|?','4|Zoya|30|30|?']),
+   F('A. Reading minutes. Fill in.',['D2 = {{35}}','D3 = {{35}}','D4 = {{60}}','=SUM(B2:B4) = {{70}}'],2),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar typed SUM(B2:B4) with no = sign and got a total.',1],['Aleena says: "=SUM(C2:C4) adds the Tuesday minutes."',0],['Faraz says: "Hira and Ahmed read the same total."',0]],YN),
+   WR('C. Ahmed reads 15 more minutes on Tuesday. Which cells change? What do they show now?',[L]),
+   WP('D. Work it out.',['Each child wants 100 minutes in total. Zoya needs {{40}} more minutes.','=SUM(B2:C4) adds 6 cells. It shows {{130}}.'])),
+  pg('Topic Test: Spreadsheet Totals (1)','A grown-up reads the instructions and marks the test out of 25.','Check reading cells and formulas.',
+   SC(25,13,21),
+   TBL([' |A|B|C','1|Item|Price (Rs)|How many','2|pencil|20|3','3|eraser|15|2','4|ruler|40|1']),
+   F('1. Use the spreadsheet. (9 marks)',['B2 = {{20}}','C3 = {{2}}','C4 = {{1}}','The word ruler is in cell {{A4}}.','=B2*C2 shows {{60}}','=B3*C3 shows {{30}}','=B4*C4 shows {{40}}','=SUM(B2:B4) shows {{75}}','=SUM(C2:C4) shows {{6}}'],2),
+   F('2. A1 = 12, A2 = 8, A3 = 5, A4 = 3. (6 marks)',['=A1+A2 shows {{20}}','=A1-A3 shows {{7}}','=A3*A4 shows {{15}}','=A2-A4 shows {{5}}','=A1/A4 shows {{4}}','=SUM(A1:A4) shows {{28}}'],2)),
+  pg('Topic Test: Spreadsheet Totals (2)','Add up your marks from both pages.','Check fixing formulas and using totals.',
+   CH('3. Circle the correct formula. (4 marks)',[['Add B1 and B2',['=B1+B2','B1+B2'],0],['Total of C1 to C5',['=SUM(C1:C5)','=SUM(C1-C5)'],0],['Multiply D1 by 4',['=D1x4','=D1*4'],1],['Divide E1 by 2',['=E1/2','=E1÷2'],0]]),
+   WP('4. Work it out. (4 marks)',['Saved Rs 40, Rs 25 and Rs 35. =SUM shows Rs {{100}}.','Rs 25 changes to Rs 45. The total is now Rs {{120}}.','A column has 7 numbers from A2 to A8. The range is {{A2:A8}}.','=SUM(A1:A3) where each cell is 9 shows {{27}}.']),
+   WR('5. Write the formula to add B2 to B10. (2 marks)',['Formula: ______________________']),
+   HOW),
+  pg('Word Mat: Spreadsheet Totals','Keep this mat next to the computer. Read the words together.','Know words for spreadsheet totals.',
+   CN(['laptop','input-numbers'],'<b>formula</b>: starts with = and does a sum · <b>+</b> add · <b>-</b> take away · <b>*</b> multiply · <b>/</b> divide · <b>=SUM(B2:B5)</b>: adds B2 to B5 · <b>:</b> means to','Formula words'),
+   CN(['gear','bar-chart'],'<b>AutoSum (Σ)</b>: adds a column quickly · <b>fill handle</b>: copies a formula down · <b>Sort</b>: puts in order · <b>Chart</b>: makes a graph','Useful tools'),
+   TBL([' |A|B','1|Item|Price (Rs)','2|bread|120','3|milk|200','4|Total|=SUM(B2:B3)']),
+   CY('Make a total',[['keyboard','type headings'],['input-numbers','type numbers'],['laptop','type =SUM(...)'],['check-mark-button','check the total']]),
+   BK(['cell','row','column','formula','=','SUM','range','total','AutoSum','fill handle']))]);
+
+ /* ---- Topic 12: Making a poster ---- */
+ mo(41,'What Makes a Good Poster?',
+  CH('B. Good poster or poor poster? Circle.',[['big title, one clear picture, date and place',0],['ten colours and tiny writing everywhere',1],['a short slogan people remember',0],['no title at all',1]],['good','poor']),
+  WR('C. Think of a poster you have seen at school, in a shop or by a road. What did it want you to do?',[L,L]));
+ mo(42,'Purpose and Audience',
+  CH('B. Who is the audience? Circle.',[['a poster about brushing teeth for Nursery',['young children','grown-ups'],0],['a poster for the parents\' meeting',['parents','babies'],0],['a poster for the Grade 3 spelling bee',['Grade 3 children','shopkeepers'],0]]),
+  WR('C. Write the purpose and the audience.',['Wash your hands, for Grade 1. Purpose: __________ Audience: __________','Book fair on Monday. Purpose: __________ Audience: __________']));
+ mo(43,'Parts of a Poster',
+  CN(['birthday-cake','spiral-calendar'],'<b>BAKE SALE!</b> · Yummy cakes for a good cause · Friday, 10 am, School Hall · Rs 50 a slice','Example poster'),
+  F('B. Look at the example poster. Fill in.',['The title is {{Bake Sale}}.','The place is the {{School Hall}}.','The time is {{10 am}}.','One slice costs Rs {{50}}.'],2),
+  WR('C. Copy the slogan from the example poster.',[L]));
+ mo(44,'Fonts and Sizes',
+  CH('B. Circle the size that fits.',[['the title',['size 60','size 12'],0],['the date and place',['size 24','size 6'],0],['a small note at the bottom',['size 18','size 90'],0]]),
+  BK(['big','bold','one or two','plain']),
+  F('C. Fill in.',['Make the title {{big}} and {{bold}}.','Use only {{one or two}} fonts.','{{plain}} letters are the easiest to read.'],1));
+ mo(45,'Colour and Contrast',
+  CH('B. Which pair has better contrast? Circle.',[['',['black on white','grey on white'],0],['',['yellow on dark blue','yellow on white'],0],['',['red on pink','dark green on cream'],1]]),
+  WR('C. Choose colours with good contrast for a poster.',['Background: ______________ Words: ______________']));
+ mo(46,'Computer Tools',
+  CH('B. Which tool? Circle.',[['You typed the wrong word. Take it back.',['Undo','Shapes'],0],['Put the title in the middle.',['Align centre','Insert picture'],0],['Add an arrow pointing to the date.',['Shapes','Font size'],0],['Add a photo you took.',['Insert picture','Undo'],0]]),
+  BK(['Save','Print']),
+  F('C. Fill in.',['{{Save}} your poster often so you do not lose it.','Press {{Print}} to make a paper copy.'],1));
+ mo(47,'Using Pictures Safely',
+  CH('B. OK or not OK? Circle.',[['using a photo you took yourself',0],['copying a cartoon character from a website',1],['drawing your own picture',0],['adding a photo of a classmate without asking',1]],['OK','not OK']),
+  BK(['made','permission']),
+  F('C. Fill in.',['A picture belongs to the person who {{made}} it.','Ask for {{permission}} before using a photo of another person.'],1));
+ mo(48,'Steps to a Poster',
+  CH('B. True or false? Circle.',[['We make a sketch before using the computer.',0],['We print first and check the spelling later.',1],['Checking the date and place is important.',0],['A friend can look at it and tell us what to fix.',0]],TF),
+  WR('C. Write one thing to check before you print.',[L]));
+ mo(49,'Poster Maths',
+  WP('B. Work it out.',['A poster has 2 rows of pictures with 3 in each row. It has {{6}} pictures.','Colour printing costs Rs 25 a page. 4 posters cost Rs {{100}}.','The school needs 30 posters. 18 are ready. {{12}} more are needed.']),
+  CH('C. Will it fit across an A4 page (about 21 cm wide)? Circle.',[['a title 15 cm wide',['yes','no'],0],['a picture 25 cm wide',['yes','no'],1],['a title of 8 letters, each 3 cm wide',['yes','no'],1]]));
+ mo(50,'Plan My Poster',
+  CN(['check-mark-button','memo'],'Big title? · One clear picture? · Date, time and place? · Short slogan? · Easy-to-read colours? · Some empty space? · Spelling checked?','Poster checklist'),
+  WR('B. Show your poster to someone for 5 seconds. What did they remember?',[L]));
+ addPages(S,'Making a poster',[
+  pg('Making a Poster Warm-up ★','Start here if this topic is new. Look at a poster together first.','Know the main parts of a poster.',
+   CN(['framed-picture','memo'],'A <b>poster</b> shares one message. It has a big <b>title</b>, a clear <b>picture</b> and a few important <b>words</b>.','Posters'),
+   BK(['title','picture','date','colours']),
+   FP('A. Fill in.',[['memo','A big {{title}} at the top'],['framed-picture','A clear {{picture}}'],['spiral-calendar','The {{date}} and place'],['artist-palette','{{colours}} that are easy to read']],2),
+   CH('B. Circle the better one.',[['A title',['Clean Our Park!','a title with 30 words'],0],['Words',['big and clear','tiny and curly'],0],['Colours',['black on yellow','yellow on white'],0]]),
+   DR('Draw a tiny poster: a title and a picture',130)),
+  pg('Making a Poster Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about poster design.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Hassan says: "More words make a better poster."',1],['Noor says: "Light grey on white is hard to read."',0],['Ali says: "Any picture online is free to use."',1],['Maira says: "A poster for little children needs big pictures."',0]],YN),
+   WR('B. Rayan\'s poster says: "the school sports day is going to be held on the playground next week so please come along and bring water". Rewrite it as a short title and slogan.',['Title: ______________________','Slogan: ______________________']),
+   WP('C. Work it out.',['4 classes each make 5 posters. That is {{20}} posters.','Printing costs Rs 15 a page. Rs 90 prints {{6}} posters.']),
+   WR('D. Which is better for a road safety poster, red words on green or white words on dark blue? Why?',[L])),
+  pg('Topic Test: Making a Poster (1)','A grown-up reads the instructions and marks the test out of 22.','Check the parts of a poster and contrast.',
+   SC(22,11,18),
+   MA('1. Match the word to its meaning. (6 marks)',['title','picture','details','slogan','empty space','contrast'],['says what the poster is about','shows the message','date, time and place','a short line people remember','stops it looking crowded','how different two colours are']),
+   CH('2. Easy or hard to read? Circle. (6 marks)',[['red on pink',1],['black on yellow',0],['pale yellow on white',1],['white on dark green',0],['light grey on white',1],['dark blue on cream',0]],['easy to read','hard to read'])),
+  pg('Topic Test: Making a Poster (2)','Add up your marks from both pages.','Check tools, steps and planning.',
+   CH('3. True or false? Circle. (4 marks)',[['A title should be big and bold.',0],['We should use seven different fonts.',1],['Undo takes back the last change.',0],['We can use any photo of a classmate without asking.',1]],TF),
+   WP('4. Work it out. (3 marks)',['6 posters cost Rs 20 each. Total: Rs {{120}}.','A page is 21 cm wide with 2 cm margins on each side. {{17}} cm is left.','25 posters needed, 9 made. {{16}} more to make.']),
+   WR('5. Plan a poster for Clean Water Day. (3 marks)',['Title: ______________________','Slogan: ______________________','Picture: ______________________']),
+   HOW),
+  pg('Word Mat: Making a Poster','Keep this mat next to the computer. Read the words together.','Know words for making a poster.',
+   CN(['framed-picture','artist-palette'],'<b>purpose</b>: why we make it · <b>audience</b>: who reads it · <b>title</b> · <b>picture</b> · <b>details</b>: date, time, place · <b>slogan</b>: a short line to remember · <b>contrast</b>: how different two colours are','Poster words'),
+   CN(['laptop','computer-mouse'],'<b>text box</b> · <b>insert picture</b> · <b>shapes</b> · <b>font size</b> · <b>align centre</b> · <b>undo</b> · <b>save</b> · <b>print</b>','Computer tools'),
+   CN(['check-mark-button','memo'],'Big title? · One clear picture? · Date, time and place? · Short slogan? · Easy-to-read colours? · Some empty space? · Spelling checked?','Poster checklist'),
+   CY('Steps to a poster',[['thinking-face','plan'],['pencil','sketch'],['laptop','make'],['magnifying-glass-tilted-left','check'],['printer','print']]),
+   BK(['purpose','audience','title','slogan','details','font','contrast','text box','sketch','print']))]);
+});

@@ -6582,3 +6582,204 @@ DEPTH.push(({addPages})=>{const S='g2-computer';
    CY('Make a slide show',[['memo','plan on paper'],['desktop-computer','new slide'],['keyboard','title and words'],['framed-picture','picture'],['check-mark-button','save']]),
    BK(['slide','presentation','title','text box','picture','layout','font size','New slide','Save','Undo','slide show','audience']))]);
 });
+
+/* D116: Grade 2 ICT topics 13 to 15 (Block coding: sequences; Passwords and privacy; Using a tablet camera safely).
+   Old pages p51 to p80 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S="g2-computer";
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn("depth: page mismatch",S,n,title)};
+ const HOW=WR("How did I do? Write one thing you can do now.",["I can ______________________________."]);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L="______________________________________________";
+ const SN=["safe","not safe"],GN=["good","not good"],GC=["good care","bad care"],PF=["private","fine to share"],SW=["strong","weak"],TO=["trick","OK"];
+ const DIR=["up","down","left","right"];
+
+ /* ---- Topic 13: Block coding: sequences ---- */
+ mo(51,"What Is a Sequence?",
+  CN(["robot","footprints"],"A computer cannot guess what we mean. It does <b>exactly</b> what the code says, in the <b>order</b> it says. If two steps are swapped, the computer still follows them, and the result can go wrong.","Order matters"),
+  CH("B. Is each sequence in a sensible order? Circle yes or no.",[["wake up, brush teeth, eat breakfast",0],["put on shoes, then put on socks",1],["wash hands, then eat lunch",0],["get into bed, then put on pyjamas",1]],YN));
+ mo(52,"Everyday Sequences",
+  BK(["soil","seed","water","grow"]),
+  CY("C. Planting a seed. Use the box.",[["potted-plant","add {{soil}}"],["seedling","plant a {{seed}}"],["droplet","{{water}} it"],["sunflower","it will {{grow}}"]]),
+  F("D. Write 1 to 3 to make a sandwich.",["Eat the sandwich. {{3}}","Take two slices of bread. {{1}}","Spread butter and put them together. {{2}}"],1));
+ mo(53,"Coding Blocks",
+  CN(["puzzle-piece","robot"],"Coding blocks come in kinds. A <b>start</b> block begins the code. <b>Move</b> blocks make the sprite go or turn. <b>Talk</b> blocks show a speech bubble. A <b>stop</b> block ends the code.","Kinds of blocks"),
+  CH("B. What kind of block is it? Circle.",[["move 10 steps",["start","move","talk"],1],["when green flag clicked",["start","move","talk"],0],["say Hello",["start","move","talk"],2],["turn right",["start","move","talk"],1],["say Goodbye",["start","move","talk"],2]]),
+  F("C. Fill in.",["The first block in a code is a {{start}} block.","To make the cat go forward, use a {{move}} block."],1));
+ mo(55,"Which Way?",
+  {t:"map",rows:["robot:Start|cat:Cat|house:House","bus:Bus|star:Star|dog:Dog","books:Books|red-apple:Apple|trophy:Trophy"]},
+  F("B. Follow the arrows from Start. Where does the robot end?",["right, right: the {{House}}","down: the {{Bus}}","right, down: the {{Star}}","down, down, right, right: the {{Trophy}}"],1));
+ mo(56,"Find the Bug",
+  CN(["lady-beetle","magnifying-glass-tilted-left"],"To debug, we <b>run</b> the code, <b>look</b> for the step that goes wrong, <b>fix</b> it, then run it again to <b>check</b>.","Debugging"),
+  CH("B. More bugs. Circle the step that is wrong.",[["Wash hands: 1 wet hands, 2 dry hands, 3 add soap, 4 rub",["dry hands","rub"],0],["Go to school: 1 put on uniform, 2 pack bag, 3 go to sleep, 4 get in the van",["pack bag","go to sleep"],1],["Robot to the star: the star is 2 squares right. Code: right, left",["right","left"],1]]),
+  WR("C. Fix this code. Write the steps in the right order: eat, wash the plate, put food on the plate.",[L]));
+ mo(57,"Steps for a Sprite",
+  CN(["cat","desktop-computer"],"A <b>sprite</b> is a character on the screen that we code, like a cat, a robot or a ball. The <b>stage</b> is the background where the sprite moves.","Sprites"),
+  CH("B. True or false? Circle.",[["A sprite is a character we can code.",0],["The stage is where the sprite moves.",0],["This cat moves before the green flag is clicked.",1]],TF),
+  F("C. Fill in.",["The cat walks because of the {{move}} block.","Hi! comes from the {{say}} block."],1));
+ mo(58,"Repeat Blocks",
+  CN(["repeat-button","robot"],"A <b>repeat</b> block is also called a <b>loop</b>. It runs the blocks inside it again and again, as many times as the number says. Loops make code <b>shorter</b> and easier to read.","Loops"),
+  F("B. Write the repeat code.",["clap, clap, clap, clap = repeat {{4}} clap","turn, turn = repeat {{2}} turn","repeat 3 (jump) makes {{3}} jumps","repeat 5 (move 2 squares) moves {{10}} squares"],1),
+  CH("C. True or false? Circle.",[["A loop repeats steps.",0],["repeat 3 (clap) makes 6 claps.",1],["Loops make code shorter.",0]],TF));
+ mo(59,"Code Sums",
+  WP("More sums.",["A robot moves 5 squares right, then 3 squares back. It is {{2}} squares from the start.","repeat 3 (move 10 steps) moves the sprite {{30}} steps.","Ali wrote 12 blocks. 4 were bugs, so he deleted them. {{8}} blocks are left.","A sprite jumps 2 times in each loop. The loop repeats 5 times. That is {{10}} jumps."]),
+  CH("B. True or false? Circle.",[["repeat 4 (move 5 steps) moves 20 steps.",0],["3 move blocks of 10 steps go 13 steps.",1],["repeat 2 (jump 3 times) makes 6 jumps.",0]],TF));
+ mo(60,"Code a Path",
+  {t:"map",rows:["robot:Start|deciduous-tree:Tree|cat:Cat","house:House|soccer-ball:Ball|key:Key","dog:Dog|bus:Bus|star:Star"]},
+  F("B. Finish the arrow code from Start to the Star.",["right, right, down, {{down}}"],1));
+ addPages(S,"Block coding: sequences",[
+  pg("Coding Warm-up ★","Start here if this topic is new. Act out the steps together.","Know that a code is steps in order.",
+   CN(["robot","footprints"],"A <b>code</b> is a list of steps. A robot follows the steps <b>in order</b>, one by one.","Steps in order"),
+   CP("A. Which way does the arrow point? Circle.",[["up-arrow","Arrow",0],["right-arrow","Arrow",3],["down-arrow","Arrow",1],["left-arrow","Arrow",2]],DIR),
+   BK(["First","Next","Last"]),
+   F("B. Getting dressed. Use the words in the box.",["{{First}} put on your socks.","{{Next}} put on your shoes.","{{Last}} close the straps."],1),
+   F("C. Write 1, 2, 3.",["Drink the water. {{3}}","Take a glass. {{1}}","Fill it with water. {{2}}"],1),
+   DR("D. Draw a robot and an arrow for it to follow.",60)),
+  pg("Coding Challenge ★★★","Read each question on your own first. A grown-up can help.","Plan, check and shorten codes.",
+   CH("A. Spot the mistake. Is the child right? Circle yes or no.",[["Ali says: \"The order of blocks does not matter.\"",1],["Sana says: \"A bug is a mistake in code.\"",0],["Omar says: \"repeat 3 (move) is the same as move, move, move.\"",0],["Hira says: \"A turn block moves the robot one square.\"",1]],YN),
+   F("B. Make each code shorter with a loop.",["up, up, up, up = repeat {{4}} (up)","right, right, right, down = repeat {{3}} (right), then down","jump, clap, jump, clap = repeat {{2}} (jump, clap)"],1),
+   WR("C. A robot must go 2 squares right, then 2 squares down. Write its code with two loops.",[L]),
+   WP("D. Work it out.",["A loop repeats 4 times. Each time the cat moves 5 steps. It moves {{20}} steps.","A code has 10 blocks. A loop can replace 6 of them with 2 blocks. The new code has {{6}} blocks."])),
+  pg("Topic Test: Coding (1)","A grown-up reads the instructions and marks the test out of 20.","Check arrows, blocks and bugs.",
+   SC(20,10,16),
+   CP("1. Which way? Circle. (4 marks)",[["up-arrow","Arrow",0],["left-arrow","Arrow",2],["right-arrow","Arrow",3],["down-arrow","Arrow",1]],DIR),
+   MA("2. Match the block to what it does. (4 marks)",["when green flag clicked","move 10 steps","say Hello","repeat 3"],["starts the code","goes forward","shows a speech bubble","does the steps inside 3 times"]),
+   CH("3. Circle the bug. (2 marks)",[["Feed the fish: 1 open the food, 2 close the lid, 3 sprinkle the food",["close the lid","open the food"],0],["Call Nani: 1 dial the number, 2 say goodbye, 3 say hello",["say goodbye","dial the number"],0]]),
+   WR("What would you like to code a robot to do? (no marks)",[L])),
+  pg("Topic Test: Coding (2)","Add up your marks from both pages.","Check sequences, loops and coding words.",
+   F("4. Write 1 to 4 to put the steps in order. (4 marks)",["Eat the toast. {{4}}","Put bread in the toaster. {{1}}","Take the toast out. {{3}}","Wait for it to pop up. {{2}}"],1),
+   BK(["sequence","bug","loop","sprite"]),
+   F("5. Use the words in the box. (4 marks)",["Steps in order make a {{sequence}}.","A mistake in code is a {{bug}}.","A {{loop}} repeats steps.","A character we code is a {{sprite}}."],1),
+   WP("6. Work it out. (2 marks)",["repeat 5 (move 10 steps) moves {{50}} steps.","A code has 8 blocks. 2 are bugs. {{6}} blocks are fine."]),
+   HOW),
+  pg("Word Mat: Coding","Keep this mat next to the computer. Read the words together.","Know coding words.",
+   CN(["robot","puzzle-piece"],"<b>code</b>: steps for a computer · <b>sequence</b>: steps in order · <b>block</b>: one step we snap in · <b>sprite</b>: a character we code · <b>stage</b>: where it moves","Coding words"),
+   CN(["lady-beetle","magnifying-glass-tilted-left"],"<b>bug</b>: a mistake in code · <b>debug</b>: find and fix the bug · <b>run</b>: start the code · <b>loop</b> or <b>repeat</b>: do the steps again","Fixing and repeating"),
+   CN(["up-arrow","right-arrow","down-arrow","left-arrow"],"<b>up</b> · <b>down</b> · <b>left</b> · <b>right</b> · one arrow = one square · <b>turn</b> left or right to face a new way","Arrows"),
+   CY("Write a code",[["thinking-face","plan"],["puzzle-piece","snap blocks"],["triangular-flag","run"],["lady-beetle","find bugs"],["check-mark-button","fix and check"]]),
+   BK(["code","sequence","block","sprite","stage","bug","debug","run","loop","repeat","arrow","turn"]))]);
+
+ /* ---- Topic 14: Passwords and privacy ---- */
+ mo(61,"What Is a Password?",
+  CP("B. Does it need a password? Circle.",[["mobile-phone","Ammi's phone",0],["video-game","a game account",0],["envelope","an email account",0],["books","a library book",1],["laptop","a school computer",0]],["needs a password","no password"]),
+  WR("C. Why should a password be a secret? Write one reason.",[L]));
+ mo(62,"Strong or Weak?",
+  CH("B. More passwords. Circle strong or weak.",[["ali2017",1],["Rain!Mango8Kite",0],["qwerty",1],["Tea4Tiger?Moon",0]],SW),
+  WR("C. Make this weak password stronger: cat. Write a new idea. (Do not use it as your real password.)",[L]));
+ mo(63,"What Is Private?",
+  CP("B. Private or fine to share? Circle.",[["house","your home address",0],["soccer-ball","your favourite sport",1],["school","the name of your school",0],["mobile-phone","Abbu's phone number",0],["cat","your pet's favourite toy",1]],PF),
+  CH("C. True or false? Circle.",[["Your full name and school together are private.",0],["Your favourite colour is private.",1],["We ask a parent before sharing anything about us online.",0]],TF));
+ mo(64,"Keep It Locked",
+  CH("B. True or false? Circle.",[["We lock a tablet when we walk away.",0],["Logging out is only for grown-ups.",1],["A shared computer can remember your password.",0],["Updates help keep devices safe.",0]],TF));
+ mo(65,"Safe or Not Safe?",
+  CN(["shield","raised-hand"],"If a game, app or message asks for <b>private information</b>, we <b>stop</b>, do not type anything, and <b>tell a grown-up</b>. A trusted grown-up helps us decide what is safe.","Stop and tell"),
+  CH("B. Safe or not safe? Circle.",[["Choosing a cartoon picture instead of your photo for a game",0],["Typing your full name and school in a chat",1],["Logging out of a shared computer",0],["Clicking a link from someone you do not know",1]],SN),
+  WR("C. A game asks, \"How old are you and where do you live?\" What do you do?",[L]));
+ mo(66,"Make a Strong Password",
+  CH("B. Does it follow the recipe? Circle yes or no.",[["Kite7Rain!Moon",0],["sana",1],["Lemon!Train3Cloud",0],["12345678",1]],YN),
+  F("C. Fill in.",["A strong password is {{long}}.","It mixes letters, numbers and {{symbols}}.","We never use our name or {{birthday}}."],1));
+ mo(67,"Spot the Trick",
+  CN(["detective","warning"],"Trick messages often <b>rush</b> you (Quick! Today only!), offer a <b>prize</b>, or ask for a <b>password</b> or <b>private information</b>. When you see one, do not click. Show a grown-up.","Spotting tricks"),
+  CH("B. Trick or OK? Circle.",[["Hurry! Click here in 1 minute to win a free tablet!",TO,0],["Abbu: I will pick you up at 2 o'clock.",TO,1],["I am from the game. Tell me your password and I will give you gems.",TO,0]]),
+  WR("C. Write one clue that shows a message is a trick.",[L]));
+ mo(68,"Who Can Know?",
+  CN(["locked-with-key","busts-in-silhouette"],"Your password is for <b>you</b> and your <b>parents</b> only. Even a best friend should not know it. Real games and schools <b>never</b> ask for it in a message.","Password keepers"),
+  CP("B. If you forget your password, who can help? Circle yes or no.",[["woman","Ammi",0],["man","Abbu",0],["bust-in-silhouette","a stranger in a chat",1],["woman-teacher","your teacher, for a school computer",0],["video-game","a player in your game",1]],YN));
+ mo(69,"Password Sums",
+  WP("More sums.",["The words Sun, Kite and Mango have {{12}} letters.","A strong password needs 12 characters. Bilal has 7. He needs {{5}} more.","A family has 4 devices with 1 password each. That is {{4}} passwords.","A tablet locks for 5 minutes after wrong tries. It locked 3 times. That is {{15}} minutes."]),
+  CH("B. True or false? Circle.",[["Kite7! has 6 characters.",0],["A 4-letter password is strong.",1]],TF));
+ mo(70,"My Safety Rules",
+  CN(["shield","check-mark-button"],"Good rules: keep passwords <b>secret</b>, keep private information <b>private</b>, <b>log out</b> when you finish, and <b>tell</b> a grown-up if something feels wrong.","Safety rules"),
+  CH("B. Good rule or not? Circle.",[["Use the same easy password for everything.",1],["Lock the tablet when I leave it.",0],["Tell Ammi about strange messages.",0]],GN));
+ addPages(S,"Passwords and privacy",[
+  pg("Passwords Warm-up ★","Start here if this topic is new. Talk about secrets that keep us safe.","Know that a password is a secret that keeps things safe.",
+   CN(["locked-with-key","key"],"A <b>password</b> is a secret word that keeps your things safe, like a key for a lock.","Passwords"),
+   CP("A. Keep it secret or fine to share? Circle.",[["key","my password",0],["soccer-ball","my favourite game",1],["house","my home address",0],["red-apple","my favourite fruit",1]],["keep secret","fine to share"]),
+   BK(["secret","parents","lock"]),
+   F("B. Use the words in the box.",["My password is a {{secret}}.","Only my {{parents}} may know it.","I {{lock}} my tablet when I leave it."],1),
+   CH("C. Safe or not safe? Circle.",[["Telling Ammi about a strange message.",0],["Telling a friend my password.",1]],SN),
+   DR("D. Draw a lock and a key.",70)),
+  pg("Passwords Challenge ★★★","Read each question on your own first. A grown-up can help.","Explain strong passwords and spot tricks.",
+   CH("A. Spot the mistake. Is the child right? Circle yes or no.",[["Bilal says: \"My birthday is a strong password.\"",1],["Zara says: \"Long passwords with symbols are stronger.\"",0],["Saad says: \"A message that says Quick! can be a trick.\"",0],["Hira says: \"I should use the same password for everything.\"",1]],YN),
+   WR("B. Why is Sun!Kite7Rain stronger than sun? Give two reasons.",[L,L]),
+   WP("C. Work it out.",["A password needs 12 characters. Saad has 5 letters and 3 numbers. He needs {{4}} more.","A tablet gives 5 tries. Hina used 3 wrong tries. She has {{2}} tries left."]),
+   WR("D. A message says: \"You won a phone! Send your address.\" Write what you do and why.",[L,L])),
+  pg("Topic Test: Passwords (1)","A grown-up reads the instructions and marks the test out of 20.","Check strong passwords and private information.",
+   SC(20,10,16),
+   CH("1. Strong or weak? Circle. (4 marks)",[["1111",1],["Moon5!Tiger8Rain",0],["hina",1],["Kite?Lemon4Sun",0]],SW),
+   CP("2. Private or fine to share? Circle. (6 marks)",[["house","home address",0],["artist-palette","favourite colour",1],["mobile-phone","phone number",0],["key","password",0],["dog","favourite animal",1],["school","school name",0]],PF),
+   WR("What is one way you keep your tablet safe? (no marks)",[L])),
+  pg("Topic Test: Passwords (2)","Add up your marks from both pages.","Check tricks and safe habits.",
+   CH("3. Trick or OK? Circle. (4 marks)",[["Type your password to win coins!",TO,0],["Ammi: Please come down for lunch.",TO,1],["Quick! Click now for a free game!",TO,0],["Teacher: Bring your art book tomorrow.",TO,1]]),
+   BK(["long","lock","log out","tell"]),
+   F("4. Use the words in the box. (4 marks)",["A strong password is {{long}}.","I {{lock}} my tablet when I walk away.","I {{log out}} of a shared computer.","I {{tell}} a grown-up about strange messages."],1),
+   WP("5. Work it out. (2 marks)",["The words Sun, Kite and Rain have {{11}} letters.","A family has 3 tablets with 1 password each. That is {{3}} passwords."]),
+   HOW),
+  pg("Word Mat: Passwords","Keep this mat next to the computer. Read the words together.","Know words about passwords and privacy.",
+   CN(["locked-with-key","key"],"<b>password</b>: a secret word or code · <b>strong</b>: long, with letters, numbers and symbols · <b>weak</b>: short or easy to guess","Password words"),
+   CN(["house","mobile-phone","school"],"<b>private information</b>: home address · phone number · password · full name with school · birthday","Keep it private"),
+   CN(["laptop","shield","warning"],"<b>lock</b> the screen · <b>log out</b> when you finish · <b>update</b> with a grown-up · a <b>trick</b> message rushes you or offers a prize","Safe habits"),
+   CY("Make a strong password",[["thinking-face","three random words"],["input-numbers","add a number"],["red-exclamation-mark","add a symbol"],["check-mark-button","check it is long"]]),
+   BK(["password","secret","strong","weak","symbol","private","lock","log out","update","trick","stranger","tell"]))]);
+
+ /* ---- Topic 15: Using a tablet camera safely ---- */
+ mo(71,"The Tablet Camera",
+  CP("B. Photo or video? Circle.",[["framed-picture","a still picture of a flower",0],["video-camera","a clip of a cat playing",1],["birthday-cake","a picture of a cake",0],["soccer-ball","a moving clip of a football match",1]],["photo","video"]),
+  F("C. Fill in.",["A still picture is a {{photo}}.","A moving picture is a {{video}}.","Photos are saved in the {{gallery}}."],1));
+ mo(72,"Camera Words",
+  CN(["camera","framed-picture"],"<b>lens</b>: the small glass eye · <b>flash</b>: a bright light · <b>zoom</b>: makes things look closer · <b>gallery</b>: where photos are kept · <b>delete</b>: removes a photo","Camera words"),
+  CH("B. Which camera word? Circle.",[["It is dark. I need the",["flash","gallery"],0],["The bird is far away. I",["zoom in","delete"],0],["I want to see my old photos in the",["gallery","lens"],0],["This photo is blurry. I can",["delete it","flash it"],0]]));
+ mo(73,"Ask First",
+  WR("B. Write how you would ask your friend before taking a photo.",["\"May I ______________________________?\""]),
+  CH("C. Your friend says no. Is it right or wrong? Circle.",[["I take the photo anyway.",["right","wrong"],1],["I say OK and put the camera down.",["right","wrong"],0],["I take a photo of a tree instead.",["right","wrong"],0]]));
+ mo(74,"Safe or Not Safe?",
+  CN(["camera","shield"],"Before taking or sending a photo, ask: Does it show <b>where I live</b> or <b>go to school</b>? Is the person <b>happy</b> for me to take it? Has a <b>grown-up</b> said yes?","Three questions"),
+  CH("B. More choices. Circle.",[["Photographing your own block tower",0],["Sending a photo of yourself in uniform to a game friend",1],["Taking a photo of the moon with Abbu",0],["Filming a friend who is crying",1]],SN));
+ mo(75,"Take a Good Photo",
+  CH("B. True or false? Circle.",[["A dirty lens makes photos blurry.",0],["Shaky hands make clear photos.",1],["Good light helps a photo.",0],["We tap the screen to focus.",0]],TF));
+ mo(76,"Private Details",
+  CN(["magnifying-glass-tilted-left","framed-picture"],"Before sharing a photo, <b>zoom in</b> and look at the background. Check for names, numbers, school logos, street signs or a house number. If you see one, do not share it.","Check the background"),
+  CH("B. Is it fine to share with family? Circle yes or no.",[["a photo of your sandcastle at the beach",0],["a photo showing your house number",1],["a photo of a rainbow",0],["a photo of your report card with your name",1]],YN));
+ mo(77,"Who Can See It?",
+  CN(["globe-with-meridians","mobile-phone"],"When a photo is shared online, <b>other people</b> can save it, copy it or send it on. We cannot always get it back. So we think <b>before</b> we share, and ask a grown-up.","Think before you share"),
+  CP("B. Who can see our photos? Circle.",[["old-woman","Nani, with Ammi's help",0],["man","Abbu",0],["bust-in-silhouette","a stranger in a game",1],["girl","a cousin, with Ammi's help",0],["busts-in-silhouette","everyone online",1]],["OK with a grown-up","not OK"]));
+ mo(78,"Camera Care",
+  CN(["sponge","mobile-phone"],"Keep the tablet away from <b>water</b>, <b>sand</b> and <b>hot sun</b>. Wipe the lens with a <b>soft cloth</b>, not your fingers. Hold it with <b>two hands</b> and use a cover.","Camera care"),
+  CP("B. Good care or bad care? Circle.",[["sponge","Wiping the lens with a soft cloth",0],["beach-with-umbrella","Leaving the tablet in the sand",1],["droplet","Taking photos in the rain with no cover",1],["raised-hand","Holding it with two hands",0],["sun","Leaving it in a hot car",1]],GC));
+ mo(79,"Camera Sums",
+  WP("More sums.",["Sana took 7 photos on Monday and 9 on Tuesday. That is {{16}} photos.","A video is 10 seconds long. Omar made 5 videos. That is {{50}} seconds.","There are 18 photos. Hira deletes 6 blurry ones. {{12}} are left.","24 children take 2 photos each. That is {{48}} photos."]),
+  CH("B. True or false? Circle.",[["3 photos and 4 photos make 7 photos.",0],["20 photos take away 5 leaves 14.",1]],TF));
+ mo(80,"My Photo Rules",
+  CN(["camera","check-mark-button"],"My camera rules: <b>ask</b> before a photo of a person, <b>check</b> the background, ask a grown-up <b>before sharing</b>, and <b>look after</b> the tablet.","Photo rules"),
+  CH("B. Good rule or not? Circle.",[["Ask before filming a friend.",0],["Share photos with anyone who asks.",1],["Check photos for private details.",0]],GN));
+ addPages(S,"Using a tablet camera safely",[
+  pg("Camera Warm-up ★","Start here if this topic is new. Look at the tablet camera together.","Know what a tablet camera does and to ask first.",
+   CN(["camera","mobile-phone"],"A tablet <b>camera</b> takes <b>photos</b> and <b>videos</b>. We always <b>ask first</b>.","Cameras"),
+   BK(["photo","video","lens","flash"]),
+   FP("A. Name it. Use the box.",[["framed-picture","a {{photo}}"],["video-camera","a {{video}}"],["camera","the {{lens}}"],["camera-with-flash","the {{flash}}"]],2),
+   CH("B. Do I need to ask first? Circle yes or no.",[["Taking a photo of my friend",0],["Taking a photo of my own toy",1]],YN),
+   CH("C. Safe or not safe? Circle.",[["Taking a photo of a flower with Ammi.",0],["Sending my photo to a stranger.",1]],SN),
+   DR("D. Draw something you would like to photograph.",75)),
+  pg("Camera Challenge ★★★","Read each question on your own first. A grown-up can help.","Make safe choices with photos and explain them.",
+   CH("A. Spot the mistake. Is the child right? Circle yes or no.",[["Omar says: \"If my friend says no, I can still take the photo.\"",1],["Sana says: \"I check the background before I share.\"",0],["Bilal says: \"A deleted photo is gone from everyone's phones.\"",1],["Zara says: \"A shared photo can be copied.\"",0]],YN),
+   WR("B. A photo shows you in front of your house, and the house number is clear. Write two ways to make it safe.",[L,L]),
+   WP("C. Work it out.",["The gallery holds 50 photos. Hira has 42. She can take {{8}} more.","Saad takes 4 photos at each of 6 places on a trip. That is {{24}} photos.","A video lasts 30 seconds. Omar cuts 12 seconds. It now lasts {{18}} seconds."]),
+   WR("D. Why should we ask a grown-up before sharing a photo?",[L])),
+  pg("Topic Test: Camera (1)","A grown-up reads the instructions and marks the test out of 20.","Check camera words and safe photos.",
+   SC(20,10,16),
+   BK(["lens","flash","zoom","gallery","delete"]),
+   FP("1. Name it. Use the box. (5 marks)",[["camera","the {{lens}}"],["camera-with-flash","the {{flash}}"],["magnifying-glass-tilted-left","{{zoom}} in"],["framed-picture","the {{gallery}}"],["wastebasket","{{delete}} a photo"]],2),
+   CP("2. Safe or not safe? Circle. (5 marks)",[["sunflower","A photo of a flower",0],["house","My house number, shared online",1],["cat","A video of my cat with Abbu",0],["school","My school badge in a shared photo",1],["bust-in-silhouette","Sending a photo to a stranger",1]],SN),
+   NO("Well done! Turn over for page 2.")),
+  pg("Topic Test: Camera (2)","Add up your marks from both pages.","Check camera rules and care.",
+   CH("3. True or false? Circle. (4 marks)",[["We ask before taking a photo of a person.",0],["A dirty lens gives clear photos.",1],["Shared photos can be copied.",0],["We hold the tablet with one finger.",1]],TF),
+   F("4. Write 1 to 4 for a clear photo. (4 marks)",["Press the button. {{4}}","Clean the lens. {{1}}","Tap the screen to focus. {{3}}","Hold the tablet still. {{2}}"],1),
+   WP("5. Work it out. (2 marks)",["Ali took 9 photos and deleted 3. {{6}} are left.","4 children take 5 photos each. That is {{20}} photos."]),
+   HOW),
+  pg("Word Mat: Camera","Keep this mat next to the tablet. Read the words together.","Know camera words and rules.",
+   CN(["camera","camera-with-flash","framed-picture"],"<b>photo</b>: a still picture · <b>video</b>: a moving picture · <b>lens</b> · <b>flash</b> · <b>zoom</b> · <b>gallery</b> · <b>delete</b>","Camera words"),
+   CN(["raised-hand","magnifying-glass-tilted-left","shield"],"<b>Ask first</b> before a photo of a person · <b>check</b> the background for private details · ask a grown-up <b>before sharing</b>","Photo rules"),
+   CN(["sponge","droplet","sun"],"Wipe the lens with a <b>soft cloth</b> · keep away from <b>water</b>, <b>sand</b> and <b>hot sun</b> · hold with <b>two hands</b>","Camera care"),
+   CY("A clear photo",[["sponge","clean the lens"],["raised-hand","hold still"],["light-bulb","good light"],["magnifying-glass-tilted-left","tap to focus"],["camera","press"]]),
+   BK(["photo","video","lens","flash","zoom","gallery","delete","focus","ask first","private","share","background"]))]);
+});

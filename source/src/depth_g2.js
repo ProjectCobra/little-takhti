@@ -5236,3 +5236,173 @@ DEPTH.push(({addPages})=>{const S='g2-history';
    BK(['past','history','source','artefact','historian','archaeologist','layer','museum','timeline','century']),
    DR('Draw your own timeline with 3 events.',150))]);
 });
+
+/* D101: Grade 2 Geography topics 1 to 4. Old pages p1 to p12 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-geography';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+
+ /* ---- Topic 1: Maps and directions ---- */
+ mo(1,'North, South, East, West',
+  CN(['compass','sunrise','sunset'],'A <b>compass</b> shows the four main directions: <b>north</b>, <b>east</b>, <b>south</b> and <b>west</b>. On most maps, north is at the <b>top</b>. The sun rises in the east and sets in the west, so if you face the sunrise, north is on your <b>left</b>.','The compass'),
+  CH('B. Circle.',[['On a map, north is at the',['top','bottom'],0],['On a map, south is at the',['top','bottom'],1],['If you face north, south is',['behind you','in front of you'],0],['If you face east, west is',['in front of you','behind you'],1]]),
+  F('C. Write the direction.',['N = {{north}}','S = {{south}}','E = {{east}}','W = {{west}}'],4));
+ mo(2,'Map Key',
+  CN(['world-map','round-pushpin','memo'],'A <b>map</b> is a drawing of a place seen from above. Mapmakers use small pictures called <b>symbols</b> to show roads, rivers, schools and more. The <b>key</b> is a box on the map that tells us what each symbol means.','Symbols and keys'),
+  CH('B. Which symbol would you use? Circle.',[['a river',['a wavy blue line','a red cross'],0],['a forest',['a black square','green trees'],1],['a railway',['a line with small cross marks','a yellow circle'],0],['a mosque',['a wavy line','a dome shape'],1]]),
+  WR('C. Make up a symbol for a cricket ground. Describe it.',[L]));
+ mo(3,'Draw a Map',
+  CN(['bird','house','world-map'],'A map shows a place from <b>above</b>, the way a bird sees it when it flies overhead. We call this a <b>bird\'s-eye view</b>. From above, a bed looks like a rectangle and a round table looks like a circle.','Bird\'s-eye view'),
+  CH('B. What does it look like from above? Circle.',[['a bed',['a rectangle','a triangle'],0],['a round table',['a star','a circle'],1]]));
+ addPages(S,'Maps and directions',[
+  pg('Maps and Directions Warm-up ★','Start here if this topic is new. Stand up and point to each direction.','Say the four directions and read a simple map.',
+   CN(['compass','world-map'],'There are four main <b>directions</b>: <b>north</b>, <b>south</b>, <b>east</b> and <b>west</b>. On a map, <b>north</b> is at the top and <b>south</b> is at the bottom.','Four directions'),
+   {t:"map",rows:["deciduous-tree:Tree|bird:Bird|rock:Rock","cat:Cat|house:My home|dog:Dog","bicycle:Bike|soccer-ball:Ball|sunflower:Flower"]},
+   CH('A. Use the map. Circle.',[['The bird is ... of my home.',['north','south'],0],['The ball is ... of my home.',['north','south'],1],['The dog is ... of my home.',['east','west'],0],['The cat is ... of my home.',['east','west'],1]])),
+  pg('Maps and Directions Challenge ★★★','Read each question on your own first. A grown-up can help.','Use the eight points of the compass and explain how maps help us.',
+   CN(['compass'],'Between the four main directions are four more: <b>north-east</b> (NE), <b>south-east</b> (SE), <b>south-west</b> (SW) and <b>north-west</b> (NW). Together they make the <b>eight points</b> of the compass.','Eight points'),
+   CH('A. True or false? Circle.',[['North-east is between north and east.',0],['The opposite of north-west is south-east.',0],['The sun rises in the west.',1],['If you face north, east is on your right.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "If I turn around, north turns around too."',1],['Hina says: "The key tells us what the symbols mean."',0],['Omar says: "The opposite of south-west is north-east."',0]],YN),
+   F('C. Write the opposite direction.',['north and {{south}}','east and {{west}}','north-east and {{south-west}}','south-east and {{north-west}}'],2),
+   WR('D. Your friend is lost in a big park. Write two ways a map could help.',[L,L])),
+  pg('Topic Test: Maps and Directions (1)','A grown-up reads the instructions and marks the test out of 20.','Check directions, keys and symbols.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['On most maps, north is at the top.',0],['The sun sets in the east.',1],['A key tells us what symbols mean.',0],['A map shows a place from above.',0],['The opposite of east is north.',1]],TF),
+   BK(['compass','symbol','key','bird\'s-eye','south']),
+   F('2. Use the words in the box. (5 marks)',['A {{compass}} shows directions.','The opposite of north is {{south}}.','A small picture on a map is a {{symbol}}.','The {{key}} explains the symbols.','A view from above is a {{bird\'s-eye}} view.'],1)),
+  pg('Topic Test: Maps and Directions (2)','Add up your marks from both pages. North is at the top of the map.','Check reading a map and its key.',
+   {t:"map",rows:["mosque:Mosque|school:School|hospital:Hospital","national-park:Park|house:My home|convenience-store:Shop","post-office:Post office|bus-stop:Bus stop|bread:Bakery"]},
+   F('3. Use the map. Write north, south, east or west. (6 marks)',['The School is {{north}} of my home.','The Bus stop is {{south}} of my home.','The Shop is {{east}} of my home.','The Park is {{west}} of my home.','The Mosque is {{west}} of the School.','The Bakery is {{east}} of the Bus stop.'],2),
+   F('4. Which corner is it in? (4 marks)',['Mosque: {{north-west}}','Hospital: {{north-east}}','Post office: {{south-west}}','Bakery: {{south-east}}'],2),
+   HOW),
+  pg('Word Mat: Maps and Directions','Keep this mat on the table. Read the words together.','Know the key words for maps and directions.',
+   CN(['compass','sunrise','sunset'],'<b>N</b> north · <b>E</b> east · <b>S</b> south · <b>W</b> west · the sun rises in the <b>east</b> and sets in the <b>west</b>','Directions'),
+   CN(['world-map','round-pushpin','bird'],'<b>map</b>: a drawing of a place from above · <b>symbol</b>: a small picture on a map · <b>key</b>: explains the symbols · <b>bird\'s-eye view</b>: looking down from above','Maps'),
+   NO('Eight points, going clockwise: N, NE, E, SE, S, SW, W, NW. Remember N, E, S, W with: <b>Naughty Elephants Squirt Water</b>.'),
+   BK(['north','south','east','west','compass','map','key','symbol','direction','bird\'s-eye view']),
+   DR('Draw a compass rose with all eight points.',150))]);
+
+ /* ---- Topic 2: Continents and oceans ---- */
+ mo(4,'Seven Continents',
+  CN(['globe-showing-asia-australia','globe-showing-europe-africa','globe-showing-americas'],'The Earth has seven big pieces of land called <b>continents</b>. From biggest to smallest they are <b>Asia</b>, <b>Africa</b>, <b>North America</b>, <b>South America</b>, <b>Antarctica</b>, <b>Europe</b> and <b>Australia</b>. Pakistan is in <b>Asia</b>.','Continents'),
+  MA('B. Match the country to its continent.',['Pakistan','Egypt','Brazil','Canada'],['Asia','Africa','South America','North America']),
+  CH('C. True or false? Circle.',[['Australia is the smallest continent.',0],['Antarctica is the hottest continent.',1]],TF));
+ mo(5,'Five Oceans',
+  CN(['water-wave','spouting-whale','ship'],'An <b>ocean</b> is a huge area of salty water. There are five: the <b>Pacific</b> (the biggest), <b>Atlantic</b>, <b>Indian</b>, <b>Southern</b> and <b>Arctic</b> (the smallest). Water covers about <b>seven</b> out of every ten parts of the Earth.','Oceans'),
+  F('B. Fill in.',['The smallest ocean is the {{Arctic}} Ocean.','The Arabian Sea is part of the {{Indian}} Ocean.','The ocean around Antarctica is the {{Southern}} Ocean.'],1));
+ mo(6,'Animals Around the World',
+  CN(['polar-bear','camel','monkey','parrot'],'Animals live where they find the right <b>food</b> and <b>weather</b>. Thick fur keeps <b>polar bears</b> warm near the icy Arctic. <b>Camels</b> can walk for days across hot deserts. <b>Monkeys</b> and <b>parrots</b> live in warm, wet <b>rainforests</b>.','Animal homes'),
+  FP('B. Fill in.',[['giraffe','Giraffes eat leaves from tall trees in {{Africa}}.'],['tiger','Tigers hunt in the forests of {{Asia}}.'],['spouting-whale','Blue whales swim in the {{oceans}}.'],['eagle','The bald eagle lives in North {{America}}.']],2),
+  WR('C. Choose one animal. Why does it live where it does?',[L]));
+ addPages(S,'Continents and oceans',[
+  pg('Continents and Oceans Warm-up ★','Start here if this topic is new. Spin a globe or look at a world map.','Say what a continent and an ocean are.',
+   CN(['globe-showing-asia-australia','water-wave'],'Our Earth is shaped like a ball. The big pieces of <b>land</b> are called <b>continents</b>. The big areas of <b>water</b> are called <b>oceans</b>. There are <b>7</b> continents and <b>5</b> oceans.','Land and water'),
+   CP('A. Land or water? Circle.',[['mountain','a mountain',0],['water-wave','an ocean',1],['desert','a desert',0],['spouting-whale','where whales swim',1],['national-park','a forest',0],['sailboat','a sea',1]],['land','water']),
+   BK(['seven','five','Asia','Pacific']),
+   F('B. Use the words in the box.',['There are {{seven}} continents.','There are {{five}} oceans.','Pakistan is in {{Asia}}.','The biggest ocean is the {{Pacific}}.'],1),
+   DR('C. Draw the Earth. Colour the land green and the water blue.',35)),
+  pg('Continents and Oceans Challenge ★★★','Read each question on your own first. A grown-up can help.','Compare continents and oceans and explain your thinking.',
+   CH('A. True or false? Circle.',[['Asia is the biggest continent.',0],['Europe is bigger than Africa.',1],['The Pacific is bigger than the Arctic.',0],['Antarctica is covered in ice.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "Pakistan is a continent."',1],['Bilal says: "The Indian Ocean is south of Pakistan."',0],['Zara says: "Penguins live at the North Pole."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Asia','Africa','Pacific'],2],['',['Atlantic','Europe','Arctic'],1],['',['Pakistan','China','Antarctica'],2]]),
+   WP('D. Solve.',['There are 7 continents and 5 oceans. That makes {{12}} in all.','A ship sailed on 2 oceans in May and 3 in June. It sailed on {{5}} oceans.'])),
+  pg('Topic Test: Continents and Oceans (1)','A grown-up reads the instructions and marks the test out of 20.','Check the continents and oceans.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['There are seven continents.',0],['Pakistan is in Africa.',1],['The Pacific is the biggest ocean.',0],['Antarctica is very cold.',0],['An ocean is a big piece of land.',1]],TF),
+   BK(['Asia','Australia','Arctic','Indian','Africa']),
+   F('2. Use the words in the box. (5 marks)',['The biggest continent is {{Asia}}.','The smallest continent is {{Australia}}.','The smallest ocean is the {{Arctic}} Ocean.','The ocean south of Pakistan is the {{Indian}} Ocean.','Lions and giraffes live in {{Africa}}.'],1)),
+  pg('Topic Test: Continents and Oceans (2)','Add up your marks from both pages.','Check animals, continents and oceans.',
+   MA('3. Match the animal to its home. (4 marks)',['kangaroo','penguin','panda','llama'],['Australia','Antarctica','Asia','South America']),
+   SO('4. Continent or ocean? Sort. (4 marks)',['continent','ocean'],['Europe','Atlantic','South America','Southern'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['Sara has been to 2 continents. There are 7. She has {{5}} more to visit.','A whale swam in 3 oceans. There are {{2}} oceans it has not swum in.']),
+   WR('Name one continent and one ocean you know well.',[L]),
+   HOW),
+  pg('Word Mat: Continents and Oceans','Keep this mat on the table. Read the words together.','Know the names of the continents and oceans.',
+   CN(['globe-showing-asia-australia','globe-showing-europe-africa','globe-showing-americas'],'<b>7 continents</b>, biggest to smallest: Asia, Africa, North America, South America, Antarctica, Europe, Australia','Continents'),
+   CN(['water-wave','spouting-whale','ship'],'<b>5 oceans</b>: Pacific, Atlantic, Indian, Southern, Arctic · the <b>Arabian Sea</b> by Karachi is part of the Indian Ocean','Oceans'),
+   NO('<b>globe</b>: a round model of the Earth · <b>world map</b>: a flat picture of the Earth · <b>equator</b>: an imaginary line round the middle of the Earth, where it is hot'),
+   BK(['continent','ocean','Asia','Africa','Europe','Antarctica','Pacific','Atlantic','globe','equator']),
+   DR('Draw one animal and write the continent it lives on.',170))]);
+
+ /* ---- Topic 3: Provinces of Pakistan ---- */
+ mo(7,'Our Provinces',
+  CN(['world-map','mountain','water-wave'],'Pakistan has four <b>provinces</b>: <b>Punjab</b>, <b>Sindh</b>, <b>Khyber Pakhtunkhwa</b> and <b>Balochistan</b>. Each has its own capital city. <b>Gilgit-Baltistan</b> in the far north has very high mountains, and <b>Islamabad</b> is the capital of the whole country.','Parts of Pakistan'),
+  MA('B. Match the place to its province.',['Multan','Hyderabad','Swat','Gwadar'],['Punjab','Sindh','Khyber Pakhtunkhwa','Balochistan']));
+ mo(8,'Pakistan Facts',
+  CN(['snow-capped-mountain','water-wave','desert'],'Pakistan has many kinds of land. In the <b>north</b> are high, snowy mountains like <b>K2</b>, the second highest mountain in the world. The <b>Indus River</b> flows from the north all the way south to the <b>Arabian Sea</b>. The <b>Thar Desert</b> is in Sindh, and Balochistan has dry hills and a long coast.','The land of Pakistan'),
+  FP('B. Fill in.',[['snow-capped-mountain','{{K2}} is the highest mountain in Pakistan.'],['water-wave','The longest river is the {{Indus}}.'],['desert','The {{Thar}} Desert is in Sindh.'],['ship','{{Gwadar}} is a port in Balochistan.']],2),
+  CH('C. True or false? Circle.',[['Punjab has the most people.',0],['Balochistan has no coast.',1],['The Indus flows into the Arabian Sea.',0]],TF));
+ mo(9,'Map of Pakistan',
+  CN(['compass','world-map'],'On a map of Pakistan, <b>Gilgit-Baltistan</b> is in the far <b>north</b> and <b>Khyber Pakhtunkhwa</b> is in the <b>north-west</b>. <b>Punjab</b> is in the <b>east</b>, <b>Balochistan</b> is in the <b>west</b> and <b>Sindh</b> is in the <b>south</b>, next to the sea.','Where is each province?'),
+  CH('B. Circle.',[['Sindh is in the',['north','south'],1],['Balochistan is in the',['east','west'],1]]));
+ addPages(S,'Provinces of Pakistan',[
+  pg('Provinces of Pakistan Warm-up ★','Start here if this topic is new. Look at a map of Pakistan together.','Name the four provinces of Pakistan.',
+   CN(['world-map','house'],'Pakistan is our country. It is made of parts called <b>provinces</b>. There are four: <b>Punjab</b>, <b>Sindh</b>, <b>Khyber Pakhtunkhwa</b> and <b>Balochistan</b>.','Our country'),
+   BK(['Punjab','Sindh','Khyber Pakhtunkhwa','Balochistan']),
+   F('A. Use the words in the box.',['Lahore is in {{Punjab}}.','Karachi is in {{Sindh}}.','Peshawar is in {{Khyber Pakhtunkhwa}}.','Quetta is in {{Balochistan}}.'],1),
+   CP('B. Is it in Pakistan? Circle yes or no.',[['snow-capped-mountain','K2',0],['water-wave','the Indus River',0],['kangaroo','wild kangaroos',1],['mosque','Badshahi Mosque',0],['camel','camels in the Thar',0],['penguin','wild penguins',1]],YN)),
+  pg('Provinces of Pakistan Challenge ★★★','Read each question on your own first. A grown-up can help.','Compare the provinces and explain your thinking.',
+   CH('A. True or false? Circle.',[['Balochistan is the biggest province by area.',0],['Sindh has more people than Punjab.',1],['Gilgit-Baltistan has some of the highest mountains in the world.',0],['Islamabad is in Sindh.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Quetta is the capital of Punjab."',1],['Hina says: "The Indus flows from the mountains to the sea."',0],['Omar says: "Karachi is next to the sea."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Lahore','Multan','Quetta'],2],['',['Punjab','Sindh','Karachi'],2]]),
+   WP('D. Solve.',['Pakistan has 4 provinces. Ali has visited 3. He has {{1}} left to visit.','A bus drove 120 km on Monday and 80 km on Tuesday. It drove {{200}} km.'])),
+  pg('Topic Test: Provinces of Pakistan (1)','A grown-up reads the instructions and marks the test out of 20.','Check the provinces and their capitals.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Pakistan has four provinces.',0],['Peshawar is the capital of Sindh.',1],['Balochistan has a sea coast.',0],['K2 is in Gilgit-Baltistan.',0],['Punjab is the smallest province.',1]],TF),
+   BK(['Lahore','Karachi','Peshawar','Quetta','Islamabad']),
+   F('2. Write the capital. Use the words in the box. (5 marks)',['Punjab: {{Lahore}}','Sindh: {{Karachi}}','Khyber Pakhtunkhwa: {{Peshawar}}','Balochistan: {{Quetta}}','Pakistan: {{Islamabad}}'],1)),
+  pg('Topic Test: Provinces of Pakistan (2)','Add up your marks from both pages.','Check the land of Pakistan.',
+   MA('3. Match. (4 marks)',['K2','Indus','Thar','Gwadar'],['a high mountain','a long river','a desert','a port']),
+   SO('4. North or south? Sort. (4 marks)',['north','south'],['Gilgit-Baltistan','Sindh','Swat','Karachi'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['Ali saw 3 forts in Punjab and 4 in Sindh. He saw {{7}} forts.','Sara coloured 2 provinces green and 2 yellow. She coloured {{4}} provinces.']),
+   HOW),
+  pg('Word Mat: Provinces of Pakistan','Keep this mat on the table. Read the words together.','Know the provinces, capitals and land of Pakistan.',
+   CN(['world-map','classical-building'],'<b>Punjab</b>: Lahore · <b>Sindh</b>: Karachi · <b>Khyber Pakhtunkhwa</b>: Peshawar · <b>Balochistan</b>: Quetta · <b>Islamabad</b>: capital of Pakistan','Provinces and capitals'),
+   CN(['snow-capped-mountain','water-wave','desert'],'<b>K2</b>: highest mountain in Pakistan · <b>Indus</b>: longest river · <b>Thar</b>: a desert in Sindh · <b>Arabian Sea</b>: the sea to the south','Land and water'),
+   NO('Pakistan also has <b>Gilgit-Baltistan</b> (capital Gilgit) and <b>Azad Jammu and Kashmir</b> (capital Muzaffarabad). <b>Balochistan</b> is the biggest province and <b>Punjab</b> has the most people.'),
+   BK(['province','capital','Punjab','Sindh','Khyber Pakhtunkhwa','Balochistan','K2','Indus','desert','coast']),
+   DR('Draw a mountain, a river and a desert.',145))]);
+
+ /* ---- Topic 4: Cities and landmarks ---- */
+ mo(10,'Which City?',
+  CN(['mosque','castle','classical-building'],'A <b>landmark</b> is a famous building or place that helps people know where they are. <b>Faisal Mosque</b> sits below the Margalla Hills in Islamabad. <b>Badshahi Mosque</b> and <b>Lahore Fort</b> are in Lahore. <b>Mazar-e-Quaid</b>, where Quaid-e-Azam is buried, is in Karachi.','Landmarks'),
+  FP('B. Fill in.',[['mosque','{{Faisal}} Mosque is in Islamabad.'],['castle','Lahore {{Fort}} is next to Badshahi Mosque.'],['classical-building','Mazar-e-{{Quaid}} is in Karachi.'],['triangular-flag','Minar-e-{{Pakistan}} is in Lahore.']],2));
+ mo(11,'Capital Cities',
+  CN(['classical-building','office-building'],'A <b>capital</b> is the city where the country\'s leaders meet and make decisions. <b>Karachi</b> was Pakistan\'s first capital. In the 1960s the capital moved to the new city of <b>Islamabad</b>. Each province also has its own capital.','What is a capital?'),
+  CH('B. Circle.',[['Pakistan\'s first capital was',['Karachi','Quetta'],0],['Today the capital is',['Lahore','Islamabad'],1],['Parliament House is in',['Islamabad','Peshawar'],0]]),
+  WR('C. What is the capital of your province?',[L]));
+ mo(12,'Port City',
+  CN(['ship','anchor','cityscape'],'A <b>port</b> is a place where ships load and unload goods. <b>Karachi</b> is Pakistan\'s biggest city and its busiest port, on the <b>Arabian Sea</b>. <b>Gwadar</b> in Balochistan is a newer port. Ships bring in oil and machines, and carry out rice, cotton cloth and fruit.','Port cities'),
+  MA('B. Match the city to what it is known for.',['Sialkot','Faisalabad','Multan','Murree'],['footballs and sports goods','cloth mills','mangoes and old shrines','cool hills and snow'])
+  );
+ addPages(S,'Cities and landmarks',[
+  pg('Cities and Landmarks Warm-up ★','Start here if this topic is new. Talk about a city you have visited.','Say what a city is and name some cities of Pakistan.',
+   CN(['cityscape','mosque'],'A <b>city</b> is a big town with lots of people, roads and buildings. Pakistan has many cities. <b>Karachi</b> is the biggest. <b>Islamabad</b> is the capital.','Cities'),
+   CP('A. City or village? Circle.',[['office-building','tall office buildings',0],['tractor','fields and tractors',1],['bus','busy buses',0],['hut','a few small homes',1],['motorway','big roads',0],['cow','cows in a field',1]],['city','village']),
+   BK(['Karachi','Islamabad','Lahore','sea']),
+   F('B. Use the words in the box.',['The biggest city is {{Karachi}}.','The capital is {{Islamabad}}.','Badshahi Mosque is in {{Lahore}}.','Karachi is next to the {{sea}}.'],1),
+   DR('C. Draw a famous building in your city.',40)),
+  pg('Cities and Landmarks Challenge ★★★','Read each question on your own first. A grown-up can help.','Use facts about cities to reason and solve problems.',
+   CH('A. True or false? Circle.',[['Karachi was Pakistan\'s first capital.',0],['Faisal Mosque is in Lahore.',1],['Gwadar is a port in Balochistan.',0],['Sialkot is famous for making footballs.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "Mazar-e-Quaid is in Islamabad."',1],['Bilal says: "Lahore is called the city of gardens."',0],['Zara says: "Quetta is the capital of Balochistan."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Lahore','Multan','Gwadar'],2],['',['Faisal Mosque','Badshahi Mosque','K2'],2]]),
+   WP('D. Solve.',['A museum opens at 9 o\'clock and closes at 5 o\'clock. It is open for {{8}} hours.'])),
+  pg('Topic Test: Cities and Landmarks (1)','A grown-up reads the instructions and marks the test out of 20.','Check cities, capitals and landmarks.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Islamabad is the capital of Pakistan.',0],['Mazar-e-Quaid is in Karachi.',0],['Karachi is a small village.',1],['Badshahi Mosque is in Lahore.',0],['Quetta is next to the sea.',1]],TF),
+   BK(['Peshawar','Quetta','port','landmark','Faisal']),
+   F('2. Use the words in the box. (5 marks)',['A famous building or place is a {{landmark}}.','A {{port}} is where ships load goods.','{{Faisal}} Mosque is in Islamabad.','Qissa Khwani Bazaar is in {{Peshawar}}.','{{Quetta}} is the capital of Balochistan.'],1)),
+  pg('Topic Test: Cities and Landmarks (2)','Add up your marks from both pages.','Check landmarks and port cities.',
+   MA('3. Match the landmark to its city. (4 marks)',['Minar-e-Pakistan','Mazar-e-Quaid','Faisal Mosque','Ziarat Residency'],['Lahore','Karachi','Islamabad','Ziarat']),
+   SO('4. Port or not a port? Sort. (4 marks)',['port','not a port'],['Karachi','Islamabad','Gwadar','Quetta'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['A tour bus visited 4 landmarks in Lahore and 3 in Islamabad. It visited {{7}} landmarks.','A ship had 40 boxes. It unloaded 15. {{25}} boxes were left.']),
+   HOW),
+  pg('Word Mat: Cities and Landmarks','Keep this mat on the table. Read the words together.','Know the key words and famous places of Pakistan\'s cities.',
+   CN(['cityscape','ship','anchor'],'<b>city</b>: a big town · <b>capital</b>: where leaders meet · <b>port</b>: where ships load and unload · <b>landmark</b>: a famous place','City words'),
+   CN(['mosque','castle','classical-building'],'<b>Islamabad</b>: Faisal Mosque · <b>Lahore</b>: Badshahi Mosque, Lahore Fort, Minar-e-Pakistan · <b>Karachi</b>: Mazar-e-Quaid · <b>Peshawar</b>: Qissa Khwani Bazaar · <b>Ziarat</b>: Ziarat Residency','Landmarks'),
+   NO('<b>Sialkot</b>: footballs · <b>Faisalabad</b>: cloth mills · <b>Multan</b>: mangoes · <b>Murree</b>: cool hills · <b>Gwadar</b>: a new port'),
+   BK(['city','capital','port','landmark','mosque','fort','museum','bazaar','harbour','monument']),
+   DR('Draw a postcard of your favourite landmark.',150))]);
+});

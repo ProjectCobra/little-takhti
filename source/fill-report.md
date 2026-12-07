@@ -705,87 +705,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.35 Coding with arrows / Robot Sums
 - p80 0.44 Coding with arrows / My Robot Game
 
-## g2-geography (79 pages)
-- p1 0.25 Maps and directions / North, South, East, West
-- p2 0.30 Maps and directions / Map Key
-- p3 0.50 Maps and directions / Draw a Map
-- p4 0.30 Continents and oceans / Seven Continents
-- p5 0.43 Continents and oceans / Five Oceans
-- p6 0.30 Continents and oceans / Animals Around the World
-- p7 0.42 Provinces of Pakistan / Our Provinces
-- p8 0.20 Provinces of Pakistan / Pakistan Facts
-- p9 0.53 Provinces of Pakistan / Map of Pakistan
-- p10 0.30 Cities and landmarks / Which City?
-- p11 0.31 Cities and landmarks / Capital Cities
-- p12 0.25 Cities and landmarks / Port City
-- p13 0.31 Seasons in Pakistan / Four Seasons
-- p14 0.30 Seasons in Pakistan / What Do We Wear?
-- p15 0.26 Seasons in Pakistan / Hot and Cold Places
-- p16 0.26 Land and water / Land or Water?
-- p17 0.25 Land and water / Match the Meaning
-- p18 0.26 Land and water / In Pakistan
-- p19 0.26 Globes and maps / Globe Words
-- p20 0.25 Globes and maps / Map Symbols
-- p21 0.15 Globes and maps / Hot or Cold?
-- p22 0.25 My neighbourhood map / Places Nearby
-- p23 0.26 My neighbourhood map / Directions
-- p24 0.36 My neighbourhood map / Draw My Area
-- p25 0.26 Countries and flags / Neighbours
-- p26 0.25 Countries and flags / Capital Cities
-- p27 0.35 Countries and flags / Our Flag
-- p28 0.27 Natural wonders / Wonders of Pakistan
-- p29 0.20 Natural wonders / Facts
-- p30 0.32 Natural wonders / Postcard
-- p31 0.40 Weather maps / What Is Weather?
-- p32 0.29 Weather maps / Weather Symbols
-- p33 0.73 Weather maps / A Weather Map of Pakistan
-- p34 0.24 Weather maps / Read the Map
-- p35 0.37 Weather maps / Hot or Cold?
-- p36 0.39 Weather maps / Temperature Sums
-- p37 0.31 Weather maps / Dress for the Weather
-- p38 0.41 Weather maps / The Weather Forecast
-- p39 0.25 Weather maps / Weather in Pakistan
-- p40 0.39 Weather maps / My Weather Diary
-- p41 0.40 Mountains of Pakistan / Our High Mountains
-- p42 0.33 Mountains of Pakistan / The Tallest Peaks
-- p43 0.29 Mountains of Pakistan / Parts of a Mountain
-- p44 0.40 Mountains of Pakistan / Mountain Animals
-- p45 0.47 Mountains of Pakistan / Water from the Mountains
-- p46 0.30 Mountains of Pakistan / Life in the Mountains
-- p47 0.26 Mountains of Pakistan / Hills Across Pakistan
-- p48 0.30 Mountains of Pakistan / Mountains or Plains?
-- p49 0.39 Mountains of Pakistan / Mountain Maths
-- p50 0.45 Mountains of Pakistan / My Mountain Trip
-- p51 0.48 Rivers and lakes / Rivers of Pakistan
-- p52 0.45 Rivers and lakes / Parts of a River
-- p53 0.39 Rivers and lakes / Land of Five Rivers
-- p54 0.44 Rivers and lakes / What Is a Lake?
-- p55 0.26 Rivers and lakes / River, Lake or Sea?
-- p56 0.63 Rivers and lakes / Rivers Help Us
-- p57 0.33 Rivers and lakes / Dams on Our Rivers
-- p58 0.30 Rivers and lakes / Keep Rivers Clean
-- p59 0.39 Rivers and lakes / River Maths
-- p60 0.42 Rivers and lakes / My River Journey
-- p61 0.48 Farming in Pakistan / A Farming Country
-- p62 0.43 Farming in Pakistan / Crops We Grow
-- p63 0.45 Farming in Pakistan / Winter and Summer Crops
-- p64 0.53 Farming in Pakistan / Water for Farms
-- p65 0.40 Farming in Pakistan / From Seed to Roti
-- p66 0.30 Farming in Pakistan / Farm Animals
-- p67 0.67 Farming in Pakistan / A Farm Map
-- p68 0.30 Farming in Pakistan / Farmers Then and Now
-- p69 0.35 Farming in Pakistan / Farm Sums
-- p70 0.42 Farming in Pakistan / My Farm
-- p71 0.51 Winter around the world / Not the Same Everywhere
-- p72 0.31 Winter around the world / North and South
-- p74 0.63 Winter around the world / Winter Places
-- p75 0.30 Winter around the world / December Weather
-- p76 0.33 Winter around the world / Keeping Warm
-- p77 0.63 Winter around the world / Winter Fun
-- p78 0.30 Winter around the world / Animals in Winter
-- p79 0.35 Winter around the world / Winter Sums
-- p80 0.43 Winter around the world / Postcard from Winter
-
 ## g3-geography (78 pages)
 - p1 0.35 Landforms and water / Landforms
 - p2 0.31 Landforms and water / Water Bodies
@@ -865,6 +784,75 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.53 Reading atlases / Using the Scale
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
+
+## g2-geography (67 pages)
+- p13 0.31 Seasons in Pakistan / Four Seasons
+- p14 0.30 Seasons in Pakistan / What Do We Wear?
+- p15 0.26 Seasons in Pakistan / Hot and Cold Places
+- p16 0.26 Land and water / Land or Water?
+- p17 0.25 Land and water / Match the Meaning
+- p18 0.26 Land and water / In Pakistan
+- p19 0.26 Globes and maps / Globe Words
+- p20 0.25 Globes and maps / Map Symbols
+- p21 0.15 Globes and maps / Hot or Cold?
+- p22 0.25 My neighbourhood map / Places Nearby
+- p23 0.26 My neighbourhood map / Directions
+- p24 0.36 My neighbourhood map / Draw My Area
+- p25 0.26 Countries and flags / Neighbours
+- p26 0.25 Countries and flags / Capital Cities
+- p27 0.35 Countries and flags / Our Flag
+- p28 0.27 Natural wonders / Wonders of Pakistan
+- p29 0.20 Natural wonders / Facts
+- p30 0.32 Natural wonders / Postcard
+- p31 0.40 Weather maps / What Is Weather?
+- p32 0.29 Weather maps / Weather Symbols
+- p33 0.73 Weather maps / A Weather Map of Pakistan
+- p34 0.24 Weather maps / Read the Map
+- p35 0.37 Weather maps / Hot or Cold?
+- p36 0.39 Weather maps / Temperature Sums
+- p37 0.31 Weather maps / Dress for the Weather
+- p38 0.41 Weather maps / The Weather Forecast
+- p39 0.25 Weather maps / Weather in Pakistan
+- p40 0.39 Weather maps / My Weather Diary
+- p41 0.40 Mountains of Pakistan / Our High Mountains
+- p42 0.33 Mountains of Pakistan / The Tallest Peaks
+- p43 0.29 Mountains of Pakistan / Parts of a Mountain
+- p44 0.40 Mountains of Pakistan / Mountain Animals
+- p45 0.47 Mountains of Pakistan / Water from the Mountains
+- p46 0.30 Mountains of Pakistan / Life in the Mountains
+- p47 0.26 Mountains of Pakistan / Hills Across Pakistan
+- p48 0.30 Mountains of Pakistan / Mountains or Plains?
+- p49 0.39 Mountains of Pakistan / Mountain Maths
+- p50 0.45 Mountains of Pakistan / My Mountain Trip
+- p51 0.48 Rivers and lakes / Rivers of Pakistan
+- p52 0.45 Rivers and lakes / Parts of a River
+- p53 0.39 Rivers and lakes / Land of Five Rivers
+- p54 0.44 Rivers and lakes / What Is a Lake?
+- p55 0.26 Rivers and lakes / River, Lake or Sea?
+- p56 0.63 Rivers and lakes / Rivers Help Us
+- p57 0.33 Rivers and lakes / Dams on Our Rivers
+- p58 0.30 Rivers and lakes / Keep Rivers Clean
+- p59 0.39 Rivers and lakes / River Maths
+- p60 0.42 Rivers and lakes / My River Journey
+- p61 0.48 Farming in Pakistan / A Farming Country
+- p62 0.43 Farming in Pakistan / Crops We Grow
+- p63 0.45 Farming in Pakistan / Winter and Summer Crops
+- p64 0.53 Farming in Pakistan / Water for Farms
+- p65 0.40 Farming in Pakistan / From Seed to Roti
+- p66 0.30 Farming in Pakistan / Farm Animals
+- p67 0.67 Farming in Pakistan / A Farm Map
+- p68 0.30 Farming in Pakistan / Farmers Then and Now
+- p69 0.35 Farming in Pakistan / Farm Sums
+- p70 0.42 Farming in Pakistan / My Farm
+- p71 0.51 Winter around the world / Not the Same Everywhere
+- p72 0.31 Winter around the world / North and South
+- p74 0.63 Winter around the world / Winter Places
+- p75 0.30 Winter around the world / December Weather
+- p76 0.33 Winter around the world / Keeping Warm
+- p77 0.63 Winter around the world / Winter Fun
+- p78 0.30 Winter around the world / Animals in Winter
+- p79 0.35 Winter around the world / Winter Sums
+- p80 0.43 Winter around the world / Postcard from Winter
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

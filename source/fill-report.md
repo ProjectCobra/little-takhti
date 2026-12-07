@@ -623,69 +623,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.54 Cyberbullying and kindness / Kindness Maths
 - p80 0.42 Cyberbullying and kindness / My Kindness Pledge
 
-## g1-computer (61 pages)
-- p25 0.19 Instructions in order / Right Order
-- p26 0.12 Instructions in order / Robot Moves
-- p27 0.15 Instructions in order / Give Instructions
-- p28 0.15 Safe internet / Ask First
-- p29 0.20 Safe internet / Private Things
-- p30 0.04 Safe internet / Safe Rules
-- p31 0.37 Typing my name / The Keyboard
-- p32 0.30 Typing my name / Special Keys
-- p33 0.20 Typing my name / Letter Rows
-- p34 0.20 Typing my name / Which Key?
-- p35 0.40 Typing my name / Steps to Type My Name
-- p36 0.31 Typing my name / Capital or Small?
-- p37 0.30 Typing my name / Sit Well
-- p38 0.35 Typing my name / Fix It
-- p39 0.09 Typing my name / Count the Keys
-- p40 0.41 Typing my name / My Name
-- p41 0.43 Simple apps on a tablet / What Is a Tablet?
-- p42 0.30 Simple apps on a tablet / Touch Moves
-- p43 0.40 Simple apps on a tablet / Which App?
-- p44 0.20 Simple apps on a tablet / Which Move?
-- p45 0.40 Simple apps on a tablet / Open a Drawing App
-- p46 0.32 Simple apps on a tablet / The Battery
-- p47 0.30 Simple apps on a tablet / Care for the Tablet
-- p48 0.26 Simple apps on a tablet / App or Not?
-- p49 0.39 Simple apps on a tablet / Tablet Sums
-- p50 0.40 Simple apps on a tablet / My Tablet Screen
-- p51 0.43 Pictures and sounds on a computer / Seeing and Hearing
-- p52 0.44 Pictures and sounds on a computer / Name the Device
-- p53 0.45 Pictures and sounds on a computer / In or Out?
-- p54 0.40 Pictures and sounds on a computer / Loud and Quiet
-- p55 0.40 Pictures and sounds on a computer / Take a Photo
-- p56 0.24 Pictures and sounds on a computer / Which Device?
-- p57 0.24 Pictures and sounds on a computer / Look After Your Ears
-- p58 0.30 Pictures and sounds on a computer / Drawing App Tools
-- p59 0.39 Pictures and sounds on a computer / Picture and Sound Sums
-- p60 0.42 Pictures and sounds on a computer / My Computer Picture
-- p61 0.40 Asking a grown-up online / Ask First
-- p62 0.40 Asking a grown-up online / Stop, Think, Ask
-- p63 0.28 Asking a grown-up online / Ask or Carry On?
-- p64 0.29 Asking a grown-up online / Who Can Help?
-- p65 0.52 Asking a grown-up online / Private Things
-- p66 0.24 Asking a grown-up online / Pop-ups and Prizes
-- p67 0.27 Asking a grown-up online / What Should I Do?
-- p68 0.26 Asking a grown-up online / Good Words to Say
-- p69 0.46 Asking a grown-up online / Screen Time Sums
-- p70 0.44 Asking a grown-up online / My Ask Card
-- p71 0.43 Coding with arrows / What Is Code?
-- p72 0.29 Coding with arrows / Arrow Words
-- p73 0.68 Coding with arrows / Robot on the Grid
-- p74 0.31 Coding with arrows / Write the Code
-- p75 0.25 Coding with arrows / Step by Step
-- p76 0.48 Coding with arrows / Find the Bug
-- p77 0.38 Coding with arrows / Say It Shorter
-- p78 0.30 Coding with arrows / Code Words
-- p79 0.35 Coding with arrows / Robot Sums
-- p80 0.44 Coding with arrows / My Robot Game
-- p118 0.62 Letters on the keyboard / Topic Test: Letters on the Keyboard (1)
-- p119 0.63 Letters on the keyboard / Topic Test: Letters on the Keyboard (2)
-- p120 0.69 Letters on the keyboard / Word Mat: Letters on the Keyboard
-- p125 0.67 Caring for computers / Word Mat: Caring for Computers
-- p130 0.74 Devices around us / Word Mat: Devices Around Us
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -781,6 +718,38 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p28 0.20 Kindness to animals / Kind or Unkind?
 - p29 0.15 Kindness to animals / Caring for Plants
 - p30 0.09 Kindness to animals / Bird Water Pot
+
+## g1-computer (30 pages)
+- p51 0.43 Pictures and sounds on a computer / Seeing and Hearing
+- p52 0.44 Pictures and sounds on a computer / Name the Device
+- p53 0.45 Pictures and sounds on a computer / In or Out?
+- p54 0.40 Pictures and sounds on a computer / Loud and Quiet
+- p55 0.40 Pictures and sounds on a computer / Take a Photo
+- p56 0.24 Pictures and sounds on a computer / Which Device?
+- p57 0.24 Pictures and sounds on a computer / Look After Your Ears
+- p58 0.30 Pictures and sounds on a computer / Drawing App Tools
+- p59 0.39 Pictures and sounds on a computer / Picture and Sound Sums
+- p60 0.42 Pictures and sounds on a computer / My Computer Picture
+- p61 0.40 Asking a grown-up online / Ask First
+- p62 0.40 Asking a grown-up online / Stop, Think, Ask
+- p63 0.28 Asking a grown-up online / Ask or Carry On?
+- p64 0.29 Asking a grown-up online / Who Can Help?
+- p65 0.52 Asking a grown-up online / Private Things
+- p66 0.24 Asking a grown-up online / Pop-ups and Prizes
+- p67 0.27 Asking a grown-up online / What Should I Do?
+- p68 0.26 Asking a grown-up online / Good Words to Say
+- p69 0.46 Asking a grown-up online / Screen Time Sums
+- p70 0.44 Asking a grown-up online / My Ask Card
+- p71 0.43 Coding with arrows / What Is Code?
+- p72 0.29 Coding with arrows / Arrow Words
+- p73 0.68 Coding with arrows / Robot on the Grid
+- p74 0.31 Coding with arrows / Write the Code
+- p75 0.25 Coding with arrows / Step by Step
+- p76 0.48 Coding with arrows / Find the Bug
+- p77 0.38 Coding with arrows / Say It Shorter
+- p78 0.30 Coding with arrows / Code Words
+- p79 0.35 Coding with arrows / Robot Sums
+- p80 0.44 Coding with arrows / My Robot Game
 
 ## english (29 pages)
 - p1 0.56 Alphabet / Missing Letters

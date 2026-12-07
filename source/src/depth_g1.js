@@ -5402,3 +5402,263 @@ DEPTH.push(({addPages})=>{const S='g1-computer';
    BK(['device','digital','screen','battery','charge','phone','tablet','printer','camera','laptop']),
    DR('Draw your favourite device and label it.',120))]);
 });
+
+/* D111: Grade 1 ICT topics 9 to 12 (Instructions in order; Safe internet; Typing my name; Simple apps on a tablet).
+   Old pages p25 to p50 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g1-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const DD=['do',"don't"],PS=['keep private','OK to share'],CL=['clear','not clear'],GN=['good','not good'],CS=['capital','small'],AP=['app','not an app'];
+ const GRID={t:"map",rows:["red-apple:Apple|star:Star|house:Home","rock:Rock|leaf-fluttering-in-wind:Grass|key:Key","robot:Start|leaf-fluttering-in-wind:Grass|battery:Battery"]};
+
+ /* small top-ups for D110 pages that came out just under 0.75 */
+ mo(118,'Topic Test: Letters on the Keyboard (1)',DR('Draw the key you press to make a gap between words. (no marks)',105));
+ mo(119,'Topic Test: Letters on the Keyboard (2)',WR('Write a word you can type with letters from the top row only. (no marks)',[L]),WR('Which row has the letter of your name? (no marks)',[L]));
+ mo(120,'Word Mat: Letters on the Keyboard',CN(['keyboard'],'<b>space bar</b>: a gap · <b>enter</b>: a new line · <b>backspace</b>: rubs out','Helpful keys'));
+ mo(125,'Word Mat: Caring for Computers',CN(['electric-plug','raised-hand'],'only a grown-up plugs in and unplugs · switch off properly at the end','Stay safe'));
+ mo(130,'Word Mat: Devices Around Us',NO('<b>Digital</b>: needs power and has a computer inside. <b>Not digital</b>: works without power.'));
+
+ /* ---- Topic 9: Instructions in order ---- */
+ mo(25,'Right Order',
+  CN(['memo','robot','right-arrow'],'<b>Instructions</b> are steps that tell us how to do a job. We follow them <b>in order</b>: first, next, then, last. A computer follows instructions in order too.','Steps in order'),
+  F('B. Washing hands. Number the steps: 1 to 4.',['Dry your hands on a towel. {{4}}','Turn on the tap. {{1}}','Rub your hands with soap. {{2}}','Rinse off the soap. {{3}}']),
+  CH('C. True or false? Circle.',[['The order of steps matters.',0],['We can dry our hands before we wash them.',1],['First, next, then and last are order words.',0]],TF),
+  WR('D. What do you do first when you wake up?',['First I ______________________________.']));
+ mo(26,'Robot Moves',
+  GRID,
+  F('B. Use the grid. The robot starts at Start each time. One move goes one square. Where does it end?',['up, up → {{Apple}}','right, right → {{Battery}}','up, up, right, right → {{Home}}','up, right, right → {{Key}}'],2));
+ mo(27,'Give Instructions',
+  CN(['memo','check-mark-button'],'Good instructions are <b>short</b>, <b>clear</b> and <b>in order</b>. No step is missing. Start each step with a doing word: <b>take</b>, <b>put</b>, <b>cut</b>, <b>pour</b>.','Good instructions'),
+  CH('B. Clear or not clear? Circle.',[['Put two slices of bread on a plate.',0],['Do the bread thing.',1],['Make it nice.',1]],CL),
+  WP('C. Work it out.',['A recipe has 5 steps. Amna has done 3. She has {{2}} steps left.']),
+  CH('D. True or false? Circle.',[['A missing step can make a job go wrong.',0],['Steps can go in any order.',1]],TF));
+ addPages(S,'Instructions in order',[
+  pg('Instructions Warm-up ★','Start here if this topic is new. Act out each step together.','Put a few steps in order.',
+   CN(['memo','right-arrow'],'<b>First</b>, <b>next</b>, <b>last</b>. Steps go in order.','Order words'),
+   F('A. Putting on shoes. Number the steps: 1 to 3.',['Tie the laces. {{3}}','Put on socks. {{1}}','Put on shoes. {{2}}']),
+   MA('B. Match. Write the letter in the box.',['up-arrow move','down-arrow move','right-arrow move'],['go up','go down','go right']),
+   BK(['first','last']),
+   F('C. Use the words in the box.',['We open the door {{first}}, then walk in.','We switch off the light {{last}} at night.'],1),
+   DR('D. Draw the first thing you do in the morning.',80)),
+  pg('Instructions Challenge ★★★','Read each question on your own first. A grown-up can help.','Find missing or wrong steps.',
+   WR('A. Spot the mistake: a step is missing. Write it. Making juice: 1. Cut the orange. 2. ______________. 3. Drink the juice.',[L]),
+   GRID,
+   F('B. Use the grid. Start at Start each time.',['From Start, up, up, right ends at the {{Star}}.','To go from Start to the Battery we move right {{2}} times.','The robot needs 4 moves to get Home. It has done 1. {{3}} moves are left.'])),
+  pg('Topic Test: Instructions in Order (1)','A grown-up reads the instructions and marks the test out of 20.','Check putting steps in order.',
+   SC(20,10,16),
+   F('1. Brushing teeth. Number the steps: 1 to 4. (4 marks)',['Rinse your mouth. {{4}}','Pick up your toothbrush. {{1}}','Brush your teeth. {{3}}','Put on toothpaste. {{2}}']),
+   CH('2. Clear or not clear? Circle. (4 marks)',[['Walk 3 steps forward.',0],['Go over there.',1],['Turn right, then stop.',0],['Do something fun.',1]],CL),
+   CH('3. Circle the order word. (2 marks)',[['',['first','blue'],0],['',['cat','last'],1]]),
+   BK(['order','exactly','missing']),
+   F('4. Use the words in the box. (3 marks)',['Computers follow steps in {{order}}.','A robot does {{exactly}} what we say.','If a step is {{missing}}, the job goes wrong.'],1)),
+  pg('Topic Test: Instructions in Order (2)','Add up your marks from both pages.','Check following moves on a grid.',
+   GRID,
+   F('5. Start at Start each time. Where does the robot end? (4 marks)',['up, up → {{Apple}}','right, right → {{Battery}}','up, right, right → {{Key}}','up, up, right, right → {{Home}}'],2),
+   CH('6. True or false? Circle. (3 marks)',[['A robot can guess what we mean.',1],['Instructions are steps.',0],['Order matters.',0]],TF),
+   HOW),
+  pg('Word Mat: Instructions in Order','Keep this mat on the table. Read the words together.','Know words for steps and order.',
+   CN(['memo','right-arrow'],'<b>instructions</b>: steps that tell us how to do a job · <b>order</b>: first, next, then, last','Steps'),
+   CN(['robot','check-mark-button'],'A computer or robot does <b>exactly</b> what we say. Steps must be <b>clear</b>, <b>in order</b> and with <b>nothing missing</b>.','Computers follow steps'),
+   CY('Move words',[['up-arrow','up'],['down-arrow','down'],['left-arrow','left'],['right-arrow','right']]),
+   BK(['instructions','step','order','first','next','then','last','clear','missing','robot','move']),
+   DR('Draw arrows to show a path from your bed to the door.',110))]);
+
+ /* ---- Topic 10: Safe internet ---- */
+ mo(28,'Ask First',
+  CN(['raised-hand','woman','laptop'],'The <b>internet</b> joins computers all over the world. It has games, videos and stories. We go online only with a <b>grown-up</b> nearby, and we <b>ask first</b>.','Going online'),
+  CP("B. Do or don't? Circle.",[['raised-hand','ask before you open a new game',0],['warning','click a pop-up that says "free toy"',1],['woman','use the tablet where Ammi can see',0],['locked','share a password with a friend',1],['speech-balloon','tell a grown-up about a scary video',0]],DD),
+  BK(['ask','tell','grown-up']),
+  F('C. Use the words in the box.',['I {{ask}} before I go online.','I go online with a {{grown-up}} nearby.','If something is scary, I {{tell}} someone I trust.'],1));
+ mo(29,'Private Things',
+  CN(['locked-with-key','house','mobile-phone'],'<b>Private</b> things belong only to you and your family. Never share your <b>address</b>, <b>phone number</b>, <b>password</b> or <b>school name</b> online.','Keep it private'),
+  CP('B. Keep private or OK to share? Circle.',[['house','my home address',0],['red-heart','my favourite fruit',1],['locked-with-key','my password',0],['school','my school name',0],['cat','my pet cat is fluffy',1]],PS));
+ mo(30,'Safe Rules',
+  CN(['shield','laptop','raised-hand'],'Safe rules: <b>ask first</b>, <b>keep private things private</b>, <b>do not talk to strangers online</b>, <b>tell a grown-up</b> if something feels wrong, and <b>do not click pop-ups</b>.','Internet safety rules'),
+  BK(['ask','private','strangers','tell','pop-ups']),
+  F('B. Use the words in the box.',['I {{ask}} a grown-up first.','I keep my address {{private}}.','I do not chat with {{strangers}}.','I {{tell}} Ammi or Abbu if I feel upset.','I do not click {{pop-ups}}.'],1),
+  CH('C. What should Saad do? Circle.',[['A game asks for his phone number.',['say no and tell a grown-up','type it in'],0],['He sees a scary picture.',['tell a grown-up','keep it a secret'],0]]),
+  DR('D. Draw a poster for one rule.',85));
+ addPages(S,'Safe internet',[
+  pg('Safe Internet Warm-up ★','Start here if this topic is new. Talk about where the family uses the internet.','Know two simple rules for going online.',
+   CN(['raised-hand','woman'],'<b>Ask first</b>. <b>Tell a grown-up</b>.','Two big rules'),
+   CP("A. Do or don't? Circle.",[['raised-hand','ask before going online',0],['warning','click a pop-up',1],['speech-balloon','tell Ammi about a scary video',0]],DD),
+   MA('B. Match. Write the letter in the box.',['password','address','grown-up'],['a secret word','where I live','helps me online']),
+   BK(['ask','private']),
+   F('C. Use the words in the box.',['I {{ask}} first.','My address is {{private}}.'],1),
+   DR('D. Draw a grown-up who helps you online.',90)),
+  pg('Safe Internet Challenge ★★★','Read each question on your own first. A grown-up can help.','Decide what to do online and why.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Everyone online is a friend.',1],['A password is kept secret.',0],['A pop-up prize is always real.',1],['We tell a grown-up if we feel upset.',0]],TF),
+   CH('B. What is the safe thing to do? Circle.',[['A message says "What is your school?"',['do not answer and tell a grown-up','answer it'],0],['A video starts to feel scary.',['stop and tell a grown-up','watch to the end'],0],['A game wants you to buy coins.',['ask a grown-up','tap buy'],0]]),
+   WR('C. Why should we not share our address online? Write a reason.',[L,L]),
+   WP('D. Work it out.',['Mina may use the tablet for 20 minutes. She has used 15. She has {{5}} minutes left.'])),
+  pg('Topic Test: Safe Internet (1)','A grown-up reads the instructions and marks the test out of 20.','Check private things.',
+   SC(20,10,16),
+   CP('1. Keep private or OK to share? Circle. (6 marks)',[['house','my home address',0],['red-apple','my favourite fruit',1],['locked-with-key','my password',0],['mobile-phone','my phone number',0],['dog','I like dogs',1],['school','my school name',0]],PS),
+   CH('2. Circle the answer. (4 marks)',[['Before going online we ...',['ask a grown-up','hide'],0],['A stranger is someone we ...',['do not know','know well'],0],['If we feel upset we ...',['tell a grown-up','keep quiet'],0],['A pop-up with a prize we ...',['do not click','click'],0]]),
+   WR('Who do you ask before going online? (no marks)',[L])),
+  pg('Topic Test: Safe Internet (2)','Add up your marks from both pages.','Check safe rules.',
+   CP("3. Do or don't? Circle. (4 marks)",[['raised-hand','ask first',0],['warning','click a pop-up',1],['speech-balloon','tell about a scary video',0],['locked','share my password',1]],DD),
+   BK(['ask','private','tell','strangers']),
+   F('4. Use the words in the box. (4 marks)',['I {{ask}} before I go online.','I keep my address {{private}}.','I do not chat with {{strangers}}.','I {{tell}} a grown-up if something is wrong.'],1),
+   CH('5. True or false? Circle. (2 marks)',[['The internet joins computers.',0],['We go online with no grown-up nearby.',1]],TF),
+   HOW),
+  pg('Word Mat: Safe Internet','Keep this mat next to the computer. Read the words together.','Know words and rules for staying safe online.',
+   CN(['globe-with-meridians','laptop'],'<b>internet</b>: joins computers all over the world · <b>online</b>: using the internet','Words'),
+   CN(['locked-with-key','house'],'<b>private</b>: address, phone number, password, school name. Keep them secret.','Private things'),
+   CN(['raised-hand','prohibited','speech-balloon'],'ask first · no strangers · no pop-ups · tell a grown-up','Safe rules'),
+   BK(['internet','online','private','password','address','stranger','pop-up','ask','tell','grown-up','safe']),
+   DR('Draw yourself using a tablet with a grown-up nearby.',145))]);
+
+ /* ---- Topic 11: Typing my name ---- */
+ mo(31,'The Keyboard',
+  BK(['letter','number','space bar','screen']),
+  F('B. Use the words in the box.',['A keyboard has {{letter}} keys and {{number}} keys.','The long key at the bottom is the {{space bar}}.','When I type, the letters show on the {{screen}}.'],1),
+  FP('C. Is it used to type? Write yes or no.',[['keyboard','a keyboard: {{yes}}'],['computer-mouse','a mouse: {{no}}'],['laptop','a laptop keyboard: {{yes}}'],['printer','a printer: {{no}}']],2));
+ mo(32,'Special Keys',
+  CN(['keyboard'],'Special keys do jobs. <b>Space bar</b> makes a gap. <b>Enter</b> starts a new line. <b>Backspace</b> rubs out. <b>Shift</b> makes one capital letter.','Special keys'),
+  CH('B. Which key? Circle.',[['to rub out a wrong letter',['Backspace','Enter'],0],['to make a gap',['Space bar','Shift'],0],['to start a new line',['Enter','Backspace'],0]]),
+  WP('C. Work it out.',['Asad typed "cat dog". He pressed the space bar {{1}} time.','"I am six" has {{2}} gaps, so we press the space bar {{2}} times.']),
+  DR('D. Draw the space bar.',40));
+ mo(33,'Letter Rows',
+  CN(['keyboard','input-latin-letters'],'There are <b>3 rows</b> of letter keys. The <b>top row</b> has 10 letters, the <b>middle row</b> has 9 and the <b>bottom row</b> has 7. That makes 26.','Three rows'),
+  CH('B. Which row is the letter in? Circle.',[['S',['top','middle','bottom'],1],['U',['top','middle','bottom'],0],['N',['top','middle','bottom'],2],['H',['top','middle','bottom'],1],['O',['top','middle','bottom'],0]]),
+  F('C. Fill in the missing letters.',['Top row: Q {{W}} E R {{T}} Y U {{I}} O P','Bottom row: Z X C {{V}} B {{N}} M']),
+  WP('D. Count.',['10 top letters and 9 middle letters make {{19}} letters.']));
+ mo(34,'Which Key?',
+  CN(['keyboard','writing-hand'],'Before you press, think: do I need a <b>letter</b>, a <b>gap</b>, a <b>capital</b>, a <b>new line</b> or to <b>rub out</b>?','Think, then press'),
+  MA('B. Match the job to the key. Write the letter in the box.',['a capital letter','a gap','rub out','a new line'],['Shift','Space bar','Backspace','Enter']),
+  CH('C. Circle the key.',[['I typed "dogg".',['Backspace','Space bar'],0],['I want all big letters: ABC.',['Caps Lock','Enter'],0]]),
+  WR('D. Which key do you use the most? Why?',[L]));
+ mo(35,'Steps to Type My Name',
+  CN(['identification-card','keyboard'],'Look at each letter of your name. Find the key. Press it once. Look at the screen. Fix mistakes with <b>Backspace</b>.','Typing my name'),
+  F('B. Number the steps: 1 to 4.',['Press the next letters. {{3}}','Hold Shift and press the first letter. {{2}}','Look at the screen and check. {{4}}','Find the first letter on the keyboard. {{1}}']));
+ mo(36,'Capital or Small?',
+  CN(['input-latin-letters','keyboard'],'<b>Capital</b> letters are big: A B C. <b>Small</b> letters are little: a b c. Names start with a capital: <b>Lahore</b>, <b>Ali</b>.','Capital and small'),
+  F('B. Write the small letter.',['A → {{a}}','G → {{g}}','R → {{r}}','E → {{e}}'],2),
+  F('C. Write the name with a capital letter.',['hina → {{Hina}}','omar → {{Omar}}','quetta → {{Quetta}}']));
+ mo(37,'Sit Well',
+  CN(['person','desktop-computer'],'Sit <b>up straight</b>, feet <b>flat</b> on the floor, screen <b>an arm away</b>. Use <b>gentle</b> fingers. Rest your eyes and take a <b>break</b>.','Sitting well'),
+  BK(['straight','floor','break','gentle']),
+  F('B. Use the words in the box.',['I sit up {{straight}}.','My feet are on the {{floor}}.','I press keys with {{gentle}} fingers.','I take a {{break}} and look far away.'],1),
+  DR('C. Draw yourself sitting well at a computer.',110));
+ mo(38,'Fix It',
+  CN(['keyboard','writing-hand'],'<b>Backspace</b> rubs out the letter <b>before</b> the line that blinks. Press it once for each wrong letter, then type the right one.','Fixing mistakes'),
+  F('B. Write the name the right way.',['Ziyaa → {{Ziya}}','Ahmd → {{Ahmad}}','faiza → {{Faiza}}']),
+  CH('C. Circle the answer.',[['To fix "catt" we press Backspace ...',['1 time','3 times'],0],['After a mistake we look at the ...',['screen','mouse'],0]]));
+ mo(39,'Count the Keys',
+  CN(['keyboard','input-numbers'],'Each letter in a name is one key press. A capital needs <b>Shift</b> too. A gap needs the <b>space bar</b>.','Counting key presses'),
+  F('B. How many letter keys?',['OMAR: {{4}} letter keys','HIRA: {{4}} letter keys','YUSUF: {{5}} letter keys','AMNA: {{4}} letter keys'],2),
+  WP('C. Work it out.',['"Ali" and "Sara" have {{7}} letters in all.','"Saleem" has 6 letters and "Ali" has 3. "Saleem" has {{3}} more.','To type "Sana Khan" we press the space bar {{1}} time.','"Danish" has {{6}} letters. We hold Shift for {{1}} of them.']));
+ mo(40,'My Name',
+  CN(['identification-card','star'],'Your name is special. On a computer, type it with a <b>capital</b> first letter, check each letter, and use <b>Backspace</b> to fix mistakes.','My name'),
+  WR('B. Write the names of two people in your family.',['______________________','______________________']),
+  CH('C. True or false? Circle.',[['My name starts with a capital letter.',0],['I check the screen after I type.',0]],TF));
+ addPages(S,'Typing my name',[
+  pg('Typing Warm-up ★','Start here if this topic is new. Sit at a keyboard together.','Find keys and type a short word.',
+   CN(['keyboard','laptop'],'We press <b>keys</b> to type. The letters show on the <b>screen</b>.','Typing'),
+   CH('A. Is it a key on a keyboard? Circle yes or no.',[['the space bar',0],['the mouse',1],['the letter A',0],['the screen',1]],YN),
+   MA('B. Match. Write the letter in the box.',['Space bar','Backspace','Shift'],['makes a gap','rubs out','makes a capital']),
+   BK(['capital','screen']),
+   F('C. Use the words in the box.',['My name starts with a {{capital}} letter.','I look at the {{screen}} when I type.'],1),
+   DR('D. Draw the first letter of your name on a key.',80)),
+  pg('Typing Challenge ★★★','Read each question on your own first. A grown-up can help.','Find and fix typing mistakes.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Backspace makes a capital letter.',1],['Enter starts a new line.',0],['Caps Lock makes all letters capitals.',0],['The letters on a keyboard are in ABC order.',1]],TF),
+   F('B. Fix the typing. Write it the right way.',['"imran" → {{Imran}}','"Saraa" → {{Sara}}','"KaRachi" → {{Karachi}}']),
+   WR('C. Nida typed "nidaaa khan". Write two things she must fix.',[L,L]),
+   WP('D. Work it out.',['"Hamid Ali" needs Shift {{2}} times and the space bar {{1}} time.','Yasir typed 7 letters. 2 were wrong. {{5}} were right.'])),
+  pg('Topic Test: Typing My Name (1)','A grown-up reads the instructions and marks the test out of 20.','Check special keys and letter rows.',
+   SC(20,10,16),
+   MA('1. Match the key to its job. Write the letter in the box. (5 marks)',['Space bar','Enter','Backspace','Shift','Caps Lock'],['makes a gap','new line','rubs out','one capital','all capitals']),
+   CH('2. Which row is the letter in? Circle. (3 marks)',[['R',['top','middle','bottom'],0],['J',['top','middle','bottom'],1],['C',['top','middle','bottom'],2]]),
+   F('3. How many letter keys? (2 marks)',['ZARA: {{4}}','FATIMA: {{6}}'],2),
+   WR('Type your name on a computer. Did you use Shift? (no marks)',[L])),
+  pg('Topic Test: Typing My Name (2)','Add up your marks from both pages.','Check capitals and fixing mistakes.',
+   F('4. Write the name with a capital letter. (4 marks)',['ahmed → {{Ahmed}}','lahore → {{Lahore}}','karachi → {{Karachi}}','pakistan → {{Pakistan}}'],2),
+   CH('5. Capital or small? Circle. (3 marks)',[['T',0],['g',1],['P',0]],CS),
+   CH('6. Circle the answer. (3 marks)',[['To fix "dogg" we press ...',['Backspace','Enter'],0],['We sit up ...',['straight','upside down'],0],['A gap between two names needs the ...',['space bar','mouse'],0]]),
+   WR('Type "I can type." on a computer. Which keys did you use? (no marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Typing My Name','Keep this mat next to the computer. Read the words together.','Know special keys and how to type a name.',
+   NO('<b>Top row</b>: Q W E R T Y U I O P<br><b>Middle row</b>: A S D F G H J K L<br><b>Bottom row</b>: Z X C V B N M'),
+   CN(['keyboard'],'<b>Space bar</b>: gap · <b>Enter</b>: new line · <b>Backspace</b>: rub out · <b>Shift</b>: one capital · <b>Caps Lock</b>: all capitals','Special keys'),
+   CY('Typing my name',[['keyboard','find the key'],['input-latin-letters','Shift for a capital'],['desktop-computer','check the screen'],['check-mark-button','fix with Backspace']]),
+   BK(['type','key','keyboard','capital','small','Shift','Space bar','Enter','Backspace','screen']),
+   DR('Write your name in big letters and decorate it.',100))]);
+
+ /* ---- Topic 12: Simple apps on a tablet ---- */
+ mo(41,'What Is a Tablet?',
+  BK(['touch screen','icon','app','battery']),
+  F('B. Use the words in the box.',['A tablet has a {{touch screen}}.','A small picture on the screen is an {{icon}}.','A program that does one job is an {{app}}.','A tablet runs on a {{battery}}.'],1),
+  CP('C. Does it have a touch screen? Circle yes or no.',[['mobile-phone','a phone',0],['books','a book',1],['laptop','a tablet',0]],YN));
+ mo(42,'Touch Moves',
+  CN(['hand-with-fingers-splayed','mobile-phone'],'On a tablet our <b>finger</b> does the work of a mouse. <b>Tap</b> to open, <b>swipe</b> to move, <b>pinch</b> to make small, <b>spread</b> two fingers to make big.','Touch moves'),
+  CH('B. Which move? Circle.',[['to open an app',['tap','pinch'],0],['to see the next page of a story',['swipe','press and hold'],0],['to make a photo bigger',['spread two fingers','double tap a key'],0]]),
+  WP('C. Work it out.',['Uzma swiped 3 photos, then 2 more. She saw {{5}} new photos.']));
+ mo(43,'Which App?',
+  CN(['mobile-phone','artist-palette','camera'],'Each <b>app</b> has its own <b>icon</b> and does one job. A camera icon takes photos. A paint icon lets us draw.','Apps and icons'),
+  CH('B. Which app? Circle.',[['to see what day it is',['calendar','music'],0],['to wake up on time',['clock','camera'],0],['to read a story',['books','clock'],0]]),
+  WR('C. Which app would you use to paint a kite?',[L]));
+ mo(44,'Which Move?',
+  CN(['hand-with-fingers-splayed'],'<b>tap</b>: touch once · <b>double tap</b>: touch twice · <b>swipe</b>: slide · <b>pinch</b>: two fingers together · <b>press and hold</b>: keep your finger down','Moves to remember'),
+  BK(['tap','swipe','pinch','press and hold']),
+  F('B. Use the words in the box.',['To open the camera, I {{tap}} its icon.','To see the next picture, I {{swipe}}.','To make the map smaller, I {{pinch}}.','To move an icon, I {{press and hold}} it.'],1),
+  CH('C. True or false? Circle.',[['We swipe to open an app.',1],['A pinch uses two fingers.',0]],TF));
+ mo(45,'Open a Drawing App',
+  CN(['artist-palette','house'],'To <b>open</b> an app, tap its icon. To <b>close</b> it, press or swipe to go <b>Home</b>. Ask a grown-up before you open a new app.','Open and close'),
+  CH('B. Circle the answer.',[['To open an app we ...',['tap the icon','shake the tablet'],0],['To close it we go ...',['Home','to bed'],0],['Before a new app we ...',['ask a grown-up','download it'],0]]),
+  DR('C. Draw what you would paint in the app.',110));
+ mo(46,'The Battery',
+  FP('B. Look at the battery. Write full or low.',[['battery','{{full}}: ready to use'],['low-battery','{{low}}: needs charging']],2),
+  BK(['charger','grown-up','low']),
+  F('C. Use the words in the box.',['When the battery is {{low}}, the tablet needs charging.','A {{grown-up}} plugs it in.','We use the {{charger}} to fill the battery.'],1),
+  WP('D. Work it out.',['The battery had 8 bars. 3 are used up. {{5}} bars are left.']));
+ mo(47,'Care for the Tablet',
+  CN(['mobile-phone','soap','raised-hand'],'Hold the tablet with <b>two hands</b>. Use <b>clean, dry</b> fingers. Keep it away from <b>drinks</b>. Put it in a safe place, never on the floor.','Tablet care'),
+  MA('B. Match the problem to what we do. Write the letter in the box.',['sticky fingers','a drink nearby','a dusty screen'],['wash and dry hands','move the drink away','wipe with a soft dry cloth']),
+  WR('C. Write one rule for your tablet.',[L]));
+ mo(48,'App or Not?',
+  CN(['mobile-phone','camera'],'An <b>app</b> is a program on a tablet or phone. A real camera is a thing we hold. A camera <b>app</b> is on the screen.','App or thing?'),
+  CP('B. App or not an app? Circle.',[['spiral-calendar','the Calendar icon on a tablet',0],['chair','a chair',1],['musical-note','the Music icon',0],['spoon','a spoon',1]],AP),
+  WR('C. Write the name of an app you know.',[L]));
+ mo(49,'Tablet Sums',
+  WP('More sums.',['A tablet has 4 rows of 4 apps. That is {{16}} apps.','Sara has 9 photos. She takes 3 more. She has {{12}} photos.']),
+  CH('Circle the answer.',[['10 minutes of reading and 5 minutes of games is ...',['15 minutes','5 minutes'],0],['A battery has 6 bars. All 6 get used. Now it has ...',['0 bars','12 bars'],0]]));
+ mo(50,'My Tablet Screen',
+  CN(['mobile-phone','star'],'A <b>home screen</b> shows app icons in rows. We can choose which apps are on it with a grown-up.','Home screen'),
+  WR('More about my apps.',['An app that helps me learn is ______________.','I use it for ______ minutes.']),
+  CH('Circle the answer.',[['Who helps me choose apps?',['a grown-up','a pop-up'],0],['Icons on the home screen are in ...',['rows','circles only'],0]]));
+ addPages(S,'Simple apps on a tablet',[
+  pg('Tablet Warm-up ★','Start here if this topic is new. Look at a tablet or phone together.','Know icons, apps and a tap.',
+   CN(['mobile-phone','hand-with-fingers-splayed'],'A <b>tablet</b> has a touch screen. <b>Tap</b> an <b>icon</b> to open an app.','Tap to open'),
+   CP('A. Is it an app icon? Circle yes or no.',[['camera','camera icon',0],['musical-note','music icon',0],['sandwich','a real sandwich',1]],YN),
+   MA('B. Match. Write the letter in the box.',['camera app','music app','clock app'],['takes photos','plays songs','tells the time']),
+   BK(['tap','icon']),
+   F('C. Use the words in the box.',['A small picture is an {{icon}}.','I {{tap}} to open an app.'],1),
+   DR('D. Draw an icon for your favourite app.',90)),
+  pg('Tablet Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about apps, moves and the battery.',
+   CH('A. Spot the mistake. True or false? Circle.',[['We need a mouse for a tablet.',1],['A pinch makes a picture smaller.',0],['We can download any app without asking.',1],['A low battery icon means charge it.',0]],TF),
+   CH('B. Odd one out. Circle it.',[['',['tap','swipe','spoon'],2],['',['Camera','Calendar','chair'],2],['',['icon','app','banana'],2]]),
+   WR('C. The tablet screen is black and will not wake up. What might be wrong? What can you do?',[L,L]),
+   WP('D. Work it out.',['Two rows of 5 icons make {{10}} icons.','Imran used the tablet for 10 minutes on Monday and 15 on Tuesday. That is {{25}} minutes.'])),
+  pg('Topic Test: Simple Apps on a Tablet (1)','A grown-up reads the instructions and marks the test out of 20.','Check touch moves and apps.',
+   SC(20,10,16),
+   MA('1. Match the move to what you do. Write the letter in the box. (5 marks)',['tap','double tap','swipe','pinch','press and hold'],['touch once','touch twice','slide your finger','two fingers together','keep your finger down']),
+   FP('2. Write the app. (3 marks)',[['camera','{{camera}}: takes photos'],['musical-note','{{music}}: plays songs'],['alarm-clock','{{clock}}: sets an alarm']],3),
+   CH('3. True or false? Circle. (2 marks)',[['A tablet has a touch screen.',0],['An icon is a real thing we hold.',1]],TF),
+   WR('Which app do you like best? (no marks)',[L])),
+  pg('Topic Test: Simple Apps on a Tablet (2)','Add up your marks from both pages.','Check using and caring for a tablet.',
+   CP('4. Good or not good? Circle. (4 marks)',[['raised-hand','hold it with two hands',0],['cup-with-straw','use it next to juice',1],['soap','clean, dry fingers',0],['warning','download apps without asking',1]],GN),
+   BK(['icon','Home','charger','swipe']),
+   F('5. Use the words in the box. (4 marks)',['I tap an {{icon}} to open an app.','I go {{Home}} to close it.','I {{swipe}} to see the next photo.','A grown-up uses the {{charger}} when the battery is low.'],1),
+   CP('6. App or not an app? Circle. (2 marks)',[['spiral-calendar','Calendar icon',0],['chair','a chair',1]],AP),
+   HOW),
+  pg('Word Mat: Simple Apps on a Tablet','Keep this mat next to the tablet. Read the words together.','Know tablet words and touch moves.',
+   CN(['mobile-phone','camera','artist-palette'],'<b>tablet</b>: a flat computer with a touch screen · <b>icon</b>: a small picture · <b>app</b>: a program that does one job','Tablet words'),
+   CN(['hand-with-fingers-splayed'],'<b>tap</b> · <b>double tap</b> · <b>swipe</b> · <b>pinch</b> · <b>press and hold</b>','Touch moves'),
+   CN(['battery','low-battery','house'],'full or low battery · a grown-up charges it · <b>Home</b> closes an app','Battery and Home'),
+   BK(['tablet','touch screen','icon','app','tap','swipe','pinch','battery','charger','Home']),
+   DR('Draw a home screen with four app icons.',140))]);
+});

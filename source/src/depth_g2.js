@@ -5790,3 +5790,190 @@ DEPTH.push(({addPages})=>{const S='g2-geography';
    BK(['mountain','range','peak','slopes','valley','glacier','K2','markhor','snow leopard','Karakoram']),
    DR('Draw a mountain. Label the peak, slopes, foot and a glacier.',150))]);
 });
+
+/* D104: Grade 2 Geography topics 13 to 15. Old pages p51 to p80 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-geography';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+
+ /* ---- Topic 13: Rivers and lakes ---- */
+ mo(51,'Rivers of Pakistan',
+  CH('B. Circle.',[['The Ravi flows past',['Lahore','Quetta'],0],['The Indus begins in the',['mountains','sea'],0],['The Kabul River joins the Indus at',['Attock','Gwadar'],0],['Rivers always flow',['downhill','uphill'],0]]),
+  NO('The blind <b>Indus river dolphin</b> lives only in the Indus. It finds its food by sound. People are working hard to keep it safe.'));
+ mo(52,'Parts of a River',
+  CN(['snow-capped-mountain','water-wave','sailboat'],'A river begins high up as melting snow or a spring. In the <b>mountains</b> it is narrow and fast. On the flat <b>plains</b> it grows wide and slow. Near the sea it splits into many small channels and makes a <b>delta</b>.','A river from start to end'),
+  CH('B. True or false? Circle.',[['A river is fast in the mountains.',0],['A delta is at the source.',1],['The Kabul River is a tributary of the Indus.',0]],TF));
+ mo(53,'Land of Five Rivers',
+  CN(['water-wave','world-map'],'The rivers of Punjab join up one by one. Their water meets at a place called <b>Panjnad</b>, which means "five rivers". From there it flows into the <b>Indus</b>, which carries it all the way to the Arabian Sea.','Where the rivers meet'),
+  CH('B. True or false? Circle.',[['Punjab means land of five waters.',0],['The Beas flows across Pakistan.',1],['The rivers of Punjab end in the Indus.',0]],TF));
+ mo(54,'What Is a Lake?',
+  SO('B. Made by nature or by people? Sort.',['made by nature','made by people (behind a dam)'],['Saiful Muluk','Rawal Lake','Manchar Lake','Tarbela Lake','Attabad Lake','Hanna Lake'],[0,1,0,1,0,1]),
+  CH('C. Circle.',[['Rawal Lake is near',['Islamabad','Karachi'],0],['Keenjhar Lake gives water to',['Karachi','Gilgit'],0]]));
+ mo(55,'River, Lake or Sea?',
+  CN(['water-wave','canoe','ship'],'A <b>river</b> is water that flows along a path to the sea. A <b>lake</b> is still water with land all around it. A <b>sea</b> is a huge body of <b>salty</b> water. Rivers and most lakes have <b>fresh</b> water.','Kinds of water'),
+  CH('B. Circle.',[['Water that flows to the sea is a',['river','lake'],0],['Salty water is found in the',['sea','river'],0],['Still water with land all around is a',['lake','river'],0],['Pakistan is next to the',['Arabian Sea','Red Sea'],0]]),
+  NO('The <b>Arabian Sea</b> is part of the <b>Indian Ocean</b>. Karachi and Gwadar are on its coast.'));
+ mo(56,'Rivers Help Us',
+  CH('B. True or false? Circle.',[['River water helps crops grow.',0],['Dams make electricity from moving water.',0],['Fish live in rivers.',0],['We should throw rubbish in rivers.',1]],TF));
+ mo(57,'Dams on Our Rivers',
+  CN(['high-voltage','water-wave','sheaf-of-rice'],'<b>Tarbela Dam</b> on the Indus is one of the biggest dams in the world made of earth and rock. Dams keep water from the rainy season so farms have water later. They also stop some floods and make <b>electricity</b>.','Why we build dams'),
+  MA('B. Match the dam to its river.',['Tarbela Dam','Mangla Dam','Warsak Dam'],['the Indus','the Jhelum','the Kabul River']),
+  CH('C. Circle.',[['A dam is a big',['wall across a river','boat on a river'],0],['Behind a dam there is a',['lake','desert'],0]]));
+ mo(58,'Keep Rivers Clean',
+  CN(['fish','recycling-symbol'],'Plastic and dirty water hurt fish, birds and the blind <b>Indus dolphin</b>. People also drink and use river water. If we keep rivers clean, the water stays safe for everyone.','Why keep rivers clean?'),
+  SO('B. Helps the river or harms the river? Sort.',['helps','harms'],['picking up litter','dumping plastic','planting trees on the bank','washing cars in the river','using a bin','pouring oil in the water'],[0,1,0,1,0,1]),
+  WR('C. Write one rule to keep our rivers clean.',[L]));
+ mo(59,'River Maths',
+  CN(['canoe','water-wave'],'Read the story carefully. Find the numbers. Decide if you add, take away or multiply. Then check your answer.','Solving word problems'),
+  WP('B. More river maths.',['A boat has 20 seats. 13 people get on. {{7}} seats are empty.','A dolphin swam 9 km on Monday and 6 km on Tuesday. It swam {{15}} km.','3 boats each carry 10 sacks of rice. They carry {{30}} sacks.','A lake had 50 ducks. 18 flew away. {{32}} ducks are left.']));
+ mo(60,'My River Journey',
+  CH('B. True or false? Circle.',[['A river starts at the sea.',1],['Melting snow feeds the Indus.',0],['The river grows wider on the plains.',0],['The Indus ends in the Arabian Sea.',0]],TF),
+  NO('The Indus is more than <b>3000 km</b> long. It starts in Tibet, in China, and flows through Gilgit-Baltistan, Khyber Pakhtunkhwa, Punjab and Sindh before it reaches the sea.'));
+ addPages(S,'Rivers and lakes',[
+  pg('Rivers and Lakes Warm-up ★','Start here if this topic is new. Pour water on a slope of sand and watch it flow.','Tell a river from a lake.',
+   CN(['water-wave','canoe'],'A <b>river</b> is water that flows from high land down to the sea. A <b>lake</b> is water with land all around it. The <b>Indus</b> is the biggest river in Pakistan.','Rivers and lakes'),
+   CP('A. River or lake? Circle.',[['water-wave','flowing water going to the sea',0],['canoe','still water with land all round',1],['snow-capped-mountain','starts in the mountains',0],['national-park','a calm blue lake in a valley',1]],['river','lake']),
+   BK(['Indus','lake','fish','boat']),
+   F('B. Use the words in the box.',['The biggest river in Pakistan is the {{Indus}}.','Saiful Muluk is a {{lake}}.','A {{fish}} swims in the river.','We cross a lake in a {{boat}}.'],1),
+   DR('C. Draw a river flowing down a mountain.',40)),
+  pg('Rivers and Lakes Challenge ★★★','Read each question on your own first. A grown-up can help.','Use river facts to reason and solve problems.',
+   CH('A. True or false? Circle.',[['All rivers flow downhill.',0],['The sea has fresh water.',1],['Manchar is the biggest freshwater lake in Pakistan.',0],['Tarbela Dam is on the Ravi.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "The Indus flows into the Arabian Sea."',0],['Hina says: "A tributary is where a river ends."',1],['Omar says: "Dams can make electricity."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Ravi','Chenab','Manchar'],2],['',['Tarbela','Mangla','Lahore'],2],['',['source','mouth','desert'],2]]),
+   WP('D. Solve.',['A river is 40 m wide in the mountains and 90 m wide on the plains. It is {{50}} m wider on the plains.','A dam lets out water for 3 hours each morning and 2 hours each evening. That is {{5}} hours a day.'])),
+  pg('Topic Test: Rivers and Lakes (1)','A grown-up reads the instructions and marks the test out of 20.','Check river words, lakes and dams.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['The Indus is the longest river in Pakistan.',0],['A lake has land all around it.',0],['The Ravi flows past Karachi.',1],['Mangla Dam is on the Jhelum.',0],['Sea water is fresh.',1]],TF),
+   BK(['source','delta','tributary','Panjnad','Keenjhar']),
+   F('2. Use the words in the box. (5 marks)',['Where a river begins is its {{source}}.','A river that joins a bigger river is a {{tributary}}.','Mud at the mouth of a river makes a {{delta}}.','The rivers of Punjab meet at {{Panjnad}}.','{{Keenjhar}} Lake gives water to Karachi.'],1)),
+  pg('Topic Test: Rivers and Lakes (2)','Add up your marks from both pages.','Check lakes, dams and river animals.',
+   MA('3. Match. (4 marks)',['Attabad Lake','Saiful Muluk','Tarbela Dam','Indus dolphin'],['made by a landslide in Hunza','a lake in the Kaghan Valley','a huge dam on the Indus','a blind animal of the river']),
+   SO('4. River or lake? Sort. (4 marks)',['river','lake'],['Chenab','Manchar','Sutlej','Keenjhar'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['A boat made 6 trips with 5 people each time. It carried {{30}} people.','A fisherman had 25 fish. He sold 17. He has {{8}} fish left.']),
+   HOW),
+  pg('Word Mat: Rivers and Lakes','Keep this mat on the table. Read the words together.','Know river words and our rivers, lakes and dams.',
+   CN(['snow-capped-mountain','water-wave','ship'],'<b>source</b>: where a river begins · <b>tributary</b>: a river that joins a bigger one · <b>bank</b>: the side of a river · <b>mouth</b>: where a river meets the sea · <b>delta</b>: flat, muddy land at the mouth','River words'),
+   CN(['canoe','high-voltage'],'Rivers: <b>Indus</b>, <b>Jhelum</b>, <b>Chenab</b>, <b>Ravi</b>, <b>Sutlej</b>, <b>Kabul</b> · Lakes: <b>Saiful Muluk</b>, <b>Manchar</b>, <b>Keenjhar</b>, <b>Attabad</b> · Dams: <b>Tarbela</b>, <b>Mangla</b>, <b>Warsak</b>','Our rivers, lakes and dams'),
+   NO('River water is <b>fresh</b>. Sea water is <b>salty</b>. Keep rivers clean: never throw rubbish in the water.'),
+   BK(['river','lake','sea','source','tributary','mouth','delta','dam','canal','fresh water']),
+   DR('Draw the Indus from the mountains to the sea. Label the source and the mouth.',150))]);
+
+ /* ---- Topic 14: Farming in Pakistan ---- */
+ mo(61,'A Farming Country',
+  CH('B. Circle.',[['A person who grows crops is a',['farmer','pilot'],0],['Most farms are on the',['flat plains','high mountains'],0]]),
+  SO('C. Comes from a farm or a factory? Sort.',['farm','factory'],['wheat','plastic toy','mangoes','car'],[0,1,0,1]));
+ mo(62,'Crops We Grow',
+  CN(['sheaf-of-rice','mango','t-shirt'],'Some crops are <b>food crops</b>, like wheat, rice and maize. Some are <b>cash crops</b> that farmers sell to factories, like cotton for cloth and sugarcane for sugar. Pakistan is famous for its sweet <b>mangoes</b> and juicy <b>kinnows</b>.','Food and cash crops'),
+  MA('B. Match the crop to what we make from it.',['wheat','cotton','sugarcane','rice'],['flour for roti','cloth for shirts','sugar and gur','biryani and kheer']));
+ mo(63,'Winter and Summer Crops',
+  CH('B. Circle.',[['Wheat is sown in',['winter','summer'],0],['Rice is a',['Kharif crop','Rabi crop'],0],['Wheat is cut in',['spring','winter'],0],['Cotton is sown in',['summer','winter'],0]]),
+  NO('<b>Rabi</b> crops: wheat, gram, mustard, barley. <b>Kharif</b> crops: rice, cotton, sugarcane.'),
+  CH('C. True or false? Circle.',[['Mustard is a winter crop.',0],['Rice grows in winter.',1]],TF));
+ mo(64,'Water for Farms',
+  CN(['water-wave','droplet'],'Pakistan has one of the biggest <b>canal</b> systems in the world. Long ago farmers used a <b>Persian wheel</b>, turned by an ox or a camel, to lift water from a well. Today many use a <b>tube well</b> with a pump.','Getting water to the fields'),
+  CH('B. True or false? Circle.',[['Canals carry water to fields.',0],['Crops grow well with no water.',1],['A tube well pumps water up from under the ground.',0]],TF));
+ mo(65,'From Seed to Roti',
+  CN(['seedling','sheaf-of-rice','bread'],'Farmers sow wheat seeds in <b>October and November</b>. The green plants grow all winter. In <b>April</b> the wheat turns golden and is <b>harvested</b>. A mill grinds the grain into <b>flour</b> (atta), and we make roti.','The story of wheat'),
+  CH('B. Circle.',[['Wheat turns golden in',['April','December'],0],['Grain is ground into flour at a',['mill','school'],0],['Cutting a ripe crop is called',['harvesting','sowing'],0],['Putting seeds in the soil is',['sowing','grinding'],0]]));
+ mo(66,'Farm Animals',
+  CN(['water-buffalo','cow','goat'],'Pakistan has famous farm animals. The <b>Nili-Ravi buffalo</b> and the <b>Sahiwal cow</b> give lots of milk. Farmers also keep goats, sheep, hens and camels. Animals give us milk, eggs, meat, wool and leather, and some help with work.','Animals on the farm'),
+  CH('B. Circle.',[['A hen gives us',['eggs','wool'],0],['A sheep gives us',['wool','eggs'],0],['A buffalo gives us',['milk','wool'],0],['Bees give us',['honey','milk'],0]]));
+ mo(67,'A Farm Map',
+  CH('B. Circle.',[['The farmhouse is in the north',['west','east'],0],['The canal is ___ of the mango orchard.',['west','east'],0],['The seedlings are ___ of the tractor.',['east','west'],0]]));
+ mo(68,'Farmers Then and Now',
+  CN(['ox','tractor'],'Long ago farmers did most work by hand and with animals: oxen pulled the plough and people cut wheat with a <b>sickle</b>. Today many farmers use <b>tractors</b>, <b>combine harvesters</b> and phones to check the weather. Machines make the work faster.','Old and new'),
+  SO('B. Old way or new way? Sort.',['old way','new way'],['sickle','combine harvester','Persian wheel','tube well pump','ox plough','drone over the field'],[0,1,0,1,0,1]));
+ mo(69,'Farm Sums',
+  CN(['farmer','sheaf-of-rice'],'Farmers use maths every day: counting animals, measuring fields, weighing crops and working out money at the market.','Maths on the farm'),
+  WP('B. More farm sums.',['A hen lays 1 egg a day. In a week it lays {{7}} eggs.','A farmer had 30 goats. He bought 15 more. He has {{45}} goats.','A field has 4 rows of 9 mango trees. There are {{36}} trees.','A sack holds 50 kg of wheat. 2 sacks hold {{100}} kg.']));
+ mo(70,'My Farm',
+  CH('B. Circle what your farm needs.',[['To grow crops you need',['water','sand'],0],['To plough a big field fast, use a',['tractor','bicycle'],0],['To keep birds off the crops, use a',['scarecrow','television'],0],['Wheat is a',['Rabi crop','Kharif crop'],0]]),
+  NO('A good farm plan: pick <b>Rabi</b> crops for winter and <b>Kharif</b> crops for summer, find <b>water</b>, and choose animals that help.'));
+ addPages(S,'Farming in Pakistan',[
+  pg('Farming Warm-up ★','Start here if this topic is new. Look at the food on your plate and ask where it came from.','Name crops and farm animals.',
+   CN(['farmer','sheaf-of-rice','cow'],'A <b>farmer</b> grows <b>crops</b> like wheat and rice and keeps <b>animals</b> like cows and hens. Our food comes from farms.','The farm'),
+   BK(['wheat','mango','cow','tractor']),
+   FP('A. Write the word.',[['sheaf-of-rice','{{wheat}}'],['mango','{{mango}}'],['cow','{{cow}}'],['tractor','{{tractor}}']],2),
+   CP('B. Crop or animal? Circle.',[['ear-of-corn','maize',0],['goat','a goat',1],['tangerine','a kinnow',0],['chicken','a hen',1]],['crop','animal']),
+   DR('C. Draw a farmer in a field.',40)),
+  pg('Farming Challenge ★★★','Read each question on your own first. A grown-up can help.','Use farming facts to reason and solve problems.',
+   CH('A. True or false? Circle.',[['Wheat is a Kharif crop.',1],['Cotton is used to make cloth.',0],['Canals bring water to farms.',0],['Most farms in Pakistan are in the mountains.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "Sugar comes from sugarcane."',0],['Bilal says: "Rice is sown in winter."',1],['Zara says: "Sheep give us wool."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['wheat','rice','buffalo'],2],['',['tractor','plough','mango'],2],['',['cow','goat','cotton'],2]]),
+   WP('D. Solve.',['A farmer sold 8 crates of mangoes on Monday and 12 on Tuesday. He sold {{20}} crates.','A field needs 3 bags of seed. 5 fields need {{15}} bags.'])),
+  pg('Topic Test: Farming in Pakistan (1)','A grown-up reads the instructions and marks the test out of 20.','Check crops, seasons and farm words.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Wheat grows in Pakistan.',0],['A Rabi crop is sown in winter.',0],['Cotton is a food crop.',1],['Hens give us eggs.',0],['Farms need no water.',1]],TF),
+   BK(['canals','sickle','flour','Kharif','buffalo']),
+   F('2. Use the words in the box. (5 marks)',['Long {{canals}} carry water to the fields.','Wheat is ground into {{flour}}.','Rice is a {{Kharif}} crop.','Long ago farmers cut wheat with a {{sickle}}.','The Nili-Ravi {{buffalo}} gives lots of milk.'],1)),
+  pg('Topic Test: Farming in Pakistan (2)','Add up your marks from both pages.','Check crops, animals and farm maths.',
+   MA('3. Match. (4 marks)',['cotton','sugarcane','sheep','tractor'],['cloth','sugar','wool','ploughs the field']),
+   SO('4. Rabi or Kharif? Sort. (4 marks)',['Rabi (winter)','Kharif (summer)'],['wheat','rice','gram','cotton'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['A cow gives 10 litres of milk a day. In 2 days it gives {{20}} litres.','A farmer had 40 kg of rice. He sold 25 kg. {{15}} kg is left.']),
+   HOW),
+  pg('Word Mat: Farming in Pakistan','Keep this mat on the table. Read the words together.','Know crops, seasons and farm words.',
+   CN(['sheaf-of-rice','ear-of-corn','mango'],'Food crops: <b>wheat</b>, <b>rice</b>, <b>maize</b>, <b>gram</b> · Cash crops: <b>cotton</b>, <b>sugarcane</b> · Fruit: <b>mangoes</b>, <b>kinnows</b>, <b>dates</b> · <b>Rabi</b>: sown in winter · <b>Kharif</b>: sown in summer','Crops'),
+   CN(['tractor','water-wave','water-buffalo'],'<b>plough</b>: turn the soil · <b>sow</b>: put in seeds · <b>harvest</b>: cut the ripe crop · <b>canal</b>: carries river water · <b>tube well</b>: pumps water up · animals: <b>buffalo</b>, <b>cow</b>, <b>goat</b>, <b>sheep</b>, <b>hen</b>','Farm words'),
+   NO('From seed to roti: plough, sow, water, harvest, grind, bake.'),
+   BK(['farmer','crop','field','plough','sow','harvest','canal','Rabi','Kharif','flour']),
+   DR('Draw a farm with a field, a canal and one animal.',150))]);
+
+ /* ---- Topic 15: Winter around the world ---- */
+ mo(71,'Not the Same Everywhere',
+  CH('B. Circle.',[['In December, Pakistan has',['winter','summer'],0],['In December, Australia has',['summer','winter'],0],['The line round the middle of the Earth is the',['Equator','Indus'],0],['Near the Equator it is',['warm all year','snowy all year'],0]]),
+  NO('Around <b>21 December</b> Pakistan has the shortest day of the year. On the same day Australia has its longest day!'));
+ mo(72,'North and South',
+  CN(['globe-showing-asia-australia','sun'],'The Equator cuts the Earth into two halves. The top half is the <b>Northern Hemisphere</b>. The bottom half is the <b>Southern Hemisphere</b>. When one half has winter, the other half has summer.','Two hemispheres'),
+  SO('B. North or south of the Equator? Sort.',['north','south'],['Pakistan','Australia','China','South Africa','the UK','New Zealand'],[0,1,0,1,0,1]));
+ mo(74,'Winter Places',
+  CH('B. True or false? Circle.',[['Penguins live in Antarctica.',0],['Polar bears live in Antarctica.',1],['Murree gets snow in winter.',0]],TF));
+ mo(75,'December Weather',
+  CN(['snowflake','beach-with-umbrella'],'In December, children in <b>Pakistan</b> wear jumpers and shawls. In <b>Australia</b> and <b>South Africa</b> it is summer, so children go to the beach. In <b>Kenya</b>, near the Equator, it is warm as always.','Same month, different weather'),
+  MA('B. Match the place to its December weather.',['Skardu','Sydney','Lahore','Kenya'],['snowy and very cold','hot summer days','cold and foggy mornings','warm, near the Equator']),
+  CH('C. Circle.',[['In December, Cape Town is',['hot','snowy'],0],['In December, Toronto is',['snowy','hot'],0]]));
+ mo(76,'Keeping Warm',
+  CN(['scarf','gloves','fire'],'Our bodies lose heat in cold weather. <b>Layers</b> of clothes trap warm air. <b>Wool</b> keeps us warm. Hot food and drinks warm us from inside. In the Arctic, some people once built <b>igloos</b> from blocks of snow.','How we keep warm'),
+  CP('B. Helps us keep warm? Circle yes or no.',[['scarf','a woolly scarf',0],['gloves','gloves',0],['soft-ice-cream','an ice cream',1],['teacup-without-handle','hot chai',0]],YN));
+ mo(77,'Winter Fun',
+  CH('B. Circle.',[['People ski at',['Malam Jabba','Karachi beach'],0],['A snowman is made of',['snow','sand'],0],['Skating is done on',['ice','grass'],0]]));
+ mo(78,'Animals in Winter',
+  CN(['bear','swan','fox'],'In winter, food is hard to find. Some animals <b>hibernate</b>: they sleep deeply until spring. Some <b>migrate</b>: they travel to warmer places. Every winter, ducks and other birds fly from cold Siberia to lakes in <b>Pakistan</b>. Others grow <b>thick fur</b>.','Animals and the cold'),
+  CH('B. True or false? Circle.',[['Hedgehogs hibernate in winter.',0],['Some birds fly to Pakistan for the winter.',0]],TF),
+  MA('C. Match.',['hibernate','migrate','thick fur'],['sleep through the winter','travel to a warmer place','keeps an animal warm']));
+ mo(79,'Winter Sums',
+  CN(['spiral-calendar','snowflake'],'In Pakistan the coldest months are <b>December</b>, <b>January</b> and <b>February</b>. In Australia these are the hottest months!','Winter months'),
+  WP('B. More winter sums.',['A shawl costs 500 rupees and a cap costs 200 rupees. Together they cost {{700}} rupees.','8 children made 2 snowmen each. They made {{16}} snowmen.','It was 15 °C at noon and 6 °C at night. It got {{9}} degrees colder.','40 ducks came to the lake. 12 flew on. {{28}} ducks stayed.']));
+ mo(80,'Postcard from Winter',
+  CN(['envelope','snowflake'],'A good postcard says <b>where</b> you are, what the <b>weather</b> is like, what people <b>do</b> there and how you <b>feel</b>. Use describing words like icy, frosty, snowy and cosy.','Writing about winter'),
+  CH('B. Circle the best describing word.',[['The snow was soft and',['white','hot'],0],['The lake was frozen and',['icy','sandy'],0]]));
+ addPages(S,'Winter around the world',[
+  pg('Winter Warm-up ★','Start here if this topic is new. Talk about what you wear when it is cold.','Say what winter is like.',
+   CN(['snowflake','snowman','scarf'],'<b>Winter</b> is the coldest season. Days are short and nights are long. In some places it <b>snows</b>. We wear warm clothes.','Winter'),
+   BK(['cold','snow','scarf','short']),
+   F('A. Use the words in the box.',['Winter is the {{cold}} season.','In Murree, {{snow}} falls in winter.','I wear a {{scarf}} round my neck.','Winter days are {{short}}.'],1),
+   CP('B. Winter or summer? Circle.',[['snowman','a snowman',0],['beach-with-umbrella','the beach',1],['gloves','gloves',0],['soft-ice-cream','ice cream in the sun',1]],['winter','summer']),
+   DR('C. Draw yourself dressed for winter.',40)),
+  pg('Winter Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why winter is not the same everywhere.',
+   CH('A. True or false? Circle.',[['When Pakistan has winter, Australia has summer.',0],['Penguins and polar bears live together.',1],['Places near the Equator are warm all year.',0],['Some birds migrate to Pakistan in winter.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "It is summer in Australia in December."',0],['Hina says: "Hedgehogs fly south in winter."',1],['Omar says: "Wool keeps us warm."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Canada','Russia','Kenya'],2],['',['scarf','gloves','sandals'],2],['',['penguin','polar bear','camel'],2]]),
+   WP('D. Solve.',['Murree was 4 °C. Karachi was 22 °C. Karachi was {{18}} degrees warmer.','A family stayed in Swat for 3 nights and in Murree for 2 nights. That is {{5}} nights.'])),
+  pg('Topic Test: Winter around the World (1)','A grown-up reads the instructions and marks the test out of 20.','Check the Equator, seasons and winter words.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['The Earth is tilted.',0],['December is summer in Pakistan.',1],['Penguins live in Antarctica.',0],['Some animals sleep through winter.',0],['The Equator is a cold place.',1]],TF),
+   BK(['Equator','hibernate','migrate','Malam Jabba','igloo']),
+   F('2. Use the words in the box. (5 marks)',['The line round the middle of the Earth is the {{Equator}}.','Animals that sleep all winter {{hibernate}}.','Birds that fly to warmer places {{migrate}}.','People ski at {{Malam Jabba}} in Swat.','A house made of snow blocks is an {{igloo}}.'],1)),
+  pg('Topic Test: Winter around the World (2)','Add up your marks from both pages.','Check places, animals and winter maths.',
+   MA('3. Match. (4 marks)',['the Arctic','Antarctica','Australia','Pakistan'],['polar bears','penguins','summer in December','winter in December']),
+   SO('4. North or south of the Equator? Sort. (4 marks)',['north','south'],['Canada','Australia','Russia','South Africa'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['It snowed 6 cm on Monday and 9 cm on Tuesday. That is {{15}} cm of snow.','A coat costs 900 rupees. A hat costs 300 rupees. The coat costs {{600}} rupees more.']),
+   HOW),
+  pg('Word Mat: Winter around the World','Keep this mat on the table. Read the words together.','Know winter words, places and animals.',
+   CN(['globe-showing-asia-australia','sun'],'<b>Equator</b>: the line round the middle of the Earth · <b>north</b> of it: Pakistan, China, Canada, Russia, the UK · <b>south</b> of it: Australia, South Africa, New Zealand · when the north has winter, the south has summer','The Earth and seasons'),
+   CN(['polar-bear','penguin','swan'],'<b>Arctic</b>: polar bears · <b>Antarctica</b>: penguins · <b>hibernate</b>: sleep through winter · <b>migrate</b>: travel to a warmer place · <b>thick fur</b>: keeps animals warm','Winter animals'),
+   NO('Keep warm: wear layers, a woolly hat, gloves and socks, and drink something hot. Winter in Pakistan is December, January and February.'),
+   BK(['winter','Equator','north','south','snow','frost','fog','hibernate','migrate','igloo']),
+   DR('Draw a winter scene from a place in the world you would like to visit.',150))]);
+});

@@ -785,38 +785,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g2-geography (30 pages)
-- p24 0.71 My neighbourhood map / Draw My Area
-- p51 0.48 Rivers and lakes / Rivers of Pakistan
-- p52 0.45 Rivers and lakes / Parts of a River
-- p53 0.39 Rivers and lakes / Land of Five Rivers
-- p54 0.44 Rivers and lakes / What Is a Lake?
-- p55 0.26 Rivers and lakes / River, Lake or Sea?
-- p56 0.63 Rivers and lakes / Rivers Help Us
-- p57 0.33 Rivers and lakes / Dams on Our Rivers
-- p58 0.30 Rivers and lakes / Keep Rivers Clean
-- p59 0.39 Rivers and lakes / River Maths
-- p60 0.42 Rivers and lakes / My River Journey
-- p61 0.48 Farming in Pakistan / A Farming Country
-- p62 0.43 Farming in Pakistan / Crops We Grow
-- p63 0.45 Farming in Pakistan / Winter and Summer Crops
-- p64 0.53 Farming in Pakistan / Water for Farms
-- p65 0.40 Farming in Pakistan / From Seed to Roti
-- p66 0.30 Farming in Pakistan / Farm Animals
-- p67 0.67 Farming in Pakistan / A Farm Map
-- p68 0.30 Farming in Pakistan / Farmers Then and Now
-- p69 0.35 Farming in Pakistan / Farm Sums
-- p70 0.42 Farming in Pakistan / My Farm
-- p71 0.51 Winter around the world / Not the Same Everywhere
-- p72 0.31 Winter around the world / North and South
-- p74 0.63 Winter around the world / Winter Places
-- p75 0.30 Winter around the world / December Weather
-- p76 0.33 Winter around the world / Keeping Warm
-- p77 0.63 Winter around the world / Winter Fun
-- p78 0.30 Winter around the world / Animals in Winter
-- p79 0.35 Winter around the world / Winter Sums
-- p80 0.43 Winter around the world / Postcard from Winter
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -1021,6 +989,9 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 
 ## g2-science (1 pages)
 - p84 0.72 Practice paper / Science Practice Paper (4)
+
+## g2-geography (1 pages)
+- p24 0.71 My neighbourhood map / Draw My Area
 
 ## g2-social (1 pages)
 - p84 0.68 Practice paper / Social Studies Practice Paper (4)

@@ -5212,3 +5212,178 @@ DEPTH.push(({addPages})=>{const S='g3-history';
    NO('<b>Remember</b>: most places explorers reached already had people living there. Local guides and sailors showed them the way.'),
    BK(['explorer','journey','route','compass','map','key','scale','voyage','spices','monsoon']))]);
 });
+
+/* D105: Grade 3 Geography topics 1 to 4. Old pages p1 to p12 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-geography';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+
+ /* ---- Topic 1: Landforms and water ---- */
+ mo(1,'Landforms',
+  CN(['snow-capped-mountain','tractor','desert'],'A <b>landform</b> is a natural shape of the land. Pakistan has them all: high <b>mountains</b> in the north, the high, flat <b>Potohar Plateau</b>, the wide <b>Indus Plain</b> in Punjab and Sindh, the <b>Thar</b> and <b>Cholistan</b> deserts, and <b>Astola</b>, an island in the Arabian Sea.','Landforms of our country'),
+  CH('B. True or false? Circle.',[['A plateau is high land with a flat top.',0],['A valley is very high land.',1],['An island has water all around it.',0],['A desert gets a lot of rain.',1]],TF)
+  );
+ mo(2,'Water Bodies',
+  CN(['water-wave','ice','droplet'],'A <b>water body</b> is any area of water. <b>Oceans</b> and <b>seas</b> are salty. <b>Rivers</b>, most <b>lakes</b> and <b>glaciers</b> hold fresh water. Pakistan has long glaciers such as <b>Baltoro</b> in the Karakoram. <b>Manchar Lake</b> in Sindh is our largest freshwater lake, and <b>Keenjhar Lake</b> gives Karachi water to drink.','Salty water and fresh water'),
+  SO('B. Sort. Salty or fresh?',['salty water','fresh water'],['Arabian Sea','Indus River','Indian Ocean','Manchar Lake','glacier ice','sea waves'],[0,1,0,1,1,0]));
+ mo(3,'Landforms of Pakistan',
+  CN(['mountain','sheaf-of-rice','camel'],'The north is full of mountains: <b>K2</b> (8,611 m) is the second highest mountain in the world. The <b>Balochistan Plateau</b> is high and dry. The <b>Indus Plain</b> has rich soil for farming. The <b>Thar</b> desert is in Sindh, and <b>Cholistan</b> and <b>Thal</b> are deserts in Punjab.','North to south'),
+  CH('B. More practice. Circle.',[['Cholistan is in',['Punjab','Gilgit-Baltistan'],0],['Rich soil for crops is found in the',['Indus Plain','desert'],0],['The Balochistan Plateau is',['high and dry','low and wet'],0],['Nanga Parbat is a',['mountain','lake'],0]]),
+  WR('C. Name one landform in the south of Pakistan.',[L]));
+ addPages(S,'Landforms and water',[
+  pg('Landforms Warm-up ★','Start here if this topic is new. Look at a picture of each landform.','Name the main landforms and water bodies.',
+   CN(['mountain','desert','water-wave'],'A <b>mountain</b> is very high land. A <b>plain</b> is wide, flat land. A <b>desert</b> is dry and sandy. A <b>river</b> is fresh water that flows to the sea.','Land and water'),
+   CP('A. Is it a landform? Circle yes or no.',[['mountain','mountain',0],['desert','desert',0],['automobile','car',1],['palm-tree','island',0],['house','house',1],['snow-capped-mountain','valley',0]],YN),
+   BK(['mountain','river','desert','sea']),
+   F('B. Use the words in the box.',['K2 is a high {{mountain}}.','The Indus is a long {{river}}.','Thar is a hot {{desert}}.','Karachi is next to the Arabian {{Sea}}.'],1),
+   DR('C. Draw a mountain with a river flowing down to the sea.',40)),
+  pg('Landforms Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how landforms and water bodies are different.',
+   CH('A. True or false? Circle.',[['K2 is the second highest mountain in the world.',0],['A glacier is a river of ice.',0],['Lakes are always salty.',1],['A plateau is high, flat land.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "A canal is made by nature."',1],['Hina says: "Thar is a desert in Sindh."',0],['Omar says: "Valleys are higher than the mountains around them."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Thar','Cholistan','Manchar'],2],['',['river','lake','plateau'],2],['',['K2','Nanga Parbat','Keenjhar'],2]]),
+   WR('D. A drop of water melts from a glacier. Write the landforms it passes on its way to the sea.',[L,L])),
+  pg('Topic Test: Landforms and Water (1)','A grown-up reads the instructions and marks the test out of 20.','Check landforms and water bodies.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['A plain is wide, flat land.',0],['An island has water all around it.',0],['The sea is fresh water.',1],['Potohar is a plateau.',0],['A desert gets lots of rain.',1]],TF),
+   BK(['glacier','valley','Manchar','canal','plateau']),
+   F('2. Use the words in the box. (5 marks)',['A {{glacier}} is a slow river of ice.','Low land between mountains is a {{valley}}.','{{Manchar}} is our largest freshwater lake.','A {{canal}} is a waterway made by people.','High, flat land is a {{plateau}}.'],1)),
+  pg('Topic Test: Landforms and Water (2)','Add up your marks from both pages.','Check landforms of Pakistan.',
+   MA('3. Match. (4 marks)',['K2','Thar','Astola','Indus Plain'],['a mountain','a desert','an island','flat farmland']),
+   SO('4. Sort. Salty or fresh? (3 marks)',['salty','fresh'],['Arabian Sea','Saiful Muluk Lake','Indian Ocean'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['K2 is 8,611 m high. Nanga Parbat is 8,126 m. K2 is {{485}} m higher.','A climber goes up 500 m a day. In 4 days he climbs {{2,000}} m.']),
+   WR('6. Name one landform near your home. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Landforms and Water','Keep this mat on the table. Read the words together.','Know the key words for landforms and water.',
+   CN(['snow-capped-mountain','tractor','desert'],'<b>mountain</b>: very high land · <b>valley</b>: low land between hills · <b>plain</b>: wide, flat land · <b>plateau</b>: high, flat land · <b>desert</b>: dry land · <b>island</b>: land with water all around','Landforms'),
+   CN(['water-wave','ice','droplet'],'<b>ocean</b> and <b>sea</b>: salty · <b>river</b>, <b>lake</b>, <b>glacier</b>: fresh · <b>canal</b>: made by people','Water bodies'),
+   NO('In Pakistan: <b>K2</b> (mountain) · <b>Potohar</b> (plateau) · <b>Indus Plain</b> · <b>Thar</b>, <b>Cholistan</b> (deserts) · <b>Astola</b> (island) · <b>Manchar</b>, <b>Saiful Muluk</b> (lakes) · <b>Baltoro</b> (glacier)'),
+   BK(['landform','mountain','valley','plain','plateau','desert','island','glacier','lake','canal']),
+   DR('Draw an island with a mountain, a river and a lake.',140))]);
+
+ /* ---- Topic 2: Weather and climate ---- */
+ mo(4,'Weather Words',
+  CN(['thermometer','umbrella-with-rain-drops','wind-face'],'Weather watchers use tools. A <b>thermometer</b> measures how hot or cold it is, in degrees Celsius (<b>°C</b>). A <b>rain gauge</b> collects rain to measure how much fell. A <b>wind vane</b> shows which way the wind blows. Weather can change from hour to hour.','Measuring the weather'),
+  MA('B. Match the tool to what it measures.',['thermometer','rain gauge','wind vane'],['temperature','rainfall','wind direction']),
+  FP('C. What is the weather? Fill in.',[['fog','We cannot see far, it is {{foggy}}.'],['cloud-with-snow','Snowflakes fall when it is {{snowy}}.']],2));
+ mo(5,'Seasons in Pakistan',
+  CN(['snowflake','blossom','sun','cloud-with-rain','fallen-leaf'],'Pakistan has <b>winter</b> (December to February), <b>spring</b> (March and April), a long hot <b>summer</b> (May to September) and <b>autumn</b> (October and November). The <b>monsoon</b> brings heavy rain in <b>July, August and September</b>. <b>Jacobabad</b> in Sindh is one of the hottest cities in the world.','Our seasons'),
+  MA('B. Match the season to its months.',['winter','spring','monsoon','autumn'],['December to February','March and April','July to September','October and November']));
+ mo(6,'Weather Diary',
+  CN(['thermometer','sun','cold-face'],'<b>Weather</b> is what the air is like today. <b>Climate</b> is the usual weather of a place over many years. Karachi has a <b>warm</b> climate by the sea. Skardu has a <b>cold</b> climate in the mountains. Water freezes at <b>0 °C</b>.','Weather or climate?'),
+  WP('B. Solve.',['Monday was 28 °C. Tuesday was 33 °C. Tuesday was {{5}} degrees warmer.','Skardu was -4 °C at night and 6 °C at noon. It warmed up by {{10}} degrees.']),
+  CH('C. Weather or climate? Circle.',[['It is raining in Lahore right now.',0],['Karachi is warm for most of the year.',1]],['weather','climate']));
+ addPages(S,'Weather and climate',[
+  pg('Weather Warm-up ★','Start here if this topic is new. Look out of the window first.','Name kinds of weather and the seasons.',
+   CN(['sun','cloud','cloud-with-rain','wind-face'],'<b>Weather</b> is what the sky and air are like today. It can be <b>sunny</b>, <b>cloudy</b>, <b>rainy</b> or <b>windy</b>. A <b>thermometer</b> tells us how hot or cold it is.','Weather'),
+   CP('A. Is it a kind of weather? Circle yes or no.',[['sun','sunny',0],['cloud-with-rain','rainy',0],['pizza','pizza',1],['fog','foggy',0],['bicycle','bicycle',1],['wind-face','windy',0]],YN),
+   BK(['umbrella','coat','hat','thermometer']),
+   F('B. Use the words in the box.',['On a rainy day I take an {{umbrella}}.','On a cold day I wear a warm {{coat}}.','On a sunny day I wear a {{hat}}.','A {{thermometer}} tells us the temperature.'],1),
+   DR('C. Draw today\'s weather.',35)),
+  pg('Weather Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain the difference between weather and climate.',
+   CH('A. True or false? Circle.',[['Climate is the weather of one day.',1],['A rain gauge measures rainfall.',0],['Water freezes at 0 °C.',0],['The monsoon brings heavy rain in summer.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "A wind vane tells us the temperature."',1],['Hina says: "Skardu is colder than Karachi in winter."',0],['Zara says: "Fog is common in Punjab in summer."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['thermometer','rain gauge','frying pan'],2],['',['sunny','rainy','Tuesday'],2]]),
+   WR('D. Bilal is going from Karachi to Skardu in January. What should he pack? Explain why.',[L,L])),
+  pg('Topic Test: Weather and Climate (1)','A grown-up reads the instructions and marks the test out of 20.','Check weather words and tools.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Weather can change in one day.',0],['A thermometer measures rain.',1],['Snow falls in the northern mountains.',0],['The hottest months are December and January.',1],['Climate is the usual weather over many years.',0]],TF),
+   BK(['monsoon','thermometer','autumn','rain gauge','foggy']),
+   F('2. Use the words in the box. (5 marks)',['A {{thermometer}} measures temperature.','A {{rain gauge}} measures rainfall.','The {{monsoon}} brings heavy rain.','Leaves fall in {{autumn}}.','When it is hard to see far, it is {{foggy}}.'],1)),
+  pg('Topic Test: Weather and Climate (2)','Add up your marks from both pages.','Check seasons, weather and climate.',
+   MA('3. Match. (4 marks)',['winter','summer','spring','wind vane'],['cold, with fog in Punjab','hot, with long days','flowers bloom','shows wind direction']),
+   CH('4. Weather or climate? Circle. (3 marks)',[['It is cloudy today.',0],['Murree is cool most of the year.',1],['It rained last night.',0]],['weather','climate']),
+   WP('5. Solve. (2 marks)',['It was 31 °C at noon and 24 °C at night. It cooled by {{7}} degrees.','It rained 6 days in June and 15 in July. That is {{21}} rainy days.']),
+   WR('6. Write today\'s weather in one sentence. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Weather and Climate','Keep this mat on the table. Read the words together.','Know the key words for weather and climate.',
+   CN(['sun','cloud-with-rain','fog','cloud-with-snow'],'<b>sunny</b> · <b>cloudy</b> · <b>rainy</b> · <b>windy</b> · <b>foggy</b> · <b>snowy</b> · <b>weather</b>: today · <b>climate</b>: the usual pattern over many years','Weather words'),
+   CN(['thermometer','umbrella-with-rain-drops','wind-face'],'<b>thermometer</b>: temperature in °C · <b>rain gauge</b>: rainfall · <b>wind vane</b>: wind direction','Weather tools'),
+   CY('Seasons in Pakistan',[['snowflake','winter Dec to Feb'],['blossom','spring Mar, Apr'],['sun','summer May to Sep'],['fallen-leaf','autumn Oct, Nov']],1),
+   BK(['weather','climate','temperature','season','monsoon','thermometer','rain gauge','wind vane','forecast','fog']),
+   DR('Draw a weather symbol for each day of the weekend.',70))]);
+
+ /* ---- Topic 3: Pakistan and its neighbours ---- */
+ mo(7,'Our Neighbours',
+  CN(['world-map','compass','crescent-moon'],'Pakistan is in <b>South Asia</b>. It shares borders with four countries: <b>China</b>, <b>India</b>, <b>Iran</b> and <b>Afghanistan</b>. In the south, its <b>coast</b> on the <b>Arabian Sea</b> is over 1,000 km long. Our shortest border is with China, high in the mountains.','Where is Pakistan?'),
+  MA('B. Match the country to its capital.',['China','India','Iran','Afghanistan'],['Beijing','New Delhi','Tehran','Kabul']),
+  CH('C. Circle.',[['Pakistan is in',['South Asia','Africa'],0],['Our shortest border is with',['China','India'],0]]));
+ mo(8,'Neighbour Facts',
+  CN(['motorway','mountain','station'],'People and goods cross borders at <b>border crossings</b>. The <b>Karakoram Highway</b> reaches China at the <b>Khunjerab Pass</b>. <b>Torkham</b>, through the <b>Khyber Pass</b>, leads to Afghanistan. <b>Wagah</b>, near Lahore, leads to India. <b>Taftan</b>, in Balochistan, leads to Iran.','Crossing points'),
+  MA('B. Match the crossing to the country.',['Khunjerab Pass','Torkham','Wagah','Taftan'],['China','Afghanistan','India','Iran']),
+  CH('C. True or false? Circle.',[['Wagah is near Karachi.',1],['Taftan is in Balochistan.',0]],TF));
+ mo(9,'Map Work',
+  NO('On your map, write N at the top. Mark Islamabad with a star, and show the Arabian Sea in the south.'),
+  F('Write the direction from Pakistan.',['China: {{north-east}}','India: {{east}}','Iran: {{west}}','Afghanistan: {{north-west}}'],2),
+  CH('Circle.',[['The sea to the south of Pakistan is the',['Arabian Sea','Red Sea'],0],['The capital, Islamabad, is in the',['north','south'],0]]));
+ addPages(S,'Pakistan and its neighbours',[
+  pg('Neighbours Warm-up ★','Start here if this topic is new. Find Pakistan on a world map.','Name Pakistan\'s four neighbours.',
+   CN(['world-map','handshake'],'A <b>neighbour</b> country is one that shares a <b>border</b> with us. Pakistan has four neighbours: <b>China</b>, <b>India</b>, <b>Iran</b> and <b>Afghanistan</b>. The <b>Arabian Sea</b> is to the south.','Our neighbours'),
+   {t:"map",rows:["snow-capped-mountain:Afghanistan|mountain:Karakoram|classical-building:China","camel:Iran|crescent-moon:Pakistan|elephant:India","ship:Arabian Sea|water-wave:Arabian Sea|desert:India"]},
+   CH('A. Use the picture map. Circle.',[['China is to the',['north-east','south-west'],0],['Iran is to the',['west','east'],0],['India is to the',['east','west'],0],['The Arabian Sea is to the',['south','north'],0]])),
+  pg('Neighbours Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how neighbours are linked to Pakistan.',
+   CH('A. True or false? Circle.',[['Kabul is the capital of Afghanistan.',0],['Pakistan shares a border with Nepal.',1],['The Karakoram Highway links Pakistan and China.',0],['Tehran is the capital of Iran.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "Wagah is on the border with Iran."',1],['Bilal says: "The Arabian Sea is part of the Indian Ocean."',0],['Zara says: "China is to the south of Pakistan."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Beijing','Kabul','Lahore'],2],['',['Torkham','Wagah','Murree'],2],['',['China','Iran','Egypt'],2]]),
+   NO('<b>Did you know?</b> A thin strip of Afghanistan, the <b>Wakhan Corridor</b>, lies between Pakistan and Tajikistan, so they do not share a border.'),
+   WR('D. Why is it good to be friends with our neighbours? Give two reasons.',[L,L])),
+  pg('Topic Test: Pakistan and its Neighbours (1)','A grown-up reads the instructions and marks the test out of 20.','Check Pakistan\'s neighbours and directions.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['China is north-east of Pakistan.',0],['India is west of Pakistan.',1],['Pakistan has four neighbour countries.',0],['The Arabian Sea is north of Pakistan.',1],['Pakistan is in South Asia.',0]],TF),
+   BK(['Kabul','Beijing','New Delhi','Tehran','Islamabad']),
+   F('2. Use the words in the box. (5 marks)',['The capital of Pakistan is {{Islamabad}}.','The capital of China is {{Beijing}}.','The capital of Iran is {{Tehran}}.','The capital of Afghanistan is {{Kabul}}.','The capital of India is {{New Delhi}}.'],1)),
+  pg('Topic Test: Pakistan and its Neighbours (2)','Add up your marks from both pages.','Check border crossings and links.',
+   MA('3. Match. (4 marks)',['Khunjerab Pass','Torkham','Wagah','Taftan'],['to China','to Afghanistan','to India','to Iran']),
+   SO('4. Sort. Neighbour or not? (3 marks)',['neighbour','not a neighbour'],['Iran','Japan','Afghanistan'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A truck drove 120 km, then 150 km: {{270}} km.','4 buses each carried 30 people: {{120}} people.']),
+   WR('6. Which neighbour would you like to visit? (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Pakistan and its Neighbours','Keep this mat on the table. Read the words together.','Know the key words and facts about our neighbours.',
+   CN(['compass','world-map'],'<b>China</b>: north-east · <b>India</b>: east · <b>Iran</b>: west · <b>Afghanistan</b>: north-west · <b>Arabian Sea</b>: south','Directions'),
+   CN(['classical-building','round-pushpin'],'<b>Islamabad</b> (Pakistan) · <b>Beijing</b> (China) · <b>New Delhi</b> (India) · <b>Tehran</b> (Iran) · <b>Kabul</b> (Afghanistan)','Capitals'),
+   NO('Crossings: <b>Khunjerab Pass</b> to China · <b>Torkham</b> to Afghanistan · <b>Wagah</b> to India · <b>Taftan</b> to Iran'),
+   BK(['neighbour','border','capital','South Asia','coast','highway','pass','crossing','north-east','north-west']),
+   DR('Draw Pakistan and label its four neighbours.',160))]);
+
+ /* ---- Topic 4: Rivers of Pakistan ---- */
+ mo(10,'The Indus River',
+  CN(['water-wave','dolphin','high-voltage'],'The Indus is about <b>3,180 km</b> long. The rare <b>Indus river dolphin</b>, our national mammal, lives in it. It is almost blind and finds food by sound. Near the sea the Indus splits into many small channels called a <b>delta</b>. <b>Tarbela Dam</b> stores its water and makes <b>electricity</b>.','The mighty Indus'),
+  FP('B. Fill in.',[['dolphin','The Indus river {{dolphin}} is almost blind.'],['high-voltage','Tarbela Dam makes {{electricity}}.'],['snow-capped-mountain','The Indus starts in the mountains of {{Tibet}}.'],['water-wave','Near the sea the river forms a {{delta}}.']],2));
+ mo(11,'Rivers of Punjab',
+  CN(['water-wave','link','sheaf-of-rice'],'A small river that joins a bigger river is a <b>tributary</b>. The <b>Jhelum</b> and <b>Ravi</b> join the <b>Chenab</b>, and the Chenab joins the <b>Sutlej</b>. Together they flow into the <b>Indus</b>. The <b>Kabul River</b> joins the Indus at <b>Attock</b>. Their water feeds canals that water the farms of Punjab.','Tributaries'),
+  CH('B. Circle.',[['A river that joins a bigger river is a',['tributary','delta'],0],['The Kabul River joins the Indus at',['Attock','Karachi'],0],['Mangla Dam is on the',['Jhelum','Ravi'],0],['Punjab means land of five',['waters','mountains'],0]]),
+  WR('C. Which river is closest to your city?',[L]));
+ mo(12,'Why Rivers Matter',
+  CN(['potable-water','tractor','high-voltage','fish'],'Rivers give us water to <b>drink</b>, water for <b>farms</b>, <b>electricity</b> from dams and <b>fish</b> to eat. Rubbish, waste from factories and dirty drains <b>pollute</b> rivers and harm the people and animals that need them.','Rivers help us'),
+  SO('B. Sort. Helps the river or harms it?',['helps','harms'],['planting trees on the banks','factory waste in the water','picking up litter','plastic bags in the river'],[0,1,0,1]));
+ addPages(S,'Rivers of Pakistan',[
+  pg('Rivers Warm-up ★','Start here if this topic is new. Trace the Indus on a map with your finger.','Name the Indus and say how rivers help us.',
+   CN(['water-wave','snow-capped-mountain','ship'],'A <b>river</b> is fresh water flowing to the sea. The <b>Indus</b> is Pakistan\'s longest river. It starts in the <b>mountains</b> and flows south to the <b>Arabian Sea</b>.','The Indus'),
+   CP('A. Do rivers help with this? Circle yes or no.',[['potable-water','drinking water',0],['sheaf-of-rice','growing crops',0],['fish','fishing',0],['video-game','video games',1],['high-voltage','electricity',0],['pizza','making pizza boxes',1]],YN),
+   BK(['Indus','sea','farms','dam']),
+   F('B. Use the words in the box.',['The {{Indus}} is our longest river.','It flows into the Arabian {{Sea}}.','River water helps {{farms}} grow crops.','A {{dam}} stores river water.'],1),
+   DR('C. Draw a river flowing from the mountains to the sea.',35)),
+  pg('Rivers Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how Pakistan\'s rivers join and why they matter.',
+   CH('A. True or false? Circle.',[['The Indus river dolphin is our national mammal.',0],['A delta forms where a river starts.',1],['Lahore is on the river Ravi.',0],['The Kabul River joins the Indus at Attock.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Rivers flow uphill to the mountains."',1],['Hina says: "Tarbela Dam is on the Indus."',0],['Omar says: "Throwing rubbish in a river is fine."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Jhelum','Chenab','Ravi','Thar'],3],['',['Tarbela','Mangla','Warsak','Murree'],3],['',['tributary','delta','canal','desert'],3]]),
+   WR('D. Write a short message asking people to keep rivers clean.',[L,L])),
+  pg('Topic Test: Rivers of Pakistan (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about the Indus and Punjab rivers.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['The Indus is the longest river in Pakistan.',0],['The Indus flows into the Arabian Sea.',0],['Mangla Dam is on the Indus.',1],['Rivers give us fresh water.',0],['Punjab means land of five deserts.',1]],TF),
+   BK(['Tibet','Tarbela','tributary','Ravi','delta']),
+   F('2. Use the words in the box. (5 marks)',['The Indus starts in {{Tibet}}.','{{Tarbela}} Dam is on the Indus.','A river that joins a bigger one is a {{tributary}}.','Lahore is on the {{Ravi}}.','Many small channels near the sea make a {{delta}}.'],1)),
+  pg('Topic Test: Rivers of Pakistan (2)','Add up your marks from both pages.','Check why rivers matter.',
+   MA('3. Match. (4 marks)',['Jhelum','dam','canal','dolphin'],['has Mangla Dam on it','stores water and makes electricity','carries water to fields','lives in the Indus']),
+   SO('4. Sort. Helps or harms the river? (3 marks)',['helps','harms'],['planting trees','dumping rubbish','saving water'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A boat travels 15 km a day. In 6 days it goes {{90}} km.','40 dolphins were counted. 8 more were found. Now there are {{48}}.']),
+   WR('6. Write one way you can save water at home. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Rivers of Pakistan','Keep this mat on the table. Read the words together.','Know the key words and facts about our rivers.',
+   CN(['snow-capped-mountain','water-wave','ship'],'<b>Indus</b>: about 3,180 km, from <b>Tibet</b> to the <b>Arabian Sea</b> · <b>delta</b> near the sea · <b>Indus river dolphin</b>','The Indus'),
+   CN(['link','high-voltage','sheaf-of-rice'],'Punjab rivers: <b>Jhelum</b>, <b>Chenab</b>, <b>Ravi</b>, <b>Sutlej</b>, <b>Beas</b> · <b>Kabul River</b> joins at Attock · dams: <b>Tarbela</b> (Indus), <b>Mangla</b> (Jhelum)','Tributaries and dams'),
+   CY('A river\'s journey',[['snow-capped-mountain','glacier melts'],['water-wave','river flows'],['link','tributaries join'],['sheaf-of-rice','waters farms'],['ship','reaches the sea']]),
+   BK(['river','source','tributary','delta','dam','canal','electricity','pollution','Indus','dolphin']),
+   DR('Draw the Indus with one dam and one city.',70))]);
+});

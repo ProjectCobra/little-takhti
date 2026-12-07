@@ -705,19 +705,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.35 Coding with arrows / Robot Sums
 - p80 0.44 Coding with arrows / My Robot Game
 
-## g3-geography (78 pages)
-- p1 0.35 Landforms and water / Landforms
-- p2 0.31 Landforms and water / Water Bodies
-- p3 0.20 Landforms and water / Landforms of Pakistan
-- p4 0.35 Weather and climate / Weather Words
-- p5 0.25 Weather and climate / Seasons in Pakistan
-- p6 0.25 Weather and climate / Weather Diary
-- p7 0.31 Pakistan and its neighbours / Our Neighbours
-- p8 0.26 Pakistan and its neighbours / Neighbour Facts
-- p9 0.46 Pakistan and its neighbours / Map Work
-- p10 0.40 Rivers of Pakistan / The Indus River
-- p11 0.33 Rivers of Pakistan / Rivers of Punjab
-- p12 0.30 Rivers of Pakistan / Why Rivers Matter
+## g3-geography (66 pages)
 - p13 0.26 Crops and resources / Crops of Pakistan
 - p14 0.25 Crops and resources / Where Is It Found?
 - p15 0.31 Crops and resources / Uses of Resources

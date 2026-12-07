@@ -6359,3 +6359,226 @@ DEPTH.push(({addPages})=>{const S='g2-computer';
    CN(['warning','link'],'Do not open links or files from people you do not know. Tell a grown-up about any unkind or strange email.','Stay safe'),
    BK(['email','address','inbox','subject','greeting','message','sign-off','Send','reply','kind','link','check']))]);
 });
+
+/* D115: Grade 2 ICT topics 9 to 12 (Screen time balance; Taking care of devices; Typing practice; Simple slides).
+   Old pages p25 to p50 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g2-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const HN=['healthy','not healthy'],GC=['good care','bad care'],SN=['safe','not safe'],GN=['good','not good'];
+
+ /* ---- Topic 9: Screen time balance ---- */
+ mo(25,'Healthy Habits',
+  CN(['mobile-phone','television','soccer-ball'],'<b>Screen time</b> is time we spend on phones, tablets, computers and TV. Screens help us learn and have fun, but our bodies also need <b>play</b>, <b>sleep</b>, <b>reading</b> and <b>family time</b>. A good day has a <b>balance</b>.','Screen time balance'),
+  CP('B. Healthy habit or not? Circle.',[['bed','Screens off well before bedtime',0],['eye','Looking far away to rest my eyes',0],['fork-and-knife-with-plate','Watching videos at every meal',1],['person-running','Playing outside after school',0],['sleeping-face','Playing games late at night',1]],HN));
+ mo(26,'My Day',
+  CN(['alarm-clock','books','bed'],'Our day has many parts: school, homework, meals, play, family time and sleep. Screens should be only a <b>small part</b> of the day. We agree on screen time with our grown-ups.','A balanced day'),
+  CH('B. Screen or no screen? Circle.',[['flying a kite',['screen','no screen'],1],['a video call with Nani',['screen','no screen'],0],['building with blocks',['screen','no screen'],1],['a cartoon on TV',['screen','no screen'],0]]),
+  WP('C. Work it out.',['Sana watched cartoons for 20 minutes and played a game for 10 minutes. That is {{30}} minutes of screen time.','Omar may use the tablet for 30 minutes. He has used 20 minutes. He has {{10}} minutes left.']));
+ mo(27,'Fun Without Screens',
+  CN(['kite','books','puzzle-piece'],'There are lots of ways to have fun <b>without a screen</b>: reading, drawing, puzzles, board games, helping at home and playing outside.','Screen-free fun'),
+  BK(['kite','book','puzzle','football']),
+  FP('B. Name the screen-free fun. Use the box.',[['kite','flying a {{kite}}'],['books','reading a {{book}}'],['puzzle-piece','doing a {{puzzle}}'],['soccer-ball','playing {{football}}']],2));
+ addPages(S,'Screen time balance',[
+  pg('Screen Time Warm-up ★','Start here if this topic is new. Talk about your day together.','Know that screens are one part of a healthy day.',
+   CN(['mobile-phone','soccer-ball'],'Screens are fun, but we also need to <b>play</b>, <b>read</b> and <b>sleep</b>.','Balance'),
+   FP('A. Is it a screen? Write yes or no.',[['television','a TV: {{yes}}'],['kite','a kite: {{no}}'],['laptop','a laptop: {{yes}}'],['books','a book: {{no}}']],2),
+   BK(['play','sleep','break']),
+   F('B. Use the words in the box.',['I go outside to {{play}}.','I take a {{break}} from the screen.','I need lots of {{sleep}}.'],1),
+   CH('C. Healthy or not? Circle.',[['Reading a book at bedtime.',0],['Watching TV all day.',1],['Riding my bicycle.',0]],HN),
+   DR('D. Draw your favourite screen-free game.',75)),
+  pg('Screen Time Challenge ★★★','Read each question on your own first. A grown-up can help.','Plan screen time and explain healthy choices.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "Screens just before sleep help me sleep well."',1],['Hira says: "I look far away to rest my eyes."',0],['Saad says: "Learning apps are screen time too."',0],['Zara says: "If I am bored, I must use a screen."',1]],YN),
+   WP('B. Work it out.',['Omar has 45 minutes of screen time on Sunday. He uses 15 minutes in the morning. He has {{30}} minutes left.','Sana uses the tablet for 10 minutes a day for 7 days. That is {{70}} minutes.','Saad played outside for 40 minutes and on screens for 25 minutes. He played outside {{15}} minutes longer.']),
+   WR('C. Your friend says, "I cannot stop playing my game." Give two kind ideas to help.',[L,L]),
+   WR('D. Make a rule for screens at meal times. Say why.',[L])),
+  pg('Topic Test: Screen Time (1)','A grown-up reads the instructions and marks the test out of 20.','Check healthy screen habits.',
+   SC(20,10,16),
+   CP('1. Healthy or not? Circle. (6 marks)',[['person-running','Playing in the park',0],['sleeping-face','A game in bed late at night',1],['books','Reading with Dada',0],['television','TV on all day',1],['hourglass-done','Using a timer for screen time',0],['eye','Resting my eyes',0]],HN),
+   CH('2. Screen or no screen? Circle. (4 marks)',[['drawing with crayons',['screen','no screen'],1],['a game on a phone',['screen','no screen'],0],['a video lesson',['screen','no screen'],0],['skipping with a rope',['screen','no screen'],1]]),
+   WR('What is your favourite thing to do without a screen? (no marks)',[L])),
+  pg('Topic Test: Screen Time (2)','Add up your marks from both pages.','Check planning a balanced day.',
+   BK(['balance','timer','break','bedtime']),
+   F('3. Use the words in the box. (4 marks)',['A good day has a {{balance}} of things.','A {{timer}} tells me when screen time is over.','I take a {{break}} to stretch.','Screens go off before {{bedtime}}.'],1),
+   CH('4. True or false? Circle. (4 marks)',[['Our bodies need play and sleep.',0],['Screen time is only for games.',1],['We agree on screen time with grown-ups.',0],['Meals are a good time for family talk.',0]],TF),
+   WP('5. Work it out. (2 marks)',['Hira has 30 minutes of screen time. She used 10 minutes. {{20}} minutes are left.','Bilal read for 10 minutes a day for 5 days. That is {{50}} minutes.']),
+   HOW),
+  pg('Word Mat: Screen Time','Keep this mat on the table. Read the words together.','Know words about screen time.',
+   CN(['mobile-phone','television','laptop'],'<b>screen</b>: phone, tablet, computer or TV · <b>screen time</b>: time we spend on screens · <b>balance</b>: a bit of everything','Screen words'),
+   CN(['person-running','books','bed'],'<b>play</b> outside · <b>read</b> a book · <b>sleep</b> well · <b>family time</b> · <b>help</b> at home','A healthy day'),
+   CN(['hourglass-done','eye','alarm-clock'],'Set a <b>timer</b> · take a <b>break</b> and stretch · rest your <b>eyes</b> by looking far away · screens off before <b>bedtime</b>','Healthy screen habits'),
+   CY('A balanced day',[['school','school'],['fork-and-knife-with-plate','meals'],['soccer-ball','play'],['laptop','a little screen time'],['bed','sleep']]),
+   BK(['screen','screen time','balance','timer','break','stretch','eyes','play','read','sleep','bedtime','family']))]);
+
+ /* ---- Topic 10: Taking care of devices ---- */
+ mo(28,'Device Care',
+  CN(['mobile-phone','laptop','shield'],'Tablets, phones and laptops cost a lot and can break easily. We hold them with <b>two hands</b>, keep them in a <b>cover</b>, keep food and drinks <b>away</b>, and put them on a <b>flat table</b>, not near the edge.','Look after devices'),
+  CP('B. Good care or bad care? Circle.',[['cup-with-straw','Drinking juice next to the laptop',1],['raised-hand','Holding the tablet with two hands',0],['shield','Keeping the tablet in a cover',0],['sun','Leaving the phone in hot sun',1],['pencil','Tapping the screen with a pencil',1]],GC));
+ mo(29,'Battery Tips',
+  CN(['battery','electric-plug','warning'],'A <b>battery</b> stores power. We charge it with the <b>right charger</b>, on a hard, flat place, away from water. If a device or charger gets very <b>hot</b> or smells strange, we <b>stop</b> and <b>tell a grown-up</b>.','Battery safety'),
+  CH('B. Safe or not safe? Circle.',[['Charging the tablet on a table.',['safe','not safe'],0],['Pulling the plug out by its wire.',['safe','not safe'],1],['Touching a plug with wet hands.',['safe','not safe'],1],['Telling a grown-up the charger is hot.',['safe','not safe'],0]]),
+  WP('C. Work it out.',['The battery showed 60. After a video it showed 40. It went down by {{20}}.']));
+ mo(30,'Care Checklist',
+  CN(['sponge','check-mark-button','laptop'],'To <b>clean</b> a screen, switch it <b>off</b> first. Then wipe it gently with a soft, <b>dry</b> cloth. Never pour or spray water on a device. Wash your hands before you use it.','Cleaning a screen'),
+  F('B. Number the steps to clean a tablet screen: 1 to 4.',['Wipe gently from side to side. {{3}}','Get a soft, dry cloth. {{2}}','Switch the tablet off. {{1}}','Put it back in its cover. {{4}}']),
+  CH('C. True or false? Circle.',[['We spray water on the keyboard.',1],['We wash our hands before using a device.',0],['Sticky fingers can make keys stop working.',0]],TF));
+ addPages(S,'Taking care of devices',[
+  pg('Device Care Warm-up ★','Start here if this topic is new. Look at a tablet or phone together.','Know simple ways to care for devices.',
+   CN(['mobile-phone','raised-hand'],'We hold devices with <b>two hands</b> and keep them <b>dry</b> and <b>safe</b>.','Take care'),
+   CP('A. Good care or bad care? Circle.',[['raised-hand','Two hands',0],['cup-with-straw','Juice near it',1],['shield','A cover',0],['droplet','Wet hands',1]],GC),
+   BK(['hands','cover','dry']),
+   F('B. Use the words in the box.',['I hold it with two {{hands}}.','I keep it in a {{cover}}.','I keep it {{dry}}.'],1),
+   DR('C. Draw a tablet in a bright cover.',110)),
+  pg('Device Care Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain safe care and charging.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "Any charger is fine for any tablet."',1],['Hira says: "A hot charger means stop and tell a grown-up."',0],['Bilal says: "I clean the screen with a wet tissue while it is on."',1],['Sana says: "A cover helps if the tablet falls."',0]],YN),
+   WR('B. The laptop is on the edge of the bed next to a cup of tea. Write two things that could go wrong.',[L,L]),
+   WR('C. Why should we charge a tablet on a table and not on a pillow?',[L]),
+   WP('D. Work it out.',['A battery goes down by 10 every hour. It starts at 80. After 3 hours it is at {{50}}.','A family has 2 phones and 1 tablet. Each needs 1 charger. They need {{3}} chargers.'])),
+  pg('Topic Test: Device Care (1)','A grown-up reads the instructions and marks the test out of 20.','Check how to care for devices.',
+   SC(20,10,16),
+   CP('1. Good care or bad care? Circle. (6 marks)',[['shield','Using a cover',0],['cup-with-straw','Drinks next to the keyboard',1],['raised-hand','Holding it with two hands',0],['sun','Leaving it in hot sun',1],['sponge','Wiping with a soft, dry cloth',0],['hammer','Banging the keys hard',1]],GC),
+   CH('2. Safe or not safe? Circle. (4 marks)',[['Charging near the sink.',['safe','not safe'],1],['Using the right charger.',['safe','not safe'],0],['Charging on a hard table.',['safe','not safe'],0],['Touching a plug with wet hands.',['safe','not safe'],1]]),
+   WR('How do you look after a device at home? (no marks)',[L])),
+  pg('Topic Test: Device Care (2)','Add up your marks from both pages.','Check cleaning and battery safety.',
+   BK(['battery','charger','off','dry']),
+   F('3. Use the words in the box. (4 marks)',['A {{battery}} stores power.','We use the right {{charger}}.','We switch a device {{off}} before cleaning.','We clean it with a {{dry}} cloth.'],1),
+   F('4. Number the steps to charge a tablet: 1 to 4. (4 marks)',['Plug the charger into the wall. {{2}}','Ask a grown-up. {{1}}','Unplug it when it is full. {{4}}','Connect the tablet to the charger. {{3}}']),
+   WP('5. Work it out. (2 marks)',['The battery showed 90. Now it shows 70. It went down by {{20}}.','A tablet cover costs Rs 500 and a screen guard costs Rs 300. Together they cost Rs {{800}}.']),
+   HOW),
+  pg('Word Mat: Device Care','Keep this mat next to the computer. Read the words together.','Know words about caring for devices.',
+   CN(['mobile-phone','laptop','desktop-computer'],'<b>device</b>: a tablet, phone, laptop or computer · <b>screen</b>: the glass part we look at · <b>cover</b>: a case that protects it','Device words'),
+   CN(['battery','low-battery','electric-plug'],'<b>battery</b>: stores power · <b>charger</b>: fills the battery · <b>plug</b>: goes into the wall · <b>low battery</b>: time to charge','Power words'),
+   CN(['warning','droplet','sun'],'Keep devices away from <b>water</b>, <b>food</b> and <b>hot sun</b>. If it gets very <b>hot</b>, stop and tell a grown-up.','Stay safe'),
+   CY('Clean a screen',[['high-voltage','switch off'],['sponge','soft, dry cloth'],['left-arrow','wipe gently'],['shield','back in cover']]),
+   BK(['device','screen','cover','battery','charger','plug','clean','dry','hot','careful','two hands','table']))]);
+
+ /* ---- Topic 11: Typing practice ---- */
+ mo(31,'The Home Row',
+  F('A. Write the missing home row letters.',['A S {{D}} F','J K {{L}}','{{A}} S D F','J {{K}} L'],2),
+  CH('B. Which hand types this key? Circle.',[['F',['left','right'],0],['J',['left','right'],1],['S',['left','right'],0],['L',['left','right'],1],['D',['left','right'],0],['K',['left','right'],1]]));
+ mo(32,'Fingers and Keys',
+  CN(['keyboard','raised-hand'],'We type with <b>all ten fingers</b>. Each finger has its own keys. The <b>pointing fingers</b> rest on F and J. The <b>thumbs</b> press the space bar.','Ten fingers'),
+  CH('B. Which finger? Circle.',[['F',['left pointing finger','right pointing finger'],0],['J',['left pointing finger','right pointing finger'],1],['space bar',['thumb','little finger'],0],['A',['left little finger','right little finger'],0]]));
+ mo(33,'Home Row Words',
+  NO('Home row letters: <b>a s d f g h j k l</b>'),
+  CH('B. Can you type this word with only home row letters? Circle yes or no.',[['sad',0],['dog',1],['glass',0],['cat',1],['flag',0],['hall',0]],YN),
+  F('C. Unscramble the home row words.',['d a s → {{sad}}','k s a → {{ask}}','l l a f → {{fall}}','g a l f → {{flag}}'],2),
+  WR('D. Write two more words that use only home row letters.',[L]));
+ mo(34,'Which Row?',
+  CN(['keyboard'],'A keyboard has three rows of letters. The <b>top row</b> starts Q W E R T Y. The <b>home row</b> starts A S D F. The <b>bottom row</b> starts Z X C V.','Three rows'),
+  F('B. Finish each row.',['Q W E R T {{Y}}','A S D F {{G}}','Z X C V {{B}}'],1),
+  CH('C. Which row is it on? Circle.',[['P',['top','bottom'],0],['M',['top','bottom'],1],['H',['home','top'],0],['N',['home','bottom'],1]]));
+ mo(35,'Handy Keys',
+  MA('B. Match the key to its job.',['Space bar','Shift','Enter','Backspace','Caps Lock'],['makes a gap between words','makes one capital letter','starts a new line','deletes the letter before','makes ALL capital letters']),
+  WP('C. Work it out.',['Saad typed "catt". He presses Backspace {{1}} time to fix it.','Hira typed 5 words in a line. She pressed the space bar between each word. She pressed it {{4}} times.']));
+ mo(36,'Fix the Typing',
+  NO('Check every sentence: a <b>capital letter</b> at the start, capitals for <b>names</b>, and a <b>full stop</b> or <b>question mark</b> at the end.'),
+  CH('C. Right or wrong? Circle.',[['my name is Sana.',['right','wrong'],1],['I live in Pakistan.',['right','wrong'],0],['Where is the cat.',['right','wrong'],1],['Omar has a red kite.',['right','wrong'],0]]));
+ mo(37,'Typing Sums',
+  WP('More sums.',['Zara types 8 words a minute. In 5 minutes she types {{40}} words.','A line has 10 letters. 3 lines have {{30}} letters.','Bilal typed 50 words on Monday and 35 on Tuesday. That is {{85}} words.','Sana made 12 mistakes on Monday and 7 on Friday. She made {{5}} fewer mistakes.']));
+ mo(38,'Sit Well, Type Well',
+  CN(['person','eye','hourglass-done'],'Sit with your <b>back straight</b> and your <b>feet flat</b>. Keep your fingers <b>curved</b> over the keys. Sit about an arm away from the screen. Take a short <b>break</b> to stretch.','Sitting well'),
+  BK(['straight','flat','away','break']),
+  F('B. Use the words in the box.',['Sit with your back {{straight}}.','Keep your feet {{flat}} on the floor.','Sit an arm {{away}} from the screen.','Take a {{break}} to stretch.'],1));
+ mo(39,'My Practice Plan',
+  CH('True or false? Circle.',[['A little practice every day helps.',0],['Speed matters more than getting it right.',1],['We look at the screen, not our hands.',0],['Typing games can help us practise.',0]],TF));
+ mo(40,'Practice Sheet',
+  F('Find the typing mistake. Write the word correctly.',['I lkie mangoes. → {{like}}','The dgo barks. → {{dog}}','We paly cricket. → {{play}}','My bag is rde. → {{red}}'],2),
+  CH('Which key fixes it? Circle.',[['I typed one letter too many.',['Backspace','Shift'],0],['I forgot a capital at the start.',['Shift','Enter'],0],['I need a gap between two words.',['space bar','Backspace'],0],['I want to start a new line.',['Enter','Caps Lock'],0]]));
+ addPages(S,'Typing practice',[
+  pg('Typing Warm-up ★','Start here if this topic is new. Find the keys on a real keyboard together.','Find the home row and the space bar.',
+   CN(['keyboard','raised-hand'],'Our fingers rest on the <b>home row</b>. Feel the <b>bumps</b> on F and J.','Home row'),
+   F('A. Write the missing letters.',['A S D {{F}}','{{J}} K L'],2),
+   BK(['space bar','Backspace','Shift']),
+   F('B. Use the words in the box.',['I press the {{space bar}} to make a gap.','I press {{Backspace}} to rub out a letter.','I press {{Shift}} for a capital letter.'],1),
+   CH('C. Which hand? Circle.',[['A',['left','right'],0],['L',['left','right'],1],['F',['left','right'],0]]),
+   DR('D. Draw your two hands on the home row.',100)),
+  pg('Typing Challenge ★★★','Read each question on your own first. A grown-up can help.','Use keys correctly and fix typing.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "The bumps are on F and J."',0],['Hira says: "I press Enter to make a capital letter."',1],['Saad says: "Thumbs press the space bar."',0],['Zara says: "Caps Lock makes just one capital."',1]],YN),
+   F('B. Fix the typing. Write each sentence correctly.',['we went to karachi → {{We went to Karachi.}}','is it hot today → {{Is it hot today?}}'],1),
+   WR('C. Write a sentence of 5 words using only these letters: a s d f g h j k l (and spaces).',[L]),
+   WP('D. Work it out.',['Omar typed 6 words a minute last week. This week he types 9. He is {{3}} words faster.','A page has 4 lines of 7 words. That is {{28}} words.','Hira typed 40 words in 5 minutes. That is {{8}} words a minute.'])),
+  pg('Topic Test: Typing (1)','A grown-up reads the instructions and marks the test out of 20.','Check keyboard rows and fingers.',
+   SC(20,10,16),
+   MA('1. Match the key to its job. (5 marks)',['Space bar','Shift','Enter','Backspace','Caps Lock'],['a gap','one capital','a new line','delete the letter before','all capitals']),
+   CH('2. Which row is it on? Circle. (5 marks)',[['Q',['top','home'],0],['S',['home','bottom'],0],['Z',['top','bottom'],1],['J',['home','top'],0],['V',['home','bottom'],1]]),
+   WR('Which key is your favourite? (no marks)',[L])),
+  pg('Topic Test: Typing (2)','Add up your marks from both pages.','Check home row words, sitting well and fixing typing.',
+   CH('3. Home row letters only? Circle yes or no. (4 marks)',[['dash',0],['lake',1],['salad',0],['milk',1]],YN),
+   CH('4. Good or not good? Circle. (4 marks)',[['Back straight',['good','not good'],0],['Looking at my hands all the time',['good','not good'],1],['Feet flat on the floor',['good','not good'],0],['Typing with one finger',['good','not good'],1]]),
+   WP('5. Work it out. (2 marks)',['Sana types 7 words a minute. In 2 minutes she types {{14}} words.','Saad typed 20 words. 3 had mistakes. {{17}} were right.']),
+   HOW),
+  pg('Word Mat: Typing','Keep this mat next to the computer. Read the words together.','Know typing words.',
+   CN(['keyboard'],'<b>top row</b>: Q W E R T Y U I O P · <b>home row</b>: A S D F G H J K L · <b>bottom row</b>: Z X C V B N M','Keyboard rows'),
+   CN(['raised-hand'],'Left fingers on <b>A S D F</b> · right fingers on <b>J K L</b> · <b>bumps</b> on F and J · <b>thumbs</b> on the space bar','Fingers'),
+   CN(['input-latin-letters','left-arrow','right-arrow'],'<b>Space bar</b>: gap · <b>Shift</b>: one capital · <b>Caps Lock</b>: all capitals · <b>Enter</b>: new line · <b>Backspace</b>: delete','Handy keys'),
+   CY('Get ready to type',[['person','sit up straight'],['raised-hand','fingers on home row'],['eye','eyes on screen'],['keyboard','type slowly'],['trophy','get faster']]),
+   BK(['keyboard','key','row','home row','bumps','finger','thumb','space bar','Shift','Enter','Backspace','Caps Lock']))]);
+
+ /* ---- Topic 12: Simple slides ---- */
+ mo(41,'What Is a Slide?',
+  BK(['words','picture','chart','title']),
+  FP('B. What can go on a slide? Use the box.',[['input-latin-letters','{{words}}'],['framed-picture','a {{picture}}'],['bar-chart','a {{chart}}'],['memo','a {{title}}']],2),
+  WR('C. Name one thing you could make slides about.',[L]));
+ mo(42,'Parts of a Slide',
+  CN(['memo','framed-picture','input-numbers'],'The <b>title</b> sits at the top. Words go in a <b>text box</b>. A <b>picture</b> shows the idea. The <b>slide number</b> is often in a corner.','Parts of a slide'),
+  DR('B. Draw a slide. Label the title, a text box and a picture.',145),
+  CH('C. Circle.',[['Where does the title go?',['at the top','at the bottom'],0],['What do we type words in?',['a text box','a picture'],0]]));
+ mo(43,'Making a Slide',
+  CH('B. True or false? Circle.',[['We should save our slides.',0],['A layout shows where the title and pictures go.',0],['We can only make one slide.',1]],TF),
+  WP('C. Work it out.',['Omar adds 2 pictures to each of 4 slides. That is {{8}} pictures.']),
+  WR('D. Write a title for a slide about your school.',[L]));
+ mo(44,'Good Slide or Not?',
+  CN(['eye','memo','artist-palette'],'A good slide is <b>easy to read</b>: big words, a short title, <b>one idea</b>, a clear picture, and dark words on a light background.','Good slides'),
+  CH('B. Which is better? Circle.',[['',['Title: My Cat','Title: This is a very long title about my cat and all her kittens'],0],['',['dark blue words on white','light yellow words on white'],0],['',['one big picture','twelve tiny pictures'],0]]));
+ mo(45,'Which Button?',
+  MA('B. Match the button to its job.',['New slide','Slide show','Undo','Save','font size'],['adds a slide','shows slides on the full screen','takes back a mistake','keeps your work','makes words bigger or smaller']),
+  WP('C. Work it out.',['Zara had 4 slides. She clicked New slide 3 times. Now she has {{7}} slides.','Saad made 9 slides. He deleted 2 he did not need. He has {{7}} slides.']));
+ mo(46,'Slides in Order',
+  CN(['film-projector','right-arrow'],'A slide show goes in <b>order</b>: a <b>title slide</b> first, then the main slides, then an <b>end slide</b> to say thank you.','Order matters'),
+  F('B. Number the slides for "How to Make a Paper Boat": 1 to 4.',['Fold the paper in half. {{2}}','Title: How to Make a Paper Boat {{1}}','Thank you for watching! {{4}}','Open the boat and float it. {{3}}'],1),
+  CH('C. Which slide comes first? Circle.',[['',['the title slide','the thank-you slide'],0],['',['Slide 1','the end slide'],0]]));
+ mo(47,'Plan on Paper',
+  BK(['Title','grow','taste','Thank']),
+  F('B. A plan for a slide show about mangoes. Use the box.',['Slide 1: {{Title}}: Mangoes','Slide 2: How mangoes {{grow}}','Slide 3: How mangoes {{taste}}','Slide 4: {{Thank}} you!'],1),
+  WR('C. Which slide will have a picture? What picture?',[L]));
+ mo(48,'Slide Sums',
+  WP('More sums.',['A slide show has 3 slides about cats and 4 about dogs. It has {{7}} slides.','Hira presents 5 slides for 3 minutes each. That is {{15}} minutes.','A class makes 24 slides. 4 children make the same number each. Each child makes {{6}} slides.','Sana had 10 slides. She deleted 4 that were not clear. {{6}} slides are left.']));
+ mo(49,'Presenting Well',
+  CN(['microphone','eye','busts-in-silhouette'],'When we present, we <b>stand tall</b>, <b>look at the audience</b>, speak <b>loudly and clearly</b> and <b>smile</b>. At the end we say <b>thank you</b> and ask: <b>Any questions?</b>','Presenting'),
+  CP('B. Good presenting or not? Circle.',[['microphone','Speaking clearly',0],['eye','Looking at the audience',0],['sleeping-face','Mumbling quietly',1],['smiling-face','Smiling',0],['person-running','Rushing through the slides',1]],GN),
+  WR('C. Write what you would say on your title slide.',[L]));
+ mo(50,'My Slide Checklist',
+  CH('True or false? Circle.',[['We check spelling before we present.',0],['Every slide needs ten pictures.',1],['We practise before we present.',0],['Our words should be big enough to read from the back.',0],['The end slide says thank you.',0]],TF));
+ addPages(S,'Simple slides',[
+  pg('Slides Warm-up ★','Start here if this topic is new. Look at a slide show together.','Know what a slide is and what goes on it.',
+   CN(['film-projector','desktop-computer'],'A <b>slide</b> is one page of a slide show. It has a <b>title</b>, some <b>words</b> and a <b>picture</b>.','Slides'),
+   MA('A. Match. Write the letter in the box.',['title','picture','Save'],['the heading at the top','shows the idea','keeps your work']),
+   BK(['slide','title','picture']),
+   F('B. Use the words in the box.',['One page of a slide show is a {{slide}}.','The heading is the {{title}}.','A {{picture}} helps people understand.'],1),
+   DR('C. Draw a slide about your favourite fruit.',110)),
+  pg('Slides Challenge ★★★','Read each question on your own first. A grown-up can help.','Plan, fix and present slides.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Saad says: "One idea on each slide is best."',0],['Hira says: "Tiny words fit more, so they are better."',1],['Omar says: "The title slide comes last."',1],['Sana says: "I practise before I present."',0]],YN),
+   WR('B. This slide has the title "my holiday" and 80 tiny words. Write two ways to make it better.',[L,L]),
+   WR('C. Plan 3 slides about the seasons. Write a title for each.',['Slide 1: ______________________','Slide 2: ______________________','Slide 3: ______________________']),
+   WP('D. Work it out.',['Bilal has 9 slides. He deletes 2 and adds 4. Now he has {{11}} slides.','A class of 30 children works in groups of 5. Each group makes 1 slide show. There are {{6}} slide shows.'])),
+  pg('Topic Test: Slides (1)','A grown-up reads the instructions and marks the test out of 20.','Check slide words and buttons.',
+   SC(20,10,16),
+   MA('1. Match the word to its meaning. (5 marks)',['slide','presentation','title','text box','slide show'],['one page','a group of slides','the heading','where we type words','showing slides on the full screen']),
+   CH('2. Which button? Circle. (5 marks)',[['Add another slide',['New slide','Delete'],0],['Keep your work',['Save','Close'],0],['Take back a mistake',['Undo','Print'],0],['Make words bigger',['font size','slide number'],0],['Show on the full screen',['Slide show','Save'],0]]),
+   WR('What would you make a slide show about? (no marks)',[L])),
+  pg('Topic Test: Slides (2)','Add up your marks from both pages.','Check good slides and presenting.',
+   CH('3. Good or not good? Circle. (4 marks)',[['Big, clear words',['good','not good'],0],['Yellow words on white',['good','not good'],1],['One clear picture',['good','not good'],0],['Lots of tiny words',['good','not good'],1]]),
+   CH('4. True or false? Circle. (4 marks)',[['We look at the audience when we present.',0],['We read every word with our back to the class.',1],['The title slide comes first.',0],['We speak loudly and clearly.',0]],TF),
+   WP('5. Work it out. (2 marks)',['Zara has 6 slides with 2 pictures each. That is {{12}} pictures.','A show has 8 slides. Omar has shown 5. {{3}} are left.']),
+   HOW),
+  pg('Word Mat: Slides','Keep this mat next to the computer. Read the words together.','Know slide words.',
+   CN(['film-projector','desktop-computer'],'<b>slide</b>: one page · <b>presentation</b> or <b>slide show</b>: a group of slides · <b>layout</b>: where things go on a slide','Slide words'),
+   CN(['memo','framed-picture','input-numbers'],'<b>title</b>: the heading · <b>text box</b>: where we type · <b>picture</b> · <b>slide number</b>','Parts of a slide'),
+   CN(['microphone','eye','smiling-face'],'Stand tall · look at the audience · speak clearly · smile · say thank you','Presenting well'),
+   CY('Make a slide show',[['memo','plan on paper'],['desktop-computer','new slide'],['keyboard','title and words'],['framed-picture','picture'],['check-mark-button','save']]),
+   BK(['slide','presentation','title','text box','picture','layout','font size','New slide','Save','Undo','slide show','audience']))]);
+});

@@ -5977,3 +5977,188 @@ DEPTH.push(({addPages})=>{const S='g2-geography';
    BK(['winter','Equator','north','south','snow','frost','fog','hibernate','migrate','igloo']),
    DR('Draw a winter scene from a place in the world you would like to visit.',150))]);
 });
+
+/* D113: Grade 2 ICT topics 1 to 4 (Input and output; The desktop; Staying safe online; Files and folders).
+   Old pages p1 to p12 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g2-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const IO=['input','output'],SN=['safe','not safe'],PS=['keep private','OK to share'],FF=['file','folder'];
+
+ /* ---- Topic 1: Input and output ---- */
+ mo(1,'Input or Output?',
+  CN(['keyboard','desktop-computer','printer'],'An <b>input</b> device puts information <b>into</b> the computer. The computer works on it: this is <b>processing</b>. An <b>output</b> device gives the answer <b>out</b> to us.','Input, process, output'),
+  CP('B. Input or output? Circle.',[['computer-mouse','a mouse',0],['speaker-high-volume','speakers',1],['camera','a webcam',0],['printer','a printer',1]],IO));
+ mo(2,'What Does It Do?',
+  MA('B. Match the device to its job. Write the letter in the box.',['scanner','webcam','speakers','projector','mouse'],['copies a paper page into the computer','sends a moving picture of you','play sounds aloud','shows the screen big on a wall','moves the pointer on the screen']),
+  F('C. Input, process or output? Write it.',['Hira types her name. {{input}}','The computer works out 25 + 17. {{process}}','The answer 42 shows on the screen. {{output}}','Saad speaks into the microphone. {{input}}'],1));
+ mo(3,'Storage',
+  CN(['file-folder','laptop','cloud'],'<b>Storage</b> keeps our work safe when the computer is switched off. The <b>hard disk</b> is inside the computer. A <b>USB drive</b> and a <b>memory card</b> are small, so we can carry them. The <b>cloud</b> keeps work on the internet.','Where work is kept'),
+  BK(['hard disk','USB drive','memory card','cloud']),
+  F('B. Use the words in the box.',['The {{hard disk}} is inside the computer.','Saad carries his project to school on a {{USB drive}}.','A camera keeps its photos on a {{memory card}}.','Work saved on the internet is in the {{cloud}}.'],1),
+  CH('C. True or false? Circle.',[['Storage keeps work when the computer is off.',0],['A mouse is a storage device.',1],['We can carry a USB drive in a pocket.',0]],TF));
+ addPages(S,'Input and output',[
+  pg('Input and Output Warm-up ★','Start here if this topic is new. Point to each device on a real computer.','Tell input devices from output devices.',
+   CN(['keyboard','desktop-computer'],'<b>Input</b> goes <b>in</b>: we type, click or speak. <b>Output</b> comes <b>out</b>: we see or hear it.','In and out'),
+   FP('A. Name the device. Use the box.',[['keyboard','a {{keyboard}}'],['computer-mouse','a {{mouse}}'],['printer','a {{printer}}'],['speaker-high-volume','{{speakers}}']],2),
+   BK(['keyboard','mouse','printer','speakers']),
+   CP('B. Input or output? Circle.',[['microphone','a microphone',0],['television','a screen',1],['headphone','headphones',1],['keyboard','a keyboard',0]],IO),
+   DR('C. Draw a computer. Colour the input devices blue and the output devices red.',90)),
+  pg('Input and Output Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about input, processing, output and storage.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "A printer is an input device."',1],['Sana says: "A webcam is an input device."',0],['Omar says: "A USB drive stores work."',0],['Hira says: "Speakers put sound into the computer."',1]],YN),
+   CH('B. Odd one out. Circle the one that is different.',[['',['keyboard','mouse','printer'],2],['',['speakers','monitor','microphone'],2],['',['hard disk','USB drive','projector'],2]]),
+   WR('C. A phone has a touchscreen. Explain why it is input and output.',[L,L]),
+   WR('D. Put these in order: the answer shows, you type a sum, the computer works it out.',['1. ______________ 2. ______________ 3. ______________']),
+   WP('E. Work it out.',['A scanner copies 4 pages a minute. 20 pages take {{5}} minutes.'])),
+  pg('Topic Test: Input and Output (1)','A grown-up reads the instructions and marks the test out of 20.','Check input and output devices.',
+   SC(20,10,16),
+   SO('1. Input or output? Sort. (6 marks)',['input','output'],['keyboard','printer','microphone','speakers','scanner','monitor'],[0,1,0,1,0,1]),
+   MA('2. Match the device to its job. (4 marks)',['mouse','webcam','projector','headphones'],['moves the pointer','sends your picture','shows the screen on a wall','let one person listen']),
+   WR('Which device do you use most? (no marks)',[L])),
+  pg('Topic Test: Input and Output (2)','Add up your marks from both pages.','Check processing and storage.',
+   BK(['input','process','output','storage']),
+   F('3. Use the words in the box. (4 marks)',['Typing on a keyboard is {{input}}.','The computer works on the information. It is the {{process}} step.','A picture on the screen is {{output}}.','A USB drive is {{storage}}.'],1),
+   CH('4. True or false? Circle. (4 marks)',[['The hard disk is inside the computer.',0],['A memory card is an output device.',1],['Work in the cloud is kept on the internet.',0],['A touchscreen is only output.',1]],TF),
+   WP('5. Work it out. (2 marks)',['A class has 8 computers. 3 need a new mouse. {{5}} have a good mouse.','A USB drive holds 10 files. Saad saves 7. He can save {{3}} more.']),
+   HOW),
+  pg('Word Mat: Input and Output','Keep this mat next to the computer. Read the words together.','Know words for input, output and storage.',
+   CY('How a computer works',[['keyboard','input'],['gear','process'],['desktop-computer','output'],['file-folder','storage']]),
+   CN(['keyboard','computer-mouse','microphone'],'<b>input</b>: keyboard · mouse · microphone · scanner · webcam · touchscreen','Input devices'),
+   CN(['desktop-computer','printer','speaker-high-volume'],'<b>output</b>: monitor · printer · speakers · headphones · projector · touchscreen','Output devices'),
+   CN(['file-folder','cloud'],'<b>storage</b>: hard disk · USB drive · memory card · the cloud','Storage'),
+   BK(['input','output','process','storage','device','keyboard','mouse','monitor','printer','scanner','webcam','USB drive']),
+   DR('Draw your favourite device and label it input or output.',100))]);
+
+ /* ---- Topic 2: The desktop ---- */
+ mo(4,'Desktop Words',
+  CN(['desktop-computer','framed-picture','pushpin'],'The <b>desktop</b> is the first screen we see after the computer starts. It has a picture called the <b>wallpaper</b>, <b>icons</b> for programs and folders, and the <b>taskbar</b> with the <b>Start</b> button.','The desktop'),
+  BK(['paint','music','folder','bin']),
+  FP('B. Each icon opens something. Use the box.',[['artist-palette','the {{paint}} program'],['musical-note','the {{music}} player'],['file-folder','a {{folder}}'],['wastebasket','the recycle {{bin}}']],2));
+ mo(5,'Starting and Stopping',
+  CN(['electric-plug','desktop-computer','hourglass-done'],'To <b>start</b> a computer we press the <b>power button</b> once and wait. To <b>stop</b> it we <b>shut down</b> from the Start menu. Pulling out the plug can lose our work and harm the computer.','Start and stop safely'),
+  F('B. Number the steps for starting a computer: 1 to 4.',['Wait for the desktop to appear. {{3}}','Switch on the plug at the wall. {{1}}','Press the power button. {{2}}','Double-click the icon for your program. {{4}}']),
+  CH('C. True or false? Circle.',[['We pull out the plug to switch off every day.',1],['We close our programs before shutting down.',0],['Restart switches the computer off and on again.',0]],TF),
+  WR('D. Why should we not pull out the plug to switch off?',[L]));
+ mo(6,'Save Your Work',
+  CN(['memo','file-folder','check-mark-button'],'We <b>save</b> our work so we can open it again later. Click <b>File</b>, then <b>Save</b>, or press <b>Ctrl + S</b>. Give the file a <b>name</b> and choose a <b>folder</b>.','Saving'),
+  F('B. Number the steps for saving a new file: 1 to 4.',['Type a good file name. {{3}}','Click File. {{1}}','Click the Save button. {{4}}','Click Save As and choose a folder. {{2}}']),
+  BK(['Ctrl + S','often','name']),
+  F('C. Use the words in the box.',['A quick way to save is {{Ctrl + S}}.','We save {{often}} so we do not lose work.','We give each file a clear {{name}}.'],1));
+ addPages(S,'The desktop',[
+  pg('Desktop Warm-up ★','Start here if this topic is new. Look at a computer desktop together.','Know the desktop, icons and the taskbar.',
+   CN(['desktop-computer','pushpin'],'The <b>desktop</b> has <b>icons</b> (small pictures) and a <b>taskbar</b> at the bottom. We <b>double-click</b> an icon to open it.','The desktop'),
+   MA('A. Match. Write the letter in the box.',['icon','taskbar','wallpaper'],['a small picture we click','the bar at the bottom','the picture behind the icons']),
+   BK(['save','shut down','double-click']),
+   F('B. Use the words in the box.',['To open an icon, I {{double-click}} it.','Before I stop, I {{save}} my work.','To switch off, I {{shut down}} from the Start menu.'],1),
+   CH('C. True or false? Circle.',[['The taskbar has the Start button.',0],['We pull out the plug to switch off.',1]],TF),
+   DR('D. Draw a desktop with three icons and a taskbar.',95)),
+  pg('Desktop Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about windows, saving and shutting down.',
+   CN(['window','left-arrow'],'Every <b>window</b> has three buttons at the top right: <b>minimise</b> (hides it on the taskbar), <b>maximise</b> (makes it fill the screen) and <b>close</b> (shuts it).','Window buttons'),
+   CH('A. Which button? Circle.',[['I want the window to fill the screen.',['maximise','close'],0],['I want to hide it for a moment and come back.',['minimise','close'],0],['I have finished and saved.',['close','maximise'],0]]),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zara says: "Ctrl + S saves my work."',0],['Bilal says: "Close first, then save."',1],['Sana says: "The recycle bin keeps files I deleted."',0]],YN),
+   WR('C. Hira switched off without saving. What happened? What should she do next time?',[L,L]),
+   WP('D. Work it out.',['The desktop has 4 rows of icons with 5 icons in each row. There are {{20}} icons.'])),
+  pg('Topic Test: The Desktop (1)','A grown-up reads the instructions and marks the test out of 20.','Check desktop words.',
+   SC(20,10,16),
+   MA('1. Match the word to its meaning. (5 marks)',['icon','taskbar','window','cursor','wallpaper'],['a small picture for a program','the bar along the bottom','a box where a program opens','shows where you point or type','the picture on the desktop']),
+   CH('2. Circle. (5 marks)',[['To open an icon we',['double-click it','drag it to the bin'],0],['The Start button is on the',['taskbar','wallpaper'],0],['Files we delete go to the',['recycle bin','printer'],0],['To fill the screen we click',['maximise','minimise'],0],['To shut a window we click',['close','Start'],0]])),
+  pg('Topic Test: The Desktop (2)','Add up your marks from both pages.','Check saving and shutting down.',
+   F('3. Number the steps to shut down: 1 to 4. (4 marks)',['Click Shut down. {{4}}','Save your work. {{1}}','Click the Start button. {{3}}','Close your programs. {{2}}']),
+   CH('4. True or false? Circle. (4 marks)',[['Ctrl + S saves our work.',0],['If we do not save, we may lose our work.',0],['Pulling out the plug is the best way to switch off.',1],['A file needs a clear name.',0]],TF),
+   WP('5. Work it out. (2 marks)',['Saad had 9 icons. He deleted 3. He has {{6}} icons.','A computer takes 2 minutes to start. 3 computers start one after another. That takes {{6}} minutes.']),
+   HOW),
+  pg('Word Mat: The Desktop','Keep this mat next to the computer. Read the words together.','Know desktop words and the steps to save and shut down.',
+   CN(['desktop-computer','framed-picture','pushpin'],'<b>icon</b>: a small picture · <b>taskbar</b>: the bar at the bottom · <b>Start</b> button · <b>wallpaper</b>: the desktop picture · <b>cursor</b>: shows where you point','Desktop words'),
+   CN(['window'],'<b>minimise</b>: hide on the taskbar · <b>maximise</b>: fill the screen · <b>close</b>: shut the window','Window buttons'),
+   CY('Save it',[['memo','File'],['file-folder','Save As'],['label','type a name'],['check-mark-button','Save']]),
+   CY('Shut down',[['memo','save'],['window','close programs'],['pushpin','Start'],['electric-plug','Shut down']]),
+   BK(['desktop','icon','taskbar','Start','window','cursor','double-click','save','Ctrl + S','shut down','restart','recycle bin']))]);
+
+ /* ---- Topic 3: Staying safe online ---- */
+ mo(7,'Safe or Not Safe?',
+  CN(['shield','locked','raised-hand'],'Being safe online means we keep private things private, we are kind, and we <b>ask a grown-up</b> before we click, download or talk to someone new.','Safe online'),
+  CP('B. Safe or not safe? Circle.',[['speech-balloon','chatting with someone you do not know',1],['video-game','playing a game a grown-up set up',0],['wrapped-gift','clicking "You won a prize!"',1],['books','using the school learning site',0]],SN),
+  WR('C. Write one safe rule for using the internet at home.',[L]));
+ mo(8,'Private Information',
+  CN(['locked-with-key','identification-card','house'],'<b>Private information</b> tells people who you are or where to find you: your full name, address, school, phone number, password and photos of you. Keep it private online.','What is private?'),
+  CH('B. Keep private or OK to share? Circle.',[['my school name',0],['my favourite cartoon',1],['a photo of my house',0],['my password',0],['my favourite fruit',1]],PS),
+  F('C. Finish the sentence.',['I only share my password with my {{parents}}.','A good password is hard to {{guess}}.'],1));
+ mo(9,'If Something Feels Wrong',
+  CN(['stop-sign','raised-hand','speech-balloon'],'If something online makes you feel <b>scared</b>, <b>upset</b> or <b>uncomfortable</b>: stop, do not reply, and <b>tell</b> a trusted grown-up. You will not be in trouble.','Stop and tell'),
+  CH('B. What should you do? Circle.',[['Someone in a game asks for your address.',['do not reply, tell a grown-up','tell them'],0],['A video shows something scary.',['close it and tell','keep watching'],0],['A message says "Keep this a secret from your parents."',['tell a grown-up','keep the secret'],0],['Someone sends you an unkind message.',['do not reply, tell a grown-up','send an unkind one back'],0]]),
+  WR('C. Write the names of two trusted grown-ups.',[L,L]));
+ addPages(S,'Staying safe online',[
+  pg('Safe Online Warm-up ★','Start here if this topic is new. Talk about your family internet rules.','Know what to keep private and who to tell.',
+   CN(['shield','raised-hand'],'Online, we keep private things <b>private</b>. If something feels wrong, we <b>tell</b> a grown-up.','Stay safe'),
+   CP('A. Safe or not safe? Circle.',[['key','sharing my password with a friend',1],['raised-hand','asking Ammi before I click',0],['house','typing my address in a game',1],['thumbs-up','telling Abbu about a scary video',0]],SN),
+   BK(['private','tell','stranger']),
+   F('B. Use the words in the box.',['My password is {{private}}.','Someone I do not know is a {{stranger}}.','If I feel upset, I {{tell}} a grown-up.'],1),
+   DR('C. Draw yourself using a computer safely with a grown-up nearby.',95)),
+  pg('Safe Online Challenge ★★★','Read each question on your own first. A grown-up can help.','Make safe choices and explain them.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "A friend online is always who they say they are."',1],['Zara says: "I can tell Ammi even if I clicked something by mistake."',0],['Bilal says: "Pop-up prizes are often tricks."',0],['Saad says: "I can meet someone I only know from a game."',1]],YN),
+   CH('B. Which is the stronger password? Circle.',[['',['1234','Kite7Moon'],1],['',['RedBus9Sky','sana'],0]]),
+   WR('C. A game player asks, "Which school do you go to?" What do you do? Why?',[L,L]),
+   WR('D. Make up a family rule for using a tablet.',[L])),
+  pg('Topic Test: Staying Safe Online (1)','A grown-up reads the instructions and marks the test out of 20.','Check safe and unsafe choices.',
+   SC(20,10,16),
+   CH('1. Safe or not safe? Circle. (6 marks)',[['Asking a grown-up before downloading a game',0],['Sending a photo of yourself to a stranger',1],['Using a site your teacher shared',0],['Clicking a link in a message from someone you do not know',1],['Telling a grown-up about an unkind message',0],['Sharing your password with a classmate',1]],SN),
+   SO('2. Keep private or OK to share? Sort. (4 marks)',['keep private','OK to share'],['home address','favourite colour','phone number','favourite game'],[0,1,0,1])),
+  pg('Topic Test: Staying Safe Online (2)','Add up your marks from both pages.','Check what to do if something feels wrong.',
+   BK(['stop','tell','reply','trouble']),
+   F('3. Use the words in the box. (4 marks)',['If something feels wrong, I {{stop}}.','I do not {{reply}} to unkind messages.','I {{tell}} a trusted grown-up.','I will not be in {{trouble}} for telling.'],1),
+   CH('4. What should you do? Circle. (4 marks)',[['A pop-up says you won a phone.',['close it and tell','click it'],0],['Someone asks for your password.',['say no','tell them'],0],['You see something scary.',['tell a grown-up','keep it secret'],0],['A friend is unkind online.',['tell a grown-up','be unkind back'],0]]),
+   WR('5. Write two rules for staying safe online. (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Staying Safe Online','Keep this mat next to the screen. Read the words together.','Know safe online words and rules.',
+   CY('If something feels wrong',[['stop-sign','stop'],['prohibited','do not reply'],['raised-hand','tell a grown-up'],['thumbs-up','you are not in trouble']]),
+   CN(['locked-with-key','house','identification-card'],'full name · home address · school · phone number · password · photos of me','Keep private'),
+   CN(['warning','wrapped-gift','link'],'<b>pop-up</b>: a box that jumps onto the screen · <b>link</b>: takes you to another page · <b>download</b>: getting a new app or file. Ask first!','Ask before you click'),
+   CN(['woman','man','woman-teacher'],'Ammi · Abbu · Nani · my teacher. A person I only know online is a <b>stranger</b>.','Trusted grown-ups'),
+   BK(['online','private','password','stranger','pop-up','link','download','trusted','kind','tell','safe','unsafe']))]);
+
+ /* ---- Topic 4: Files and folders ---- */
+ mo(10,'File Words',
+  CN(['page-with-curl','file-folder','card-index-dividers'],'A <b>file</b> is one piece of work, like a story or a drawing. A <b>folder</b> holds files together, the way a school bag holds books. A folder can have more folders inside it, called <b>subfolders</b>.','Files and folders'),
+  FP('B. File or folder? Write it.',[['memo','my Eid story: {{file}}'],['file-folder','Pictures: {{folder}}'],['framed-picture','cat drawing: {{file}}'],['card-index-dividers','School Work: {{folder}}']],2),
+  CH('C. Circle.',[['To change a file name we',['rename it','delete it'],0],['A file we do not need goes in the',['recycle bin','taskbar'],0],['A folder inside a folder is a',['subfolder','window'],0]]));
+ mo(11,'Organise',
+  CN(['file-folder','card-index-dividers','magnifying-glass-tilted-left'],'Tidy folders help us <b>find</b> our work quickly. Make one folder for each subject, then put each file in the folder it belongs to.','Keep it tidy'),
+  SO('B. Which folder? Sort.',['Maths','English','Science'],['times tables','my poem','plant diagram','fractions quiz','spelling list','magnet test'],[0,1,2,0,1,2]),
+  WP('C. Work it out.',['Sana has 18 photos. She puts 9 in the Eid folder and the rest in the Trip folder. The Trip folder has {{9}} photos.','A folder has 4 subfolders. Each has 5 files. That is {{20}} files.']));
+ mo(12,'Good Names',
+  CN(['label','memo','thumbs-up'],'A good file name tells us <b>what is inside</b>. Use your name and the topic, like <b>Hira-plants-poster</b>. Names like <b>abc</b> or <b>new1</b> do not help.','Good file names'),
+  CH('B. Circle the better file name.',[['',['Bilal-spelling-test','qwerty'],0],['',['untitled','Zara-moon-drawing'],1],['',['Saad-times-tables','file2'],0]]),
+  WR('C. Write a good file name for each one.',['a drawing of a cat: ______________________','a story about the rain: ______________________','your Maths homework: ______________________']),
+  CH('D. True or false? Circle.',[['A good name helps us find a file fast.',0],['Every file should be called new.',1]],TF));
+ addPages(S,'Files and folders',[
+  pg('Files and Folders Warm-up ★','Start here if this topic is new. Open a folder on a computer together.','Tell a file from a folder.',
+   CN(['memo','file-folder'],'A <b>file</b> is one piece of work. A <b>folder</b> keeps files together.','File and folder'),
+   CP('A. File or folder? Circle.',[['framed-picture','a drawing of a kite',0],['file-folder','My Stories',1],['memo','a letter to Nani',0],['card-index-dividers','Homework',1]],FF),
+   BK(['save','folder','name']),
+   F('B. Use the words in the box.',['I {{save}} my work so I do not lose it.','I put my drawings in a {{folder}}.','I give my file a good {{name}}.'],1),
+   DR('C. Draw a folder with three files inside. Write a name on each file.',95)),
+  pg('Files and Folders Challenge ★★★','Read each question on your own first. A grown-up can help.','Organise files and fix bad file names.',
+   SO('A. Sort into folders.',['Eid','Holiday','School'],['Eid-mehndi-photo','beach-photo','class-timetable','Eid-card','mountain-photo','spelling-test'],[0,1,2,0,1,2]),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "A folder can hold other folders."',0],['Hira says: "Renaming a file deletes it."',1],['Bilal says: "Deleted files go to the recycle bin first."',0]],YN),
+   WR('C. Fix these bad file names. Write better ones.',['abc (a poem about the moon): ______________________','new1 (a picture of a camel): ______________________']),
+   WP('D. Work it out.',['A folder has 24 files. Zara moves half of them to a new folder. She moves {{12}} files.'])),
+  pg('Topic Test: Files and Folders (1)','A grown-up reads the instructions and marks the test out of 20.','Check file and folder words.',
+   SC(20,10,16),
+   MA('1. Match the word to its meaning. (5 marks)',['file','folder','save','rename','delete'],['one piece of work','keeps files together','keep your work to open later','change a name','remove a file']),
+   SO('2. Which folder? Sort. (6 marks)',['Pictures','Stories'],['sun drawing','Eid story','cat picture','kite story','flower painting','rain story'],[0,1,0,1,0,1])),
+  pg('Topic Test: Files and Folders (2)','Add up your marks from both pages.','Check good file names and tidy folders.',
+   CH('3. Circle the better file name. (3 marks)',[['',['Saad-plants-poster','xyz'],0],['',['untitled','Sana-Eid-card'],1],['',['Hira-sums-quiz','file5'],0]]),
+   CH('4. True or false? Circle. (4 marks)',[['Tidy folders help us find work.',0],['A subfolder is a folder inside a folder.',0],['A file name should tell what is inside.',0],['We should save every file on the desktop.',1]],TF),
+   WP('5. Work it out. (2 marks)',['A folder has 3 subfolders with 6 files in each. That is {{18}} files.','Bilal had 15 files. He deleted 4. He has {{11}} files.']),
+   HOW),
+  pg('Word Mat: Files and Folders','Keep this mat next to the computer. Read the words together.','Know words for files, folders and file names.',
+   CN(['memo','file-folder','card-index-dividers'],'<b>file</b>: one piece of work · <b>folder</b>: keeps files together · <b>subfolder</b>: a folder inside a folder','Files and folders'),
+   CN(['label','pen','wastebasket'],'<b>save</b>: keep your work · <b>rename</b>: change a name · <b>delete</b>: remove · <b>recycle bin</b>: where deleted files wait','Things we do'),
+   NO('A good file name = <b>your name</b> + <b>what it is</b>, like <b>Saad-kite-drawing</b>.'),
+   CY('My folders',[['file-folder','School Work'],['card-index-dividers','Maths'],['card-index-dividers','English'],['memo','Saad-sums-quiz']]),
+   BK(['file','folder','subfolder','save','Save As','rename','delete','recycle bin','organise','file name']),
+   DR('Draw your own folders for school work.',90))]);
+});

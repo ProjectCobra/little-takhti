@@ -459,88 +459,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p149 0.31 My AI rules / Rule Words
 - p150 0.37 My AI rules / My AI Rules Poster
 
-## g2-computer (80 pages)
-- p1 0.35 Input and output / Input or Output?
-- p2 0.26 Input and output / What Does It Do?
-- p3 0.15 Input and output / Storage
-- p4 0.33 The desktop / Desktop Words
-- p5 0.14 The desktop / Starting and Stopping
-- p6 0.15 The desktop / Save Your Work
-- p7 0.25 Staying safe online / Safe or Not Safe?
-- p8 0.30 Staying safe online / Private Information
-- p9 0.14 Staying safe online / If Something Feels Wrong
-- p10 0.25 Files and folders / File Words
-- p11 0.21 Files and folders / Organise
-- p12 0.10 Files and folders / Good Names
-- p13 0.25 Paint tools / Tool Jobs
-- p14 0.15 Paint tools / Make a Poster
-- p15 0.10 Paint tools / Undo Helps
-- p16 0.21 Algorithms / What Is an Algorithm?
-- p17 0.19 Algorithms / Fix the Algorithm
-- p18 0.20 Algorithms / Write an Algorithm
-- p19 0.10 Searching online / Search Words
-- p20 0.15 Searching online / Is It True?
-- p21 0.09 Searching online / My Search
-- p22 0.25 Email / Email Parts
-- p23 0.10 Email / Kind Emails
-- p24 0.20 Email / Write an Email
-- p25 0.20 Screen time balance / Healthy Habits
-- p26 0.15 Screen time balance / My Day
-- p27 0.34 Screen time balance / Fun Without Screens
-- p28 0.20 Taking care of devices / Device Care
-- p29 0.15 Taking care of devices / Battery Tips
-- p30 0.15 Taking care of devices / Care Checklist
-- p31 0.40 Typing practice / The Home Row
-- p32 0.30 Typing practice / Fingers and Keys
-- p33 0.16 Typing practice / Home Row Words
-- p34 0.26 Typing practice / Which Row?
-- p35 0.25 Typing practice / Handy Keys
-- p36 0.41 Typing practice / Fix the Typing
-- p37 0.39 Typing practice / Typing Sums
-- p38 0.30 Typing practice / Sit Well, Type Well
-- p39 0.56 Typing practice / My Practice Plan
-- p40 0.43 Typing practice / Practice Sheet
-- p41 0.40 Simple slides / What Is a Slide?
-- p42 0.26 Simple slides / Parts of a Slide
-- p43 0.40 Simple slides / Making a Slide
-- p44 0.30 Simple slides / Good Slide or Not?
-- p45 0.25 Simple slides / Which Button?
-- p46 0.24 Simple slides / Slides in Order
-- p47 0.41 Simple slides / Plan on Paper
-- p48 0.35 Simple slides / Slide Sums
-- p49 0.25 Simple slides / Presenting Well
-- p50 0.47 Simple slides / My Slide Checklist
-- p51 0.40 Block coding: sequences / What Is a Sequence?
-- p52 0.39 Block coding: sequences / Everyday Sequences
-- p53 0.30 Block coding: sequences / Coding Blocks
-- p55 0.24 Block coding: sequences / Which Way?
-- p56 0.34 Block coding: sequences / Find the Bug
-- p57 0.40 Block coding: sequences / Steps for a Sprite
-- p58 0.23 Block coding: sequences / Repeat Blocks
-- p59 0.32 Block coding: sequences / Code Sums
-- p60 0.35 Block coding: sequences / Code a Path
-- p61 0.45 Passwords and privacy / What Is a Password?
-- p62 0.50 Passwords and privacy / Strong or Weak?
-- p63 0.40 Passwords and privacy / What Is Private?
-- p64 0.63 Passwords and privacy / Keep It Locked
-- p65 0.34 Passwords and privacy / Safe or Not Safe?
-- p66 0.50 Passwords and privacy / Make a Strong Password
-- p67 0.30 Passwords and privacy / Spot the Trick
-- p68 0.28 Passwords and privacy / Who Can Know?
-- p69 0.39 Passwords and privacy / Password Sums
-- p70 0.40 Passwords and privacy / My Safety Rules
-- p71 0.48 Using a tablet camera safely / The Tablet Camera
-- p72 0.40 Using a tablet camera safely / Camera Words
-- p73 0.48 Using a tablet camera safely / Ask First
-- p74 0.37 Using a tablet camera safely / Safe or Not Safe?
-- p75 0.56 Using a tablet camera safely / Take a Good Photo
-- p76 0.40 Using a tablet camera safely / Private Details
-- p77 0.31 Using a tablet camera safely / Who Can See It?
-- p78 0.31 Using a tablet camera safely / Camera Care
-- p79 0.32 Using a tablet camera safely / Camera Sums
-- p80 0.37 Using a tablet camera safely / My Photo Rules
-- p84 0.65 Practice paper / ICT Practice Paper (4)
-
 ## g3-computer (80 pages)
 - p1 0.35 Hardware and software / Hardware or Software?
 - p2 0.26 Hardware and software / What Is It?
@@ -622,6 +540,79 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.49 Cyberbullying and kindness / What Would You Do?
 - p79 0.54 Cyberbullying and kindness / Kindness Maths
 - p80 0.42 Cyberbullying and kindness / My Kindness Pledge
+
+## g2-computer (71 pages)
+- p13 0.25 Paint tools / Tool Jobs
+- p14 0.15 Paint tools / Make a Poster
+- p15 0.10 Paint tools / Undo Helps
+- p16 0.21 Algorithms / What Is an Algorithm?
+- p17 0.19 Algorithms / Fix the Algorithm
+- p18 0.20 Algorithms / Write an Algorithm
+- p19 0.10 Searching online / Search Words
+- p20 0.15 Searching online / Is It True?
+- p21 0.09 Searching online / My Search
+- p22 0.25 Email / Email Parts
+- p23 0.10 Email / Kind Emails
+- p24 0.20 Email / Write an Email
+- p25 0.20 Screen time balance / Healthy Habits
+- p26 0.15 Screen time balance / My Day
+- p27 0.34 Screen time balance / Fun Without Screens
+- p28 0.20 Taking care of devices / Device Care
+- p29 0.15 Taking care of devices / Battery Tips
+- p30 0.15 Taking care of devices / Care Checklist
+- p31 0.40 Typing practice / The Home Row
+- p32 0.30 Typing practice / Fingers and Keys
+- p33 0.16 Typing practice / Home Row Words
+- p34 0.26 Typing practice / Which Row?
+- p35 0.25 Typing practice / Handy Keys
+- p36 0.41 Typing practice / Fix the Typing
+- p37 0.39 Typing practice / Typing Sums
+- p38 0.30 Typing practice / Sit Well, Type Well
+- p39 0.56 Typing practice / My Practice Plan
+- p40 0.43 Typing practice / Practice Sheet
+- p41 0.40 Simple slides / What Is a Slide?
+- p42 0.26 Simple slides / Parts of a Slide
+- p43 0.40 Simple slides / Making a Slide
+- p44 0.30 Simple slides / Good Slide or Not?
+- p45 0.25 Simple slides / Which Button?
+- p46 0.24 Simple slides / Slides in Order
+- p47 0.41 Simple slides / Plan on Paper
+- p48 0.35 Simple slides / Slide Sums
+- p49 0.25 Simple slides / Presenting Well
+- p50 0.47 Simple slides / My Slide Checklist
+- p51 0.40 Block coding: sequences / What Is a Sequence?
+- p52 0.39 Block coding: sequences / Everyday Sequences
+- p53 0.30 Block coding: sequences / Coding Blocks
+- p55 0.24 Block coding: sequences / Which Way?
+- p56 0.34 Block coding: sequences / Find the Bug
+- p57 0.40 Block coding: sequences / Steps for a Sprite
+- p58 0.23 Block coding: sequences / Repeat Blocks
+- p59 0.32 Block coding: sequences / Code Sums
+- p60 0.35 Block coding: sequences / Code a Path
+- p61 0.45 Passwords and privacy / What Is a Password?
+- p62 0.50 Passwords and privacy / Strong or Weak?
+- p63 0.40 Passwords and privacy / What Is Private?
+- p64 0.63 Passwords and privacy / Keep It Locked
+- p65 0.34 Passwords and privacy / Safe or Not Safe?
+- p66 0.50 Passwords and privacy / Make a Strong Password
+- p67 0.30 Passwords and privacy / Spot the Trick
+- p68 0.28 Passwords and privacy / Who Can Know?
+- p69 0.39 Passwords and privacy / Password Sums
+- p70 0.40 Passwords and privacy / My Safety Rules
+- p71 0.48 Using a tablet camera safely / The Tablet Camera
+- p72 0.40 Using a tablet camera safely / Camera Words
+- p73 0.48 Using a tablet camera safely / Ask First
+- p74 0.37 Using a tablet camera safely / Safe or Not Safe?
+- p75 0.56 Using a tablet camera safely / Take a Good Photo
+- p76 0.40 Using a tablet camera safely / Private Details
+- p77 0.31 Using a tablet camera safely / Who Can See It?
+- p78 0.31 Using a tablet camera safely / Camera Care
+- p79 0.32 Using a tablet camera safely / Camera Sums
+- p80 0.37 Using a tablet camera safely / My Photo Rules
+- p84 0.65 Practice paper / ICT Practice Paper (4)
+- p98 0.70 The desktop / Topic Test: The Desktop (1)
+- p102 0.72 Staying safe online / Safe Online Challenge ★★★
+- p109 0.74 Files and folders / Topic Test: Files and Folders (2)
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

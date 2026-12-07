@@ -5019,3 +5019,193 @@ DEPTH.push(({addPages})=>{const S='social';
    BK(['water','electricity','save','waste','tap','switch','drip','precious']),
    DR('Draw a “Switch me off!” sign.',150))]);
 });
+
+/* D109: Grade 1 ICT topics 1 to 4 (Parts of a computer; Mouse and keyboard; Using computers; Switching on and off).
+   Old pages p1 to p12 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g1-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const DD=['do',"don't"],GB=['good habit','bad habit'];
+
+ /* ---- Topic 1: Parts of a computer ---- */
+ mo(1,'Name the Parts',
+  CN(['desktop-computer','keyboard','computer-mouse'],'A computer has parts that work together. The <b>monitor</b> shows us things, the <b>keyboard</b> and <b>mouse</b> tell the computer what to do, and the <b>system unit</b> does the thinking.','Parts work together'),
+  BK(['monitor','keyboard','mouse','speakers']),
+  FP('B. Name the part. Use the words in the box.',[['desktop-computer','This is a {{monitor}}.'],['keyboard','This is a {{keyboard}}.'],['computer-mouse','This is a {{mouse}}.'],['speaker-high-volume','Sound comes from the {{speakers}}.']],2));
+ mo(2,'Is It a Computer?',
+  CN(['mobile-phone','laptop','television'],'Many machines have a small computer inside. A computer follows instructions, keeps our work and shows things on a screen.','Hidden computers'),
+  CP('B. Does it have a computer inside? Circle yes or no.',[['laptop','a laptop',0],['pencil','a pencil',1],['mobile-phone','a mobile phone',0],['teddy-bear','a teddy bear',1]],YN),
+  WR('C. Write one machine at home or school with a computer inside.',[L]));
+ mo(3,'Computer Words',
+  MA('B. Match the word to its meaning. Write the letter in the box.',['screen','click','type','power button'],['the part we look at','press the mouse button','press keys to make letters','switches the computer on']),
+  CH('C. True or false? Circle.',[['The mouse shows pictures.',1],['We type on the keyboard.',0],['Speakers let us hear sounds.',0]],TF),
+  DR('D. Draw a computer screen with your favourite picture on it.',110));
+ addPages(S,'Parts of a computer',[
+  pg('Computer Parts Warm-up ★','Start here if this topic is new. Point to a real computer as you read.','Name the main parts of a computer.',
+   CN(['desktop-computer','keyboard','computer-mouse'],'A computer has a <b>monitor</b>, a <b>keyboard</b> and a <b>mouse</b>.','Three main parts'),
+   CP('A. Is it a part of a computer? Circle yes or no.',[['keyboard','a keyboard',0],['banana','a banana',1],['computer-mouse','a mouse',0],['spoon','a spoon',1]],YN),
+   MA('B. Match. Write the letter in the box.',['monitor','keyboard','mouse'],['we look at it','we type on it','we click it']),
+   BK(['see','type','click']),
+   F('C. Use the words in the box.',['I {{see}} pictures on the monitor.','I {{type}} on the keyboard.','I {{click}} the mouse.'],1),
+   DR('D. Draw a mouse.',45)),
+  pg('Computer Parts Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about computer parts and their jobs.',
+   CH('A. Spot the mistake. True or false? Circle.',[['We type with the mouse.',1],['The system unit is the brain of the computer.',0],['A laptop has the keyboard and screen joined together.',0],['Speakers show pictures.',1],['A tablet has a computer inside.',0]],TF),
+   CH('B. Odd one out. Circle it.',[['',['monitor','keyboard','pillow'],2],['',['mouse','speakers','spoon'],2],['',['laptop','tablet','kite'],2]]),
+   WR('C. Hamza switched his speakers off. Can he still hear the song? Why?',[L]),
+   WP('D. Work it out.',['A computer room has 5 computers. Each has 1 mouse. There are {{5}} mice.','There are 4 monitors. 2 more come. Now there are {{6}} monitors.'])),
+  pg('Topic Test: Parts of a Computer (1)','A grown-up reads the instructions and marks the test out of 20.','Check the names and jobs of computer parts.',
+   SC(20,10,16),
+   MA('1. Match the part to its job. Write the letter in the box. (5 marks)',['monitor','keyboard','mouse','system unit','speakers'],['shows pictures and words','has keys for typing','points and clicks','the brain of the computer','let us hear sounds']),
+   CP('2. Does it have a computer inside? Circle yes or no. (5 marks)',[['laptop','a laptop',0],['chair','a chair',1],['mobile-phone','a mobile phone',0],['crayon','a crayon',1],['television','a smart TV',0]],YN),
+   WR('Write the part you like best. (no marks)',[L])),
+  pg('Topic Test: Parts of a Computer (2)','Add up your marks from both pages.','Check computer words.',
+   BK(['screen','keys','speakers','click']),
+   F('3. Use the words in the box. (4 marks)',['We see pictures on the {{screen}}.','A keyboard has many {{keys}}.','We hear sounds from the {{speakers}}.','We {{click}} with the mouse.'],1),
+   CH('4. True or false? Circle. (4 marks)',[['A mouse has keys for typing.',1],['A monitor shows pictures.',0],['A laptop is a computer.',0],['A pencil has a computer inside.',1]],TF),
+   CH('5. Circle the answer. (2 marks)',[['The brain of the computer is the ...',['system unit','mouse'],0],['To hear a song we need ...',['speakers','a keyboard'],0]]),
+   HOW),
+  pg('Word Mat: Parts of a Computer','Keep this mat next to the computer. Read the words together.','Know the parts of a computer and their jobs.',
+   CN(['desktop-computer'],'<b>monitor</b>: shows pictures and words · <b>system unit</b>: the brain of the computer','Seeing and thinking'),
+   CN(['keyboard','computer-mouse'],'<b>keyboard</b>: keys for typing · <b>mouse</b>: points and clicks','Telling the computer what to do'),
+   CN(['speaker-high-volume','headphone'],'<b>speakers</b> and <b>headphones</b>: let us hear sounds','Hearing'),
+   CN(['laptop','mobile-phone','television'],'laptop · tablet · mobile phone · smart TV · ATM','Machines with a computer inside'),
+   BK(['computer','monitor','screen','keyboard','keys','mouse','click','speakers','system unit','power button']),
+   DR('Draw and label a laptop.',120))]);
+
+ /* ---- Topic 2: Mouse and keyboard ---- */
+ mo(4,'Mouse Actions',
+  CN(['computer-mouse','hand-with-fingers-splayed'],'Hold the mouse gently. Rest your pointing finger on the <b>left button</b>. When you move the mouse on the table, the <b>pointer</b> moves on the screen.','Holding the mouse'),
+  CH('B. Which action? Circle.',[['To open a folder we ...',['double click','drag'],0],['To move a picture across the screen we ...',['drag','scroll'],0],['To read more of a long page we ...',['scroll','double click'],0],['To choose a colour we ...',['click','drag'],0]]),
+  WR('C. Write the action.',['Press the button twice quickly: ______________','Hold the button down and move: ______________']));
+ mo(5,'Special Keys',
+  CN(['keyboard'],'The <b>space bar</b> is the longest key. <b>Enter</b> takes us to a new line. <b>Backspace</b> rubs out the letter before the cursor. <b>Shift</b> helps us type a capital letter.','Special keys'),
+  MA('B. Match the key to its job. Write the letter in the box.',['space bar','enter','backspace','shift'],['makes a gap between words','starts a new line','deletes a letter','makes a capital letter']),
+  BK(['backspace','shift','space bar']),
+  F('C. Which key? Use the words in the box.',['I typed "catt". I press {{backspace}} to fix it.','I want a capital A. I hold {{shift}}.','I need a gap between "my" and "cat". I press the {{space bar}}.'],1));
+ mo(6,'Sit Right',
+  CN(['chair','desktop-computer'],'Sit up straight with your back against the chair. Keep your feet flat. Keep the screen about an arm\'s length away. Look away and rest your eyes often.','Sit right at the computer'),
+  CH('B. Circle the right way.',[['My feet are ...',['flat on the floor','up on the desk'],0],['The screen is ...',["an arm's length away",'touching my nose'],0],['My drink is ...',['away from the computer','next to the keyboard'],0]]),
+  WR('C. Write two rules for sitting at the computer.',['1. ______________________________','2. ______________________________']));
+ addPages(S,'Mouse and keyboard',[
+  pg('Mouse and Keyboard Warm-up ★','Start here if this topic is new. Let your child hold a real mouse.','Know how to click and find simple keys.',
+   CN(['computer-mouse','keyboard'],'We <b>click</b> the mouse. We <b>type</b> on the keyboard.','Click and type'),
+   CP('A. Click or type? Circle.',[['computer-mouse','the mouse',0],['keyboard','the keyboard',1]],['click','type']),
+   CH('B. How many times do we press? Circle.',[['click',['once','twice'],0],['double click',['once','twice'],1]]),
+   MA('C. Match. Write the letter in the box.',['space bar','enter'],['the longest key','takes us to a new line']),
+   WR('D. Find these letters on a keyboard. Tick each one: A  B  C  M  S',['I found ______ letters.']),
+   DR('E. Draw the space bar.',70)),
+  pg('Mouse and Keyboard Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about mouse actions and special keys.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Backspace makes a capital letter.',1],['We drag to move a picture.',0],['The space bar is the longest key.',0],['We double click by pressing once.',1],['Enter starts a new line.',0]],TF),
+   F('B. Which key fixes it?',['"mycat" needs a gap: press the {{space bar}}.','"dogg" has one letter too many: press {{backspace}}.','"ali" needs a capital A: hold {{shift}}.']),
+   WR('C. Zara typed her name in small letters: "zara". What should she do to fix it?',[L,L]),
+   WP('D. Work it out.',['Saad clicks 3 times, then 4 times. He clicks {{7}} times.','A double click is 2 clicks. 3 double clicks are {{6}} clicks.','The word "sun" has {{3}} letters, so we press {{3}} letter keys.'])),
+  pg('Topic Test: Mouse and Keyboard (1)','A grown-up reads the instructions and marks the test out of 20.','Check mouse actions.',
+   SC(20,10,16),
+   MA('1. Match the action to its meaning. Write the letter in the box. (4 marks)',['click','double click','drag','scroll'],['press the button once','press twice quickly','hold and move','move up and down the page']),
+   CH('2. Which action? Circle. (4 marks)',[['Open a folder',['double click','scroll'],0],['Move a picture',['drag','click'],0],['Read further down a page',['scroll','drag'],0],['Choose a colour',['click','scroll'],0]]),
+   CH('3. Circle the answer. (2 marks)',[['When we move the mouse, the ... moves.',['pointer','monitor'],0],['We press the left button with our ...',['pointing finger','thumb'],0]]),
+   WR('Write the mouse action you find easiest. (no marks)',[L])),
+  pg('Topic Test: Mouse and Keyboard (2)','Add up your marks from both pages.','Check special keys and sitting right.',
+   MA('4. Match the key to its job. Write the letter in the box. (4 marks)',['space bar','enter','backspace','shift'],['makes a gap','new line','deletes a letter','capital letter']),
+   CH('5. Good or not good? Circle. (4 marks)',[['Sitting up straight',0],['Eating crisps over the keyboard',1],['Feet flat on the floor',0],['Face very close to the screen',1]],['good','not good']),
+   CH('6. Circle the answer. (2 marks)',[['The longest key is the ...',['space bar','enter key'],0],['Before using the computer we wash and dry our ...',['hands','shoes'],0]]),
+   HOW),
+  pg('Word Mat: Mouse and Keyboard','Keep this mat next to the computer. Read the words together.','Know mouse actions, special keys and how to sit.',
+   CN(['computer-mouse'],'<b>click</b>: press once · <b>double click</b>: press twice quickly · <b>drag</b>: hold and move · <b>scroll</b>: move up and down','Mouse actions'),
+   CN(['keyboard'],'<b>space bar</b>: a gap · <b>enter</b>: a new line · <b>backspace</b>: delete a letter · <b>shift</b>: a capital letter','Special keys'),
+   CN(['chair','eye'],'sit up straight · feet flat · screen an arm\'s length away · rest your eyes · clean, dry hands','Sit right'),
+   BK(['mouse','pointer','click','double click','drag','scroll','keyboard','key','space bar','enter','backspace','shift']),
+   DR('Draw a keyboard and colour the space bar.',130))]);
+
+ /* ---- Topic 3: Using computers ---- */
+ mo(7,'What Can We Do?',
+  CN(['laptop','artist-palette','books'],'We use computers to <b>draw</b>, <b>write</b>, <b>learn</b>, <b>play</b>, <b>talk</b> to family far away and <b>find</b> information.','Computers help us'),
+  CP('B. Can a computer help with this? Circle yes or no.',[['artist-palette','drawing a picture',0],['sandwich','eating lunch',1],['old-woman','talking to Nani far away',0],['bed','sleeping',1],['books','reading a story',0]],YN),
+  WR('C. Write one thing you like to do on a computer.',[L]));
+ mo(8,'Screen Time',
+  CN(['stopwatch','soccer-ball','books'],'Screens are fun, but our eyes and bodies need a rest. Take breaks, play outside, read books and sleep with no screens in bed.','Healthy screen habits'),
+  CH('B. Good habit or bad habit? Circle.',[['Turning off the tablet when the timer rings',0],['Watching a screen while eating dinner',1],['Playing outside after school',0],['Sitting very close to the TV',1],["Asking before using Ammi's phone",0]],GB),
+  WR('C. Write two things you can do instead of screen time.',['1. ______________________________','2. ______________________________']));
+ mo(9,'Draw a Computer',
+  BK(['monitor','keyboard','mouse','speakers','system unit']),
+  WR('Label your drawing. Write the parts you drew.',['1. ______________   2. ______________','3. ______________   4. ______________']),
+  CH('Check your drawing. Did you draw it? Circle yes or no.',[['a monitor',0],['a keyboard',0],['a mouse',0],['speakers',0]],YN));
+ addPages(S,'Using computers',[
+  pg('Using Computers Warm-up ★','Start here if this topic is new. Talk about what you use a computer or phone for.','Know some things we do on computers.',
+   CN(['laptop','artist-palette','musical-note'],'On a computer we can <b>draw</b>, <b>write</b>, <b>watch</b> and <b>listen</b>.','We can'),
+   CP('A. Can we do it on a computer? Circle yes or no.',[['artist-palette','draw',0],['musical-note','listen to a song',0],['bathtub','take a bath',1],['red-apple','eat an apple',1]],YN),
+   MA('B. Match. Write the letter in the box.',['draw','write','talk to Nani'],['a paint program','a typing program','a video call']),
+   CH('C. Good habit? Circle yes or no.',[['taking a break from the screen',0],['playing outside',0]],YN),
+   DR('D. Draw something you made on a computer.',110)),
+  pg('Using Computers Challenge ★★★','Read each question on your own first. A grown-up can help.','Choose the right program and plan healthy screen time.',
+   CH('A. Which is the best tool? Circle.',[['Adding 245 and 389',['a calculator','a paint program'],0],['Making a birthday card',['a paint program','a calculator'],0],['Seeing Dada in another city',['a video call','a typing program'],0],['Writing a letter',['a typing program','a video'],0]]),
+   CH('B. Spot the mistake. True or false? Circle.',[['Computers can help us learn.',0],['We should use screens all night.',1],['A video call lets us see and hear someone far away.',0],['We need a grown-up\'s yes before using a computer.',0]],TF),
+   WP('C. Work it out.',['Omar may use the tablet for 30 minutes. He has used 10 minutes. He has {{20}} minutes left.','Hiba uses the computer for 15 minutes in the morning and 15 in the evening. That is {{30}} minutes.']),
+   WR('D. Why is playing outside good for us? Write one reason.',[L,L])),
+  pg('Topic Test: Using Computers (1)','A grown-up reads the instructions and marks the test out of 20.','Check what we can do with computers.',
+   SC(20,10,16),
+   MA('1. Match the job to the program. Write the letter in the box. (5 marks)',['draw a picture','write a story','watch a lesson','talk to Nani far away','do sums'],['a paint program','a typing program','a video','a video call','a calculator']),
+   CP('2. Can a computer help with this? Circle yes or no. (5 marks)',[['books','reading a story',0],['bed','sleeping',1],['musical-note','listening to a nasheed',0],['fork-and-knife-with-plate','eating dinner',1],['globe-showing-asia-australia','finding out about the world',0]],YN),
+   WR('What do you use a computer for? (no marks)',[L])),
+  pg('Topic Test: Using Computers (2)','Add up your marks from both pages.','Check healthy screen habits.',
+   CH('3. Good habit or bad habit? Circle. (4 marks)',[['Taking breaks from the screen',0],['Using a tablet in bed at night',1],['Playing outside',0],['Shouting when screen time ends',1]],GB),
+   BK(['break','grown-up','eyes','outside']),
+   F('4. Use the words in the box. (4 marks)',['I ask a {{grown-up}} before I use a computer.','I take a {{break}} from the screen.','Resting helps my {{eyes}}.','I play {{outside}} every day.'],1),
+   CH('5. Circle the answer. (2 marks)',[['A video call lets us ...',['see and talk to people far away','cook food'],0],['We draw pictures in a ...',['paint program','calculator'],0]]),
+   HOW),
+  pg('Word Mat: Using Computers','Keep this mat next to the computer. Read the words together.','Know uses of computers and healthy screen habits.',
+   CN(['artist-palette','memo','books'],'<b>draw</b> in a paint program · <b>write</b> in a typing program · <b>learn</b> from a lesson video','Learning and making'),
+   CN(['laptop','old-woman'],'<b>video call</b>: see and talk to family far away','Talking'),
+   CN(['stopwatch','soccer-ball','bed'],'ask first · use a timer · take breaks · play outside · no screens in bed','Healthy screen time'),
+   BK(['computer','program','draw','type','video call','calculator','screen time','break','timer','grown-up']),
+   DR('Draw your screen time rules poster.',140))]);
+
+ /* ---- Topic 4: Switching on and off ---- */
+ mo(10,'Steps to Start',
+  CN(['electric-plug','desktop-computer'],'To start a computer, check the plug is switched on, press the <b>power button</b> once, then wait. The computer <b>starts up</b> and shows the <b>desktop</b>.','Starting up'),
+  BK(['plug','power','Wait','desktop']),
+  CY('B. Fill in the steps to start a computer.',[['electric-plug','Switch on the {{plug}}'],['desktop-computer','Press the {{power}} button'],['hourglass-done','{{Wait}} for it to start'],['laptop','The {{desktop}} appears']]),
+  CH('C. Circle.',[['How many times do we press the power button?',['once','ten times'],0],['While the computer starts, we ...',['wait patiently','press more keys'],0]]));
+ mo(11,'Steps to Shut Down',
+  CN(['memo','desktop-computer'],'Before we switch off, we <b>save</b> our work so we do not lose it. Then we close our programs and click <b>Shut down</b>. We never just pull out the plug.','Shutting down'),
+  BK(['Save','Close','Start','Shut down']),
+  CY('B. Fill in the steps to shut down.',[['memo','{{Save}} your work'],['cross-mark','{{Close}} the programs'],['desktop-computer','Click the {{Start}} button'],['electric-plug','Click {{Shut down}}']]),
+  CH('C. Why do we save our work first? Circle.',[['',['so we do not lose it','so the computer gets hot'],0]]));
+ mo(12,"Do and Don't",
+  CP("B. More rules. Do or don't? Circle.",[['raised-hand','ask a grown-up before switching on',0],['droplet','touch the plug with wet hands',1],['hourglass-done','wait for the computer to shut down',0],['electric-plug','pull out the plug while it is on',1],['memo','save your work first',0]],DD),
+  WR('C. Make a sign for the computer desk. Write two rules.',['1. ______________________________','2. ______________________________']),
+  DR('D. Draw your sign.',100));
+ addPages(S,'Switching on and off',[
+  pg('On and Off Warm-up ★','Start here if this topic is new. Find the power button on a computer at home.','Know the power button and waiting for the computer.',
+   CN(['desktop-computer','hourglass-done'],'We press the <b>power button</b> once. Then we <b>wait</b> for the computer to start.','On and wait'),
+   CH('A. Circle the right one.',[['To switch on we press the ...',['power button','space bar'],0],['Then we ...',['wait','press it again and again'],0]]),
+   CP("B. Do or don't? Circle.",[['raised-hand','ask a grown-up first',0],['droplet','use wet hands',1],['hourglass-done','wait patiently',0]],DD),
+   BK(['on','off']),
+   F('C. Use the words in the box.',['We switch the computer {{on}} to use it.','We switch it {{off}} when we finish.'],1),
+   DR('D. Draw a computer that is switched on.',100)),
+  pg('On and Off Challenge ★★★','Read each question on your own first. A grown-up can help.','Put steps in order and explain why each one matters.',
+   {t:'boxes',h:'A. Put the shut down steps in order. Write them in the boxes.',rows:['{{Save your work}}|{{Close the programs}}|{{Click Start}}|{{Click Shut down}}']},
+   CH('B. Spot the mistake. True or false? Circle.',[['We pull out the plug to switch off.',1],['We save our work before we shut down.',0],['We press the power button many times to make it faster.',1],['A computer needs time to start.',0]],TF),
+   WR('C. Danish shut down without saving his story. What happened? What should he do next time?',[L,L]),
+   WP('D. Work it out.',['The computer takes 2 minutes to start. Rida switched it on at 4:00. It is ready at {{4:02}}.','There are 6 computers in the lab. 4 are switched off. {{2}} are still on.'])),
+  pg('Topic Test: Switching On and Off (1)','A grown-up reads the instructions and marks the test out of 20.','Check the steps to start and shut down.',
+   SC(20,10,16),
+   F('1. Number the steps to start: 1 to 3. (3 marks)',['Wait for the desktop to appear. {{3}}','Check the plug is switched on. {{1}}','Press the power button. {{2}}']),
+   F('2. Number the steps to shut down: 1 to 4. (4 marks)',['Click Shut down. {{4}}','Save your work. {{1}}','Click the Start button. {{3}}','Close the programs. {{2}}']),
+   CH('3. Circle the answer. (3 marks)',[['We press the power button ...',['once','many times'],0],['Before shutting down we ...',['save our work','pull the plug'],0],['After pressing the button we ...',['wait','bang the keys'],0]]),
+   WR('Which step do you find easiest? (no marks)',[L])),
+  pg('Topic Test: Switching On and Off (2)','Add up your marks from both pages.','Check safe rules for using a computer.',
+   CP("4. Do or don't? Circle. (5 marks)",[['raised-hand','ask a grown-up first',0],['droplet','touch a plug with wet hands',1],['memo','save your work',0],['electric-plug','pull the plug to switch off',1],['hourglass-done','wait for it to shut down',0]],DD),
+   BK(['power button','desktop','save','Shut down','wait']),
+   F('5. Use the words in the box. (5 marks)',['We switch on with the {{power button}}.','After it starts we see the {{desktop}}.','We {{save}} our work so we do not lose it.','We click {{Shut down}} to switch off.','A computer needs time, so we {{wait}}.'],1),
+   HOW),
+  pg('Word Mat: Switching On and Off','Keep this mat next to the computer. Read the words together.','Know the steps to start and shut down safely.',
+   CY('Starting up',[['electric-plug','plug on'],['desktop-computer','power button once'],['hourglass-done','wait'],['laptop','desktop']]),
+   CY('Shutting down',[['memo','save'],['cross-mark','close programs'],['desktop-computer','Start'],['electric-plug','Shut down']]),
+   NO("<b>Be safe</b>: ask a grown-up first · dry hands only · never pull the plug to switch off · don't press buttons again and again"),
+   BK(['power button','plug','start up','desktop','save','close','Start button','shut down','wait']),
+   DR('Draw the power button sign and colour it.',130))]);
+});

@@ -623,19 +623,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.54 Cyberbullying and kindness / Kindness Maths
 - p80 0.42 Cyberbullying and kindness / My Kindness Pledge
 
-## g1-computer (80 pages)
-- p1 0.30 Parts of a computer / Name the Parts
-- p2 0.30 Parts of a computer / Is It a Computer?
-- p3 0.26 Parts of a computer / Computer Words
-- p4 0.25 Mouse and keyboard / Mouse Actions
-- p5 0.20 Mouse and keyboard / Special Keys
-- p6 0.25 Mouse and keyboard / Sit Right
-- p7 0.30 Using computers / What Can We Do?
-- p8 0.20 Using computers / Screen Time
-- p9 0.36 Using computers / Draw a Computer
-- p10 0.14 Switching on and off / Steps to Start
-- p11 0.14 Switching on and off / Steps to Shut Down
-- p12 0.20 Switching on and off / Do and Don't
+## g1-computer (68 pages)
 - p13 0.25 Drawing on the computer / Paint Tools
 - p14 0.15 Drawing on the computer / Shapes
 - p15 0.36 Drawing on the computer / Plan a Picture

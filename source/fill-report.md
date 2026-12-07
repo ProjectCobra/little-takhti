@@ -705,62 +705,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.35 Coding with arrows / Robot Sums
 - p80 0.44 Coding with arrows / My Robot Game
 
-## g3-geography (54 pages)
-- p25 0.25 Cities and population / Biggest Cities
-- p26 0.15 Cities and population / City Life
-- p27 0.15 Cities and population / My City
-- p28 0.25 Floods and earthquakes / Natural Disasters
-- p29 0.20 Floods and earthquakes / Stay Safe
-- p30 0.09 Floods and earthquakes / Helping After a Flood
-- p31 0.40 Climate zones of the world / Weather and Climate
-- p32 0.44 Climate zones of the world / The Equator and the Poles
-- p33 0.63 Climate zones of the world / Five Climate Zones
-- p34 0.42 Climate zones of the world / Rainforests
-- p35 0.43 Climate zones of the world / Deserts
-- p36 0.53 Climate zones of the world / Polar Lands
-- p37 0.73 Climate zones of the world / Climates of Pakistan
-- p38 0.33 Climate zones of the world / Living in Each Climate
-- p39 0.41 Climate zones of the world / Climate Graph
-- p40 0.47 Climate zones of the world / My Climate Fact File
-- p41 0.50 Natural resources of Pakistan / Gifts from Nature
-- p42 0.48 Natural resources of Pakistan / Renewable or Not?
-- p43 0.53 Natural resources of Pakistan / Water: Rivers and Dams
-- p44 0.46 Natural resources of Pakistan / Under the Ground
-- p45 0.43 Natural resources of Pakistan / The Khewra Salt Mine
-- p46 0.49 Natural resources of Pakistan / Forests
-- p47 0.66 Natural resources of Pakistan / Resource Map
-- p48 0.37 Natural resources of Pakistan / Using Resources Wisely
-- p49 0.32 Natural resources of Pakistan / Resource Maths
-- p50 0.47 Natural resources of Pakistan / Resource Fact File
-- p51 0.45 Population and cities / What Is Population?
-- p52 0.55 Population and cities / Village, Town or City?
-- p53 0.57 Population and cities / Pakistan's Biggest Cities
-- p54 0.66 Population and cities / City Map
-- p55 0.46 Population and cities / Why Do Cities Grow?
-- p56 0.37 Population and cities / City Life
-- p57 0.42 Population and cities / Busy and Empty Places
-- p58 0.34 Population and cities / Solving City Problems
-- p59 0.43 Population and cities / Population Maths
-- p60 0.43 Population and cities / My City or Village
-- p61 0.43 Pollution and the environment / What Is Pollution?
-- p62 0.42 Pollution and the environment / Kinds of Pollution
-- p63 0.57 Pollution and the environment / Smog in Our Cities
-- p64 0.51 Pollution and the environment / Air Quality
-- p65 0.43 Pollution and the environment / Who Is Harmed?
-- p66 0.56 Pollution and the environment / Reduce, Reuse, Recycle
-- p67 0.37 Pollution and the environment / Helps or Harms?
-- p69 0.43 Pollution and the environment / Pollution Maths
-- p70 0.46 Pollution and the environment / My Clean Earth Pledge
-- p71 0.51 Reading atlases / What Is an Atlas?
-- p72 0.42 Reading atlases / Parts of an Atlas Map
-- p74 0.60 Reading atlases / Continents and Oceans
-- p75 0.60 Reading atlases / Lines on the Globe
-- p76 0.72 Reading atlases / Grid References
-- p77 0.56 Reading atlases / Physical or Political?
-- p78 0.53 Reading atlases / Using the Scale
-- p79 0.53 Reading atlases / Using the Index
-- p80 0.42 Reading atlases / My Atlas Quest
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -887,6 +831,36 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p27 0.28 Sentences about me / Picture Story
 - p33 0.69 Writing practice / Story: The Red Kite
 - p34 0.69 Writing practice / Story: Eid Day
+
+## g3-geography (28 pages)
+- p51 0.45 Population and cities / What Is Population?
+- p52 0.55 Population and cities / Village, Town or City?
+- p53 0.57 Population and cities / Pakistan's Biggest Cities
+- p54 0.66 Population and cities / City Map
+- p55 0.46 Population and cities / Why Do Cities Grow?
+- p56 0.37 Population and cities / City Life
+- p57 0.42 Population and cities / Busy and Empty Places
+- p58 0.34 Population and cities / Solving City Problems
+- p59 0.43 Population and cities / Population Maths
+- p60 0.43 Population and cities / My City or Village
+- p61 0.43 Pollution and the environment / What Is Pollution?
+- p62 0.42 Pollution and the environment / Kinds of Pollution
+- p63 0.57 Pollution and the environment / Smog in Our Cities
+- p64 0.51 Pollution and the environment / Air Quality
+- p65 0.43 Pollution and the environment / Who Is Harmed?
+- p66 0.56 Pollution and the environment / Reduce, Reuse, Recycle
+- p67 0.37 Pollution and the environment / Helps or Harms?
+- p69 0.43 Pollution and the environment / Pollution Maths
+- p70 0.46 Pollution and the environment / My Clean Earth Pledge
+- p71 0.51 Reading atlases / What Is an Atlas?
+- p72 0.42 Reading atlases / Parts of an Atlas Map
+- p74 0.60 Reading atlases / Continents and Oceans
+- p75 0.60 Reading atlases / Lines on the Globe
+- p76 0.72 Reading atlases / Grid References
+- p77 0.56 Reading atlases / Physical or Political?
+- p78 0.53 Reading atlases / Using the Scale
+- p79 0.53 Reading atlases / Using the Index
+- p80 0.42 Reading atlases / My Atlas Quest
 
 ## urdu (24 pages)
 - p1 0.41 چھوٹی اشکال / حروف کی چھوٹی اشکال

@@ -5560,3 +5560,219 @@ DEPTH.push(({addPages})=>{const S='g3-geography';
    BK(['map','grid','reference','compass','north','south','east','west','scale','key','symbol']),
    DR('Draw a map of your room with a key.',60))]);
 });
+
+/* D107: Grade 3 Geography topics 9 to 12. Old pages p25 to p50 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g3-geography';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const WC=['weather','climate'];
+
+ /* ---- Topic 9: Cities and population ---- */
+ mo(25,'Biggest Cities',
+  CN(['cityscape','ship','classical-building'],'<b>Karachi</b> is Pakistan\'s biggest city, with about 20 million people, and our busiest <b>port</b>. <b>Lahore</b>, the capital of Punjab, is the second biggest and is called the city of gardens. <b>Faisalabad</b> is famous for <b>textile</b> mills. <b>Islamabad</b> is our <b>capital city</b>. It was planned and built in the 1960s next to <b>Rawalpindi</b>. <b>Peshawar</b> is one of the oldest cities in South Asia.','Pakistan\'s big cities'),
+  CH('B. Circle.',[['The biggest city is',['Karachi','Quetta'],0],['The capital city is',['Islamabad','Lahore'],0],['Big ships come to',['Karachi','Faisalabad'],0],['The twin city of Islamabad is',['Rawalpindi','Multan'],0]]));
+ mo(26,'City Life',
+  CN(['office-building','house','sheaf-of-rice'],'Villages, where fewer people live and many work on farms, are <b>rural</b> places. Towns and cities are <b>urban</b> places. Many people <b>move</b> from villages to cities to find <b>jobs</b>, better <b>schools</b> and <b>hospitals</b>. Moving to live in a new place is called <b>migration</b>. As more people arrive, cities grow bigger and busier.','Rural and urban'),
+  CH('B. More true or false. Circle.',[['A village is an urban place.',1],['Migration means moving to live in a new place.',0],['Cities have more people than villages.',0]],TF),
+  SO('C. Sort. A good thing or a problem in a big city?',['good thing','problem'],['big hospitals','traffic jams','factory jobs','smog'],[0,1,0,1]));
+ mo(27,'My City',
+  CN(['round-pushpin','world-map'],'Every town and city has <b>landmarks</b>: famous places that people know, like a fort, a park, a mosque, a market or a tall tower. A <b>fact file</b> gives the name of a place, its province, its landmarks and what it is known for.','Write about your place'),
+  WR('B. Answer about the place where you live.',['My city, town or village is called __________________.','It is in the province of __________________.','A famous landmark is __________________.','Many people there work in __________________.','One thing I would change is __________________.']),
+  DR('C. Draw a landmark in your city or town and label it.',55));
+ addPages(S,'Cities and population',[
+  pg('Cities Warm-up ★','Start here if this topic is new. Talk about the city or town nearest to you.','Name Pakistan\'s big cities and say what a city is.',
+   CN(['cityscape','house'],'A <b>city</b> is a big place where very many people live and work. A <b>village</b> is a small place with fields and fewer people. <b>Karachi</b> is our biggest city. <b>Islamabad</b> is our capital city.','City or village?'),
+   CP('A. Would you see it in a big city? Circle yes or no.',[['bus','buses',0],['office-building','tall buildings',0],['sheaf-of-rice','big wheat fields',1],['hospital','big hospitals',0],['tractor','tractors ploughing',1],['automobile','lots of cars',0]],YN),
+   BK(['Karachi','Islamabad','village','city']),
+   F('B. Use the words in the box.',['Our biggest city is {{Karachi}}.','Our capital city is {{Islamabad}}.','A small place with fields is a {{village}}.','A big place with very many people is a {{city}}.'],1),
+   DR('C. Draw a busy city street.',35)),
+  pg('Cities Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why cities grow and compare rural and urban life.',
+   CH('A. True or false? Circle.',[['Karachi is the capital of Pakistan.',1],['Islamabad was planned and built in the 1960s.',0],['Faisalabad is famous for textiles.',0],['Rural places have the most people.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Lahore is the capital of Punjab."',0],['Hina says: "Quetta is a port on the sea."',1],['Omar says: "People move to cities to find jobs."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Karachi','Lahore','Sahara'],2],['',['urban','city','village'],2],['',['traffic','smog','fresh air'],2]]),
+   WR('D. Karachi grew because of its port. Explain how a port brings people and jobs.',[L,L])),
+  pg('Topic Test: Cities and Population (1)','A grown-up reads the instructions and marks the test out of 20.','Check Pakistan\'s big cities.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Karachi is our biggest city.',0],['Islamabad is the capital of Pakistan.',0],['Lahore is the capital of Sindh.',1],['A village is a rural place.',0],['Cities never have traffic jams.',1]],TF),
+   BK(['port','textiles','migration','Rawalpindi','gardens']),
+   F('2. Use the words in the box. (5 marks)',['Ships load and unload at a {{port}}.','Faisalabad is famous for {{textiles}}.','Moving to live in a new place is {{migration}}.','Islamabad\'s twin city is {{Rawalpindi}}.','Lahore is called the city of {{gardens}}.'],1)),
+  pg('Topic Test: Cities and Population (2)','Add up your marks from both pages.','Check rural and urban places and why cities grow.',
+   MA('3. Match the city to its province. (4 marks)',['Lahore','Karachi','Peshawar','Quetta'],['Punjab','Sindh','Khyber Pakhtunkhwa','Balochistan']),
+   SO('4. Sort. Rural or urban? (3 marks)',['rural','urban'],['wheat fields','tall flats','small village'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A bus carries 40 people. 3 buses carry {{120}} people.','A village has 500 people. 200 move to the city. {{300}} people are left.']),
+   WR('6. Give one reason people move to cities. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Cities and Population','Keep this mat on the table. Read the words together.','Know the key words for cities and population.',
+   CN(['cityscape','ship'],'<b>Karachi</b>: biggest city and port · <b>Lahore</b>: capital of Punjab, city of gardens · <b>Islamabad</b>: capital of Pakistan · <b>Faisalabad</b>: textiles · <b>Peshawar</b>: old city near the Khyber Pass · <b>Quetta</b>: capital of Balochistan','Big cities'),
+   CN(['house','office-building'],'<b>rural</b>: villages and farms, fewer people · <b>urban</b>: towns and cities, many people · <b>migration</b>: moving to live in a new place · <b>population</b>: the number of people who live in a place','Key ideas'),
+   CY('Why cities grow',[['house','village'],['bus','people move'],['factory','new jobs'],['cityscape','city grows']]),
+   BK(['city','town','village','population','rural','urban','migration','port','capital','landmark']),
+   DR('Draw a city and a village side by side.',60))]);
+
+ /* ---- Topic 10: Floods and earthquakes ---- */
+ mo(28,'Natural Disasters',
+  CN(['water-wave','cloud-with-rain','derelict-house'],'A <b>natural disaster</b> is a dangerous event caused by nature. <b>Floods</b> happen when heavy <b>monsoon</b> rain in summer makes rivers overflow. In 2022 floods covered about a third of Pakistan. An <b>earthquake</b> happens when rocks deep under the ground move and the ground shakes. On 8 October 2005 a strong earthquake hit northern Pakistan and Kashmir. <b>Droughts</b>, <b>landslides</b> and <b>cyclones</b> are natural disasters too.','When nature is dangerous'),
+  CH('B. Circle.',[['Floods often come after',['monsoon rain','a cold night'],0],['In an earthquake the ground',['shakes','turns to ice'],0],['A long time with no rain is a',['drought','flood'],0],['A cyclone is a strong storm from the',['sea','desert'],0]]));
+ mo(29,'Stay Safe',
+  CN(['house','backpack','telephone'],'In an <b>earthquake</b>: <b>drop</b> to the floor, take <b>cover</b> under a strong table and <b>hold on</b>. Stay away from windows. When the shaking stops, walk out calmly. Never use a lift. In a <b>flood</b>: move to <b>high ground</b>, keep away from moving water and switch off the electricity. Call <b>1122</b> for rescue.','Stay calm, stay safe'),
+  CH('B. Flood safety. Circle safe or not safe.',[['move up to high ground',0],['play in flood water',1],['keep away from electric wires',0],['walk across a fast river',1],['listen to the radio for news',0]],['safe','not safe']),
+  F('C. Fill in.',['The rescue number is {{1122}}.','In an earthquake: drop, cover and {{hold on}}.'],1));
+ mo(30,'Helping After a Flood',
+  CN(['handshake','tent','droplet'],'After a flood, families may lose their homes, crops and animals. They need <b>clean water</b>, <b>food</b>, <b>tents</b>, <b>medicine</b> and dry <b>clothes</b>. Rescue workers, soldiers and volunteers help them. The <b>NDMA</b> (National Disaster Management Authority) plans help across Pakistan. Children can help too, by giving and by sharing.','Helping hands'),
+  CP('B. Would it help a flood family? Circle yes or no.',[['potable-water','clean drinking water',0],['tent','a tent',0],['video-game','a video game',1],['pill','medicine',0],['t-shirt','dry clothes',0],['balloon','balloons',1]],YN),
+  DR('C. Draw a poster asking people to help flood families.',30));
+ addPages(S,'Floods and earthquakes',[
+  pg('Disasters Warm-up ★','Start here if this topic is new. Talk about what to do in an emergency.','Say what floods and earthquakes are and how to stay safe.',
+   CN(['water-wave','derelict-house'],'A <b>flood</b> is when water covers land that is usually dry. An <b>earthquake</b> is when the ground shakes. These are <b>natural disasters</b>. We stay safe by staying calm and listening to grown-ups.','Floods and earthquakes'),
+   CP('A. Flood or earthquake? Circle.',[['cloud-with-rain','too much rain',0],['derelict-house','the ground shakes',1],['water-wave','rivers overflow',0],['brick','walls crack and fall',1]],['flood','earthquake']),
+   BK(['shakes','water','1122','table']),
+   F('B. Use the words in the box.',['In an earthquake the ground {{shakes}}.','In a flood, {{water}} covers the land.','Hide under a strong {{table}}.','Call {{1122}} for rescue.'],1),
+   DR('C. Draw yourself doing drop, cover and hold on.',35)),
+  pg('Disasters Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain causes of disasters and the best ways to stay safe.',
+   CH('A. True or false? Circle.',[['Monsoon rain can cause floods.',0],['You should use the lift in an earthquake.',1],['A drought is a time with too much rain.',1],['Cyclones come from the sea.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Stand next to the window in an earthquake."',1],['Hina says: "Move to high ground in a flood."',0],['Omar says: "The 2005 earthquake hit northern Pakistan."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['flood','earthquake','rainbow'],2],['',['tent','medicine','toy car'],2],['',['drop','cover','run'],2]]),
+   WR('D. Tree roots hold soil on hills. Explain why planting trees can help stop landslides.',[L,L])),
+  pg('Topic Test: Floods and Earthquakes (1)','A grown-up reads the instructions and marks the test out of 20.','Check kinds of natural disaster.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['An earthquake makes the ground shake.',0],['Floods often happen in the monsoon.',0],['Flood water is safe to drink.',1],['Drop, cover and hold on is earthquake safety.',0],['A drought means too much rain.',1]],TF),
+   BK(['monsoon','high ground','1122','landslide','tents']),
+   F('2. Use the words in the box. (5 marks)',['Heavy summer rain is the {{monsoon}}.','In a flood, move to {{high ground}}.','The rescue number is {{1122}}.','Rocks and mud sliding down a hill is a {{landslide}}.','Families who lose their homes need {{tents}}.'],1)),
+  pg('Topic Test: Floods and Earthquakes (2)','Add up your marks from both pages.','Check safety rules and helping others.',
+   MA('3. Match. (4 marks)',['flood','earthquake','drought','cyclone'],['water covers the land','the ground shakes','no rain for months','a strong storm from the sea']),
+   SO('4. Sort. Safe or not safe? (3 marks)',['safe','not safe'],['hide under a table','play in flood water','keep away from wires'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A camp has 12 tents. 5 more come. Now it has {{17}} tents.','A truck brings 50 bottles. 18 are given out. {{32}} are left.']),
+   WR('6. Write one thing that goes in a family emergency bag. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Floods and Earthquakes','Keep this mat on the table. Read the words together.','Know the key words for natural disasters.',
+   CN(['water-wave','cloud-with-rain'],'<b>flood</b>: water covers dry land · <b>monsoon</b>: heavy summer rain · <b>drought</b>: no rain for a long time · <b>cyclone</b>: strong storm from the sea · <b>landslide</b>: mud and rocks slide down a hill · <b>earthquake</b>: the ground shakes','Kinds of disaster'),
+   CN(['telephone','backpack'],'<b>Earthquake</b>: drop, cover, hold on, then walk out calmly · <b>Flood</b>: go to high ground, stay away from water and wires · <b>Rescue</b>: call 1122','Stay safe'),
+   CY('A flood',[['cloud-with-rain','heavy rain'],['water-wave','river overflows'],['tent','people move to safety'],['house','homes are rebuilt']]),
+   BK(['disaster','flood','earthquake','monsoon','drought','rescue','relief','shelter','volunteer','NDMA']),
+   DR('Draw what you would put in a family emergency bag.',45))]);
+
+ /* ---- Topic 11: Climate zones of the world ---- */
+ mo(31,'Weather and Climate',
+  CH('B. Weather or climate? Circle.',[['Snow is falling in Skardu right now.',0],['Jacobabad is very hot every summer.',1],['There was a storm last night.',0],['Antarctica is icy all year.',1]].map(x=>[x[0],WC,x[1]])),
+  BK(['weather','climate','thermometer','rain gauge']),
+  F('C. Use the words in the box.',['Today is sunny and hot. This is the {{weather}}.','Murree is usually cool in summer. This is its {{climate}}.','We measure temperature with a {{thermometer}}.','We measure rain with a {{rain gauge}}.'],1));
+ mo(32,'The Equator and the Poles',
+  CN(['globe-showing-americas','sun'],'The Equator passes through countries such as <b>Brazil</b>, <b>Kenya</b> and <b>Indonesia</b>. Pakistan is <b>north</b> of the Equator, about a third of the way to the North Pole, so we have hot summers and cool winters.','Where is Pakistan?'),
+  CH('B. Circle.',[['The Equator is',['a painted line','an imaginary line'],1],['Pakistan is',['north of the Equator','south of the Equator'],0],['Antarctica is at the',['South Pole','North Pole'],0],['Kenya is',['on the Equator','at the North Pole'],0]]));
+ mo(33,'Five Climate Zones',
+  MA('B. Match the zone to a place.',['tropical','desert','temperate','polar','mountain'],['Amazon rainforest','Sahara','United Kingdom','Antarctica','Karakoram']));
+ mo(34,'Rainforests',
+  CP('B. Does it live in a rainforest? Circle yes or no.',[['parrot','parrot',0],['monkey','monkey',0],['polar-bear','polar bear',1],['frog','tree frog',0],['camel','camel',1],['penguin','penguin',1]],YN));
+ mo(35,'Deserts',
+  CH('B. True or false? Circle.',[['All deserts are hot all the time.',1],['The Thar desert is in Sindh.',0],['The Kharan desert is in Balochistan.',0]],TF),
+  BK(['Sahara','oasis','dunes','hump']),
+  F('C. Use the words in the box.',['The biggest hot desert is the {{Sahara}}.','A green place with water in a desert is an {{oasis}}.','Hills of sand are called {{dunes}}.','A camel stores fat in its {{hump}}.'],1));
+ mo(36,'Polar Lands',
+  CH('B. True or false? Circle.',[['Penguins live in the Arctic.',1],['Antarctica is at the South Pole.',0],['Polar bears have thick fur.',0],['In polar summer the Sun can shine all night.',0]],TF),
+  WR('C. Write two ways polar animals keep warm.',[L,L]));
+ mo(37,'Climates of Pakistan',
+  BK(['Jacobabad','Skardu']),
+  F('B. Use the words in the box.',['A town that can pass 50°C in summer is {{Jacobabad}}.','A cold mountain town in the north is {{Skardu}}.'],1));
+ mo(38,'Living in Each Climate',
+  CN(['hut','snow-capped-mountain','fish'],'Homes, clothes and food change with the climate. In the hot <b>Thar</b>, people build round mud huts called <b>chaunras</b> with straw roofs to stay cool. In cold <b>Gilgit-Baltistan</b>, houses have thick stone walls and people wear woollen caps and shawls. Near the <b>coast</b>, many people catch and eat fish.','Climate and daily life'),
+  CH('B. Circle.',[['In a hot desert, wear',['loose cotton clothes','a thick coat'],0],['In a polar land, wear',['a fur-lined coat','sandals'],0],['A chaunra is a',['round mud hut','fishing boat'],0],['In the rainforest, you need',['an umbrella','a sledge'],0]]));
+ mo(39,'Climate Graph',
+  WP('B. Use the same table.',['The coldest city in January is {{Skardu}}.','Lahore in June is {{21}} degrees warmer than in January.','Karachi goes up by {{12}} degrees from January to June.','In January, Quetta is {{6}} degrees warmer than Skardu.']),
+  CH('C. True or false? Circle.',[['Every city is warmer in June than in January.',0],['Skardu is warmer than Karachi in January.',1]],TF));
+ mo(40,'My Climate Fact File',
+  CN(['palm-tree','desert','penguin'],'<b>tropical</b>: Amazon, parrots, rain every day · <b>desert</b>: Sahara, Thar, camels · <b>temperate</b>: United Kingdom, four seasons · <b>polar</b>: Antarctica, penguins · <b>mountain</b>: Karakoram, snow leopards','Fact file ideas'),
+  WR('B. Two more facts I found:',[L,L]));
+ addPages(S,'Climate zones of the world',[
+  pg('Climate Warm-up ★','Start here if this topic is new. Look at a globe together.','Tell hot places from cold places and say what climate means.',
+   CN(['globe-showing-asia-australia','sun','snowflake'],'<b>Weather</b> is what it is like outside today. <b>Climate</b> is what the weather is usually like in a place. Places near the <b>Equator</b>, the middle of the Earth, are hot. Places near the <b>poles</b> are icy cold.','Hot and cold places'),
+   CP('A. Hot place or cold place? Circle.',[['camel','camel',0],['penguin','penguin',1],['palm-tree','palm tree',0],['polar-bear','polar bear',1]],['hot','cold']),
+   BK(['hot','cold','Equator','weather']),
+   F('B. Use the words in the box.',['Near the Equator it is {{hot}}.','At the poles it is {{cold}}.','The middle line of the Earth is the {{Equator}}.','Rain today is the {{weather}}.'],1),
+   DR('C. Draw a hot place and a cold place.',35)),
+  pg('Climate Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why climates differ and how they shape life.',
+   CH('A. True or false? Circle.',[['Climate is the usual weather over many years.',0],['The poles get strong, straight sunlight.',1],['The Sahara is in Africa.',0],['Pakistan has only one kind of climate.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Penguins live at the North Pole."',1],['Hina says: "Skardu is colder than Karachi in winter."',0],['Omar says: "It rains almost every day in a rainforest."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Sahara','Thar','Amazon'],2],['',['camel','cactus','penguin'],2],['',['Equator','North Pole','South Pole'],0]]),
+   WR('D. Why is it hotter near the Equator than at the poles? Explain.',[L,L])),
+  pg('Topic Test: Climate Zones (1)','A grown-up reads the instructions and marks the test out of 20.','Check weather, climate and climate zones.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Weather changes from day to day.',0],['Climate is the weather for just one hour.',1],['It is hot near the Equator.',0],['Penguins live in the Arctic.',1],['The Thar is a desert.',0]],TF),
+   BK(['tropical','polar','temperate','Equator','Jacobabad']),
+   F('2. Use the words in the box. (5 marks)',['Hot and wet all year is a {{tropical}} climate.','Icy cold all year is a {{polar}} climate.','Warm summers and cool winters is a {{temperate}} climate.','The line around the middle of the Earth is the {{Equator}}.','{{Jacobabad}} is one of the hottest places in Pakistan.'],1)),
+  pg('Topic Test: Climate Zones (2)','Add up your marks from both pages.','Check life in each climate and reading temperatures.',
+   MA('3. Match the animal to its home. (4 marks)',['camel','polar bear','parrot','markhor'],['desert','Arctic','rainforest','mountains']),
+   SO('4. Sort. Weather or climate? (3 marks)',WC,['cloudy today','cold winters every year','rain this morning'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['Lahore is 34°C and Skardu is 21°C. Lahore is {{13}} degrees warmer.','It is 2°C at night and 15°C at noon. It rose {{13}} degrees.']),
+   WR('6. Which climate would you like to visit? Why? (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Climate Zones','Keep this mat on the table. Read the words together.','Know the key words for climate zones.',
+   CN(['palm-tree','desert','deciduous-tree','penguin','snow-capped-mountain'],'<b>tropical</b>: hot and wet (Amazon) · <b>desert</b>: very dry (Sahara, Thar) · <b>temperate</b>: warm summers, cool winters (United Kingdom) · <b>polar</b>: icy (Arctic, Antarctica) · <b>mountain</b>: colder higher up (Karakoram)','Five climate zones'),
+   CN(['thermometer','globe-showing-asia-australia'],'<b>weather</b>: the air today · <b>climate</b>: the usual weather over many years · <b>Equator</b>: hot middle line of the Earth · <b>poles</b>: the coldest places','Key ideas'),
+   CY('From the Equator to a pole',[['palm-tree','hot'],['deciduous-tree','mild'],['snowflake','cold'],['penguin','icy']]),
+   BK(['weather','climate','Equator','pole','tropical','desert','temperate','polar','monsoon','temperature']),
+   DR('Draw an animal from each of two climate zones.',60))]);
+
+ /* ---- Topic 12: Natural resources of Pakistan ---- */
+ mo(41,'Gifts from Nature',
+  BK(['soil','sunlight','water','minerals']),
+  F('C. Use the words in the box.',['Plants grow in {{soil}}.','Solar panels use {{sunlight}}.','Rivers and rain give us {{water}}.','Salt, copper and marble are {{minerals}}.'],1));
+ mo(42,'Renewable or Not?',
+  CN(['wind-face','sun','high-voltage'],'Pakistan is using more <b>renewable energy</b>. Wind farms at <b>Jhimpir</b> in Sindh turn wind into electricity. The <b>Quaid-e-Azam Solar Park</b> near Bahawalpur turns sunlight into electricity. Renewable energy does not run out and makes less smoke.','Clean energy'),
+  CH('B. True or false? Circle.',[['Coal will run out one day.',0],['The wind will run out soon.',1],['Oil is renewable.',1]],TF));
+ mo(43,'Water: Rivers and Dams',
+  CN(['snow-capped-mountain','water-wave','sheaf-of-rice'],'Melting <b>glaciers</b> and <b>monsoon</b> rain fill our rivers. Pakistan has one of the biggest <b>canal</b> systems in the world, and most of the water goes to farms. Water is renewable, but we must not waste it or make it dirty.','Where our water goes'),
+  CH('B. Circle.',[['Mangla Dam is on the',['Jhelum','Ravi'],0],['Most canal water is used for',['farms','swimming pools'],0],['Rivers are filled by',['melting ice and rain','sand'],0]]));
+ mo(44,'Under the Ground',
+  MA('B. Match the resource to its use.',['coal','natural gas','copper','limestone'],['making electricity','cooking stoves','electric wires','making cement']),
+  CH('C. True or false? Circle.',[['Sui is in Balochistan.',0],['Thar coal is in Punjab.',1],['Reko Diq has gold and copper.',0]],TF));
+ mo(45,'The Khewra Salt Mine',
+  BK(['Salt Range','pink','train','Jhelum']),
+  F('B. Use the words in the box.',['Khewra is in the {{Salt Range}}.','Its rock salt is {{pink}}.','Visitors ride a small {{train}} inside.','Khewra is in {{Jhelum}} District of Punjab.'],1),
+  CH('C. Circle.',[['Rock salt is used for',['cooking','building cars'],0],['Salt is a',['mineral','crop'],0]]));
+ mo(46,'Forests',
+  BK(['deodar','Mangroves','Changa Manga','Ziarat']),
+  F('B. Use the words in the box.',['Our national tree is the {{deodar}}.','{{Mangroves}} grow in salty water near the coast.','{{Changa Manga}} is a forest planted by people.','Very old juniper trees grow at {{Ziarat}} in Balochistan.'],1),
+  );
+ mo(47,'Resource Map',
+  CH('B. Use the map. Circle.',[['Which is in the north?',['Forests','Reko Diq'],0],['Which is in the middle?',['Khewra salt','Fishing ports'],0],['Where is Thar coal?',['south-east','north-west'],0]]));
+ mo(48,'Using Resources Wisely',
+  CP('B. More. Circle saves or wastes.',[['shower','a short shower',0],['television','TV on with nobody watching',1],['bus','going by bus with friends',0],['wastebasket','throwing away paper used on one side',1]],['saves','wastes']),
+  WR('C. Write two ways your family can save water or electricity.',[L,L]));
+ mo(49,'Resource Maths',
+  WP('B. More to solve.',['Mangla Dam was finished in 1967 and Tarbela in 1976. That is {{9}} years apart.','A mango tree gives 4 crates of fruit a year. 5 trees give {{20}} crates.','A solar panel makes 2 units of electricity a day. In 30 days it makes {{60}} units.','A family saves 20 litres of water a day. In 5 days it saves {{100}} litres.']),
+  CH('C. Circle the bigger amount.',[['',['3 litres','30 litres'],1],['',['1 week of water','1 day of water'],0]]));
+ mo(50,'Resource Fact File',
+  CN(['rock','fire','droplet','evergreen-tree'],'<b>salt</b>: Khewra · <b>gas</b>: Sui · <b>coal</b>: Thar · <b>gold and copper</b>: Reko Diq · <b>water</b>: Indus, Tarbela, Mangla · <b>forests</b>: the north, Changa Manga, mangroves · <b>wind</b>: Jhimpir · <b>sunlight</b>: Bahawalpur','Fact file ideas'),
+  WR('B. Two more facts I found:',[L,L]));
+ addPages(S,'Natural resources of Pakistan',[
+  pg('Resources Warm-up ★','Start here if this topic is new. Find things at home that come from nature.','Name natural resources and say how we use them.',
+   CN(['droplet','sun','deciduous-tree','rock'],'A <b>natural resource</b> is something useful that comes from nature. <b>Water</b>, <b>sunlight</b>, <b>trees</b>, <b>soil</b>, <b>salt</b> and <b>gas</b> are natural resources. We must use them carefully.','Gifts from nature'),
+   CP('A. From nature? Circle yes or no.',[['droplet','water',0],['television','television',1],['evergreen-tree','trees',0],['automobile','car',1]],YN),
+   BK(['salt','gas','wood','water']),
+   F('B. Use the words in the box.',['We drink {{water}}.','We cook on {{gas}}.','Tables are made of {{wood}}.','We put {{salt}} in food.'],1),
+   DR('C. Draw one natural resource and how we use it.',35)),
+  pg('Resources Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain renewable and non-renewable resources and how to save them.',
+   CH('A. True or false? Circle.',[['Natural gas will never run out.',1],['Wind and sunlight are renewable.',0],['Tarbela Dam makes electricity.',0],['Khewra is a coal mine.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Mangla Dam is on the Jhelum."',0],['Hina says: "Coal grows back like trees."',1],['Omar says: "Mangroves grow near the coast."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['coal','oil','wind'],2],['',['Sui','Thar','Sahara'],2],['',['salt','copper','plastic'],2]]),
+   WR('D. Gas and oil will run out one day. Explain why solar and wind power are good for Pakistan.',[L,L])),
+  pg('Topic Test: Natural Resources (1)','A grown-up reads the instructions and marks the test out of 20.','Check natural resources and where they are found.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Coal is non-renewable.',0],['Sunlight will run out soon.',1],['Khewra is a salt mine.',0],['Tarbela Dam is on the Indus.',0],['Forests make the air dirty.',1]],TF),
+   BK(['Sui','Thar','Reko Diq','Mangla','deodar']),
+   F('2. Use the words in the box. (5 marks)',['Natural gas was found at {{Sui}}.','Coal is dug at {{Thar}}.','Gold and copper are at {{Reko Diq}}.','{{Mangla}} Dam is on the Jhelum.','Our national tree is the {{deodar}}.'],1)),
+  pg('Topic Test: Natural Resources (2)','Add up your marks from both pages.','Check uses of resources and how to save them.',
+   MA('3. Match. (4 marks)',['dam','canal','wind farm','forest'],['stores river water','carries water to farms','turns wind into electricity','gives wood and clean air']),
+   SO('4. Sort. Renewable or non-renewable? (3 marks)',['renewable','non-renewable'],['wind','oil','trees'],[0,1,0]),
+   WP('5. Solve. (2 marks)',['A tap drips 2 litres an hour. In 6 hours it wastes {{12}} litres.','One class plants 9 trees and another plants 7. They plant {{16}} trees.']),
+   WR('6. Write one way to save electricity. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Natural Resources','Keep this mat on the table. Read the words together.','Know the key words for natural resources.',
+   CN(['sun','wind-face','droplet','deciduous-tree'],'<b>Renewable</b> (will not run out): sunlight, wind, water, trees we replant · <b>Non-renewable</b> (will run out): coal, oil, gas, metals','Two kinds'),
+   CN(['rock','fire','pick','gem-stone'],'<b>salt</b>: Khewra · <b>gas</b>: Sui · <b>coal</b>: Thar · <b>gold, copper</b>: Reko Diq · <b>dams</b>: Tarbela (Indus), Mangla (Jhelum) · <b>forests</b>: the north, mangroves on the coast','Where in Pakistan'),
+   CY('From mountain to farm',[['snow-capped-mountain','glacier melts'],['water-wave','river flows'],['droplet','dam stores water'],['sheaf-of-rice','canal waters crops']]),
+   BK(['resource','renewable','non-renewable','mineral','dam','canal','mine','forest','solar','recycle']),
+   DR('Draw a dam and a canal carrying water to a farm.',60))]);
+});

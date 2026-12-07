@@ -459,19 +459,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p149 0.31 My AI rules / Rule Words
 - p150 0.37 My AI rules / My AI Rules Poster
 
-## g3-computer (68 pages)
-- p13 0.25 Spreadsheets / Spreadsheet Words
-- p14 0.20 Spreadsheets / Read the Table
-- p15 0.19 Spreadsheets / My Table
-- p16 0.21 Loops / Repeat It
-- p17 0.10 Loops / Find the Loop
-- p18 0.04 Loops / Write a Loop
-- p19 0.21 Debugging / What Is a Bug?
-- p20 0.18 Debugging / Find the Bug
-- p21 0.20 Debugging / Fix It
-- p22 0.20 Kindness online / Kind or Unkind?
-- p23 0.14 Kindness online / What to Do
-- p24 0.04 Kindness online / Kind Message
+## g3-computer (58 pages)
 - p25 0.21 Digital footprint / What Is It?
 - p26 0.20 Digital footprint / Post or Not?
 - p27 0.15 Digital footprint / Think First
@@ -528,6 +516,8 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.49 Cyberbullying and kindness / What Would You Do?
 - p79 0.54 Cyberbullying and kindness / Kindness Maths
 - p80 0.42 Cyberbullying and kindness / My Kindness Pledge
+- p119 0.74 Loops / Topic Test: Loops (2)
+- p127 0.74 Kindness online / Kindness Online Challenge ★★★
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

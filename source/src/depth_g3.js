@@ -6143,3 +6143,200 @@ DEPTH.push(({addPages})=>{const S='g3-computer';
    BK(['presentation','slide','title','image','layout','transition','animation','slide show','audience','bullet point','plan','practise'])
    )]);
 });
+
+/* D118: Grade 3 ICT topics 5 to 8 (Spreadsheets; Loops; Debugging; Kindness online).
+   Old pages p13 to p24 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now and one thing to practise.',['I can ______________________________.','I will practise ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const TBL=rows=>NO('<table style="border-collapse:collapse;margin:2px auto">'+rows.map((r,i)=>'<tr>'+r.split('|').map((c,j)=>`<td style="border:1.5px solid #555;padding:2px 12px;text-align:center;${i===0||j===0?'background:#E8F3EC;font-weight:700':''}">${c}</td>`).join('')+'</tr>').join('')+'</table>');
+ const KU=['kind','unkind'];
+
+ /* ---- Topic 5: Spreadsheets ---- */
+ const FRUIT=TBL([' |A|B|C','1|Fruit|Monday|Tuesday','2|Apples|6|4','3|Bananas|9|7','4|Mangoes|5|8']);
+ mo(13,'Spreadsheet Words',
+  CN(['laptop','bar-chart','abacus'],'A <b>spreadsheet</b> is a computer table made of boxes called <b>cells</b>. <b>Rows</b> go across and are named with <b>numbers</b>. <b>Columns</b> go down and are named with <b>letters</b>. Each cell has an <b>address</b>: its column letter, then its row number, like <b>B3</b>.','Rows, columns and cells'),
+  CH('B. Circle the right answer.',[['Rows are named with',['numbers','letters'],0],['Columns are named with',['numbers','letters'],1],['The cell in column C, row 2 is',['C2','2C'],0],['A spreadsheet can add up numbers',['by itself','only on paper'],0]]),
+  F('C. Fill in.',['The box where a row and a column meet is a {{cell}}.','Column D, row 5 is cell {{D5}}.','Row 1 at the top often holds the {{headings}}.'],1));
+ mo(14,'Read the Table',
+  CN(['clipboard','bar-chart'],'This spreadsheet shows how many fruits a shop sold. Find the column letter first, then go down to the row number.','Reading cells'),
+  FRUIT,
+  F('B. Use the spreadsheet.',['B2 = {{6}}','C4 = {{8}}','B3 = {{9}}','The word Mangoes is in cell {{A4}}.','Apples sold on both days: {{10}}','More bananas were sold on {{Monday}}.'],2));
+ mo(15,'My Table',
+  CN(['memo','laptop'],'Plan a table on paper first. Put the <b>headings</b> in row 1, then one thing in each row. A spreadsheet can then add the numbers for us.','Plan a table'),
+  WR('B. Ask 3 family members how many glasses of water they drank today. Fill the table.',['A1 Name | B1 Glasses','A2 ________ | B2 ______','A3 ________ | B3 ______','A4 ________ | B4 ______']),
+  WR('C. Use your table.',['The total number of glasses is ______.','The person who drank the most is ______.']));
+ addPages(S,'Spreadsheets',[
+  pg('Spreadsheets Warm-up ★','Start here if this topic is new. Draw a small grid on paper together first.','Know rows, columns and cells.',
+   CN(['laptop','clipboard'],'A <b>spreadsheet</b> is a table on the computer. <b>Rows</b> go <b>across</b> (1, 2, 3). <b>Columns</b> go <b>down</b> (A, B, C). One box is a <b>cell</b>.','A computer table'),
+   BK(['row','column','cell','spreadsheet']),
+   F('A. Use the words in the box.',['A {{row}} goes across.','A {{column}} goes down.','One box is a {{cell}}.','A table on a computer is a {{spreadsheet}}.']),
+   TBL([' |A|B','1|Pet|How many','2|cats|3','3|dogs|2']),
+   F('B. Use the little table.',['Cats: {{3}}','Dogs: {{2}}','Cats and dogs together: {{5}}','The word Pet is in cell {{A1}}.'],2),
+   CH('C. Circle.',[['B3 means column B, row',['3','2'],0],['A2 holds the word',['cats','dogs'],0]])),
+  pg('Spreadsheets Challenge ★★★','Read each question on your own first. A grown-up can help.','Read cell addresses and reason about totals.',
+   TBL([' |A|B|C|D','1|Name|Week 1|Week 2|Total','2|Saad|30|50|?','3|Hira|40|25|?','4|Omar|35|35|?']),
+   F('A. The table shows pocket money saved in rupees. Fill in.',['D2 = {{80}}','D3 = {{65}}','D4 = {{70}}','The most was saved by {{Saad}}.'],2),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Zara says: "Cell 3B is in column B."',1],['Bilal says: "If I change B2 to 60, the total can change by itself."',0],['Sana says: "Columns are named 1, 2, 3."',1]],YN),
+   WR('C. Hira saved Rs 10 more in Week 2. Which cell changes and what is its new number?',[L]),
+   WP('D. Work it out.',['Each week 3 children save Rs 20 each. In 2 weeks they save Rs {{120}} altogether.'])),
+  pg('Topic Test: Spreadsheets (1)','A grown-up reads the instructions and marks the test out of 22.','Check spreadsheet words and cell addresses.',
+   SC(22,11,18),
+   MA('1. Match the word to its meaning. (4 marks)',['row','column','cell','total'],['goes across','goes down','one box','all added together']),
+   TBL([' |A|B|C','1|Colour|Boys|Girls','2|red|4|6','3|blue|7|3','4|green|2|5']),
+   F('2. The table shows favourite colours. Fill in. (6 marks)',['B3 = {{7}}','C4 = {{5}}','The word blue is in cell {{A3}}.','Red altogether: {{10}}','Most boys chose {{blue}}.','Girls altogether: {{14}}'],2)),
+  pg('Topic Test: Spreadsheets (2)','Add up your marks from both pages.','Check reading and planning tables.',
+   CH('3. True or false? Circle. (5 marks)',[['Rows go across.',0],['Columns are named with numbers.',1],['A spreadsheet can add up numbers for us.',0],['C1 is in row 1.',0],['Every cell has the same address.',1]],TF),
+   WR('4. Plan a table to count the books each child in your family reads in a week. Write the headings for row 1. (3 marks)',['A1 __________ B1 __________']),
+   WP('5. Work it out. (4 marks)',['A row has 6 cells. 4 rows have {{24}} cells.','B2 is 15 and B3 is 9. Their total is {{24}}.']),
+   HOW),
+  pg('Word Mat: Spreadsheets','Keep this mat next to the computer. Read the words together.','Know spreadsheet words.',
+   CN(['laptop','bar-chart'],'<b>spreadsheet</b>: a computer table · <b>row</b>: goes across, named 1, 2, 3 · <b>column</b>: goes down, named A, B, C · <b>cell</b>: one box · <b>cell address</b>: letter then number, like B2','Spreadsheet words'),
+   TBL([' |A|B|C','1|A1|B1|C1','2|A2|B2|C2','3|A3|B3|C3']),
+   CY('Find a cell',[['eyes','find the column letter'],['down-arrow','go down the column'],['right-arrow','stop at the row number'],['check-mark-button','read the cell']]),
+   BK(['spreadsheet','row','column','cell','address','heading','data','table','total','add up']))]);
+
+ /* ---- Topic 6: Loops ---- */
+ mo(16,'Repeat It',
+  CN(['repeat-button','robot','footprints'],'A <b>loop</b> tells the computer to <b>repeat</b> some instructions. Instead of writing "step, step, step, step" we write <b>repeat 4 times: step</b>. Loops make code <b>shorter</b> and easier to read and fix.','Loops'),
+  WR('B. Write each one as a loop.',['hop, hop, hop, hop, hop → repeat ______ times: ______','clap, clap, clap → repeat ______ times: ______','turn right, turn right, turn right, turn right → repeat ______ times: ______']),
+  CH('C. Circle the loop that draws a square.',[['',['repeat 4 times: move 5, turn right','repeat 3 times: move 5, turn right'],0]]));
+ mo(17,'Find the Loop',
+  CN(['musical-note','repeat-button'],'Loops are all around us. A song chorus is sung again and again. A daily routine repeats every morning. We look for the part that <b>repeats</b> and count <b>how many times</b>.','Spot the pattern'),
+  CH('B. Which one has a loop? Circle.',[['jump, sit, run',['loop','no loop'],1],['wave, wave, wave, wave',['loop','no loop'],0],['skip, clap, skip, clap, skip, clap',['loop','no loop'],0]]),
+  F('C. Count the repeats.',['skip, clap, skip, clap, skip, clap → repeat {{3}} times: skip, clap','step, step, step, step, step, step → repeat {{6}} times: step','brush up, brush down, brush up, brush down → repeat {{2}} times: brush up, brush down']),
+  WR('D. Write one loop you see in your day.',[L]));
+ mo(18,'Write a Loop',
+  CN(['robot','repeat-button','star'],'To write a loop we decide <b>what</b> to repeat and <b>how many times</b>. Instructions <b>inside</b> the loop repeat. Instructions <b>after</b> the loop happen once at the end.','Writing loops'),
+  F('B. A robot starts at 0 and moves 2 squares each time. Fill in.',['repeat 3 times: move 2 → it is at square {{6}}','repeat 5 times: move 2 → it is at square {{10}}','repeat {{4}} times: move 2 → it is at square 8']),
+  WR('C. Write a loop for a robot to collect 5 apples in a row, one step apart.',['repeat ______ times:','   ______________________','   ______________________']),
+  DR('D. Draw the shape this loop makes: repeat 3 times: move 6, turn.',90));
+ addPages(S,'Loops',[
+  pg('Loops Warm-up ★','Start here if this topic is new. Clap and stamp the loops out loud.','Know that a loop repeats.',
+   CN(['repeat-button','clapping-hands'],'A <b>loop</b> repeats. "Clap, clap, clap" is the same as <b>repeat 3 times: clap</b>.','Repeat it'),
+   BK(['loop','repeat','times']),
+   F('A. Use the words in the box.',['A {{loop}} does the same thing again.','We {{repeat}} the steps.','We say how many {{times}}.']),
+   F('B. How many times?',['clap, clap → repeat {{2}} times','jump, jump, jump, jump → repeat {{4}} times','nod, nod, nod → repeat {{3}} times','tap, tap, tap, tap, tap → repeat {{5}} times'],2),
+   CH('C. Loop or no loop? Circle.',[['hop, hop, hop',['loop','no loop'],0],['eat, sleep, read',['loop','no loop'],1]]),
+   DR('D. Draw 4 stars in a row. Say "repeat 4 times: draw a star".',70)),
+  pg('Loops Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about loops and nested repeats.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "repeat 3 times: move 5, turn right draws a square."',1],['Zara says: "repeat 2 times: clap 3 times makes 6 claps."',0],['Bilal says: "A loop makes code longer."',1],['Sana says: "To draw a triangle I repeat 3 times."',0]],YN),
+   F('B. Work out the answer.',['repeat 4 times: add 3 coins → {{12}} coins','repeat 3 times: jump 2 times → {{6}} jumps','repeat 5 times: move 10 → {{50}} steps'],1),
+   WR('C. Make this shorter with a loop: move, pick, move, pick, move, pick, move, pick, go home.',['repeat ______ times: ______________________','then ______________________']),
+   WR('D. Why is a loop better than writing the same step 100 times?',[L,L])),
+  pg('Topic Test: Loops (1)','A grown-up reads the instructions and marks the test out of 26.','Check what a loop is.',
+   SC(26,13,21),
+   F('1. Write each one as a loop. (6 marks)',['wave, wave, wave → repeat {{3}} times: {{wave}}','spin, spin, spin, spin → repeat {{4}} times: {{spin}}','hop, clap, hop, clap → repeat {{2}} times: {{hop, clap}}']),
+   CH('2. Loop or no loop? Circle. (4 marks)',[['kick, kick, kick',['loop','no loop'],0],['wake, wash, eat',['loop','no loop'],1],['bounce, bounce, bounce, bounce',['loop','no loop'],0],['sit, stand',['loop','no loop'],1]]),
+   WR('3. What does a loop do? Give one example. (3 marks)',[L,L]),
+   F('4. How many altogether? (3 marks)',['repeat 3 times: clap 2 times → {{6}} claps','repeat 2 times: jump 4 times → {{8}} jumps','repeat 5 times: stamp 1 time → {{5}} stamps'],1)),
+  pg('Topic Test: Loops (2)','Add up your marks from both pages.','Check writing and reading loops.',
+   CH('5. Which loop draws the shape? Circle. (2 marks)',[['a square',['repeat 4 times: move, turn','repeat 6 times: move, turn'],0],['a triangle',['repeat 3 times: move, turn','repeat 5 times: move, turn'],0]]),
+   F('6. A robot starts at 0. Where does it stop? (4 marks)',['repeat 4 times: move 2 → {{8}}','repeat 3 times: move 5 → {{15}}','repeat 6 times: move 1 → {{6}}','repeat 2 times: move 10 → {{20}}'],2),
+   WP('7. Work it out. (2 marks)',['A song chorus is sung 3 times. It has 4 lines. That is {{12}} lines.']),
+   WR('8. Write a loop to plant 6 seeds in a row, one step apart. (2 marks)',['repeat ______ times: ______________________']),
+   HOW),
+  pg('Word Mat: Loops','Keep this mat next to the computer. Read the words together.','Know loop words and how a loop works.',
+   CN(['repeat-button','robot'],'<b>loop</b>: repeats instructions · <b>repeat</b> · <b>times</b>: how many · <b>inside the loop</b>: the steps that repeat · <b>after the loop</b>: happens once','Loop words'),
+   CN(['footprints','star'],'step, step, step, step → <b>repeat 4 times: step</b> · square → <b>repeat 4 times: move, turn</b> · triangle → <b>repeat 3 times: move, turn</b>','Examples'),
+   CY('A loop',[['memo','choose the steps'],['input-numbers','choose how many times'],['repeat-button','repeat'],['check-mark-button','stop and go on']],1),
+   BK(['loop','repeat','times','instruction','algorithm','code','sequence','pattern','robot','shorter']))]);
+
+ /* ---- Topic 7: Debugging ---- */
+ mo(19,'What Is a Bug?',
+  CN(['bug','magnifying-glass-tilted-left','check-mark-button'],'A <b>bug</b> is a mistake in code or instructions. It might be a step in the <b>wrong order</b>, a <b>missing</b> step, or a <b>wrong number</b> or direction. <b>Debugging</b> means finding and fixing bugs. We <b>test</b> the code, find where it goes wrong, fix it and test again.','Bugs and debugging'),
+  CH('B. What kind of bug is it? Circle.',[['"turn left" was typed instead of "turn right"',['wrong direction','missing step'],0],['The instructions forget to open the door before walking out',['wrong order','missing step'],1]]),
+  F('C. Number the debugging steps: 1 to 4.',['Fix the mistake. {{3}}','Run the code to test it. {{1}}','Test it again. {{4}}','Find where it goes wrong. {{2}}']));
+ mo(20,'Find the Bug',
+  CN(['robot','lady-beetle'],'Read each step slowly, one at a time, and act it out. The bug is the first step where things go wrong.','Check step by step'),
+  NO('Brushing teeth: 1. Put toothpaste on the brush. 2. Rinse your mouth. 3. Brush your teeth. 4. Put the brush away.'),
+  CH('B. Which step is in the wrong place?',[['',['step 2','step 4'],0]]),
+  NO('Robot to the apple: the apple is 3 squares forward. Code: move forward 3, move forward 2, pick up apple.'),
+  CH('C. Which step is the bug?',[['',['move forward 2','pick up apple'],0]]),
+  WR('D. Write the fixed robot code.',[L]));
+ mo(21,'Fix It',
+  CN(['light-bulb','check-mark-button'],'When we fix a bug we change only the step that is wrong, then <b>test again</b> to check it works. Making mistakes is normal: good programmers debug all the time.','Fix and test again'),
+  WR('B. Fix the bug in each set of steps. Write the fixed step.',['Plant a seed: dig a hole, water it, put in the seed, cover it. → ____________________','Make tea: boil water, pour into cup, drink, add tea bag. → ____________________','Draw a square: repeat 3 times: move 4, turn right. → ____________________']),
+  CH('C. Is the bug fixed? Circle yes or no.',[['Code: move 2, turn left. It should turn right. Fixed code: move 2, turn right.',0],['Code: repeat 5 times: clap. It should clap 4 times. Fixed code: repeat 6 times: clap.',1]],YN));
+ addPages(S,'Debugging',[
+  pg('Debugging Warm-up ★','Start here if this topic is new. Act out the steps and spot the silly mistake.','Know what a bug is and how to fix it.',
+   CN(['bug','magnifying-glass-tilted-left'],'A <b>bug</b> is a mistake in instructions. <b>Debugging</b> is finding and fixing it.','Find the bug'),
+   BK(['bug','debug','test','fix']),
+   F('A. Use the words in the box.',['A mistake in code is a {{bug}}.','To find and fix mistakes is to {{debug}}.','We {{test}} code by running it.','Then we {{fix}} the mistake.']),
+   CH('B. Find the step in the wrong place. Circle it.',[['Get dressed: 1. shoes 2. socks',['1. shoes','2. socks'],0],['Eat a banana: 1. eat it 2. peel it',['1. eat it','2. peel it'],0],['Wash hands: 1. dry 2. wash',['1. dry','2. wash'],0]]),
+   DR('C. Draw a little robot with a bug on it. Draw a magnifying glass to find it.',90)),
+  pg('Debugging Challenge ★★★','Read each question on your own first. A grown-up can help.','Find and explain bugs in code.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Hira says: "Once I fix a bug I never need to test again."',1],['Saad says: "I should check one step at a time."',0],['Zara says: "A bug can be a missing step."',0],['Omar says: "Good programmers never make bugs."',1]],YN),
+   NO('A robot should go 2 squares up and 3 squares right to reach a star. Code: move up 2, move left 3, pick up star.'),
+   WR('B. What is the bug? Write the fixed code.',[L,L]),
+   NO('Code for 9 claps: repeat 3 times: clap 2 times.'),
+   F('C. Fill in.',['This code makes {{6}} claps. To make 9 claps, change 2 to {{3}}.'],1),
+   WR('D. Explain why we test our code again after fixing it.',[L]),
+   WP('E. Work it out.',['Hira tests her game 3 times a day for 4 days. She tests it {{12}} times.'])),
+  pg('Topic Test: Debugging (1)','A grown-up reads the instructions and marks the test out of 24.','Check bug words and finding bugs.',
+   SC(24,12,19),
+   MA('1. Match the word to its meaning. (4 marks)',['bug','debugging','test','fix'],['a mistake in code','finding and fixing mistakes','run the code to check it','change the wrong step']),
+   CH('2. What kind of bug? Circle. (4 marks)',[['turn left instead of turn right',['wrong direction','missing step'],0],['forgot to pick up the bag',['wrong order','missing step'],1],['eat before cooking',['wrong order','wrong number'],0],['move 5 instead of move 3',['wrong number','wrong order'],0]]),
+   F('3. Number the debugging steps: 1 to 4. (4 marks)',['Test again. {{4}}','Find the bug. {{2}}','Run the code. {{1}}','Fix it. {{3}}'])),
+  pg('Topic Test: Debugging (2)','Add up your marks from both pages.','Check fixing bugs.',
+   NO('Make a sandwich: 1. Take two slices of bread. 2. Close the sandwich. 3. Spread the jam. 4. Eat it.'),
+   CH('4. Which step is the bug? Circle. (2 marks)',[['',['step 2','step 4'],0]]),
+   WR('5. Write the sandwich steps in the right order. (4 marks)',['1. ______________ 2. ______________','3. ______________ 4. ______________']),
+   CH('6. True or false? Circle. (4 marks)',[['Bugs are normal.',0],['We fix every step, even the right ones.',1],['We test again after fixing.',0],['A bug can be a wrong number.',0]],TF),
+   WP('7. Work it out. (2 marks)',['A game had 10 bugs. Saad fixed 7. {{3}} bugs are left.']),
+   HOW),
+  pg('Word Mat: Debugging','Keep this mat next to the computer. Read the words together.','Know debugging words and steps.',
+   CN(['bug','lady-beetle'],'<b>bug</b>: a mistake in code · <b>debugging</b>: finding and fixing bugs · <b>test</b>: run it to check · <b>fix</b>: change the wrong step','Debugging words'),
+   CN(['magnifying-glass-tilted-left','memo'],'<b>wrong order</b>: steps mixed up · <b>missing step</b>: a step left out · <b>wrong number</b>: too many or too few · <b>wrong direction</b>: left instead of right','Kinds of bugs'),
+   CN(['light-bulb','thumbs-up'],'Read one step at a time · act the steps out · change only the wrong step · test again · do not give up: every programmer finds bugs','Debugging tips'),
+   CY('Debug it',[['robot','run the code'],['magnifying-glass-tilted-left','find the bug'],['light-bulb','fix it'],['check-mark-button','test again']],1),
+   BK(['bug','debug','test','fix','code','step','order','missing','check','try again']))]);
+
+ /* ---- Topic 8: Kindness online ---- */
+ mo(22,'Kind or Unkind?',
+  CN(['speech-balloon','red-heart','handshake'],'Online we cannot see faces, so words can hurt more than we think. <b>Cyberbullying</b> is being unkind to someone again and again online: mean messages, leaving people out on purpose, or sharing photos to upset them. A <b>kind</b> message makes someone feel good.','Kind words online'),
+  CH('B. Kind or unkind? Circle.',[['Sending a funny sticker to cheer up a friend',KU,0],['Laughing at someone\'s spelling in a group chat',KU,1],['Saying "Sorry, I was wrong" in a message',KU,0],['Making a fake page about a classmate',KU,1]]),
+  WR('C. Change this unkind message into a kind one: "Your drawing is ugly."',[L]));
+ mo(23,'What to Do',
+  CN(['stop-sign','raised-hand','shield'],'If someone is unkind online: <b>stop</b> and do not reply angrily, <b>save</b> the message (a grown-up can help take a screenshot), <b>tell</b> a trusted grown-up, then <b>block</b> or <b>report</b> the person. If we see someone else being bullied, we tell a grown-up and are kind to them.','Stop, save, tell, block'),
+  CH('B. Good choice or not? Circle.',[['Sending an angry reply',['good choice','not good'],1],['Showing the message to Mum or a teacher',['good choice','not good'],0],['Keeping it a secret',['good choice','not good'],1],['Sending a kind message to the friend who was hurt',['good choice','not good'],0]]),
+  WR('C. Write the names of two trusted grown-ups you can tell.',['1. ______________________ 2. ______________________']));
+ mo(24,'Kind Message',
+  CN(['smiling-face-with-smiling-eyes','speech-balloon','thumbs-up'],'Before we send a message we <b>THINK</b>: is it <b>T</b>rue, <b>H</b>elpful, <b>I</b>nspiring, <b>N</b>ecessary and <b>K</b>ind? If not, we do not send it.','THINK before you post'),
+  WR('B. Write a kind reply to each message.',['"I came last in the race today." → ______________________','"I made my first cake!" → ______________________','"Nobody wants to play with me." → ______________________']),
+  CH('C. THINK. Should you send it? Circle.',[['"Well done on your poem!"',['send','do not send'],0],['A secret about your friend',['send','do not send'],1],['"Can I help you with the homework?"',['send','do not send'],0]]),
+  DR('D. Design a "Be kind online" badge.',90));
+ addPages(S,'Kindness online',[
+  pg('Kindness Online Warm-up ★','Start here if this topic is new. Talk about how kind and unkind words feel.','Know kind words and who to tell.',
+   CN(['red-heart','speech-balloon'],'We use <b>kind</b> words online, just like at school. If a message makes us sad, we <b>tell a grown-up</b>.','Be kind online'),
+   FP('A. How does it feel? Use the box.',[['smiling-face-with-smiling-eyes','a kind message: {{happy}}'],['crying-face','an unkind message: {{sad}}']],2),
+   BK(['happy','sad','tell','kind']),
+   F('B. Fill in.',['If someone is unkind, I {{tell}} a grown-up.','I write {{kind}} messages.']),
+   CH('C. Kind or unkind? Circle.',[['"Thank you!"',KU,0],['"Go away."',KU,1],['"Happy birthday!"',KU,0],['"You can\'t play."',KU,1]]),
+   DR('D. Draw a grown-up you would tell.',80)),
+  pg('Kindness Online Challenge ★★★','Read each question on your own first. A grown-up can help.','Make good choices about kindness online.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "If it is a joke, it is fine even if it hurts."',1],['Sana says: "I should ask before I post a photo of a friend."',0],['Omar says: "If I see bullying, I should tell a grown-up."',0],['Zara says: "Angry replies stop bullies."',1]],YN),
+   WR('B. Someone in a game chat keeps calling Saad names. Write three things Saad should do.',['1. ______________________','2. ______________________','3. ______________________']),
+   WR('C. What does THINK stand for?',['T ________ H ________ I ________ N ________ K ________']),
+   WR('D. Why can words online hurt more than we think?',[L,L])),
+  pg('Topic Test: Kindness Online (1)','A grown-up reads the instructions and marks the test out of 24.','Check kind and unkind messages.',
+   SC(24,12,19),
+   CH('1. Kind or unkind? Circle. (6 marks)',[['"Great goal today!"',KU,0],['Sharing a photo to make fun of someone',KU,1],['"Do you want to join our team?"',KU,0],['Leaving someone out of a chat on purpose',KU,1],['"I like your idea."',KU,0],['Sending mean messages again and again',KU,1]]),
+   F('2. Fill in. (2 marks)',['Being unkind to someone again and again online is {{cyberbullying}}.'],1),
+   WR('3. Change these unkind messages into kind ones. (4 marks)',['"You are so slow." → ______________________','"Your idea is silly." → ______________________']),
+   CH('4. Who is a trusted grown-up to tell? Circle. (2 marks)',[['',['a teacher','a stranger in a game'],0],['',['someone online I never met','Mum or Dad'],1]])),
+  pg('Topic Test: Kindness Online (2)','Add up your marks from both pages.','Check what to do about unkind messages.',
+   F('5. Number what to do: 1 to 4. (4 marks)',['Block or report the person. {{4}}','Stop: do not reply angrily. {{1}}','Tell a trusted grown-up. {{3}}','Save the message. {{2}}']),
+   CH('6. True or false? Circle. (5 marks)',[['We should keep unkind messages a secret.',1],['Behind every screen is a real person.',0],['We THINK before we post.',0],['We can be kind to someone who was bullied.',0],['An angry reply is the best answer.',1]],TF),
+   WR('7. Write one kind message to a friend. (1 mark)',[L]),
+   HOW),
+  pg('Word Mat: Kindness Online','Keep this mat next to the screen. Read the words together.','Know words for kindness and staying safe online.',
+   CN(['red-heart','handshake'],'<b>kind</b> · <b>respect</b> · <b>cyberbullying</b>: being unkind again and again online · <b>trusted grown-up</b> · <b>block</b> · <b>report</b>','Kindness words'),
+   CN(['speech-balloon','thumbs-up'],'Is it <b>T</b>rue? <b>H</b>elpful? <b>I</b>nspiring? <b>N</b>ecessary? <b>K</b>ind? If not, do not send it.','THINK before you post'),
+   CN(['smiling-face-with-smiling-eyes','thumbs-up'],'"Well done!" · "Can I help?" · "Thank you." · "Do you want to join in?" · "Sorry, I was wrong." · "I like your idea."','Kind things to say'),
+   CY('If someone is unkind',[['stop-sign','stop'],['memo','save'],['raised-hand','tell'],['shield','block or report']]),
+   BK(['kind','unkind','respect','message','post','cyberbullying','block','report','trusted grown-up','THINK']))]);
+});

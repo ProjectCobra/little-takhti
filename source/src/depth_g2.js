@@ -5406,3 +5406,177 @@ DEPTH.push(({addPages})=>{const S='g2-geography';
    BK(['city','capital','port','landmark','mosque','fort','museum','bazaar','harbour','monument']),
    DR('Draw a postcard of your favourite landmark.',150))]);
 });
+
+/* D102: Grade 2 Geography topics 5 to 8. Old pages p13 to p24 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-geography';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+
+ /* ---- Topic 5: Seasons in Pakistan ---- */
+ mo(13,'Four Seasons',
+  CN(['cherry-blossom','sun','cloud-with-rain','fallen-leaf','snowflake'],'Many countries have four seasons: <b>spring</b>, <b>summer</b>, <b>autumn</b> and <b>winter</b>. Pakistan also has a rainy season called the <b>monsoon</b>, in July, August and September. The seasons come round in the same order every year.','The seasons'),
+  CH('B. Circle.',[['Flowers bloom in',['spring','autumn'],0],['Leaves fall from the trees in',['spring','autumn'],1],['The coldest months are',['December and January','June and July'],0],['Heavy rain comes in the',['monsoon','winter'],0]]));
+ mo(14,'What Do We Wear?',
+  CN(['t-shirt','coat','scarf','umbrella'],'We dress for the weather. In <b>summer</b> we wear light cotton clothes and drink lots of water. In <b>winter</b> we wear sweaters, shawls and socks to keep warm. In the <b>monsoon</b> we carry an umbrella.','Dressing for the weather'),
+  CP('B. Summer or winter? Circle.',[['scarf','a woolly scarf',1],['sunglasses','sunglasses and a cap',0],['gloves','warm gloves',1],['watermelon','cold watermelon',0],['hot-beverage','a hot drink',1],['thong-sandal','light sandals',0]],['summer','winter']));
+ mo(15,'Hot and Cold Places',
+  CN(['hot-face','snow-capped-mountain','beach-with-umbrella'],'Weather is not the same all over Pakistan. Places on the flat <b>plains</b>, like <b>Jacobabad</b> in Sindh, get very hot in summer. Places high in the <b>mountains</b>, like <b>Skardu</b> and <b>Gilgit</b>, are cold and get snow in winter. <b>Karachi</b> is by the sea, so its winters are mild.','Different places, different weather'),
+  CH('B. Circle.',[['Snow falls in winter in',['Skardu','Karachi'],0],['A very hot place in summer is',['Jacobabad','Murree'],0],['Places high up in the mountains are',['cooler','hotter'],0],['Thick fog covers Punjab in',['winter','summer'],0]]),
+  CH('C. True or false? Circle.',[['It is the same weather all over Pakistan.',1],['Murree is cooler than Lahore in summer.',0]],TF));
+ addPages(S,'Seasons in Pakistan',[
+  pg('Seasons in Pakistan Warm-up ★','Start here if this topic is new. Look out of the window and talk about the weather today.','Name the seasons and say what the weather is like.',
+   CN(['sun','snowflake'],'The weather changes through the year. <b>Summer</b> is the hot season. <b>Winter</b> is the cold season. In <b>spring</b> flowers bloom and in <b>autumn</b> leaves fall.','Hot and cold'),
+   CP('A. Hot or cold? Circle.',[['sun','a sunny June day',0],['snowman','making a snowman',1],['soft-ice-cream','eating ice cream outside',0],['coat','wearing a thick coat',1],['beach-with-umbrella','a day at the beach',0],['snowflake','snow on the hills',1]],['hot','cold']),
+   BK(['summer','winter','spring','umbrella']),
+   F('B. Use the words in the box.',['The hot season is {{summer}}.','The cold season is {{winter}}.','Flowers bloom in {{spring}}.','In the rain we use an {{umbrella}}.'],1),
+   ),
+  pg('Seasons in Pakistan Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain how the seasons and weather change across Pakistan.',
+   CH('A. True or false? Circle.',[['In Pakistan, July is a cold month.',1],['The monsoon winds bring rain from the sea.',0],['It snows in Karachi every winter.',1],['Days are longer in summer than in winter.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Mangoes are a winter fruit."',1],['Hina says: "Winter comes after autumn."',0],['Omar says: "It is cooler high up in the mountains."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['sweater','shawl','sunglasses'],2],['',['snow','fog','heatwave'],2],['',['December','January','June'],2]]),
+   WP('D. Solve.',['It was 45 degrees in Jacobabad and 25 degrees in Murree. Jacobabad was {{20}} degrees hotter.','It rained on 6 days in July and 9 days in August. It rained on {{15}} days.'])),
+  pg('Topic Test: Seasons in Pakistan (1)','A grown-up reads the instructions and marks the test out of 20.','Check the seasons and the weather in each.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Summer is the hottest season.',0],['Leaves fall in spring.',1],['The monsoon brings heavy rain.',0],['Snow falls in the northern mountains.',0],['Winter comes in June.',1]],TF),
+   BK(['monsoon','autumn','Jacobabad','fog','spring']),
+   F('2. Use the words in the box. (5 marks)',['Flowers bloom in {{spring}}.','Leaves fall in {{autumn}}.','The rainy season is the {{monsoon}}.','{{Jacobabad}} is one of the hottest places.','In winter, thick {{fog}} can cover Punjab.'],1)),
+  pg('Topic Test: Seasons in Pakistan (2)','Add up your marks from both pages.','Check months, clothes and weather.',
+   MA('3. Match the season to its months. (4 marks)',['summer','monsoon','winter','spring'],['May and June','July to September','December to February','March and April']),
+   SO('4. Summer or winter? Sort. (4 marks)',['summer','winter'],['mangoes','shawls','fans on','hot soup'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['Sara wore her sweater for 3 days, then her coat for 4 days. That is {{7}} cold days.','Winter has 3 months: December, January and February. Summer has 2: May and June. Winter is {{1}} month longer.']),
+   HOW),
+  pg('Word Mat: Seasons in Pakistan','Keep this mat on the table. Read the words together.','Know the seasons, their months and weather words.',
+   CN(['cherry-blossom','sun','cloud-with-rain','fallen-leaf','snowflake'],'<b>spring</b>: March, April · <b>summer</b>: May, June · <b>monsoon</b>: July to September · <b>autumn</b>: October, November · <b>winter</b>: December to February','Seasons in Pakistan'),
+   CN(['thermometer','fog','cloud-with-lightning'],'<b>hot</b> · <b>cold</b> · <b>mild</b>: not too hot, not too cold · <b>fog</b>: a cloud near the ground · <b>heatwave</b>: many very hot days · <b>thunderstorm</b>: rain with thunder','Weather words'),
+   NO('<b>Hot places</b>: Jacobabad, Sibi, Multan · <b>Cold places</b>: Skardu, Gilgit, Quetta, Murree · <b>Mild by the sea</b>: Karachi, Gwadar'),
+   BK(['season','summer','winter','spring','autumn','monsoon','weather','fog','snow','umbrella']),
+   DR('Draw one tree in each season: spring, summer, autumn, winter.',150))]);
+
+ /* ---- Topic 6: Land and water ---- */
+ mo(16,'Land or Water?',
+  CN(['mountain','desert','water-wave'],'The Earth has many shapes of land called <b>landforms</b>: mountains, hills, valleys, plains, deserts and islands. It also has many kinds of <b>water</b>: rivers, lakes, seas and oceans. Most of the Earth is covered by water.','Land and water'),
+  CH('B. Circle.',[['Sea water is',['salty','not salty'],0],['A river flows',['downhill','uphill'],0],['A hill is',['lower than a mountain','higher than a mountain'],0],['A desert is',['dry','wet'],0]]));
+ mo(17,'Match the Meaning',
+  CN(['palm-tree','water-wave','tractor'],'An <b>island</b> is land with water all around it. A <b>lake</b> is water with land all around it. A <b>plain</b> is wide, flat land, good for farms. The <b>coast</b> is where the land meets the sea.','More landforms'),
+  MA('B. Match the word to its meaning.',['lake','plain','coast','river'],['water with land all around','wide, flat land','where land meets the sea','water flowing to the sea']),
+  CH('C. Island or lake? Circle.',[['Land with water all around it.',0],['Water with land all around it.',1]],['island','lake']));
+ mo(18,'In Pakistan',
+  CN(['snow-capped-mountain','tractor','water-wave'],'Pakistan has every kind of landform. The <b>Karakoram</b> and <b>Himalaya</b> mountains are in the north. The flat <b>Indus plain</b> covers much of Punjab and Sindh. <b>Manchar Lake</b> in Sindh is one of our biggest lakes. <b>Astola</b> is an island off the coast of Balochistan.','Landforms of Pakistan'),
+  MA('B. Match the place to its landform.',['Hunza','Cholistan','Manchar','Astola'],['a valley','a desert','a lake','an island']),
+  CH('C. True or false? Circle.',[['The Indus plain is flat land.',0],['Pakistan has no sea coast.',1]],TF));
+ addPages(S,'Land and water',[
+  pg('Land and Water Warm-up ★','Start here if this topic is new. Make a mountain and a lake with sand or playdough.','Say if a place is land or water.',
+   CN(['mountain','water-wave'],'Some parts of the Earth are <b>land</b>, like mountains and deserts. Some parts are <b>water</b>, like rivers and the sea. We walk on land. Fish swim in water.','Land or water'),
+   CP('A. Land or water? Circle.',[['desert','sand dunes',0],['fish','where fish swim',1],['mountain','a high hill',0],['sailboat','where boats sail',1],['tractor','a farm field',0],['spouting-whale','where whales live',1]],['land','water']),
+   BK(['mountain','river','desert','sea']),
+   F('B. Use the words in the box.',['A very high hill is a {{mountain}}.','Water that flows is a {{river}}.','Dry, sandy land is a {{desert}}.','Salty water by Karachi is the {{sea}}.'],1),
+   ),
+  pg('Land and Water Challenge ★★★','Read each question on your own first. A grown-up can help.','Compare landforms and explain your thinking.',
+   CH('A. True or false? Circle.',[['A valley is low land between hills.',0],['Lake water always tastes salty.',1],['Rivers flow from high land to low land.',0],['An island has water all around it.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "A desert gets lots of rain."',1],['Bilal says: "Farms are easy to make on flat plains."',0],['Zara says: "A lake is land with water all around."',1]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['river','lake','desert'],2],['',['mountain','hill','sea'],2],['',['K2','Indus','Nanga Parbat'],1]]),
+   WP('D. Solve.',['A map shows 4 lakes and 3 rivers. That is {{7}} kinds of water in all.','A boat went 12 km down a river and 8 km back. It went {{20}} km.'])),
+  pg('Topic Test: Land and Water (1)','A grown-up reads the instructions and marks the test out of 20.','Check landforms and kinds of water.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['A desert is dry land.',0],['Sea water is salty.',0],['A valley is very high land.',1],['K2 is a river.',1],['A lake has land all around it.',0]],TF),
+   BK(['island','plain','valley','coast','mountain']),
+   F('2. Use the words in the box. (5 marks)',['Land with water all around is an {{island}}.','Wide, flat land is a {{plain}}.','Low land between hills is a {{valley}}.','Where land meets the sea is the {{coast}}.','Very high land is a {{mountain}}.'],1)),
+  pg('Topic Test: Land and Water (2)','Add up your marks from both pages.','Check landforms in Pakistan.',
+   MA('3. Match. (4 marks)',['K2','Thar','Indus','Manchar'],['a mountain','a desert','a river','a lake']),
+   SO('4. Land or water? Sort. (4 marks)',['land','water'],['plain','sea','valley','lake'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['Ali saw 5 hills and 3 mountains. He saw {{8}} in all.','A desert had 10 camels. 4 walked away. {{6}} camels were left.']),
+   WR('Which landform would you like to visit? Write why.',[L]),
+   HOW),
+  pg('Word Mat: Land and Water','Keep this mat on the table. Read the words together.','Know the words for landforms and water.',
+   CN(['snow-capped-mountain','national-park','desert','palm-tree'],'<b>mountain</b>: very high land · <b>hill</b>: lower than a mountain · <b>valley</b>: low land between hills · <b>plain</b>: wide, flat land · <b>desert</b>: dry land · <b>island</b>: land with water all around','Land'),
+   CN(['water-wave','canoe','sailboat'],'<b>river</b>: water that flows to the sea · <b>lake</b>: water with land all around · <b>sea</b> and <b>ocean</b>: big areas of salty water · <b>coast</b>: where land meets the sea','Water'),
+   NO('<b>In Pakistan</b>: K2 (mountain) · Hunza and Swat (valleys) · Thar and Cholistan (deserts) · Indus (river) · Manchar and Keenjhar (lakes) · Astola (island) · Arabian Sea (sea)'),
+   BK(['landform','mountain','hill','valley','plain','desert','island','river','lake','coast']),
+   DR('Draw an island in a lake. Label them.',150))]);
+
+ /* ---- Topic 7: Globes and maps ---- */
+ mo(19,'Globe Words',
+  CN(['globe-with-meridians','globe-showing-asia-australia'],'A <b>globe</b> is a round model of the Earth. It shows land and water in their true shapes. The <b>equator</b> divides the Earth into two halves: the <b>northern</b> half and the <b>southern</b> half. Pakistan is in the <b>northern</b> half.','The globe'),
+  CH('B. Circle.',[['A globe is shaped like a',['ball','box'],0],['The equator goes round the',['middle','top'],0],['Pakistan is in the',['northern half','southern half'],0],['The North Pole is very',['cold','hot'],0]]),
+  F('C. Write the opposite.',['North Pole and {{South Pole}}','northern half and {{southern half}}'],2));
+ mo(20,'Map Symbols',
+  CN(['world-map','round-pushpin','memo'],'A <b>map</b> is a flat drawing of a place. Maps use <b>colours</b> as well as symbols: <b>blue</b> for water, <b>green</b> for low land and forests, <b>brown</b> for hills and mountains, and <b>white</b> for snow and ice.','Map colours'),
+  CH('B. What colour on a map? Circle.',[['the sea',['blue','brown'],0],['high mountains',['blue','brown'],1],['a forest',['green','white'],0],['ice at the poles',['green','white'],1]]),
+  WR('C. Make up a symbol for a school. Describe it.',[L]));
+ mo(21,'Hot or Cold?',
+  CN(['sun','globe-with-meridians','snowflake'],'Places near the <b>equator</b> get strong sunshine all year, so they are hot. Places near the <b>North Pole</b> and <b>South Pole</b> get weak sunshine, so they are icy cold. Pakistan is between the equator and the North Pole, so it has hot summers and cold winters.','Why hot, why cold?'),
+  CP('B. Where does it live? Circle.',[['polar-bear','a polar bear',1],['parrot','a parrot in a rainforest',0],['penguin','an emperor penguin',1],['monkey','a monkey in a rainforest',0]],['near the equator','near a pole']),
+  CH('C. True or false? Circle.',[['It is hot all year near the equator.',0],['The South Pole is covered in ice.',0],['Pakistan is on the equator.',1],['Rainforests grow near the poles.',1]],TF));
+ addPages(S,'Globes and maps',[
+  pg('Globes and Maps Warm-up ★','Start here if this topic is new. Hold a ball and a sheet of paper: which is like a globe and which is like a map?','Say what a globe and a map are.',
+   CN(['globe-showing-asia-australia','world-map'],'A <b>globe</b> is round like a ball. A <b>map</b> is flat like a page. Both show the land and the water of the Earth. <b>Blue</b> shows water.','Globe and map'),
+   CP('A. Round or flat? Circle.',[['globe-showing-europe-africa','a globe',0],['world-map','a map on the wall',1],['soccer-ball','a football',0],['open-book','a page in a book',1],['basketball','a basketball',0],['framed-picture','a picture',1]],['round','flat']),
+   BK(['globe','map','blue','Pakistan']),
+   F('B. Use the words in the box.',['A round model of the Earth is a {{globe}}.','A flat drawing of a place is a {{map}}.','Water is coloured {{blue}}.','Find {{Pakistan}} on the globe!'],1),
+   DR('C. Draw a globe. Colour the water blue.',40)),
+  pg('Globes and Maps Challenge ★★★','Read each question on your own first. A grown-up can help.','Use globe and map ideas to reason and solve problems.',
+   CH('A. True or false? Circle.',[['A globe shows the true shapes of the land.',0],['The equator is a real line painted on the ground.',1],['A book of maps is called an atlas.',0],['Pakistan is in the southern half of the Earth.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "The North Pole is near the equator."',1],['Hina says: "A map is easy to fold and carry."',0],['Omar says: "Brown on a map shows hills and mountains."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['globe','ball','map'],2],['',['North Pole','South Pole','equator'],2]]),
+   WP('D. Solve. On this map, 1 cm stands for 10 km.',['2 cm on the map is {{20}} km.','5 cm on the map is {{50}} km.']),
+   WR('E. Would you take a globe or a map on a trip? Write why.',[L])),
+  pg('Topic Test: Globes and Maps (1)','A grown-up reads the instructions and marks the test out of 20.','Check globe and map words.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['A globe is round.',0],['A map is round like a ball.',1],['The equator goes round the middle of the Earth.',0],['The poles are very hot.',1],['Blue on a map shows water.',0]],TF),
+   BK(['atlas','equator','globe','key','South']),
+   F('2. Use the words in the box. (5 marks)',['A round model of the Earth is a {{globe}}.','The {{equator}} goes round the middle.','The {{South}} Pole is at the bottom of the globe.','A book of maps is an {{atlas}}.','The {{key}} tells us what map symbols mean.'],1)),
+  pg('Topic Test: Globes and Maps (2)','Add up your marks from both pages.','Check map colours, hot and cold places.',
+   MA('3. Match the colour to what it shows. (4 marks)',['blue','green','brown','white'],['water','forests and low land','hills and mountains','snow and ice']),
+   SO('4. Hot or cold? Sort. (4 marks)',['hot','cold'],['near the equator','North Pole','rainforest','South Pole'],[0,1,0,1]),
+   WP('5. Solve. 1 cm on the map stands for 10 km. (2 marks)',['3 cm is {{30}} km.','4 cm is {{40}} km.']),
+   HOW),
+  pg('Word Mat: Globes and Maps','Keep this mat on the table. Read the words together.','Know the key words for globes and maps.',
+   CN(['globe-with-meridians','snowflake','sun'],'<b>globe</b>: a round model of the Earth · <b>North Pole</b> and <b>South Pole</b>: the icy top and bottom · <b>equator</b>: an imaginary line round the middle, where it is hot · <b>northern</b> and <b>southern</b> halves','Globe'),
+   CN(['world-map','open-book','round-pushpin'],'<b>map</b>: a flat drawing of a place · <b>atlas</b>: a book of maps · <b>key</b>: explains the symbols · <b>blue</b> water · <b>green</b> low land · <b>brown</b> hills · <b>white</b> snow','Maps'),
+   NO('Pakistan is in the <b>northern</b> half of the Earth, between the equator and the North Pole. That is why we have hot summers and cold winters.'),
+   BK(['globe','map','atlas','equator','North Pole','South Pole','key','symbol','northern','southern']),
+   DR('Draw a globe. Mark the equator and the two poles.',150))]);
+
+ /* ---- Topic 8: My neighbourhood map ---- */
+ mo(22,'Places Nearby',
+  CN(['houses','school','hospital','mosque'],'A <b>neighbourhood</b> is the area around your home. It has homes, shops, a mosque, a school, a park and roads. The people who live near us are our <b>neighbours</b>.','My neighbourhood'),
+  BK(['bakery','post office','hospital','library']),
+  FP('B. Use the words in the box.',[['bread','I buy bread at the {{bakery}}.'],['envelope','I post a letter at the {{post office}}.'],['face-with-thermometer','When I am very ill, I go to the {{hospital}}.'],['books','I borrow books from the {{library}}.']],2),
+  WR('C. Name two places near your home.',[L]));
+ mo(23,'Directions',
+  CN(['left-arrow','up-arrow','right-arrow'],'To give <b>directions</b> we say <b>go straight</b>, <b>turn left</b> or <b>turn right</b>. Landmarks help: "Turn right at the mosque." A trick: hold up both hands, and your <b>left</b> hand makes an <b>L</b> shape with its thumb and first finger.','Giving directions'),
+  CH('B. Circle.',[['To go the way you came, you',['go back','go straight'],0],['"Do not turn" means',['go straight','turn left'],0],['A landmark helps you',['find the way','get lost'],0],['If you face north and turn right, you face',['east','west'],0]]));
+ mo(24,'Draw My Area',
+  CN(['world-map','compass','memo'],'A good map has a <b>title</b>, a <b>key</b> to explain the symbols and a <b>compass</b> to show north. Draw things the way a bird sees them from above.','A good map'),
+  WR('B. Make a key for your map.',['Symbol 1: ____________ means ____________','Symbol 2: ____________ means ____________']));
+ addPages(S,'My neighbourhood map',[
+  pg('My Neighbourhood Warm-up ★','Start here if this topic is new. Walk around your street and name what you see.','Name places near home and say what we do there.',
+   CN(['houses','convenience-store','national-park'],'The places near your home make your <b>neighbourhood</b>. There are homes, shops, parks and roads. A <b>map</b> helps us find our way.','Near my home'),
+   CP('A. Where do we play? Circle yes or no.',[['national-park','the park',0],['motorway','a busy road',1],['playground-slide','the playground',0],['railway-track','a railway track',1],['house','our garden',0],['construction','a building site',1]],YN),
+   BK(['shop','park','school','mosque']),
+   F('B. Use the words in the box.',['We buy food at the {{shop}}.','We play in the {{park}}.','We learn at {{school}}.','We pray at the {{mosque}}.'],1),
+   DR('C. Draw your home and one place near it.',40)),
+  pg('My Neighbourhood Challenge ★★★','Read each question on your own first. A grown-up can help.','Read a map, follow directions and explain your thinking.',
+   CH('A. True or false? Circle.',[['A neighbourhood has homes, shops and roads.',0],['A busy road is a safe place to play.',1],['A map shows a place from above.',0],['If I face south, east is on my left.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "If I face north and turn right, I face east."',0],['Bilal says: "Left and right never change when I turn round."',1],['Zara says: "We cross the road at a zebra crossing."',0]],YN),
+   WP('C. Solve.',['It is 200 steps to the shop and 200 steps back. That is {{400}} steps.','Home to school takes 15 minutes. School to the park takes 5 more. That is {{20}} minutes.']),
+   WR('D. Write directions from your home to a shop.',[L])),
+  pg('Topic Test: My Neighbourhood (1)','A grown-up reads the instructions and marks the test out of 20.','Check places in a neighbourhood and directions.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['A neighbourhood is the area around your home.',0],['We buy stamps at a bakery.',1],['A map helps us find our way.',0],['We play on a busy road.',1],['A key tells us what map symbols mean.',0]],TF),
+   BK(['left','right','straight','neighbours','landmark']),
+   F('2. Use the words in the box. (5 marks)',['People who live near us are our {{neighbours}}.','If I face north, west is on my {{left}}.','If I face north, east is on my {{right}}.','Go {{straight}} means do not turn.','A famous place that helps us find the way is a {{landmark}}.'],1)),
+  pg('Topic Test: My Neighbourhood (2)','Add up your marks from both pages.','Check reading a neighbourhood map.',
+   {t:"map",rows:["post-office:Post office|hospital:Hospital|school:School","bread:Bakery|house:My home|mosque:Mosque","national-park:Park|bus-stop:Bus stop|convenience-store:Shop"]},
+   F('3. Write north, south, east or west. (6 marks)',['The Hospital is {{north}} of my home.','The Mosque is {{east}} of my home.','The Bakery is {{west}} of my home.','The Bus stop is {{south}} of my home.','The School is {{east}} of the Hospital.','The Park is {{west}} of the Bus stop.'],3),
+   F('4. Which corner is it in? (4 marks)',['Post office: {{north-west}}','School: {{north-east}}','Park: {{south-west}}','Shop: {{south-east}}'],2),
+   HOW),
+  pg('Word Mat: My Neighbourhood','Keep this mat on the table. Read the words together.','Know the words for places near home and for directions.',
+   CN(['houses','school','mosque','hospital'],'<b>neighbourhood</b>: the area around your home · <b>neighbour</b>: someone who lives near you · <b>landmark</b>: a place that helps you find the way · <b>route</b>: the way you go','Places'),
+   CN(['left-arrow','up-arrow','right-arrow','compass'],'<b>turn left</b> · <b>go straight</b> · <b>turn right</b> · <b>go back</b> · <b>north</b>, <b>south</b>, <b>east</b>, <b>west</b> · <b>near</b> and <b>far</b>','Directions'),
+   NO('Stay safe: cross the road at a <b>zebra crossing</b> with a grown-up, look right, look left, then look right again.'),
+   BK(['neighbourhood','neighbour','bakery','post office','library','park','left','right','straight','route']),
+   DR('Draw your route from home to school. Mark one landmark.',150))]);
+});

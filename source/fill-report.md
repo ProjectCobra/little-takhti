@@ -785,19 +785,8 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.53 Reading atlases / Using the Index
 - p80 0.42 Reading atlases / My Atlas Quest
 
-## g2-geography (67 pages)
-- p13 0.31 Seasons in Pakistan / Four Seasons
-- p14 0.30 Seasons in Pakistan / What Do We Wear?
-- p15 0.26 Seasons in Pakistan / Hot and Cold Places
-- p16 0.26 Land and water / Land or Water?
-- p17 0.25 Land and water / Match the Meaning
-- p18 0.26 Land and water / In Pakistan
-- p19 0.26 Globes and maps / Globe Words
-- p20 0.25 Globes and maps / Map Symbols
-- p21 0.15 Globes and maps / Hot or Cold?
-- p22 0.25 My neighbourhood map / Places Nearby
-- p23 0.26 My neighbourhood map / Directions
-- p24 0.36 My neighbourhood map / Draw My Area
+## g2-geography (56 pages)
+- p24 0.71 My neighbourhood map / Draw My Area
 - p25 0.26 Countries and flags / Neighbours
 - p26 0.25 Countries and flags / Capital Cities
 - p27 0.35 Countries and flags / Our Flag

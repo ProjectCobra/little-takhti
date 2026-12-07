@@ -5580,3 +5580,213 @@ DEPTH.push(({addPages})=>{const S='g2-geography';
    BK(['neighbourhood','neighbour','bakery','post office','library','park','left','right','straight','route']),
    DR('Draw your route from home to school. Mark one landmark.',150))]);
 });
+
+/* D103: Grade 2 Geography topics 9 to 12. Old pages p25 to p50 topped up; each topic gets a Warm-up, Challenge, 2-page Topic Test and Word Mat at the end. */
+DEPTH.push(({addPages})=>{const S='g2-geography';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+
+ /* ---- Topic 9: Countries and flags ---- */
+ mo(25,'Neighbours',
+  CN(['world-map','compass'],'Pakistan shares its <b>borders</b> with four countries: <b>China</b>, <b>India</b>, <b>Afghanistan</b> and <b>Iran</b>. To the south is the <b>Arabian Sea</b>. A border is the line where one country ends and the next one begins.','Our neighbours'),
+  CH('B. Circle.',[['The sea to the south of Pakistan is the',['Arabian Sea','Red Sea'],0],['The line between two countries is a',['border','river'],0],['Pakistan has',['four neighbours','ten neighbours'],0],['The Karakoram Highway goes to',['China','Iran'],0]]),
+  CH('C. True or false? Circle.',[['Iran is to the west of Pakistan.',0],['India is to the north of Pakistan.',1],['The Khunjerab Pass is on the border with China.',0]],TF));
+ mo(26,'Capital Cities',
+  CN(['classical-building','round-pushpin'],'A <b>capital</b> city is where the leaders of a country work. <b>Islamabad</b> is the capital of Pakistan. The capital is not always the biggest city: Karachi is bigger than Islamabad.','Capital cities'),
+  MA('B. Match the neighbour to its capital.',['Afghanistan','Iran','India','Bangladesh'],['Kabul','Tehran','New Delhi','Dhaka']),
+  CH('C. True or false? Circle.',[['Karachi is the capital of Pakistan.',1],['London is the capital of the United Kingdom.',0],['Beijing is in China.',0]],TF));
+ mo(27,'Our Flag',
+  CN(['triangular-flag','crescent-moon','star'],'Our flag is <b>dark green</b> with a <b>white</b> stripe. The green stands for the Muslims of Pakistan and the white for people of other faiths. The <b>crescent</b> means progress and the <b>star</b> means light and knowledge. It was adopted on 11 August 1947.','Our flag'),
+  CH('B. Circle.',[['The white stripe is on the',['left','right'],0],['The star has',['five points','six points'],0],['Our Independence Day is',['14 August','1 January'],0]]));
+ addPages(S,'Countries and flags',[
+  pg('Countries and Flags Warm-up ★','Start here if this topic is new. Look at a world map together and find Pakistan.','Name our country, its capital and its flag.',
+   CN(['world-map','triangular-flag'],'A <b>country</b> is a land with its own people, leaders and flag. <b>Pakistan</b> is our country. Every country has a <b>flag</b> and a <b>capital</b> city.','Countries'),
+   CH('A. Circle.',[['Our country is',['Pakistan','Lahore'],0],['Our capital is',['Islamabad','Karachi'],0],['Our flag is green and',['white','red'],0],['Our flag has a crescent and a',['star','sun'],0]]),
+   BK(['country','capital','flag','neighbour']),
+   F('B. Use the words in the box.',['Pakistan is our {{country}}.','Islamabad is our {{capital}}.','Green and white is our {{flag}}.','China is our {{neighbour}}.'],1),
+   DR('C. Draw and colour the flag of Pakistan.',40)),
+  pg('Countries and Flags Challenge ★★★','Read each question on your own first. A grown-up can help.','Use what you know about countries, capitals and borders.',
+   CH('A. True or false? Circle.',[['Pakistan has five neighbouring countries.',1],['Iran is to the west of Pakistan.',0],['A capital city is always the biggest city.',1],['Afghanistan and Pakistan share a border.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "Karachi is the capital of Pakistan."',1],['Hina says: "Kabul is the capital of Afghanistan."',0],['Omar says: "India is to the east of Pakistan."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['China','Iran','Lahore'],2],['',['Kabul','Tehran','Pakistan'],2],['',['green','white','red'],2]]),
+   WP('D. Solve.',['Each flag has 1 star. 6 flags have {{6}} stars.','A class drew 8 flags on Monday and 7 on Tuesday. They drew {{15}} flags.'])),
+  pg('Topic Test: Countries and Flags (1)','A grown-up reads the instructions and marks the test out of 20.','Check neighbours, capitals and our flag.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Islamabad is the capital of Pakistan.',0],['China is a neighbour of Pakistan.',0],['Our flag is red and blue.',1],['Tehran is the capital of Iran.',0],['Pakistan has no neighbours.',1]],TF),
+   BK(['border','crescent','Beijing','Arabian Sea','white']),
+   F('2. Use the words in the box. (5 marks)',['The capital of China is {{Beijing}}.','The line between two countries is a {{border}}.','The sea to the south of Pakistan is the {{Arabian Sea}}.','Our flag has a {{crescent}} and a star.','The stripe on our flag is {{white}}.'],1)),
+  pg('Topic Test: Countries and Flags (2)','Add up your marks from both pages.','Check capitals and country names.',
+   MA('3. Match the country to its capital. (4 marks)',['Afghanistan','India','Saudi Arabia','Turkey'],['Kabul','New Delhi','Riyadh','Ankara']),
+   SO('4. Country or city? Sort. (4 marks)',['country','city'],['Iran','Lahore','China','Tehran'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['A shop sold 12 flags in the morning and 9 in the afternoon. It sold {{21}} flags.','One flag pole is 10 m tall. Another is 6 m tall. The first is {{4}} m taller.']),
+   HOW),
+  pg('Word Mat: Countries and Flags','Keep this mat on the table. Read the words together.','Know our neighbours, some capitals and our flag.',
+   CN(['world-map','compass'],'<b>China</b>: north-east · <b>India</b>: east · <b>Afghanistan</b>: north-west and west · <b>Iran</b>: west · <b>Arabian Sea</b>: south',"Pakistan's neighbours"),
+   CN(['classical-building','round-pushpin'],'Pakistan: <b>Islamabad</b> · China: <b>Beijing</b> · India: <b>New Delhi</b> · Afghanistan: <b>Kabul</b> · Iran: <b>Tehran</b> · Saudi Arabia: <b>Riyadh</b> · Turkey: <b>Ankara</b>','Capital cities'),
+   NO('<b>Our flag</b>: dark green with a white stripe, a white crescent and a five-pointed star. It was adopted on 11 August 1947.'),
+   BK(['country','capital','border','neighbour','flag','crescent','star','map','north','west']),
+   DR('Draw the flag of Pakistan and one other flag you know.',150))]);
+
+ /* ---- Topic 10: Natural wonders ---- */
+ mo(28,'Wonders of Pakistan',
+  CN(['snow-capped-mountain','national-park','water-wave'],'A <b>natural wonder</b> is an amazing place made by nature, not by people. Pakistan has many: high mountains like <b>K2</b>, the <b>Deosai Plains</b>, blue lakes like <b>Saiful Muluk</b> and <b>Attabad</b>, and the rocky <b>Hingol National Park</b> by the sea.','Natural wonders'),
+  SO('B. Made by nature or by people? Sort.',['nature','people'],['K2','Badshahi Mosque','Attabad Lake','Minar-e-Pakistan','Deosai Plains','Faisal Mosque'],[0,1,0,1,0,1]));
+ mo(29,'Facts',
+  CN(['rock','bear','water-wave'],'<b>Deosai</b> is one of the highest plains in the world, home to the Himalayan brown bear. <b>Khewra</b> in the Salt Range has one of the biggest salt mines in the world. <b>Attabad Lake</b> was made in 2010 when a landslide blocked the Hunza River.','Amazing facts'),
+  MA('B. Match.',['Khewra','Attabad Lake','Deosai','Hingol'],['a big salt mine','a blue lake made by a landslide','high plains with brown bears','a national park by the sea']),
+  CH('C. True or false? Circle.',[['Attabad Lake is older than Pakistan.',1],['Brown bears live on the Deosai Plains.',0],['Salt comes from the Khewra mine.',0]],TF));
+ mo(30,'Postcard',
+  CN(['envelope','memo'],'A <b>postcard</b> has a picture on one side. On the other side we write a short message. Say where you are, what you can see and how you feel.','Writing a postcard'),
+  CH('B. What would you see? Circle.',[['At Deosai',['wild flowers and bears','camels and sand'],0],['At Lake Saiful Muluk',['a blue lake and mountains','tall city buildings'],0]]));
+ addPages(S,'Natural wonders',[
+  pg('Natural Wonders Warm-up ★','Start here if this topic is new. Look at photos of mountains and lakes together.','Say which places nature made.',
+   CN(['snow-capped-mountain','water-wave'],'Nature made many beautiful places: tall <b>mountains</b>, blue <b>lakes</b>, green <b>valleys</b> and sandy <b>deserts</b>. Pakistan has all of these.','Beautiful places'),
+   CP('A. Made by nature? Circle yes or no.',[['snow-capped-mountain','a snowy mountain',0],['mosque','a mosque',1],['water-wave','a lake',0],['office-building','an office',1],['desert','a desert',0],['bridge-at-night','a bridge',1]],YN),
+   BK(['K2','lake','bears','valley']),
+   F('B. Use the words in the box.',['A very tall mountain is {{K2}}.','Saiful Muluk is a blue {{lake}}.','Brown {{bears}} live on Deosai.','Hunza is a green {{valley}}.'],1),
+   DR('C. Draw a mountain next to a lake.',40)),
+  pg('Natural Wonders Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain facts about natural wonders and how to protect them.',
+   CH('A. True or false? Circle.',[['K2 is the highest mountain in the world.',1],['Attabad Lake was made by a landslide.',0],['Deosai is one of the highest plains in the world.',0],['A mosque is a natural wonder.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "It is fine to leave litter at the lake."',1],['Bilal says: "Hingol National Park is near the sea."',0],['Zara says: "Salt is dug out at Khewra."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['K2','Nanga Parbat','Attabad'],2],['',['Saiful Muluk','Attabad','Deosai'],2]]),
+   WP('D. Solve.',['A family drove 3 hours to Naran and 1 more hour to the lake. They drove {{4}} hours.','Rangers counted 20 bears one year and 25 the next. That is {{5}} more bears.'])),
+  pg('Topic Test: Natural Wonders (1)','A grown-up reads the instructions and marks the test out of 20.','Check the natural wonders of Pakistan.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['K2 is in Pakistan.',0],['Deosai has high plains.',0],['Lake Saiful Muluk is in Karachi.',1],['Nature made the mountains.',0],['Khewra is a lake.',1]],TF),
+   BK(['Hunza','Kaghan','Makran','salt','landslide']),
+   F('2. Use the words in the box. (5 marks)',['Attabad Lake is in {{Hunza}}.','Lake Saiful Muluk is in the {{Kaghan}} Valley.','Hingol National Park is on the {{Makran}} coast.','Khewra is famous for its {{salt}} mine.','Attabad Lake was made by a {{landslide}}.'],1)),
+  pg('Topic Test: Natural Wonders (2)','Add up your marks from both pages.','Check facts about wonders and places.',
+   MA('3. Match. (4 marks)',['K2','Deosai','Fairy Meadows','Hingol'],['second highest mountain in the world','high plains with brown bears','green meadow near Nanga Parbat','national park by the sea']),
+   SO('4. Made by nature or by people? Sort. (4 marks)',['nature','people'],['Deosai','Minar-e-Pakistan','Attabad Lake','Faisal Mosque'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['A trip takes 2 days there and 2 days back. That is {{4}} days.','A bus has 30 seats. 24 people are on it. {{6}} seats are empty.']),
+   HOW),
+  pg('Word Mat: Natural Wonders','Keep this mat on the table. Read the words together.','Know the names and facts of our natural wonders.',
+   CN(['snow-capped-mountain','national-park'],'<b>K2</b>: the second highest mountain in the world · <b>Nanga Parbat</b>: seen from Fairy Meadows · <b>Deosai</b>: high plains with brown bears · <b>Hunza</b>: a green valley','Mountains and plains'),
+   CN(['water-wave','rock'],'<b>Saiful Muluk</b>: a lake in the Kaghan Valley · <b>Attabad</b>: a blue lake made by a landslide in 2010 · <b>Khewra</b>: a giant salt mine · <b>Hingol</b>: a national park on the Makran coast','Lakes and more'),
+   NO('Look after nature: take your litter home, stay on the path and do not pick wild flowers.'),
+   BK(['wonder','nature','mountain','plateau','lake','valley','glacier','national park','landslide','salt mine']),
+   DR('Draw the natural wonder you would most like to visit.',150))]);
+
+ /* ---- Topic 11: Weather maps ---- */
+ mo(31,'What Is Weather?',
+  CH('B. Circle.',[['Water falling from clouds is',['rain','wind'],0],['Air that moves fast is',['wind','fog'],0],['Ice that falls from clouds is',['snow','sun'],0]]),
+  SO('C. Rainy day or sunny day? Sort.',['rainy day','sunny day'],['umbrella','sunglasses','puddles','cap','raincoat','sun cream'],[0,1,0,1,0,1]));
+ mo(32,'Weather Symbols',
+  CN(['world-map','sun','cloud-with-rain'],'Weather reporters use small pictures called <b>symbols</b> on a weather map. One symbol shows the weather for a whole area. A <b>key</b> tells us what each symbol means.','Weather symbols'),
+  MA('B. Match the weather to what we do.',['rainy','snowy','windy','sunny'],['use an umbrella','make a snowman','fly a kite','wear a cap']),
+  CH('C. True or false? Circle.',[['A key tells us what the symbols mean.',0],['A sun symbol means it is raining.',1]],TF));
+ mo(33,'A Weather Map of Pakistan',
+  NO('Remember: on a map <b>north</b> is at the top, <b>south</b> at the bottom, <b>east</b> on the right and <b>west</b> on the left.'));
+ mo(34,'Read the Map',
+  CH('B. Use the map on page 3. Circle.',[['Gilgit is ___ of Islamabad.',['north','south'],0],['Karachi is ___ of Islamabad.',['north','south'],1],['Lahore is ___ of Islamabad.',['east','west'],0],['Quetta is ___ of Islamabad.',['east','west'],1],['Gwadar is ___ of Karachi.',['east','west'],1]]),
+  WP('C. Count on the map.',['{{2}} cities have snow.','{{2}} cities are sunny.','There are {{9}} cities on the map.']));
+ mo(35,'Hot or Cold?',
+  SO('B. Hot day or cold day? Sort.',['hot','cold'],['38°C','4°C','42°C','0°C','33°C','8°C'],[0,1,0,1,0,1]),
+  CH('C. Circle the hotter one.',[['',['18°C','28°C'],1],['',['45°C','15°C'],0],['',['3°C','13°C'],1]]),
+  NO('Water turns to ice at <b>0°C</b>. Water boils at <b>100°C</b>.'));
+ mo(36,'Temperature Sums',
+  CN(['thermometer','sun','snowflake'],'To find how much hotter one place is, take the smaller temperature away from the bigger one. 30°C take away 20°C is <b>10 degrees</b>.','Finding the difference'),
+  WP('B. Solve.',['Jacobabad is 46°C. Murree is 26°C. Jacobabad is {{20}} degrees hotter.','At night it was 11°C. In the day it was 8 degrees warmer. In the day it was {{19}}°C.','Gwadar is 25°C. Gilgit is 15 degrees colder. Gilgit is {{10}}°C.']));
+ mo(37,'Dress for the Weather',
+  CN(['coat','umbrella','billed-cap'],'We choose clothes to suit the weather. Light <b>cotton</b> keeps us cool when it is hot. <b>Wool</b> and layers keep us warm when it is cold. A <b>raincoat</b> keeps us dry.','Clothes for the weather'),
+  CP('B. Hot or cold weather? Circle.',[['gloves','gloves',1],['shorts','shorts',0],['scarf','a scarf',1],['sunglasses','sunglasses',0],['socks','woolly socks',1],['thong-sandal','sandals',0]],['hot','cold']));
+ mo(38,'The Weather Forecast',
+  CN(['satellite','television','sun-behind-cloud'],'A weather <b>forecast</b> tells us what the weather will probably be like in the next few days. Weather experts use satellites, maps and computers to make it. We hear it on TV, the radio or a phone.','The forecast'),
+  CH('B. True or false? Use the forecast.',[['Friday is sunny.',0],['Wednesday is the warmest day.',1],['There are two sunny days.',0]],TF));
+ mo(39,'Weather in Pakistan',
+  CN(['snow-capped-mountain','sun','water-wave'],'Pakistan is a big country, so the weather is different in different places. The <b>north</b> is cold with snow in winter. The <b>plains</b> are very hot in summer. Places by the <b>sea</b>, like Karachi, are not too hot and not too cold.','Weather across Pakistan'),
+  MA('B. Match the place to its weather.',['Skardu in January','Jacobabad in June','Lahore on a winter morning','Karachi in December'],['snowy','very hot','foggy','mild and sunny']),
+  CH('C. Circle.',[['Monsoon rain comes in',['July and August','December'],0],['A hot, dry summer wind in Punjab is the',['loo','fog'],0]]));
+ mo(40,'My Weather Diary',
+  CN(['spiral-calendar','thermometer'],'Weather scientists write down the weather every day. A record helps us see patterns, like which month is the rainiest or the hottest.','Keeping a record'),
+  WR('B. My weather for a week. Write a word or draw a symbol.',['Monday: ____________ Tuesday: ____________','Wednesday: ____________ Thursday: ____________','Friday: ____________ Saturday: ____________']));
+ addPages(S,'Weather maps',[
+  pg('Weather Maps Warm-up ★','Start here if this topic is new. Look out of the window and say what the weather is.','Name kinds of weather and their symbols.',
+   CN(['sun','cloud-with-rain','snowflake'],'<b>Weather</b> is what it is like outside. It can be <b>sunny</b>, <b>rainy</b>, <b>cloudy</b>, <b>windy</b> or <b>snowy</b>. A <b>symbol</b> is a small picture that shows the weather.','Weather'),
+   BK(['sunny','rainy','cloudy','snowy']),
+   FP('A. Write the weather word.',[['sun','{{sunny}}'],['cloud-with-rain','{{rainy}}'],['cloud','{{cloudy}}'],['snowflake','{{snowy}}']],2),
+   CP('B. Sunny day or rainy day? Circle.',[['sunglasses','sunglasses',0],['umbrella','an umbrella',1],['soft-ice-cream','an ice cream',0],['droplet','puddles',1]],['sunny','rainy']),
+   DR('C. Draw the weather today.',40)),
+  pg('Weather Maps Challenge ★★★','Read each question on your own first. A grown-up can help.','Read temperatures and weather maps and explain your thinking.',
+   CH('A. True or false? Circle.',[['A thermometer measures temperature.',0],['5°C is hotter than 25°C.',1],['On a map, north is at the top.',0],['A forecast tells us about past weather.',1]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Ali says: "It is colder at 10°C than at 30°C."',0],['Hina says: "Fog makes it easy to see far."',1],['Omar says: "Snow falls when it is very cold."',0]],YN),
+   WP('C. Solve.',['In the morning it was 12°C. By afternoon it was 21°C. It got {{9}} degrees warmer.','It rained on 3 days this week and 4 days last week. It rained on {{7}} days.','Skardu is 3°C. Karachi is 24°C. Karachi is {{21}} degrees warmer.']),
+   WR('D. Which weather do you like best? Write why.',[L])),
+  pg('Topic Test: Weather Maps (1)','A grown-up reads the instructions and marks the test out of 20.','Check weather words, temperature and forecasts.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Sunny, rainy and windy are kinds of weather.',0],['A thermometer measures rain.',1],['A bigger °C number means colder.',1],['North is at the top of a map.',0],['A forecast tells us the weather to come.',0]],TF),
+   BK(['thermometer','forecast','symbol','fog','degrees']),
+   F('2. Use the words in the box. (5 marks)',['We measure temperature with a {{thermometer}}.','A small weather picture is a {{symbol}}.','We measure temperature in {{degrees}} Celsius.','The {{forecast}} tells us what the weather will be.','Thick {{fog}} makes it hard to see.'],1)),
+  pg('Topic Test: Weather Maps (2)','Add up your marks from both pages.','Check reading a weather map.',
+   {t:"map",rows:["cloud-with-rain:Peshawar|snowflake:Gilgit|cloud-with-snow:Skardu","sun-behind-cloud:Quetta|cloud-with-rain:Islamabad|fog:Lahore","sun:Gwadar|sun:Karachi|wind-face:Hyderabad"]},
+   F('3. Read the map. (6 marks)',['Foggy: {{Lahore}}','Windy: {{Hyderabad}}','Rain: Peshawar and {{Islamabad}}','Gilgit is {{north}} of Islamabad.','Karachi is {{south}} of Islamabad.','Lahore is {{east}} of Islamabad.'],3),
+   CH('4. Circle. (2 marks each)',[['Gwadar 26°C, Gilgit 4°C. The difference:',['22 degrees','30 degrees'],0],['Lahore 14°C, then 6 degrees warmer:',['20°C','8°C'],0]]),
+   HOW),
+  pg('Word Mat: Weather Maps','Keep this mat on the table. Read the words together.','Know weather words and how to read a weather map.',
+   CN(['sun','cloud','cloud-with-rain','snowflake','wind-face','fog'],'<b>sunny</b> · <b>cloudy</b> · <b>rainy</b> · <b>snowy</b> · <b>windy</b> · <b>foggy</b> · <b>stormy</b>','Weather words'),
+   CN(['thermometer','satellite','television'],'<b>temperature</b>: how hot or cold it is · <b>thermometer</b>: measures temperature · <b>°C</b>: degrees Celsius · <b>forecast</b>: the weather to come · <b>symbol</b>: a small picture on a map · <b>key</b>: what the symbols mean','Weather map words'),
+   NO('<b>0°C</b> water freezes · <b>10°C</b> cool · <b>20°C</b> warm · <b>30°C</b> hot · <b>40°C</b> very hot'),
+   BK(['weather','symbol','key','temperature','thermometer','degrees','forecast','north','south','fog']),
+   DR('Draw a weather map of your city for today.',150))]);
+
+ /* ---- Topic 12: Mountains of Pakistan ---- */
+ mo(41,'Our High Mountains',
+  CH('B. Circle.',[['K2 is in the',['Karakoram','Hindu Kush'],0],['Tirich Mir is in the',['Hindu Kush','Himalayas'],0],['Nanga Parbat is in the',['Himalayas','Karakoram'],0],['High up a mountain it is',['colder','hotter'],0]]),
+  NO('Only fourteen mountains in the world are over 8000 metres tall. <b>Five</b> of them are in Pakistan.'));
+ mo(42,'The Tallest Peaks',
+  CN(['snow-capped-mountain','triangular-flag'],'<b>K2</b> is 8611 metres tall. Only Mount Everest in Nepal is taller. K2 is very hard to climb, so it is called the <b>Savage Mountain</b>. People first reached its top in 1954.','K2'),
+  WP('B. Solve.',['Nanga Parbat is 8126 m. Tirich Mir is 7708 m. The difference is {{418}} m.','Rakaposhi is 7788 m. Tirich Mir is 7708 m. {{Rakaposhi}} is taller.']));
+ mo(43,'Parts of a Mountain',
+  CN(['snow-capped-mountain','ice','water-wave'],'The <b>peak</b> is the top. The <b>slopes</b> are the sides. The bottom is the <b>foot</b>. Pakistan has some of the longest glaciers outside the poles, like the <b>Siachen</b>, <b>Baltoro</b> and <b>Biafo</b> glaciers.','Mountain words'),
+  CH('B. True or false? Circle.',[['The peak is the bottom of a mountain.',1],['A glacier is a river of ice.',0],['It is colder at the peak than at the foot.',0],['A valley is higher than a peak.',1]],TF));
+ mo(44,'Mountain Animals',
+  MA('B. Match the animal to the clue.',['markhor','snow leopard','yak','Himalayan ibex'],['our national animal with twisty horns','a big spotted cat','a hairy ox that carries loads','a wild goat with long curved horns']),
+  NO('Snow leopards have thick fur and a long tail. They wrap the tail round themselves to keep warm.'));
+ mo(45,'Water from the Mountains',
+  CH('B. True or false? Circle.',[['Melting snow and ice fill our rivers.',0],['Rivers flow up the mountains.',1],['The Indus begins in the mountains.',0],['Farmers use river water for crops.',0]],TF),
+  NO('The <b>Tarbela Dam</b> on the Indus stores mountain water for farms and makes electricity.'));
+ mo(46,'Life in the Mountains',
+  CN(['house','goat','hiking-boot'],'People in mountain villages build strong <b>stone houses</b> to keep warm. They keep goats, sheep and yaks, and grow apricots, apples and potatoes on small flat fields cut into the slopes. In winter, snow can close the roads for weeks.','Mountain life'),
+  SO('B. Mountain village or big city? Sort.',['mountain village','big city'],['stone houses','tall buildings','apricot trees','busy traffic','yaks','metro bus'],[0,1,0,1,0,1]));
+ mo(47,'Hills Across Pakistan',
+  CN(['mountain','rock','national-park'],'Not all our high land is in the north. The <b>Margalla Hills</b> are next to Islamabad. The <b>Salt Range</b> is in Punjab. The <b>Sulaiman</b> and <b>Kirthar</b> ranges run down the west, through Balochistan and Sindh.','Hills and ranges'),
+  CH('B. Circle.',[['Hills are',['lower than mountains','higher than mountains'],0],['The Khewra salt mine is in the',['Salt Range','Margalla Hills'],0],['The Kirthar range is near',['Sindh','Gilgit'],0],['People hike in the Margalla Hills near',['Islamabad','Karachi'],0]]));
+ mo(48,'Mountains or Plains?',
+  CN(['snow-capped-mountain','sheaf-of-rice'],'<b>Mountains</b> are high, steep and cold, and few people live there. <b>Plains</b> are low, wide and flat. Most people in Pakistan live on the plains of the Indus, where there are big cities and farms.','Mountains and plains'),
+  CH('B. True or false? Circle.',[['It is easier to build roads on plains.',0],['Most people in Pakistan live in the mountains.',1],['Lahore is on the plains.',0],['Glaciers are found on the plains.',1]],TF));
+ mo(49,'Mountain Maths',
+  WP('B. More mountain maths.',['K2 is 8611 m. Mount Everest is 8849 m. Everest is {{238}} m taller.','A jeep drives 60 km in the morning and 45 km in the afternoon. It drives {{105}} km.','6 porters each carry 20 kg. They carry {{120}} kg in all.','A camp is at 5000 m. The climbers go up 700 m more. They reach {{5700}} m.']));
+ mo(50,'My Mountain Trip',
+  CN(['hiking-boot','backpack','coat'],'Check the forecast first. Pack warm clothes, good shoes, water and snacks. Stay with a grown-up and keep to the path.','Be ready'),
+  CP('B. Pack it or leave it? Circle.',[['coat','a warm coat',0],['hiking-boot','hiking boots',0],['television','a television',1]],['pack','leave']));
+ addPages(S,'Mountains of Pakistan',[
+  pg('Mountains Warm-up ★','Start here if this topic is new. Make a mountain from a pile of sand or playdough.','Name the parts of a mountain and our big mountains.',
+   CN(['snow-capped-mountain','mountain'],'A <b>mountain</b> is very high land. The top is the <b>peak</b>. Many mountains have <b>snow</b> on top because it is cold high up. Pakistan has very tall mountains in the north.','Mountains'),
+   CP('A. Would you find it on a high mountain? Circle yes or no.',[['snowflake','snow',0],['goat','a markhor',0],['palm-tree','palm trees by the sea',1],['ice','ice',0],['camel','camels in the sand',1],['ship','a big ship',1]],YN),
+   BK(['peak','snow','K2','north']),
+   F('B. Use the words in the box.',['The top of a mountain is the {{peak}}.','High mountains have {{snow}} on top.','The highest mountain in Pakistan is {{K2}}.','Our big mountains are in the {{north}}.'],1),
+   DR('C. Draw a mountain with snow on its peak.',40)),
+  pg('Mountains Challenge ★★★','Read each question on your own first. A grown-up can help.','Use mountain facts to reason and solve problems.',
+   CH('A. True or false? Circle.',[['K2 is the highest mountain in the world.',1],['It gets colder as you climb higher.',0],['Pakistan has five mountains over 8000 m.',0],['Glaciers are rivers of ice.',0]],TF),
+   CH('B. Spot the mistake. Is the child right? Circle yes or no.',[['Sara says: "The markhor is our national animal."',0],['Bilal says: "Mountain roads never close."',1],['Zara says: "Melting snow helps fill the Indus."',0]],YN),
+   CH('C. Odd one out. Circle the one that is different.',[['',['Karakoram','Himalayas','Indus'],2],['',['K2','Nanga Parbat','Lahore'],2],['',['markhor','snow leopard','camel'],2]]),
+   WP('D. Solve.',['Rakaposhi is 7788 m. Tirich Mir is 7708 m. Rakaposhi is {{80}} m taller.','A climber goes up 300 m each day. In 4 days she climbs {{1200}} m.'])),
+  pg('Topic Test: Mountains of Pakistan (1)','A grown-up reads the instructions and marks the test out of 20.','Check mountain ranges, peaks and words.',
+   SC(20,10,16),
+   CH('1. True or false? Circle. (5 marks)',[['Most of our high mountains are in the north.',0],['Nanga Parbat is in the Himalayas.',0],['The markhor lives in the sea.',1],['A glacier is made of ice.',0],['Mountains are flat.',1]],TF),
+   BK(['Karakoram','Hindu Kush','slopes','Khunjerab','snow leopard']),
+   F('2. Use the words in the box. (5 marks)',['K2 is in the {{Karakoram}} range.','Tirich Mir is in the {{Hindu Kush}}.','The sides of a mountain are its {{slopes}}.','The {{snow leopard}} is a spotted cat of the mountains.','The Karakoram Highway crosses into China at the {{Khunjerab}} Pass.'],1)),
+  pg('Topic Test: Mountains of Pakistan (2)','Add up your marks from both pages.','Check peaks, places and mountain life.',
+   MA('3. Match. (4 marks)',['K2','Nanga Parbat','Tirich Mir','Margalla Hills'],['8611 m, the highest in Pakistan','in the Himalayas','highest in the Hindu Kush','next to Islamabad']),
+   SO('4. Mountains or plains? Sort. (4 marks)',['mountains','plains'],['glaciers','wheat fields','steep slopes','big cities'],[0,1,0,1]),
+   WP('5. Solve. (2 marks)',['A jeep goes 40 km, then 35 km more. It goes {{75}} km.','5 yaks each carry 2 bags. They carry {{10}} bags.']),
+   HOW),
+  pg('Word Mat: Mountains of Pakistan','Keep this mat on the table. Read the words together.','Know mountain words, peaks and animals.',
+   CN(['snow-capped-mountain','ice','national-park'],'<b>peak</b>: the top · <b>slopes</b>: the sides · <b>foot</b>: the bottom · <b>valley</b>: low land between mountains · <b>glacier</b>: a slow river of ice · <b>range</b>: a long line of mountains','Mountain words'),
+   CN(['triangular-flag','goat','leopard'],'<b>K2</b> 8611 m · <b>Nanga Parbat</b> 8126 m · <b>Rakaposhi</b> 7788 m · <b>Tirich Mir</b> 7708 m · animals: <b>markhor</b>, <b>snow leopard</b>, <b>yak</b>, <b>ibex</b>','Peaks and animals'),
+   NO('Three ranges meet in the north of Pakistan: the <b>Karakoram</b>, the <b>Himalayas</b> and the <b>Hindu Kush</b>.'),
+   BK(['mountain','range','peak','slopes','valley','glacier','K2','markhor','snow leopard','Karakoram']),
+   DR('Draw a mountain. Label the peak, slopes, foot and a glacier.',150))]);
+});

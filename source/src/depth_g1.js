@@ -5209,3 +5209,196 @@ DEPTH.push(({addPages})=>{const S='g1-computer';
    BK(['power button','plug','start up','desktop','save','close','Start button','shut down','wait']),
    DR('Draw the power button sign and colour it.',130))]);
 });
+
+/* D110: Grade 1 ICT topics 5 to 8 (Drawing on the computer; Letters on the keyboard; Caring for computers; Devices around us).
+   Old pages p13 to p24 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g1-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const DD=['do',"don't"],GC=['good care','bad care'],DG=['digital','not digital'],CS=['capital','small'];
+
+ /* ---- Topic 5: Drawing on the computer ---- */
+ mo(13,'Paint Tools',
+  CN(['artist-palette','paintbrush','pencil'],'A <b>paint program</b> lets us draw on the computer. We pick a <b>tool</b>, pick a <b>colour</b> from the palette, then draw with the mouse.','Drawing on a computer'),
+  BK(['pencil','brush','eraser','fill bucket']),
+  F('B. Which tool? Use the words in the box.',['I want to colour the whole sky blue. I use the {{fill bucket}}.','I drew a line in the wrong place. I use the {{eraser}}.','I want thin whiskers on my cat. I use the {{pencil}}.','I want thick green grass. I use the {{brush}}.'],1),
+  CH('C. True or false? Circle.',[['We choose a colour from the palette.',0],['The eraser adds colour.',1],['Undo takes back the last step.',0]],TF));
+ mo(14,'Shapes',
+  CN(['red-circle','blue-square','star'],'The <b>shape tool</b> draws neat shapes. Click the shape you want, then <b>drag</b> the mouse on the page. Let go when it is the right size.','The shape tool'),
+  BK(['circle','square','star','triangle']),
+  FP('B. Name the shape. Use the words in the box.',[['red-circle','a {{circle}}'],['blue-square','a {{square}}'],['star','a {{star}}'],['triangular-ruler','a {{triangle}}']],2),
+  WP('C. Count the shapes.',['Zain drew 3 circles and 2 squares. He drew {{5}} shapes.','Mina drew 4 stars. She rubbed out 1. Now there are {{3}} stars.']));
+ mo(15,'Plan a Picture',
+  BK(['Plan','shapes','colour','Save']),
+  CY('A. Steps to make a computer picture. Use the words in the box.',[['memo','{{Plan}} it on paper'],['blue-square','Draw the {{shapes}}'],['bucket','Fill in the {{colour}}'],['framed-picture','{{Save}} it with your name']]),
+  WR('B. Which tools will you use for your picture? Write two.',['______________________________']));
+ addPages(S,'Drawing on the computer',[
+  pg('Drawing Warm-up ★','Start here if this topic is new. Open a paint program together if you can.','Know some paint tools.',
+   CN(['artist-palette','paintbrush'],'In a paint program we draw with a <b>pencil</b> or <b>brush</b> and pick colours from the <b>palette</b>.','We can draw'),
+   CP('A. Is it a paint tool? Circle yes or no.',[['pencil','a pencil',0],['paintbrush','a brush',0],['bucket','a fill bucket',0],['sandwich','a sandwich',1]],YN),
+   MA('B. Match. Write the letter in the box.',['brush','eraser','palette'],['paints lines','rubs out','has colours']),
+   BK(['draw','colour']),
+   F('C. Use the words in the box.',['I {{draw}} with the pencil tool.','I pick a {{colour}} from the palette.'],1),
+   DR('D. Draw a sun with a circle.',60)),
+  pg('Drawing Challenge ★★★','Read each question on your own first. A grown-up can help.','Choose the best tool and reason about drawing steps.',
+   CH('A. Spot the mistake. True or false? Circle.',[['The fill bucket colours a whole closed space.',0],['The eraser draws thick lines.',1],['We drag the mouse to make a shape bigger.',0],['We must save a picture or we may lose it.',0],['The palette is where we type letters.',1]],TF),
+   CH('B. Which tool is best? Circle.',[['a neat round sun',['shape tool','eraser'],0],['colour the sea blue in one click',['fill bucket','pencil'],0],['rub out an extra leg on a cat',['eraser','brush'],0]]),
+   WR('C. Rehan used the fill bucket, but the whole page went red, not just the ball. Why? (Hint: was the circle closed?)',[L,L]),
+   WP('D. Work it out.',['A flower has 5 petals. Two flowers have {{10}} petals.','Nida drew 6 stars and used undo 2 times. Now there are {{4}} stars.'])),
+  pg('Topic Test: Drawing on the Computer (1)','A grown-up reads the instructions and marks the test out of 20.','Check paint tools.',
+   SC(20,10,16),
+   MA('1. Match the tool to its job. Write the letter in the box. (5 marks)',['pencil','brush','eraser','fill bucket','shape tool'],['thin lines','thick lines','rubs out','colours a whole space','draws neat shapes']),
+   CP('2. Is it a shape we can draw with the shape tool? Circle yes or no. (5 marks)',[['red-circle','circle',0],['blue-square','square',0],['star','star',0],['cookie','cookie',1],['spoon','spoon',1]],YN),
+   WR('Write the tool you like best. (no marks)',[L])),
+  pg('Topic Test: Drawing on the Computer (2)','Add up your marks from both pages.','Check the steps to make and save a picture.',
+   F('3. Number the steps: 1 to 4. (4 marks)',['Fill in the colours. {{3}}','Plan the picture on paper. {{1}}','Save it with your name. {{4}}','Draw the shapes. {{2}}']),
+   BK(['palette','undo','drag','save']),
+   F('4. Use the words in the box. (4 marks)',['We pick colours from the {{palette}}.','To take back a mistake we click {{undo}}.','To make a shape bigger we {{drag}} the mouse.','We {{save}} our picture so we can open it later.'],1),
+   CH('5. True or false? Circle. (2 marks)',[['The eraser adds colour.',1],['We draw with the mouse.',0]],TF),
+   HOW),
+  pg('Word Mat: Drawing on the Computer','Keep this mat next to the computer. Read the words together.','Know paint tools and drawing steps.',
+   CN(['pencil','paintbrush','bucket'],'<b>pencil</b>: thin lines · <b>brush</b>: thick lines · <b>fill bucket</b>: colours a whole space · <b>eraser</b>: rubs out','Paint tools'),
+   CN(['red-circle','blue-square','star'],'<b>shape tool</b>: click a shape, drag, let go · <b>undo</b>: takes back the last step','Shapes and mistakes'),
+   CY('Making a picture',[['memo','plan'],['blue-square','draw'],['artist-palette','colour'],['framed-picture','save']]),
+   BK(['paint program','tool','palette','colour','pencil','brush','eraser','fill bucket','shape','undo','save']),
+   DR('Draw a picture using three shapes.',120))]);
+
+ /* ---- Topic 6: Letters on the keyboard ---- */
+ mo(16,'Find the Letters',
+  CN(['keyboard','input-latin-letters'],'A keyboard has <b>26 letter keys</b>. They are not in ABC order. The top row starts <b>Q W E R T Y</b>. The keys show capital letters, but they type small letters.','Letter keys'),
+  F('B. Look at a keyboard. Fill in the missing letters.',['Top row: Q W {{E}} R T Y U I O {{P}}','Middle row: A S D {{F}} G H J K {{L}}','Bottom row: Z X C {{V}} B N {{M}}']),
+  CH('C. Which row is the letter in? Circle.',[['A',['top','middle','bottom'],1],['M',['top','middle','bottom'],2],['T',['top','middle','bottom'],0],['K',['top','middle','bottom'],1]]),
+  WP('D. Count.',['The top row has {{10}} letter keys.','The bottom row has {{7}} letter keys.']));
+ mo(17,'Type My Name',
+  CN(['identification-card','keyboard'],'To type your name: hold <b>shift</b> and press the first letter for a capital. Then find each small letter in turn. Look at the screen after each key.','Typing my name'),
+  WR('B. Write the letters of your name, one in each gap. Find each one on a keyboard.',['___  ___  ___  ___  ___  ___  ___  ___','My name has ______ letters.']),
+  F('C. Which keys do we press? Write the missing letters.',['To type "sun" we press s, {{u}}, n.','To type "cat" we press c, {{a}}, {{t}}.','To type "Ali" we hold shift and press {{a}}, then l, i.']),
+  WR('D. Type these names on a computer. Then write them here.',['Ammi or Abbu: ______________________','A friend: ______________________']),
+  DR('E. Draw a name card for your desk.',90));
+ mo(18,'Capital Letters',
+  CN(['keyboard','input-latin-letters'],'Hold the <b>shift</b> key down and press a letter to make a <b>capital letter</b>. Names and the first word of a sentence start with a capital.','Capitals with shift'),
+  CH('B. Capital or small? Circle.',[['A',0],['b',1],['M',0],['t',1],['R',0]],CS),
+  F('C. Write the capital letter.',['a → {{A}}','s → {{S}}','k → {{K}}','z → {{Z}}'],2),
+  CH('D. Does it need a capital letter? Circle yes or no.',[['the first letter of my name',0],['the first letter of Pakistan',0],['the middle letter of the word cat',1]],YN));
+ addPages(S,'Letters on the keyboard',[
+  pg('Keyboard Letters Warm-up ★','Start here if this topic is new. Sit at a keyboard together.','Find letters on a keyboard.',
+   CN(['keyboard'],'The <b>letter keys</b> are in three rows. The <b>space bar</b> is under them.','Letter keys'),
+   CH('A. Is it a letter key? Circle yes or no.',[['B',0],['space bar',1],['S',0],['enter',1]],YN),
+   WR('B. Find these letters on a keyboard. Tick each one you find: A  M  S  T  P',['I found ______ letters.']),
+   BK(['shift','letters']),
+   F('C. Use the words in the box.',['A keyboard has many {{letters}}.','For a capital letter I hold {{shift}}.'],1),
+   DR('D. Draw a key with the first letter of your name.',90)),
+  pg('Keyboard Letters Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about letter keys and capitals.',
+   CH('A. Spot the mistake. True or false? Circle.',[['The letter keys are in ABC order.',1],['There are 26 letter keys.',0],['Q is in the top row.',0],['Shift makes a small letter.',1],['Z is in the bottom row.',0]],TF),
+   F('B. Fix the typing. Write it the right way.',['"karachi" should be {{Karachi}}.','"sara" should be {{Sara}}.','"lahore" should be {{Lahore}}.']),
+   WR('C. Imran typed "IMRAN" with every letter a capital. Which key did he keep holding? How can he fix it?',[L,L]),
+   WP('D. Work it out.',['"Bilal" has {{5}} letters, so we press {{5}} letter keys.','"Dua" needs shift {{1}} time.','"red" and "sun" have {{6}} letters in all.'])),
+  pg('Topic Test: Letters on the Keyboard (1)','A grown-up reads the instructions and marks the test out of 20.','Check letter rows.',
+   SC(20,10,16),
+   F('1. Fill in the missing letters. (6 marks)',['Q W E {{R}} T {{Y}}','A {{S}} D F G {{H}}','Z X {{C}} V B {{N}}']),
+   CH('2. Which row is the letter in? Circle. (4 marks)',[['P',['top','middle','bottom'],0],['G',['top','middle','bottom'],1],['B',['top','middle','bottom'],2],['W',['top','middle','bottom'],0]]),
+   WR('Which letter was easiest to find? (no marks)',[L])),
+  pg('Topic Test: Letters on the Keyboard (2)','Add up your marks from both pages.','Check capitals and the shift key.',
+   CH('3. Capital or small? Circle. (4 marks)',[['D',0],['e',1],['h',1],['N',0]],CS),
+   F('4. Write the capital letter. (4 marks)',['m → {{M}}','f → {{F}}','j → {{J}}','u → {{U}}'],2),
+   CH('5. Circle the answer. (2 marks)',[['To make a capital letter we hold ...',['shift','enter'],0],['A keyboard has ... letter keys.',['26','10'],0]]),
+   HOW),
+  pg('Word Mat: Letters on the Keyboard','Keep this mat next to the computer. Read the words together.','Know the letter rows and capitals.',
+   NO('<b>Top row</b>: Q W E R T Y U I O P<br><b>Middle row</b>: A S D F G H J K L<br><b>Bottom row</b>: Z X C V B N M'),
+   CN(['keyboard','input-latin-letters'],'Hold <b>shift</b> + a letter = a <b>capital letter</b>. Names and the first word of a sentence start with a capital.','Capitals'),
+   CN(['identification-card'],'shift + first letter · then small letters · check the screen','Typing my name'),
+   BK(['keyboard','key','letter','row','capital','small','shift','space bar','type','name']),
+   DR('Draw three keys with the letters of a short word.',120))]);
+
+ /* ---- Topic 7: Caring for computers ---- */
+ mo(19,'Good Care',
+  CN(['soap','laptop'],'Computers cost a lot and can break easily. Wash and dry your hands, keep food and drinks away, type gently and put a cover on to keep the dust off.','Look after computers'),
+  CP('B. Good care or bad care? Circle.',[['cup-with-straw','juice next to the keyboard',1],['soap','washing hands first',0],['sandwich','eating over the laptop',1],['hand-with-fingers-splayed','gentle typing',0],['hammer','banging the keys',1]],GC),
+  WR('C. Write one way you look after a computer.',[L]));
+ mo(20,'Why?',
+  CN(['droplet','cookie','sponge'],'Water and juice can stop a computer working. Crumbs get stuck under the keys. Dust makes it dirty. A soft dry cloth cleans the screen.','Why we take care'),
+  MA('B. Match the problem to what we do. Write the letter in the box.',['crumbs in the keys','a dusty screen','a spilled drink','a heavy laptop'],['no eating at the computer','wipe with a soft dry cloth','tell a grown-up at once','carry it with two hands']),
+  CH('C. Circle the answer.',[['We clean the screen with a ...',['soft dry cloth','wet sponge'],0],['If a drink spills we ...',['tell a grown-up','hide it'],0],['We carry a laptop with ...',['two hands','one finger'],0]]));
+ mo(21,'Computer Rules',
+  CN(['desktop-computer','check-mark-button'],'Rules keep us and the computers safe: <b>ask first, clean hands, no food or drinks, gentle hands, switch off properly</b>.','Computer room rules'),
+  BK(['ask','hands','food','gentle','cover']),
+  F('B. Use the words in the box.',['I {{ask}} a grown-up first.','I wash my {{hands}}.','No {{food}} near the computer.','I am {{gentle}} with the keys.','I put the {{cover}} on at the end.'],1),
+  CP("C. Do or don't? Circle.",[['raised-hand','ask before you start',0],['pizza','eat pizza at the keyboard',1],['broom','keep the room tidy',0]],DD),
+  DR('D. Draw a sign for the computer room.',55));
+ addPages(S,'Caring for computers',[
+  pg('Computer Care Warm-up ★','Start here if this topic is new. Look at a computer or tablet at home together.','Know simple ways to care for a computer.',
+   CN(['soap','laptop'],'<b>Clean hands</b>. <b>No food or drinks</b>. <b>Gentle hands</b>.','Three care rules'),
+   CP('A. Good care or bad care? Circle.',[['soap','clean hands',0],['cup-with-straw','a drink by the keyboard',1],['hand-with-fingers-splayed','soft taps on the keys',0]],GC),
+   MA('B. Match. Write the letter in the box.',['soap','soft cloth','cover'],['washes hands','cleans the screen','keeps dust off']),
+   BK(['clean','away']),
+   F('C. Use the words in the box.',['My hands are {{clean}}.','Drinks stay {{away}} from the computer.'],1),
+   DR('D. Draw clean hands.',100)),
+  pg('Computer Care Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why care rules matter.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Crumbs can get stuck under the keys.',0],['We clean the screen with a wet sponge.',1],['A cover keeps dust off.',0],['If something spills we tell a grown-up.',0]],TF),
+   CH('B. What should they do? Circle.',[['Taha\'s hands are sticky from a mango.',['wash and dry them','use the computer anyway'],0],['The laptop is on the edge of the table.',['push it to the middle','leave it there'],0],['The screen is dusty.',['wipe with a soft dry cloth','pour water on it'],0]]),
+   WR('C. Why should we not carry a laptop with one hand? Write a reason.',[L]),
+   WP('D. Work it out.',['The lab has 8 computers. 2 need a new mouse. {{6}} are fine.','We clean 3 keyboards on Monday and 4 on Tuesday. That is {{7}} keyboards.'])),
+  pg('Topic Test: Caring for Computers (1)','A grown-up reads the instructions and marks the test out of 20.','Check good and bad care.',
+   SC(20,10,16),
+   CP('1. Good care or bad care? Circle. (6 marks)',[['soap','washing hands first',0],['cup-with-straw','juice by the keyboard',1],['hammer','banging the keys',1],['sponge','wiping with a soft dry cloth',0],['cookie','eating biscuits at the computer',1],['laptop','carrying it with two hands',0]],GC),
+   CH('2. Circle the answer. (4 marks)',[['Crumbs can get stuck under the ...',['keys','chair'],0],['A cover keeps off the ...',['dust','light'],0],['Water can make a computer ...',['stop working','go faster'],0],['If it spills we tell a ...',['grown-up','friend only'],0]]),
+   WR('Write your best care rule. (no marks)',[L])),
+  pg('Topic Test: Caring for Computers (2)','Add up your marks from both pages.','Check why we care for computers.',
+   MA('3. Match the problem to what we do. Write the letter in the box. (4 marks)',['sticky hands','a dusty screen','a spilled drink','a heavy laptop'],['wash and dry them','wipe with a soft dry cloth','tell a grown-up','carry with two hands']),
+   BK(['gentle','food','cover','ask']),
+   F('4. Use the words in the box. (4 marks)',['We {{ask}} before we use a computer.','No {{food}} or drinks near it.','We type with {{gentle}} hands.','We put a {{cover}} on at the end.'],1),
+   CH('5. True or false? Circle. (2 marks)',[['Computers can break easily.',0],['Dust is good for a computer.',1]],TF),
+   HOW),
+  pg('Word Mat: Caring for Computers','Keep this mat next to the computer. Read the words together.','Know how and why we care for computers.',
+   CN(['soap','hand-with-fingers-splayed'],'clean, dry hands · gentle typing · two hands to carry','Kind hands'),
+   CN(['cup-with-straw','cookie','prohibited'],'no food or drinks: crumbs stick in keys, water can break it','Keep away'),
+   CN(['sponge','broom'],'soft dry cloth for the screen · a cover for the dust · a tidy room','Keep it clean'),
+   BK(['care','clean','gentle','dust','cover','crumbs','spill','cloth','rules','grown-up']),
+   DR('Draw a “Clean hands only” sign.',120))]);
+
+ /* ---- Topic 8: Devices around us ---- */
+ mo(22,'Which Device?',
+  CN(['mobile-phone','laptop','television','printer'],'A <b>device</b> is a machine that helps us do a job. <b>Digital devices</b> have a computer inside.','Devices'),
+  BK(['phone','printer','TV','camera']),
+  FP('B. Name the device. Use the words in the box.',[['mobile-phone','a mobile {{phone}}'],['printer','a {{printer}}'],['television','a {{TV}}'],['camera','a {{camera}}']],2),
+  CH('C. Which device would you use? Circle.',[['to take a photo',['camera','printer'],0],['to call Nana',['mobile phone','TV'],0],['to print a picture',['printer','radio'],0]]));
+ mo(23,'Digital or Not?',
+  CN(['laptop','pencil'],'<b>Digital</b> devices need electricity or a battery and have a computer inside. A pencil or a book is <b>not digital</b>.','Digital or not digital'),
+  CP('B. Digital or not digital? Circle.',[['mobile-phone','a mobile phone',0],['teddy-bear','a teddy bear',1],['television','a smart TV',0],['kite','a kite',1],['camera','a digital camera',0],['spoon','a spoon',1]],DG));
+ mo(24,'My Favourite Device',
+  WP('Count the devices.',['A family has 2 phones, 1 TV and 1 laptop. They have {{4}} devices.','There are 5 tablets in class. 3 are charging. {{2}} are not charging.']),
+  SO('Sort the things.',DG,['tablet','crayon','printer','ball'],[0,1,0,1]));
+ addPages(S,'Devices around us',[
+  pg('Devices Warm-up ★','Start here if this topic is new. Point to devices at home as you read.','Name some digital devices.',
+   CN(['mobile-phone','television','laptop'],'A <b>phone</b>, a <b>TV</b> and a <b>laptop</b> are digital devices.','Devices at home'),
+   CP('A. Is it a digital device? Circle yes or no.',[['mobile-phone','a phone',0],['red-apple','an apple',1],['laptop','a laptop',0],['teddy-bear','a teddy bear',1]],YN),
+   MA('B. Match. Write the letter in the box.',['phone','TV','camera'],['make a call','watch a cartoon','take a photo']),
+   BK(['screen','battery']),
+   F('C. Use the words in the box.',['A tablet has a {{screen}}.','A phone needs a {{battery}}.'],1),
+   DR('D. Draw a device in your home.',80)),
+  pg('Devices Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about digital devices and their jobs.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A printer puts our work on paper.',0],['A book is a digital device.',1],['A smart TV has a computer inside.',0],['A kite needs a battery.',1],['A camera can take photos.',0]],TF),
+   CH('B. Odd one out. Circle it.',[['',['phone','tablet','pencil'],2],['',['laptop','ball','printer'],1],['',['TV','camera','spoon'],2]]),
+   WR('C. The tablet will not switch on. What might be wrong? What can you do?',[L,L]),
+   WP('D. Work it out.',['A printer prints 2 pages for each child. 4 children need {{8}} pages.','Our house has 3 phones and 2 TVs. That is {{5}} devices.'])),
+  pg('Topic Test: Devices Around Us (1)','A grown-up reads the instructions and marks the test out of 20.','Check device names and jobs.',
+   SC(20,10,16),
+   MA('1. Match the device to its job. Write the letter in the box. (5 marks)',['mobile phone','printer','camera','TV','laptop'],['make calls','print on paper','take photos','watch programmes','type and learn']),
+   CP('2. Digital or not digital? Circle. (5 marks)',[['television','a smart TV',0],['pencil','a pencil',1],['camera','a camera',0],['books','a book',1],['laptop','a laptop',0]],DG),
+   WR('Which device do you use most? (no marks)',[L])),
+  pg('Topic Test: Devices Around Us (2)','Add up your marks from both pages.','Check digital devices.',
+   SO('3. Sort the things. (6 marks)',DG,['tablet','crayon','printer','chair','phone','ball'],[0,1,0,1,0,1]),
+   BK(['device','battery']),
+   F('4. Use the words in the box. (2 marks)',['A machine that helps us do a job is a {{device}}.','A phone needs its {{battery}} charged.'],1),
+   CH('5. Circle the answer. (2 marks)',[['To take a photo we use a ...',['camera','printer'],0],['Digital devices have a ... inside.',['computer','teddy'],0]]),
+   HOW),
+  pg('Word Mat: Devices Around Us','Keep this mat on the table. Read the words together.','Know digital devices and their jobs.',
+   CN(['mobile-phone','laptop','television'],'<b>phone</b>: calls and messages · <b>laptop</b>: type and learn · <b>TV</b>: watch programmes','Devices and jobs'),
+   CN(['printer','camera','battery'],'<b>printer</b>: puts work on paper · <b>camera</b>: takes photos · a <b>battery</b> gives power','More devices'),
+   CN(['pencil','books','teddy-bear'],'pencil · book · ball · chair · teddy bear: no computer inside','Not digital'),
+   BK(['device','digital','screen','battery','charge','phone','tablet','printer','camera','laptop']),
+   DR('Draw your favourite device and label it.',120))]);
+});

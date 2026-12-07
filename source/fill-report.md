@@ -623,19 +623,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p79 0.54 Cyberbullying and kindness / Kindness Maths
 - p80 0.42 Cyberbullying and kindness / My Kindness Pledge
 
-## g1-computer (68 pages)
-- p13 0.25 Drawing on the computer / Paint Tools
-- p14 0.15 Drawing on the computer / Shapes
-- p15 0.36 Drawing on the computer / Plan a Picture
-- p16 0.14 Letters on the keyboard / Find the Letters
-- p17 0.04 Letters on the keyboard / Type My Name
-- p18 0.05 Letters on the keyboard / Capital Letters
-- p19 0.20 Caring for computers / Good Care
-- p20 0.19 Caring for computers / Why?
-- p21 0.09 Caring for computers / Computer Rules
-- p22 0.25 Devices around us / Which Device?
-- p23 0.20 Devices around us / Digital or Not?
-- p24 0.36 Devices around us / My Favourite Device
+## g1-computer (61 pages)
 - p25 0.19 Instructions in order / Right Order
 - p26 0.12 Instructions in order / Robot Moves
 - p27 0.15 Instructions in order / Give Instructions
@@ -692,6 +680,11 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p78 0.30 Coding with arrows / Code Words
 - p79 0.35 Coding with arrows / Robot Sums
 - p80 0.44 Coding with arrows / My Robot Game
+- p118 0.62 Letters on the keyboard / Topic Test: Letters on the Keyboard (1)
+- p119 0.63 Letters on the keyboard / Topic Test: Letters on the Keyboard (2)
+- p120 0.69 Letters on the keyboard / Word Mat: Letters on the Keyboard
+- p125 0.67 Caring for computers / Word Mat: Caring for Computers
+- p130 0.74 Devices around us / Word Mat: Devices Around Us
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

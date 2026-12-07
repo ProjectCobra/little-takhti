@@ -5961,3 +5961,185 @@ DEPTH.push(({addPages})=>{const S='g3-geography';
    BK(['atlas','map','key','scale','index','grid','compass rose','equator','continent','hemisphere']),
    DR('Draw a treasure map with a key and a compass rose.',60))]);
 });
+
+/* D117: Grade 3 ICT topics 1 to 4 (Hardware and software; Typing and documents; The internet; Making slides).
+   Old pages p1 to p12 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now and one thing to practise.',['I can ______________________________.','I will practise ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const HS=['hardware','software'],GN=['good','not good'];
+
+ /* ---- Topic 1: Hardware and software ---- */
+ mo(1,'Hardware or Software?',
+  CN(['keyboard','desktop-computer','gear'],'<b>Hardware</b> is every part of a computer we can <b>touch</b>: the screen, keyboard, mouse and the parts inside the case. <b>Software</b> is the <b>programs</b>: sets of instructions that tell the hardware what to do. Hardware without software cannot do any work.','Two parts of a computer'),
+  CP('B. Hardware or software? Circle.',[['printer','a printer',0],['artist-palette','a drawing app',1],['computer-mouse','a mouse',0],['globe-with-meridians','a web browser',1]],HS));
+ mo(2,'What Is It?',
+  CN(['brain','gear','desktop-computer'],'Inside the computer is the <b>CPU</b> (processor). It follows the instructions, so it is called the <b>brain</b> of the computer. <b>Memory</b> holds what the computer is working on right now. The <b>operating system</b> is the main software that runs the computer and lets us open other programs.','Inside a computer'),
+  CH('B. Circle the right answer.',[['The brain of the computer is the',['CPU','monitor'],0],['Windows is an example of',['an operating system','a printer'],0],['A phone often runs',['Android','a scanner'],0]]),
+  MA('C. Match. Write the letter in the box.',['CPU','memory','operating system'],['follows the instructions','holds the work in use now','runs the whole computer']));
+ mo(3,'Computer Jobs',
+  CN(['memo','film-projector','artist-palette'],'Each <b>program</b> is made for a job. A <b>word processor</b> is for writing, a <b>presentation program</b> is for slides, a <b>spreadsheet</b> is for tables of numbers, and a <b>web browser</b> is for visiting websites.','The right program for the job'),
+  BK(['word processor','spreadsheet','web browser','paint program','presentation program']),
+  F('B. Which program would you use? Use the box.',['Saad wants to type a story about his holiday. {{word processor}}','Zara wants to add up the marks of her class in a table. {{spreadsheet}}','Omar wants to find facts about Mount K2. {{web browser}}','Hira wants to show her project to the class on a big screen. {{presentation program}}','Bilal wants to draw a poster of a parrot. {{paint program}}']));
+ addPages(S,'Hardware and software',[
+  pg('Hardware and Software Warm-up ★','Start here if this topic is new. Touch the parts of a real computer together.','Tell hardware from software.',
+   CN(['keyboard','artist-palette'],'<b>Hardware</b>: parts we can <b>touch</b>. <b>Software</b>: programs that tell the computer what to do. We <b>see</b> software on the screen but we cannot touch it.','Touch it or not?'),
+   FP('A. Name the hardware. Use the box.',[['keyboard','a {{keyboard}}'],['computer-mouse','a {{mouse}}'],['printer','a {{printer}}'],['desktop-computer','a {{monitor}}']],2),
+   BK(['keyboard','mouse','printer','monitor']),
+   CP('B. Hardware or software? Circle.',[['speaker-high-volume','speakers',0],['video-game','a game app',1],['headphone','headphones',0],['memo','a writing program',1]],HS)),
+  pg('Hardware and Software Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about hardware, software and the operating system.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Bilal says: "A web browser is hardware because it is on the screen."',1],['Sana says: "The CPU follows the instructions in a program."',0],['Omar says: "A computer can work with no operating system."',1],['Hira says: "A tablet is hardware and its apps are software."',0]],YN),
+   CH('B. Odd one out. Circle the one that is different.',[['',['keyboard','spreadsheet','mouse'],1],['',['web browser','paint program','printer'],2]]),
+   WR('C. A touchscreen tablet has no keyboard or mouse. How do we give it instructions?',[L,L]),
+   WR('D. A printer is switched on but nothing prints. Is the problem with hardware or software? Give one idea for each.',['Hardware idea: ______________________________','Software idea: ______________________________'])),
+  pg('Topic Test: Hardware and Software (1)','A grown-up reads the instructions and marks the test out of 25.','Check hardware and software.',
+   SC(25,13,20),
+   SO('1. Hardware or software? Sort. (8 marks)',['hardware','software'],['monitor','spreadsheet','scanner','game app','CPU','web browser','microphone','operating system'],[0,1,0,1,0,1,0,1]),
+   MA('2. Match the word to its meaning. (4 marks)',['hardware','software','CPU','operating system'],['parts we can touch','programs with instructions','the brain of the computer','main software that runs it all']),
+   WR('3. Explain why a computer needs software. Give two reasons. (4 marks)',[L,L])),
+  pg('Topic Test: Hardware and Software (2)','Add up your marks from both pages.','Check programs and their jobs.',
+   BK(['word processor','spreadsheet','web browser','presentation program']),
+   F('4. Which program? Use the box. (4 marks)',['To write a letter: {{word processor}}','To make a table of numbers: {{spreadsheet}}','To visit a website: {{web browser}}','To make slides for a talk: {{presentation program}}']),
+   CH('5. True or false? Circle. (4 marks)',[['Android is an operating system.',0],['Memory holds the work the computer is using now.',0],['A mouse is software.',1],['An app is a program.',0]],TF),
+   WP('6. Work it out. (1 mark)',['A school buys 3 boxes of 5 keyboards. That is {{15}} keyboards.']),
+   HOW),
+  pg('Word Mat: Hardware and Software','Keep this mat next to the computer. Read the words together.','Know words for hardware, software and programs.',
+   CN(['keyboard','computer-mouse','printer'],'<b>hardware</b>: parts we can touch · monitor · keyboard · mouse · printer · speakers · CPU · memory','Hardware'),
+   CN(['gear','memo','globe-with-meridians'],'<b>software</b>: programs with instructions · operating system · app · word processor · spreadsheet · web browser','Software'),
+   CY('How it works',[['writing-hand','you give an instruction'],['gear','software tells the hardware'],['brain','the CPU does it'],['desktop-computer','you see the result']]),
+   BK(['hardware','software','program','app','CPU','memory','operating system','word processor','spreadsheet','web browser','presentation','device']))]);
+
+ /* ---- Topic 2: Typing and documents ---- */
+ mo(4,'Word Processor Words',
+  CN(['memo','writing-hand','keyboard'],'A <b>word processor</b> lets us type, change and <b>format</b> text. Formatting changes how words look: <b>bold</b>, <i>italic</i>, <u>underline</u>, the <b>font</b>, the <b>size</b> and the <b>colour</b>. We <b>select</b> (highlight) the words first, then choose the format.','Formatting text'),
+  CH('B. Which button? Circle.',[['To make a heading stand out',['bold','undo'],0],['To make letters bigger',['font size','italic'],0],['To fix a mistake I just made',['undo','underline'],0]]),
+  F('C. Number the steps to make a word bold: 1 to 3.',['Click the B button. {{3}}','Find the word. {{1}}','Select the word with the mouse. {{2}}']));
+ mo(5,'Keyboard Shortcuts',
+  CN(['keyboard','sparkles'],'A <b>shortcut</b> is a quick way to give an instruction. Hold down <b>Ctrl</b> and press one letter. To move text: <b>cut</b> it (Ctrl + X), then <b>paste</b> it in the new place. To copy text: <b>copy</b> it (Ctrl + C), then <b>paste</b> it.','Shortcuts save time'),
+  MA('B. Match the shortcut to its job. Write the letter.',['Ctrl + X','Ctrl + B','Ctrl + A','Ctrl + P'],['cuts','makes text bold','selects all','prints']),
+  F('C. Number the steps to move a sentence: 1 to 4.',['Click where the sentence should go. {{3}}','Select the sentence. {{1}}','Press Ctrl + V. {{4}}','Press Ctrl + X. {{2}}']));
+ mo(6,'Home Row',
+  CN(['keyboard','hand-with-fingers-splayed'],'Good typists keep their fingers on the <b>home row</b> and do not look at the keys. The small <b>bumps</b> on F and J help us find the home row without looking. Our <b>thumbs</b> rest on the <b>space bar</b>.','Touch typing'),
+  MA('B. Match the key to its job. Write the letter.',['Shift','Backspace','Enter','Caps Lock','Space bar'],['makes one capital letter','deletes the letter to the left','starts a new line','turns all capitals on or off','puts a gap between words']),
+  CH('C. True or false? Circle.',[['We should sit up straight when we type.',0],['Good typists look at every key.',1],['Both thumbs rest on the space bar.',0]],TF));
+ addPages(S,'Typing and documents',[
+  pg('Typing Warm-up ★','Start here if this topic is new. Find each key on a real keyboard.','Know the main keys and simple formatting.',
+   CN(['keyboard','memo'],'We type on the <b>keyboard</b>. The <b>space bar</b> makes a gap, <b>Enter</b> starts a new line and <b>Backspace</b> rubs out a mistake.','Main keys'),
+   BK(['space bar','Enter','Backspace','Shift']),
+   F('A. Which key? Use the box.',['To make a gap between words: {{space bar}}','To start a new line: {{Enter}}','To rub out the last letter: {{Backspace}}','To type a capital letter: {{Shift}}']),
+   CH('B. Circle.',[['B makes text',['bold','small'],0],['I makes text',['italic','red'],0],['U makes text',['underlined','bigger'],0]]),
+   F('C. Fill in the home row keys.',['Left hand: {{A}} {{S}} {{D}} {{F}}','Right hand: {{J}} {{K}} {{L}} {{;}}'],1),
+   DR('D. Draw your hands on the home row. Label F and J.',70)),
+  pg('Typing Challenge ★★★','Read each question on your own first. A grown-up can help.','Edit text with shortcuts and reason about formatting.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "Ctrl + V copies text."',1],['Zara says: "Ctrl + Z undoes my last action."',0],['Saad says: "I must select text before I make it bold."',0],['Sana says: "Cut leaves the text in both places."',1]],YN),
+   WR('B. Fix the capital letters and full stops. Write the sentences again.',['my name is hira i live in lahore','______________________________________________','we went to the beach on sunday','______________________________________________']),
+   CH('C. Which is easier to read? Circle.',[['A title in',['size 28 bold','size 8 italic'],0],['A story in',['one clear font','five different fonts'],0]]),
+   WR('D. Write the steps to copy a picture from one page to another.',[L]),
+   WP('E. Work it out.',['Bilal types 12 words in a minute. In 5 minutes he types {{60}} words.'])),
+  pg('Topic Test: Typing and Documents (1)','A grown-up reads the instructions and marks the test out of 25.','Check keys and shortcuts.',
+   SC(25,13,20),
+   MA('1. Match the shortcut to its job. (6 marks)',['Ctrl + C','Ctrl + V','Ctrl + X','Ctrl + S','Ctrl + Z','Ctrl + B'],['copies','pastes','cuts','saves','undoes','makes text bold']),
+   MA('2. Match the key to its job. (4 marks)',['Shift','Enter','Backspace','Space bar'],['types a capital letter','starts a new line','deletes to the left','makes a gap']),
+   F('3. Fill in. (2 marks)',['The bump keys are {{F}} and {{J}}.'],1),
+   WR('4. Write one tip for good typing and say why it helps. (3 marks)',[L,L])),
+  pg('Topic Test: Typing and Documents (2)','Add up your marks from both pages.','Check formatting and good typing habits.',
+   BK(['bold','italic','underline','font','select']),
+   F('5. Use the words in the box. (5 marks)',['First I {{select}} the words I want to change.','{{bold}} makes letters thick.','{{italic}} makes letters slant.','{{underline}} draws a line under words.','The {{font}} is the style of the letters.']),
+   CH('6. True or false? Circle. (3 marks)',[['Good typists look at every key.',1],['Our thumbs rest on the space bar.',0],['Caps Lock makes only one capital letter.',1]],TF),
+   WP('7. Work it out. (2 marks)',['A story has 3 pages with 40 words on each. It has {{120}} words.','Hira typed 50 words and deleted 9. {{41}} words are left.']),
+   HOW),
+  pg('Word Mat: Typing and Documents','Keep this mat next to the keyboard. Read the words together.','Know words for typing, shortcuts and formatting.',
+   CN(['keyboard','hand-with-fingers-splayed'],'<b>home row</b>: A S D F · J K L ; · bumps on <b>F</b> and <b>J</b> · thumbs on the <b>space bar</b>','Touch typing'),
+   CN(['sparkles','keyboard'],'<b>Ctrl + C</b> copy · <b>Ctrl + X</b> cut · <b>Ctrl + V</b> paste · <b>Ctrl + Z</b> undo · <b>Ctrl + S</b> save · <b>Ctrl + A</b> select all · <b>Ctrl + P</b> print','Shortcuts'),
+   CN(['memo','artist-palette'],'<b>bold</b> · <i>italic</i> · <u>underline</u> · <b>font</b> · <b>size</b> · <b>colour</b> · <b>align</b>: left, centre, right','Formatting'),
+   CY('Move text',[['writing-hand','select'],['keyboard','Ctrl + X'],['computer-mouse','click the new place'],['check-mark-button','Ctrl + V']]),
+   BK(['word processor','document','type','select','format','bold','italic','underline','font','cut','copy','paste','undo','Shift','Enter','Backspace']))]);
+
+ /* ---- Topic 3: The internet ---- */
+ mo(7,'Internet Words',
+  CN(['globe-with-meridians','link','magnifying-glass-tilted-left'],'The <b>internet</b> joins millions of computers around the world. We use a <b>web browser</b> to visit <b>websites</b>. Each website has an <b>address</b>, like www.example.pk. A <b>search engine</b> helps us find websites when we type <b>key words</b>.','Using the internet'),
+  CH('B. Circle the best key words to search for each question.',[['How tall is K2?',['K2 height','I want to know things'],0],['What do pandas eat?',['panda food','animals'],0],['When does the Lahore zoo open?',['Lahore zoo opening times','zoo'],0]]),
+  F('C. Fill in.',['To visit a website we open a {{web browser}}.','A message sent over the internet is an {{email}}.','Clicking a {{link}} takes us to another page.'],1));
+ mo(8,'Strong Passwords',
+  CN(['locked-with-key','key','shield'],'A <b>password</b> keeps our accounts safe. A <b>strong</b> password is long and mixes <b>capital letters</b>, <b>small letters</b>, <b>numbers</b> and <b>symbols</b>. It is not our name or birthday. We keep it secret and only share it with our parents.','Strong passwords'),
+  CH('B. Strong or weak? Circle.',[['sana2017',['strong','weak'],1],['Red!Kite48Sun',['strong','weak'],0],['abcdef',['strong','weak'],1],['Green7Parrot#',['strong','weak'],0]]),
+  WR('C. Make up a strong password for a pretend game. Do not use your real one.',[L]));
+ mo(9,'Being Kind Online',
+  CN(['speech-balloon','handshake','check-mark-button'],'Behind every screen is a <b>real person</b>. We write messages that are <b>kind</b>, and we think before we post. Not everything online is true, so we <b>check</b> facts on a trusted site or with a grown-up. Copying someone else\'s work and saying it is ours is not fair.','Good digital citizens'),
+  CH('B. Kind or unkind? Circle.',[['Writing "Well done!" on a friend\'s picture',['kind','unkind'],0],['Sharing a funny photo of a friend without asking',['kind','unkind'],1],['Leaving someone out of a group chat on purpose',['kind','unkind'],1],['Telling a grown-up when someone is being bullied',['kind','unkind'],0]]),
+  WR('C. Someone posts an unkind comment about your friend. What should you do?',[L,L]));
+ addPages(S,'The internet',[
+  pg('Internet Warm-up ★','Start here if this topic is new. Open a children\'s learning website with a grown-up.','Know simple internet words and safe habits.',
+   CN(['globe-with-meridians','desktop-computer'],'The <b>internet</b> links computers all over the world. We use a <b>web browser</b> to look at <b>websites</b>.','The internet'),
+   BK(['website','browser','search','password']),
+   F('A. Use the words in the box.',['We open a {{browser}} to go online.','A {{website}} has pages we can read.','We {{search}} to find information.','A {{password}} keeps our account safe.']),
+   CH('B. Safe or not safe? Circle.',[['Using a site my teacher gave me',['safe','not safe'],0],['Telling a stranger my password',['safe','not safe'],1],['Asking a grown-up before I download',['safe','not safe'],0]]),
+   DR('D. Draw a website you would like to make. Give it a title.',100)),
+  pg('Internet Challenge ★★★','Read each question on your own first. A grown-up can help.','Search well, judge websites and make safe choices.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Saad says: "If it is on the internet, it must be true."',1],['Hira says: "I can check a fact on two trusted sites."',0],['Bilal says: "Hira123 is a strong password."',1],['Zara says: "I should ask before I use someone else\'s picture."',0]],YN),
+   WR('B. Write good key words to search for each question.',['What is the capital of Turkey? ______________________','How many legs does a spider have? ______________________','Which is the longest river in Pakistan? ______________________']),
+   CH('C. A website says "Eat sweets every meal to grow tall!" Is this a trusted fact?',[['',['yes','no, check it with a grown-up'],1]]),
+   WR('D. Explain the difference between the internet and a website.',[L,L]),
+   WP('E. Work it out.',['A search finds 8 pages. Omar reads 3 in the morning and 4 after lunch. {{1}} page is left.'])),
+  pg('Topic Test: The Internet (1)','A grown-up reads the instructions and marks the test out of 25.','Check internet words.',
+   SC(25,13,20),
+   MA('1. Match the word to its meaning. (6 marks)',['internet','web browser','website','search engine','link','email'],['computers joined all over the world','a program to visit websites','pages about one thing','helps us find websites','takes us to another page','a message sent online']),
+   CH('2. Strong or weak password? Circle. (5 marks)',[['omar',['strong','weak'],1],['Blue9Mango!',['strong','weak'],0],['123456',['strong','weak'],1],['Moon#Star52',['strong','weak'],0],['RAIN',['strong','weak'],1]]),
+   WR('3. Write two rules for using the internet well. (4 marks)',[L,L])),
+  pg('Topic Test: The Internet (2)','Add up your marks from both pages.','Check searching and being kind online.',
+   CH('4. Circle the better key words. (3 marks)',[['What do camels eat?',['camel food','tell me about animals please'],0],['How hot is the Sun?',['Sun temperature','sky'],0],['Where is Mohenjo-daro?',['Mohenjo-daro location','old places'],0]]),
+   CH('5. True or false? Circle. (5 marks)',[['Everything online is true.',1],['We should be kind in messages.',0],['A strong password mixes letters, numbers and symbols.',0],['We can copy any work and say it is ours.',1],['If something online upsets us, we tell a grown-up.',0]],TF),
+   WP('6. Work it out. (2 marks)',['Sana sends 4 emails a day for 5 days. She sends {{20}} emails.','A page has 15 links. Zara clicks 6. {{9}} links are left.']),
+   HOW),
+  pg('Word Mat: The Internet','Keep this mat next to the screen. Read the words together.','Know internet words and safe, kind habits.',
+   CN(['globe-with-meridians','link'],'<b>internet</b> · <b>web browser</b> · <b>website</b> · <b>web page</b> · <b>web address</b> · <b>link</b> · <b>search engine</b> · <b>key words</b> · <b>email</b>','Internet words'),
+   CN(['locked-with-key','key'],'Long · capital and small letters · numbers · symbols like ! # $ · not your name · keep it secret','A strong password'),
+   CY('Search well',[['memo','think of key words'],['magnifying-glass-tilted-left','search'],['eyes','read the results'],['check-mark-button','check on a trusted site']]),
+   CN(['speech-balloon','handshake','raised-hand'],'Be kind · think before you post · ask before you share a photo · tell a grown-up if something is wrong','Good digital citizen')
+   )]);
+
+ /* ---- Topic 4: Making slides ---- */
+ mo(10,'Slide Words',
+  CN(['film-projector','framed-picture','sparkles'],'A <b>presentation</b> is a set of <b>slides</b> we show to an audience. Each slide can have a <b>title</b>, <b>text</b> and <b>images</b>. A <b>transition</b> is how one slide changes to the next. An <b>animation</b> makes one thing on a slide move. The <b>slide show</b> button shows the slides full screen.','Presentations'),
+  F('B. Fill in.',['The people who watch a presentation are the {{audience}}.','A picture on a slide is an {{image}}.','Making one word fly in is an {{animation}}.','Slide 1 usually shows the {{title}} and our name.'],1),
+  CH('C. Transition or animation? Circle.',[['The whole slide fades into the next slide.',['transition','animation'],0],['Only the picture of a bird flies in.',['transition','animation'],1]]));
+ mo(11,'Good Slides',
+  CN(['film-projector','eyes','thumbs-up'],'A good slide is <b>easy to read</b> from the back of the room. Use <b>big text</b>, <b>short points</b> instead of long sentences, a picture that <b>matches</b>, and colours that are easy to see together, like dark text on a light background.','Making good slides'),
+  CP('B. Good or not good? Circle.',[['eyes','yellow text on a white background',1],['framed-picture','a picture of a lion on a slide about lions',0],['memo','short points with bullets',0],['sparkles','an animation on every word',1]],GN),
+  WR('C. This slide has too many words. Write it as three short points.',['"Pakistan has many beautiful places like the mountains in the north where K2 is and the deserts in Sindh and the sea in Karachi."','1. __________________ 2. __________________ 3. __________________']));
+ mo(12,'Plan Slides',
+  CN(['memo','film-projector','check-mark-button'],'Plan before you make slides. Choose a <b>topic</b>, decide one <b>idea</b> for each slide, then add a <b>title slide</b> at the start and a <b>thank you</b> or questions slide at the end. Practise what you will say.','Plan first'),
+  WR('B. Plan a presentation about your favourite animal.',['Title slide: ______________________','Slide 2 (what it looks like): ______________________','Slide 3 (where it lives): ______________________','Last slide: ______________________']),
+  F('C. Number the steps to make a presentation: 1 to 5.',['Practise and give the slide show. {{5}}','Choose a topic. {{1}}','Add pictures and check spelling. {{4}}','Plan one idea for each slide. {{2}}','Type a title and short points on each slide. {{3}}']));
+ addPages(S,'Making slides',[
+  pg('Slides Warm-up ★','Start here if this topic is new. Look at a short slide show together.','Know slide words and what makes a slide clear.',
+   CN(['film-projector','framed-picture'],'A <b>slide</b> is one page of a <b>presentation</b>. It has a <b>title</b>, a few words and a <b>picture</b>.','Slides'),
+   BK(['slide','title','picture','audience']),
+   F('A. Use the words in the box.',['One page of a presentation is a {{slide}}.','The heading of a slide is the {{title}}.','An image is a {{picture}}.','The people watching are the {{audience}}.']),
+   CH('B. Good or not good? Circle.',[['big, clear text',GN,0],['tiny text',GN,1],['a matching picture',GN,0]]),
+   DR('C. Draw a slide about your school. Add a title and one picture.',120)),
+  pg('Slides Challenge ★★★','Read each question on your own first. A grown-up can help.','Judge and improve slides.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Omar says: "A transition moves one picture on a slide."',1],['Sana says: "One idea per slide is easier to follow."',0],['Bilal says: "Ten fonts on a slide look neat."',1],['Hira says: "I should check my spelling before I present."',0]],YN),
+   WR('B. Zara\'s slide has light yellow text on a white background and no title. Write two ways to make it better.',[L,L]),
+   WR('C. Put these slides in a sensible order: Thank you, What camels eat, Camels (title), Where camels live.',['1. __________ 2. __________ 3. __________ 4. __________']),
+   WP('D. Work it out.',['A talk has 6 slides. Saad talks for 2 minutes on each slide. The talk lasts {{12}} minutes.','Each slide has 3 points. 5 slides have {{15}} points.'])),
+  pg('Topic Test: Making Slides (1)','A grown-up reads the instructions and marks the test out of 24.','Check slide words.',
+   SC(24,12,19),
+   MA('1. Match the word to its meaning. (6 marks)',['presentation','slide','title','transition','animation','audience'],['a set of slides for a talk','one page of a presentation','the heading','how one slide changes to the next','makes one thing move','the people watching']),
+   CH('2. Good or not good? Circle. (4 marks)',[['dark text on a light background',0],['a long paragraph on every slide',1],['a picture that matches the topic',0],['spinning animations on every word',1]],GN),
+   WR('3. Write a title and two short points for a slide about the moon. (3 marks)',['Title: ______________________','• ______________________','• ______________________'])),
+  pg('Topic Test: Making Slides (2)','Add up your marks from both pages.','Check planning and giving a presentation.',
+   F('4. Number the steps: 1 to 4. (4 marks)',['Give the slide show. {{4}}','Choose a topic. {{1}}','Make the slides. {{3}}','Plan one idea for each slide. {{2}}']),
+   CH('5. True or false? Circle. (5 marks)',[['A transition changes one slide to the next.',0],['We should look at the audience when we talk.',0],['Short points are better than long sentences.',0],['The first slide is the title slide.',0],['We should read every word from the screen.',1]],TF),
+   WP('6. Work it out. (2 marks)',['A presentation has 8 slides. 3 have pictures. {{5}} slides have no picture.','Hira practises her talk 2 times a day for 4 days. She practises {{8}} times.']),
+   HOW),
+  pg('Word Mat: Making Slides','Keep this mat next to the computer. Read the words together.','Know slide words and the steps to plan a talk.',
+   CN(['film-projector','framed-picture','sparkles'],'<b>presentation</b> · <b>slide</b> · <b>title</b> · <b>text</b> · <b>image</b> · <b>layout</b> · <b>transition</b>: slide changes · <b>animation</b>: one thing moves · <b>slide show</b> · <b>audience</b>','Slide words'),
+   CN(['thumbs-up','eyes'],'big text · short points · one idea per slide · matching pictures · dark text on a light background · check spelling','A good slide'),
+   CY('Plan a talk',[['light-bulb','choose a topic'],['memo','plan one idea per slide'],['desktop-computer','make the slides'],['speech-balloon','practise and present']]),
+   BK(['presentation','slide','title','image','layout','transition','animation','slide show','audience','bullet point','plan','practise'])
+   )]);
+});

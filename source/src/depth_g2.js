@@ -7082,3 +7082,308 @@ DEPTH.push(({addPages})=>{const S='g2-ai';
    CN(['warning','magnifying-glass-tilted-left'],'Wrong labels teach AI <b>wrong</b> things. People <b>check</b> labels.','Remember'),
    BK(['sort','group','rule','label','living','not living','correct','wrong','album','check']))]);
 });
+
+/* D126: Grade 2 AI topics 5 to 8 (Predictions; Robots and sensors; Asking clear questions; Checking answers).
+   Old pages p41 to p80 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g2-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const GW=['good guess','wild guess'],IO=['input','output'],CM=['clear','muddled'],RW=['right','wrong'],TM=['true','made up'];
+
+ /* ---- Topic 5: Predictions ---- */
+ mo(41,'What Is a Prediction?',
+  CH('B. Is it a prediction? Circle yes or no.',[['I think it will rain tomorrow.',0],['Today is Monday.',1],['I think our team will win on Friday.',0],['My bag is blue.',1],['The bus may be late tomorrow.',0]],YN),
+  WR('C. Write one prediction about tomorrow.',[L]));
+ mo(42,'What Comes Next?',
+  CN(['repeat-button','crystal-ball'],'A <b>pattern</b> repeats or grows in the same way each time. Find the <b>rule</b>, like "add 10" or "red, blue, red, blue". Then use the rule to predict what comes next.','Find the rule'),
+  F('B. Find the rule. Fill in the next two.',['2, 4, 6, 8, {{10}}, {{12}}','3, 6, 9, 12, {{15}}, {{18}}','50, 45, 40, 35, {{30}}, {{25}}','January, February, {{March}}, {{April}}','1, 2, 4, 8, {{16}}, {{32}}','11, 22, 33, 44, {{55}}, {{66}}'],2),
+  CH('C. Circle what comes next.',[['red, blue, red, blue, ...',['red','green'],0],['big, small, small, big, small, small, ...',['big','small'],0]]),
+  WR('D. Make your own pattern. Write its rule.',[L]));
+ mo(43,'Weather Predictions',
+  CN(['cloud-with-rain','satellite'],'Weather clues: <b>dark clouds</b> and wind often bring rain. A <b>clear sky</b> often means a sunny day. Weather reporters also use data from <b>satellites</b> and thermometers to predict.','Weather clues'),
+  NO('Weather this week: Monday rain, Tuesday rain, Wednesday cloudy, Thursday sunny, Friday sunny.'),
+  F('B. Use the data.',['It rained on {{2}} days.','It was sunny on {{2}} days.','The week got {{drier}}. (wetter or drier?)','A good prediction for Saturday is {{sunny}}.'],1),
+  CH('C. Circle what to take.',[['The app says rain.',['umbrella','sunglasses'],0],['The app says very hot and sunny.',['cap and water','scarf'],0]]));
+ mo(44,'Read the Chart',
+  CN(['bar-chart','chart-increasing'],'When numbers go up by the <b>same amount</b> each time, we can predict the next one. This is called a <b>trend</b>. A trend can change, so we check later.','Trends'),
+  NO('Books borrowed from the class library: Week 1: 6, Week 2: 9, Week 3: 12, Week 4: 15.'),
+  F('B. Use the data.',['Each week, {{3}} more books were borrowed.','In Week 5 they might borrow {{18}}.','The fewest books were borrowed in Week {{1}}.','In four weeks they borrowed {{42}} books.'],1),
+  WP('C. Predict.',['Ahmed saves Rs 10 each day. After 5 days he has Rs {{50}}.']));
+ mo(45,'Good Guess or Wild Guess?',
+  CN(['thinking-face','bar-chart'],'A <b>good guess</b> uses clues or past data. A <b>wild guess</b> has no clues at all. AI tries to make good guesses from lots of data.','Good guess'),
+  CH('B. Which clue helps you predict? Circle.',[['Will the plant grow?',['It gets sun and water every day.','It is in a blue pot.'],0],['Will Sara win the race?',['She wins most races.','Her socks are new.'],0]]),
+  WR('C. Make this a good guess: "It will snow in Karachi tomorrow."',[L]));
+ mo(46,'How AI Predicts',
+  CN(['mobile-phone','automobile'],'A map app has data from many trips. It has learned that roads are busy at <b>8 in the morning</b>, when people go to school and work. So it predicts a <b>longer</b> trip at that time.','Example: a map app'),
+  CH('B. True or false? Circle.',[['AI needs past data to predict.',0],['AI looks for patterns in data.',0],['People never check AI predictions.',1],['A surprise can make AI wrong.',0]],TF));
+ mo(47,'AI Predictions Every Day',
+  CN(['mobile-phone','crystal-ball'],'Many apps predict. A phone keyboard guesses your <b>next word</b>. A video app guesses what you might <b>like</b>. A weather app guesses <b>rain</b> or <b>sun</b>.','Everyday predictions'),
+  BK(['morning','birthday','you','soon']),
+  F('B. What might the keyboard predict next?',['Good {{morning}}','Happy {{birthday}}','Thank {{you}}','See you {{soon}}'],2),
+  CH('C. Is it a prediction? Circle yes or no.',[['A weather app says rain at 4 o\'clock.',0],['A calculator adds 2 + 2.',1],['A map app says the trip will take 25 minutes.',0]],YN));
+ mo(48,'Prediction Problems',
+  WP('B. More problems.',['A chick ate 2 seeds, then 4, then 6. Next it may eat {{8}} seeds.','A tap fills 5 cups each minute. In 4 minutes it fills {{20}} cups.','A class reads 12 books each week. In 3 weeks they read {{36}} books.','A bus comes every 15 minutes. One came at 8:00. The next comes at {{8:15}}.']),
+  WR('C. Write a pattern problem for a friend.',[L,L]));
+ mo(49,'When Predictions Go Wrong',
+  CN(['cloud-with-lightning','cross-mark'],'Predictions can go wrong when there is <b>too little data</b>, or when there is a <b>surprise</b>, like a sudden storm or a closed road.','Why predictions go wrong'),
+  CH('B. Why was the prediction wrong? Circle.',[['The map said 10 minutes, but a road was closed.',['a surprise','too little data'],0],['The app saw only one sunny day and said every day would be sunny.',['a surprise','too little data'],1],['The team always won, but their best player was ill.',['a surprise','too little data'],0]]),
+  WP('C. Solve.',['The app said 30 minutes. The trip took 45 minutes. It took {{15}} minutes more.']));
+ mo(50,'My Prediction Diary',
+  CN(['spiral-calendar','check-mark-button'],'Good predictors <b>check</b> their predictions. If one was wrong, think about <b>why</b>. Next time you can make a better one.','Check and learn'),
+  WR('B. Predict, then count.',['I predict ______ cars will pass my house in 5 minutes. I counted ______.','I predict ______ birds will sit on the wall. I counted ______.']),
+  WR('C. Which prediction was closest? Why?',[L]));
+ addPages(S,'Predictions',[
+  pg('Predictions Warm-up ★','Start here if this topic is new. Guess what comes next together.','Know that a prediction is a guess about what will happen.',
+   CN(['crystal-ball','repeat-button'],'A <b>prediction</b> is a guess about what will happen <b>next</b>. We look at <b>clues</b> and <b>patterns</b>.','Prediction'),
+   F('A. What comes next?',['2, 4, 6, {{8}}','10, 20, 30, {{40}}','Monday, Tuesday, {{Wednesday}}','sun, moon, sun, {{moon}}'],2),
+   CH('B. Dark clouds are coming. Circle your prediction.',[['',['rain','snow on the beach'],0]]),
+   CH('C. Good guess or wild guess? Circle.',[['It rained all week, so it may rain today.',0],['A lion will come to class.',1]],GW),
+   BK(['guess','next','clues']),
+   F('D. Use the words in the box.',['A prediction is a {{guess}}.','It tells what will happen {{next}}.','We look at {{clues}}.'],1),
+   DR('E. Draw what you think the weather will be tomorrow.',80)),
+  pg('Predictions Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about patterns and how good a prediction is.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A prediction is always right.',1],['More data can make a prediction better.',0],['A wild guess uses lots of clues.',1],['A surprise can make a prediction wrong.',0],['A map app predicts how long a trip takes.',0]],TF),
+   NO('Mangoes sold at a fruit stall: Monday 15, Tuesday 20, Wednesday 25, Thursday 30.'),
+   WP('B. Use the data.',['Each day, {{5}} more mangoes were sold.','On Friday the stall may sell {{35}}.','From Monday to Thursday, {{90}} mangoes were sold.','If it rains on Friday and fewer people come, sales may go {{down}}.']),
+   F('C. Find the rule. Fill in the gaps.',['5, 10, {{15}}, 20, {{25}}','90, 80, {{70}}, 60, {{50}}','2, 4, 8, {{16}}, 32'],1)),
+  pg('Topic Test: Predictions (1)','A grown-up reads the instructions and marks the test out of 20.','Check patterns and good guesses.',
+   SC(20,10,16),
+   F('1. What comes next? (4 marks)',['5, 10, 15, {{20}}','30, 40, 50, {{60}}','20, 18, 16, {{14}}','Thursday, Friday, {{Saturday}}'],2),
+   CH('2. Good guess or wild guess? Circle. (3 marks)',[['The shop is busy every Saturday, so it may be busy this Saturday.',0],['It will rain sweets tomorrow.',1],['Sana has read a book every week, so she may read one this week.',0]],GW),
+   CH('3. Circle the best prediction. (3 marks)',[['Dark clouds and strong wind',['rain soon','a hot sunny day'],0],['A clear sky in June in Lahore',['a hot day','snow'],0],['Snow on the mountains in January',['cold weather','very hot weather'],0]])),
+  pg('Topic Test: Predictions (2)','Add up your marks from both pages.','Check AI predictions and pattern problems.',
+   MA('4. Match the app to what it predicts. Write the letter in the box. (4 marks)',['weather app','map app','phone keyboard','video app'],['if it will rain','how long a trip will take','your next word','a video you may like']),
+   WP('5. Solve. (4 marks)',['A plant grows 3 cm each week. It is 9 cm now. Next week it will be {{12}} cm.','A shop sold 10, 20, 30 kites. Next it may sell {{40}}.','The app said 20 minutes. The trip took 30. It took {{10}} minutes more.','Ali made 8 predictions. 5 were right. {{3}} were wrong.']),
+   WR('6. Write one reason a prediction can be wrong. (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Predictions','Keep this mat on your desk. Read the words together.','Know the words for making predictions.',
+   CN(['crystal-ball','bar-chart'],'<b>prediction</b>: a careful guess about what will happen · <b>pattern</b>: something that repeats or grows the same way · <b>data</b>: information we collect · <b>trend</b>: numbers going up or down the same way','Words'),
+   CY('How AI predicts',[['bar-chart','past data'],['magnifying-glass-tilted-left','find a pattern'],['crystal-ball','predict'],['check-mark-button','check']]),
+   CN(['thumbs-up','thumbs-down'],'<b>good guess</b>: uses clues and data · <b>wild guess</b>: no clues at all','Good or wild'),
+   CN(['cloud-with-lightning','cross-mark'],'Predictions can be wrong because of <b>too little data</b> or a <b>surprise</b>. So we <b>check</b>.','Remember'),
+   BK(['prediction','pattern','rule','data','trend','clue','guess','check','surprise','next']))]);
+
+ /* ---- Topic 6: Robots and sensors ---- */
+ mo(51,'Robots Sense the World',
+  CP('B. Which sensor does it use? Circle.',[['automobile','sees the road',0],['microphone','hears "lights on"',1],['robot','feels a bump',2],['mobile-phone','spots your face',0]],['camera','microphone','touch sensor']));
+ mo(52,'Our Senses, Robot Sensors',
+  CN(['eye','camera'],'People have <b>five senses</b>: sight, hearing, touch, smell and taste. Robots use <b>sensors</b> instead. Some robots have sensors people do not have, like cameras that can see in the <b>dark</b>.','Senses and sensors'),
+  MA('B. Match the sense to the body part. Write the letter in the box.',['sight','hearing','touch','smell','taste'],['eyes','ears','skin','nose','tongue']),
+  WR('C. Which sense do you use most in class? Why?',[L]));
+ mo(53,'Which Sensor?',
+  CN(['gear','robot'],'<b>camera</b>: sees · <b>microphone</b>: hears · <b>touch sensor</b>: feels a push · <b>heat sensor</b>: feels hot and cold · <b>motion sensor</b>: notices movement · <b>light sensor</b>: notices light and dark','Sensor list'),
+  BK(['camera','microphone','heat sensor','motion sensor','light sensor']),
+  F('B. Write the sensor.',['A street light that turns on at night: {{light sensor}}','A toy that answers when you talk: {{microphone}}','A fridge that knows it is too warm: {{heat sensor}}','A tap that runs when you hold your hands under it: {{motion sensor}}','A doorbell that shows who is outside: {{camera}}'],1));
+ mo(54,'Input, Think, Output',
+  CN(['input-numbers','thinking-face','right-arrow'],'<b>Input</b> is what the sensor takes in. <b>Think</b> is the machine deciding. <b>Output</b> is what it does. A smoke alarm: input smoke, think "danger", output a loud beep.','Input and output'),
+  CH('B. Input or output? Circle.',[['A camera sees a cat.',0],['A robot says "hello".',1],['A microphone hears a clap.',0]],IO),
+  WR('C. A street light turns on when it gets dark. Write the input and the output.',['Input: ______________ Output: ______________']));
+ mo(55,'Robot in the Maze',
+  CN(['footprints','robot'],'A robot follows <b>rules</b> one step at a time. We write each rule as: <b>if</b> this happens, <b>then</b> do that. This is the start of coding.','If, then'),
+  NO('New rules: If the robot sees a wall, turn left. If it sees a green light, go. If it hears a bell, stop.'),
+  F('B. What does the robot do now?',['A green light shines. The robot {{goes}}.','A wall is ahead. The robot turns {{left}}.','A bell rings. The robot {{stops}}.'],1),
+  WR('C. Write an if-then rule for a robot that waters plants.',['If ______________________, then ______________________.']),
+  DR('D. Draw a maze and the robot\'s path.',90));
+ mo(56,'Sensors at Home',
+  CN(['house','light-bulb'],'Sensors at home: a <b>TV</b> has a sensor for the remote, a <b>fridge</b> senses heat, a <b>phone</b> has a camera and a touch screen, and some lights notice <b>movement</b>.','Sensors at home'),
+  CH('B. True or false? Circle.',[['A touch screen senses your finger.',0],['A spoon has a sensor.',1],['A TV remote sends a signal to a sensor in the TV.',0]],TF),
+  WR('C. Look round your home. Write 3 things with a sensor.',[L]));
+ mo(57,'Sensor Sums',
+  WP('B. More sums.',['A robot dog has 4 legs. Each leg has 2 touch sensors. That is {{8}} sensors.','A car has 6 sensors at the back and 4 at the front. It has {{10}} sensors.','A smoke alarm beeps 3 times in each test. It was tested 5 times. It beeped {{15}} times.','50 people went into a shop. The door sensor counted 18 coming out. {{32}} are still inside.']));
+ mo(58,'When Sensors Get Confused',
+  CN(['sponge','camera'],'We can help sensors work well. <b>Wipe</b> camera lenses, keep sensors <b>dry</b>, move them out of very <b>bright light</b>, and speak <b>clearly</b> to a microphone.','Help the sensor'),
+  CH('B. What confused the sensor? Circle.',[['The robot bumped into a glass door.',['it could not see clear glass','the room was noisy'],0],['The speaker did not hear "stop".',['the room was very noisy','the room was dark'],0]]),
+  WR('C. How can we fix each problem above?',[L,L]));
+ mo(59,'Sensors Helping People',
+  CN(['health-worker','robot'],'Sensors help keep people <b>safe</b> and <b>healthy</b>. A thermometer senses body heat. A smoke alarm warns of fire. A car sensor beeps before a bump.','Helpful sensors'),
+  CH('B. Who does it help most? Circle.',[['a thermometer at the clinic',['a doctor','a pilot'],0],['a soil sensor that says when to water',['a farmer','a baker'],0],['a door that opens by itself',['a person in a wheelchair','a fish'],0],['a sensor that finds people after an earthquake',['rescue workers','shopkeepers'],0]]),
+  WR('C. Invent a sensor that helps your family. What does it sense?',[L]));
+ mo(60,'Design a Sensor Robot',
+  CN(['light-bulb','robot'],'Ideas: a robot that <b>waters plants</b> when the soil is dry, a robot that <b>turns off lights</b> when a room is empty, a robot that <b>reminds</b> you to drink water.','Robot ideas'),
+  CH('B. Check your design. Circle yes or no.',[['My robot has a clear job.',0],['I chose at least 2 sensors.',0],['I wrote an if-then rule.',0],['My robot is safe.',0]],YN));
+ addPages(S,'Robots and sensors',[
+  pg('Sensors Warm-up ★','Start here if this topic is new. Find sensors at home together.','Know that sensors help machines notice the world.',
+   CN(['robot','camera'],'A <b>sensor</b> helps a machine notice things. A <b>camera</b> sees. A <b>microphone</b> hears.','Sensors'),
+   FP('A. We sense. Robots sense too. Fill in.',[['eye','We see with our {{eyes}}.'],['ear','We hear with our {{ears}}.'],['camera','A robot sees with a {{camera}}.'],['microphone','A robot hears with a {{microphone}}.']],2),
+   CP('B. Sensor or no sensor? Circle.',[['mobile-phone','a phone',0],['spoon','a spoon',1],['television','a TV with a remote',0]],['sensor','no sensor']),
+   BK(['sees','hears','feels']),
+   F('C. Use the words in the box.',['A camera {{sees}}.','A microphone {{hears}}.','A touch sensor {{feels}}.'],1)),
+  pg('Sensors Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about sensors, rules and input and output.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A microphone senses light.',1],['Dust can confuse a camera.',0],['A smoke alarm\'s output is a loud beep.',0],['Robots never make mistakes.',1],['A motion sensor notices movement.',0]],TF),
+   NO('Rules for Robo the cleaner: If the floor is dirty, clean it. If Robo feels a bump, turn right. If the battery is low, go home to charge.'),
+   F('B. What does Robo do?',['Robo bumps into a chair. It turns {{right}}.','The battery is low. Robo goes {{home}}.','The kitchen floor is dirty. Robo {{cleans}} it.'],1),
+   WP('C. Work it out.',['A robot has 3 cameras and twice as many touch sensors. It has {{6}} touch sensors.']),
+   WR('D. A robot must cross a road safely. Which 2 sensors does it need? Why?',[L])),
+  pg('Topic Test: Sensors (1)','A grown-up reads the instructions and marks the test out of 20.','Check senses, sensors and their jobs.',
+   SC(20,10,16),
+   BK(['camera','microphone','touch sensor','heat sensor','light sensor']),
+   F('1. Write the sensor. (5 marks)',['It sees: {{camera}}','It hears: {{microphone}}','It feels a push: {{touch sensor}}','It feels hot and cold: {{heat sensor}}','It notices dark and light: {{light sensor}}'],1),
+   CP('2. Sensor or no sensor? Circle. (5 marks)',[['mobile-phone','a phone with face unlock',0],['broom','a broom',1],['light-bulb','a light that turns on at night',0],['books','a book',1],['television','a TV that obeys a remote',0]],['sensor','no sensor'])),
+  pg('Topic Test: Sensors (2)','Add up your marks from both pages.','Check input and output, rules and sensor problems.',
+   CH('3. Input or output? Circle. (4 marks)',[['A microphone hears a song.',0],['A robot waves its arm.',1],['A camera sees a ball.',0],['An alarm rings.',1]],IO),
+   NO('Rules: If the robot sees a wall, turn left. If it hears a clap, stop.'),
+   F('4. What does the robot do? (2 marks)',['A wall is ahead. The robot turns {{left}}.','Someone claps. The robot {{stops}}.'],1),
+   WP('5. Solve. (2 marks)',['A robot has 2 cameras and 4 touch sensors. It has {{6}} sensors.','5 robots have 3 sensors each. That is {{15}} sensors.']),
+   WR('6. Write one thing that can confuse a sensor. (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Robots and Sensors','Keep this mat on your desk. Read the words together.','Know the words for robots and sensors.',
+   CN(['robot','gear'],'<b>sensor</b>: a part that notices the world · <b>input</b>: what a sensor takes in · <b>output</b>: what a machine does · <b>rule</b>: if this, then that','Words'),
+   CN(['camera','microphone','thermometer'],'<b>camera</b>: sees · <b>microphone</b>: hears · <b>touch sensor</b>: feels a push · <b>heat sensor</b>: hot and cold · <b>light sensor</b>: light and dark · <b>motion sensor</b>: movement','Sensors'),
+   CY('How a robot works',[['eye','sense'],['thinking-face','think'],['right-arrow','act'],['repeat-button','again']]),
+   CN(['eye','ear','hand-with-fingers-splayed'],'see · hear · touch · smell · taste','Our five senses'),
+   BK(['sensor','camera','microphone','input','output','rule','if','then','robot','motion']))]);
+
+ /* ---- Topic 7: Asking clear questions ---- */
+ mo(61,'Clear Questions Get Clear Answers',
+  CH('B. Clear or muddled? Circle.',[['Cats?',1],['What do cats like to eat?',0],['Tell me 2 facts about the Moon.',0],['Thing about the sky.',1],['How many days are in a week?',0]],CM),
+  WR('C. Make this question clear: "Trains?"',[L,L]));
+ mo(62,'Three Parts of a Question',
+  CN(['red-question-mark','check-mark-button'],'A clear question says <b>what</b> you want (facts, a story, sums), the <b>topic</b>, and <b>how much</b> or <b>who it is for</b>.','Parts of a clear question'),
+  NO('Question: Give me 5 easy sums about adding tens for a Grade 2 child.'),
+  F('B. Find the parts.',['What do I want? {{sums}}','How many? {{5}}','What topic? adding {{tens}}','Who is it for? a Grade {{2}} child'],2),
+  NO('Question: Write a short story about a brave kite.'),
+  F('C. Find the parts.',['What do I want? a {{story}}','How long? {{short}}','What topic? a brave {{kite}}'],1));
+ mo(63,'Pick the Clearer Question',
+  CN(['speech-balloon','light-bulb'],'The clearer question usually has more <b>useful details</b>: a topic, a number, or who it is for.','Look for details'),
+  CH('B. Circle the clearer question.',[['',['Animals.','Name 4 animals that live in the sea.'],1],['',['Tell me a riddle about a fruit.','Riddle.'],0],['',['Rain?','Why do we need rain? Answer in 2 sentences.'],1]]));
+ mo(64,'Picture Prompts',
+  CN(['framed-picture','speech-balloon'],'Look at a picture and ask: <b>What</b> is it? <b>Where</b> does it live? <b>What</b> does it eat? <b>How</b> does it move? Each question word gives a new question.','Questions from a picture'),
+  BK(['legs','colour','make','home']),
+  FP('B. Finish the question.',[['spider','How many {{legs}} does a spider have?'],['flamingo','What {{colour}} is a flamingo?'],['honeybee','What food do bees {{make}}?'],['rabbit','Where is a rabbit\'s {{home}}?']],2));
+ mo(65,'Add a Detail',
+  CN(['writing-hand','sparkles'],'A <b>detail</b> makes a question better. Add a <b>number</b> (3 facts), a <b>size</b> (short), a <b>reader</b> (for a Grade 2 child) or a <b>topic</b> (about camels).','Kinds of details'),
+  CH('B. Which detail was added? Circle.',[['Tell me 3 facts about camels.',['a number','a reader'],0],['Write a short story.',['a size','a topic'],0],['Explain the Moon for a Grade 2 child.',['a reader','a number'],0],['Tell me a joke about tigers.',['a topic','a size'],0]]),
+  WR('C. Add a detail to each question.',['Tell me a joke ______________________.','Make a quiz ______________________.']));
+ mo(66,'Steps for a Good Prompt',
+  CN(['thinking-face','check-mark-button'],'Before you ask, <b>read your question again</b>. Is the topic there? Is there a detail? Is it polite? If not, fix it first.','Read it again'),
+  CH('B. Is this prompt ready? Circle yes or no.',[['Please tell me 3 facts about owls.',0],['Owls.',1],['Explain in 2 sentences why owls hunt at night.',0],['Tell me.',1]],YN),
+  WR('C. Follow the steps. Write a prompt about the sea.',[L]));
+ mo(67,'Polite and Clear',
+  CN(['smiling-face','speech-balloon'],'Polite words like <b>please</b>, <b>thank you</b> and <b>can you</b> make a question kind. Being polite is good with people, and a good habit with machines too.','Polite words'),
+  BK(['Please','Can','Thank']),
+  F('B. Add a polite word.',['{{Please}} tell me a story about a duck.','{{Can}} you explain how rain forms?','{{Thank}} you for the answer.'],1),
+  WR('C. Make it polite and clear: "Tell me stuff now!"',[L,L]));
+ mo(68,'Question Puzzles',
+  WP('B. More puzzles.',['Hina asked 4 questions on Monday and 6 on Tuesday. She asked {{10}} questions.','Each prompt had 3 details. 4 prompts had {{12}} details.','Omar wanted to know a place. His question started with {{Where}}.','A quiz had 20 questions. Zara answered 15. {{5}} are left.']),
+  BK(['Who','What','When','Why']),
+  F('C. Which question word?',['to ask about a person: {{Who}}','to ask about a time: {{When}}','to ask for a reason: {{Why}}','to ask about a thing: {{What}}'],2));
+ mo(69,'Follow-up Questions',
+  CN(['repeat-button','speech-balloon'],'A <b>follow-up question</b> is a second question about the same answer. It helps you understand more. Good follow-ups: "Why?", "Can you give an example?", "Can you say it more simply?"','Follow-up questions'),
+  NO('Sana asked: "What do pandas eat?" The answer was: "Pandas eat bamboo."'),
+  CH('B. Which is a good follow-up for Sana? Circle.',[['',['How much bamboo does a panda eat in a day?','What is a car?'],0],['',['What is your name?','Where do pandas live?'],1]]),
+  WR('C. Write two follow-up questions for this answer: "Camels can live in the desert."',[L,L]));
+ mo(70,'Write Your Own Prompts',
+  CN(['writing-hand','check-mark-button'],'Remember: say <b>what</b> you want, the <b>topic</b>, <b>how much</b>, and <b>who it is for</b>. Add a polite word.','Prompt checklist'),
+  WR('B. Write a clear prompt for each topic.',['The Moon: ________________________________?','Cricket: ________________________________?','My school: ________________________________?']),
+  CH('C. Check one of your prompts. Circle yes or no.',[['It has a topic.',0],['It has a detail.',0],['It is polite.',0],['A grown-up checked it.',0]],YN));
+ addPages(S,'Asking clear questions',[
+  pg('Questions Warm-up ★','Start here if this topic is new. Ask each other questions at home.','Know that a clear question gets a better answer.',
+   CN(['speech-balloon','red-question-mark'],'A <b>clear question</b> says what you want to know. Add a <b>detail</b> to make it better.','Clear questions'),
+   CH('A. Circle the clearer question.',[['',['Dog?','What do dogs eat?'],1],['',['Tell me 2 facts about the sun.','Sun.'],0],['',['Where do fish live?','Fish?'],0]]),
+   BK(['What','Where','Who']),
+   F('B. Use the words in the box.',['{{Where}} do you live?','{{What}} is your name?','{{Who}} is your teacher?'],1),
+   FP('C. Finish the question.',[['cow','What does a cow {{eat}}?'],['bird','Can a bird {{fly}}?']],2),
+   DR('D. Draw something you want to ask about.',90)),
+  pg('Questions Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about details, question words and follow-ups.',
+   CH('A. Spot the mistake. True or false? Circle.',[['"Stuff?" is a clear question.',1],['Adding a number can make a question clearer.',0],['A follow-up question asks for more about an answer.',0],['"Why" asks about a place.',1],['Polite words are a good habit.',0]],TF),
+   CH('B. Which question will get the best answer? Circle.',[['',['Tell me about Pakistan.','Name 3 big cities in Pakistan.','Pakistan?'],1],['',['Explain rain.','Rain stuff.','Explain in 3 short sentences why it rains.'],2]]),
+   WR('C. Make this question clearer in two ways: "Tell me about birds."',[L,L]),
+   WR('D. The answer was "Bees make honey." Write a good follow-up question.',[L])),
+  pg('Topic Test: Clear Questions (1)','A grown-up reads the instructions and marks the test out of 20.','Check clear questions and details.',
+   SC(20,10,16),
+   CH('1. Clear or muddled? Circle. (4 marks)',[['Lions?',1],['Where do lions live?',0],['Tell me 3 facts about rivers.',0],['River thing.',1]],CM),
+   NO('Question: Tell me 4 facts about owls for a Grade 2 child.'),
+   F('2. Find the parts. (3 marks)',['How many? {{4}}','What topic? {{owls}}','Who is it for? a Grade {{2}} child'],1),
+   CH('3. Circle the detail that makes the question better. (3 marks)',[['"Tell me a story." Add:',['about a lost kite','now'],0],['"Make a quiz." Add:',['on Grade 2 maths','please hurry'],0],['"Explain the Moon." Add:',['in 3 easy sentences','or not'],0]])),
+  pg('Topic Test: Clear Questions (2)','Add up your marks from both pages.','Check question words, polite words and follow-ups.',
+   BK(['Who','Where','When','Why']),
+   F('4. Use the words in the box. (4 marks)',['{{Where}} do penguins live?','{{When}} does school start?','{{Who}} drives the bus?','{{Why}} do leaves fall?'],1),
+   CH('5. Polite and clear, or rude or unclear? Circle. (2 marks)',[['Please tell me a fact about the sea.',0],['Answer now!',1]],['polite and clear','rude or unclear']),
+   WP('6. Solve. (2 marks)',['Ali asked 3 questions a day for 5 days. He asked {{15}} questions.','A prompt asked for 10 facts. 7 came. {{3}} are missing.']),
+   WR('7. Write a good follow-up question for: "Camels store fat in their humps." (2 marks)',[L]),
+   HOW),
+  pg('Word Mat: Asking Clear Questions','Keep this mat on your desk. Read the words together.','Know the words for asking clear questions.',
+   CN(['speech-balloon','red-question-mark'],'<b>prompt</b>: the words we ask an AI · <b>topic</b>: what the question is about · <b>detail</b>: extra words that help · <b>follow-up</b>: a second question to learn more','Words'),
+   CN(['red-question-mark'],'<b>Who</b>: person · <b>What</b>: thing · <b>Where</b>: place · <b>When</b>: time · <b>Why</b>: reason · <b>How</b>: way','Question words'),
+   CY('Steps for a good prompt',[['thinking-face','think'],['open-book','topic'],['writing-hand','detail'],['check-mark-button','read again']]),
+   CN(['smiling-face'],'please · thank you · can you','Polite words'),
+   BK(['prompt','question','clear','muddled','topic','detail','follow-up','polite','answer','ask']))]);
+
+ /* ---- Topic 8: Checking answers ---- */
+ mo(71,'Stop and Check',
+  CH('B. How can you check? Circle.',[['AI says 12 + 9 = 21.',['work it out','guess'],0],['AI says Quetta is in Balochistan.',['an atlas','a cartoon'],0],['AI says "freind" is how we spell friend.',['a dictionary','a game'],0]]),
+  WR('C. Who at home can help you check?',[L]));
+ mo(72,'Right or Wrong?',
+  CN(['check-mark-button','cross-mark'],'To check, ask yourself: <b>Does this match what I know?</b> If it sounds strange, look it up or ask a grown-up.','Does it match?'),
+  CH('B. More AI answers. Right or wrong? Circle.',[['AI says: A cow gives milk.',0],['AI says: 10 - 4 = 7.',1],['AI says: Fish can breathe in water.',0],['AI says: There are 10 months in a year.',1],['AI says: Ice is frozen water.',0]],RW),
+  WR('C. Fix the wrong answers.',['10 - 4 = ______ &nbsp;&nbsp; There are ______ months in a year.']));
+ mo(73,'Work It Out',
+  CN(['abacus','writing-hand'],'To check a sum, <b>work it out</b> yourself. You can check a take away by <b>adding back</b>: 60 - 25 = 35, because 35 + 25 = 60.','Check a sum'),
+  F('B. Write the right answer.',['AI says 23 + 14 = 37. Right answer: {{37}}','AI says 4 x 6 = 26. Right answer: {{24}}','AI says 80 - 45 = 45. Right answer: {{35}}','AI says 2 x 9 = 18. Right answer: {{18}}','AI says 56 + 30 = 76. Right answer: {{86}}','AI says 100 - 1 = 99. Right answer: {{99}}'],2),
+  WP('C. Check by adding back.',['50 - 20 = 30, because 30 + 20 = {{50}}.','72 - 12 = 60, because 60 + {{12}} = 72.']),
+  WR('D. Write a sum. Ask a friend to check it.',[L]));
+ mo(74,'Where Would You Check?',
+  CN(['books','globe-showing-asia-australia'],'<b>atlas</b>: places and maps · <b>dictionary</b>: spellings and meanings · <b>science book</b>: animals, plants and the body · <b>calendar</b>: days and dates · <b>teacher or parent</b>: anything','Places to check'),
+  CH('B. Where would you check? Circle.',[['How many days are in March?',['calendar','atlas'],0],['What does "tiny" mean?',['dictionary','calendar'],0],['Where is the River Indus?',['atlas','dictionary'],0],['What do frogs eat?',['science book','calendar'],0]]),
+  WR('C. Write one question and where you would check it.',[L,L]));
+ mo(75,'Trusted or Not Sure?',
+  CN(['shield','warning'],'<b>Trusted</b> sources are checked by experts, like a textbook, an encyclopedia or your teacher. A message from a <b>stranger</b> or a funny video may not be true. Ask a grown-up.','Trusted sources'),
+  CH('B. More sources. Trusted or not sure? Circle.',[['a dictionary',0],['a rumour in the playground',1],['an atlas',0],['a pop-up advert',1],['the school librarian',0]],['trusted','not sure']),
+  WR('C. Name two trusted sources in your home or school.',[L]));
+ mo(76,'The Checking Steps',
+  NO('AI said: "A spider is an insect." Faiza used the checking steps. Her science book says insects have 6 legs, but spiders have 8 legs.'),
+  BK(['answer','book','match','insect']),
+  F('B. Follow Faiza\'s steps.',['She read the AI {{answer}}.','She looked in her science {{book}}.','The two did not {{match}}.','A spider is not an {{insect}}.'],1),
+  CH('C. True or false? Circle.',[['We compare the AI answer with a book.',0],['If AI sounds sure, it must be right.',1]],TF));
+ mo(77,'Spot the Made-Up Fact',
+  NO('AI answer about animals: The elephant is the largest land animal. Camels can go many days without water. Cows can fly over mountains.'),
+  CH('B. True or made up? Circle.',[['The elephant is the largest land animal.',0],['Camels can go many days without water.',0],['Cows can fly over mountains.',1]],TM),
+  NO('AI answer about our body: We have two eyes. Our heart pumps blood. We breathe with our ears.'),
+  CH('C. True or made up? Circle.',[['We have two eyes.',0],['Our heart pumps blood.',0],['We breathe with our ears.',1]],TM));
+ mo(78,'Checking Problems',
+  CN(['check-mark-button','abacus'],'After you solve, <b>check</b>: does the answer make sense? Is it bigger or smaller than you expected?','Check your answer'),
+  WP('B. More problems.',['AI said 7 + 8 = 16. The right answer is {{15}}.','Hamza checked 12 spellings. 9 were right. {{3}} were wrong.','AI said an insect has 8 legs. The book says {{6}} legs.','Bilal checked 5 facts each day for 4 days. He checked {{20}} facts.']),
+  WR('C. Write a checking problem for a friend.',[L]));
+ mo(79,'Sure or Check?',
+  CN(['thinking-face','magnifying-glass-tilted-left'],'<b>Ideas</b> and <b>stories</b> are fine as they are, because they are made up on purpose. <b>Facts</b>, <b>numbers</b> and <b>dates</b> must be checked.','Ideas or facts'),
+  CH('B. Idea or fact? Circle.',[['a name for a robot',0],['how far away the Moon is',1],['a poem about rain',0],['the capital of Pakistan',1]],['idea','fact']),
+  WR('C. Which needs checking: a story about a dragon, or how many legs an ant has? Why?',[L]));
+ mo(80,'My Checking Badge',
+  CN(['sports-medal','check-mark-button'],'You earn your checking badge when you <b>stop</b>, <b>check</b> in a trusted place, and <b>fix</b> any mistake you find.','Badge rules'),
+  CH('B. Badge check. Circle yes or no.',[['I checked 3 facts.',0],['I used a trusted source.',0],['I fixed a mistake if I found one.',0]],YN),
+  WR('C. What was the most surprising thing you checked?',[L]));
+ addPages(S,'Checking answers',[
+  pg('Checking Warm-up ★','Start here if this topic is new. Check one fact together in a book.','Know that we check answers before we trust them.',
+   CN(['magnifying-glass-tilted-left','open-book'],'AI can be <b>wrong</b>. We <b>check</b> in a book or ask a grown-up.','Stop and check'),
+   CH('A. Right or wrong? Circle.',[['AI says: 2 + 2 = 4.',0],['AI says: A cat can fly.',1],['AI says: Grass is green.',0],['AI says: 5 + 1 = 7.',1]],RW),
+   BK(['book','grown-up','check']),
+   F('B. Use the words in the box.',['AI can be wrong, so we {{check}}.','We can look in a {{book}}.','We can ask a {{grown-up}}.'],1),
+   CH('C. Who can help you check? Circle.',[['',['my teacher','a stranger online'],0],['',['a dictionary','a funny video'],0]]),
+   DR('D. Draw yourself checking a fact in a book.',90)),
+  pg('Checking Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about checking facts, sums and sources.',
+   CH('A. Spot the mistake. True or false? Circle.',[['If AI sounds sure, it is always right.',1],['A story does not need checking.',0],['An atlas helps us check places.',0],['A forwarded message from a stranger is always true.',1],['We can check take away by adding back.',0]],TF),
+   F('B. AI made mistakes. Write the right answers.',['AI says 38 + 25 = 53. Right: {{63}}','AI says 5 x 5 = 30. Right: {{25}}','AI says 90 - 36 = 64. Right: {{54}}','AI says a spider has 6 legs. Right: {{8}}'],2),
+   NO('AI answer about Pakistan: Islamabad is the capital. The markhor is the national animal. The River Indus flows through Pakistan. Pakistan has a lake of orange juice.'),
+   WR('C. Which fact is made up? How did you know?',[L,L]),
+   WR('D. AI gave Sara a date in history for her homework. What should she do next?',[L])),
+  pg('Topic Test: Checking (1)','A grown-up reads the instructions and marks the test out of 20.','Check right and wrong answers and sums.',
+   SC(20,10,16),
+   CH('1. AI said these. Right or wrong? Circle. (4 marks)',[['A week has 7 days.',0],['A spider is an insect.',1],['Water freezes when it is very cold.',0],['The Sun goes round the Earth.',1]],RW),
+   F('2. Write the right answer. (4 marks)',['AI says 15 + 15 = 35. Right: {{30}}','AI says 3 x 4 = 12. Right: {{12}}','AI says 60 - 20 = 30. Right: {{40}}','AI says 45 + 10 = 65. Right: {{55}}'],2),
+   WP('3. Check by adding back. (2 marks)',['40 - 15 = 25, because 25 + 15 = {{40}}.','90 - 30 = 60, because 60 + {{30}} = 90.'])),
+  pg('Topic Test: Checking (2)','Add up your marks from both pages.','Check sources, made-up facts and checking steps.',
+   CH('4. Where would you check? Circle. (4 marks)',[['Where is Gilgit?',['atlas','calendar'],0],['How do you spell "school"?',['dictionary','atlas'],0],['What do owls eat?',['science book','calendar'],0],['What day is 1 January?',['calendar','dictionary'],0]]),
+   CH('5. Trusted or not sure? Circle. (3 marks)',[['a school textbook',0],['a message from a stranger',1],['your teacher',0]],['trusted','not sure']),
+   CH('6. Idea or fact? Circle. (1 mark)',[['how many legs an ant has',1]],['idea','fact']),
+   WR('7. Write the checking steps. (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Checking Answers','Keep this mat on your desk. Read the words together.','Know the words for checking answers.',
+   CN(['magnifying-glass-tilted-left','check-mark-button'],'<b>check</b>: make sure it is right · <b>trusted</b>: checked by experts · <b>source</b>: where information comes from · <b>made-up</b>: not true','Words'),
+   CY('The checking steps',[['speech-balloon','read'],['open-book','find'],['balance-scale','compare'],['woman-teacher','ask']]),
+   CN(['books','world-map'],'<b>atlas</b>: places · <b>dictionary</b>: spellings and meanings · <b>science book</b>: facts · <b>calendar</b>: dates · <b>teacher</b>: anything','Where to check'),
+   CN(['thinking-face'],'<b>Ideas</b> and <b>stories</b>: fine as they are · <b>Facts</b>, <b>numbers</b>, <b>dates</b>: check them','Remember'),
+   BK(['check','right','wrong','trusted','source','atlas','dictionary','compare','made-up','fact']))]);
+});

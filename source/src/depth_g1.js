@@ -7721,3 +7721,188 @@ DEPTH.push(({addPages})=>{const S='urdu';
    CN(['house','school'],'یہ میرا گھر ہے۔ وہ میرا سکول ہے۔','مثالیں'),
    BK(['جملہ','لفظ','ترتیب','۔','اور','پھر']))]);
 });
+
+/* D137: Grade 1 Islamiat (g1-islamiat) topics 1 to 4 (Kalima and Bismillah; Pillars of Islam; Good manners; Allah's beautiful names).
+   Facts only from the Single National Curriculum Class 1 Islamiat (FDE Class 1 instructional guide): Allah is One and the Creator of everything,
+   His creations, being grateful and asking only Allah for help, prophets sent to guide people (first Hazrat Adam (AS), last Hazrat Muhammad (PBUH)),
+   the Prophet's birth in Makkah and his parents, the mosque, the azan and Hazrat Bilal (RA), Namaz as a basic pillar, the five prayers, purity for prayer,
+   salam as a Sunnah, respecting elders, obeying parents, kindness to younger children, Sadiq and Amin. No new Arabic, Quran verses, Hadith or duas.
+   Left out (not found in the SNC Class 1 book outline): new material on Bismillah (p2), Ramadan (p6) and Allah's names (p10); those pages are not topped up. */
+DEPTH.push(({addPages})=>{const S='g1-islamiat';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you know now.',['I know ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const GN=['good habit','bad habit'],GR=['grateful','not grateful'];
+ const PRAY=(h)=>CY(h,[['sunrise','{{Fajr}}: before sunrise'],['sun','{{Zuhr}}: after midday'],['sun-behind-cloud','{{Asr}}: afternoon'],['sunset','{{Maghrib}}: after sunset'],['crescent-moon','{{Isha}}: at night']]);
+
+ /* ---- Topic 1: Kalima and Bismillah ---- */
+ mo(1,'Kalima Tayyiba',
+  BK(['One','Creator','Messenger','last']),
+  F('Use the words in the box.',['Allah is {{One}}.','Allah is the {{Creator}} of everything.','Hazrat Muhammad (PBUH) is the {{Messenger}} of Allah.','Hazrat Muhammad (PBUH) is the {{last}} prophet.'],1),
+  CH('True or false? Circle.',[['Allah made the sun, the moon and the stars.',0],['There are many gods.',1],['There is no prophet after Hazrat Muhammad (PBUH).',0]],TF));
+ mo(3,"Allah's Gifts",
+  BK(['sun','moon','star','bird','cow','fish']),
+  FP('Allah made all of these. Write the name. Use the words in the box.',[['sun','the {{sun}}'],['crescent-moon','the {{moon}}'],['star','a {{star}}'],['bird','a {{bird}}'],['cow','a {{cow}}'],['fish','a {{fish}}']],3),
+  WR('Write one more thing Allah made.',['Allah made ______________________________.']));
+
+ /* ---- Topic 2: Pillars of Islam ---- */
+ mo(4,'Five Pillars',
+  CN(['mosque','sunrise'],'<b>Salah (Namaz)</b> is a basic pillar of Islam. Muslims pray five times every day. Before Salah we make sure we are clean and have done wudu.','Salah'),
+  CH('Circle the answer.',[['How many times a day do Muslims pray?',['five','two'],0],['Before Salah our body and clothes must be ...',['clean','dirty'],0],['Where do Muslims pray together?',['in the mosque','in the market'],0],['Salah is a ... of Islam.',['pillar','game'],0]]),
+  CH('At the mosque. Good or not good? Circle.',[['Going to the mosque clean, with wudu',0],['Shouting in the mosque',1],['Sitting quietly in the mosque',0]],['good','not good']));
+ mo(5,'Five Prayers',
+  PRAY('Write the prayers in order, from morning to night.'),
+  BK(['Fajr','Zuhr','Asr','Maghrib','Isha']),
+  CN(['loudspeaker','mosque'],'The <b>azan</b> is the call to prayer. When we hear it, we stop, listen quietly and repeat its words. Hazrat Bilal (RA) gave the azan from the roof of the Kaaba.','The azan'));
+
+ /* ---- Topic 3: Good manners ---- */
+ mo(7,'Greetings',
+  CN(['waving-hand','house'],'Saying <b>Assalam o Alaikum</b> is a Sunnah of the Holy Prophet (PBUH). We say it when we meet people, and when we come into or go out of our home.','Salam'),
+  CH('Circle the answer.',[['You come home from school. What do you say?',['Assalam o Alaikum','nothing'],0],['Someone says Assalam o Alaikum to you. You say ...',['Wa Alaikum Assalam','Go away'],0],['Saying salam is a ...',['Sunnah','game'],0],['Who should we greet?',['everyone we meet','only our friends'],0]]),
+  WR('Who did you say salam to today?',['Today I said salam to ______________________________.']));
+ mo(8,'Good or Not Good?',
+  CN(['old-man','old-woman','baby'],'Good manners: we <b>respect</b> our elders, we <b>obey</b> our parents and we are <b>kind</b> to younger children.','Good manners'),
+  CP('Good habit or bad habit? Circle.',[['old-man','helping Dada walk',0],['baby','playing gently with a baby',0],['wastebasket','throwing litter on the floor',1],['thumbs-down','not listening to Ammi',1]],GN));
+ mo(9,'My Good Deed',
+  CN(['star','red-heart'],'The Holy Prophet (PBUH) was called <b>Sadiq</b> (truthful) and <b>Amin</b> (trustworthy). We follow his good manners.','Our best example'),
+  CH('What is the good thing to do? Circle.',[['Your little brother is crying.',['help him','laugh at him'],0],['Abbu asks you to tidy your toys.',['do it straight away','say no'],0],['Nani is talking to you.',['listen to her','walk away'],0],['You find your friend’s pencil.',['give it back','keep it'],0]]),
+  CH('Sadiq or Amin? Circle the word that means ...',[['truthful',['Sadiq','Amin'],0],['trustworthy',['Sadiq','Amin'],1]]),
+  DR('Draw yourself doing a good deed.',150));
+
+ /* ---- Topic 4: Allah's beautiful names (blessings and thanks) ---- */
+ mo(11,'Allah Gives Us',
+  CN(['sun','droplet','red-apple','house'],'Allah gives us everything we have: sunlight, water, food, our family and our home. These are His <b>blessings</b>.','Allah’s blessings'),
+  BK(['sunlight','water','food','home']),
+  FP('Write the blessing. Use the words in the box.',[['sun','{{sunlight}}'],['droplet','{{water}}'],['red-apple','{{food}}'],['house','a {{home}}']],2),
+  WR('Write one blessing you are thankful for today.',['I thank Allah for ______________________________.']));
+ mo(12,'Thank You, Allah',
+  CN(['smiling-face-with-smiling-eyes','red-heart'],'We are <b>grateful</b> to Allah for His blessings. When things are hard, we ask only Allah for help.','Being grateful'),
+  CH('Grateful or not grateful? Circle.',[['Eating my food and not wasting it',0],['Thanking Allah for my family',0],['Throwing away good food',1],['Complaining about everything',1]],GR));
+
+ /* ---- new pages: Topic 1 ---- */
+ addPages(S,'Kalima and Bismillah',[
+  pg('Allah the Creator Warm-up ★','Start here if this topic is new. Look at the pictures and talk about who made them.','Know that Allah is One and made everything.',
+   CN(['sun','crescent-moon','bird','fish'],'<b>Allah is One.</b> Allah made the sun, the moon, the stars, the animals, the birds and people too.','Allah the Creator'),
+   CP('A. Who made it? Circle.',[['sun','the sun',0],['crescent-moon','the moon',0],['bird','a bird',0],['star','a star',0]],['Allah','people']),
+   F('B. Fill in.',['Allah is {{One}}.','Allah made {{everything}}.'],1),
+   BK(['One','everything']),
+   DR('C. Draw one thing Allah made.',120)),
+  pg('Allah the Creator Challenge ★★★','Read each question on your own first. A grown-up can help.','Remember facts about Allah, the prophets and the Holy Prophet (PBUH).',
+   CH('A. True or false? Circle.',[['Allah made people.',0],['Allah sent prophets to guide people.',0],['The first prophet was Hazrat Adam (AS).',0],['The last prophet was Hazrat Adam (AS).',1],['The Holy Prophet (PBUH) was born in Makkah.',0]],TF),
+   CH('B. Which is the odd one out? Circle it.',[['Made by Allah',['the moon','a bird','a toy car'],2],['Made by Allah',['a river','a pencil','a tree'],1]]),
+   MA('C. Match. Write the letter in the box.',['the first prophet','the last prophet','the Holy Prophet’s father','the Holy Prophet’s mother'],['Hazrat Adam (AS)','Hazrat Muhammad (PBUH)','Hazrat Abdullah','Hazrat Aminah']),
+   WR('D. Why do we thank Allah? Write one reason.',['We thank Allah because ______________________________.'])),
+  pg('Topic Test: Allah the Creator (1)','A grown-up reads the instructions and marks the test out of 20.','Check what the Kalima teaches and what Allah made.',
+   SC(20,10,16),
+   CH('1. Circle the answer. (5 marks)',[['How many gods are there?',['only one, Allah','many'],0],['Who made the sun and the moon?',['Allah','people'],0],['Who is the Messenger of Allah?',['Hazrat Muhammad (PBUH)','a king'],0],['Who sent the prophets?',['Allah','people'],0],['The Kalima Tayyiba is our basic ...',['belief','game'],0]]),
+   FP('2. Allah made these. Write the name. (5 marks)',[['sun','the {{sun}}'],['crescent-moon','the {{moon}}'],['bird','a {{bird}}'],['cow','a {{cow}}'],['fish','a {{fish}}']],3),
+   BK(['sun','moon','bird','cow','fish'])),
+  pg('Topic Test: Allah the Creator (2)','Add up your marks from both pages.','Check facts about the prophets and the Holy Prophet (PBUH).',
+   MA('3. Match. Write the letter in the box. (4 marks)',['first prophet','last prophet','born in','his mother'],['Hazrat Adam (AS)','Hazrat Muhammad (PBUH)','Makkah','Hazrat Aminah']),
+   CH('4. True or false? Circle. (4 marks)',[['Allah is One.',0],['People made the stars.',1],['There is a prophet after Hazrat Muhammad (PBUH).',1],['When things are hard, we ask Allah for help.',0]],TF),
+   BK(['Creator','grateful']),
+   F('5. Use the words in the box. (2 marks)',['Allah is the {{Creator}} of everything.','We are {{grateful}} to Allah.'],1),
+   HOW),
+  pg('Word Mat: Allah the Creator','Keep this mat on the table. Read the words together.','Know the key words about Allah, the Kalima and the prophets.',
+   CN(['sun','crescent-moon','star'],'<b>Allah is One.</b> He is the <b>Creator</b> of everything: the sun, the moon, the stars and the whole world.','Allah'),
+   CN(['bird','cow','fish','evergreen-tree'],'Allah made the birds, the animals, the fish, the trees and people.','Allah’s creation'),
+   NO('<b>Kalima Tayyiba</b>: the basic belief of every Muslim. Allah is One and Hazrat Muhammad (PBUH) is His Messenger.'),
+   NO('<b>Prophets</b>: Allah sent prophets to guide people. The first was <b>Hazrat Adam (AS)</b>. The last is <b>Hazrat Muhammad (PBUH)</b>, born in <b>Makkah</b>. His father was Hazrat Abdullah and his mother was Hazrat Aminah.'),
+   BK(['Allah','One','Creator','Kalima','prophet','Messenger','Makkah','grateful']),
+   DR('Draw something Allah made.',100))]);
+
+ /* ---- new pages: Topic 2 ---- */
+ addPages(S,'Pillars of Islam',[
+  pg('Salah Warm-up ★','Start here if this topic is new. Say the prayer names together.','Name the five daily prayers and know that we pray when we are clean.',
+   CN(['mosque','droplet'],'Muslims pray <b>five</b> times a day. Before we pray we make sure we are clean and do wudu.','Salah'),
+   PRAY('A. Trace or write the prayer names in order.'),
+   BK(['Fajr','Zuhr','Asr','Maghrib','Isha']),
+   CH('B. Circle the answer.',[['How many prayers in a day?',['five','ten'],0],['Before we pray we are ...',['clean','muddy'],0]])),
+  pg('Salah Challenge ★★★','Read each question on your own first. A grown-up can help.','Work out prayer times and good manners at the mosque.',
+   CH('A. Which prayer is it? Circle.',[['The sun has just set.',['Maghrib','Fajr'],0],['It is before sunrise.',['Fajr','Isha'],0],['It is dark night.',['Isha','Zuhr'],0],['It is just after midday.',['Zuhr','Maghrib'],0],['It is the afternoon.',['Asr','Fajr'],0]]),
+   CH('B. True or false? Circle.',[['Salah is a basic pillar of Islam.',0],['We can pray with dirty clothes.',1],['The azan is the call to prayer.',0],['We talk loudly when the azan is called.',1]],TF),
+   CH('C. Which prayer comes next? Circle.',[['Fajr, Zuhr, ...',['Asr','Isha'],0],['Asr, Maghrib, ...',['Isha','Fajr'],0]]),
+   WR('D. Write two ways to behave well in the mosque.',['1. ______________________________','2. ______________________________'])),
+  pg('Topic Test: Salah (1)','A grown-up reads the instructions and marks the test out of 20.','Check the five prayers and their times.',
+   SC(20,10,16),
+   MA('1. Match the prayer to its time. Write the letter in the box. (5 marks)',['Fajr','Zuhr','Asr','Maghrib','Isha'],['before sunrise','after midday','in the afternoon','just after sunset','at night']),
+   CH('2. Circle the answer. (5 marks)',[['How many times a day do Muslims pray?',['five','three'],0],['Salah is a ... of Islam.',['pillar','story'],0],['Before Salah we must be ...',['clean','sleepy'],0],['Muslims pray together in the ...',['mosque','park'],0],['The call to prayer is the ...',['azan','bell'],0]]),
+   WR('Which prayer do you pray with your family? (no marks)',['______________________________________'])),
+  pg('Topic Test: Salah (2)','Add up your marks from both pages.','Check the azan and manners at the mosque.',
+   CH('3. Good or not good at the mosque? Circle. (4 marks)',[['Sitting quietly',0],['Running about',1],['Keeping it clean',0],['Shouting',1]],['good','not good']),
+   CH('4. True or false? Circle. (4 marks)',[['Hazrat Bilal (RA) gave the azan.',0],['We listen quietly to the azan.',0],['Isha is the morning prayer.',1],['We go to the mosque with wudu.',0]],TF),
+   BK(['clean','five']),
+   F('5. Use the words in the box. (2 marks)',['Muslims pray {{five}} times a day.','We keep the mosque {{clean}}.'],1),
+   HOW),
+  pg('Word Mat: Salah','Keep this mat on the table. Read the words together.','Know the five prayers, the azan and the mosque.',
+   PRAY('The five daily prayers'),
+   CN(['mosque','droplet'],'<b>Salah</b> is a basic pillar of Islam. We pray when our body and clothes are clean, after <b>wudu</b>.','Salah'),
+   CN(['loudspeaker','mosque'],'The <b>azan</b> is the call to prayer. Hazrat Bilal (RA) gave the azan from the roof of the Kaaba.','Azan'),
+   NO('<b>At the mosque</b>: go clean and with wudu · sit quietly · keep it clean · respect every place of worship'),
+   BK(['Salah','pillar','Fajr','Zuhr','Asr','Maghrib','Isha','azan','wudu','mosque']))]);
+
+ /* ---- new pages: Topic 3 ---- */
+ addPages(S,'Good manners',[
+  pg('Good Manners Warm-up ★','Start here if this topic is new. Practise saying salam to each other.','Greet people with salam and choose good habits.',
+   CN(['waving-hand','smiling-face'],'We say <b>Assalam o Alaikum</b> when we meet someone. They answer <b>Wa Alaikum Assalam</b>.','Salam'),
+   CP('A. Good habit or bad habit? Circle.',[['waving-hand','saying salam',0],['old-man','helping Dada',0],['thumbs-down','being rude',1],['wastebasket','dropping litter',1]],GN),
+   F('B. Fill in.',['When I meet my teacher I say {{Assalam o Alaikum}}.'],1),
+   DR('C. Draw yourself saying salam to a friend.',110),
+   WR('D. Who will you say salam to tomorrow?',['I will say salam to ______________________________.'])),
+  pg('Good Manners Challenge ★★★','Read each question on your own first. A grown-up can help.','Choose the polite thing to do and explain why manners matter.',
+   CH('A. True or false? Circle.',[['Saying salam is a Sunnah.',0],['We greet only people we know well.',1],['We say salam when we enter our home.',0],['We are kind to younger children.',0],['We can be rude to elders.',1]],TF),
+   CH('B. What should you do? Circle.',[['Dadi needs her glasses.',['bring them to her','ignore her'],0],['Your baby cousin drops a toy.',['pick it up for her','take it'],0],['Ammi calls you for dinner.',['come at once','keep playing'],0]]),
+   CH('C. Which is the odd one out? Circle it.',[['',['helping','sharing','pushing'],2],['',['shouting','respecting','obeying'],0]]),
+   WR('D. Why was the Holy Prophet (PBUH) called Sadiq?',['Because he ______________________________.'])),
+  pg('Topic Test: Good Manners (1)','A grown-up reads the instructions and marks the test out of 20.','Check salam and good habits.',
+   SC(20,10,16),
+   CH('1. Circle the answer. (5 marks)',[['When we meet someone we say ...',['Assalam o Alaikum','Goodbye'],0],['We answer salam with ...',['Wa Alaikum Assalam','Thank you'],0],['Saying salam is a ...',['Sunnah','game'],0],['We say salam when we ... our home.',['enter','paint'],0],['We say salam to ...',['everyone','no one'],0]]),
+   CH('2. Good habit or bad habit? Circle. (5 marks)',[['respecting elders',0],['obeying parents',0],['hurting a little child',1],['telling the truth',0],['grabbing toys',1]],GN),
+   WR('Write one good habit you have. (no marks)',['______________________________________'])),
+  pg('Topic Test: Good Manners (2)','Add up your marks from both pages.','Check Sadiq, Amin and kind choices.',
+   MA('3. Match. Write the letter in the box. (2 marks)',['Sadiq','Amin'],['truthful','trustworthy']),
+   CH('4. What is the good thing to do? Circle. (4 marks)',[['Nana is speaking.',['listen','talk over him'],0],['Your sister is sad.',['be kind','laugh'],0],['Abbu asks for help.',['help him','hide'],0],['You find money at school.',['give it to the teacher','keep it'],0]]),
+   BK(['respect','obey','kind','salam']),
+   F('5. Use the words in the box. (4 marks)',['We {{respect}} our elders.','We {{obey}} our parents.','We are {{kind}} to younger children.','We say {{salam}} when we meet.'],1),
+   HOW),
+  pg('Word Mat: Good Manners','Keep this mat on the table. Read the words together.','Know the words for good manners and salam.',
+   CN(['waving-hand','house'],'<b>Assalam o Alaikum</b> · answer: <b>Wa Alaikum Assalam</b>. Saying salam is a Sunnah. Say it when you meet people and when you go into or out of your home.','Salam'),
+   CN(['old-man','old-woman','baby'],'<b>Respect</b> elders · <b>obey</b> parents · be <b>kind</b> to younger children','Good manners'),
+   CN(['star','red-heart'],'The Holy Prophet (PBUH) was <b>Sadiq</b> (truthful) and <b>Amin</b> (trustworthy).','Our best example'),
+   NO('<b>Good habits</b>: telling the truth · sharing · helping · listening<br><b>Bad habits</b>: lying · pushing · being rude · dropping litter'),
+   BK(['salam','Sunnah','respect','obey','kind','Sadiq','Amin','good habit']),
+   DR('Draw yourself helping someone at home.',90))]);
+
+ /* ---- new pages: Topic 4 ---- */
+ addPages(S,'Allah\'s beautiful names',[
+  pg('Allah’s Blessings Warm-up ★','Start here if this topic is new. Name the blessings around you.','Name some of Allah’s blessings.',
+   CN(['sun','droplet','red-apple'],'Allah gives us sunlight, water and food. These are His <b>blessings</b>.','Blessings'),
+   FP('A. Write the blessing.',[['sun','{{sunlight}}'],['droplet','{{water}}'],['red-apple','{{food}}']],3),
+   BK(['sunlight','water','food']),
+   CP('B. Who gives us these blessings? Circle.',[['house','a home',0],['red-heart','a family',0]],['Allah','a shop']),
+   DR('C. Draw a blessing you love.',110),
+   CH('D. True or false? Circle.',[['Water is a blessing.',0],['We should waste food.',1]],TF)),
+  pg('Allah’s Blessings Challenge ★★★','Read each question on your own first. A grown-up can help.','Show ways of being grateful and asking Allah for help.',
+   CH('A. True or false? Circle.',[['Water is a blessing from Allah.',0],['Wasting food is a good habit.',1],['We ask only Allah for help when things are hard.',0],['Our family is a blessing.',0],['Allah made the rain and the rivers.',0]],TF),
+   CH('B. Grateful or not grateful? Circle.',[['Sharing my lunch with a friend',0],['Leaving the tap running',1],['Taking care of my toys',0],['Saying “I never get anything”',1],['Saying thank you for my food',0]],GR),
+   WR('C. You lost your favourite pencil. What can you do?',['I can ______________________________.']),
+   WR('D. Write three blessings you have.',['1. __________ 2. __________ 3. __________'])),
+  pg('Topic Test: Allah’s Blessings (1)','A grown-up reads the instructions and marks the test out of 20.','Check naming Allah’s blessings.',
+   SC(20,10,16),
+   FP('1. Write the blessing. (4 marks)',[['sun','{{sunlight}}'],['droplet','{{water}}'],['red-apple','{{food}}'],['house','a {{home}}']],2),
+   BK(['sunlight','water','food','home']),
+   CH('2. Circle the answer. (6 marks)',[['Who gives us all blessings?',['Allah','people'],0],['Who do we ask for help when things are hard?',['only Allah','no one'],0],['We should ... food.',['not waste','throw away'],0],['Our parents are a ...',['blessing','problem'],0],['Water is a ...',['blessing','toy'],0],['Allah made ...',['everything','nothing'],0]])),
+  pg('Topic Test: Allah’s Blessings (2)','Add up your marks from both pages.','Check being grateful.',
+   CH('3. Grateful or not grateful? Circle. (4 marks)',[['Eating all my food',0],['Wasting water',1],['Thanking Allah for my family',0],['Breaking my toys on purpose',1]],GR),
+   CH('4. True or false? Circle. (4 marks)',[['Sunlight is a blessing from Allah.',0],['We should complain all the time.',1],['Allah made the rain.',0],['We are grateful to Allah.',0]],TF),
+   BK(['grateful','blessings']),
+   F('5. Use the words in the box. (2 marks)',['Allah gives us many {{blessings}}.','We are {{grateful}} to Allah.'],1),
+   HOW),
+  pg('Word Mat: Allah’s Blessings','Keep this mat on the table. Read the words together.','Know words about Allah’s blessings and being grateful.',
+   CN(['sun','droplet','red-apple','house'],'<b>sunlight</b> · <b>water</b> · <b>food</b> · a <b>home</b> · a <b>family</b>: all are blessings from Allah.','Blessings'),
+   CN(['smiling-face-with-smiling-eyes','red-heart'],'We are <b>grateful</b>: we thank Allah, we do not waste and we take care of what we have.','Being grateful'),
+   NO('<b>When things are hard</b>, we ask only Allah for help.'),
+   NO('<b>Ways to be grateful</b>: eat without wasting · turn off the tap · look after toys · share with others'),
+   BK(['blessing','grateful','thank','Allah','share','waste']),
+   DR('Draw one blessing you are thankful for.',165))]);
+});

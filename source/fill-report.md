@@ -66,19 +66,10 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p29 0.20 Hazrat Khadija (RA) / Her Qualities
 - p30 0.04 Hazrat Khadija (RA) / Supporting Others
 
-## g1-islamiat (30 pages)
-- p1 0.38 Kalima and Bismillah / Kalima Tayyiba
+## g1-islamiat (21 pages)
 - p2 0.34 Kalima and Bismillah / Bismillah
-- p3 0.39 Kalima and Bismillah / Allah's Gifts
-- p4 0.31 Pillars of Islam / Five Pillars
-- p5 0.30 Pillars of Islam / Five Prayers
 - p6 0.20 Pillars of Islam / Ramadan
-- p7 0.30 Good manners / Greetings
-- p8 0.30 Good manners / Good or Not Good?
-- p9 0.09 Good manners / My Good Deed
 - p10 0.25 Allah's beautiful names / Names and Meanings
-- p11 0.20 Allah's beautiful names / Allah Gives Us
-- p12 0.36 Allah's beautiful names / Thank You, Allah
 - p13 0.25 Cleanliness / Clean Habits
 - p14 0.25 Cleanliness / Keep It Clean
 - p15 0.15 Cleanliness / My Clean Routine

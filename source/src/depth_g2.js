@@ -8024,3 +8024,161 @@ DEPTH.push(({addPages})=>{const S='g2-islamiat';
    CN(['old-woman','handshake','red-heart'],'respect elders · obey parents · tell the truth · share · help','Good deeds'),
    BK(['angel','light','obey','faith','Jibrael','Mikaeel','Israfeel','Izraeel']))]);
 });
+
+/* D141: Grade 2 Islamiat (g2-islamiat) topics 5 to 8 (The Holy Prophet's childhood; Zakat and charity; Hajj; Keeping promises).
+   Facts only from the Single National Curriculum Islamiyat outline (Classes 1 and 2) and the SNC-based KP primary Islamiyat
+   outcomes: the Holy Prophet (PBUH) born in Makkah, his family (father, mother, grandfather, foster mother, uncle),
+   Hazrat Abu Talib's love and care for him, Sadiq and Amin, putting the Black Stone back in the Kaaba wall, his good character
+   (keeping promises, kindness, forgiving), the good of telling the truth and the harm of lying. No Arabic, Quran verses,
+   Hadith or duas. Left out (not in the Class 1 to 3 outline, needs Sumbul's book): Zakat rulings and Hajj, so Topic 7 Hajj
+   (p19 to p21) is not topped up and gets no new pages, and Topic 6 is topped up and extended only with sharing, helping and
+   kindness to people in need given as good habits, not rulings. */
+DEPTH.push(({addPages})=>{const S='g2-islamiat';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you know now.',['I know ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const KP=['kept','broken'],GD=['good','not good'];
+ const FAM=['Hazrat Abdullah','Hazrat Aminah','Abdul Muttalib','Hazrat Halima Sadia','Hazrat Abu Talib'];
+ const FAMR=['his father','his mother','his grandfather','his foster mother, who cared for him as a baby','his uncle, who raised him and loved him'];
+
+ /* ---- Topic 5: The Holy Prophet's childhood ---- */
+ mo(13,'Early Years',
+  CN(['house','desert','camel'],'The Holy Prophet (PBUH) was born in <b>Makkah</b>. His father <b>Hazrat Abdullah</b> died before he was born. His mother <b>Hazrat Aminah</b> loved him very much. As a baby he lived in the desert with his foster mother <b>Hazrat Halima Sadia</b>.','His birth and family'),
+  CY('Who looked after him? Write the names.',[['woman-with-headscarf','his mother {{Aminah}}'],['desert','foster mother {{Halima}} Sadia'],['old-man','grandfather {{Abdul Muttalib}}'],['man','uncle {{Abu Talib}}']]));
+ mo(14,'Good Qualities',
+  CN(['check-mark-button','shield','red-heart'],'Even as a boy the Holy Prophet (PBUH) always told the truth and kept things safe for others. The people of Makkah called him <b>Sadiq</b> (truthful) and <b>Amin</b> (trustworthy).','Sadiq and Amin'),
+  MA('Match the word to its meaning. Write the letter.',['Sadiq','Amin'],['truthful','trustworthy']),
+  CH('Which would the Holy Prophet (PBUH) do? Circle.',[['A friend gives you a toy to keep safe.',['keep it safe and give it back','lose it'],0],['You broke a cup.',['tell the truth','hide it'],0],['A younger child is sad.',['be kind to him','laugh at him'],0],['Someone is rude to you.',['forgive','shout back'],0]]));
+ mo(15,'Like the Holy Prophet (PBUH)',
+  CN(['man','red-heart'],'<b>Hazrat Abu Talib</b>, his uncle, loved the Holy Prophet (PBUH) very much. He took him home, cared for him and kept him close, even on journeys.','A loving uncle'),
+  CH('Good or not good? Circle.',[['Telling the truth',0],['Keeping a friend’s secret safe',0],['Breaking a promise',1],['Being kind to children',0],['Taking things without asking',1]],GD),
+  BK(['truthful','trustworthy','kind','forgiving']),
+  F('Use the words in the box.',['He always told the truth. He was {{truthful}}.','People left things with him. He was {{trustworthy}}.','He was gentle with children. He was {{kind}}.','He did not stay angry. He was {{forgiving}}.'],1));
+
+ /* ---- Topic 6: Zakat and charity (sharing and helping as good habits) ---- */
+ mo(16,'Giving',
+  CN(['bread','t-shirt','handshake'],'Some people do not have enough food or warm clothes. We can <b>share</b> what we have and <b>help</b> them. Being kind to people in need makes Allah happy and makes them smile.','Sharing and helping'),
+  CP('What can we share? Circle yes or no.',[['bread','bread',0],['coat','a warm coat',0],['books','old books',0],['crying-face','unkind words',1]],['yes','no']),
+  WR('Write one thing you could share with a friend.',[L]));
+ mo(17,'Ways to Give',
+  CH('Kind or not kind? Circle.',[['Giving my old clothes that still fit someone',0],['Sharing my lunch with a hungry friend',0],['Laughing at a child with torn shoes',1],['Giving a smile and a salam',0],['Throwing away good food',1]],['kind','not kind']),
+  WP('Sharing sums.',['Ali has 6 apples. He gives 2 to his neighbour. He has {{4}} left.','Sara packs 5 books and 3 toys to give away. That is {{8}} things.','Ammi makes 10 rotis and shares half. She shares {{5}}.','We collect 4 coats on Monday and 3 on Tuesday. That is {{7}} coats.']),
+  WR('Who could you help this week?',[L]));
+ mo(18,'My Giving Box',
+  CN(['package','wrapped-gift'],'A <b>giving box</b> is a box at home for things to share: clothes that are too small, toys we do not use and books we have read. When it is full we give it to people who need it.','A giving box'),
+  CP('Put it in the giving box? Circle.',[['dress','a dress that is too small',0],['teddy-bear','a toy I do not use',0],['books','books I have read',0],['cross-mark','broken things',1]],['yes','no']),
+  WR('Draw or list three things for your giving box.',['1. ________________ 2. ________________ 3. ________________']),
+  DR('Draw your giving box.',120));
+
+ /* ---- Topic 8: Keeping promises ---- */
+ mo(22,'Promises',
+  CN(['handshake','check-mark-button'],'A <b>promise</b> is when we say we <b>will</b> do something. Keeping our promises was part of the good character of the Holy Prophet (PBUH). We should only promise what we can do.','What is a promise?'),
+  CH('Kept or broken? Circle.',[['I said I would tidy my room, and I did.',0],['I promised to share, but I hid my crayons.',1],['I said I would call Nani, and I did.',0],['I promised to be quiet, but I shouted.',1]],KP),
+  WR('Write a promise you kept this week.',['I promised to ______________________ and I did it.']),
+  WR('Write a promise someone kept for you.',[L]));
+ mo(23,'Trust',
+  CN(['shield','red-heart'],'When we keep promises and tell the truth, people <b>trust</b> us. Telling lies and breaking promises makes people sad and they stop trusting us.','Trust'),
+  MA('Match. Write the letter.',['Telling the truth','Telling a lie','Keeping a promise','Breaking a promise'],['people trust us','people stop believing us','friends can count on us','friends feel let down']),
+  CH('Circle the answer.',[['The Holy Prophet (PBUH) was called Amin. Amin means ...',['trustworthy','strong'],0],['If you cannot keep a promise you should ...',['say sorry and tell the truth','pretend you forgot'],0],['Truth makes people ...',['trust us','sad'],0]]));
+ mo(24,'A Promise',
+  CN(['writing-hand','check-mark-button'],'Think before you promise. Then do what you said. Write a promise you can keep this week.','My promise'),
+  WR('Write two more promises you can keep.',['1. I promise to '+L.slice(16),'2. I promise to '+L.slice(16)]),
+  WR('Did I keep it? Write yes or not yet each day.',['Mon ______ Tue ______ Wed ______ Thu ______ Fri ______']),
+  WR('How did you feel when you kept your promise?',[L,L]),
+  DR('Draw yourself keeping your promise.',150));
+
+ /* ---- new pages: Topic 5 ---- */
+ addPages(S,"The Holy Prophet's childhood",[
+  pg('The Holy Prophet’s Childhood Warm-up ★','Start here if this topic is new. Read the facts together and say the names slowly.','Know where the Holy Prophet (PBUH) was born and who cared for him.',
+   CN(['house','red-heart'],'The Holy Prophet (PBUH) was born in <b>Makkah</b>. His mother was <b>Hazrat Aminah</b>. His uncle <b>Hazrat Abu Talib</b> loved him and cared for him.','His childhood'),
+   BK(['Makkah','Aminah','Abu Talib','truthful']),
+   F('A. Use the words in the box.',['He was born in {{Makkah}}.','His mother was Hazrat {{Aminah}}.','His uncle Hazrat {{Abu Talib}} cared for him.','He always told the truth. He was {{truthful}}.'],1),
+   CH('B. Circle the answer.',[['Where was the Holy Prophet (PBUH) born?',['Makkah','Lahore'],0],['Who raised him and loved him?',['his uncle Abu Talib','a king'],0],['People called him Sadiq. Sadiq means ...',['truthful','tall'],0]]),
+   DR('C. Draw a kind thing you can do today.',100)),
+  pg('The Holy Prophet’s Childhood Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about his family, his character and the Black Stone story.',
+   CN(['rock','handshake'],'Before he became a prophet, the tribes of Makkah argued about who would put the <b>Black Stone</b> back in the wall of the <b>Kaaba</b>. The Holy Prophet (PBUH) put the stone on a sheet. A leader from each tribe held a corner and they lifted it together. Then he put it in its place with his own hands. Everyone was happy and the fight stopped.','The Black Stone'),
+   CH('A. Spot the mistake. True or false? Circle.',[['His father looked after him when he was a boy.',1],['Hazrat Abu Talib was his uncle.',0],['People called him Amin because he kept things safe.',0],['He let the tribes fight over the Black Stone.',1]],TF),
+   CH('B. Why was the Black Stone idea wise? Circle.',[['Every tribe had a share in the work.',['wise','not wise'],0],['Only one tribe would be happy.',['wise','not wise'],1]]),
+   WR('C. Your friends argue over a ball. How could you help them share, like the Holy Prophet (PBUH)?',[L,L])),
+  pg('Topic Test: The Holy Prophet’s Childhood (1)','A grown-up reads the instructions and marks the test out of 20.','Check his birth, his family and who cared for him.',
+   SC(20,10,16),
+   MA('1. Match the name to who they were. Write the letter. (5 marks)',FAM,FAMR),
+   CH('2. Circle the answer. (5 marks)',[['Where was the Holy Prophet (PBUH) born?',['Makkah','Madinah'],0],['His father died ...',['before he was born','when he was ten'],0],['Where did he live as a baby with Hazrat Halima Sadia?',['in the desert','by the sea'],0],['Who looked after him after his grandfather?',['his uncle Abu Talib','his father'],0],['Hazrat Abu Talib ... him very much.',['loved','forgot'],0]])),
+  pg('Topic Test: The Holy Prophet’s Childhood (2)','Add up your marks from both pages.','Check Sadiq and Amin and his good character.',
+   BK(['Sadiq','Amin','Black Stone','promises']),
+   F('3. Use the words in the box. (4 marks)',['People called him {{Sadiq}}, the truthful.','People called him {{Amin}}, the trustworthy.','He helped the tribes put back the {{Black Stone}}.','He always kept his {{promises}}.'],1),
+   CH('4. Like the Holy Prophet (PBUH) or not? Circle. (4 marks)',[['Telling the truth',0],['Keeping a promise',0],['Being unkind to a child',1],['Forgiving a friend',0]],['like him','not like him']),
+   WR('5. Write two of his good qualities. (2 marks)',['1. '+L,'2. '+L]),
+   HOW),
+  pg('Word Mat: The Holy Prophet’s Childhood','Keep this mat on your desk. Read the words together.','Know the key names and words for this topic.',
+   CN(['house','desert'],'The Holy Prophet (PBUH) was born in <b>Makkah</b>.','His birth'),
+   NO('<b>His family</b><br>Father: Hazrat Abdullah · Mother: Hazrat Aminah · Grandfather: Abdul Muttalib · Foster mother: Hazrat Halima Sadia · Uncle: Hazrat Abu Talib, who raised him with love'),
+   CY('Who cared for him',[['woman-with-headscarf','mother'],['desert','foster mother'],['old-man','grandfather'],['man','uncle']]),
+   NO('<b>Sadiq</b>: truthful · <b>Amin</b>: trustworthy. The people of Makkah called him both.'),
+   NO('<b>The Black Stone</b>: he put it on a sheet, every tribe lifted a corner, and he set it in the Kaaba wall. The fight stopped.'),
+   CN(['red-heart','handshake','check-mark-button'],'truthful · trustworthy · keeps promises · kind · forgiving','His good character'),
+   BK(['Makkah','Aminah','Abdullah','Abu Talib','Sadiq','Amin','character']))]);
+
+ /* ---- new pages: Topic 6 ---- */
+ addPages(S,'Zakat and charity',[
+  pg('Sharing and Helping Warm-up ★','Start here if this topic is new. Talk about things you can share at home and at school.','Know that sharing and helping people in need is a good deed.',
+   CN(['bread','handshake','smiling-face-with-smiling-eyes'],'When we <b>share</b> food, clothes or books with people in need, we do a good deed. A smile and kind words are also a way to help.','Sharing'),
+   CP('A. Can we share it? Circle.',[['bread','bread',0],['coat','a coat',0],['red-apple','an apple',0],['pencil','a pencil',0]],['yes','no']),
+   BK(['share','help','kind']),
+   F('B. Use the words in the box.',['I {{share}} my lunch with a friend.','I {{help}} Ammi carry the bags.','I am {{kind}} to people in need.'],1),
+   DR('C. Draw yourself sharing something.',110)),
+  pg('Sharing and Helping Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about kind ways to help and solve sharing problems.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Only rich people can help others.',1],['A smile is a kind thing to give.',0],['We should laugh at people who are poor.',1],['Giving clothes that still fit someone is helpful.',0],['We should give away broken things.',1]],TF),
+   WP('B. Sharing problems.',['12 sweets shared equally by 3 children: each gets {{4}}.','Bilal has 9 pencils. He gives 4 to a new boy. He has {{5}} left.','The class collects 8 books and 7 toys. That is {{15}} things.','10 children each bring 2 cans of food. That is {{20}} cans.']),
+   CH('C. What is the kindest thing to do? Circle.',[['A new girl has no pencil.',['lend her one','ignore her'],0],['An old man carries a heavy bag.',['help him','walk past fast'],0]]),
+   WR('D. Write one way your class could help people in need.',[L])),
+  pg('Topic Test: Sharing and Helping (1)','A grown-up reads the instructions and marks the test out of 20.','Check what we can share and kind ways to help.',
+   SC(20,10,16),
+   CP('1. Is it good to share? Circle. (5 marks)',[['bread','food',0],['coat','warm clothes',0],['books','books',0],['teddy-bear','toys',0],['crying-face','unkind words',1]],['yes','no']),
+   CH('2. Kind or not kind? Circle. (5 marks)',[['Giving a smile and a salam',0],['Sharing an umbrella in the rain',0],['Wasting food',1],['Helping a friend who fell',0],['Keeping all the crayons',1]],['kind','not kind'])),
+  pg('Topic Test: Sharing and Helping (2)','Add up your marks from both pages.','Check sharing sums and the giving box.',
+   WP('3. Solve. (4 marks)',['8 rotis shared equally by 2 families: each gets {{4}}.','Ayan gives 3 of his 10 toys away. He keeps {{7}}.','5 coats and 5 sweaters: {{10}} warm things.','Sana shares 6 grapes with 3 friends equally. Each gets {{2}}.']),
+   CH('4. Put it in the giving box? Circle. (4 marks)',[['A jumper that is too small',0],['A broken toy',1],['A book I have read',0],['A torn shoe',1]],['yes','no']),
+   WR('5. Write two things you could share. (2 marks)',['1. '+L,'2. '+L]),
+   HOW),
+  pg('Word Mat: Sharing and Helping','Keep this mat on your desk. Read the words together.','Know the key words about sharing and helping.',
+   CN(['bread','t-shirt','books','teddy-bear'],'food · clothes · books · toys · time · a smile','Things we can share'),
+   CN(['handshake','red-heart'],'Sharing and helping people in need is a <b>good deed</b>. We give with a kind heart and good things, not broken ones.','Why we help'),
+   CN(['package','wrapped-gift'],'A box at home for clothes, toys and books to give away.','Giving box'),
+   NO('<b>Kind words</b>: Assalam o Alaikum · please · thank you · can I help?'),
+   CY('How we fill a giving box',[['eyes','look'],['package','sort'],['soap','clean'],['wrapped-gift','pack'],['handshake','give']]),
+   BK(['share','help','kind','need','give','good deed','giving box','smile']))]);
+
+ /* ---- new pages: Topic 8 ---- */
+ addPages(S,'Keeping promises',[
+  pg('Keeping Promises Warm-up ★','Start here if this topic is new. Talk about a promise someone made to you.','Know what a promise is and why we keep it.',
+   CN(['handshake','check-mark-button'],'A <b>promise</b> is saying we will do something. We <b>keep</b> a promise when we do it. The Holy Prophet (PBUH) always kept his promises.','A promise'),
+   CH('A. Kept or broken? Circle.',[['I said I would help, and I helped.',0],['I said I would return the book, but I did not.',1],['I said I would come at 4, and I came at 4.',0]],KP),
+   BK(['promise','keep','truth']),
+   F('B. Use the words in the box.',['A {{promise}} is saying I will do something.','I always {{keep}} my promises.','I tell the {{truth}}.'],1),
+   DR('C. Draw yourself keeping a promise.',100)),
+  pg('Keeping Promises Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about promises, truth and trust.',
+   CH('A. Spot the mistake. True or false? Circle.',[['It is fine to break a promise if no one sees.',1],['Telling the truth makes people trust us.',0],['We should promise things we cannot do.',1],['Keeping promises was part of the Holy Prophet’s good character.',0],['Lying can hurt other people.',0]],TF),
+   CH('B. What should you do? Circle.',[['You promised to play, but Ammi needs help.',['tell your friend the truth and play later','just never come'],0],['You forgot your promise to return a pencil.',['say sorry and return it','hide it'],0]]),
+   MA('C. Match. Write the letter.',['Sadiq','Amin','promise','lie'],['truthful','trustworthy','saying I will do it','words that are not true']),
+   WR('D. Why should we think before we promise?',[L])),
+  pg('Topic Test: Keeping Promises (1)','A grown-up reads the instructions and marks the test out of 20.','Check what promises are and kept or broken.',
+   SC(20,10,16),
+   CH('1. Kept or broken? Circle. (5 marks)',[['I said I would feed the cat, and I did.',0],['I said I would share, but I did not.',1],['I promised to finish homework, and I did.',0],['I said I would be on time, but I came late.',1],['I said I would help Dada, and I did.',0]],KP),
+   CH('2. Circle the answer. (5 marks)',[['A promise is ...',['saying I will do something','a game'],0],['Keeping promises makes people ...',['trust us','angry'],0],['The Holy Prophet (PBUH) ... his promises.',['always kept','often broke'],0],['Amin means ...',['trustworthy','fast'],0],['Telling lies makes people ...',['stop trusting us','trust us more'],0]]),
+   DR('Draw a time you kept a promise. (no marks)',90)),
+  pg('Topic Test: Keeping Promises (2)','Add up your marks from both pages.','Check truth, trust and making good promises.',
+   MA('3. Match. Write the letter. (4 marks)',['Telling the truth','Breaking a promise','Keeping a promise','Saying sorry'],['people trust us','friends feel let down','friends can count on us','we fix a mistake']),
+   CH('4. Good promise or not? Circle. (4 marks)',[['I promise to tidy my toys.',0],['I promise to fly to the moon today.',1],['I promise to read every night.',0],['I promise to never ever be tired.',1]],['good promise','cannot keep it']),
+   WR('5. Write one promise you can keep. (2 marks)',['I promise to '+L,'I will do it by '+L]),
+   HOW),
+  pg('Word Mat: Keeping Promises','Keep this mat on your desk. Read the words together.','Know the key words about promises, truth and trust.',
+   CN(['handshake','check-mark-button'],'A <b>promise</b> is saying we will do something. We <b>keep</b> it by doing it.','Promise'),
+   CN(['shield','red-heart'],'Keeping promises and telling the truth make people <b>trust</b> us. Lies and broken promises make people sad.','Trust'),
+   NO('<b>Sadiq</b>: truthful · <b>Amin</b>: trustworthy. The Holy Prophet (PBUH) always told the truth and kept his promises.'),
+   CY('Good promise steps',[['thinking-face','think first'],['speech-balloon','promise'],['check-mark-button','do it'],['smiling-face-with-smiling-eyes','people trust you']]),
+   NO('If you cannot keep a promise: tell the truth, say sorry and make it right.'),
+   NO('<b>Kept</b>: I did what I said. · <b>Broken</b>: I did not do what I said.'),
+   BK(['promise','keep','break','truth','lie','trust','Sadiq','Amin']))]);
+});

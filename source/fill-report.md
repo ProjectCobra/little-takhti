@@ -34,22 +34,13 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p29 0.20 Hazrat Khadija (RA) / Her Qualities
 - p30 0.04 Hazrat Khadija (RA) / Supporting Others
 
-## g2-islamiat (28 pages)
+## g2-islamiat (19 pages)
 - p7 0.26 Islamic months / Months in Order
 - p8 0.26 Islamic months / Special Months
 - p9 0.20 Islamic months / The Moon
-- p13 0.31 The Holy Prophet's childhood / Early Years
-- p14 0.20 The Holy Prophet's childhood / Good Qualities
-- p15 0.04 The Holy Prophet's childhood / Like the Holy Prophet (PBUH)
-- p16 0.26 Zakat and charity / Giving
-- p17 0.15 Zakat and charity / Ways to Give
-- p18 0.09 Zakat and charity / My Giving Box
 - p19 0.26 Hajj / Hajj Facts
 - p20 0.15 Hajj / Hajj and Eid
 - p21 0.36 Hajj / Kaaba
-- p22 0.15 Keeping promises / Promises
-- p23 0.18 Keeping promises / Trust
-- p24 0.04 Keeping promises / A Promise
 - p25 0.20 Neighbours and guests / Good Neighbours
 - p26 0.14 Neighbours and guests / Welcoming Guests
 - p27 0.04 Neighbours and guests / Help a Neighbour

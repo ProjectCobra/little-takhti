@@ -6981,3 +6981,202 @@ DEPTH.push(({addPages})=>{const S='g1-ai';
    CN(['speech-balloon','smiling-face'],'please · thank you · sorry · excuse me','Polite words'),
    BK(['rule','safe','private','ask','check','stop','break','polite','grown-up','timer']))]);
 });
+
+/* D133: Grade 1 English Warm-up (english) topics 1 to 4 (Alphabet; Vocabulary; -ing verbs; A, an, plurals and pronouns).
+   Old pages p1 to p15 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end of the subject (after the writing pages) so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='english';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const MA=(h,left,right)=>({t:'match',h,left,right});
+ const L='______________________________________________';
+ const OM=['one','many'];
+
+ /* ---- Topic 1: Alphabet ---- */
+ mo(1,'Missing Letters',
+  BX('C. More small letters.',['{{v}}|w|{{x}}|y|{{z}}']),
+  F('D. What comes next?',['a b {{c}}','f g {{h}}','m n {{o}}','r s {{t}}','w x {{y}}','J K {{L}}'],3),
+  F('E. What comes in the middle?',['d {{e}} f','k {{l}} m','p {{q}} r','t {{u}} v','B {{C}} D','G {{H}} I'],3));
+ mo(2,'Capital and Small',
+  F('C. Write the capital letter.',['k → {{K}}','s → {{S}}','p → {{P}}','w → {{W}}','j → {{J}}','u → {{U}}'],3),
+  CH('D. Circle the word that starts with a capital letter.',[['ali / Ali',['ali','Ali'],1],['Sara / sara',['Sara','sara'],0],['lahore / Lahore',['lahore','Lahore'],1]]));
+ mo(3,'Beginning Sounds',
+  FP('C. Look at the picture. Write the first letter.',[['cat','{{c}}at'],['dog','{{d}}og'],['fish','{{f}}ish'],['pig','{{p}}ig'],['sun','{{s}}un'],['egg','{{e}}gg']],3),
+  CH('D. Which word starts with the same sound? Circle.',[['bat',['bus','cup'],0],['moon',['nut','mat'],1],['ten',['top','pen'],0]]));
+ mo(4,'Vowel Hunt',
+  F('C. Change the vowel. Make a new word.',['hat → h{{o}}t','pin → p{{e}}n','bug → b{{a}}g','cup → c{{a}}p'],2),
+  F('D. How many vowels? Count and write.',['apple: {{2}}','egg: {{1}}','banana: {{3}}','umbrella: {{3}}','insect: {{2}}','orange: {{3}}'],3));
+ /* ---- Topic 2: Vocabulary ---- */
+ mo(5,'My Classroom',
+  FP('B. Name the thing.',[['pencil','a {{pencil}}'],['books','{{books}}'],['chair','a {{chair}}'],['backpack','a {{bag}}'],['scissors','{{scissors}}'],['straight-ruler','a {{ruler}}']],3),
+  WR('C. Write two more things you can see in your classroom.',[L]));
+ mo(6,'Opposites',
+  CH('C. Circle the opposite.',[['clean',['dirty','new'],0],['left',['right','up'],0],['near',['far','tall'],0]]),
+  F('D. Finish the sentence with an opposite.',['An elephant is big. An ant is {{small}}.','Ice is cold. Tea is {{hot}}.']));
+ mo(7,'Sort the Words',
+  SO('B. Sort these words too.',['Body','Clothes','Food'],['hand','shirt','roti','nose','cap','rice','foot','socks','egg'],[0,1,2,0,1,2,0,1,2]),
+  CH('C. Circle the odd one out.',[['cat, cow, red, goat',['red','goat'],0],['mango, apple, chair, banana',['chair','apple'],0],['blue, pink, green, dog',['dog','pink'],0],['pen, book, bag, lion',['lion','bag'],0]]),
+  );
+ mo(10,'Read and Answer',
+  CH('D. True or false? Circle.',[['Zara is eating a mango.',1],['Moti is a dog.',0],['The sun is shining.',0],['Bilal is flying a kite.',1]],TF),
+  );
+ /* ---- Topic 3: -ing verbs ---- */
+ mo(8,'Adding -ing',
+  FP('C. Look at the picture. Write the -ing word.',[['person-walking','She is {{walking}}.'],['sleeping-face','He is {{sleeping}}.'],['cook','Ammi is {{cooking}}.'],['open-book','I am {{reading}}.']],2),
+  F('D. Take off -ing. Write the action word.',['jumping → {{jump}}','eating → {{eat}}','singing → {{sing}}','drawing → {{draw}}'],2));
+ mo(9,'Choose the -ing Word',
+  CH('C. Circle the right word.',[['The cow is ______ grass.',['eating','eat'],0],['I am ______ my teeth.',['brush','brushing'],1],['Hina is ______ a song.',['singing','sing'],0]]),
+  CP('D. What is happening in the picture? Circle.',[['sleeping-face','The baby is sleeping.',0],['cook','Ammi is jumping.',1],['open-book','Dada is reading.',0]],['right','wrong']),
+  );
+ mo(11,'Using -ing Words',
+  BK(['flying','drawing','fishing','helping']),
+  F('B. Use the words in the box.',['The kite is {{flying}} high.','Abbu is {{fishing}} in the river.','I am {{helping}} Ammi.','Sara is {{drawing}} a flower.'],1),
+  FP('C. Write the -ing word.',[['bird','The bird is {{singing}}.'],['dog','The dog is {{barking}}.'],['duck','The duck is {{quacking}}.'],['fish','The fish is {{swimming}}.']],2));
+ mo(12,'What Are They Doing?',
+  CH('C. What are they doing? Circle.',[['In the kitchen, Ammi is ______.',['cooking','sleeping'],0],['In bed, the baby is ______.',['sleeping','shopping'],0],['In the park, we are ______.',['playing','cooking'],0]]),
+  DR('D. Draw yourself doing something.',70));
+ /* ---- Topic 4: A, an, plurals and pronouns ---- */
+ mo(13,'A or An?',
+  FP('B. Write a or an.',[['ant','{{an}} ant'],['elephant','{{an}} elephant'],['onion','{{an}} onion'],['octopus','{{an}} octopus'],['dog','{{a}} dog'],['bus','{{a}} bus']],3),
+  SO('C. Sort the words.',['a','an'],['cat','eagle','pen','orange','fish','igloo'],[0,1,0,1,0,1]),
+  F('D. Fill in a or an.',['I ate {{an}} egg.','Ali has {{a}} kite.'],2));
+ mo(14,'One and Many',
+  CN(['dog'],'One dog. Two <b>dogs</b>. Add <b>s</b> to show more than one.','Add s'),
+  FP('B. Look and write.',[['dog','two {{dogs}}'],['duck','three {{ducks}}'],['egg','four {{eggs}}'],['pencil','two {{pencils}}'],['frog','five {{frogs}}'],['star','six {{stars}}']],3),
+  CH('C. One or many? Circle.',[['cars',1],['pen',0],['books',1],['cup',0],['trees',1],['hat',0]],OM),
+  );
+ mo(15,'He, She, It, They',
+  FP('B. Write he, she, it or they.',[['boy','{{He}} is a boy.'],['girl','{{She}} is a girl.'],['cat','{{It}} is a cat.'],['busts-in-silhouette','{{They}} are friends.']],2),
+  BK(['He','She','It','They']),
+  F('C. Use the words in the box.',['Abbu is tall. {{He}} is strong.','The ball is red. {{It}} is round.','Hina and Zain are friends. {{They}} play together.','Ammi is kind. {{She}} cooks rice.'],1),
+  WR('D. Write about your friend. Use he or she.',[L]));
+
+ /* ---- new pages: Topic 1 Alphabet ---- */
+ addPages(S,'Alphabet',[
+  pg('Alphabet Warm-up ★','Start here if this topic is new. Say each letter with a grown-up.','Say and write letters in order.',
+   CN(['abc','input-latin-letters'],'There are <b>26</b> letters in the alphabet. They go in order: <b>a b c d e</b> ... <b>x y z</b>.','The alphabet'),
+   BX('A. Trace and fill in.',['a|b|{{c}}|d|e|{{f}}|g','h|{{i}}|j|k|{{l}}|m|n','o|p|{{q}}|r|s|{{t}}|u','v|{{w}}|x|y|{{z}}']),
+   FP('B. Write the first letter.',[['red-apple','{{a}}pple'],['bus','{{b}}us'],['cat','{{c}}at'],['dog','{{d}}og'],['egg','{{e}}gg'],['fish','{{f}}ish']],3),
+   MA('C. Match capital and small.',['A','B','C'],['a','b','c'])),
+  pg('Alphabet Challenge ★★★','Read each question on your own first. A grown-up can help.','Use alphabetical order and letter sounds.',
+   CH('A. True or false? Circle.',[['There are 26 letters.',0],['b comes after c.',1],['a, e, i, o, u are vowels.',0],['z is the first letter.',1]],TF),
+   F('B. Put the letters in order.',['c a b → {{a b c}}','f d e → {{d e f}}','m o n → {{m n o}}','z x y → {{x y z}}'],2),
+   F('C. Put the words in ABC order.',['dog, apple, cat → {{apple, cat, dog}}','sun, ball, mango → {{ball, mango, sun}}'],1),
+   CH('D. Spot the mistake. Circle the wrong one.',[['a b c e',['c','e'],1],['p q s t',['s','q'],0]]),
+   WR('E. Write your name. Circle the capital letter.',[L])),
+  pg('Topic Test: Alphabet (1)','A grown-up reads the instructions and marks the test out of 20.','Check letter order and capital and small letters.',
+   SC(28,14,22),
+   BX('1. Fill in the missing letters. (6 marks)',['a|{{b}}|c|{{d}}|e|f','m|n|{{o}}|p|{{q}}|r','u|v|{{w}}|x|y|{{z}}']),
+   F('2. Write the small letter. (4 marks)',['G → {{g}}','R → {{r}}','H → {{h}}','N → {{n}}'],2),
+   F('3. What comes next? (4 marks)',['b c {{d}}','h i {{j}}','s t {{u}}','D E {{F}}'],2),
+   F('4. Put the words in ABC order. (2 marks)',['pen, cat, bag → {{bag, cat, pen}}','sun, egg, mat → {{egg, mat, sun}}'],1)),
+  pg('Topic Test: Alphabet (2)','Add up your marks from both pages.','Check first sounds and vowels.',
+   FP('5. Write the first letter. (4 marks)',[['sun','{{s}}un'],['pig','{{p}}ig'],['bus','{{b}}us'],['kite','{{k}}ite']],2),
+   F('6. Fill in the missing vowel. (4 marks)',['c{{u}}p','b{{e}}d','d{{o}}ll','p{{i}}n'],2),
+   CH('7. Circle the vowel. (2 marks)',[['b   a   t',['b','a','t'],1],['m   u   d',['m','u','d'],1]]),
+   CH('8. Circle the name with a capital letter. (2 marks)',[['zain / Zain',['zain','Zain'],1],['Karachi / karachi',['Karachi','karachi'],0]]),
+   HOW),
+  pg('Word Mat: Alphabet','Keep this mat on your desk. Read the letters together.','Know the alphabet, capital and small letters and vowels.',
+   CN(['abc'],'A a · B b · C c · D d · E e · F f · G g · H h · I i · J j · K k · L l · M m · N n · O o · P p · Q q · R r · S s · T t · U u · V v · W w · X x · Y y · Z z','Capital and small'),
+   CN(['red-apple','egg','umbrella'],'The vowels are <b>a e i o u</b>. Every word has a vowel: c<b>a</b>t, p<b>e</b>n, p<b>i</b>g, d<b>o</b>g, s<b>u</b>n.','Vowels'),
+   CN(['writing-hand'],'Use a capital letter for the start of a <b>name</b> (Ali, Lahore) and the start of a <b>sentence</b>.','Capital letters'),
+   CN(['red-apple','bus','cat','dog','egg','fish'],'<b>a</b> apple · <b>b</b> bus · <b>c</b> cat · <b>d</b> dog · <b>e</b> egg · <b>f</b> fish','Letter sounds'),
+   CN(['abc'],'For <b>ABC order</b>, look at the first letter: <b>a</b>pple, <b>b</b>all, <b>c</b>at, <b>d</b>og.','ABC order'),
+   BK(['letter','capital','small','vowel','sound','order','first','last'])),
+ ]);
+ /* ---- Topic 2: Vocabulary ---- */
+ addPages(S,'Vocabulary',[
+  pg('Vocabulary Warm-up ★','Start here if this topic is new. Name each picture with a grown-up.','Name everyday things.',
+   CN(['books','chair','pencil'],'<b>Naming words</b> tell us the names of things: book, chair, pencil, mango, cat.','Naming words'),
+   FP('A. Name the picture.',[['pencil','{{pencil}}'],['chair','{{chair}}'],['books','{{books}}'],['mango','{{mango}}'],['cat','{{cat}}'],['sun','{{sun}}']],3),
+   MA('B. Match the opposites.',['big','hot','up','day'],['small','cold','down','night']),
+   SO('C. Fruit or animal?',['Fruit','Animal'],['banana','goat','apple','cow'],[0,1,0,1])),
+  pg('Vocabulary Challenge ★★★','Read each question on your own first. A grown-up can help.','Use new words and opposites in sentences.',
+   CH('A. Circle the odd one out.',[['desk, chair, board, tiger',['tiger','desk'],0],['red, blue, cup, green',['cup','blue'],0],['goat, cow, mango, hen',['mango','hen'],0]]),
+   F('B. Write the opposite to finish the sentence.',['The glass is full. The cup is {{empty}}.','The door is open. The window is {{shut}}.','Dada is old. The baby is {{young}}.'],1),
+   CH('C. True or false? Circle.',[['A clock tells the time.',0],['We write with an eraser.',1],['A mango is a fruit.',0]],TF),
+   WR('D. Write a sentence with the word "board".',[L]),
+   WP('E. Work it out.',['There are 4 chairs and 3 desks. There are {{7}} things.'])),
+  pg('Topic Test: Vocabulary (1)','A grown-up reads the instructions and marks the test out of 20.','Check naming words and opposites.',
+   SC(25,13,20),
+   FP('1. Name the picture. (4 marks)',[['backpack','{{bag}}'],['scissors','{{scissors}}'],['straight-ruler','{{ruler}}'],['books','{{books}}']],2),
+   MA('2. Match the opposites. (6 marks)',['fast','wet','in','happy','tall','open'],['slow','dry','out','sad','short','shut']),
+   CH('3. Circle the odd one out. (3 marks)',[['pen, book, cow, bag',['cow','bag'],0],['red, blue, mango, pink',['mango','pink'],0],['goat, hen, desk, cat',['desk','cat'],0]])),
+  pg('Topic Test: Vocabulary (2)','Add up your marks from both pages.','Check sorting and reading words in sentences.',
+   SO('4. Sort the words. (6 marks)',['Colour','Animal'],['red','cat','blue','goat','green','parrot'],[0,1,0,1,0,1]),
+   BK(['clock','desk','eraser','board']),
+   F('5. Use the words in the box. (4 marks)',['I rub out with an {{eraser}}.','The {{clock}} tells the time.','My copy is on my {{desk}}.','Miss writes on the {{board}}.'],1),
+   WR('6. Write a sentence with the word "book". (2 marks)',[L]),
+   HOW),
+  pg('Word Mat: Vocabulary','Keep this mat on your desk. Read the words together.','Know classroom words, opposites and groups.',
+   CN(['chair','pencil','books','backpack','straight-ruler','scissors'],'chair · desk · board · bag · pencil · eraser · book · clock · ruler · scissors','My classroom'),
+   CN(['sun','crescent-moon'],'big / small · hot / cold · up / down · happy / sad · day / night · fast / slow · open / shut · old / new','Opposites'),
+   CN(['mango','cat','red-circle'],'<b>Fruit</b>: mango, apple, banana · <b>Animals</b>: cat, cow, goat · <b>Colours</b>: red, blue, green','Word groups'),
+   CN(['house','school','national-park'],'<b>At home</b>: bed, door, window, cup · <b>At school</b>: board, desk, bell · <b>In the park</b>: tree, swing, slide, grass','Words around us'),
+   CN(['magnifying-glass-tilted-left'],'<b>Odd one out</b>: find the group, then find the word that does not fit. cat, cow, <b>red</b>, goat: red is a colour.','Odd one out'),
+   BK(['naming word','opposite','group','sort','odd one out'])),
+ ]);
+ /* ---- Topic 3: -ing verbs ---- */
+ addPages(S,'-ing verbs',[
+  pg('-ing Verbs Warm-up ★','Start here if this topic is new. Act out each word with a grown-up.','Add -ing to action words.',
+   CN(['person-running','person-walking'],'<b>Action words</b> tell us what someone does: jump, eat, read. Add <b>-ing</b> to show it is happening now: jump + ing = jumping.','Doing words'),
+   F('A. Add -ing.',['eat → {{eating}}','read → {{reading}}','play → {{playing}}','sing → {{singing}}','jump → {{jumping}}','cook → {{cooking}}'],2),
+   FP('B. What is happening? Write the -ing word.',[['sleeping-face','{{sleeping}}'],['cook','{{cooking}}'],['open-book','{{reading}}'],['person-walking','{{walking}}']],2),
+   DR('C. Draw someone eating.',100)),
+  pg('-ing Verbs Challenge ★★★','Read each question on your own first. A grown-up can help.','Use -ing words correctly in sentences.',
+   CH('A. Spot the mistake. Circle right or wrong.',[['The bird is sing.',1],['We are playing.',0],['Ali is read a book.',1],['The cat is sleeping.',0]],['right','wrong']),
+   F('B. Fix the sentence. Write the -ing word.',['The dog is {{eating}} bones. (eat)','I am {{drawing}} a tree. (draw)','They are {{kicking}} the ball. (kick)'],1),
+   CH('C. Where are they? Circle.',[['Sara is reading books.',['library','pool'],0],['Abbu is buying fruit.',['bazaar','bed'],0]]),
+   WR('D. Write two sentences about what your family is doing now.',[L,L]),
+   WP('E. Work it out.',['3 children are playing and 2 children are reading. {{5}} children are busy.'])),
+  pg('Topic Test: -ing Verbs (1)','A grown-up reads the instructions and marks the test out of 20.','Check adding -ing.',
+   SC(28,14,22),
+   F('1. Add -ing. (6 marks)',['walk → {{walking}}','drink → {{drinking}}','sleep → {{sleeping}}','wash → {{washing}}','kick → {{kicking}}','draw → {{drawing}}'],2),
+   CH('2. Circle the right word. (4 marks)',[['The baby is ______.',['crying','cry'],0],['We are ______ tea.',['drink','drinking'],1],['Ali is ______ a story.',['reading','read'],0],['The cows are ______.',['eat','eating'],1]]),
+   FP('3. What is happening? Write the -ing word. (4 marks)',[['sleeping-face','{{sleeping}}'],['cook','{{cooking}}'],['open-book','{{reading}}'],['person-walking','{{walking}}']],2),
+   F('4. Take off -ing. Write the action word. (4 marks)',['playing → {{play}}','singing → {{sing}}','eating → {{eat}}','jumping → {{jump}}'],2)),
+  pg('Topic Test: -ing Verbs (2)','Add up your marks from both pages.','Check -ing words in sentences.',
+   BK(['cooking','sleeping','swimming','playing']),
+   F('5. Use the words in the box. (4 marks)',['The fish is {{swimming}}.','Ammi is {{cooking}} dal.','We are {{playing}} cricket.','The cat is {{sleeping}}.'],1),
+   MA('6. Match. (4 marks)',['reading','cooking','shopping','swimming'],['in the library','in the kitchen','in the bazaar','in the pool']),
+   WR('7. What are you doing now? (2 marks)',['I am ______________________________.']),
+   HOW),
+  pg('Word Mat: -ing Verbs','Keep this mat on your desk. Read the words together.','Know action words and -ing words.',
+   CN(['person-running'],'play → playing · jump → jumping · eat → eating · read → reading · sing → singing · cook → cooking · walk → walking · sleep → sleeping','Add -ing'),
+   CN(['cook','open-book','sleeping-face'],'Use <b>is</b> or <b>are</b> with an -ing word: Ammi <b>is</b> cooking. We <b>are</b> reading.','Is and are'),
+   CN(['house','school'],'kitchen: cooking · park: playing · pool: swimming · library: reading · bed: sleeping','Where?'),
+   CY('My morning',[['sunrise','waking up'],['toothbrush','brushing'],['bowl-with-spoon','eating'],['school','walking to school']]),
+   BK(['action word','-ing','is','are','now'])),
+ ]);
+ /* ---- Topic 4: A, an, plurals and pronouns ---- */
+ addPages(S,'A, an, plurals and pronouns',[
+  pg('A, An and Plurals Warm-up ★','Start here if this topic is new. Say each word with a grown-up.','Use a and an, and add s for more than one.',
+   CN(['red-apple','cat'],'Say <b>an</b> before a, e, i, o, u: <b>an</b> apple. Say <b>a</b> before other letters: <b>a</b> cat.','A or an'),
+   FP('A. Write a or an.',[['egg','{{an}} egg'],['cat','{{a}} cat'],['owl','{{an}} owl'],['kite','{{a}} kite']],2),
+   FP('B. Add s.',[['dog','two {{dogs}}'],['star','three {{stars}}'],['duck','two {{ducks}}'],['frog','four {{frogs}}']],2),
+   CH('C. Circle he or she.',[['Ali',['he','she'],0],['Sara',['he','she'],1],['Dada',['he','she'],0],['Ammi',['he','she'],1]])),
+  pg('A, An and Plurals Challenge ★★★','Read each question on your own first. A grown-up can help.','Use a, an, plurals and pronouns in sentences.',
+   CH('A. Spot the mistake. Circle right or wrong.',[['an umbrella',0],['a orange',1],['two cat',1],['They are happy.',0],['The dog is hungry. She wants food.',1]],['right','wrong']),
+   F('B. Fix it. Write it the right way.',['a egg → {{an egg}}','three book → {{three books}}','an kite → {{a kite}}'],1),
+   F('C. Write he, she, it or they.',['Bilal and Zain are brothers. {{They}} play cricket.','The kite is high. {{It}} is red.','Nani is at home. {{She}} is reading.'],1),
+   WP('D. Solve.',['Hina has 3 apples. She eats 1. She has 2 {{apples}} left.','There is 1 owl and 1 more owl. There are 2 {{owls}}.'])),
+  pg('Topic Test: A, An and Plurals (1)','A grown-up reads the instructions and marks the test out of 20.','Check a, an and plurals.',
+   SC(28,14,22),
+   F('1. Write a or an. (6 marks)',['{{an}} ant','{{a}} pen','{{an}} egg','{{a}} goat','{{an}} umbrella','{{a}} bag'],3),
+   FP('2. Write the word for many. (4 marks)',[['cat','two {{cats}}'],['egg','three {{eggs}}'],['pencil','four {{pencils}}'],['bird','five {{birds}}']],2),
+   SO('3. Sort the words. (6 marks)',['a','an'],['ball','owl','fan','egg','van','ink'],[0,1,0,1,0,1])),
+  pg('Topic Test: A, An and Plurals (2)','Add up your marks from both pages.','Check he, she, it and they.',
+   CH('4. Circle the right word. (5 marks)',[['Omar is my cousin. ___ is seven.',['He','She'],0],['Ammi is in the kitchen. ___ is cooking.',['It','She'],1],['The ball is big. ___ is blue.',['It','They'],0],['Sana and Ali are here. ___ are playing.',['They','He'],0],['The hen is white. ___ lays eggs.',['It','They'],0]]),
+   CH('5. One or many? Circle. (5 marks)',[['kites',1],['book',0],['trees',1],['cups',1],['hat',0]],OM),
+   F('6. Write it or they. (2 marks)',['The sun is hot. {{It}} is bright.','The boys are tired. {{They}} are sleeping.'],1),
+   HOW),
+  pg('Word Mat: A, An, Plurals and Pronouns','Keep this mat on your desk. Read the words together.','Know a, an, plurals and pronouns.',
+   CN(['red-apple','egg','owl','umbrella'],'<b>an</b> apple · <b>an</b> egg · <b>an</b> ink pot · <b>an</b> owl · <b>an</b> umbrella · <b>a</b> cat · <b>a</b> ball · <b>a</b> kite','A or an'),
+   CN(['dog'],'one dog → two dog<b>s</b> · one book → three book<b>s</b> · one tree → five tree<b>s</b>','Add s for many'),
+   CN(['boy','girl','cat','busts-in-silhouette'],'<b>he</b>: a boy or man · <b>she</b>: a girl or woman · <b>it</b>: a thing or animal · <b>they</b>: more than one','Pronouns'),
+   CN(['busts-in-silhouette','girl'],'Use <b>is</b> with he, she and it: She <b>is</b> happy. Use <b>are</b> with they: They <b>are</b> happy.','Is and are'),
+   CN(['egg','dog'],'I have <b>an</b> egg. I see two dog<b>s</b>. <b>They</b> are running.','Put it together'),
+   BK(['a','an','one','many','he','she','it','they'])),
+ ]);
+});

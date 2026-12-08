@@ -98,37 +98,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p29 0.15 Kindness to animals / Caring for Plants
 - p30 0.09 Kindness to animals / Bird Water Pot
 
-## english (29 pages)
-- p1 0.56 Alphabet / Missing Letters
-- p2 0.60 Alphabet / Capital and Small
-- p3 0.48 Alphabet / Beginning Sounds
-- p4 0.55 Alphabet / Vowel Hunt
-- p5 0.50 Vocabulary / My Classroom
-- p6 0.60 Vocabulary / Opposites
-- p7 0.35 Vocabulary / Sort the Words
-- p8 0.53 -ing verbs / Adding -ing
-- p9 0.44 -ing verbs / Choose the -ing Word
-- p10 0.64 Vocabulary / Read and Answer
-- p11 0.36 -ing verbs / Using -ing Words
-- p12 0.50 -ing verbs / What Are They Doing?
-- p13 0.25 A, an, plurals and pronouns / A or An?
-- p14 0.14 A, an, plurals and pronouns / One and Many
-- p15 0.25 A, an, plurals and pronouns / He, She, It, They
-- p16 0.26 Word families and digraphs / Word Families
-- p17 0.30 Word families and digraphs / sh, ch, th
-- p18 0.26 Word families and digraphs / ck, ll, ss, ff
-- p19 0.45 Rhyming poems / Rain
-- p20 0.48 Rhyming poems / Two Little Dicky Birds
-- p21 0.39 Rhyming poems / Rhyming Pairs
-- p22 0.32 Read and answer / Ali's Kite
-- p23 0.38 Read and answer / The Thirsty Crow
-- p24 0.36 Read and answer / First, Next, Last
-- p25 0.14 Sentences about me / Fix the Sentence
-- p26 0.25 Sentences about me / All About Me
-- p27 0.28 Sentences about me / Picture Story
-- p33 0.69 Writing practice / Story: The Red Kite
-- p34 0.69 Writing practice / Story: Eid Day
-
 ## urdu (24 pages)
 - p1 0.41 چھوٹی اشکال / حروف کی چھوٹی اشکال
 - p2 0.34 چھوٹی اشکال / حروف جوڑ کر لفظ بنائیں
@@ -154,6 +123,22 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p22 0.13 جملے بنائیں / لفظ جوڑیں
 - p23 0.30 جملے بنائیں / خالی جگہ
 - p24 0.13 جملے بنائیں / اپنا جملہ
+
+## english (14 pages)
+- p16 0.26 Word families and digraphs / Word Families
+- p17 0.30 Word families and digraphs / sh, ch, th
+- p18 0.26 Word families and digraphs / ck, ll, ss, ff
+- p19 0.45 Rhyming poems / Rain
+- p20 0.48 Rhyming poems / Two Little Dicky Birds
+- p21 0.39 Rhyming poems / Rhyming Pairs
+- p22 0.32 Read and answer / Ali's Kite
+- p23 0.38 Read and answer / The Thirsty Crow
+- p24 0.36 Read and answer / First, Next, Last
+- p25 0.14 Sentences about me / Fix the Sentence
+- p26 0.25 Sentences about me / All About Me
+- p27 0.28 Sentences about me / Picture Story
+- p33 0.69 Writing practice / Story: The Red Kite
+- p34 0.69 Writing practice / Story: Eid Day
 
 ## g3-english (11 pages)
 - p40 0.68 Adverbs and adverbials / Write with Adverbials

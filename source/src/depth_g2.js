@@ -7387,3 +7387,278 @@ DEPTH.push(({addPages})=>{const S='g2-ai';
    CN(['thinking-face'],'<b>Ideas</b> and <b>stories</b>: fine as they are · <b>Facts</b>, <b>numbers</b>, <b>dates</b>: check them','Remember'),
    BK(['check','right','wrong','trusted','source','atlas','dictionary','compare','made-up','fact']))]);
 });
+
+/* D127: Grade 2 AI topics 9 to 12 (Pictures made by AI; Privacy and safety; AI in the doctor's clinic; AI on the farm). Original. */
+DEPTH.push(({addPages})=>{const S="g2-ai";
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn("depth: page mismatch",S,n,title)};
+ const HOW=WR("How did I do? Write one thing you can do now.",["I can ______________________________."]);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L="______________________________________________";
+ const RM=["could be real","made up"],PA=["a person","AI"],KU=["kind","unkind"],PO=["private","OK to share"],SA=["safe","not safe"],GI=["good idea","not a good idea"];
+
+ /* ---- Topic 9: Pictures made by AI ---- */
+ mo(81,"AI Can Make Pictures",
+  CN(["writing-hand","framed-picture"],"The words we give the AI are called a <b>prompt</b>. A clear prompt says <b>what</b> to draw, <b>where</b> it is and what it <b>looks like</b>: 'a brown camel walking in a sunny desert'.","Prompt"),
+  CH("B. True or false? Circle.",[["AI can make a picture from words.",0],["AI learned from pictures made by people.",0],["An AI picture can show something that never happened.",0]],TF));
+ mo(82,"Could It Be Real?",
+  CN(["thinking-face","framed-picture"],"Ask: <b>could this happen</b> in real life? Animals do not ride bikes and dragons are not real. If a picture shows something impossible, it is <b>made up</b>.","Could it happen?"),
+  CH("B. More picture ideas. Circle.",[["A goat eating grass on a hill",0],["A fish flying a kite",1],["Children playing cricket in a park",0],["A house made of ice cream",1],["A parrot sitting on a branch",0]],RM));
+ mo(83,"Clues in a Picture",
+  CN(["magnifying-glass-tilted-left","hand-with-fingers-splayed"],"Look closely like a <b>detective</b>. Count the fingers. Read the writing. Check the shadows. Look at the eyes, ears and teeth. Odd little things are clues.","Be a picture detective"),
+  CH("B. Is it a clue that AI made the picture? Circle yes or no.",[["A cat has three ears.",0],["A boy is smiling in the sun.",1],["The shop sign says 'Bkrry Shpo'.",0],["A clock has 20 numbers.",0],["A tree has green leaves.",1]],YN));
+ mo(84,"Picture Words",
+  CN(["artist-palette","sparkles"],"Describing words make a prompt clear. Say the <b>colour</b> (green), the <b>size</b> (huge), the <b>place</b> (on a beach) and the <b>feeling</b> (sleepy).","Describing words"),
+  BK(["huge","yellow","sleepy","shiny"]),
+  FP("B. Add a describing word from the box.",[["elephant","a {{huge}} elephant by a river"],["sunflower","a {{yellow}} sunflower in a pot"],["cat","a {{sleepy}} cat on a mat"],["gem-stone","a {{shiny}} gem in a box"]],2),
+  WR("C. Write a prompt with a colour, a size and a place.",[L]));
+ mo(85,"Made by a Person or AI?",
+  CN(["writing-hand","gear","framed-picture"],"How an AI picture is made: a <b>person</b> types a prompt, the AI <b>mixes patterns</b> it learned from many pictures, and a <b>new picture</b> appears in a few seconds. A person still chooses the words.","How it is made"),
+  CH("B. Who made it? Circle.",[["Sana painted her garden with brushes.",0],["An app made 'a lion in space' in 5 seconds.",1],["Dada took a photo of the mountains.",0],["A computer drew a robot from a typed prompt.",1],["Ali drew a kite with crayons.",0]],PA));
+ mo(86,"Think Before You Share",
+  CH("B. What should you do? Circle.",[["A picture shows a cow on the Moon.",["share it as true","say it is made up"],1],["A picture of your teacher looks odd.",["ask a grown-up","send it to the class"],0],["A friend sends a strange photo.",["stop and look for clues","share it fast"],0]]),
+  CN(["stop-sign","check-mark-button"],"Only share a picture if it is <b>true</b> or clearly <b>pretend</b>, if it is <b>kind</b>, and if a <b>grown-up</b> says it is OK.","Share check"));
+ mo(87,"Kind or Unkind?",
+  CN(["red-heart","framed-picture"],"Kind uses of AI pictures make people <b>happy</b> or help them <b>learn</b>. Unkind uses <b>trick</b> people or make fun of someone. We never make pictures of real people without asking.","Kind uses"),
+  CH("B. Kind or unkind? Circle.",[["a picture for a get-well card",0],["a silly picture of a classmate to laugh at",1],["a fake picture that says a shop is closed",1],["a picture of a dragon for a story",0]],KU),
+  WR("C. Write one kind way to use an AI picture.",[L]));
+ mo(88,"Picture Problems",
+  WP("B. More problems.",["An app makes 3 pictures in 1 minute. In 5 minutes it makes {{15}} pictures.","A class made 24 pictures. 6 were made up animals. {{18}} were real places.","Hira typed a 4-word prompt and then added 3 more words. It had {{7}} words.","The app made 10 pictures. Zara shared 2 kind ones. She did not share {{8}}."]),
+  WR("C. Write a picture problem for a friend.",[L]));
+ mo(89,"Artists and AI",
+  CN(["artist","red-heart"],"Artists put their own <b>ideas</b>, <b>feelings</b> and <b>memories</b> into their work. AI learned from pictures made by artists. It is fair to say <b>who made</b> a picture.","People create"),
+  CH("B. True or false? Circle.",[["Truck art is painted by people in Pakistan.",0],["AI learned from pictures people made.",0],["Only AI can make beautiful pictures.",1],["We should say when a picture was made by AI.",0]],TF),
+  WR("C. What kind of artist would you like to be? Why?",[L,L]));
+ mo(90,"Your Own Picture",
+  CN(["light-bulb","writing-hand"],"A good prompt has: a <b>thing</b> (a kite), a <b>describing word</b> (red), a <b>place</b> (over the river) and maybe a <b>time</b> (at sunset).","Prompt tips"),
+  CH("B. Check your prompt. Circle yes or no.",[["I said what to draw.",0],["I added a describing word.",0],["I said where it is.",0],["My picture idea is kind.",0]],YN));
+ addPages(S,"Pictures made by AI",[
+  pg("AI Pictures Warm-up ★","Start here if this topic is new. Look at pictures together.","Know that AI can make pictures from words.",
+   CN(["framed-picture","sparkles"],"AI can make a <b>picture</b> from <b>words</b>. Some AI pictures show things that are <b>not real</b>.","AI pictures"),
+   CP("A. Could it be real? Circle.",[["dog","a dog in the park",0],["unicorn","a unicorn at school",1],["fish","a fish in a pond",0],["dragon","a dragon in a car",1]],RM),
+   BK(["words","real","grown-up"]),
+   F("B. Use the words in the box.",["AI makes pictures from {{words}}.","Some AI pictures are not {{real}}.","Before I share, I ask a {{grown-up}}."],1),
+   CH("C. Kind or unkind? Circle.",[["a picture for a birthday card",0],["a picture to make fun of a friend",1]],KU),
+   DR("D. Draw a made-up animal. Give it a name.",70)),
+  pg("AI Pictures Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about AI pictures, clues and sharing.",
+   CH("A. Spot the mistake. True or false? Circle.",[["If a picture looks real, it must be real.",1],["Squiggly writing can be a clue.",0],["AI pictures can trick grown-ups too.",0],["It is fine to make a fake photo of a classmate.",1],["A prompt is the words we give the AI.",0]],TF),
+   NO("A picture shows: a girl holding a kite with 7 fingers, a shop sign that says 'Frut Shap', two moons in the sky and a shadow pointing the wrong way."),
+   WP("B. Be a detective.",["The girl has {{2}} more fingers than a real hand.","The picture shows {{2}} moons, but we have one.","Altogether there are {{4}} clues.","So the picture was probably made by {{AI}}."]),
+   WR("C. Make this prompt clearer: 'a bird'.",[L])),
+  pg("Topic Test: AI Pictures (1)","A grown-up reads the instructions and marks the test out of 20.","Check real or made up, and clues.",
+   SC(20,10,16),
+   CH("1. Could it be real or made up? Circle. (4 marks)",[["A horse running in a field",0],["A cat driving a bus",1],["Snow on a mountain",0],["A tree with sweets for leaves",1]],RM),
+   CH("2. Is it a clue that AI made it? Circle yes or no. (3 marks)",[["a hand with six fingers",0],["writing that looks like squiggles",0],["a child wearing a blue shirt",1]],YN),
+   BK(["prompt","clues","learned"]),
+   F("3. Use the words in the box. (3 marks)",["The words we give the AI are a {{prompt}}.","AI {{learned}} from pictures made by people.","Detectives look for {{clues}}."],1)),
+  pg("Topic Test: AI Pictures (2)","Add up your marks from both pages.","Check sharing, kindness and picture problems.",
+   CH("4. Kind or unkind? Circle. (4 marks)",[["a poster for the book fair",0],["a fake picture to trick people",1],["a picture for my own story",0],["a picture of a friend without asking",1]],KU),
+   WP("5. Solve. (4 marks)",["An app made 5 pictures for each of 4 prompts. It made {{20}} pictures.","A picture had 3 clues and another had 4. That is {{7}} clues.","Ali made 12 pictures and shared 5. He kept {{7}}.","A prompt had 6 words. Sara added 2. Now it has {{8}} words."]),
+   WR("6. Write the steps to follow before you share a picture. (2 marks)",[L,L]),
+   HOW),
+  pg("Word Mat: Pictures Made by AI","Keep this mat on your desk. Read the words together.","Know the words for AI pictures.",
+   CN(["framed-picture","writing-hand"],"<b>prompt</b>: the words we give the AI · <b>real</b>: could happen · <b>made up</b>: not real · <b>clue</b>: a sign that helps us find out · <b>artist</b>: a person who makes art","Words"),
+   CY("Think before you share",[["stop-sign","stop"],["magnifying-glass-tilted-left","look"],["woman","ask"],["check-mark-button","share if true and kind"]]),
+   CN(["hand-with-fingers-splayed","magnifying-glass-tilted-left"],"extra fingers · squiggly writing · odd shadows · things that cannot happen","Clues"),
+   CN(["red-heart"],"Never make fake pictures of <b>real people</b>. Say when a picture was made by <b>AI</b>.","Remember"),
+   BK(["prompt","picture","real","made up","clue","artist","share","kind","unkind","detective"]))]);
+
+ /* ---- Topic 10: Privacy and safety ---- */
+ mo(91,"Keep It Private",
+  CH("B. Private or OK to share? Circle.",[["my full name and address",0],["my favourite cartoon",1],["my password",0],["my favourite colour",1],["my phone number",0]],PO),
+  WR("C. Write one thing you will keep private.",[L]));
+ mo(92,"Private or OK?",
+  CN(["locked","bust-in-silhouette"],"Ask: could a <b>stranger</b> use this to find me or pretend to be me? If yes, it is <b>private</b>. Things you like, such as a favourite game or food, are usually OK to share.","How to decide"),
+  CH("B. More things. Circle.",[["my birthday and the year I was born",0],["my favourite animal",1],["my house number and street",0],["the game I like best",1],["photos of my home",0]],PO));
+ mo(93,"Strong Passwords",
+  CN(["locked-with-key","key"],"Strong password tips: make it <b>long</b>, mix <b>words</b>, <b>numbers</b> and <b>signs</b>, and keep it <b>secret</b>. Only a parent may know it. Never use your name or your birthday.","Password tips"),
+  CH("B. More passwords. Circle.",[["abcd",1],["Tiger!Rain58Lamp",0],["sara2019",1],["Green$Boat73Moon",0]],["strong","weak"]),
+  WR("C. Make up a pretend strong password for a robot. Use words, numbers and a sign.",[L]));
+ mo(94,"What Would You Do?",
+  CN(["stop-sign","woman"],"If something online asks for private things, feels scary or offers a prize, <b>stop</b>. Do not click or type. <b>Close</b> it and <b>tell</b> a grown-up you trust.","Stop, close, tell"),
+  CH("B. More choices. Circle the safe one.",[["A message says 'Do not tell your parents'.",["tell a grown-up","keep it secret"],0],["A game asks for Ammi's card number.",["type it in","close it and tell Ammi"],1],["Someone you do not know wants to be friends.",["say yes","ask a grown-up"],1],["You see a scary picture.",["close it and tell","look again"],0]]));
+ mo(95,"Safe Steps Online",
+  CH("B. Is it a safe step? Circle yes or no.",[["Use apps with a grown-up nearby.",0],["Click every pop-up.",1],["Keep passwords secret.",0],["Chat with strangers in games.",1],["Tell a grown-up if you feel worried.",0]],YN),
+  WR("C. Write the four safe steps in your own words.",[L,L]));
+ mo(96,"What Should I Do?",
+  CN(["busts-in-silhouette","shield"],"<b>Trusted grown-ups</b> are people who keep you safe, like Ammi, Abbu, a grandparent, your class teacher or the computer teacher. You can always tell them, even if you clicked something by mistake.","Trusted grown-ups"),
+  CH("B. Is it a trusted grown-up? Circle yes or no.",[["my class teacher",0],["a stranger in a game",1],["a person who sends me a pop-up",1]],YN),
+  WR("C. Write the names of three trusted grown-ups.",[L]));
+ mo(97,"Photos Are Personal",
+  CN(["camera","house"],"A photo can show more than a face. A <b>school badge</b>, a <b>house number</b> or a <b>street sign</b> can tell strangers where you are. Ask a grown-up before any photo goes online.","Photo clues"),
+  CH("B. OK to share or ask first? Circle.",[["a drawing of a flower",0],["a photo of me in my school uniform",1],["a photo of my house with the number",1],["a picture of a cartoon cat I drew",0]],["OK to share","ask first"]),
+  WR("C. Why are photos personal?",[L]));
+ mo(98,"Safety Sums",
+  WP("B. More sums.",["A password has 8 letters, 3 numbers and 1 sign. It has {{12}} characters.","Ali closed 4 pop-ups on Monday and 5 on Tuesday. He closed {{9}} pop-ups.","A class learned 2 safety rules each week for 4 weeks. They learned {{8}} rules.","20 children use the computer room. 20 children know the safe steps. {{0}} do not know them."]),
+  WR("C. Write a safety sum for a friend.",[L]));
+ mo(99,"Private Words",
+  CN(["locked","speech-balloon"],"<b>Personal information</b> is about you: name, address, school, phone number, password, photos. <b>General information</b> is about things you like or know: colours, books, games.","Two kinds"),
+  MA("B. Match the word to its meaning. Write the letter in the box.",["private","password","stranger","pop-up","trusted grown-up"],["kept just for you and your family","a secret word that locks an account","a person you do not know","a box that jumps onto the screen","a person who keeps you safe"]),
+  WR("C. Write one sentence using the word private.",[L]));
+ mo(100,"My Safety Shield",
+  CN(["shield","check-mark-button"],"Rule ideas: <b>keep it private</b>, <b>use strong passwords</b>, <b>stop and close</b> scary things, <b>tell a grown-up</b>, <b>ask before sharing photos</b>.","Shield ideas"),
+  CH("B. Check your shield. Circle yes or no.",[["I wrote 4 rules.",0],["My rules keep me safe.",0],["I can say my rules from memory.",0]],YN));
+ addPages(S,"Privacy and safety",[
+  pg("Safety Warm-up ★","Start here if this topic is new. Talk about what is private at home.","Know that some information must stay private.",
+   CN(["locked","shield"],"Some things are <b>private</b>: my address, my password, my phone number. I keep them <b>safe</b>.","Keep it private"),
+   CP("A. Private or OK to share? Circle.",[["house","my address",0],["red-apple","my favourite fruit",1],["key","my password",0],["kite","my favourite toy",1]],PO),
+   BK(["private","close","tell"]),
+   F("B. Use the words in the box.",["My password is {{private}}.","If a pop-up comes, I {{close}} it.","I {{tell}} a grown-up."],1),
+   CH("C. Circle the safe choice.",[["",["tell a grown-up","keep a secret from Ammi"],0],["",["send my photo to a stranger","say no"],1]])),
+  pg("Safety Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about privacy, passwords and safe choices.",
+   CH("A. Spot the mistake. True or false? Circle.",[["A school name is OK to tell anyone online.",1],["A strong password is long and mixed.",0],["You can tell a grown-up even if you clicked by mistake.",0],["A prize pop-up is always real.",1],["A photo can show where you live.",0]],TF),
+   CH("B. Which password is strongest? Circle.",[["",["ali123","Kite#River92Sun","password"],1]]),
+   NO("Hamid is playing a game. A player he does not know says: 'You are my best friend. Send me a photo and your address. Keep it secret.'"),
+   WR("C. Write two things that are wrong about this message.",[L,L]),
+   WR("D. What should Hamid do?",[L])),
+  pg("Topic Test: Privacy (1)","A grown-up reads the instructions and marks the test out of 20.","Check private information and passwords.",
+   SC(20,10,16),
+   CH("1. Private or OK to share? Circle. (4 marks)",[["my phone number",0],["my favourite sport",1],["my home address",0],["my favourite book",1]],PO),
+   CH("2. Strong or weak? Circle. (3 marks)",[["12345",1],["Mango!Star47Cloud",0],["myname",1]],["strong","weak"]),
+   CH("3. Who may know your password? Circle yes or no. (3 marks)",[["my parent",0],["a friend at school",1],["a player in a game",1]],YN)),
+  pg("Topic Test: Privacy (2)","Add up your marks from both pages.","Check safe steps, photos and sums.",
+   BK(["Stop","Close","Tell","safe"]),
+   F("4. Write the safe steps. Use the words in the box. (4 marks)",["{{Stop}}: do not click.","{{Close}} the box.","{{Tell}} a grown-up.","Now I am {{safe}}."],1),
+   CH("5. OK to share or ask first? Circle. (2 marks)",[["a photo of me at my school gate",1],["my drawing of a sun",0]],["OK to share","ask first"]),
+   WP("6. Solve. (2 marks)",["Bilal closed 6 pop-ups and then 3 more. He closed {{9}}.","A password has 7 letters and 3 numbers. It has {{10}} characters."]),
+   WR("7. Write two of your safety rules. (2 marks)",[L,L]),
+   HOW),
+  pg("Word Mat: Privacy and Safety","Keep this mat on your desk. Read the words together.","Know the words for staying safe online.",
+   CN(["locked","key"],"<b>private</b>: just for you and your family · <b>personal information</b>: name, address, school, phone, password, photos · <b>password</b>: a secret word that locks an account · <b>stranger</b>: someone you do not know","Words"),
+   CY("When something feels wrong",[["stop-sign","stop"],["cross-mark","close"],["woman","tell"],["shield","safe"]]),
+   CN(["locked-with-key"],"long · words, numbers and signs · secret · not your name or birthday","Strong passwords"),
+   CN(["busts-in-silhouette"],"Ammi · Abbu · grandparents · class teacher · computer teacher","Trusted grown-ups"),
+   BK(["private","personal","password","strong","weak","stranger","pop-up","trusted","photo","safe"]))]);
+
+ /* ---- Topic 11: AI in the doctor's clinic ---- */
+ mo(101,"AI Helps Doctors",
+  CH("B. True or false? Circle.",[["AI can look at X-rays very quickly.",0],["AI decides the medicine on its own.",1],["The doctor checks what the AI says.",0],["A doctor cares for the patient.",0]],TF),
+  WR("C. Write one way AI helps in a clinic.",[L]));
+ mo(102,"Clinic Tools",
+  CN(["stethoscope","thermometer"],"Tools help doctors find out what is wrong. A <b>stethoscope</b> hears the heartbeat. A <b>thermometer</b> tells if you have a fever. An <b>X-ray</b> shows bones inside the body.","What tools do"),
+  CH("B. Which tool? Circle.",[["Bilal feels hot.",["thermometer","bandage"],0],["The doctor wants to hear the heart.",["stethoscope","X-ray"],0],["Ali may have a broken arm.",["X-ray","thermometer"],0]]),
+  WR("C. Which clinic tool have you seen? What does it do?",[L]));
+ mo(103,"Who Does It?",
+  CN(["gear","health-worker"],"AI is good at <b>fast</b> jobs with lots of pictures or numbers. People are good at <b>caring</b>, <b>talking</b>, <b>comforting</b> and <b>deciding</b>. In a clinic they work as a team.","AI and people"),
+  CH("B. True or false? Circle.",[["AI can comfort a crying child.",1],["AI can sort many X-rays fast.",0],["The doctor decides what to do.",0],["AI can send a check-up reminder.",0]],TF),
+  WR("C. Write one thing only a person can do in a clinic.",[L]));
+ mo(104,"A Visit to the Clinic",
+  F("B. Number the steps in order.",["The doctor decides what to do. {{4}}","We register at the desk. {{1}}","An X-ray is taken. {{3}}","The doctor checks us. {{2}}"],1),
+  WR("C. Write what you can do to feel calm at the clinic.",[L]));
+ mo(105,"How AI Learned",
+  CN(["x-ray","label"],"First, <b>doctors</b> look at each X-ray and write a <b>label</b>: healthy or broken. The AI studies thousands of labelled X-rays. Then it can make a <b>guess</b> about a new X-ray, and a doctor checks it.","Learning from labels"),
+  CH("B. True or false? Circle.",[["Doctors labelled the X-rays.",0],["The AI learned from one X-ray.",1],["The AI can make mistakes.",0],["A doctor checks the AI's guess.",0]],TF));
+ mo(106,"Clinic Maths",
+  WP("B. More problems.",["A nurse checks 8 children an hour. In 3 hours she checks {{24}} children.","The clinic had 50 masks. It used 18. {{32}} are left.","AI sent 25 reminders on Monday and 25 on Tuesday. It sent {{50}} reminders.","Take 2 spoons of syrup a day. In 5 days that is {{10}} spoons."]),
+  WR("C. Write a clinic maths problem for a friend.",[L]));
+ mo(107,"Health Data Is Private",
+  CN(["clipboard","locked"],"<b>Health data</b> is information about your body: your weight, your height, your check-ups and your X-rays. It is <b>private</b>. Clinics lock it away and only doctors, nurses and your family see it.","Health data"),
+  CH("B. Who can see your health records? Circle yes or no.",[["my doctor",0],["my parents",0],["a stranger online",1],["everyone in my class",1]],YN),
+  WR("C. Why should health data stay private?",[L]));
+ mo(108,"Staying Healthy",
+  CN(["soap","person-running"],"Healthy habits: <b>wash hands</b> with soap, <b>brush teeth</b> twice a day, <b>eat fruit and vegetables</b>, <b>drink water</b>, <b>play</b> outside and <b>sleep</b> on time.","Healthy habits"),
+  CH("B. Healthy habit or not? Circle.",[["drinking water",0],["eating chips at every meal",1],["washing hands after the toilet",0],["going to bed very late",1]],["healthy habit","not healthy"]),
+  WR("C. Write two healthy habits you will do this week.",[L]));
+ mo(109,"Helpers in Health",
+  CN(["health-worker","hospital"],"Many people work in a clinic or hospital: <b>doctors</b>, <b>nurses</b>, <b>pharmacists</b>, <b>receptionists</b> and <b>cleaners</b> who keep it germ-free. Machines and AI help them.","A health team"),
+  CH("B. Who helps? Circle.",[["gives you the right medicine",["pharmacist","receptionist"],0],["writes your name and time",["receptionist","doctor"],1],["looks at many X-rays fast",["AI helper","nurse"],0]]),
+  WR("C. Which health helper would you like to be? Why?",[L,L]));
+ mo(110,"Design a Clinic Helper",
+  CN(["light-bulb","robot"],"Ideas: a helper that <b>reminds</b> children to take medicine, a robot that <b>guides</b> people to the right room, an app that <b>reads</b> a thermometer aloud.","Helper ideas"),
+  CH("B. Check your design. Circle yes or no.",[["My helper has a clear job.",0],["The doctor still decides.",0],["It keeps health data private.",0]],YN));
+ addPages(S,"AI in the doctor's clinic",[
+  pg("Clinic Warm-up ★","Start here if this topic is new. Talk about a visit to the doctor.","Know that AI helps doctors, and doctors decide.",
+   CN(["health-worker","stethoscope"],"<b>Doctors</b> and <b>nurses</b> look after us. <b>AI</b> can help them, but the doctor <b>decides</b>.","Clinic helpers"),
+   FP("A. Name the tool.",[["stethoscope","a {{stethoscope}}"],["thermometer","a {{thermometer}}"],["adhesive-bandage","a {{bandage}}"],["x-ray","an {{X-ray}}"]],2),
+   BK(["doctor","nurse","AI"]),
+   F("B. Use the words in the box.",["The {{doctor}} decides what to do.","A {{nurse}} gives injections.","{{AI}} can look at X-rays fast."],1),
+   CH("C. Who decides the medicine? Circle.",[["",["the doctor","the computer"],0]]),
+   DR("D. Draw a doctor helping a child.",90)),
+  pg("Clinic Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about AI, doctors and health data.",
+   CH("A. Spot the mistake. True or false? Circle.",[["AI learned from X-rays labelled by doctors.",0],["AI never makes mistakes.",1],["Anyone may read your health records.",1],["The doctor checks what the AI flags.",0],["Washing hands helps stop germs.",0]],TF),
+   NO("Clinic day: 40 patients came in the morning and 35 in the afternoon. The AI helper looked at 30 X-rays. It flagged 3 for the doctor to look at again."),
+   WP("B. Use the data.",["The clinic saw {{75}} patients.","The AI did not flag {{27}} X-rays.","The doctor looked again at {{3}} X-rays.","{{5}} more patients came in the morning than in the afternoon."]),
+   WR("C. A clinic robot says 'Take this medicine' to a child. Is that a good idea? Why?",[L,L])),
+  pg("Topic Test: Clinic (1)","A grown-up reads the instructions and marks the test out of 20.","Check clinic tools and who does each job.",
+   SC(20,10,16),
+   MA("1. Match the tool to its job. Write the letter in the box. (4 marks)",["stethoscope","thermometer","X-ray","bandage"],["listens to the heart","checks for a fever","shows the bones","covers a cut"]),
+   CH("2. Who does it? Circle. (3 marks)",[["looks at 100 X-rays very fast",1],["holds a scared child's hand",0],["decides the medicine",0]],["the doctor","AI"]),
+   CH("3. True or false? Circle. (3 marks)",[["Doctors labelled the X-rays the AI learned from.",0],["AI can be wrong.",0],["Health records are for everyone.",1]],TF)),
+  pg("Topic Test: Clinic (2)","Add up your marks from both pages.","Check healthy habits, clinic maths and privacy.",
+   CH("4. Healthy habit or not? Circle. (4 marks)",[["brushing teeth twice a day",0],["sweets all day",1],["sleeping on time",0],["screens all night",1]],["healthy habit","not healthy"]),
+   WP("5. Solve. (4 marks)",["The clinic saw 30 patients and then 25 more. It saw {{55}}.","AI checked 5 X-rays a minute. In 4 minutes it checked {{20}}.","There were 40 chairs. 32 are full. {{8}} are empty.","Take 1 tablet twice a day. In 4 days that is {{8}} tablets."]),
+   WR("6. Why must health data stay private? (2 marks)",[L,L]),
+   HOW),
+  pg("Word Mat: AI in the Clinic","Keep this mat on your desk. Read the words together.","Know the words for AI in a clinic.",
+   CN(["health-worker","stethoscope"],"<b>patient</b>: a person the doctor looks after · <b>X-ray</b>: a picture of the bones · <b>record</b>: notes about your health · <b>label</b>: a name given to a picture, like healthy or broken","Words"),
+   CY("A visit to the clinic",[["clipboard","register"],["stethoscope","check"],["x-ray","X-ray"],["health-worker","decide"]]),
+   CN(["gear","red-heart"],"<b>AI</b>: fast with pictures and reminders · <b>people</b>: care, talk, comfort and decide","Team work"),
+   CN(["locked"],"Health data is <b>private</b>. The doctor <b>checks</b> and <b>decides</b>.","Remember"),
+   BK(["doctor","nurse","patient","X-ray","stethoscope","thermometer","record","label","private","decide"]))]);
+
+ /* ---- Topic 12: AI on the farm ---- */
+ mo(111,"Smart Farming",
+  CH("B. True or false? Circle.",[["Soil sensors measure water in the ground.",0],["Cameras can spot sick leaves.",0],["AI makes all the farm decisions.",1],["Weather apps help farmers plan.",0]],TF),
+  WR("C. Write one way AI helps a farmer.",[L]));
+ mo(112,"Crops of Pakistan",
+  CN(["sheaf-of-rice","world-map"],"Pakistan grows lots of food. <b>Wheat</b> makes the flour for roti. <b>Rice</b> grows in wet fields. <b>Cotton</b> is made into cloth. <b>Mangoes</b> grow in Multan and Sindh, and <b>kinnow</b> in Sargodha.","Our crops"),
+  CH("B. What do we get from it? Circle.",[["wheat",["flour for roti","cloth"],0],["cotton",["cloth for shirts","juice"],0],["sugarcane",["sugar","wool"],0],["mango trees",["fruit","milk"],0]]),
+  WR("C. Which crop do you eat most? Write it.",[L]));
+ mo(113,"Farm Helpers",
+  CN(["satellite","tractor"],"Some farm helpers fly or roll. A <b>drone</b> flies over fields and takes photos. A <b>satellite</b> sees crops from space. A <b>smart tractor</b> drives in straight lines using a map.","Helpers from the sky"),
+  CH("B. Which helper? Circle.",[["Finds out if a cow is unwell",["smart collar","weather app"],0],["Warns about a storm",["weather app","soil sensor"],0],["Takes photos from above the field",["drone","smart collar"],0],["Tells if the soil is dry",["soil sensor","drone"],0]]),
+  WR("C. Which farm helper do you like best? Why?",[L]));
+ mo(114,"From Seed to Food",
+  CN(["seedling","sun"],"Plants need <b>sunlight</b>, <b>water</b>, <b>air</b> and good <b>soil</b> to grow. Sensors help the farmer give just the right amount of water.","What plants need"),
+  CH("B. Does a plant need it? Circle yes or no.",[["sunlight",0],["water",0],["sweets",1],["soil",0],["a TV",1]],YN));
+ mo(115,"Who Does It?",
+  CN(["farmer","gear"],"<b>AI</b> is good at measuring and counting, all day and all night. The <b>farmer</b> knows the land, cares for the animals and makes the big choices.","A farm team"),
+  CH("B. True or false? Circle.",[["A sensor can measure soil water at night.",0],["AI loves the farm animals.",1],["The farmer decides when to harvest.",0],["A camera can count insects in photos.",0]],TF),
+  WR("C. Write one job only the farmer can do.",[L]));
+ mo(116,"Read the Sensor",
+  NO("Thermometer in the field: Monday 30 degrees, Tuesday 34 degrees, Wednesday 38 degrees. Plants need more water on hot days."),
+  F("B. Use the data.",["The hottest day was {{Wednesday}}.","It got {{4}} degrees hotter from Monday to Tuesday.","The plants need the most water on {{Wednesday}}.","The day trend is getting {{hotter}}. (hotter or colder?)"],1),
+  CH("C. The sensor says the soil is wet and rain is coming. Circle.",[["",["water the field more","do not water today"],1]]));
+ mo(117,"Farm Maths",
+  WP("B. More problems.",["A farmer has 4 rows of 10 wheat plants. He has {{40}} plants.","A drone took 120 photos on Monday and 80 on Tuesday. It took {{200}} photos.","A hen lays 1 egg a day. 6 hens lay {{6}} eggs a day.","The farm had 90 mangoes. 45 were sold. {{45}} are left."]),
+  WR("C. Write a farm maths problem for a friend.",[L]));
+ mo(118,"Good Idea or Not?",
+  CN(["droplet","seedling"],"Water is precious. Smart farmers give water only when the <b>soil is dry</b>. They spray medicine only on <b>sick plants</b>. This saves water and money and keeps the land healthy.","Use it wisely"),
+  CH("B. More ideas. Circle.",[["Water the field when the sensor says dry",0],["Leave the tap running all day",1],["Ask a farm expert when the app is not sure",0],["Never check the plants yourself",1]],GI));
+ mo(119,"Farm Words",
+  CN(["tractor","sheaf-of-rice"],"<b>soil</b>: the earth plants grow in · <b>field</b>: land where crops grow · <b>drone</b>: a small flying machine · <b>irrigation</b>: bringing water to fields","More farm words"),
+  MA("B. Match the word to its meaning. Write the letter in the box.",["crop","harvest","sensor","drought","drone"],["a plant grown for food","gathering the ripe crop","measures heat or water","a long time with no rain","a small flying machine"]),
+  WR("C. Write a sentence with the word harvest.",[L]));
+ mo(120,"Design a Farm Helper",
+  CN(["light-bulb","farmer"],"Ideas: a helper that <b>scares birds</b> away from the seeds, a sensor that <b>counts</b> fruit on a tree, a collar that tells when a goat is <b>hungry</b>.","Helper ideas"),
+  CH("B. Check your design. Circle yes or no.",[["My helper has a clear job.",0],["It uses a sensor or camera.",0],["The farmer still decides.",0]],YN),
+  WR("D. What sensor does your helper use?",[L]));
+ addPages(S,"AI on the farm",[
+  pg("Farm Warm-up ★","Start here if this topic is new. Talk about where food comes from.","Know that AI tools help farmers grow food.",
+   CN(["farmer","tractor"],"<b>Farmers</b> grow our food. <b>Sensors</b> and <b>cameras</b> help them. The farmer <b>decides</b>.","Smart farm"),
+   FP("A. Name the crop.",[["sheaf-of-rice","{{wheat}}"],["mango","{{mango}}"],["ear-of-corn","{{corn}}"],["tangerine","{{kinnow}}"]],2),
+   BK(["water","sun","soil"]),
+   F("B. Plants need these. Use the words in the box.",["Plants need {{water}} to drink.","Plants need light from the {{sun}}.","Plants grow in {{soil}}."],1),
+   CH("C. The soil is dry. Circle.",[["",["water the plants","do nothing"],0]]),
+   DR("D. Draw a farm with a farm helper.",90)),
+  pg("Farm Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about farm data and good choices.",
+   CH("A. Spot the mistake. True or false? Circle.",[["Plants need sunlight, water, air and soil.",0],["A drone takes photos from the sky.",0],["Spraying every plant is best.",1],["The app always knows better than the farmer.",1],["Sensors can save water.",0]],TF),
+   NO("Soil sensor this week: Field A dry, Field B wet, Field C dry, Field D dry. Weather app: rain on Friday."),
+   WP("B. Use the data.",["{{3}} fields are dry.","{{1}} field is wet.","Each dry field needs 5 buckets. That is {{15}} buckets.","If it rains on Friday, the farmer may water {{less}} on Saturday."]),
+   WR("C. A camera finds insects on 2 plants. Should the farmer spray all 100 plants? Why?",[L,L])),
+  pg("Topic Test: Farm (1)","A grown-up reads the instructions and marks the test out of 20.","Check farm helpers and crops.",
+   SC(20,10,16),
+   MA("1. Match the helper to its job. Write the letter in the box. (4 marks)",["soil sensor","plant camera","weather app","smart collar"],["tells if the soil is dry","spots insects on leaves","warns that rain is coming","shows if a cow is unwell"]),
+   CH("2. What do we get from it? Circle. (3 marks)",[["wheat",["flour","cloth"],0],["cotton",["cloth","sugar"],0],["sugarcane",["sugar","flour"],0]]),
+   CH("3. Who does it? Circle. (3 marks)",[["measures soil water all night",0],["cares for the animals",1],["decides which crop to grow",1]],["AI","the farmer"])),
+  pg("Topic Test: Farm (2)","Add up your marks from both pages.","Check plant needs, farm data and maths.",
+   CH("4. Does a plant need it? Circle yes or no. (4 marks)",[["sunlight",0],["water",0],["toys",1],["soil",0]],YN),
+   WP("5. Solve. (4 marks)",["A farm has 5 rows of 6 trees. It has {{30}} trees.","A drone took 50 photos and then 40 more. It took {{90}}.","60 mangoes were picked. 25 were sold. {{35}} are left.","3 cows each give 7 litres of milk. That is {{21}} litres."]),
+   WR("6. Write one way a sensor helps a farm save water. (2 marks)",[L,L]),
+   HOW),
+  pg("Word Mat: AI on the Farm","Keep this mat on your desk. Read the words together.","Know the words for AI on the farm.",
+   CN(["farmer","sheaf-of-rice"],"<b>crop</b>: a plant grown for food · <b>harvest</b>: gathering the ripe crop · <b>sensor</b>: measures heat or water · <b>drone</b>: a small flying machine · <b>drought</b>: a long time with no rain","Words"),
+   CY("From seed to food",[["seedling","plant"],["droplet","water"],["camera","check"],["sheaf-of-rice","harvest"]]),
+   CN(["sun","droplet"],"sunlight · water · air · soil","What plants need"),
+   CN(["tangerine","mango"],"wheat · rice · cotton · sugarcane · mangoes · kinnow","Crops of Pakistan"),
+   BK(["farmer","crop","harvest","soil","sensor","drone","tractor","weather","drought","decide"]))]);
+});

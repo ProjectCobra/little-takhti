@@ -6756,3 +6756,228 @@ DEPTH.push(({addPages})=>{const S='g1-ai';
    BK(['instruction','step','order','first','next','last','forward','turn','stop','repeat']))]);
  mo(194,'Topic Test: Good Questions (2)',WR('Write one question you will ask at home today. (no marks)',[L]),CH('Is it a question? Circle yes or no. (no marks)',[['Can birds sing?',0],['Birds can sing.',1]],YN));
 });
+
+/* D124: Grade 1 AI topics 13 to 15 (Learning from mistakes; AI and animals; My AI rules).
+   Old pages p121 to p150 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g1-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const RW=['right','wrong'],HU=['helpful','not helpful'],KN=['kind','not kind'],PS=['keep private','OK to share'],LS=['land','water'];
+
+ /* ---- Topic 13: Learning from mistakes ---- */
+ mo(121,'Mistakes Help Us Learn',
+  CH('B. True or false? Circle.',[['Only AI makes mistakes.',1],['A mistake can help us learn.',0],['AI gets better after many tries.',0]],TF),
+  WR('C. Write one thing you got better at by trying again.',[L]));
+ mo(122,'Right or Wrong?',
+  CN(['robot','check-mark-button','cross-mark'],'Robo looks at a picture and makes a <b>guess</b>. We tell Robo if it is <b>right</b> or <b>wrong</b>. This is how Robo learns.','Robo guesses'),
+  CP('B. More guesses. Circle right or wrong.',[['elephant','Robo says: elephant',0],['carrot','Robo says: banana',1],['rabbit','Robo says: rabbit',0],['owl','Robo says: duck',1]],RW),
+  WR('C. Robo said "cat" for a picture of a dog. What should you tell Robo?',[L]));
+ mo(123,"Fix Robo's Guess",
+  CN(['magnifying-glass-tilted-left','robot'],'When Robo is wrong, we do not get cross. We show the <b>right</b> answer and point to a <b>clue</b>, like the long trunk of an elephant.','Show a clue'),
+  CH('B. Which clue helps Robo? Circle.',[['a dog',['it barks','it is red'],0],['a duck',['it quacks','it has wheels'],0],['the moon',['it shines at night','it barks'],0]]),
+  WR('C. Draw a picture in your mind. Write a clue for a cow.',[L]));
+ mo(124,'Try, Check, Fix',
+  CN(['writing-hand','magnifying-glass-tilted-left','hammer'],'When we do a sum, a drawing or a puzzle, we <b>try</b> it, then we <b>check</b> it. If there is a mistake, we <b>fix</b> it and <b>try again</b>.','Try, check, fix'),
+  CH('B. Which step is it? Circle.',[['Sana looks at her sum again.',['try','check'],1],['Bilal rubs out the wrong letter and writes it again.',['fix','try'],0],['Hina does the puzzle for the first time.',['try','fix'],0]]),
+  WR('C. Check these sums. Fix the wrong one.',['2 + 2 = 4 &nbsp; 3 + 1 = 5 &nbsp; 5 + 0 = 5','The wrong one is ______. The right answer is ______.']),
+  DR('D. Draw yourself fixing a mistake.',60));
+ mo(125,'Good Ways to Feel',
+  CN(['relieved-face','smiling-face'],'It is OK to feel cross or sad after a mistake. Take a deep <b>breath</b>, say "<b>I can try again</b>", and ask for <b>help</b> if you need it.','When I make a mistake'),
+  CP('B. Helpful or not helpful? Circle.',[['relieved-face','take a deep breath',0],['pouting-face','throw your pencil',1],['raised-hand','ask for help',0],['crying-face','give up and cry all day',1]],HU),
+  WR('C. Write what you can say to a friend who makes a mistake.',[L]),
+  DR('D. Draw a happy face after trying again.',50));
+ mo(126,'Robo Learns',
+  CN(['robot','repeat-button','chart-increasing'],'AI does not learn in one go. It sees <b>many</b> examples. Each time someone tells it right or wrong, it gets a little <b>better</b>.','Little by little'),
+  CY('B. How Robo learns',[['robot','Robo guesses'],['speech-balloon','we say right or wrong'],['eyes','Robo looks again'],['check-mark-button','Robo gets better']]),
+  WR('C. What clue could help Robo tell a cow from a horse?',[L]));
+ mo(127,'Mistake Maths',
+  CN(['abacus','check-mark-button'],'In maths we can <b>check</b> an answer. To check 7 take away 3 is 4, add it back: 4 add 3 is 7. It is right!','Check your sums'),
+  WP('B. More problems.',['Robo got 6 right and 2 wrong. It guessed {{8}} pictures.']),
+  CH('C. Is the answer right or wrong? Circle.',[['5 + 3 = 8',0],['9 - 4 = 6',1]],RW));
+ mo(128,'Helpful Words',
+  CN(['speech-balloon','red-heart'],'Helpful words make us <b>brave</b> to try again. Say them to yourself and to your friends: "<b>Not yet!</b>" "<b>Let\'s fix it.</b>" "<b>Good try!</b>"','Helpful words'),
+  BK(['yet','try','fix']),
+  F('B. Use the words in the box.',['I cannot do it {{yet}}.','Good {{try}}!','Let\'s {{fix}} it together.'],1),
+  WR('C. Change it to helpful words: "I am bad at reading."',[L]),
+  DR('D. Draw a friend saying helpful words.',50));
+ mo(129,'Checking Matters',
+  CH('B. Where can we check an answer? Circle yes or no.',[['in a book',0],['ask a teacher',0],['ask a stranger online',1],['ask Ammi or Abbu',0]],YN),
+  WR('C. A speaker says a cat has six legs. What do you do?',[L]));
+ mo(130,'My Mistake Story',
+  CN(['light-bulb','writing-hand'],'Ideas: a fallen tower, a wrong spelling, a sum, a spilt glass of milk, a missed ball, a lost game.','Story ideas'),
+  CH('B. Check your story. Circle yes or no.',[['I said what the mistake was.',0],['I said how I fixed it.',0],['I said what I learned.',0]],YN));
+ addPages(S,'Learning from mistakes',[
+  pg('Mistakes Warm-up ★','Start here if this topic is new. Talk about a mistake you made and fixed.','Know that we try, check and fix.',
+   CN(['writing-hand','magnifying-glass-tilted-left','hammer'],'<b>Try</b> it. <b>Check</b> it. <b>Fix</b> it.','Three steps'),
+   CP('A. Is Robo right or wrong? Circle.',[['cat','Robo says: cat',0],['fish','Robo says: bird',1],['bus','Robo says: bus',0],['tomato','Robo says: banana',1]],RW),
+   BK(['try','fix','learn']),
+   F('B. Use the words in the box.',['Mistakes help us {{learn}}.','I can {{try}} again.','Let\'s {{fix}} it.'],1),
+   DR('C. Draw something you tried again.',100)),
+  pg('Mistakes Challenge ★★★','Read each question on your own first. A grown-up can help.','Think about how people and AI learn from mistakes.',
+   CH('A. Spot the mistake. True or false? Circle.',[['AI never makes mistakes.',1],['We can check an answer in a book.',0],['Giving up helps us learn.',1],['AI learns from many examples.',0],['A mistake means you are bad at it.',1]],TF),
+   CH('B. Robo called every brown animal a "dog". Which picture would help Robo most? Circle.',[['',['a brown horse labelled "horse"','another brown dog'],0],['',['a grey cat labelled "cat"','a brown bear labelled "bear"'],1]]),
+   WR('C. Robo said a red ball is an apple. Give Robo a clue to fix it.',[L]),
+   WP('D. Work it out.',['Robo guessed 10 pictures. 3 were wrong. {{7}} were right.','On Monday Robo got 4 right. Each day after it got 2 more. On Wednesday it got {{8}} right.'])),
+  pg('Topic Test: Mistakes (1)','A grown-up reads the instructions and marks the test out of 20.','Check right and wrong guesses.',
+   SC(20,10,16),
+   CP('1. Is Robo right or wrong? Circle. (5 marks)',[['dog','Robo says: dog',0],['red-apple','Robo says: ball',1],['duck','Robo says: duck',0],['frog','Robo says: fish',1],['elephant','Robo says: elephant',0]],RW),
+   BK(['dog','apple','frog']),
+   F('2. Fix the wrong guesses. Use the words in the box. (3 marks)',['Not a cat. It is a {{dog}}.','Not a ball. It is an {{apple}}.','Not a fish. It is a {{frog}}.'],1),
+   CH('3. True or false? Circle. (2 marks)',[['Everyone makes mistakes.',0],['Robo is always right.',1]],TF)),
+  pg('Topic Test: Mistakes (2)','Add up your marks from both pages.','Check the steps and helpful words.',
+   BK(['Try','Check','Fix','again']),
+   F('4. Fill in the steps. (4 marks)',['{{Try}} it.','{{Check}} it.','{{Fix}} the mistake.','Try {{again}}.'],1),
+   CH('5. Helpful or not helpful? Circle. (4 marks)',[['I give up.',1],['Let\'s fix it.',0],['Good try!',0],['You are silly.',1]],HU),
+   WP('6. Solve. (2 marks)',['Robo got 5 right and 3 wrong. It guessed {{8}} pictures.','Sana tried 6 times. The last try worked. {{5}} tries did not work.']),
+   HOW),
+  pg('Word Mat: Learning from Mistakes','Keep this mat on your desk. Read the words together.','Know the words for learning from mistakes.',
+   CN(['cross-mark','check-mark-button'],'<b>mistake</b>: something that went wrong · <b>right</b>: correct · <b>wrong</b>: not correct · <b>guess</b>: an answer when you are not sure','Words'),
+   CY('Try, check, fix',[['writing-hand','try'],['magnifying-glass-tilted-left','check'],['hammer','fix'],['repeat-button','try again']]),
+   CN(['robot','chart-increasing'],'AI <b>guesses</b>. People say right or wrong. After many tries, AI gets <b>better</b>.','How AI learns'),
+   CN(['speech-balloon','red-heart'],'"Not yet!" · "Good try!" · "Let\'s fix it." · "Mistakes help me learn."','Helpful words'),
+   BK(['mistake','right','wrong','guess','try','check','fix','again','learn','better']))]);
+
+ /* ---- Topic 14: AI and animals ---- */
+ mo(131,'AI Helps Animals',
+  CH('B. True or false? Circle.',[['A forest camera can take photos at night.',0],['AI can say which animal is in a photo.',0],['AI feeds the animals.',1]],TF),
+  WR('C. Write one animal you would like AI to help.',[L]));
+ mo(132,'Name the Animal',
+  CN(['camera','robot'],'An AI that names animals has seen <b>thousands</b> of photos. It looks for clues: <b>spots</b>, <b>stripes</b>, <b>trunks</b>, <b>wings</b> and <b>shells</b>.','Clues in photos'),
+  CH('B. Which clue helps? Circle.',[['elephant',['a long trunk','a shell'],0],['turtle',['a hard shell','stripes'],0],['leopard',['spots','feathers'],0],['owl',['big eyes and feathers','a trunk'],0]]),
+  WR('C. Write a clue for a giraffe.',[L]));
+ mo(133,'Where Does It Live?',
+  CN(['mountain','water-wave'],'Animals live in different places. Snow leopards and markhor goats live high in the <b>mountains</b> of Pakistan. Whales, turtles and dolphins live in the <b>sea</b>.','Homes'),
+  CP('B. Land or water? Circle.',[['camel','camel',0],['dolphin','dolphin',1],['crab','crab',1],['deer','deer',0]],LS),
+  WR('C. Write one animal that lives near your home.',[L]));
+ mo(134,'How the Camera Helps',
+  CN(['camera-with-flash','crescent-moon'],'A forest camera does not need a person. It waits on a tree all day and all night. When something <b>moves</b>, it goes <b>click</b>. Many animals only come out at <b>night</b>.','A camera on a tree'),
+  CH('B. Circle the answer.',[['When does the camera take a photo?',['when something moves','every Friday'],0],['Who looks at the photos first?',['AI','the animal'],0],['Why count animals?',['to keep them safe','to scare them'],0]]),
+  WR('C. Where would you put a camera to see birds?',[L]));
+ mo(135,'Listening to Birds',
+  CN(['bird','musical-notes','mobile-phone'],'A crow says <b>caw</b>. An owl says <b>hoo</b>. A rooster says <b>cock-a-doodle-doo</b>. A bird app learns songs like these and tells us which bird is singing.','Bird sounds'),
+  CH('B. Which bird makes the sound? Circle.',[['cock-a-doodle-doo',['rooster','owl'],0],['hoo hoo',['crow','owl'],1],['quack',['duck','parrot'],0]]),
+  WR('C. Listen outside. Write a bird sound you hear.',[L]));
+ mo(136,'Smart Collars',
+  CN(['cow','farmer','mobile-phone'],'A smart collar on a cow counts its <b>steps</b> and how much it <b>eats</b>. If the cow is not well, the farmer\'s phone gets a message. Then the farmer calls the <b>vet</b>.','Smart collars'),
+  CH('B. True or false? Circle.',[['A smart collar can count steps.',0],['The collar makes the cow better.',1],['The farmer calls the vet.',0]],TF),
+  WR('C. Which animal would you give a smart collar? Why?',[L]));
+ mo(137,'Animal Maths',
+  CN(['paw-prints','abacus'],'People count animals to see if there are <b>more</b> or <b>fewer</b> than last year. If there are fewer, they work hard to keep them safe.','Counting animals'),
+  WP('B. More problems.',['Last year there were 5 turtles. This year there are 8. There are {{3}} more.','The camera saw 2 owls each night for 3 nights. It saw {{6}} owls.']),
+  CH('C. More or fewer? Circle.',[['Last year 6 deer, this year 9 deer',['more','fewer'],0],['Last year 7 birds, this year 4 birds',['more','fewer'],1]]));
+ mo(138,'Kind to Animals',
+  CN(['dog','red-heart','potable-water'],'Animals feel pain and fear like us. Be <b>gentle</b> with pets, give them <b>water</b> and <b>food</b>, and watch wild animals from <b>far away</b>.','Be kind'),
+  CP('B. Kind or not kind? Circle.',[['potable-water','put water out for birds',0],['rock','throw a stone at a cat',1],['bone','give a dog its food',0]],KN),
+  WR('C. Write one kind thing you can do for an animal this week.',[L]));
+ mo(139,'People Still Care',
+  CH('B. Who does it? Circle.',[['gives medicine to a sick dog',['a vet','a camera'],0],['takes photos at night',['a camera','a pet cat'],0],['plays with the pet and loves it',['the family','a smart collar'],0]]),
+  WR('C. Write one way you care for an animal.',[L,L]));
+ mo(140,'My Animal Helper',
+  CN(['light-bulb','robot'],'Ideas: a water bowl that fills itself, a camera for a bird nest, a collar that finds a lost cat, a robot that cleans the fish tank.','Ideas'),
+  CH('B. Check your helper. Circle yes or no.',[['It is kind to the animal.',0],['A person still cares for the animal.',0],['I gave it a name.',0]],YN),
+  WR('C. Who would use your helper?',[L]));
+ addPages(S,'AI and animals',[
+  pg('Animals Warm-up ★','Start here if this topic is new. Look at birds or pets together.','Name animals and know AI can help them.',
+   CN(['camera','leopard'],'A camera takes a <b>photo</b>. AI says <b>which</b> animal it is.','AI helps animals'),
+   BK(['cat','cow','owl','fish']),
+   FP('A. Name the animal, like an AI would.',[['cat','a {{cat}}'],['cow','a {{cow}}'],['owl','an {{owl}}'],['fish','a {{fish}}']],2),
+   CP('B. Kind or not kind? Circle.',[['potable-water','give water',0],['rock','throw stones',1]],KN),
+   DR('C. Draw your favourite animal.',90)),
+  pg('Animals Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about how AI helps animals.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A forest camera needs a person to press it.',1],['A bird app can be wrong.',0],['AI looks after sick animals by itself.',1],['Counting animals helps keep them safe.',0],['Whales live in the mountains.',1]],TF),
+   CH('B. Circle the answer.',[['The app heard "hoo hoo" at night. Which bird?',['an owl','a duck'],0],['A camera saw a big cat with stripes. Which animal?',['a tiger','a leopard'],0]]),
+   WR('C. The camera saw no animals for a week. Write one reason why.',[L,L]),
+   WP('D. Work it out.',['A camera saw 3 deer on Monday, 4 on Tuesday and 3 on Wednesday. It saw {{10}} deer.','There were 10 fish. 4 swam away. Then 2 came back. Now there are {{8}} fish.'])),
+  pg('Topic Test: Animals (1)','A grown-up reads the instructions and marks the test out of 20.','Check animal names and homes.',
+   SC(20,10,16),
+   BK(['elephant','turtle','owl','leopard','bee']),
+   FP('1. Name the animal. (5 marks)',[['elephant','an {{elephant}}'],['turtle','a {{turtle}}'],['owl','an {{owl}}'],['leopard','a {{leopard}}'],['honeybee','a {{bee}}']],3),
+   CP('2. Land or water? Circle. (5 marks)',[['whale','whale',1],['goat','goat',0],['octopus','octopus',1],['camel','camel',0],['dolphin','dolphin',1]],LS)),
+  pg('Topic Test: Animals (2)','Add up your marks from both pages.','Check animal helpers and kindness.',
+   MA('3. Match. Write the letter in the box. (4 marks)',['forest camera','bird song app','smart cow collar','vet'],['takes photos at night','names a singing bird','tells the farmer a cow is unwell','makes sick animals better']),
+   CH('4. Kind or not kind? Circle. (4 marks)',[['pull a cat\'s tail',1],['put out grain for birds',0],['watch wild animals from far away',0],['shout to scare a dog',1]],KN),
+   WP('5. Solve. (2 marks)',['The camera saw 5 foxes and 2 deer. It saw {{7}} animals.','9 birds sat on a wall. 3 flew away. {{6}} birds are left.']),
+   HOW),
+  pg('Word Mat: AI and Animals','Keep this mat on your desk. Read the words together.','Know the words for AI and animals.',
+   CN(['camera','mobile-phone','cow'],'<b>forest camera</b>: takes photos of animals · <b>bird app</b>: names birds by their song · <b>smart collar</b>: tells a farmer if a cow is unwell','Animal helpers'),
+   CY('How the camera helps',[['leopard','animal walks'],['camera','click'],['robot','AI names it'],['clipboard','people count']]),
+   CN(['mountain','water-wave'],'<b>mountains</b>: snow leopard, markhor goat, eagle · <b>sea</b>: whale, turtle, dolphin, octopus','Where animals live'),
+   CN(['health-worker','red-heart'],'A <b>vet</b> makes sick animals better. Be <b>gentle</b> and <b>kind</b>.','People still care'),
+   BK(['animal','camera','photo','count','safe','vet','kind','wild','pet','collar']))]);
+
+ /* ---- Topic 15: My AI rules ---- */
+ mo(141,'Rules Keep Us Safe',
+  CH('B. True or false? Circle.',[['We ask a grown-up first.',0],['We tell apps where we live.',1],['We take breaks from screens.',0]],TF),
+  WR('C. Write one rule your family has for screens.',[L]));
+ mo(142,'Rule Pictures',
+  CN(['stop-sign','check-mark-button'],'Pictures can show rules quickly. A <b>stop sign</b> means stop. A <b>lock</b> means keep it private. A <b>heart</b> means be kind.','Picture rules'),
+  CP('B. Is it a good rule? Circle yes or no.',[['raised-hand','Ask before you use an app.',0],['unlocked','Tell everyone your password.',1],['hourglass-done','Stop when the timer rings.',0]],YN),
+  DR('C. Draw a picture for the rule "Take a break".',60));
+ mo(143,'Follow the Rule?',
+  CN(['raised-hand','woman'],'If you are not sure, <b>stop</b> and <b>ask</b> a grown-up. It is always OK to ask.','Not sure? Ask!'),
+  CH('B. What should you do? Circle.',[['A game asks for your address.',['ask a grown-up','type it in'],0],['An app shows something scary.',['tell a grown-up','keep watching'],0],['The timer rings.',['stop','play more'],0]]),
+  WR('C. Write who you can ask at home.',[L]));
+ mo(144,'What I Do',
+  CN(['mobile-phone','woman','check-mark-button'],'Using an app <b>together</b> with a grown-up is safer and more fun. You can talk about what you see.','Together is better'),
+  CH('B. Which step comes first? Circle.',[['',['Ask a grown-up','Use the app'],0],['',['Check the answer','Stop when time is up'],0]]),
+  WR('C. Write an app you use with a grown-up.',[L]),
+  DR('D. Draw you and a grown-up using an app together.',35));
+ mo(145,'Private or OK to Share?',
+  CN(['locked','key'],'<b>Private</b> things are only for you and your family: your <b>address</b>, <b>phone number</b>, <b>password</b> and <b>school name</b>. Do not tell them to apps or strangers.','Private'),
+  CP('B. Keep private or OK to share? Circle.',[['house','my address',0],['red-heart','my favourite colour',1],['key','my password',0],['cat','my favourite animal',1]],PS),
+  WR('C. Write one thing about you that is OK to share.',[L]));
+ mo(146,'Robo Gets It Wrong',
+  CN(['robot','open-book'],'Speakers and apps can make mistakes. If an answer seems <b>strange</b>, check it in a <b>book</b> or ask a <b>grown-up</b>.','Check it'),
+  CH('B. Right or wrong? Circle.',[['The speaker says a cow says "moo".',0],['The speaker says fish can fly.',1],['The speaker says the sun is cold.',1]],RW),
+  WR('C. Where can Bilal check an answer?',[L]));
+ mo(147,'Rule Maths',
+  CN(['hourglass-done','stopwatch'],'A <b>timer</b> helps us stop on time. When it rings, we take a break: run, read, draw or help at home.','Screen time'),
+  WP('B. More problems.',['Hina has 30 minutes. She uses 20. {{10}} minutes are left.','Ali takes a break every 10 minutes. In 30 minutes he takes {{3}} breaks.']),
+  CH('C. Circle the answer.',[['10 minutes and 10 minutes',['20','10'],0]]));
+ mo(148,'Good Words for Machines',
+  CN(['speech-balloon','red-heart'],'Good manners are for everyone. Say <b>please</b> and <b>thank you</b> to people and to machines. It helps us practise being kind.','Good manners'),
+  BK(['please','Thank you','sorry']),
+  F('B. Use the words in the box.',['Play a song, {{please}}.','{{Thank you}} for the story.','I am {{sorry}}, I did not hear you.'],1),
+  CP('C. Kind or not kind? Circle.',[['smiling-face','Thank you, speaker.',0],['pouting-face','Stupid machine!',1],['speech-balloon','Tell me a story, please.',0]],KN));
+ mo(149,'Rule Words',
+  CN(['memo','check-mark-button'],'<b>rule</b>: what we agree to do · <b>safe</b>: not in danger · <b>private</b>: only for me and my family · <b>break</b>: time away from the screen','Rule words'),
+  BK(['rule','safe','break']),
+  F('B. Use the words in the box.',['A {{rule}} tells us what to do.','Rules keep us {{safe}}.','I take a {{break}} from the screen.'],1),
+  WR('C. Write a rule for your class.',[L]));
+ mo(150,'My AI Rules Poster',
+  CN(['light-bulb','memo'],'Rule ideas: Ask first. Keep it private. Check answers. Be kind. Stop when time is up.','Ideas'),
+  CH('B. Check your poster. Circle yes or no.',[['I wrote three rules.',0],['I drew a picture.',0],['I signed my name.',0]],YN),
+  WR('C. Where will you put your poster?',[L]));
+ addPages(S,'My AI rules',[
+  pg('Rules Warm-up ★','Start here if this topic is new. Read the rules together.','Know simple rules for apps and machines.',
+   CN(['raised-hand','locked','hourglass-done'],'<b>Ask</b> first. Keep it <b>private</b>. <b>Stop</b> when time is up.','Three rules'),
+   CP('A. Good rule? Circle yes or no.',[['raised-hand','Ask Ammi first.',0],['bed','Use the tablet in bed all night.',1],['hourglass-done','Stop when the timer rings.',0],['house','Tell an app your address.',1]],YN),
+   BK(['ask','stop','kind']),
+   F('B. Use the words in the box.',['I {{ask}} a grown-up.','I {{stop}} when time is up.','I am {{kind}}.'],1),
+   DR('C. Draw yourself following a rule.',90)),
+  pg('Rules Challenge ★★★','Read each question on your own first. A grown-up can help.','Use AI rules to make good choices.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A speaker is always right.',1],['A password is OK to share with friends.',1],['We can check answers in a book.',0],['It is OK to ask a grown-up.',0],['Rude words are fine for machines.',1]],TF),
+   CH('B. Which rule did they forget? Circle.',[['Zain told a game his phone number.',['keep it private','take a break'],0],['Sara played for 2 hours.',['stop when time is up','be kind'],0]]),
+   WR('C. A chatbot asks Hamid for his school name. What should he do?',[L,L]),
+   WP('D. Work it out.',['Mina has 25 minutes of screen time. She used 10 and then 10 more. {{5}} minutes are left.','The poster has 3 rules. Each rule has 2 pictures. There are {{6}} pictures.'])),
+  pg('Topic Test: AI Rules (1)','A grown-up reads the instructions and marks the test out of 20.','Check rules and private things.',
+   SC(20,10,16),
+   BK(['ask','private','stop','check','kind']),
+   FP('1. Fill in the rule. (5 marks)',[['raised-hand','I {{ask}} first.'],['locked','I keep it {{private}}.'],['hourglass-done','I {{stop}} on time.'],['magnifying-glass-tilted-left','I {{check}} answers.'],['red-heart','I am {{kind}}.']],3),
+   CP('2. Keep private or OK to share? Circle. (5 marks)',[['house','my address',0],['sun','my favourite weather',1],['key','my password',0],['telephone','my phone number',0],['soccer-ball','my favourite game',1]],PS)),
+  pg('Topic Test: AI Rules (2)','Add up your marks from both pages.','Check safe choices and polite words.',
+   CH('3. Yes or no? Circle. (4 marks)',[['Ask before using the tablet.',0],['Say rude words to a speaker.',1],['Check a strange answer.',0],['Keep playing when the timer rings.',1]],YN),
+   BK(['Ask','Use','Check','Stop']),
+   F('4. Fill in the steps. (4 marks)',['{{Ask}} a grown-up.','{{Use}} the app together.','{{Check}} the answer.','{{Stop}} when time is up.'],1),
+   WP('5. Solve. (2 marks)',['Sana can play 20 minutes. She played 12. {{8}} minutes are left.','Ali learned 2 rules on Monday and 3 on Tuesday. He learned {{5}} rules.']),
+   HOW),
+  pg('Word Mat: My AI Rules','Keep this mat on your desk. Read the words together.','Know the words for safe and kind use of AI.',
+   CN(['raised-hand','locked','magnifying-glass-tilted-left','hourglass-done','red-heart'],'<b>Ask</b> a grown-up · keep it <b>private</b> · <b>check</b> answers · <b>stop</b> on time · be <b>kind</b>','My five rules'),
+   CY('Using an app',[['raised-hand','ask'],['mobile-phone','use together'],['magnifying-glass-tilted-left','check'],['hourglass-done','stop']]),
+   CN(['locked','key'],'<b>Keep private</b>: address, phone number, password, school name · <b>OK to share</b>: favourite colour, food, animal','Private'),
+   CN(['speech-balloon','smiling-face'],'please · thank you · sorry · excuse me','Polite words'),
+   BK(['rule','safe','private','ask','check','stop','break','polite','grown-up','timer']))]);
+});

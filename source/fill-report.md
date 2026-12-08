@@ -98,20 +98,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p29 0.15 Kindness to animals / Caring for Plants
 - p30 0.09 Kindness to animals / Bird Water Pot
 
-## urdu (12 pages)
-- p13 0.20 واحد اور جمع / جمع لکھیں
-- p14 0.45 واحد اور جمع / ایک یا بہت؟
-- p15 0.22 واحد اور جمع / جملہ مکمل کریں
-- p16 0.59 نظم: بچے کی دعا / نظم پڑھیں
-- p17 0.28 نظم: بچے کی دعا / مشکل الفاظ
-- p18 0.20 نظم: بچے کی دعا / متضاد
-- p19 0.34 کہانی پڑھیں / پیاسا کوا
-- p20 0.30 کہانی پڑھیں / صحیح یا غلط
-- p21 0.20 کہانی پڑھیں / ترتیب
-- p22 0.13 جملے بنائیں / لفظ جوڑیں
-- p23 0.30 جملے بنائیں / خالی جگہ
-- p24 0.13 جملے بنائیں / اپنا جملہ
-
 ## g3-english (11 pages)
 - p40 0.68 Adverbs and adverbials / Write with Adverbials
 - p50 0.48 Figurative language / Write with Figurative Language

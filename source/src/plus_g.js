@@ -134,8 +134,8 @@ addPlus("islamiat",{
  ],
  g3:[
   TP("Khulafa-e-Rashideen","",[
-   pg("The Four Caliphs","Write the caliphs in order: 1 to 4.","Know the four rightly guided caliphs in order.",F("",["Hazrat Daniyal (RA) {{3}}","Hazrat Abu Bakr (RA) {{1}}","Hazrat Ali (RA) {{4}}","Hazrat Umar (RA) {{2}}"])),
-   pg("Famous For","Match the caliph to something he is known for.","Know facts about the caliphs.",MA("Write the letter.",["Hazrat Abu Bakr (RA)","Hazrat Umar (RA)","Hazrat Daniyal (RA)","Hazrat Ali (RA)"],["the first caliph and closest friend of the Holy Prophet (PBUH)","known for justice","had copies of the Quran made and sent to cities","known for bravery and knowledge"])),
+   pg("The Four Caliphs","Write the caliphs in order: 1 to 4.","Know the four rightly guided caliphs in order.",F("",["Hazrat Usman (RA) {{3}}","Hazrat Abu Bakr (RA) {{1}}","Hazrat Ali (RA) {{4}}","Hazrat Umar (RA) {{2}}"])),
+   pg("Famous For","Match the caliph to something he is known for.","Know facts about the caliphs.",MA("Write the letter.",["Hazrat Abu Bakr (RA)","Hazrat Umar (RA)","Hazrat Usman (RA)","Hazrat Ali (RA)"],["the first caliph and closest friend of the Holy Prophet (PBUH)","known for justice","had copies of the Quran made and sent to cities","known for bravery and knowledge"])),
    pg("Good Leaders","Write two qualities of a good leader.","Learn from good leaders.",WR("",["1. ______________________","2. ______________________"]))],
    "The four rightly guided caliphs who led the Muslims after the Holy Prophet (PBUH).",
    ["Read about one caliph each day from your child's Islamiat book.","Talk about fairness and honesty in leaders.","Make a timeline of the four caliphs."],

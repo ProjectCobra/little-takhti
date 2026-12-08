@@ -7811,3 +7811,202 @@ DEPTH.push(({addPages})=>{const S='g3-ai';
    CN(['locked'],'name · address · school · phone · password · photos · card numbers','Never type'),
    BK(['prompt','goal','audience','details','format','follow-up','check','clear','private','honest']))]);
 });
+
+/* D143: Grade 3 Islamiat (g3-islamiat) topics 1 to 4 (The Holy Quran; Prophets of Allah; Life of the Holy Prophet (PBUH);
+   Khulafa-e-Rashideen). Facts only from the Single National Curriculum Islamiyat outline for the primary classes and the
+   SNC-based KP primary Islamiyat outcomes (Holy Quran, belief in the prophets and the revealed books, seerah, the rightly
+   guided caliphs): the Holy Quran is the last book of Allah, sent through Hazrat Jibrael (AS), first revealed in the Cave of
+   Hira in Ramadan when the Holy Prophet (PBUH) was 40, revealed over about 23 years, 114 surahs and 30 paras, first surah
+   Al-Fatihah, last surah An-Nas, respect for the Quran; the revealed books and their prophets; Hazrat Adam (AS) the first
+   prophet and Hazrat Muhammad (PBUH) the last; Hazrat Nuh (AS) and the ark, Hazrat Ibrahim (AS) and the Kaaba, Hazrat Yunus (AS)
+   and the fish, Hazrat Musa (AS) and Firaun; the Holy Prophet's family, Hazrat Halima Sadia, Sadiq and Amin, the Hijrah with
+   Hazrat Abu Bakr (RA), the Cave of Thawr, Masjid-e-Quba and Masjid-e-Nabawi; the four caliphs in order with the titles
+   Siddiq, Farooq and Ghani. No Arabic text, Quran verses, Hadith or duas.
+   Also fixed in plus_g.js: the third caliph was shown as "Hazrat Daniyal (RA)" (a name swap); it is Hazrat Usman (RA). */
+DEPTH.push(({addPages})=>{const S="g3-islamiat";
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn("depth: page mismatch",S,n,title)};
+ const HOW=WR("How did I do? Write one thing you know now.",["I know ______________________________."]);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L="______________________________________________";
+ const GD=["good","not good"];
+ const BOOKS=["Hazrat Musa (AS)","Hazrat Dawood (AS)","Hazrat Isa (AS)","Hazrat Muhammad (PBUH)"],BKN=["the Taurat","the Zaboor","the Injeel","the Holy Quran"];
+ const CAL=["Hazrat Abu Bakr (RA)","Hazrat Umar (RA)","Hazrat Usman (RA)","Hazrat Ali (RA)"];
+
+ /* ---- Topic 1: The Holy Quran ---- */
+ mo(1,"Quran Facts",
+  CN(["open-book","glowing-star"],"The <b>Holy Quran</b> is the <b>last book</b> of Allah. It was sent to the Holy Prophet (PBUH) through Hazrat Jibrael (AS), a little at a time, over about <b>23 years</b>. It has <b>114 surahs</b> and <b>30 paras</b>.","The Holy Quran"),
+  CH("True or false? Circle.",[["The Holy Quran is the last book of Allah.",0],["The first revelation came in the Cave of Hira.",0],["The Quran was sent all on one day.",1],["The last surah is Surah Al-Fatihah.",1]],TF));
+
+ mo(2,"Respecting the Quran",
+  CN(["open-book","sparkles"],"We show <b>respect</b> for the Holy Quran. We touch it with <b>clean hands</b>, keep it in a <b>clean, high place</b>, sit properly when we read it and listen <b>quietly</b> when it is recited.","Respect for the Quran"),
+  CH("More. Good or not good? Circle.",[["Wrapping it in a clean cloth",0],["Throwing it into a bag with muddy shoes",1],["Talking loudly while it is recited",1],["Learning it from a teacher",0],["Keeping it under a pile of toys",1]],GD));
+
+ mo(3,"Holy Books",
+  CN(["books","scroll"],"Allah sent <b>books</b> to some of His prophets to guide people. The <b>Taurat</b>, the <b>Zaboor</b>, the <b>Injeel</b> and the <b>Holy Quran</b>. The Holy Quran is the <b>last</b> book. Believing in Allah’s books is part of our <b>faith</b>.","Books from Allah"),
+  CH("Circle the answer.",[["The Zaboor was given to ...",["Hazrat Dawood (AS)","Hazrat Isa (AS)"],0],["The Injeel was given to ...",["Hazrat Isa (AS)","Hazrat Musa (AS)"],0],["The Taurat was given to ...",["Hazrat Musa (AS)","Hazrat Dawood (AS)"],0],["The last book from Allah is ...",["the Holy Quran","the Zaboor"],0],["How many books are named here?",["four","two"],0]]));
+
+ /* ---- Topic 2: Prophets of Allah ---- */
+ mo(4,"First and Last",
+  CN(["glowing-star","person-walking"],"Allah sent <b>prophets</b> to guide people to the right path. They were good people chosen by Allah. The <b>first</b> prophet was Hazrat Adam (AS). The <b>last</b> prophet is Hazrat Muhammad (PBUH).","Prophets"),
+  CY("Put these prophets in order, from first to last.",[["glowing-star","Hazrat {{Adam}} (AS)"],["ship","Hazrat {{Nuh}} (AS)"],["kaaba","Hazrat {{Ibrahim}} (AS)"],["mosque","Hazrat {{Muhammad}} (PBUH)"]]));
+
+ mo(5,"Stories of Prophets",
+  CN(["ship","kaaba","whale","water-wave"],"Hazrat <b>Nuh</b> (AS) built an <b>ark</b>. Hazrat <b>Ibrahim</b> (AS) built the <b>Kaaba</b> with his son Hazrat Ismail (AS). Hazrat <b>Yunus</b> (AS) was inside a big <b>fish</b> and Allah saved him. Allah saved Hazrat <b>Musa</b> (AS) and his people from <b>Firaun</b>.","Stories we learn from"),
+  FP("Name the prophet.",[["ship","the ark: Hazrat {{Nuh}} (AS)"],["kaaba","the Kaaba: Hazrat {{Ibrahim}} (AS)"],["whale","the big fish: Hazrat {{Yunus}} (AS)"],["crown","Firaun: Hazrat {{Musa}} (AS)"]],2));
+
+ mo(6,"What Prophets Taught",
+  CN(["glowing-star","red-heart","handshake"],"All prophets taught the same main message: <b>Allah is One</b>. Worship only Him. Be <b>truthful</b>, <b>kind</b> and <b>fair</b>. We believe in <b>all</b> of Allah’s prophets and we follow the Holy Prophet (PBUH).","One message"),
+  CH("More. True or false? Circle.",[["Every prophet taught that Allah is One.",0],["Prophets told people to be unkind.",1],["We believe in all of Allah’s prophets.",0],["Prophets were the best examples for their people.",0]],TF),
+  WR("Write one thing the prophets taught that you will do this week.",[L]));
+
+ /* ---- Topic 3: Life of the Holy Prophet (PBUH) ---- */
+ mo(7,"Early Life",
+  CN(["house","red-heart"],"His father Hazrat Abdullah died <b>before he was born</b>. His foster mother was Hazrat <b>Halima Sadia</b>. His mother Hazrat Aminah died when he was <b>6</b>. His grandfather Hazrat <b>Abdul Muttalib</b> cared for him, and then his uncle Hazrat <b>Abu Talib</b>.","His family"),
+  CH("True or false? Circle.",[["He was born in Madinah.",1],["People called him Sadiq, the truthful one.",0],["Hazrat Halima Sadia was his foster mother.",0]],TF));
+ mo(8,"Hijrah",
+  CN(["camel","mountain","mosque"],"On the way to Madinah, the Holy Prophet (PBUH) and Hazrat Abu Bakr (RA) hid in the <b>Cave of Thawr</b> for three days. Near Madinah he built <b>Masjid-e-Quba</b>, the first mosque. In Madinah he built <b>Masjid-e-Nabawi</b>.","The journey"),
+  CH("True or false? Circle.",[["Hazrat Abu Bakr (RA) went with him.",0],["They hid in the Cave of Thawr.",0],["Masjid-e-Quba was the first mosque.",0],["The Islamic calendar starts from his birth.",1]],TF));
+ mo(9,"His Good Qualities",
+  CN(["red-heart","handshake","balance-scale"],"The Holy Prophet (PBUH) is the <b>best example</b> for all people. He was truthful, trustworthy, kind, forgiving, fair and simple. Even before Islam, people called him <b>Sadiq</b> and <b>Amin</b>.","Our best example"),
+  CH("Which quality is this? Circle.",[["He kept people’s things safe.",["trustworthy","forgiving"],0],["He forgave people who were unkind to him.",["forgiving","simple"],0],["He was gentle to children and animals.",["kind","fair"],0],["He never told a lie.",["truthful","simple"],0]]),
+  WR("Choose one quality. Write how you will follow it at school.",[L,L]));
+
+ /* ---- Topic 4: Khulafa-e-Rashideen ---- */
+ mo(10,"The Four Caliphs",
+  CN(["crown","balance-scale"],"After the Holy Prophet (PBUH), four caliphs led the Muslims. They are called the <b>Khulafa-e-Rashideen</b>, the <b>rightly guided caliphs</b>. A <b>caliph</b> is a leader of the Muslims.","Khulafa-e-Rashideen"),
+  CY("Write the four caliphs in order.",[["1st-place-medal","Hazrat {{Abu Bakr}} (RA)"],["2nd-place-medal","Hazrat {{Umar}} (RA)"],["3rd-place-medal","Hazrat {{Usman}} (RA)"],["sports-medal","Hazrat {{Ali}} (RA)"]]),
+  BK(["Abu Bakr","Umar","Usman","Ali"]));
+ mo(11,"Famous For",
+  CN(["crown"],"Each caliph has a title. Hazrat Abu Bakr (RA) is <b>Siddiq</b>, the truthful. Hazrat Umar (RA) is <b>Farooq</b>, who told right from wrong. Hazrat Usman (RA) is <b>Ghani</b>, the generous.","Titles"),
+  MA("Match the caliph to his title. Write the letter.",["Hazrat Abu Bakr (RA)","Hazrat Umar (RA)","Hazrat Usman (RA)"],["Siddiq","Farooq","Ghani"]),
+  CH("True or false? Circle.",[["Hazrat Umar (RA) is known for justice.",0],["Hazrat Usman (RA) was the first caliph.",1],["Hazrat Ali (RA) is known for bravery and knowledge.",0]],TF));
+ mo(12,"Good Leaders",
+  CN(["crown","balance-scale","red-heart"],"The caliphs were <b>fair</b>, <b>honest</b> and <b>simple</b>. They cared for the poor and listened to people. A good leader <b>serves</b> people, not himself.","What makes a good leader?"),
+  CH("Good leader or not? Circle.",[["Listens to everyone",0],["Keeps the best things for himself",1],["Is fair to friends and others alike",0],["Tells the truth",0],["Shouts at people who ask for help",1]],["good leader","not a good leader"]),
+  WR("You are the class monitor. Write two things you will do to be a good leader.",["1. "+L,"2. "+L]));
+
+ /* ---- new pages: Topic 1 ---- */
+ addPages(S,"The Holy Quran",[
+  pg("Holy Quran Warm-up ★","Start here if this topic is new. Look at a Quran at home together, with clean hands.","Know basic facts about the Holy Quran and how to respect it.",
+   CN(["open-book","sparkles"],"The <b>Holy Quran</b> is Allah’s book. It came to the Holy Prophet (PBUH) through Hazrat <b>Jibrael</b> (AS).","The Holy Quran"),
+   BK(["Allah","Jibrael","Ramadan","clean"]),
+   F("A. Use the words in the box.",["The Quran is the book of {{Allah}}.","It came through Hazrat {{Jibrael}} (AS).","It was first revealed in {{Ramadan}}.","We touch it with {{clean}} hands."],1),
+   CH("B. Good or not good? Circle.",[["Keeping the Quran in a high place",0],["Putting the Quran on the floor",1],["Listening quietly to the Quran",0]],GD),
+   DR("C. Draw where the Quran is kept in your home.",110)),
+  pg("Holy Quran Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about facts about the Holy Quran and the books of Allah.",
+   CH("A. Spot the mistake. True or false? Circle.",[["The first revelation came in the Cave of Thawr.",1],["The Quran has 114 surahs.",0],["The Injeel was given to Hazrat Musa (AS).",1],["The Quran came over about 23 years.",0],["The last surah is Surah An-Nas.",0]],TF),
+   WP("B. Quran maths.",["The Quran has 30 paras. Hira has read 6. She has {{24}} more to read.","Ali reads 1 para a day. He finishes the Quran in {{30}} days.","There are {{113}} surahs after Surah Al-Fatihah.","The Holy Prophet (PBUH) was 40 at the first revelation. 23 years later he was {{63}}."]),
+   CH("C. Which is the odd one out? Circle it.",[["Books from Allah",["the Taurat","the Injeel","the newspaper"],2]]),
+   WR("D. Why do we read the Quran with a teacher?",[L])),
+  pg("Topic Test: The Holy Quran (1)","A grown-up reads the instructions and marks the test out of 20.","Check facts about the Holy Quran.",
+   SC(20,10,16),
+   BK(["Jibrael","Hira","Ramadan","114","30","Al-Fatihah"]),
+   F("1. Use the words in the box. (6 marks)",["The Quran came through Hazrat {{Jibrael}} (AS).","The first revelation came in the Cave of {{Hira}}.","It was first revealed in the month of {{Ramadan}}.","The Quran has {{114}} surahs.","It has {{30}} paras.","The first surah is Surah {{Al-Fatihah}}."],1),
+   CH("2. Circle the answer. (4 marks)",[["The Holy Quran is the ... book of Allah.",["last","first"],0],["How long did the Quran take to come?",["about 23 years","one day"],0],["Who received the Quran?",["Hazrat Muhammad (PBUH)","Hazrat Musa (AS)"],0],["Which is the last surah?",["Surah An-Nas","Surah Al-Fatihah"],0]])),
+  pg("Topic Test: The Holy Quran (2)","Add up your marks from both pages.","Check respect for the Quran and the books of Allah.",
+   MA("3. Match the book to the prophet. Write the letter. (4 marks)",BKN,BOOKS),
+   CH("4. Good or not good? Circle. (4 marks)",[["Touching the Quran with clean hands",0],["Talking loudly when it is recited",1],["Keeping it in a clean, high place",0],["Leaving it on the floor",1]],GD),
+   WR("5. Write two ways you show respect for the Holy Quran. (2 marks)",["1. "+L,"2. "+L]),
+   HOW),
+  pg("Word Mat: The Holy Quran","Keep this mat on your desk. Read the words together.","Know the key words about the Holy Quran.",
+   CN(["open-book","glowing-star"],"The <b>Holy Quran</b> is the <b>last book</b> of Allah, sent to the Holy Prophet (PBUH) through Hazrat <b>Jibrael</b> (AS).","The Holy Quran"),
+   NO("<b>Quran facts</b>: first revealed in the <b>Cave of Hira</b> · in <b>Ramadan</b> · when the Holy Prophet (PBUH) was <b>40</b> · over about <b>23 years</b> · <b>114</b> surahs · <b>30</b> paras · first surah <b>Al-Fatihah</b> · last surah <b>An-Nas</b>"),
+   NO("<b>Books from Allah</b>: the Taurat to Hazrat Musa (AS) · the Zaboor to Hazrat Dawood (AS) · the Injeel to Hazrat Isa (AS) · the Holy Quran to Hazrat Muhammad (PBUH)"),
+   CN(["sparkles","open-book"],"clean hands · a clean, high place · sit properly · listen quietly · learn with a teacher","Respect"),
+   NO("<b>surah</b>: a chapter of the Quran · <b>para</b>: one of its 30 parts · <b>revelation</b>: Allah’s message sent to a prophet"),
+   BK(["Quran","revelation","surah","para","Hira","Ramadan","Jibrael","Taurat","Zaboor","Injeel"]))]);
+
+ /* ---- new pages: Topic 2 ---- */
+ addPages(S,"Prophets of Allah",[
+  pg("Prophets Warm-up ★","Start here if this topic is new. Read the names slowly and say (AS) after each one.","Know the first and last prophets and one story.",
+   CN(["glowing-star","person-walking"],"Allah sent <b>prophets</b> to guide people. The first was Hazrat <b>Adam</b> (AS). The last is Hazrat <b>Muhammad</b> (PBUH).","Prophets"),
+   BK(["Adam","Muhammad","ark","Kaaba"]),
+   F("A. Use the words in the box.",["The first prophet was Hazrat {{Adam}} (AS).","The last prophet is Hazrat {{Muhammad}} (PBUH).","Hazrat Nuh (AS) built an {{ark}}.","Hazrat Ibrahim (AS) built the {{Kaaba}}."],1),
+   CP("B. Who is it? Circle.",[["ship","built the ark",0],["whale","was inside a big fish",1]],["Hazrat Nuh (AS)","Hazrat Yunus (AS)"]),
+   DR("C. Draw the ark of Hazrat Nuh (AS) with animals.",110)),
+  pg("Prophets Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about the prophets, their stories and their message.",
+   CH("A. Spot the mistake. True or false? Circle.",[["Hazrat Yunus (AS) built the Kaaba.",1],["All prophets taught that Allah is One.",0],["Hazrat Musa (AS) was sent to Firaun.",0],["Hazrat Ismail (AS) helped his father build the Kaaba.",0],["Hazrat Adam (AS) was the last prophet.",1]],TF),
+   CH("B. Which is the odd one out? Circle it.",[["Prophets",["Hazrat Nuh (AS)","Hazrat Musa (AS)","Hazrat Jibrael (AS)"],2],["What prophets taught",["be truthful","worship one Allah","cheat others"],2]]),
+   MA("C. Match the prophet to the lesson we learn. Write the letter.",["Hazrat Nuh (AS)","Hazrat Yunus (AS)","Hazrat Ibrahim (AS)"],["keep obeying Allah even when people laugh","turn to Allah when in trouble","build good things for Allah together"]),
+   WR("D. Why do we say (AS) after a prophet’s name?",[L])),
+  pg("Topic Test: Prophets of Allah (1)","A grown-up reads the instructions and marks the test out of 20.","Check the first and last prophets and their message.",
+   SC(20,10,16),
+   CH("1. Circle the answer. (5 marks)",[["Who sent the prophets?",["Allah","kings"],0],["The first prophet was ...",["Hazrat Adam (AS)","Hazrat Isa (AS)"],0],["The last prophet is ...",["Hazrat Muhammad (PBUH)","Hazrat Nuh (AS)"],0],["Prophets taught that Allah is ...",["One","many"],0],["Will a new prophet come?",["no","yes"],0]]),
+   CH("2. Did the prophets teach this? Circle. (5 marks)",[["Tell the truth",0],["Worship idols",1],["Be kind",0],["Help the poor",0],["Take what is not yours",1]],["yes","no"]),
+   WR("Name one prophet and one thing he did. (no marks)",[L])),
+  pg("Topic Test: Prophets of Allah (2)","Add up your marks from both pages.","Check stories of the prophets.",
+   MA("3. Match the prophet to his story. Write the letter. (4 marks)",["Hazrat Nuh (AS)","Hazrat Ibrahim (AS)","Hazrat Yunus (AS)","Hazrat Musa (AS)"],["built the ark","built the Kaaba","was inside a big fish","was sent to Firaun"]),
+   BK(["Adam","Ismail","fish","Firaun"]),
+   F("4. Use the words in the box. (4 marks)",["Hazrat {{Adam}} (AS) was the first prophet.","Hazrat {{Ismail}} (AS) helped build the Kaaba.","Allah saved Hazrat Yunus (AS) from the {{fish}}.","Allah saved Hazrat Musa (AS) from {{Firaun}}."],1),
+   WR("5. Write one lesson from a prophet story. (2 marks)",[L,L]),
+   HOW),
+  pg("Word Mat: Prophets of Allah","Keep this mat on your desk. Read the words together.","Know the key words about the prophets.",
+   CN(["glowing-star","person-walking"],"A <b>prophet</b> is chosen by Allah to guide people. First: Hazrat <b>Adam</b> (AS). Last: Hazrat <b>Muhammad</b> (PBUH), <b>Khatam-un-Nabiyyeen</b>.","Prophets"),
+   CY("Stories",[["ship","Nuh (AS): the ark"],["kaaba","Ibrahim (AS): the Kaaba"],["whale","Yunus (AS): the big fish"],["crown","Musa (AS): Firaun"]]),
+   CN(["red-heart","handshake"],"Allah is One · worship only Him · be truthful · be kind · be fair","What all prophets taught"),
+   NO("We say <b>(AS)</b> after a prophet’s name and <b>(PBUH)</b> after the name of the Holy Prophet."),
+   BK(["prophet","messenger","guide","Adam","Nuh","Ibrahim","Ismail","Yunus","Musa","Firaun"]))]);
+
+ /* ---- new pages: Topic 3 ---- */
+ addPages(S,"Life of the Holy Prophet (PBUH)",[
+  pg("Holy Prophet Warm-up ★","Start here if this topic is new. Find Makkah and Madinah on a map together.","Know where the Holy Prophet (PBUH) was born and the Hijrah.",
+   CN(["kaaba","mosque"],"The Holy Prophet (PBUH) was born in <b>Makkah</b>. Later he moved to <b>Madinah</b>. This journey is the <b>Hijrah</b>.","Makkah to Madinah"),
+   BK(["Makkah","Aminah","Abdullah","Madinah"]),
+   F("A. Use the words in the box.",["He was born in {{Makkah}}.","His mother was Hazrat {{Aminah}}.","His father was Hazrat {{Abdullah}}.","He moved to {{Madinah}}."],1),
+   CH("B. Circle the answer.",[["People called him ...",["Amin","Firaun"],0],["Who went with him on the Hijrah?",["Hazrat Abu Bakr (RA)","Hazrat Jibrael (AS)"],0]]),
+   DR("C. Draw a camel on the way to Madinah.",110)),
+  pg("Holy Prophet Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about the seerah and the qualities of the Holy Prophet (PBUH).",
+   CH("A. Spot the mistake. True or false? Circle.",[["The Holy Prophet (PBUH) was born in Madinah.",1],["Hazrat Abu Talib was his uncle.",0],["They hid in the Cave of Hira on the Hijrah.",1],["Masjid-e-Nabawi is in Madinah.",0],["The Islamic calendar starts from the Hijrah.",0]],TF),
+   WP("B. Seerah numbers.",["His mother died when he was 6. His grandfather died 2 years later, when he was {{8}}.","He was 40 at the first revelation and 53 at the Hijrah. That is {{13}} years later.","They hid in the cave for 3 days. That is {{72}} hours."]),
+   CH("C. Put in order. Which came first? Circle.",[["",["the Hijrah","his birth in Makkah"],1]]),
+   WR("D. Why did people trust the Holy Prophet (PBUH) with their things?",[L])),
+  pg("Topic Test: Life of the Holy Prophet (1)","A grown-up reads the instructions and marks the test out of 20.","Check facts about the early life of the Holy Prophet (PBUH).",
+   SC(20,10,16),
+   MA("1. Match the person to who they were. Write the letter. (5 marks)",["Hazrat Abdullah","Hazrat Aminah","Hazrat Halima Sadia","Hazrat Abdul Muttalib","Hazrat Abu Talib"],["his father","his mother","his foster mother","his grandfather","his uncle"]),
+   CH("2. Circle the answer. (5 marks)",[["Where was he born?",["Makkah","Madinah"],0],["Sadiq means ...",["truthful","rich"],0],["Amin means ...",["trustworthy","strong"],0],["Who looked after him after his grandfather?",["his uncle","a king"],0],["The Holy Prophet (PBUH) is our best ...",["example","friend only"],0]]),
+   WR("Write the name of the city where he was born. (no marks)",[L])),
+  pg("Topic Test: Life of the Holy Prophet (2)","Add up your marks from both pages.","Check the Hijrah and his good qualities.",
+   BK(["Abu Bakr","Thawr","Quba","Hijrah"]),
+   F("3. Use the words in the box. (4 marks)",["Hazrat {{Abu Bakr}} (RA) went with him.","They hid in the Cave of {{Thawr}}.","He built Masjid-e-{{Quba}}, the first mosque.","The Islamic calendar starts from the {{Hijrah}}."],1),
+   CH("4. Which quality? Circle. (4 marks)",[["He never told a lie.",["truthful","simple"],0],["He forgave people who hurt him.",["forgiving","rich"],0],["He was gentle to animals.",["kind","fair"],0],["He lived without show.",["simple","proud"],0]]),
+   WR("5. Write one way you will follow the Holy Prophet (PBUH). (2 marks)",[L,L]),
+   HOW),
+  pg("Word Mat: Life of the Holy Prophet (PBUH)","Keep this mat on your desk. Read the words together.","Know the key words about the seerah.",
+   NO("<b>His family</b>: father Hazrat Abdullah · mother Hazrat Aminah · foster mother Hazrat Halima Sadia · grandfather Hazrat Abdul Muttalib · uncle Hazrat Abu Talib"),
+   CY("The Hijrah",[["kaaba","Makkah"],["mountain","Cave of Thawr"],["mosque","Masjid-e-Quba"],["camel","Madinah"]]),
+   CN(["red-heart","handshake","balance-scale"],"truthful · trustworthy · kind · forgiving · fair · simple","His qualities"),
+   NO("<b>Sadiq</b>: the truthful · <b>Amin</b>: the trustworthy · <b>Hijrah</b>: the move from Makkah to Madinah · <b>seerah</b>: the life of the Holy Prophet (PBUH)"),
+   CN(["kaaba","mosque"],"Born in <b>Makkah</b> · Hijrah to <b>Madinah</b> · Masjid-e-Quba, the <b>first mosque</b> · Masjid-e-Nabawi in Madinah","Places"),
+   BK(["Makkah","Madinah","Hijrah","Sadiq","Amin","Thawr","Quba","Masjid-e-Nabawi","seerah","example"]))]);
+
+ /* ---- new pages: Topic 4 ---- */
+ addPages(S,"Khulafa-e-Rashideen",[
+  pg("Caliphs Warm-up ★","Start here if this topic is new. Say the four names in order together.","Know the four rightly guided caliphs in order.",
+   CN(["crown","balance-scale"],"A <b>caliph</b> is a leader of the Muslims. Four caliphs led after the Holy Prophet (PBUH).","Four caliphs"),
+   BK(["Abu Bakr","Umar","Usman","Ali"]),
+   F("A. Write the caliphs in order. Use the box.",["1. Hazrat {{Abu Bakr}} (RA)","2. Hazrat {{Umar}} (RA)","3. Hazrat {{Usman}} (RA)","4. Hazrat {{Ali}} (RA)"],2),
+   CH("B. Good leader or not? Circle.",[["is fair to all",0],["takes things for himself",1],["tells the truth",0]],["good leader","not a good leader"]),
+   WR("C. Write the name of the first caliph.",["Hazrat ______________________ (RA)"]),
+   DR("D. Draw yourself helping your team as a fair leader.",100)),
+  pg("Caliphs Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about the caliphs, their order and their qualities.",
+   CH("A. Spot the mistake. True or false? Circle.",[["Hazrat Umar (RA) was the first caliph.",1],["Hazrat Usman (RA) is called Ghani.",0],["Hazrat Ali (RA) was the fourth caliph.",0],["Hazrat Abu Bakr (RA) is called Farooq.",1],["Khulafa-e-Rashideen means the rightly guided caliphs.",0]],TF),
+   CH("B. Who am I? Circle.",[["I was the second caliph and I am known for justice.",["Hazrat Umar (RA)","Hazrat Ali (RA)"],0],["I had copies of the Quran made and sent to cities.",["Hazrat Usman (RA)","Hazrat Abu Bakr (RA)"],0],["I was the closest friend of the Holy Prophet (PBUH).",["Hazrat Abu Bakr (RA)","Hazrat Umar (RA)"],0]]),
+   CH("C. Which caliph came between Hazrat Umar (RA) and Hazrat Ali (RA)? Circle.",[["",["Hazrat Usman (RA)","Hazrat Abu Bakr (RA)"],0]]),
+   WR("D. Hazrat Umar (RA) checked that no one was hungry. What can you do for someone in need?",[L])),
+  pg("Topic Test: Khulafa-e-Rashideen (1)","A grown-up reads the instructions and marks the test out of 20.","Check the four caliphs in order.",
+   SC(20,10,16),
+   F("1. Write the caliphs in order: 1 to 4. (4 marks)",["Hazrat Usman (RA) {{3}}","Hazrat Ali (RA) {{4}}","Hazrat Abu Bakr (RA) {{1}}","Hazrat Umar (RA) {{2}}"],2),
+   CH("2. Circle the answer. (6 marks)",[["A caliph is ...",["a leader of the Muslims","a prophet"],0],["Khulafa-e-Rashideen means ...",["rightly guided caliphs","four friends"],0],["Who is called Siddiq?",["Hazrat Abu Bakr (RA)","Hazrat Usman (RA)"],0],["Who is called Farooq?",["Hazrat Umar (RA)","Hazrat Ali (RA)"],0],["Who is called Ghani?",["Hazrat Usman (RA)","Hazrat Umar (RA)"],0],["Who was the fourth caliph?",["Hazrat Ali (RA)","Hazrat Abu Bakr (RA)"],0]]),
+   WR("Which caliph would you like to read more about? (no marks)",[L])),
+  pg("Topic Test: Khulafa-e-Rashideen (2)","Add up your marks from both pages.","Check what each caliph is known for and good leadership.",
+   MA("3. Match the caliph to what he is known for. Write the letter. (4 marks)",CAL,["closest friend of the Holy Prophet (PBUH)","justice","had copies of the Quran made","bravery and knowledge"]),
+   CH("4. Good leader or not? Circle. (4 marks)",[["listens to people",0],["is unfair to the poor",1],["lives simply",0],["breaks promises",1]],["good leader","not a good leader"]),
+   WR("5. Write two qualities of a good leader. (2 marks)",["1. "+L,"2. "+L]),
+   HOW),
+  pg("Word Mat: Khulafa-e-Rashideen","Keep this mat on your desk. Read the words together.","Know the key words about the rightly guided caliphs.",
+   CN(["crown","balance-scale"],"<b>Khulafa-e-Rashideen</b>: the four <b>rightly guided caliphs</b> who led the Muslims after the Holy Prophet (PBUH). A <b>caliph</b> is a leader of the Muslims.","Khulafa-e-Rashideen"),
+   CY("In order",[["1st-place-medal","Abu Bakr (RA)"],["2nd-place-medal","Umar (RA)"],["3rd-place-medal","Usman (RA)"],["sports-medal","Ali (RA)"]]),
+   NO("<b>Siddiq</b>: Hazrat Abu Bakr (RA), the truthful · <b>Farooq</b>: Hazrat Umar (RA), known for justice · <b>Ghani</b>: Hazrat Usman (RA), the generous · Hazrat Ali (RA): bravery and knowledge"),
+   CN(["red-heart","handshake"],"fair · honest · simple · cares for the poor · listens · keeps promises","A good leader"),
+   BK(["caliph","leader","rightly guided","Siddiq","Farooq","Ghani","justice","fair","honest","simple"]))]);
+});

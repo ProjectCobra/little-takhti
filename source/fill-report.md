@@ -2,19 +2,7 @@
 
 Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content depth). Pages under target, by subject:
 
-## g3-islamiat (30 pages)
-- p1 0.34 The Holy Quran / Quran Facts
-- p2 0.25 The Holy Quran / Respecting the Quran
-- p3 0.26 The Holy Quran / Holy Books
-- p4 0.26 Prophets of Allah / First and Last
-- p5 0.26 Prophets of Allah / Stories of Prophets
-- p6 0.23 Prophets of Allah / What Prophets Taught
-- p7 0.31 Life of the Holy Prophet (PBUH) / Early Life
-- p8 0.40 Life of the Holy Prophet (PBUH) / Hijrah
-- p9 0.30 Life of the Holy Prophet (PBUH) / His Good Qualities
-- p10 0.19 Khulafa-e-Rashideen / The Four Caliphs
-- p11 0.32 Khulafa-e-Rashideen / Famous For
-- p12 0.09 Khulafa-e-Rashideen / Good Leaders
+## g3-islamiat (18 pages)
 - p13 0.26 Madinah / Hijrah to Madinah
 - p14 0.15 Madinah / Brotherhood
 - p15 0.04 Madinah / Helping New Friends

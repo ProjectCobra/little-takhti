@@ -8107,3 +8107,102 @@ DEPTH.push(({addPages})=>{const S='g1-islamiat';
    BK(['mosque','pray','azan','wudu','clean','quietly','respect','Salah']),
    DR('Draw a mosque you know.',205))]);
 });
+
+/* D139: Grade 1 Islamiat (g1-islamiat) topics 9 to 10 (Ramadan and Eid; Kindness to animals).
+   Religious facts only from the Single National Curriculum Class 1 Islamiat (FDE Class 1 instructional guide): Allah is the Creator of everything
+   (animals and plants too) and we thank Him for His blessings; we love animals; the Holy Prophet (PBUH) was kind to animals; good habits and bad habits;
+   kindness to younger children, respect for elders, sharing. Watering plants, feeding pets and sharing food are given as good habits, not as rulings.
+   No Arabic text, Quran verses, Hadith or duas, and no Seerah stories told in detail.
+   Left out (not in the SNC Class 1 outline, needs Sumbul's book): Ramadan, fasting, sehri, iftar, Taraweeh and Eid, so p25 Ramadan Words and p27 My Eid
+   are not topped up, and the new Topic 9 pages are on good deeds and sharing. */
+DEPTH.push(({addPages})=>{const S='g1-islamiat';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you know now.',['I know ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const GD=['good deed','not a good deed'],KU=['kind','unkind'],CC=['caring','not caring'];
+
+ /* ---- Topic 9: Ramadan and Eid (good deeds part only) ---- */
+ mo(26,'Good Deeds',
+  CN(['red-heart','handshake','wrapped-gift'],'A <b>good deed</b> is a kind thing we do. We <b>share</b>, we <b>help</b> and we are kind to everyone. Good deeds make Allah happy.','Good deeds'),
+  CP('Good deed or not a good deed? Circle.',[['fork-and-knife-with-plate','sharing my lunch',0],['old-man','helping Nana carry a bag',0],['pouting-face','being angry with my sister',1],['crying-face','making a friend cry',1]],GD),
+  BK(['share','kind','thank']),
+  F('Use the words in the box.',['I {{share}} my food.','I am {{kind}} to my friends.','I {{thank}} Allah for my food.'],1));
+
+ /* ---- Topic 10: Kindness to animals ---- */
+ mo(28,'Kind or Unkind?',
+  CN(['cat','dog','bird'],'Allah made all the animals. We <b>love</b> animals and are <b>kind</b> to them. The Holy Prophet (PBUH) was kind to animals too.','Kind to animals'),
+  CP('Kind or unkind? Circle.',[['bird','putting out water for birds',0],['dog','feeding a hungry puppy',0],['cat','chasing a cat to scare it',1],['hatching-chick','picking up chicks roughly',1]],KU),
+  BK(['love','water','food','gentle']),
+  F('Use the words in the box.',['We {{love}} animals.','Birds need {{water}} on hot days.','We are {{gentle}} with pets.'],1));
+ mo(29,'Caring for Plants',
+  CN(['seedling','potted-plant','deciduous-tree'],'Allah made the plants. Plants need <b>water</b>, <b>sunlight</b> and <b>care</b>. Trees give us shade, fruit and fresh air.','Caring for plants'),
+  CP('Caring or not caring? Circle.',[['potted-plant','watering the plants',0],['rose','picking every flower',1],['deciduous-tree','planting a tree',0],['leaf-fluttering-in-wind','pulling off leaves',1]],CC),
+  CH('Circle the answer.',[['Trees give us ...',['shade and fruit','litter'],0],['Who made the plants?',['Allah','my friend'],0],['On a hot day a plant needs ...',['water','a toy'],0]]));
+ mo(30,'Bird Water Pot',
+  CY('How to make a bird water pot.',[['bowl-with-spoon','Find a {{bowl}}.'],['potable-water','Fill it with {{water}}.'],['house','Put it on the {{roof}}.'],['sun','Check it every {{day}}.']]),
+  BK(['bowl','water','roof','day']),
+  CH('True or false? Circle.',[['Birds get thirsty in summer.',0],['We throw stones at birds.',1],['Allah made the birds.',0],['We keep the water clean.',0]],TF),
+  DR('Draw birds drinking from your water pot.',80));
+
+ /* ---- new pages: Topic 9 ---- */
+ addPages(S,'Ramadan and Eid',[
+  pg('Good Deeds Warm-up ★','Start here if this topic is new. Talk about one kind thing each person did today.','Name simple good deeds.',
+   CN(['red-heart','handshake'],'A <b>good deed</b> is a kind thing we do. Sharing and helping are good deeds.','Good deeds'),
+   CP('A. Good deed or not a good deed? Circle.',[['cookie','sharing a cookie',0],['broom','helping to sweep',0],['thumbs-down','pushing a friend',1],['speaking-head','shouting at Dadi',1]],GD),
+   BK(['share','help']),
+   F('B. Use the words in the box.',['I {{share}} my toys.','I {{help}} at home.'],1),
+   DR('C. Draw yourself doing a good deed.',140)),
+  pg('Good Deeds Challenge ★★★','Read each question on your own first. A grown-up can help.','Choose good deeds and explain good and bad habits.',
+   CH('A. Good habit or bad habit? Circle.',[['sharing food with a friend',0],['saying thank you',0],['grabbing the biggest piece',1],['wasting food',1],['helping a younger child',0]],['good habit','bad habit']),
+   CH('B. What should you do? Circle.',[['Your friend forgot her lunch.',['share yours','laugh at her'],0],['Dada is carrying a heavy tray.',['help him','keep playing'],0],['Your baby brother drops his toy.',['pick it up for him','hide it'],0]]),
+   CH('C. Which is the odd one out? Circle it.',[['Good deeds',['sharing','helping','teasing'],2],['Saying thank you to Allah for ...',['food','water','litter'],2]]),
+   WR('D. Why do we share with others?',['We share because ______________________________.'])),
+  pg('Topic Test: Good Deeds (1)','A grown-up reads the instructions and marks the test out of 20.','Check good deeds and good habits.',
+   SC(20,10,16),
+   CP('1. Good deed or not a good deed? Circle. (5 marks)',[['fork-and-knife-with-plate','sharing my lunch',0],['old-woman','helping Nani',0],['pouting-face','being rude',1],['wastebasket','throwing food away',1],['baby','being kind to a baby',0]],GD),
+   CH('2. Circle the answer. (5 marks)',[['When I have food, I ...',['share it','hide it'],0],['When Ammi is busy, I ...',['help her','make a mess'],0],['We thank ... for our food.',['Allah','the table'],0],['To younger children we are ...',['kind','rude'],0],['To elders we show ...',['respect','anger'],0]])),
+  pg('Topic Test: Good Deeds (2)','Add up your marks from both pages.','Check sharing and helping.',
+   CH('3. Good habit or bad habit? Circle. (4 marks)',[['saying thank you',0],['wasting water',1],['sharing toys',0],['fighting over sweets',1]],['good habit','bad habit']),
+   BK(['share','help','kind','thank']),
+   F('4. Use the words in the box. (4 marks)',['I {{share}} my food.','I {{help}} my parents.','I am {{kind}} to everyone.','I {{thank}} Allah for my blessings.'],1),
+   CH('5. True or false? Circle. (2 marks)',[['Helping others is a good deed.',0],['Wasting food is a good habit.',1]],TF),
+   HOW),
+  pg('Word Mat: Good Deeds','Keep this mat on the table. Read the words together.','Know words for good deeds.',
+   CN(['fork-and-knife-with-plate','cookie'],'<b>share</b> food and toys · do not <b>waste</b> food','Sharing'),
+   CN(['broom','old-man','baby'],'<b>help</b> at home · <b>respect</b> elders · be <b>kind</b> to younger children','Helping'),
+   CN(['red-heart','sparkles'],'Food, water and family are blessings from <b>Allah</b>. We say <b>thank you</b> to Allah.','Saying thank you'),
+   NO('<b>Good habits</b>: share · help · say thank you · be kind. <b>Bad habits</b>: grab · waste · be rude.'),
+   BK(['good deed','share','help','kind','respect','thank you','blessing','waste']),
+   DR('Draw a good deed you will do tomorrow.',150))]);
+
+ /* ---- new pages: Topic 10 ---- */
+ addPages(S,'Kindness to animals',[
+  pg('Kind to Animals Warm-up ★','Start here if this topic is new. Name the animals in the pictures together.','Know that we love animals and are kind to them.',
+   CN(['cat','bird','goat'],'Allah made the animals. We <b>love</b> them and are <b>kind</b> to them.','Our animal friends'),
+   CP('A. Kind or unkind? Circle.',[['bird','giving water to a bird',0],['dog','feeding a dog',0],['cat','pulling a cat’s tail',1],['rabbit','shouting at a rabbit',1]],KU),
+   BK(['kind','water']),
+   F('B. Use the words in the box.',['I am {{kind}} to animals.','I give {{water}} to the birds.'],1),
+   DR('C. Draw an animal you love.',140)),
+  pg('Kind to Animals Challenge ★★★','Read each question on your own first. A grown-up can help.','Make kind choices for animals and plants and explain them.',
+   CH('A. True or false? Circle.',[['Allah made all the animals.',0],['The Holy Prophet (PBUH) was kind to animals.',0],['It is fun to throw stones at birds.',1],['Plants need water to grow.',0],['We can break branches for fun.',1]],TF),
+   CH('B. What should you do? Circle.',[['A kitten is crying in the hot sun.',['move it to the shade','leave it'],0],['Your friend pulls a puppy’s ears.',['ask him to stop','laugh'],0],['The garden plants are dry.',['water them','pick the flowers'],0]]),
+   CH('C. Which is the odd one out? Circle it.',[['Kind to animals',['feeding','giving water','teasing'],2],['Things a plant needs',['water','sunlight','stones'],2]]),
+   WR('D. Why should we be kind to animals?',['Because ______________________________.'])),
+  pg('Topic Test: Kindness to Animals (1)','A grown-up reads the instructions and marks the test out of 20.','Check kind and unkind actions.',
+   SC(20,10,16),
+   CP('1. Kind or unkind? Circle. (5 marks)',[['bird','water for birds',0],['dog','feeding a puppy',0],['cat','chasing a cat',1],['chicken','kicking a hen',1],['goat','giving grass to a goat',0]],KU),
+   FP('2. What does each one need? Write the word. (5 marks)',[['bird','birds need {{water}}'],['dog','a dog needs {{food}}'],['potted-plant','a plant needs {{water}}'],['sun','plants need {{sunlight}}'],['cat','a cat needs {{care}}']],2),
+   BK(['water','food','sunlight','care'])),
+  pg('Topic Test: Kindness to Animals (2)','Add up your marks from both pages.','Check caring for animals and plants.',
+   CH('3. Circle the answer. (4 marks)',[['Who made the animals?',['Allah','people'],0],['The Holy Prophet (PBUH) was ... to animals.',['kind','unkind'],0],['On a hot day birds need ...',['water','stones'],0],['We should ... a tree.',['plant','break'],0]]),
+   CP('4. Caring or not caring? Circle. (4 marks)',[['potted-plant','watering plants',0],['rose','picking every flower',1],['deciduous-tree','planting a tree',0],['leaf-fluttering-in-wind','pulling off leaves',1]],CC),
+   BK(['love','gentle']),
+   F('5. Use the words in the box. (2 marks)',['We {{love}} animals.','We are {{gentle}} with pets.'],1),
+   HOW),
+  pg('Word Mat: Kindness to Animals','Keep this mat on the table. Read the words together.','Know words about caring for animals and plants.',
+   CN(['cat','dog','bird','goat'],'Allah made the animals. We <b>love</b> them. The Holy Prophet (PBUH) was <b>kind</b> to animals.','Animals'),
+   CN(['bowl-with-spoon','potable-water'],'Give <b>food</b> and <b>water</b> · be <b>gentle</b> · never hurt or tease','Kind to animals'),
+   CN(['seedling','potted-plant','deciduous-tree'],'Plants need <b>water</b>, <b>sunlight</b> and <b>care</b>. <b>Plant</b> trees and do not break branches.','Caring for plants'),
+   BK(['kind','love','gentle','food','water','sunlight','plant','care']),
+   DR('Draw yourself caring for an animal or a plant.',175))]);
+});

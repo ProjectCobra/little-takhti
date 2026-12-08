@@ -79,17 +79,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p159 0.74 Figurative language / Topic Test: Figurative Language (2)
 - p160 0.72 Figurative language / Word Mat: Figurative Language
 
-## g1-islamiat (9 pages)
-- p2 0.34 Kalima and Bismillah / Bismillah
-- p6 0.20 Pillars of Islam / Ramadan
-- p10 0.25 Allah's beautiful names / Names and Meanings
-- p25 0.25 Ramadan and Eid / Ramadan Words
-- p26 0.20 Ramadan and Eid / Good Deeds
-- p27 0.36 Ramadan and Eid / My Eid
-- p28 0.20 Kindness to animals / Kind or Unkind?
-- p29 0.15 Kindness to animals / Caring for Plants
-- p30 0.09 Kindness to animals / Bird Water Pot
-
 ## g3-science (7 pages)
 - p73 0.74 Earth and the Moon / Light or Reflected Light?
 - p93 0.71 The human body / Topic Test: The Human Body (1)
@@ -98,6 +87,13 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p103 0.62 States of matter / Topic Test: States of Matter (1)
 - p104 0.55 States of matter / Topic Test: States of Matter (2)
 - p109 0.65 Life cycles / Topic Test: Life Cycles (2)
+
+## g1-islamiat (5 pages)
+- p2 0.34 Kalima and Bismillah / Bismillah
+- p6 0.20 Pillars of Islam / Ramadan
+- p10 0.25 Allah's beautiful names / Names and Meanings
+- p25 0.25 Ramadan and Eid / Ramadan Words
+- p27 0.36 Ramadan and Eid / My Eid
 
 ## g2-computer (4 pages)
 - p84 0.65 Practice paper / ICT Practice Paper (4)

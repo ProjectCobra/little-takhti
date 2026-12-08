@@ -6783,3 +6783,302 @@ DEPTH.push(({addPages})=>{const S="g2-computer";
    CY("A clear photo",[["sponge","clean the lens"],["raised-hand","hold still"],["light-bulb","good light"],["magnifying-glass-tilted-left","tap to focus"],["camera","press"]]),
    BK(["photo","video","lens","flash","zoom","gallery","delete","focus","ask first","private","share","background"]))]);
 });
+
+/* D125: Grade 2 AI topics 1 to 4 (Data all around us; How AI learns from examples; Using AI to learn; Sorting and labelling).
+   Old pages p1 to p40 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g2-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const T5='<s>||||</s>';
+ const CAM=['count','ask','measure'],NWP=['numbers','words','pictures'],CW=['correct','wrong'],TT=['training','testing'];
+
+ /* ---- Topic 1: Data all around us ---- */
+ mo(1,'What Is Data?',
+  CP('B. How do we collect this data? Circle.',[['automobile','cars passing the school',0],['speech-balloon','favourite colours of friends',1],['thermometer','how hot it is today',2],['straight-ruler','how tall a plant is',2],['bird','birds on a wall',0],['ear','favourite songs of the family',1]],CAM),
+  WR('C. Write one kind of data you could collect at school.',[L]));
+ mo(2,'Tally It',
+  CN(['writing-hand','clipboard'],`A <b>tally</b> is a quick way to count. Draw one line for each thing. The fifth line goes <b>across</b> the other four: ${T5} means 5. Count in fives, then add the rest.`,'Tally marks'),
+  NO(`Colours of cars at the school gate: white ${T5} ${T5}, red |||, black ${T5} ||, blue |.`),
+  F('B. Count the tallies.',['white: {{10}}','red: {{3}}','black: {{7}}','blue: {{1}}','Most cars were {{white}}.','{{21}} cars came in all.'],2),
+  WR('C. Draw tally marks for 4, 8 and 12.',[L]),
+  DR('D. Make a tally of the shoes by your door.',70));
+ mo(3,'Read the Chart',
+  CN(['bar-chart','yellow-square'],'A <b>pictogram</b> uses pictures to show data. The <b>key</b> tells us what one picture stands for. If one ★ stands for 2 children, then ★★★ stands for 6 children.','Pictograms and keys'),
+  NO('Favourite sport in Class 2 (key: ★ = 2 children): cricket ★★★★★, football ★★★, hockey ★, badminton ★★.'),
+  F('B. Use the pictogram.',['cricket: {{10}} children','football: {{6}} children','hockey: {{2}} children','badminton: {{4}} children','{{4}} more like cricket than football.','{{22}} children voted.'],2),
+  WR('C. Write one question you could ask about this pictogram.',[L]));
+ mo(4,'Labels Help Sort',
+  CP('B. Circle the best label for each group.',[['carrot','carrot, potato, onion',0],['bus','bus, train, ship',1],['cloud-with-rain','rain, snow, wind',2],['horse','horse, cow, goat',3]],['vegetables','transport','weather','animals']),
+  F('C. Write the odd one out.',['red, blue, mango, green: {{mango}}','cat, bus, dog, goat: {{bus}}','circle, square, apple, triangle: {{apple}}'],1));
+ mo(5,'My Data Survey',
+  CN(['clipboard','speech-balloon'],'A <b>survey</b> collects data by asking people the same question. Give everyone the same <b>choices</b>, record each answer with a tally, then <b>count</b> and look for the most and the least.','How to do a survey'),
+  CY('B. Survey steps',[['thinking-face','choose a question'],['speech-balloon','ask people'],['writing-hand','record tallies'],['abacus','count'],['bar-chart','make a chart']]));
+ mo(6,'Kinds of Data',
+  CN(['input-numbers','input-latin-letters','framed-picture'],'Data can be <b>numbers</b> (5 goals, 30 degrees), <b>words</b> (red, mango, Lahore) or <b>pictures</b> (photos, drawings). Sounds can be data too, like a recording of birdsong.','Three kinds'),
+  CP('B. Circle the kind of data.',[['stopwatch','how long a race took',0],['camera','a photo of the class',2],['memo','the names of the days of the week',1],['straight-ruler','the length of a pencil',0]],NWP),
+  WR('C. Write one example of each kind of data about you.',['Number: ______________ Words: ______________ Picture: ______________']));
+ mo(7,'Make a Pictogram',
+  CN(['bar-chart','check-mark-button'],'A good pictogram has a <b>title</b>, a <b>key</b>, and pictures of the <b>same size</b> lined up in rows so they are easy to compare.','Pictogram tips'),
+  F('B. Use the pet data.',['The most popular pet is the {{cat}}.','The least popular pet is the {{rabbit}}.','{{10}} children have pets.','{{1}} more child has a fish than a bird.'],1),
+  WR('C. Write a title for your pictogram.',[L]));
+ mo(8,'Ask a Good Question',
+  CN(['red-question-mark','check-mark-button'],'A good survey question is <b>short</b> and <b>clear</b> and gives <b>choices</b>. "Which pet do you like best: cat, dog or bird?" is easy to tally. "Pets?" is not.','Good questions'),
+  CH('B. Circle the better question.',[['',['Which colour do you like best: red, blue or green?','Colours?'],0],['',['Games?','Which game do you play most at break: tag, cricket or skipping?'],1],['',['What time do you go to bed: 8, 9 or 10 o\'clock?','Bed?'],0]]),
+  WR('C. Make this question better: "Food?"',[L]));
+ mo(9,'Data in Real Life',
+  CN(['health-worker','cloud-with-rain','cricket-game'],'Many jobs use data. A <b>doctor</b> checks your temperature. A <b>weather reporter</b> measures rain. A <b>coach</b> counts runs to choose the team.','Jobs and data'),
+  CP('B. Who collects this data? Circle.',[['thermometer','your temperature',0],['umbrella-with-rain-drops','how much rain fell',1],['cricket-game','runs in each match',2]],['doctor','weather reporter','coach']),
+  WR('C. Write a job you would like. What data would you collect?',[L,L]));
+ mo(10,'Data Detective',
+  WP('B. More data problems.',['A class voted: 12 for cricket, 9 for football. {{21}} children voted.','There were 30 mangoes. 14 were sold. {{16}} are left.','Each picture stands for 2 children. 5 pictures stand for {{10}} children.','On Monday 8 birds came, on Tuesday 6. {{2}} fewer came on Tuesday.']),
+  CH('C. True or false? Circle.',[['Data can be numbers, words or pictures.',0],['A tally helps us count.',0],['If we ask only two friends, we know what the whole school likes.',1],['AI learns from data.',0]],TF));
+ addPages(S,'Data all around us',[
+  pg('Data Warm-up ★','Start here if this topic is new. Count something at home together.','Know that data is information we collect.',
+   CN(['clipboard','bar-chart'],'<b>Data</b> is information. We collect it by <b>counting</b>, <b>asking</b> and <b>measuring</b>.','Data'),
+   NO(`Fruit in the basket: mango ${T5}, apple |||, banana ||.`),
+   F('A. Count the tallies.',['mango: {{5}}','apple: {{3}}','banana: {{2}}','There are {{10}} fruits.'],2),
+   CP('B. Count, ask or measure? Circle.',[['bird','birds on a tree',0],['speech-balloon','friends\' favourite games',1],['straight-ruler','the length of a book',2]],CAM),
+   BK(['data','tally','chart']),
+   F('C. Use the words in the box.',['Information is called {{data}}.','A {{tally}} helps us count.','A {{chart}} shows data.'],1),
+   DR('D. Draw tally marks for 7.',70)),
+  pg('Data Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason with tallies, pictograms and fair data.',
+   CH('A. Spot the mistake. True or false? Circle.',[[`${T5} || shows 7.`,0],['If we ask only 2 people, we know what everyone likes.',1],['Data can be pictures.',0],['A pictogram never needs a key.',1],['If ★ = 2 children, ★★★ = 6 children.',0]],TF),
+   NO('Favourite colour (key: ★ = 2 children): red ★★★, blue ★★★★★, green ★, yellow ★★★.'),
+   WP('B. Use the pictogram.',['{{10}} children like blue.','{{4}} more children like blue than red.','{{24}} children voted in all.','If 4 more children vote green, green has {{6}} votes.']),
+   WR('C. Zara asked only her cricket team, "Which sport is best?" Everyone said cricket. Is this fair data? Why?',[L,L])),
+  pg('Topic Test: Data (1)','A grown-up reads the instructions and marks the test out of 20.','Check tallies and collecting data.',
+   SC(20,10,16),
+   NO(`Pets in Class 2B: cat ${T5} |, dog ||||, fish |||, bird ||.`),
+   F('1. Count the tallies. (4 marks)',['cat: {{6}}','dog: {{4}}','fish: {{3}}','bird: {{2}}'],2),
+   F('2. Answer. (3 marks)',['The most popular pet is the {{cat}}.','{{15}} children have pets.','{{2}} more children have a cat than a dog.'],1),
+   CP('3. Count, ask or measure? Circle. (3 marks)',[['thermometer','how hot it is',2],['automobile','cars in the car park',0],['speech-balloon','favourite foods',1]],CAM),
+   WR('Draw tally marks for 9. (no marks)',[L])),
+  pg('Topic Test: Data (2)','Add up your marks from both pages.','Check kinds of data and data words.',
+   CH('4. Numbers, words or pictures? Circle. (4 marks)',[['the height of a tree',0],['a photo of a goat',2],['the names of rivers',1],['the number of goals',0]],NWP),
+   MA('5. Match. Write the letter in the box. (4 marks)',['tally','pictogram','key','survey'],['a quick way to count with lines','a chart with pictures','tells what one picture stands for','asking people the same question']),
+   WP('6. Solve. (2 marks)',['If ★ = 2 children, ★★★★ = {{8}} children.','12 voted mango and 7 voted apple. {{5}} more voted mango.']),
+   HOW),
+  pg('Word Mat: Data All Around Us','Keep this mat on your desk. Read the words together.','Know the words for collecting and showing data.',
+   CN(['clipboard','bar-chart'],'<b>data</b>: information · <b>tally</b>: lines for counting · <b>pictogram</b>: a chart with pictures · <b>key</b>: what one picture stands for · <b>survey</b>: asking people the same question','Words'),
+   CN(['writing-hand'],`| = 1 &nbsp; || = 2 &nbsp; ||| = 3 &nbsp; |||| = 4 &nbsp; ${T5} = 5 &nbsp; ${T5} ${T5} = 10`,'Tally marks'),
+   CY('Survey steps',[['thinking-face','question'],['speech-balloon','ask'],['writing-hand','tally'],['abacus','count'],['bar-chart','chart']]),
+   CN(['input-numbers','input-latin-letters','framed-picture'],'<b>numbers</b>: 5 goals · <b>words</b>: mango · <b>pictures</b>: a photo','Kinds of data'),
+   BK(['data','information','tally','pictogram','key','survey','count','ask','measure','chart']))]);
+
+ /* ---- Topic 2: How AI learns from examples ---- */
+ mo(11,'Training With Examples',
+  CY('B. How AI is trained',[['framed-picture','collect pictures'],['label','add labels'],['robot','AI studies them'],['magnifying-glass-tilted-left','test with new pictures']]),
+  CH('C. True or false? Circle.',[['AI learns from examples with labels.',0],['AI knows everything without training.',1],['Training means showing AI many examples.',0]],TF));
+ mo(12,'Label the Examples',
+  CN(['label','robot'],'A <b>label</b> is the right name for an example. If we label a picture of a rabbit "rabbit", the AI can learn what rabbits look like.','Labels teach AI'),
+  BK(['rabbit','cow','duck','horse','lion','frog']),
+  FP('B. Write the label.',[['rabbit','{{rabbit}}'],['cow','{{cow}}'],['duck','{{duck}}'],['horse','{{horse}}'],['lion','{{lion}}'],['frog','{{frog}}']],3),
+  WR('C. Why do we label each picture before training?',[L,L]));
+ mo(13,'More Is Better',
+  CN(['books','chart-increasing'],'AI learns best from <b>many</b> examples that are <b>different</b>: big and small, light and dark, near and far, from the front and from the side.','Many and different'),
+  CH('B. Which set is better for teaching "cat"? Circle.',[['',['10 photos of the same grey cat','10 photos of cats of many colours and sizes'],1],['',['cats sleeping, running and eating','cats only sleeping'],0],['',['photos taken in the day and at night','photos taken only in the day'],0]]),
+  WR('C. You want to teach a robot "bus". Write 3 kinds of bus photos you would show.',[L,L]));
+ mo(14,'Spot the Mistake',
+  CN(['robot','cross-mark'],'AI makes mistakes when its examples were <b>too few</b>, <b>all the same</b>, or had <b>wrong labels</b>. To fix it, we give it more and better examples.','Why AI gets it wrong'),
+  CH('B. Why did Robo get it wrong? Circle.',[['Robo only saw black dogs. It said a white dog was a sheep.',['all the same','wrong labels'],0],['Some cows were labelled "horse". Robo called a cow a horse.',['too few','wrong labels'],1],['Robo saw just 2 pictures of a giraffe. It did not know the next one.',['too few','wrong labels'],0]]),
+  WR('C. How would you fix Robo in the first question?',[L,L]));
+ mo(15,'Be the Trainer',
+  CN(['clipboard','check-mark-button'],'A good trainer chooses examples that are <b>clear</b>, <b>correctly labelled</b> and <b>different</b> from each other.','Trainer tips'),
+  CH('B. Check your examples. Circle yes or no.',[['Each example has a label.',0],['My examples look different from each other.',0],['I checked that the labels are right.',0]],YN));
+ mo(16,'Training and Testing',
+  CN(['open-book','memo'],'Training is like <b>learning</b> in class. Testing is like a <b>quiz</b> with new questions. We test AI with examples it has <b>not seen</b> before, to check it really learned.','Training and testing'),
+  CH('B. Training or testing? Circle.',[['Showing AI 500 labelled photos of mangoes',0],['Giving AI a new mango photo to see what it says',1],['Telling AI "this is a banana" again and again',0]],TT),
+  WP('C. Solve.',['AI was tested on 10 new photos. It got 8 right. It got {{2}} wrong.','People trained AI with 40 cat photos and 40 dog photos. That is {{80}} photos.']));
+ mo(17,'Sort the Training Cards',
+  CN(['card-index-dividers','robot'],'Before training, people <b>sort</b> examples into groups and give each group a label. Each card must go in the <b>right</b> group, or the AI learns the wrong thing.','Sort first'),
+  SO('B. Sort again.',['animal','plant'],['tiger','rose','owl','cactus','goat','sunflower'],[0,1,0,1,0,1]),
+  WR('C. Write one more card for each group.',['fruit: __________ vehicle: __________ animal: __________ plant: __________']));
+ mo(18,'Good Labels, Bad Labels',
+  CN(['label','warning'],'A <b>bad label</b> is a wrong name tag. If many pictures have bad labels, AI learns the wrong thing and makes mistakes later.','Bad labels'),
+  CP('B. Correct label or wrong label? Circle.',[['elephant','label: elephant',0],['carrot','label: orange',1],['owl','label: owl',0],['tiger','label: zebra',1],['train','label: train',0],['pizza','label: roti',1]],['correct label','wrong label']),
+  WR('C. Fix the wrong labels.',['The carrot should be labelled ______________.','The tiger should be labelled ______________.']));
+ mo(19,'Teach a Friend',
+  CN(['busts-in-silhouette','light-bulb'],'When your friend learns "zoggles" from examples, they learn the way AI does: they look for the <b>pattern</b> (three eyes) that all the examples share.','Learning like AI'),
+  DR('B. Draw 2 zoggles and 2 not zoggles.',120),
+  CH('C. Is it a zoggle? Circle yes or no.',[['a fish with three eyes',0],['a cat with two eyes',1],['a ball with three eyes',0]],YN),
+  WR('D. What pattern did your friend look for?',[L]));
+ mo(20,'Think About It',
+  CH('B. True or false? Circle.',[['AI learns from labelled examples.',0],['More, different examples help AI learn.',0],['Wrong labels make AI smarter.',1],['We test AI with new examples.',0],['AI can never make a mistake.',1]],TF),
+  MA('C. Match. Write the letter in the box.',['example','label','training','testing'],['one picture or piece of data','the name tag for an example','showing AI many examples','checking AI with new examples']),
+  WR('D. Explain how you would teach AI what a mango is.',[L]));
+ addPages(S,'How AI learns from examples',[
+  pg('Examples Warm-up ★','Start here if this topic is new. Play a labelling game together.','Know that AI learns from labelled examples.',
+   CN(['robot','label'],'We teach AI with <b>examples</b>. Each example has a <b>label</b>, a name tag.','Training'),
+   BK(['cat','dog','fish','bird']),
+   FP('A. Label the examples.',[['cat','{{cat}}'],['dog','{{dog}}'],['fish','{{fish}}'],['bird','{{bird}}']],2),
+   CH('B. Which helps Robo learn more? Circle.',[['',['2 pictures','200 pictures'],1]]),
+   CP('C. Correct or wrong label? Circle.',[['cow','label: cow',0],['duck','label: cat',1]],CW),
+   DR('D. Draw an example for the label "tree".',90)),
+  pg('Examples Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about good training examples.',
+   CH('A. Spot the mistake. True or false? Circle.',[['AI can learn "cat" from one photo.',1],['Wrong labels teach AI wrong things.',0],['We test AI with pictures it has already seen.',1],['Examples should be different from each other.',0],['Training means showing AI examples.',0]],TF),
+   CH('B. Robo was trained only on photos of red cars. Circle what may happen.',[['Robo sees a blue car.',['It may not know it is a car.','It will surely say car.'],0],['Robo sees a red bus.',['It may think it is a car.','It can never be wrong.'],0]]),
+   WR('C. Plan training to teach Robo "fruit". Which 4 examples would you choose? Why?',[L,L]),
+   WP('D. Work it out.',['Robo was tested on 20 photos. It got 15 right. It got {{5}} wrong.','A trainer labels 6 photos a minute. In 5 minutes she labels {{30}} photos.'])),
+  pg('Topic Test: AI Learns (1)','A grown-up reads the instructions and marks the test out of 20.','Check training words and labels.',
+   SC(20,10,16),
+   BK(['examples','label','training','testing','mistakes']),
+   F('1. Use the words in the box. (5 marks)',['AI learns from many {{examples}}.','A name tag on an example is a {{label}}.','Showing AI examples is {{training}}.','Checking AI with new examples is {{testing}}.','Wrong labels cause {{mistakes}}.'],1),
+   CP('2. Correct or wrong label? Circle. (5 marks)',[['elephant','label: elephant',0],['banana','label: lemon',1],['penguin','label: penguin',0],['tiger','label: lion',1],['bus','label: bus',0]],CW)),
+  pg('Topic Test: AI Learns (2)','Add up your marks from both pages.','Check training, testing and good examples.',
+   CH('3. Training or testing? Circle. (4 marks)',[['Showing AI 100 labelled photos of horses',0],['Giving AI a new photo to name',1],['Adding labels to photos',0],['Checking how many AI got right',1]],TT),
+   CH('4. Which is better for training? Circle. (2 marks)',[['',['dogs of many sizes and colours','only small white dogs'],0],['',['10 photos','1000 photos'],1]]),
+   WP('5. Solve. (2 marks)',['AI got 9 out of 10 right. It got {{1}} wrong.','30 cat photos and 25 dog photos make {{55}} photos.']),
+   WR('6. Robo calls every white animal a sheep. Why? (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: How AI Learns','Keep this mat on your desk. Read the words together.','Know the words for training AI.',
+   CN(['framed-picture','label'],'<b>example</b>: one picture or piece of data · <b>label</b>: a name tag · <b>training</b>: teaching AI with examples · <b>testing</b>: checking AI with new examples','Words'),
+   CY('How AI is trained',[['framed-picture','collect'],['label','label'],['robot','train'],['magnifying-glass-tilted-left','test'],['hammer','fix']]),
+   CN(['check-mark-button','cross-mark'],'Good: <b>many</b> examples, <b>different</b> examples, <b>right</b> labels · Not good: too few, all the same, wrong labels','Good examples'),
+   CN(['open-book','memo'],'<b>Training</b> is like learning in class. <b>Testing</b> is like a quiz with new questions.','Remember'),
+   BK(['example','label','training','testing','pattern','guess','mistake','many','different','check']))]);
+
+ /* ---- Topic 3: Using AI to learn ---- */
+ mo(21,'AI as a Study Buddy',
+  CN(['woman-teacher','robot'],'Your <b>teacher</b> and your <b>family</b> are your main helpers. AI can be an extra helper, always used <b>with a grown-up</b>.','Who helps me learn'),
+  WR('B. Write one good way to use AI to learn.',[L]),
+  CH('C. True or false? Circle.',[['AI can give you practice questions.',0],['AI should do your thinking for you.',1]],TF));
+ mo(22,'Ask a Clear Question',
+  CN(['speech-balloon','check-mark-button'],'A clear question says <b>what</b> you want, <b>how much</b>, and <b>who</b> it is for. "Give me 3 facts about camels for a Class 2 child" is clear.','Clear questions'),
+  CH('B. Circle the clearer question.',[['',['Space.','Tell me 2 facts about the Moon in easy words.'],1],['',['Give me 5 spelling words with "ee", like tree.','Words?'],0]]),
+  WR('C. Make this question clearer: "Birds?"',[L,L]));
+ mo(23,'Check It',
+  CN(['open-book','woman-teacher'],'AI sometimes gives answers that sound sure but are <b>wrong</b>. Check in a <b>book</b>, or ask a <b>teacher</b> or a <b>grown-up</b> before you believe it.','Check it'),
+  CH('B. AI said these. Right or wrong? Circle.',[['A spider has 8 legs.',0],['The Sun goes round the Earth.',1],['Water freezes when it is very cold.',0],['A cow is a bird.',1]],['right','wrong']),
+  WR('C. Who can you ask to check an answer?',[L]));
+ mo(24,'My Own Work',
+  CN(['writing-hand','red-heart'],'Your <b>own work</b> shows what <b>you</b> know. If you copy, your teacher cannot see what you need help with. Being <b>honest</b> means saying when you had help.','Why my own work matters'),
+  CH('B. Honest or not honest? Circle.',[['Bilal asked AI for practice sums and solved them himself.',0],['Hina let AI write her poem and put her name on it.',1],['Omar told his teacher, "AI helped me find this word."',0],['Sana copied a drawing and said she made it up.',1]],['honest','not honest']),
+  WR('C. Why should you do your own homework?',[L,L]));
+ mo(25,'Plan a Learning Question',
+  CN(['light-bulb','thinking-face'],'A good plan has a <b>topic</b>, a <b>clear question</b> and a way to <b>check</b>. Topic: camels. Question: "Why can camels live in the desert? Use easy words." Check: a library book.','Example plan'),
+  CH('B. Is it a good learning question? Circle yes or no.',[['Why do we have night and day? Explain for a 7-year-old.',0],['Stuff.',1],['Give me 3 easy facts about the Indus River.',0],['Do my homework.',1]],YN),
+  WR('C. Write 2 more questions about your topic.',[L,L]),
+  DR('D. Draw what you want to learn about.',80));
+ mo(26,'Explain It Back',
+  CN(['speaking-head','busts-in-silhouette'],'When you <b>explain</b> something in your own words, you find out if you really understand. If you get stuck, read it again or ask for help.','Explain it back'),
+  CY('B. Learn it well',[['open-book','read'],['thinking-face','think'],['speaking-head','explain'],['writing-hand','practise']]),
+  WR('C. Explain in your own words why we wash our hands.',[L,L]),
+  DR('D. Draw a picture to explain it.',70));
+ mo(27,'Practice Partner',
+  CN(['robot','writing-hand'],'AI can make <b>practice</b> questions. <b>You</b> answer them on paper. Then check your answers with a grown-up.','Practice partner'),
+  CH('B. Good practice or not good? Circle.',[['Ask for 5 times-table questions and answer them yourself',0],['Ask AI to finish your colouring sheet',1]],['good practice','not good']),
+  WP('C. AI gave Ali these practice sums. Solve them.',['24 + 13 = {{37}}','50 − 18 = {{32}}']));
+ mo(28,'Question Words',
+  CN(['red-question-mark','speech-balloon'],'<b>What</b> asks about a thing. <b>Where</b> asks about a place. <b>When</b> asks about time. <b>Who</b> asks about a person. <b>Why</b> asks for a reason. <b>How</b> asks about the way.','Question words'),
+  BK(['Who','When','Why','How']),
+  F('B. Use the words in the box.',['{{Who}} helps you with your reading?','{{When}} does winter start?','{{Why}} do camels have humps?','{{How}} many legs does an insect have?'],1),
+  WR('C. Write your own question with "Where".',[L]));
+ mo(29,'Fact Check',
+  CN(['books','globe-showing-asia-australia'],'Trusted places to check facts: a <b>dictionary</b> for spellings and meanings, an <b>atlas</b> for places, a <b>science book</b> for facts, and your <b>teacher</b>.','Where to check'),
+  CH('B. Where would you check? Circle.',[['What does "enormous" mean?',['dictionary','atlas'],0],['Which countries are next to Pakistan?',['atlas','dictionary'],0],['How many legs does a spider have?',['science book','atlas'],0],['How do you spell "beautiful"?',['dictionary','atlas'],0]]),
+  WR('C. Write one fact you checked this week and where you checked it.',[L]));
+ mo(30,'My Learning Plan',
+  CN(['spiral-calendar','check-mark-button'],'A plan helps you learn step by step: choose a <b>topic</b>, ask a <b>clear question</b> with a grown-up, <b>practise</b> on paper, <b>check</b> in a book, then <b>explain</b> it to someone.','Plan it'),
+  CY('B. My learning steps',[['thinking-face','choose'],['speech-balloon','ask'],['writing-hand','practise'],['open-book','check'],['speaking-head','explain']]),
+  CH('C. Check your plan. Circle yes or no.',[['I chose a topic.',0],['My question is clear.',0],['I will do the work myself.',0],['I will check the answer.',0]],YN));
+ addPages(S,'Using AI to learn',[
+  pg('Learning Warm-up ★','Start here if this topic is new. Talk about good helpers for learning.','Know good ways to learn with AI.',
+   CN(['robot','open-book'],'AI can <b>explain</b>, give <b>practice</b> and tell <b>stories</b>. You do your <b>own</b> work.','Study buddy'),
+   CH('A. Good use or not? Circle.',[['Ask AI for 3 practice sums',0],['Ask AI to do your homework',1],['Ask AI to explain a word',0],['Copy AI\'s story as your own',1]],['good use','not good']),
+   BK(['book','grown-up','own']),
+   F('B. Use the words in the box.',['Use AI with a {{grown-up}}.','Check facts in a {{book}}.','Do your {{own}} work.'],1),
+   DR('C. Draw yourself learning something new.',90)),
+  pg('Learning Challenge ★★★','Read each question on your own first. A grown-up can help.','Think about clear questions, checking and honesty.',
+   CH('A. Spot the mistake. True or false? Circle.',[['AI is always right.',1],['A clear question gets a better answer.',0],['Copying AI\'s answer is your own work.',1],['Explaining in your own words shows you understand.',0],['You can check a spelling in a dictionary.',0]],TF),
+   CH('B. Which question will get the best answer? Circle.',[['',['Tell me about rain.','Explain in 3 easy sentences why it rains.','Rain?'],1]]),
+   WR('C. AI told Sami that a spider has 6 legs. What should Sami do?',[L,L]),
+   WR('D. Write a clear question to learn about the Moon.',[L,L])),
+  pg('Topic Test: Learning With AI (1)','A grown-up reads the instructions and marks the test out of 20.','Check good use, clear questions and honesty.',
+   SC(20,10,16),
+   CH('1. Good use or not a good use? Circle. (4 marks)',[['Ask AI to quiz you on spellings',0],['Let AI write your story',1],['Ask AI to explain fractions with a roti',0],['Copy AI\'s answers into your test',1]],['good use','not a good use']),
+   CH('2. Circle the clearer question. (3 marks)',[['',['Animals.','Which animals live in the desert?'],1],['',['Give me 5 sums to practise adding tens.','Sums.'],0],['',['Tell me 3 short facts about Lahore.','Lahore?'],0]]),
+   CH('3. Honest or not honest? Circle. (3 marks)',[['Sara copied AI\'s poem and said it was hers.',1],['Ali told his teacher AI helped him.',0],['Zain wrote his own story after practising.',0]],['honest','not honest'])),
+  pg('Topic Test: Learning With AI (2)','Add up your marks from both pages.','Check question words and where to check facts.',
+   BK(['What','Where','Who','Why']),
+   F('4. Use the words in the box. (4 marks)',['{{Where}} do lions live?','{{Who}} is your teacher?','{{What}} is a planet?','{{Why}} does ice melt?'],1),
+   CH('5. Where would you check? Circle. (4 marks)',[['the meaning of a word',['dictionary','atlas'],0],['where Karachi is',['atlas','dictionary'],0],['the spelling of "friend"',['dictionary','atlas'],0],['how many legs a spider has',['science book','atlas'],0]]),
+   WR('6. Write one rule for using AI to learn. (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Using AI to Learn','Keep this mat on your desk. Read the words together.','Know the words for learning with AI.',
+   CN(['robot','open-book'],'<b>study buddy</b>: a helper for practice · <b>prompt</b>: the question you ask AI · <b>check</b>: make sure it is right · <b>honest</b>: telling the truth about help','Words'),
+   CN(['red-question-mark'],'What · Where · When · Who · Why · How','Question words'),
+   CY('My learning steps',[['speech-balloon','ask'],['writing-hand','practise'],['open-book','check'],['speaking-head','explain']]),
+   CN(['books','globe-showing-asia-australia'],'<b>dictionary</b>: words · <b>atlas</b>: places · <b>science book</b>: facts · <b>teacher</b>: anything','Where to check'),
+   BK(['study buddy','prompt','clear','check','honest','own work','practise','explain','dictionary','atlas']))]);
+
+ /* ---- Topic 4: Sorting and labelling ---- */
+ mo(31,'Sort, Then Label',
+  CH('B. What sorting rule was used? Circle.',[['ball, orange, plate, coin',['round','red'],0],['fire engine, tomato, apple, rose',['red','soft'],0],['elephant, whale, bus, mountain',['big','small'],0]]),
+  WR('C. Choose a rule and sort your pencil box. Write your labels.',[L]));
+ mo(32,'Label the Pictures',
+  CN(['label','eyes'],'A label must <b>match</b> what is in the picture. Look carefully: a <b>lemon</b> is not a <b>mango</b>, even though both can be yellow.','Look carefully'),
+  BK(['clothes','furniture','tool','instrument']),
+  FP('B. Write the label.',[['t-shirt','label: {{clothes}}'],['chair','label: {{furniture}}'],['hammer','label: {{tool}}'],['guitar','label: {{instrument}}'],['socks','label: {{clothes}}'],['screwdriver','label: {{tool}}']],3),
+  WR('C. Write one more thing for the label "furniture".',[L]));
+ mo(33,'Living or Not Living?',
+  CN(['seedling','robot'],'Living things <b>grow</b>, <b>breathe</b>, need <b>food</b> and <b>water</b>, and have young. A robot can move, but it does not grow or breathe, so it is <b>not living</b>.','Living things'),
+  CH('B. True or false? Circle.',[['A robot is living because it moves.',1],['A tree is living.',0],['A kite flies, but it is not living.',0]],TF),
+  WR('C. Name 2 living and 2 not living things in your home.',[L]));
+ mo(34,'Two Rules at Once',
+  CN(['card-index-dividers','check-mark-button'],'With <b>two rules</b>, a thing must pass <b>both</b>. A duck lives on water but has no fins, so it does not pass both rules.','Two rules'),
+  NO('New rule: Is it a fruit AND is it yellow?'),
+  SO('B. Sort.',['yes to both','no'],['banana','apple','lemon','carrot','mango','grapes'],[0,1,0,1,0,1]));
+ mo(35,'Wrong Labels',
+  CN(['warning','robot'],'If people label a <b>camel</b> as a <b>horse</b>, the AI learns that camels are horses. One wrong label is a small problem. Many wrong labels are a <b>big</b> problem.','Why wrong labels matter'),
+  WR('B. Write the right labels.',['dog: ______________ camel: ______________ lemon: ______________']),
+  CH('C. True or false? Circle.',[['Wrong labels confuse AI.',0],['People should check labels.',0]],TF));
+ mo(36,'Why Labels Matter',
+  WP('B. More problems.',['A set had 50 dog photos. 10 were labelled "cat". {{40}} had the right label.','People fixed 6 wrong labels on Monday and 8 on Tuesday. They fixed {{14}} labels.']),
+  WR('C. Why should people check labels before AI learns?',[L,L]));
+ mo(37,'How AI Sorts Photos',
+  CN(['mobile-phone','framed-picture'],'A phone can sort photos into albums like <b>food</b>, <b>pets</b> and <b>beach</b>. It learned what these look like from many labelled photos. Sometimes it puts a photo in the wrong album.','Photo albums'),
+  CP('B. Which album would the phone choose? Circle.',[['pizza','a photo of a pizza',0],['dog','a photo of a dog',1],['beach-with-umbrella','a photo of the sea and sand',2]],['food','pets','beach']),
+  WR('C. Write an album name you would make.',[L]));
+ mo(38,'Sorting Sums',
+  CN(['abacus','card-index-dividers'],'Sorting helps us count. After sorting, we can <b>add</b> groups, <b>take away</b> to compare, or <b>multiply</b> when groups are the same size.','Sorting and sums'),
+  WP('B. More sums.',['There are 4 albums with 5 photos each. That is {{20}} photos.','18 red beads and 12 blue beads are sorted. There are {{6}} more red beads.','An app sorted 45 photos. 15 were food. {{30}} were not food.']),
+  WR('C. Write your own sorting sum.',[L]));
+ mo(39,'Labels All Around',
+  CN(['label','convenience-store'],'Labels help us find things fast. In a shop, labels tell us the <b>price</b>. On a medicine bottle, the label tells grown-ups how to use it <b>safely</b>. On a map, labels name places.','Labels help'),
+  CH('B. True or false? Circle.',[['Labels help us find things quickly.',0],['A jar labelled "salt" should have sugar in it.',1],['Library books are sorted with labels.',0]],TF),
+  WR('C. Write 3 labels you can see in your classroom or home.',[L]),
+  DR('D. Draw a labelled box for your toys.',60));
+ mo(40,'My Sorting Project',
+  CN(['light-bulb','card-index-dividers'],'Ideas: sort toys by size, books by type, socks by colour, spoons by size, or leaves by shape.','Project ideas'),
+  CH('B. Check your project. Circle yes or no.',[['Every group has a label.',0],['Each thing is in only one group.',0],['I explained my rule.',0]],YN));
+ addPages(S,'Sorting and labelling',[
+  pg('Sorting Warm-up ★','Start here if this topic is new. Sort some toys together first.','Sort things into groups and label them.',
+   CN(['card-index-dividers','label'],'<b>Sort</b> things into groups. Give each group a <b>label</b>.','Sort and label'),
+   SO('A. Sort.',['fruit','animal'],['mango','cat','banana','goat','apple','horse'],[0,1,0,1,0,1]),
+   CP('B. Circle the label.',[['bus','a bus',0],['red-apple','an apple',1],['cow','a cow',2]],['vehicle','fruit','animal']),
+   DR('C. Draw 3 things with the label "round".',90)),
+  pg('Sorting Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about rules and labels.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A label is a name tag for a group.',0],['A robot is living because it moves.',1],['Wrong labels can confuse AI.',0],['A shark passes the rule "lives in water AND has fins".',0],['Things can only be sorted one way.',1]],TF),
+   CH('B. Odd one out. Circle the one in the wrong group.',[['fruit: mango, apple, carrot, grapes',['carrot','grapes'],0],['living: tree, cat, kite, fish',['kite','fish'],0],['vehicle: bus, train, rickshaw, chair',['chair','bus'],0]]),
+   WR('C. Sort these in two different ways. Write your rules: ball, orange, coin, book.',[L,L]),
+   WP('D. Work it out.',['100 photos were labelled. 15 labels were wrong. {{85}} were right.','4 boxes hold 8 toys each. That is {{32}} toys.'])),
+  pg('Topic Test: Sorting (1)','A grown-up reads the instructions and marks the test out of 20.','Check labels and living things.',
+   SC(20,10,16),
+   BK(['animal','fruit','vehicle','clothes','weather']),
+   FP('1. Write the label. (5 marks)',[['giraffe','{{animal}}'],['grapes','{{fruit}}'],['train','{{vehicle}}'],['scarf','{{clothes}}'],['cloud-with-snow','{{weather}}']],3),
+   CP('2. Living or not living? Circle. (5 marks)',[['tulip','a flower',0],['laptop','a laptop',1],['snail','a snail',0],['kite','a kite',1],['robot','a robot',1]],['living','not living'])),
+  pg('Topic Test: Sorting (2)','Add up your marks from both pages.','Check wrong labels and two rules.',
+   CP('3. Correct or wrong label? Circle. (4 marks)',[['lemon','labelled: mango',1],['camel','labelled: camel',0],['dog','labelled: cow',1],['penguin','labelled: penguin',0]],CW),
+   SO('4. Rule: does it fly AND have feathers? (4 marks)',['yes to both','no'],['eagle','aeroplane','owl','butterfly'],[0,1,0,1]),
+   WR('5. What happens if many labels are wrong? (2 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Sorting and Labelling','Keep this mat on your desk. Read the words together.','Know the words for sorting and labelling.',
+   CN(['card-index-dividers','label'],'<b>sort</b>: put into groups · <b>rule</b>: how we decide the groups · <b>label</b>: a name tag for a group · <b>group</b>: things that belong together','Words'),
+   CY('How AI sorts photos',[['camera','photo'],['magnifying-glass-tilted-left','clues'],['card-index-dividers','group'],['label','label']]),
+   CN(['seedling','robot'],'<b>living</b>: grows, breathes, needs food and water · <b>not living</b>: robot, kite, laptop','Living or not'),
+   CN(['warning','magnifying-glass-tilted-left'],'Wrong labels teach AI <b>wrong</b> things. People <b>check</b> labels.','Remember'),
+   BK(['sort','group','rule','label','living','not living','correct','wrong','album','check']))]);
+});

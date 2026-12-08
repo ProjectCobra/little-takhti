@@ -8182,3 +8182,110 @@ DEPTH.push(({addPages})=>{const S='g2-islamiat';
    NO('<b>Kept</b>: I did what I said. · <b>Broken</b>: I did not do what I said.'),
    BK(['promise','keep','break','truth','lie','trust','Sadiq','Amin']))]);
 });
+
+/* D142: Grade 2 Islamiat (g2-islamiat) topics 9 and 10 (Neighbours and guests; Hazrat Ibrahim (AS)).
+   Facts only from the SNC-based KP primary Islamiyat outcomes (Package B, grades 2 and 3): IB6b101/102, a short account of the
+   life of Hazrat Ibrahim (AS) and lessons from it; IB5b101 to IB5b105, manners of eating, drinking and talking and respect for
+   elders; Package A greeting with salam. Hazrat Ibrahim (AS): a prophet of Allah, believed Allah is One, told his people idols
+   cannot help, the fire made cool and safe by Allah, trusted and obeyed Allah, built the Kaaba with his son Hazrat Ismail (AS),
+   Eid-ul-Adha remembers his obedience, sacrifice meat shared with family, neighbours and people in need. No Arabic, Quran
+   verses, Hadith or duas. Neighbours and guests are not in the Class 2 and 3 outline, so that topic is topped up and extended
+   only with good manners (salam, kind words, respect, helping, not disturbing), not rulings. Left out (needs Sumbul's book):
+   Hazrat Hajra, Zamzam, the details of the dream, Hajj, the month of Eid-ul-Adha, any rights of neighbours as rulings. */
+DEPTH.push(({addPages})=>{const S='g2-islamiat';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you know now.',['I know ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const GD=['good','not good'];
+
+ /* ---- Topic 9: Neighbours and guests (good manners) ---- */
+ mo(25,'Good Neighbours',
+  CN(['houses','handshake','smiling-face-with-smiling-eyes'],'<b>Neighbours</b> are the people who live next to us or near us. A good neighbour says <b>Assalam o Alaikum</b>, smiles, helps and keeps the street clean and quiet.','Who are our neighbours?'),
+  CP('Good neighbour or not? Circle.',[['waving-hand','saying salam with a smile',0],['loudspeaker','loud music late at night',1],['broom','sweeping outside my own door',0],['wastebasket','putting rubbish in the bin',0]],GD),
+  WP('Neighbour sums.',['Ammi makes 12 kebabs and sends 4 to the neighbours. {{8}} are left.','Dada gives 2 mangoes each to 3 neighbours. That is {{6}} mangoes.']));
+ mo(26,'Welcoming Guests',
+  CN(['door','teacup-without-handle','cookie'],'A <b>guest</b> is someone who visits our home. We open the door with a smile, say salam, ask them to sit, offer something to eat or drink and say goodbye kindly when they leave.','Welcoming a guest'),
+  CH('What do we say? Circle.',[['A guest comes to our door.',['Assalam o Alaikum','nothing'],0],['A guest brings us a gift.',['thank you','give me more'],0],['We offer a guest some tea.',['would you like some tea?','tea is for us'],0],['A guest is leaving.',['please come again','nothing'],0]]),
+  CH('Polite or not polite? Circle.',[['Saying please and thank you',0],['Talking with food in my mouth',1],['Letting an elder guest sit first',0],['Staying in my room and not saying salam',1]],['polite','not polite']));
+ mo(27,'Help a Neighbour',
+  CN(['old-woman','basket','red-heart'],'We can help our neighbours in many small ways: carry a bag, share food, play gently with their children, and visit them with our family when they are ill. Helping others is a good deed.','Small ways to help'),
+  CP('Which picture shows helping? Circle yes or no.',[['basket','carrying a heavy basket for Aunty',0],['pot-of-food','sending soup to a sick neighbour',0],['speaker-high-volume','shouting near a sleeping baby',1],['potted-plant','watering their plants when they are away',0]],['yes','no']),
+  MA('Match the problem to the help. Write the letter.',['Aunty is ill.','Uncle has heavy bags.','The baby next door is asleep.','A new family has moved in.'],['send soup and visit with Ammi','help carry them','play quietly','say salam and welcome them']));
+
+ /* ---- Topic 10: Hazrat Ibrahim (AS) ---- */
+ mo(28,'His Story',
+  CN(['older-person','rock','fire'],'Hazrat Ibrahim (AS) was a <b>prophet of Allah</b>. His people prayed to idols made of stone and wood. He told them idols cannot hear, see or help, and that <b>Allah is One</b>. The people threw him into a big fire, but Allah made it <b>cool and safe</b> for him.','Hazrat Ibrahim (AS)'),
+  CY('The story in order. Fill in.',[['rock','people prayed to {{idols}}'],['speech-balloon','he said Allah is {{One}}'],['fire','they threw him in a {{fire}}'],['snowflake','Allah made it {{cool}} and safe']]));
+ mo(29,'Lessons',
+  CN(['red-heart','check-mark-button','shield'],'Hazrat Ibrahim (AS) <b>believed</b> in One Allah, <b>trusted</b> Allah even in danger and always <b>obeyed</b> Allah. He was <b>brave</b> and told the truth to his people.','What we learn from him'),
+  MA('Match the lesson to what it means. Write the letter.',['trust Allah','obey Allah','be brave','tell the truth'],['know Allah will help us','do what Allah wants','do what is right even when it is hard','say what is true']),
+  CH('Like Hazrat Ibrahim (AS) or not? Circle.',[['Saying sorry and telling the truth',0],['Giving up when a job is hard',1],['Helping my family to build or fix something',0],['Sharing what I love with others',0]],['like him','not like him']));
+ mo(30,'Eid-ul-Adha',
+  CN(['goat','meat-on-bone','handshake'],'On <b>Eid-ul-Adha</b> Muslims remember how Hazrat Ibrahim (AS) was ready to obey Allah and give what he loved most. Families sacrifice an animal, such as a goat, sheep, cow or camel, and <b>share the meat</b> with family, neighbours and people in need.','Eid-ul-Adha'),
+  CP('Animals sacrificed on Eid-ul-Adha. Circle yes or no.',[['goat','goat',0],['ewe','sheep',0],['cow','cow',0],['camel','camel',0]],['yes','no']),
+  WP('Eid sums.',['Ammi makes 9 bags of meat and gives 3 to neighbours. {{6}} are left.','Baba fills 2 bags for each of 5 families. That is {{10}} bags.']));
+
+ /* ---- new pages: Topic 9 ---- */
+ addPages(S,'Neighbours and guests',[
+  pg('Neighbours and Guests Warm-up ★','Start here if this topic is new. Talk about the people who live near you.','Know who neighbours and guests are and how to greet them.',
+   CN(['houses','door','waving-hand'],'<b>Neighbours</b> live near us. <b>Guests</b> come to visit us. We greet them both with <b>salam</b> and a smile.','Neighbours and guests'),
+   CP('A. Is it kind? Circle.',[['waving-hand','saying salam',0],['teacup-without-handle','offering tea',0],['loudspeaker','shouting',1],['handshake','saying goodbye nicely',0]],['kind','not kind']),
+   BK(['salam','guest','neighbour','share']),
+   F('B. Use the words in the box.',['A {{neighbour}} lives next door.','A {{guest}} visits our home.','We greet people with {{salam}}.','We {{share}} food with people near us.'],1),
+   DR('C. Draw your house and your neighbour’s house.',120)),
+  pg('Neighbours and Guests Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about good manners with neighbours and guests.',
+   CH('A. Spot the mistake. True or false? Circle.',[['We only need to be kind to guests we like.',1],['Saying salam is a good way to greet a neighbour.',0],['It is fine to play loud music when the baby next door sleeps.',1],['An elder guest should sit first.',0]],TF),
+   CH('B. What should you do? Circle.',[['A guest arrives and you are playing a game.',['stop, say salam and welcome them','keep playing'],0],['Your ball breaks a neighbour’s flower pot.',['tell the truth and say sorry','run away'],0]]),
+   WP('C. Guest problems.',['3 guests come. Each needs 2 biscuits. We need {{6}} biscuits.','We have 10 cups. 4 guests and 3 of us drink tea. {{3}} cups are left.','8 samosas shared equally by 4 guests: each gets {{2}}.']),
+   WR('D. A new family moves in next door. How could you welcome them?',[L])),
+  pg('Topic Test: Neighbours and Guests (1)','A grown-up reads the instructions and marks the test out of 20.','Check good neighbour actions and welcoming guests.',
+   SC(20,10,16),
+   CP('1. Good neighbour or not? Circle. (5 marks)',[['waving-hand','saying salam',0],['pot-of-food','sharing food',0],['loudspeaker','noise at night',1],['wastebasket','rubbish in the bin',0],['broom','sweeping my rubbish to their door',1]],GD),
+   F('2. Welcoming a guest. Write 1 to 5 to put the steps in order. (5 marks)',['Say goodbye kindly. {{5}}','Say salam. {{2}}','Offer a drink. {{4}}','Open the door with a smile. {{1}}','Ask them to come in and sit. {{3}}']),
+   DR('Draw yourself welcoming a guest. (no marks)',90)),
+  pg('Topic Test: Neighbours and Guests (2)','Add up your marks from both pages.','Check helping neighbours and good manners.',
+   MA('3. Match the problem to the help. Write the letter. (4 marks)',['A neighbour is ill.','Uncle’s bags are heavy.','A baby is asleep next door.','A guest is thirsty.'],['visit with Ammi and take soup','help carry them','play quietly','offer water']),
+   CH('4. Polite or not polite? Circle. (4 marks)',[['Saying thank you',0],['Talking with food in my mouth',1],['Letting an elder sit first',0],['Not answering a guest',1]],['polite','not polite']),
+   WR('5. Write two ways to be a good neighbour. (2 marks)',['1. '+L,'2. '+L]),
+   HOW),
+  pg('Word Mat: Neighbours and Guests','Keep this mat on your desk. Read the words together.','Know the key words about neighbours, guests and good manners.',
+   CN(['houses','handshake'],'People who live next to us or near us.','Neighbours'),
+   CN(['door','teacup-without-handle'],'People who come to visit our home.','Guests'),
+   CY('Welcoming a guest',[['door','open the door'],['waving-hand','salam'],['house','please sit'],['teacup-without-handle','tea or water'],['handshake','goodbye']]),
+   NO('<b>Kind words</b>: Assalam o Alaikum · please · thank you · welcome · come again · can I help?'),
+   NO('<b>Good neighbour</b>: greet, share, help, keep things clean, keep quiet when people rest.'),
+   NO('<b>Good manners</b>: let elders sit first · eat and drink politely · listen when others talk.'),
+   BK(['neighbour','guest','salam','welcome','share','help','polite','respect']))]);
+
+ /* ---- new pages: Topic 10 ---- */
+ addPages(S,'Hazrat Ibrahim (AS)',[
+  pg('Hazrat Ibrahim (AS) Warm-up ★','Start here if this topic is new. Read the facts together slowly.','Know who Hazrat Ibrahim (AS) was and what he built.',
+   CN(['older-person','kaaba','red-heart'],'Hazrat Ibrahim (AS) was a prophet of Allah. He believed Allah is One. With his son <b>Hazrat Ismail (AS)</b> he built the <b>Kaaba</b>.','Hazrat Ibrahim (AS)'),
+   BK(['prophet','One','Ismail','Kaaba']),
+   F('A. Use the words in the box.',['Hazrat Ibrahim (AS) was a {{prophet}} of Allah.','He believed Allah is {{One}}.','His son was Hazrat {{Ismail}} (AS).','Together they built the {{Kaaba}}.'],1),
+   CH('B. Circle the answer.',[['Who kept him safe in the fire?',['Allah','a friend'],0],['On which Eid do we remember him?',['Eid-ul-Adha','Eid-ul-Fitr'],0],['Idols can ...',['not help us','help us'],0]]),
+   DR('C. Draw a way you can obey your parents.',110)),
+  pg('Hazrat Ibrahim (AS) Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about the story and its lessons.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Hazrat Ibrahim (AS) prayed to idols.',1],['Allah made the fire cool and safe for him.',0],['He built the Kaaba with his son Hazrat Ismail (AS).',0],['On Eid-ul-Adha we keep all the meat for ourselves.',1]],TF),
+   CH('B. Why? Circle the best reason.',[['Why did he tell people not to pray to idols?',['idols cannot hear or help','idols were too heavy'],0],['Why was he not hurt by the fire?',['Allah kept him safe','the fire was small'],0]]),
+   WP('C. Eid problems.',['12 bags of meat are shared equally by 3 families. Each gets {{4}}.','We give 5 bags to neighbours and 6 to people in need. That is {{11}} bags.','A family keeps 4 of 10 bags. They give away {{6}}.']),
+   WR('D. Write about a time you were brave, like Hazrat Ibrahim (AS).',[L])),
+  pg('Topic Test: Hazrat Ibrahim (AS) (1)','A grown-up reads the instructions and marks the test out of 20.','Check the story of Hazrat Ibrahim (AS).',
+   SC(20,10,16),
+   BK(['idols','One','fire','Kaaba','Ismail']),
+   F('1. Use the words in the box. (5 marks)',['His people prayed to {{idols}}.','He told them Allah is {{One}}.','Allah made the {{fire}} cool and safe.','His son was Hazrat {{Ismail}} (AS).','Together they built the {{Kaaba}}.'],1),
+   CH('2. Circle the answer. (5 marks)',[['Hazrat Ibrahim (AS) was a ...',['prophet of Allah','farmer'],0],['Idols are made of ...',['stone and wood','light'],0],['He always ... Allah.',['obeyed','forgot'],0],['The Kaaba is in ...',['Makkah','Karachi'],0],['We remember him on ...',['Eid-ul-Adha','a birthday'],0]])),
+  pg('Topic Test: Hazrat Ibrahim (AS) (2)','Add up your marks from both pages.','Check the lessons and Eid-ul-Adha.',
+   MA('3. Match the lesson to what it means. Write the letter. (4 marks)',['trust Allah','obey Allah','be brave','share'],['know Allah will help us','do what Allah wants','do what is right even when it is hard','give to others']),
+   CP('4. Which animals are sacrificed on Eid-ul-Adha? Circle. (4 marks)',[['goat','goat',0],['cow','cow',0],['ewe','sheep',0],['camel','camel',0]],['yes','no']),
+   WR('5. Who do we share Eid-ul-Adha meat with? Write two. (2 marks)',['1. '+L,'2. '+L]),
+   HOW),
+  pg('Word Mat: Hazrat Ibrahim (AS)','Keep this mat on your desk. Read the words together.','Know the key names and words for this topic.',
+   CN(['older-person','red-heart'],'A prophet of Allah who believed Allah is One and always obeyed Allah.','Hazrat Ibrahim (AS)'),
+   CY('His story',[['rock','people prayed to idols'],['speech-balloon','Allah is One'],['fire','the fire'],['snowflake','cool and safe'],['kaaba','built the Kaaba']]),
+   NO('<b>His son</b>: Hazrat Ismail (AS), who helped him build the Kaaba in Makkah.'),
+   NO('<b>Eid-ul-Adha</b>: we remember his obedience. Families sacrifice a goat, sheep, cow or camel and share the meat with family, neighbours and people in need.'),
+   CN(['shield','check-mark-button','handshake'],'believe · trust · obey · be brave · share','Lessons'),
+   BK(['prophet','idols','One','fire','Kaaba','Ismail','obey','Eid-ul-Adha']))]);
+});

@@ -34,19 +34,13 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p29 0.20 Hazrat Khadija (RA) / Her Qualities
 - p30 0.04 Hazrat Khadija (RA) / Supporting Others
 
-## g2-islamiat (19 pages)
+## g2-islamiat (13 pages)
 - p7 0.26 Islamic months / Months in Order
 - p8 0.26 Islamic months / Special Months
 - p9 0.20 Islamic months / The Moon
 - p19 0.26 Hajj / Hajj Facts
 - p20 0.15 Hajj / Hajj and Eid
 - p21 0.36 Hajj / Kaaba
-- p25 0.20 Neighbours and guests / Good Neighbours
-- p26 0.14 Neighbours and guests / Welcoming Guests
-- p27 0.04 Neighbours and guests / Help a Neighbour
-- p28 0.26 Hazrat Ibrahim (AS) / His Story
-- p29 0.15 Hazrat Ibrahim (AS) / Lessons
-- p30 0.09 Hazrat Ibrahim (AS) / Eid-ul-Adha
 - p33 0.73 Allah the Creator / Topic Test: Allah the Creator (1)
 - p35 0.66 Allah the Creator / Word Mat: Allah the Creator
 - p38 0.70 Wudu and Salah / Topic Test: Wudu and Salah (1)

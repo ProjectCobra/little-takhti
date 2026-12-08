@@ -5875,3 +5875,299 @@ DEPTH.push(({addPages})=>{const S='g1-computer';
    BK(['code','program','robot','arrow','up','down','left','right','step','bug','debug','repeat']),
    DR('Draw a 3 by 3 grid. Draw a path with arrows.',110))]);
 });
+
+/* D121: Grade 1 AI topics 1 to 4 (What is AI?; Machines learn from patterns; Asking AI safely; Smart helpers at home).
+   Old pages p1 to p40 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g1-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const AI=['AI','not AI'],PM=['people','machine'],PO=['private','OK to share'],RW=['right','wrong'];
+
+ /* ---- Topic 1: What is AI? ---- */
+ mo(1,'Smart Machines',
+  CP('B. Can it learn and help like AI? Circle yes or no.',[['mobile-phone','a phone that knows your voice',0],['crayon','a crayon',1],['robot','a robot that sorts toys',0],['spoon','a spoon',1]],YN),
+  WR('C. Write one job AI can help with.',[L]));
+ mo(2,'AI or Not AI?',
+  CN(['brain','laptop'],'AI tools can <b>listen</b>, <b>look</b> or <b>learn</b>, and then help. A pencil or a chair cannot do any of these things.','How to spot AI'),
+  CP('B. Look at the picture. Circle AI or not AI.',[['speaker-high-volume','a speaker that answers questions',0],['soccer-ball','a football',1],['television','a TV that suggests cartoons',0],['kite','a kite',1]],AI),
+  WR('C. Write one thing at home that is not AI.',[L]));
+ mo(3,'Alive or Not Alive?',
+  CN(['cat','robot'],'Living things <b>eat</b>, <b>breathe</b>, <b>grow</b> and have babies. A cat is alive. AI and robots are <b>not alive</b>. They need electricity, not food.','Living or not'),
+  SO('B. Sort. Write each word in the right box.',['alive','not alive'],['cat','robot','tree','phone','bird','computer'],[0,1,0,1,0,1]),
+  WR('C. Does a robot need food? Write yes or no and why.',[L]));
+ mo(4,'Where Do We See AI?',
+  FP('B. Fill in where we see AI.',[['world-map','A map app shows the {{way}}.'],['camera','A photo app finds {{faces}}.'],['speaker-high-volume','A speaker plays a {{song}}.'],['television','A TV suggests {{cartoons}}.']],2),
+  BK(['way','faces','song','cartoons']),
+  CH('C. Circle the AI helper.',[['To find the road to Nano\'s house',['a map app','a ruler'],0],['To hear a song when you ask',['a smart speaker','a drum'],0]]));
+ mo(5,'Draw a Helpful Robot',
+  CN(['robot','broom','cooked-rice'],'A helpful robot could carry heavy bags, water the plants or tidy the toys. Robots do jobs. People still give love and care.','Robot ideas'),
+  CH('B. Is it a good job for a robot? Circle yes or no.',[['carry heavy shopping bags',0],['water the plants',0],['give Dadi a hug',1],['sort the toys into boxes',0]],YN));
+ mo(6,'Who Makes AI?',
+  CY('B. How people make AI',[['thinking-face','plan it'],['laptop','build it'],['books','teach it with examples'],['magnifying-glass-tilted-left','test it'],['hammer','fix mistakes']]),
+  CH('C. True or false? Circle.',[['AI grows on trees.',1],['People test AI to see if it works.',0],['AI makes itself all alone.',1],['People fix AI when it makes mistakes.',0]],TF));
+ mo(7,'Human or Machine?',
+  CN(['hugging-face','robot'],'<b>People</b> can feel, love, care and choose what is kind. <b>AI</b> can work very fast and never gets tired, but it has no feelings.','People and AI'),
+  CH('B. Circle who can do it: people, AI or both.',[['say sorry and mean it',0],['count 1000 photos in a second',1],['draw a picture',2],['feel proud',0]],['people','AI','both']),
+  WR('C. Write one thing only people can do.',[L]));
+ mo(8,'AI at Home',
+  CP('B. Which room do we find it in? Circle.',[['television','a smart TV',0],['alarm-clock','a phone alarm',1],['cooked-rice','a rice cooker timer',2]],['living room','bedroom','kitchen']),
+  WR('C. Write one AI helper in your home and the room it is in.',['Helper: ______________ Room: ______________']),
+  DR('D. Draw your favourite room with one AI helper in it.',120));
+ mo(9,'AI Words',
+  MA('B. Match the word to its meaning. Write the letter in the box.',['AI','robot','program','learn'],['a smart computer program','a machine that moves and does jobs','instructions for a computer','get better from examples']),
+  CH('C. Circle the right word.',[['A machine that can move is a ...',['robot','pencil'],0],['AI learns from ...',['examples','sleep'],0],['AI is made by ...',['people','plants'],0]]));
+ mo(10,'What Did You Learn?',
+  CH('B. True or false? Circle.',[['AI is a living thing.',1],['AI can help find a road.',0],['AI can make mistakes.',0],['AI has feelings.',1],['People made AI.',0]],TF),
+  WR('C. Finish the sentences.',['AI stands for ______________________________.','One AI helper I know is ______________________.']),
+  DR('D. Draw one thing that uses AI.',90));
+ addPages(S,'What is AI?',[
+  pg('What Is AI? Warm-up ★','Start here if this topic is new. Read the big idea together.','Know that AI is a smart computer program.',
+   CN(['robot','mobile-phone'],'<b>AI</b> is a smart computer program. People make it. It can <b>learn</b> and <b>help</b>.','AI'),
+   CP('A. Does it use AI? Circle yes or no.',[['mobile-phone','a smart phone',0],['banana','a banana',1],['robot','a robot',0],['chair','a chair',1]],YN),
+   BK(['people','help','learn']),
+   F('B. Use the words in the box.',['AI is made by {{people}}.','AI can {{learn}}.','AI can {{help}} us.'],1),
+   CH('C. Is AI alive? Circle.',[['AI is ...',['alive','not alive'],1]]),
+   DR('D. Draw a robot.',110)),
+  pg('What Is AI? Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about what AI is and is not.',
+   CH('A. Spot the mistake. True or false? Circle.',[['AI is a person inside the phone.',1],['AI learns from lots of examples.',0],['A wooden chair has AI.',1],['AI can make mistakes.',0],['AI needs electricity to work.',0]],TF),
+   CH('B. Odd one out. Circle the one with no AI.',[['',['map app','voice helper','pillow'],2],['',['photo app','rubber','smart speaker'],1],['',['ball','smart TV','robot'],0]]),
+   WR('C. Sara says, "My phone is sad when I switch it off." Is she right? Why?',[L,L]),
+   WP('D. Work it out.',['A robot tidies 4 toys, then 3 more. It tidies {{7}} toys.','A robot has 2 arms. 3 robots have {{6}} arms.'])),
+  pg('Topic Test: What Is AI? (1)','A grown-up reads the instructions and marks the test out of 20.','Check what AI is.',
+   SC(20,10,16),
+   MA('1. Match. Write the letter in the box. (4 marks)',['AI','robot','map app','people'],['a smart computer program','a machine that moves and does jobs','finds the way to a place','make and test AI']),
+   CP('2. AI or not AI? Circle. (6 marks)',[['mobile-phone','a phone that knows your voice',0],['pencil','a pencil',1],['speaker-high-volume','a smart speaker',0],['teddy-bear','a teddy bear',1],['camera','a photo app that finds faces',0],['soccer-ball','a football',1]],AI),
+   WR('Write the AI helper you like best. (no marks)',[L])),
+  pg('Topic Test: What Is AI? (2)','Add up your marks from both pages.','Check AI words and facts.',
+   BK(['people','learn','mistakes','alive']),
+   F('3. Use the words in the box. (4 marks)',['AI is made by {{people}}.','AI can {{learn}} from examples.','AI can make {{mistakes}}.','AI is not {{alive}}.'],1),
+   CH('4. True or false? Circle. (4 marks)',[['AI has feelings.',1],['A map app uses AI.',0],['AI needs food.',1],['People test AI.',0]],TF),
+   CH('5. Who can do it? Circle. (2 marks)',[['love their family',['people','AI'],0],['sort 1000 photos in a second',['people','AI'],1]]),
+   HOW),
+  pg('Word Mat: What Is AI?','Keep this mat on your desk. Read the words together.','Know the words for what AI is.',
+   CN(['brain','laptop'],'<b>AI</b>: artificial intelligence, a smart computer program · <b>program</b>: instructions for a computer · <b>learn</b>: get better from examples','What AI is'),
+   CN(['robot'],'<b>robot</b>: a machine that moves and does jobs · AI is <b>not alive</b> · AI has <b>no feelings</b> · AI can make <b>mistakes</b>','Remember'),
+   CN(['mobile-phone','world-map','speaker-high-volume','camera'],'voice helper · map app · photo app · smart speaker · smart TV · translator','AI we see'),
+   CY('How people make AI',[['thinking-face','plan'],['laptop','build'],['books','teach'],['magnifying-glass-tilted-left','test']]),
+   BK(['AI','robot','program','learn','help','people','examples','smart','mistake','not alive']))]);
+
+ /* ---- Topic 2: Machines learn from patterns ---- */
+ mo(11,'What Is a Pattern?',
+  CH('B. What comes next? Circle.',[['cat, dog, cat, dog, ...',['cat','cow'],0],['1, 1, 2, 1, 1, 2, ...',['1','3'],0],['big, small, big, small, ...',['big','tall'],0]]),
+  DR('C. Draw a pattern with two colours.',80),
+  WR('D. Make a sound pattern. Write it, then clap it.',[L]));
+ mo(12,'Learning From Examples',
+  NO('More examples. Things that are hot: sun, fire, a cup of tea. Things that are cold: ice, snow, ice lolly.'),
+  SO('B. Is it hot or cold? Write each word in the right box.',['hot','cold'],['oven','snowman','heater','fridge','tandoor','ice cubes'],[0,1,0,1,0,1]),
+  WR('C. Give one more example of a fruit and one more example of a toy.',['fruit: ______________ toy: ______________']));
+ mo(13,'Teach the Robot',
+  CN(['robot','books'],'We teach a robot with <b>examples</b>. More examples help it learn. If all the examples look the same, the robot may make a mistake with something new.','Teaching with examples'),
+  CH('B. Robo learns that all birds can fly. Is Robo right about these? Circle yes or no.',[['a sparrow can fly',0],['a penguin can fly',1],['a crow can fly',0]],YN),
+  WR('C. What should we show Robo so it learns better?',[L]),
+  DR('D. Draw two different birds to show Robo.',90));
+ mo(14,'Guess What Comes Next',
+  F('B. Write what comes next.',['January, February, {{March}}','10, 20, 30, {{40}}','breakfast, lunch, {{dinner}}','small, medium, {{large}}'],2),
+  CH('C. What comes next? Circle.',[['Saturday, Sunday, ...',['Monday','Friday'],0],['one, two, three, ...',['four','ten'],0],['baby, child, ...',['grown-up','baby'],0]]),
+  WP('D. Use the pattern.',['Every day the bus comes at 7 o\'clock. Tomorrow it will come at {{7}} o\'clock.','The class has PE every Monday. Next Monday they will have {{PE}}.']));
+ mo(15,'My Pattern',
+  CN(['star','red-heart','star','red-heart'],'A pattern has a part that repeats. In star, heart, star, heart, the part <b>star, heart</b> repeats.','The part that repeats'),
+  F('B. Write the part that repeats.',['red, blue, red, blue: {{red, blue}}','clap, clap, jump, clap, clap, jump: {{clap, clap, jump}}','1, 2, 3, 1, 2, 3: {{1, 2, 3}}'],1),
+  CH('C. How many things are in the part that repeats? Circle.',[['cat, dog, cat, dog',['2','3'],0],['sun, moon, star, sun, moon, star',['2','3'],1],['A, B, A, B',['2','4'],0]]));
+ mo(16,'Shape Patterns',
+  CN(['red-circle','blue-square','red-circle','blue-square'],'Shape patterns can change <b>shape</b>, <b>colour</b> or <b>size</b>. Say the pattern out loud to find what comes next.','Shapes repeat'),
+  CH('B. What comes next? Circle.',[['circle, triangle, circle, triangle, ...',['circle','square'],0],['red, red, blue, red, red, blue, ...',['red','blue'],0],['square, square, star, square, square, ...',['star','square'],0]]),
+  F('C. Write what comes next.',['triangle, star, triangle, star, {{triangle}}','big circle, small circle, big circle, {{small circle}}'],1),
+  DR('D. Draw a shape pattern: circle, square, circle, square, ...',90));
+ mo(17,'Odd One Out',
+  CN(['magnifying-glass-tilted-left','thinking-face'],'To find the <b>odd one out</b>, find the rule that fits most of the things. The one that does not fit the rule is the odd one out. AI does this to spot things that look wrong.','Find the rule'),
+  CH('B. Circle the odd one out.',[['',['apple','banana','car','mango'],2],['',['1','3','5','car'],3],['',['bus','train','plane','dog'],3],['',['red','blue','green','tiger'],3],['',['hat','socks','shoes','spoon'],3]]),
+  WR('C. Pick one row. Why is it the odd one out?',[L,L]));
+ mo(18,'Sort by a Rule',
+  SO('B. Sort by colour.',['red','yellow'],['tomato','banana','strawberry','sun','cherry','lemon'],[0,1,0,1,0,1]),
+  CN(['robot','check-mark-button'],'A <b>rule</b> tells us how to sort. Robots and AI sort things using rules they learned from examples: by colour, by size or by shape.','Sorting rules'),
+  WR('C. Write your own rule for sorting your toys.',['My rule: ______________________________']));
+ mo(19,'Weather Patterns',
+  CN(['sun','cloud-with-rain','snowflake'],'Weather has patterns too. Summer in Pakistan is hot. Winter is cold. In the monsoon it rains a lot. Weather apps use patterns to guess tomorrow\'s weather.','Weather patterns'),
+  CH('B. Use the pattern. Circle your guess.',[['It is July, in the monsoon. It will probably ...',['rain','snow'],0],['It is June in Lahore. It will probably be ...',['hot','freezing'],0],['It is January. We will wear a ...',['warm jumper','swimsuit'],0]]),
+  F('C. Fill in.',['A weather app uses {{patterns}} to guess.','Its guess can be {{wrong}}.'],1));
+ mo(20,'Pattern Puzzle',
+  WP('B. More puzzles.',['A bead string goes red, red, blue, red, red, blue. The 7th bead is {{red}}.','A clock rings at 1, 2, 3 o\'clock. Next it rings at {{4}} o\'clock.','Robo sees 6 cars. Each has 4 wheels. Robo learns cars have {{4}} wheels.']),
+  CH('C. Is it a pattern? Circle yes or no.',[['day, night, day, night',0],['cat, 7, tree, blue',1],['2, 4, 6, 8',0]],YN),
+  DR('D. Draw the next 3 beads: ● ○ ● ○ ● ...',70));
+ addPages(S,'Machines learn from patterns',[
+  pg('Patterns Warm-up ★','Start here if this topic is new. Say each pattern out loud.','Find and continue simple patterns.',
+   CN(['red-apple','banana','red-apple','banana'],'A <b>pattern</b> repeats again and again. apple, banana, apple, banana ...','Pattern'),
+   CH('A. What comes next? Circle.',[['red, blue, red, blue, ...',['red','green'],0],['1, 2, 1, 2, ...',['1','5'],0],['sun, moon, sun, moon, ...',['sun','star'],0],['clap, stamp, clap, stamp, ...',['clap','jump'],0]]),
+   BK(['pattern','repeats','next']),
+   F('B. Use the words in the box.',['A {{pattern}} {{repeats}}.','We can guess what comes {{next}}.'],1),
+   DR('C. Draw the next two: ★ ● ★ ● ...',90)),
+  pg('Patterns Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about patterns and learning.',
+   CH('A. Spot the mistake. True or false? Circle.',[['red, blue, red, blue, red: next is blue.',0],['2, 4, 6, 8: next is 9.',1],['One example is enough to teach a robot.',1],['A guess from a pattern is always right.',1]],TF),
+   WR('B. Robo saw only brown dogs. Then it saw a white dog and said, "Not a dog!" Why did Robo make a mistake? How can we help?',[L]),
+   WP('C. Work it out.',['A pattern goes 5, 10, 15, 20. Next is {{25}}.','A beads pattern is red, blue, blue. In 2 repeats there are {{4}} blue beads.','A tower adds 2 blocks each day: 2, 4, 6. On day 4 it has {{8}} blocks.']),
+   CH('D. Odd one out. Circle.',[['',['circle','square','triangle','banana'],3],['',['2','4','6','7'],3]])),
+  pg('Topic Test: Patterns (1)','A grown-up reads the instructions and marks the test out of 20.','Check patterns.',
+   SC(20,10,16),
+   CH('1. What comes next? Circle. (5 marks)',[['red, yellow, red, yellow, ...',['red','green'],0],['3, 6, 9, 12, ...',['15','13'],0],['big, small, big, small, ...',['big','long'],0],['A, B, C, D, ...',['E','A'],0],['morning, afternoon, evening, ...',['night','lunch'],0]]),
+   SO('2. Sort by the rule. (6 marks)',['can fly','cannot fly'],['crow','cow','plane','car','butterfly','fish'],[0,1,0,1,0,1]),
+   WR('Write a pattern you can see in your room. (no marks)',[L])),
+  pg('Topic Test: Patterns (2)','Add up your marks from both pages.','Check learning from examples.',
+   BK(['examples','pattern','guess','wrong']),
+   F('3. Use the words in the box. (4 marks)',['AI learns from many {{examples}}.','It finds a {{pattern}}.','Then it makes a {{guess}}.','Its guess can be {{wrong}}.'],1),
+   CH('4. Odd one out. Circle. (3 marks)',[['',['cat','dog','cow','chair'],3],['',['1','2','3','A'],3],['',['mango','apple','bus','banana'],2]]),
+   CH('5. Which helps Robo learn better? Circle. (2 marks)',[['to learn cats',['10 cats of one colour','10 cats of many colours'],1],['to learn apples',['1 apple','lots of apples'],1]]),
+   HOW),
+  pg('Word Mat: Patterns','Keep this mat on your desk. Read the words together.','Know words about patterns and learning.',
+   CN(['red-circle','blue-square','red-circle','blue-square'],'<b>pattern</b>: something that repeats · <b>repeat</b>: happen again · <b>next</b>: what comes after','Patterns'),
+   CN(['robot','books'],'<b>example</b>: one thing that shows what we mean · <b>rule</b>: how we sort · <b>guess</b>: what we think will happen','Learning'),
+   CN(['sun','cloud-with-rain','snowflake'],'number patterns: 2, 4, 6, 8 · 5, 10, 15, 20 · day patterns: day, night, day, night · weather: summer, monsoon, winter','Patterns all around'),
+   CY('How AI learns',[['books','see many examples'],['magnifying-glass-tilted-left','find the pattern'],['thinking-face','make a guess']]),
+   BK(['pattern','repeat','next','example','rule','sort','guess','learn','odd one out','wrong']))]);
+
+ /* ---- Topic 3: Asking AI safely ---- */
+ mo(21,'Safe With a Grown-up',
+  CY('B. Using AI safely',[['woman-with-headscarf','ask a grown-up first'],['speech-balloon','ask a kind question'],['books','check the answer'],['raised-hand','tell if something is wrong']]),
+  WR('C. Write the name of a grown-up who can help you use AI.',[L]));
+ mo(22,'Private or OK to Share?',
+  CN(['locked','key'],'<b>Private</b> means only for you and your family. Keep your full name, address, school, phone number and photos private. Never tell them to AI or a stranger online.','Keep it private'),
+  CP('B. Private or OK to share? Circle.',[['house','my home address',0],['red-apple','my favourite fruit',1],['camera','a photo of my face',0],['cat','that I like cats',1]],PO),
+  WR('C. A game asks, "Where do you live?" What do you do?',[L]));
+ mo(23,'AI Can Be Wrong',
+  CN(['robot','books'],'AI can sound very sure and still be <b>wrong</b>. So we always <b>check</b> with a grown-up or a good book.','Check it'),
+  CH('B. More answers. Circle right or wrong.',[['AI says: A spider has 8 legs.',0],['AI says: Ice is hot.',1],['AI says: 3 + 1 = 4.',0],['AI says: Birds have 4 legs.',1]],RW),
+  WR('C. Fix one wrong answer.',['The AI said ______________. The right answer is ______________.','I checked in ______________.']));
+ mo(24,'Kind Words',
+  CH('B. Kind or unkind? Circle.',[['Please tell me about elephants.',0],['You are stupid!',1],['Thank you for the help.',0],['Tell me a rude joke.',1]],['kind','unkind']),
+  F('C. Write please or thank you.',['{{Please}} tell me about camels.','{{Thank you}} for the story.'],1),
+  WR('D. Write a kind question to ask about animals. Use please.',[L]),
+  CN(['red-heart','speech-balloon'],'Kind words online are just like kind words at home. We are kind to people and polite to machines too.','Be kind'));
+ mo(25,'My Safety Promise',
+  CN(['shield','check-mark-button'],'A promise is something you say you will always do. Keep your safety promise every time you use a phone, tablet or computer.','Keep your promise'),
+  CH('B. Does it keep the promise? Circle yes or no.',[['Ali uses AI with Ammi in the room.',0],['Zoya tells a game her phone number.',1],['Omar checks an answer in a book.',0]],YN),
+  DR('C. Draw yourself keeping one safety rule.',90));
+ mo(26,'Who Can Help?',
+  CN(['woman-with-headscarf','woman-teacher'],'Trusted grown-ups are people who keep you safe: Ammi, Abbu, Dadi, Nano, your teacher. Tell them if something online feels wrong or scary.','Trusted grown-ups'),
+  F('B. Fill in.',['At home I can tell {{Ammi}} or {{Abbu}}.','At school I can tell my {{teacher}}.'],1),
+  BK(['Ammi','Abbu','teacher']),
+  CH('C. Tell a grown-up or keep it secret? Circle.',[['A message says, "Do not tell your parents."',0],['A video makes you feel scared.',0]],['tell a grown-up','keep it secret']),
+  WR('D. Write the names of two trusted grown-ups.',['1. ______________ 2. ______________']));
+ mo(27,'Good Questions',
+  CN(['thinking-face','red-question-mark'],'A good question is <b>clear</b>, <b>kind</b> and does not share <b>private</b> things. "How do fish breathe?" is a good question.','Good questions'),
+  CH('B. Circle the good question.',[['',['What do pandas eat?','What is my friend\'s address?'],0],['',['Why is the sky blue?','Tell me a mean word.'],0]]),
+  WR('C. Write your own good question about the moon.',[L]));
+ mo(28,'Screen Time',
+  CH('B. Healthy or not healthy? Circle.',[['Playing outside after a cartoon',0],['Watching a screen all day',1],['Switching screens off at bedtime',0],['Using a tablet while eating',1]],['healthy','not healthy']),
+  WP('C. Work it out.',['Bilal watches 20 minutes of cartoons, then plays outside. His screen time is {{20}} minutes.','Hina reads for 10 minutes and plays for 30 minutes. That is {{40}} minutes with no screen.']),
+  WR('D. Write one thing you like to do with no screen.',[L]));
+ mo(29,'Think, Check, Ask',
+  CN(['thinking-face','books','woman-with-headscarf'],'<b>Think</b>: does this answer make sense? <b>Check</b>: look in a book or ask a grown-up. <b>Ask</b>: if you are still not sure, ask your teacher.','Think, check, ask'),
+  CY('B. Say the steps',[['thinking-face','think'],['books','check'],['woman-with-headscarf','ask']]),
+  CH('C. AI says, "Cows can fly." What do you do first? Circle.',[['',['think: does it make sense?','believe it'],0],['Then you ...',['check in a book','tell all your friends'],0]]),
+  WR('D. Write one thing you would check in a book.',[L]));
+ mo(30,'Safety Poster',
+  CN(['shield','locked','woman-with-headscarf'],'Use AI with a grown-up · keep private things private · check answers · be kind · tell if something feels wrong','Rules for your poster'),
+  CH('B. Circle the rule you will put on your poster.',[['',['Use AI with a grown-up','Keep it private','Check the answer'],0]]),
+  WR('C. Write your rule in your own words.',[L,L]));
+ addPages(S,'Asking AI safely',[
+  pg('AI Safety Warm-up ★','Start here if this topic is new. Read the rules together.','Know two simple safety rules.',
+   CN(['woman-with-headscarf','locked'],'Use AI with a <b>grown-up</b>. Keep your <b>name</b> and <b>address</b> private.','Two rules'),
+   CH('A. Safe or not safe? Circle.',[['Using a tablet with Ammi',0],['Telling a game your address',1],['Asking a grown-up for help',0],['Sharing a photo of your face',1]],['safe','not safe']),
+   BK(['grown-up','private','check']),
+   F('B. Use the words in the box.',['Use AI with a {{grown-up}}.','My address is {{private}}.','{{check}} the answer in a book.'],1),
+   DR('C. Draw a trusted grown-up.',110)),
+  pg('AI Safety Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about safe and kind use of AI.',
+   CH('A. Spot the mistake. True or false? Circle.',[['If AI sounds sure, it must be right.',1],['My school name is private.',0],['It is OK to keep a scary message secret.',1],['Kind words matter online too.',0],['Screens off before sleep is healthy.',0]],TF),
+   WR('B. A game says, "Tell me your phone number to win a prize!" What should you do? Why?',[L,L]),
+   WR('C. AI says, "The sun goes round the earth at night." How can you check?',[L]),
+   WP('D. Work it out.',['Saad has 30 minutes of screen time. He uses 10. He has {{20}} minutes left.','4 children each made 1 safety poster. There are {{4}} posters.'])),
+  pg('Topic Test: AI Safety (1)','A grown-up reads the instructions and marks the test out of 20.','Check AI safety rules.',
+   SC(20,10,16),
+   CH('1. Private or OK to share? Circle. (6 marks)',[['my home address',0],['my favourite colour',1],['my phone number',0],['that I like kites',1],['my full name',0],['a photo of my face',0]],PO),
+   CH('2. Safe or not safe? Circle. (4 marks)',[['Using AI with a grown-up',0],['Clicking a message from a stranger',1],['Telling a grown-up about a scary video',0],['Typing my school name in a game',1]],['safe','not safe']),
+   WR('Write one rule you always keep. (no marks)',[L])),
+  pg('Topic Test: AI Safety (2)','Add up your marks from both pages.','Check checking answers and kind words.',
+   CH('3. Right or wrong? Circle. (4 marks)',[['AI says: Fish live in water.',0],['AI says: A cat has 6 legs.',1],['AI says: 5 + 5 = 10.',0],['AI says: Snow is hot.',1]],RW),
+   BK(['think','check','ask']),
+   F('4. Put the steps in order. (3 marks)',['First {{think}}.','Then {{check}}.','Then {{ask}} a teacher.'],1),
+   CH('5. Kind or unkind? Circle. (3 marks)',[['Please help me with my homework.',0],['Thank you!',0],['You are silly!',1]],['kind','unkind']),
+   HOW),
+  pg('Word Mat: AI Safety','Keep this mat next to the tablet or computer. Read the rules together.','Know safety words for using AI.',
+   CN(['locked','key'],'<b>private</b>: only for you and your family · full name · address · school · phone number · photos','Keep private'),
+   CN(['woman-with-headscarf','woman-teacher'],'<b>trusted grown-up</b>: Ammi, Abbu, Dadi, Nano, your teacher','Who can help'),
+   CN(['thinking-face','books'],'<b>think</b> · <b>check</b> · <b>ask</b> · AI can be <b>wrong</b>','Check answers'),
+   CN(['red-heart','sun'],'say please and thank you · take a break · play outside · screens off before sleep','Kind and healthy'),
+   CY('Think, check, ask',[['thinking-face','think'],['books','check'],['woman-teacher','ask']]),
+   BK(['safe','private','grown-up','check','wrong','kind','please','thank you','break','tell']))]);
+
+ /* ---- Topic 4: Smart helpers at home ---- */
+ mo(31,'Smart Helpers',
+  FP('B. What does the smart helper do? Fill in.',[['alarm-clock','An alarm {{wakes}} us up.'],['speaker-high-volume','A speaker plays {{songs}}.'],['world-map','A map app shows the {{way}}.'],['light-bulb','A smart light turns {{on}}.']],2),
+  BK(['wakes','songs','way','on']));
+ mo(32,'Which One Is Smart?',
+  CN(['speaker-high-volume','mobile-phone'],'A smart helper can <b>listen</b> (with a microphone), <b>look</b> (with a camera) or <b>learn</b> what we like.','Smart means'),
+  CH('B. How does it know? Circle.',[['A speaker hears you with a ...',['microphone','spoon'],0],['A phone sees your face with a ...',['camera','pencil'],0]]));
+ mo(33,'What Can It Do?',
+  CN(['alarm-clock','cooked-rice','light-bulb'],'Smart helpers do <b>small jobs</b>: ring an alarm, set a timer, play a song, turn on a light. They save time, but they cannot do everything.','Small jobs'),
+  BK(['timer','alarm','song','light']),
+  F('B. Use the words in the box.',['Ammi sets a {{timer}} for the rice.','The {{alarm}} wakes me for school.','The speaker plays my favourite {{song}}.','Say "lights on" and the {{light}} turns on.'],1),
+  WR('C. Write one job you wish a smart helper could do.',[L]));
+ mo(34,'Name the Helper',
+  CH('B. Circle the helper we need.',[['to wake up on time',['alarm clock','teddy bear'],0],['to find the way to the park',['map app','kite'],0],['to watch a cartoon',['smart TV','chair'],0]]),
+  BK(['alarm','speaker','map','TV']),
+  FP('C. Use the words in the box.',[['alarm-clock','phone {{alarm}}'],['speaker-high-volume','smart {{speaker}}'],['world-map','{{map}} app'],['television','smart {{TV}}']],2));
+ mo(35,'Asking a Speaker',
+  CH('B. Is it a clear question for a speaker? Circle yes or no.',[['Play a song about the moon.',0],['Umm ... that thing ...',1],['Set a timer for 5 minutes.',0],['What is the weather today?',0]],YN),
+  WR('C. Write a clear question to ask a smart speaker.',[L]));
+ mo(36,'Helper Problems',
+  WP('B. More problems.',['The timer is set for 5 minutes. Then 5 more. That is {{10}} minutes.','There are 3 smart lights. 1 is off. {{2}} are on.']),
+  CH('C. Circle the answer.',[['The speaker did not hear. You should ...',['speak clearly','shout'],0],['The map shows a wrong road. You should ...',['ask a grown-up','cry'],0]]));
+ mo(37,'Helper or Person?',
+  CN(['robot','hugging-face'],'Smart helpers do jobs. <b>People</b> give love, hugs, care and kindness. A machine can never take the place of family.','Helpers and people'),
+  CH('B. Circle who should do it.',[['tell you a bedtime story with a cuddle',['smart helper','a person'],1],['tell you the time',['smart helper','a person'],0],['help a friend who fell down',['smart helper','a person'],1]]),
+  WR('C. Write one thing only a person can do for you.',[L]),
+  DR('D. Draw someone in your family helping you.',70));
+ mo(38,'Helper Rules',
+  CN(['shield','woman-with-headscarf'],'Use smart helpers with a grown-up nearby. Speak kindly. Keep private things private. Turn them off when you are done.','Helper rules'),
+  SO('B. Sort the actions.',['good','not good'],['speak clearly','shout at it','turn it off after use','tell it your address','ask a grown-up','play with wires'],[0,1,0,1,0,1]),
+  WR('C. Write one helper rule for your home.',[L]));
+ mo(39,'Helper Words',
+  MA('B. Match the part to its job. Write the letter in the box.',['microphone','camera','speaker','electricity'],['hears','sees','talks','makes it work']),
+  CP('C. Hear or see? Circle.',[['microphone','a microphone',0],['camera','a camera',1]],['hear','see']));
+ mo(40,'My Dream Helper',
+  CH('B. What does your helper use? Circle yes or no.',[['a microphone to hear',0],['a camera to see',0],['electricity to work',0]],YN),
+  CN(['robot','light-bulb'],'Ideas: a helper that waters the plants, reads stories aloud, finds lost socks or reminds you to drink water.','Helper ideas'),
+  WR('C. Write one rule for your helper.',[L]));
+ addPages(S,'Smart helpers at home',[
+  pg('Smart Helpers Warm-up ★','Start here if this topic is new. Find a smart helper at home together.','Know some smart helpers at home.',
+   CN(['speaker-high-volume','alarm-clock','television'],'A <b>smart helper</b> is a machine with AI inside. It does <b>small jobs</b> for us.','Smart helpers'),
+   CP('A. Is it a smart helper? Circle yes or no.',[['speaker-high-volume','a smart speaker',0],['broom','a broom',1],['alarm-clock','a phone alarm',0],['teddy-bear','a teddy bear',1]],YN),
+   MA('B. Match. Write the letter in the box.',['alarm','speaker','smart TV'],['wakes me up','plays songs','shows cartoons']),
+   BK(['machine','jobs']),
+   F('C. Use the words in the box.',['A smart helper is a {{machine}}.','It does small {{jobs}}.'],1),
+   DR('D. Draw a smart speaker.',50)),
+  pg('Smart Helpers Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about what smart helpers can and cannot do.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A smart speaker is a little person.',1],['A smart helper needs electricity.',0],['A microphone helps a speaker hear.',0],['A smart TV can love you.',1],['We can turn smart helpers off.',0]],TF),
+   CH('B. Helper or person? Circle.',[['set an alarm for 6 o\'clock',['smart helper','person'],0],['look after a sick friend',['smart helper','person'],1],['say sorry and mean it',['smart helper','person'],1]]),
+   WR('C. Danish says, "Our speaker is my best friend." What would you tell him?',[L,L]),
+   WP('D. Work it out.',['A timer is set for 10 minutes. 4 minutes have gone. {{6}} minutes are left.','The speaker plays 2 songs every morning. In 3 mornings it plays {{6}} songs.'])),
+  pg('Topic Test: Smart Helpers (1)','A grown-up reads the instructions and marks the test out of 20.','Check smart helpers and their jobs.',
+   SC(20,10,16),
+   MA('1. Match the helper to its job. Write the letter in the box. (5 marks)',['smart speaker','phone alarm','smart TV','map app','smart light'],['plays a song','wakes you up','shows cartoons','shows the way','turns on when you ask']),
+   CP('2. Smart helper or not smart? Circle. (5 marks)',[['speaker-high-volume','a smart speaker',0],['pencil','a pencil',1],['mobile-phone','a smart phone',0],['chair','a chair',1],['television','a smart TV',0]],['smart helper','not smart']),
+   WR('Write the smart helper you use most. (no marks)',[L])),
+  pg('Topic Test: Smart Helpers (2)','Add up your marks from both pages.','Check helper parts and rules.',
+   BK(['microphone','camera','speaker','electricity']),
+   F('3. Use the words in the box. (4 marks)',['A {{microphone}} hears.','A {{camera}} sees.','A {{speaker}} talks.','Smart helpers need {{electricity}}.'],1),
+   CH('4. Good rule? Circle yes or no. (4 marks)',[['Use helpers with a grown-up nearby.',0],['Shout at the speaker.',1],['Tell it your address.',1],['Turn it off after use.',0]],YN),
+   CH('5. Who should do it? Circle. (2 marks)',[['give Dadi a hug',['smart helper','a person'],1],['set a timer',['smart helper','a person'],0]]),
+   HOW),
+  pg('Word Mat: Smart Helpers','Keep this mat on your desk. Read the words together.','Know words about smart helpers.',
+   CN(['speaker-high-volume','alarm-clock','television','light-bulb'],'smart speaker · phone alarm · smart TV · smart light · map app · timer','Smart helpers'),
+   CN(['microphone','camera'],'<b>microphone</b>: hears · <b>camera</b>: sees · <b>speaker</b>: talks · <b>electricity</b>: makes it work','Parts'),
+   CY('Asking a speaker',[['waving-hand','wake word'],['speech-balloon','ask'],['speaker-high-volume','listen'],['thinking-face','check']]),
+   CN(['shield','woman-with-headscarf'],'grown-up nearby · speak kindly · keep it private · turn it off · a machine, not a person','Helper rules'),
+   BK(['smart','helper','machine','timer','alarm','microphone','camera','speaker','wake word','electricity']))]);
+});

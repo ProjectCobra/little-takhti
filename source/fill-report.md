@@ -124,22 +124,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p23 0.30 جملے بنائیں / خالی جگہ
 - p24 0.13 جملے بنائیں / اپنا جملہ
 
-## english (14 pages)
-- p16 0.26 Word families and digraphs / Word Families
-- p17 0.30 Word families and digraphs / sh, ch, th
-- p18 0.26 Word families and digraphs / ck, ll, ss, ff
-- p19 0.45 Rhyming poems / Rain
-- p20 0.48 Rhyming poems / Two Little Dicky Birds
-- p21 0.39 Rhyming poems / Rhyming Pairs
-- p22 0.32 Read and answer / Ali's Kite
-- p23 0.38 Read and answer / The Thirsty Crow
-- p24 0.36 Read and answer / First, Next, Last
-- p25 0.14 Sentences about me / Fix the Sentence
-- p26 0.25 Sentences about me / All About Me
-- p27 0.28 Sentences about me / Picture Story
-- p33 0.69 Writing practice / Story: The Red Kite
-- p34 0.69 Writing practice / Story: Eid Day
-
 ## g3-english (11 pages)
 - p40 0.68 Adverbs and adverbials / Write with Adverbials
 - p50 0.48 Figurative language / Write with Figurative Language
@@ -181,6 +165,10 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 ## g1-english (2 pages)
 - p116 0.69 Writing practice / Story: The Thirsty Crow
 - p117 0.69 Writing practice / Story: A Trip to the Zoo
+
+## english (2 pages)
+- p33 0.69 Writing practice / Story: The Red Kite
+- p34 0.69 Writing practice / Story: Eid Day
 
 ## nursery-english (2 pages)
 - p86 0.61 Writing practice / Capital Letter Z and My Name

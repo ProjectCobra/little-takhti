@@ -7327,3 +7327,281 @@ DEPTH.push(({addPages})=>{const S='g3-ai';
    CN(['magnifying-glass-tilted-left'],'blurry face edges · odd blinking · flat voice · wrong shadows · strange hands · jumbled writing · "SHARE NOW!!!"','Fake clues'),
    BK(['deepfake','fake news','source','fact','opinion','rumour','trusted','check','share','spread']))]);
 });
+
+/* D131: Grade 3 AI topics 9 to 12 (AI and jobs; Machine learning steps; Translation and languages; AI in games).
+   Old pages p81 to p120 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now and one thing to practise.',['I can ______________________________.','I will practise ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const AP=['AI','a person'],RL=['told a rule','learned from examples'],AA=['app is fine','ask a person'],UA=['uses AI','no AI'],SM=['smart choice','not smart'],FN=['fair','not fair'];
+
+ /* ---- Topic 9: AI and jobs ---- */
+ mo(81,'AI at Work',
+  CH('B. True or false? Circle.',[['AI is good at sorting thousands of photos quickly.',0],['AI can do every job better than people.',1],['A doctor can use AI and still make the decision.',0],['New technology can make new jobs.',0],['Caring for a sick grandparent is a good job for a robot alone.',1]],TF),
+  WR('C. Write one job where AI and a person work together.',[L]));
+ mo(82,'People at Work',
+  BK(['cook','mechanic','police officer','builder','artist','astronaut']),
+  FP('B. More jobs. Write the job.',[['cook','a {{cook}} makes food'],['mechanic','a {{mechanic}} fixes cars'],['police-officer','a {{police officer}} keeps us safe'],['construction-worker','a {{builder}} makes houses'],['artist','an {{artist}} paints pictures'],['astronaut','an {{astronaut}} goes to space']],2),
+  WR('C. Which job would you like? Why?',[L]));
+ mo(83,'Who Is Better At It?',
+  CN(['robot','busts-in-silhouette'],'<b>AI is good at</b>: the same task again and again, fast counting and sorting, never getting tired. <b>People are good at</b>: caring, feelings, new problems, being fair, new ideas.','Strengths'),
+  CH('B. More tasks. Circle who is better at it.',[['Finding one face in 5,000 photos',0],['Cheering up a friend who lost a match',1],['Inventing a brand new game for your class',1],['Adding up the prices of 300 things in a shop',0]],AP),
+  WR('C. Write one task AI is good at and one task only a person should do.',['AI: __________________________________________','A person: ____________________________________']));
+ mo(84,'AI Helps Each Job',
+  CN(['taxi','mobile-phone'],'Example: a <b>taxi driver</b> uses a map app. The AI looks at traffic on every road and finds the fastest way. The driver still <b>drives safely</b>, talks to the passenger and decides where to stop.','AI as a helper'),
+  CH('B. Who uses this AI tool? Circle.',[['an app that finds the fastest road',['taxi driver','baker'],0],['a camera that reads number plates',['police officer','tailor'],0],['an app that suggests which book a child may like',['librarian','plumber'],0],['a program that checks building plans for mistakes',['engineer','gardener'],0]]),
+  WR('C. Choose a job in your family. How could AI help?',[L]));
+ mo(85,'New Jobs',
+  CN(['light-bulb','technologist'],'Some jobs that hardly existed when your grandparents were young: <b>app maker</b>, <b>online teacher</b>, <b>video editor</b>, <b>drone pilot</b>, <b>data labeller</b> (people who label photos to train AI) and <b>solar panel fitter</b>.','New jobs'),
+  CH('B. True or false? Circle.',[['A data labeller helps train AI.',0],['Every job today is the same as 50 years ago.',1],['Someone has to test AI to check it is safe.',0],['New jobs often need people to learn new skills.',0]],TF));
+ mo(86,'Skills for the Future',
+  CN(['brain','handshake'],'Skills that always matter: <b>teamwork</b>, being <b>creative</b>, <b>checking</b> facts, being <b>curious</b> (asking questions), being <b>kind</b> and <b>learning</b> new things all your life.','Skills that matter'),
+  BK(['teamwork','creative','checking','curious','kind']),
+  F('B. Which skill is it? Use the words in the box.',['Working well with others is {{teamwork}}.','Making up new ideas is being {{creative}}.','Looking in two trusted places is {{checking}} facts.','Asking lots of questions is being {{curious}}.','Helping a sad friend is being {{kind}}.'],1));
+ mo(87,'Workplace Maths',
+  CN(['stopwatch','input-numbers'],'To find <b>how many times faster</b>, divide: 60 a minute ÷ 6 a minute = <b>10</b> times faster.','How many times faster?'),
+  WP('B. More problems.',['A robot packs 8 boxes a minute. In 60 minutes it packs {{480}} boxes.','A baker makes 144 naan in 6 hours. That is {{24}} naan an hour.','A clinic sees 35 patients a day for 5 days. That is {{175}} patients.']));
+ mo(88,'Work Together',
+  CN(['farmer','satellite'],'Another team: a <b>camera on a drone</b> flies over a wheat field and shows which patches are dry. The <b>farmer</b> looks at the map, walks to the patch and decides how much water to give.','Farmer and drone'),
+  CH('B. True or false? Circle.',[['The drone camera decides how much water to give.',1],['The farmer checks the patch before watering.',0],['The drone helps the farmer save time.',0]],TF));
+ mo(89,'Interview a Grown-up',
+  CN(['microphone','memo'],'A good interviewer: <b>plans</b> questions first, asks <b>open</b> questions (How? Why? What?), <b>listens</b> carefully, writes <b>short notes</b> and says <b>thank you</b> at the end.','Interview tips'),
+  CH('B. Is it a good interview question? Circle yes or no.',[['What do you like most about your job?',0],['How do machines help you at work?',0],['Is your job boring?',1],['What part of your job needs a person?',0]],YN),
+  WR('C. Write two more questions you will ask.',['1. __________________________________________?','2. __________________________________________?']));
+ mo(90,'My Future Job',
+  CN(['graduation-cap','rocket'],'You can prepare for <b>any</b> future job: read every day, practise maths, ask questions, try new things, work well in a team and keep learning when something is hard.','Getting ready'),
+  CH('B. Which skill does the job need most? Circle.',[['a doctor',['caring','drawing'],0],['an engineer',['solving problems','singing'],0],['a journalist',['checking facts','running fast'],0]]),
+  WR('C. One thing I need to learn for my future job:',[L]));
+ addPages(S,'AI and jobs',[
+  pg('AI and Jobs Warm-up ★','Start here if this topic is new. Talk about jobs in your family.','Know jobs people do and how AI helps.',
+   CN(['technologist','farmer','teacher'],'People do many <b>jobs</b>. AI is a <b>helper</b> at work. It is good at <b>fast</b> and <b>repeated</b> tasks. People are good at <b>caring</b> and <b>new ideas</b>.','Jobs and AI'),
+   BK(['farmer','teacher','doctor','pilot']),
+   FP('A. Write the job.',[['farmer','grows food: {{farmer}}'],['teacher','helps us learn: {{teacher}}'],['health-worker','helps sick people: {{doctor}}'],['pilot','flies planes: {{pilot}}']],2),
+   CH('B. Who is better at it? Circle.',[['counting 1,000 cars',0],['hugging a crying child',1],['sorting letters fast',0],['making a new friend',1]],AP),
+   DR('C. Draw a grown-up at work.',80)),
+  pg('AI and Jobs Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about AI and people at work.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Usman says: "Robots will do every job, so I do not need to learn."',1],['Hina says: "A doctor can use AI and still decide."',0],['Bilal says: "AI never makes mistakes at work."',1],['Sara says: "New tools can make new jobs."',0]],YN),
+   WP('B. Work it out.',['A machine checks 900 bottles an hour. A worker checks 90. The machine is {{10}} times faster.','In 8 hours the machine checks {{7200}} bottles.','A worker checks the 36 bottles the machine flagged. She finds 4 really broken. {{32}} were fine.']),
+   WR('C. A hospital wants a robot to tell families sad news. Is this a good idea? Why?',[L,L]),
+   WR('D. Invent a new job for the future. What would the person do?',[L])),
+  pg('Topic Test: AI and Jobs (1)','A grown-up reads the instructions and marks the test out of 24.','Check jobs and what AI and people do best.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. Write the letter in the box. (5 marks)',['repeated','skill','teamwork','creative','tool'],['done again and again','something you are good at','working well with others','making new ideas','something that helps you do a job']),
+   CH('2. AI or a person? Circle who is better at it. (4 marks)',[['sorting 10,000 parcels',0],['being kind to a new pupil',1],['checking spelling in a long book',0],['deciding if a rule is fair',1]],AP),
+   BK(['farmer','pilot','cook']),
+   F('3. Write the job. (3 marks)',['grows wheat: {{farmer}}','flies planes: {{pilot}}','makes food: {{cook}}'],3)),
+  pg('Topic Test: AI and Jobs (2)','Add up your marks from both pages.','Check new jobs, skills and workplace maths.',
+   CH('4. True or false? Circle. (4 marks)',[['Technology can make new jobs.',0],['People and AI can work together.',0],['Kindness will not matter in the future.',1],['A data labeller helps train AI.',0]],TF),
+   WP('5. Solve. (4 marks)',['A machine sorts 40 apples a minute. In 5 minutes it sorts {{200}} apples.','A person sorts 8 a minute. The machine is {{5}} times faster.']),
+   WR('6. Name a job. Write one way AI helps and one thing only the person can do. (4 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: AI and Jobs','Keep this mat on your desk. Read the words together.','Know the words for AI and work.',
+   CN(['technologist','busts-in-silhouette'],'<b>job</b>: work people do · <b>tool</b>: helps you do a job · <b>repeated</b>: done again and again · <b>skill</b>: something you are good at · <b>teamwork</b>: working well together · <b>creative</b>: making new ideas','Words'),
+   CN(['robot'],'fast · repeated tasks · counting · sorting · spotting patterns · never tired','AI is good at'),
+   CN(['red-heart'],'caring · feelings · new problems · fair choices · new ideas','People are good at'),
+   CY('People and AI together',[['gear','AI sorts'],['magnifying-glass-tilted-left','person checks'],['thinking-face','person decides'],['speech-balloon','person explains']]),
+   BK(['job','tool','skill','repeated','teamwork','creative','farmer','doctor','engineer','future']))]);
+
+ /* ---- Topic 10: Machine learning steps ---- */
+ mo(91,'How Machines Learn',
+  CH('B. True or false? Circle.',[['Machine learning means learning from examples.',0],['People never help a machine learn.',1],['A model is the part that has learned.',0],['We test a model with examples it has not seen.',0]],TF),
+  WR('C. In your own words, what is machine learning?',[L]));
+ mo(92,'The Five Steps',
+  CN(['mango','robot'],'A mango-sorting model: <b>Collect</b> 500 mango photos. <b>Label</b> each one "ripe" or "not ripe". <b>Train</b> the model on 400. <b>Test</b> it on the other 100. <b>Improve</b> it by adding photos of the mangoes it got wrong.','The five steps in action'),
+  CH('B. Which step is it? Circle.',[['taking 500 photos of mangoes',['Collect','Test'],0],['writing "ripe" or "not ripe" on each photo',['Label','Train'],0],['showing it 100 mangoes it has never seen',['Train','Test'],1],['adding photos of the mangoes it got wrong',['Improve','Label'],0]]));
+ mo(93,'Rules or Learning?',
+  CN(['memo','chart-increasing'],'A <b>rule</b> program does what a person wrote: "if the time is 7, ring". A <b>learning</b> program finds patterns in many examples, so it can handle things nobody wrote a rule for, like your voice or your handwriting.','Rule or learning'),
+  WR('B. Write one program that follows a rule and one that learns.',['Rule: ________________________________________','Learns: ______________________________________']));
+ mo(94,'Unplugged Model',
+  CN(['magnifying-glass-tilted-left','fish'],'Our model used <b>one feature</b>: fins or legs. A better model uses <b>more features</b>, like gills, and makes fewer mistakes.','Better features'),
+  WP('B. Use the model\'s rule: fins means water, legs means land.',['A penguin has legs and swims in the sea. The model says {{land}}.','A shark has fins. The model says {{water}}, which is right.']),
+  WR('C. Write a better rule that uses two features.',[L,L]));
+ mo(95,'Training and Testing',
+  CN(['books','clipboard'],'Training is like <b>studying</b> your notes. Testing is like a <b>surprise quiz</b> with new questions. If you only remember the notes, you fail the quiz. A good model learns the <b>pattern</b>, not just the examples.','Like a surprise quiz'),
+  WP('B. Split the data.',['We have 100 photos. We train with 80. We keep {{20}} for testing.','We test with 20 photos. The model gets 15 right. It got {{5}} wrong.','We have 60 photos and keep 1 in every 3 for testing. We test with {{20}} photos.']));
+ mo(96,'ML Words',
+  BK(['data','label','train','model','accuracy']),
+  F('B. Use the words in the box.',['We collected 300 photos of leaves as our {{data}}.','We wrote "healthy" or "sick" as the {{label}}.','Next we let the computer {{train}} on them.','The part that learned is the {{model}}.','It got 9 out of 10 right, so its {{accuracy}} was good.'],1),
+  WR('C. Use the word "model" in your own sentence.',[L]));
+ mo(97,'Accuracy Maths',
+  CN(['bullseye','input-numbers'],'<b>Accuracy</b> tells how often a model is right. To compare, change to <b>out of 100</b>. 8 out of 10 = 80 out of 100. 15 out of 20 = 75 out of 100. 45 out of 50 = 90 out of 100.','Out of 100'),
+  WP('B. Change to out of 100.',['7 out of 10 = {{70}} out of 100.','18 out of 20 = {{90}} out of 100.','40 out of 50 = {{80}} out of 100.']),
+  CH('C. Which model is better? Circle.',[['A: 6 out of 10 &nbsp; B: 9 out of 10',['A','B'],1],['A: 16 out of 20 &nbsp; B: 7 out of 10',['A','B'],0]]));
+ mo(98,'Sort the Training Data',
+  CN(['label','robot'],'A model only knows what its <b>labels</b> tell it. Each example needs the <b>right</b> label, and every group needs <b>many</b> examples, so the model can find the pattern.','Why labels matter'),
+  SO('B. Label the photos for an animal model.',['lives in water','lives on land'],['shark','camel','octopus','goat','dolphin','horse','whale','cow'],[0,1,0,1,0,1,0,1]));
+ mo(99,'Bad Labels',
+  CN(['warning','label'],'Wrong labels teach the model wrong patterns. Teams <b>check labels</b>: two people label the same photo, and if they do not agree, a third person looks again.','Check the labels'),
+  CH('B. Right label or wrong label? Circle.',[['a photo of a banana labelled "banana"',0],['a photo of a goat labelled "cow"',1],['a photo of rain labelled "sunny"',1],['a photo of a car labelled "car"',0],['a photo of an onion labelled "fruit"',1]],['right label','wrong label']),
+  WR('C. How can a team make sure the labels are right?',[L]));
+ mo(100,'Design a Model',
+  CN(['school','light-bulb'],'Example plan: a <b>litter spotter</b>. It will recognise "litter" and "no litter" in photos of the playground. Collect 200 photos at different times. Label each one. Test with 50 new photos from every part of the school.','A model plan'),
+  CH('B. Is it a good plan? Circle yes or no.',[['Take photos only on sunny mornings',1],['Use photos from every part of the playground',0],['Let one tired person label 1,000 photos with no checks',1],['Test with new photos',0]],YN),
+  WR('C. My two labels and three examples of each:',['Label 1: __________ examples: ____________________','Label 2: __________ examples: ____________________']));
+ addPages(S,'Machine learning steps',[
+  pg('Machine Learning Warm-up ★','Start here if this topic is new. Sort some things at home together.','Know the five steps of machine learning.',
+   CN(['robot','label','check-mark-button'],'Machine learning: the computer learns from <b>examples</b>. People <b>collect</b> data, <b>label</b> it, <b>train</b> the model, <b>test</b> it and <b>improve</b> it.','Learning from examples'),
+   BK(['Collect','Label','Train','Test','Improve']),
+   CY('A. Fill in the steps.',[['camera','{{Collect}}'],['label','{{Label}}'],['gear','{{Train}}'],['check-mark-button','{{Test}}'],['chart-increasing','{{Improve}}']]),
+   SO('B. Label the data.',['fruit','vegetable'],['apple','carrot','mango','potato','banana','onion'],[0,1,0,1,0,1]),
+   CH('C. True or false? Circle.',[['A model learns from examples.',0],['We never test a model.',1]],TF)),
+  pg('Machine Learning Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about training, testing and accuracy.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Amna says: "If a model is right in training, it is always right."',1],['Zaid says: "We should test with new examples."',0],['Nida says: "Wrong labels do not matter."',1],['Omar says: "More varied examples can help a model."',0]],YN),
+   WP('B. Work it out.',['Model A got 7 out of 10 right: {{70}} out of 100.','Model B got 15 out of 20 right: {{75}} out of 100.','Model {{B}} did better.','We have 150 photos and keep 1 in 5 for testing. We test with {{30}} photos.']),
+   WR('C. A model learned "cats are orange" because all its cat photos were orange. What went wrong? How do you fix it?',[L,L])),
+  pg('Topic Test: Machine Learning (1)','A grown-up reads the instructions and marks the test out of 24.','Check machine learning words and steps.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. Write the letter in the box. (5 marks)',['data','label','train','model','accuracy'],['the examples we collect','the name we give an example','let the computer learn','the part that has learned','how often it is right']),
+   CH('2. Told a rule or learned from examples? Circle. (4 marks)',[['an alarm at 6 o\'clock',0],['an app that learns your voice',1],['a video app that learns what you like',1],['a fan that turns on when you press on',0]],RL),
+   BK(['Label','Train','Test']),
+   F('3. Fill in the missing steps. (3 marks)',['Collect, {{Label}}, {{Train}}, {{Test}}, Improve'],1)),
+  pg('Topic Test: Machine Learning (2)','Add up your marks from both pages.','Check testing, labels and accuracy maths.',
+   CH('4. True or false? Circle. (4 marks)',[['We test with examples the model has seen.',1],['Wrong labels can confuse a model.',0],['People collect and label the data.',0],['A model can be improved.',0]],TF),
+   WP('5. Solve. (4 marks)',['A model got 9 out of 10 right: {{90}} out of 100.','We have 40 photos and train with 30. We test with {{10}}.']),
+   WR('6. Why do we test a model on new examples? (4 marks)',[L,L,L]),
+   HOW),
+  pg('Word Mat: Machine Learning','Keep this mat on your desk. Read the words together.','Know the words for machine learning.',
+   CN(['robot','books'],'<b>data</b>: examples we collect · <b>label</b>: the name for each example · <b>train</b>: let it learn · <b>model</b>: the part that learned · <b>test</b>: check with new examples · <b>accuracy</b>: how often it is right','Words'),
+   CY('The five steps',[['camera','Collect'],['label','Label'],['gear','Train'],['check-mark-button','Test'],['chart-increasing','Improve']]),
+   CN(['bullseye'],'8 out of 10 = 80 out of 100 · 15 out of 20 = 75 out of 100','Accuracy'),
+   CN(['memo','chart-increasing'],'rule: a person writes it · learning: found from many examples','Rule or learning'),
+   BK(['data','label','train','model','test','accuracy','examples','pattern','feature','improve']))]);
+
+ /* ---- Topic 11: Translation and languages ---- */
+ mo(101,'Machines That Translate',
+  CH('B. True or false? Circle.',[['Translation apps learned from sentences people translated.',0],['Apps always get jokes and poems right.',1],['A person should check important translations.',0],['A translation app can help on holiday.',0]],TF),
+  WR('C. Write one time a translation app could help your family.',[L]));
+ mo(102,'Urdu and English Words',
+  BK(['mother','teacher','tree','sun','rain','bird']),
+  F('B. More words. Write the English word.',['امی = {{mother}}','استاد = {{teacher}}','درخت = {{tree}}','سورج = {{sun}}','بارش = {{rain}}','پرندہ = {{bird}}'],2),
+  WR('C. Write two more words in Urdu and in English.',[L,L]));
+ mo(103,'Languages of Pakistan',
+  CN(['world-map','speech-balloon'],'Pakistan has <b>more than 70</b> languages. <b>Urdu</b> is the national language; <b>English</b> is used in offices and schools. Others include Saraiki, Hindko, Brahui, Shina, Balti and Kashmiri.','Many languages'),
+  CH('B. True or false? Circle.',[['Urdu is the national language of Pakistan.',0],['Everyone in Pakistan speaks only one language.',1],['Saraiki is a language spoken in Pakistan.',0],['English is used in offices and schools in Pakistan.',0]],TF),
+  WR('C. Which languages do people speak in your city?',[L]));
+ mo(104,'Word for Word?',
+  CN(['open-book','thinking-face'],'"A piece of cake" means <b>very easy</b>. "Break a leg" means <b>good luck</b>. In Urdu, "آنکھ کا تارا" means someone <b>very dear</b>.','More idioms'),
+  CH('B. What does it really mean? Circle.',[['The test was a piece of cake.',['It was very easy.','It was a cake.'],0],['Break a leg in the show!',['Good luck!','Hurt your leg.'],0],['وہ ماں کی آنکھ کا تارا ہے۔',['He is very dear to his mother.','He has a star in his eye.'],0]]),
+  WR('C. Write an idiom from your home language and what it means.',[L]));
+ mo(105,'Good Job for an App?',
+  CN(['warning','speaking-head'],'Ask a person who knows both languages when the words are <b>important</b> (health, money, rules), <b>beautiful</b> (poems, songs) or full of <b>feelings</b> (a letter to a friend). A small mistake there can cause a big problem.','When to ask a person'),
+  CH('B. More cases. Circle.',[['Finding the word for "bus" in Chinese',0],['A letter to say sorry to a friend',1],['The safety rules on a medicine box',1],['Reading a street name',0]],AA),
+  WR('C. Why should a person check a poem translation?',[L]));
+ mo(106,'How Translation Works',
+  CN(['books','link'],'The AI saw "good morning" next to "صبح بخیر" in <b>millions</b> of pages, so it learned they match. It uses <b>patterns</b>, not understanding.','Patterns, not understanding'),
+  CH('B. True or false? Circle.',[['The AI learned from pages people had translated.',0],['The AI understands feelings like a person.',1],['More translated examples can help the app.',0],['An app can still make mistakes.',0]],TF),
+  WR('C. Why might an app be worse at a language few people write online?',[L]));
+ mo(107,'Language Maths',
+  WP('B. More problems.',['An app knows 100 languages. Ali knows 3. The app knows {{97}} more.','A sign has 4 languages with 12 words each. That is {{48}} words.','A translator does 15 pages a day. A 90-page book takes {{6}} days.']),
+  WR('C. Write your own maths problem about languages.',[L,L]));
+ mo(108,'Spot the Translation Mistake',
+  CN(['check-mark-button','cross-mark'],'Urdu and English put words in a <b>different order</b>. Urdu often puts the action at the <b>end</b>: "میں پانی پیتا ہوں". English puts it in the <b>middle</b>: "I drink water". Word-for-word gives "I water drink", which is wrong in English.','Word order'),
+  CH('B. More sentences. Circle the better translation.',[['میں اسکول جا رہا ہوں۔',['I am going to school.','I school going am.'],0],['آج موسم اچھا ہے۔',['Today weather good is.','The weather is nice today.'],1],['براہ مہربانی پانی دیں۔',['Please give me water.','Kindness water give.'],0],['وہ میرا بھائی ہے۔',['He my brother is.','He is my brother.'],1]]));
+ mo(109,'Hello Around the World',
+  MA('B. Match the hello to its language. Write the letter in the box.',['Konnichiwa','Hallo','Marhaba','Ciao','Hola'],['Japanese','German','Arabic','Italian','Spanish']),
+  CN(['waving-hand','smiling-face'],'People greet in many ways: a wave, a smile, a handshake or a bow. In Japan many people <b>bow</b> to say hello.','Ways to greet'),
+  WR('C. How do people say hello in your home? Write it.',[L]));
+ mo(110,'My Language Map',
+  CN(['globe-showing-asia-australia','red-heart'],'Knowing more than one language is a <b>strength</b>. You can talk to more people, read more books and help others understand each other. Many children in Pakistan know <b>two or three</b> languages.','A real strength'),
+  BK(['Urdu','French','Spanish','English']),
+  F('B. "Thank you" around the world. Use the words in the box.',['شکریہ is thank you in {{Urdu}}.','Merci is thank you in {{French}}.','Gracias is thank you in {{Spanish}}.','Thank you is in {{English}}.'],1));
+ addPages(S,'Translation and languages',[
+  pg('Translation Warm-up ★','Start here if this topic is new. Say some words in two languages together.','Know what translation is.',
+   CN(['globe-with-meridians','speech-balloon'],'<b>Translation</b> changes words from one <b>language</b> to another. Apps can help, but a <b>person</b> should check important words.','Translation'),
+   BK(['water','book','friend','house']),
+   F('A. Write the English word.',['پانی = {{water}}','کتاب = {{book}}','دوست = {{friend}}','گھر = {{house}}'],2),
+   CH('B. App is fine or ask a person? Circle.',[['a menu',0],['medicine rules',1],['a street sign',0],['a poem',1]],AA),
+   WR('C. Write hello in two languages.',[L]),
+   DR('D. Draw two people saying hello in different languages.',70)),
+  pg('Translation Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about meaning, idioms and apps.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Hamid says: "Apps understand jokes like people do."',1],['Mehwish says: "A good translation keeps the meaning."',0],['Talha says: "Word-for-word is always best."',1],['Aiza says: "Idioms can confuse an app."',0]],YN),
+   WP('B. Work it out.',['An app translates a page in 2 seconds. 60 pages take {{120}} seconds, which is {{2}} minutes.','A class has 32 children. 1 in every 4 speaks Punjabi at home. {{8}} children speak Punjabi.']),
+   WR('C. A doctor\'s note is in a language you cannot read. Why should a person, not only an app, help?',[L,L]),
+   WR('D. Write an English idiom. Explain why word-for-word would go wrong.',[L,L])),
+  pg('Topic Test: Translation (1)','A grown-up reads the instructions and marks the test out of 24.','Check translation words and Urdu and English words.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. Write the letter in the box. (5 marks)',['translate','language','idiom','meaning','national language'],['change words into another language','the words a group of people speak','a saying that does not mean its exact words','what the words are really saying','Urdu, for Pakistan']),
+   BK(['sun','school','tree','rain']),
+   F('2. Write the English word. (4 marks)',['سورج = {{sun}}','اسکول = {{school}}','درخت = {{tree}}','بارش = {{rain}}'],2),
+   CH('3. Circle the better translation. (3 marks)',[['مجھے بھوک لگی ہے۔',['I am hungry.','Hunger has hit me.'],0],['دروازہ کھولو۔',['Door open.','Open the door.'],1],['آپ کا نام کیا ہے؟',['What is your name?','Your name what is?'],0]])),
+  pg('Topic Test: Translation (2)','Add up your marks from both pages.','Check when to use an app and how translation works.',
+   CH('4. App is fine or ask a person? Circle. (4 marks)',[['a sign on holiday',0],['an important school letter',1],['a poem by Allama Iqbal',1],['a restaurant menu',0]],AA),
+   WP('5. Solve. (4 marks)',['A book has 80 pages. 4 translators share them equally. Each does {{20}} pages.','Sana knows 3 languages and her Dadi knows 5. Dadi knows {{2}} more.']),
+   WR('6. How did a translation app learn? Why can it make mistakes? (4 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Translation','Keep this mat on your desk. Read the words together.','Know the words for translation and languages.',
+   CN(['globe-with-meridians','books'],'<b>translate</b>: change words into another language · <b>language</b>: words a group speaks · <b>idiom</b>: a saying with a hidden meaning · <b>meaning</b>: what the words really say · <b>check</b>: a person looks again','Words'),
+   CN(['speech-balloon'],'Hello · Bonjour · Hola · Ni hao · Merhaba · Konnichiwa · Hallo · Ciao','Hello around the world'),
+   CN(['world-map'],'Urdu (national) · English · Punjabi · Sindhi · Pashto · Balochi · Saraiki · Hindko · Brahui · Shina · Balti · Kashmiri','Languages of Pakistan'),
+   CY('How an app translates',[['keyboard','you type'],['books','patterns it learned'],['memo','it writes'],['thinking-face','a person checks']]),
+   BK(['translate','language','idiom','meaning','check','app','word order','pattern','national','strength']))]);
+
+ /* ---- Topic 12: AI in games ---- */
+ mo(111,'Game AI',
+  CH('B. True or false? Circle.',[['A computer chess player uses AI to pick moves.',0],['Game AI decides its own rules with no people.',1],['Some games change how hard they are to suit you.',0],['Characters that chase you can use AI.',0]],TF),
+  WR('C. Name a game you know. Does it have a computer player?',[L]));
+ mo(112,'How a Computer Player Thinks',
+  CN(['bar-chart','chess-pawn'],'A noughts and crosses AI gives every move a <b>score</b>: a move that <b>wins</b> = 10, a move that <b>blocks</b> your win = 5, any other move = 1. Then it plays the move with the <b>highest</b> score.','Scoring moves'),
+  WP('B. Be the computer player.',['Move A scores 3, move B scores 8, move C scores 5. It plays move {{B}}.','No move wins. One move blocks. It plays the {{block}}.']));
+ mo(113,'AI or Not in Games?',
+  CN(['joystick','magnifying-glass-tilted-left'],'AI hides in many games: <b>computer players</b>, characters that <b>chase</b> or <b>help</b>, games that get <b>easier or harder</b>, and apps that <b>suggest</b> what to play next. Board games with only dice and cards have no AI.','Where AI hides'),
+  CH('B. More games. Circle.',[['A racing game where other cars steer round you',0],['Ludo with a real dice on a board',1],['A puzzle app that gives a hint when you are stuck',0],['Hide and seek in the park',1]],UA));
+ mo(114,'Learning by Playing',
+  CN(['trophy','repeat-button'],'This is <b>learning from rewards</b>. A win is a <b>reward</b>, so the program does those moves more. A loss means try <b>something else</b>.','Learning from rewards'),
+  CH('B. True or false? Circle.',[['Rewards help the program choose good moves.',0],['The program won every game from the start.',1],['It needed lots of practice games.',0]],TF),
+  WR('C. How do you get better at a game? Is it like the program?',[L]));
+ mo(115,'Game Words',
+  BK(['opponent','character','level','strategy','reward']),
+  F('B. Use the words in the box.',['My {{opponent}} in chess was the computer.','I played a {{character}} called Zippy the fox.','I finished the first {{level}} and went on to the next.','My {{strategy}} was to guard the middle.','I got 3 stars as a {{reward}}.'],1),
+  WR('C. Use the word "strategy" in your own sentence.',[L,L]));
+ mo(116,'Game Maths',
+  CN(['coin','input-numbers'],'Game maths: <b>add</b> scores, <b>take away</b> coins spent, <b>times</b> levels and stars, <b>share</b> team prizes.','Game maths'),
+  WP('B. More problems.',['A game has 5 worlds of 8 levels. That is {{40}} levels.','You had 500 coins and spent 175. You have {{325}} left.','A team of 4 shares 120 points equally. Each gets {{30}} points.']),
+  WR('C. Write your own game maths problem.',[L,L]));
+ mo(117,'Smart Gamer',
+  CN(['shield','alarm-clock'],'A smart gamer: plays <b>age-right</b> games, keeps to <b>time limits</b>, never shares <b>passwords</b> or <b>personal details</b>, <b>asks</b> before buying, and <b>tells a grown-up</b> if a player is unkind.','Smart gamer rules'),
+  CH('B. More choices. Circle.',[['Tell a grown-up if another player is rude',0],['Give your home address to win a prize',1],['Play a game made for your age',0],['Use Ammi\'s card without asking',1]],SM),
+  WR('C. Write a game rule for your home.',[L]));
+ mo(118,'Games That Keep You Playing',
+  CN(['hourglass-done','wrapped-gift'],'Tricks that keep you playing: <b>streaks</b> ("play every day!"), <b>timers</b> ("only 5 minutes left!"), <b>mystery boxes</b> (you do not know the prize) and <b>"just one more level"</b>. Spotting the trick helps you choose.','Spot the trick'),
+  CH('B. Is it a trick to keep you playing? Circle yes or no.',[['"Come back tomorrow for a free gift!"',0],['A pause button',1],['"Your streak will end tonight!"',0]],YN));
+ mo(119,'Fair Play',
+  CN(['balance-scale','video-game'],'Game AI is <b>fair</b> when it follows the <b>same rules</b> as you, lets you <b>choose</b> how hard it is, and helps <b>everyone</b> play.','What makes it fair'),
+  CH('B. Fair or not fair? Circle.',[['The computer gets 10 extra lives and you get 1.',1],['You can pick easy, medium or hard.',0],['The game has colours that colour-blind players can tell apart.',0],['The computer player skips its turn rules.',1]],FN),
+  WR('C. Write one rule to make a game fair for a younger child.',[L]));
+ mo(120,'Design a Game Character',
+  CN(['puzzle-piece','robot'],'Game characters follow <b>if-then</b> rules. <b>If</b> the player comes near, <b>then</b> run away. <b>If</b> the player is lost, <b>then</b> show an arrow. Simple rules can make a character seem clever.','If-then rules'),
+  WR('B. Write two if-then rules for your character.',['If ______________________, then ______________________.','If ______________________, then ______________________.']),
+  CH('C. Is it a fair rule? Circle.',[['If the player is stuck, then give a hint.',0],['If the player is winning, then take away all their points.',1]],FN));
+ addPages(S,'AI in games',[
+  pg('Game AI Warm-up ★','Start here if this topic is new. Play a simple game together.','Know where games use AI.',
+   CN(['video-game','chess-pawn','robot'],'Some games have a <b>computer player</b> that uses AI to choose <b>moves</b>. Game <b>makers</b> decide the rules. Smart gamers take <b>breaks</b> and stay <b>safe</b>.','Game AI'),
+   BK(['moves','level','reward','break']),
+   F('A. Use the words in the box.',['A computer player chooses its {{moves}}.','One stage of a game is a {{level}}.','Stars and points are a {{reward}}.','Take a {{break}} from the screen.'],2),
+   CH('B. Uses AI or no AI? Circle.',[['a chess app opponent',0],['a paper crossword',1],['a football game team that blocks you',0],['marbles in the yard',1]],UA),
+   DR('C. Draw your favourite game.',70)),
+  pg('Game AI Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about game AI, scores and fair play.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Saad says: "The game always knows what is best for me."',1],['Rida says: "A computer player can score each move."',0],['Yusuf says: "Mystery boxes are made to keep you playing."',0],['Laila says: "Sharing my password with a game friend is fine."',1]],YN),
+   WP('B. Work it out.',['A game has 12 levels with 3 stars each: {{36}} stars. You have 29, so {{7}} are missing.','Moves score 4, 10, 7 and 2. The computer plays the move worth {{10}}.']),
+   WR('C. A game gives players who pay money extra power. Is that fair? Why?',[L,L]),
+   WR('D. Write two if-then rules for a computer player in ludo.',[L,L])),
+  pg('Topic Test: Game AI (1)','A grown-up reads the instructions and marks the test out of 24.','Check game words and where AI is used.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. Write the letter in the box. (5 marks)',['opponent','character','level','strategy','reward'],['who you play against','a person or creature in a game','one stage of a game','a plan to win','points or prizes']),
+   CH('2. Uses AI or no AI? Circle. (4 marks)',[['a computer opponent in carrom on a tablet',0],['a cardboard snakes and ladders game',1],['an app that suggests new games',0],['skipping rope',1]],UA),
+   WP('3. Be the computer player. (3 marks)',['Moves score 2, 9 and 6. It plays the move worth {{9}}.','A winning move scores {{10}}.','A blocking move scores {{5}}.'])),
+  pg('Topic Test: Game AI (2)','Add up your marks from both pages.','Check smart gaming, fair play and game maths.',
+   CH('4. Smart choice or not smart? Circle. (4 marks)',[['ask before buying in a game',0],['chat with a stranger for free coins',1],['take a break every half hour',0],['play until midnight',1]],SM),
+   WP('5. Solve. (4 marks)',['Each coin is 20 points. 7 coins are {{140}} points.','You had 300 coins and spent 120. You have {{180}} left.']),
+   WR('6. How can a program learn a game by playing? (4 marks)',[L,L,L]),
+   HOW),
+  pg('Word Mat: Game AI','Keep this mat next to the computer. Read the words together.','Know the words for AI in games.',
+   CN(['video-game','joystick'],'<b>opponent</b>: who you play against · <b>character</b>: a person or creature in a game · <b>level</b>: one stage · <b>strategy</b>: a plan to win · <b>reward</b>: points or prizes · <b>streak</b>: playing many days in a row','Words'),
+   CY('How a computer player picks a move',[['eye','looks'],['thinking-face','lists moves'],['bar-chart','scores them'],['chess-pawn','plays the best']]),
+   CN(['shield'],'time limits · no passwords · ask before buying · tell a grown-up · take breaks','Smart gamer'),
+   CN(['puzzle-piece'],'If the player comes near, then run away. If the player is stuck, then give a hint.','If-then rules'),
+   BK(['game','opponent','character','level','strategy','reward','score','fair','streak','break']))]);
+});

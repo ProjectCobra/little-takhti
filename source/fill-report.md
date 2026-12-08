@@ -2,78 +2,6 @@
 
 Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content depth). Pages under target, by subject:
 
-## g3-ai (70 pages)
-- p81 0.51 AI and jobs / AI at Work
-- p82 0.40 AI and jobs / People at Work
-- p83 0.30 AI and jobs / Who Is Better At It?
-- p84 0.33 AI and jobs / AI Helps Each Job
-- p85 0.44 AI and jobs / New Jobs
-- p86 0.30 AI and jobs / Skills for the Future
-- p87 0.39 AI and jobs / Workplace Maths
-- p88 0.56 AI and jobs / Work Together
-- p89 0.20 AI and jobs / Interview a Grown-up
-- p90 0.36 AI and jobs / My Future Job
-- p91 0.49 Machine learning steps / How Machines Learn
-- p92 0.40 Machine learning steps / The Five Steps
-- p93 0.42 Machine learning steps / Rules or Learning?
-- p94 0.44 Machine learning steps / Unplugged Model
-- p95 0.25 Machine learning steps / Training and Testing
-- p96 0.33 Machine learning steps / ML Words
-- p97 0.35 Machine learning steps / Accuracy Maths
-- p98 0.35 Machine learning steps / Sort the Training Data
-- p99 0.30 Machine learning steps / Bad Labels
-- p100 0.25 Machine learning steps / Design a Model
-- p101 0.51 Translation and languages / Machines That Translate
-- p102 0.36 Translation and languages / Urdu and English Words
-- p103 0.37 Translation and languages / Languages of Pakistan
-- p104 0.41 Translation and languages / Word for Word?
-- p105 0.33 Translation and languages / Good Job for an App?
-- p106 0.40 Translation and languages / How Translation Works
-- p107 0.42 Translation and languages / Language Maths
-- p108 0.15 Translation and languages / Spot the Translation Mistake
-- p109 0.31 Translation and languages / Hello Around the World
-- p110 0.35 Translation and languages / My Language Map
-- p111 0.51 AI in games / Game AI
-- p112 0.40 AI in games / How a Computer Player Thinks
-- p113 0.33 AI in games / AI or Not in Games?
-- p114 0.47 AI in games / Learning by Playing
-- p115 0.30 AI in games / Game Words
-- p116 0.35 AI in games / Game Maths
-- p117 0.36 AI in games / Smart Gamer
-- p118 0.40 AI in games / Games That Keep You Playing
-- p119 0.39 AI in games / Fair Play
-- p120 0.35 AI in games / Design a Game Character
-- p121 0.51 Ethics: who decides? / What Is Ethics?
-- p122 0.31 Ethics: who decides? / Who Decides?
-- p123 0.40 Ethics: who decides? / Five Good Rules
-- p124 0.31 Ethics: who decides? / Which Rule Is Broken?
-- p125 0.56 Ethics: who decides? / Thinking It Through
-- p126 0.44 Ethics: who decides? / The School Camera
-- p127 0.35 Ethics: who decides? / Survey Maths
-- p128 0.28 Ethics: who decides? / Agree or Disagree?
-- p129 0.31 Ethics: who decides? / Ethics Words
-- p130 0.35 Ethics: who decides? / My AI Rules
-- p131 0.51 AI and the environment / AI for the Planet
-- p132 0.56 AI and the environment / How AI Warns of Floods
-- p133 0.30 AI and the environment / Help or Harm?
-- p134 0.47 AI and the environment / Watching From Space
-- p135 0.35 AI and the environment / Green Words
-- p136 0.39 AI and the environment / Energy Maths
-- p137 0.40 AI and the environment / Smart Choices
-- p138 0.40 AI and the environment / Weighing It Up
-- p139 0.32 AI and the environment / Pakistan Cares
-- p140 0.35 AI and the environment / My Green AI Idea
-- p141 0.51 Build a prompt plan / What Is a Prompt?
-- p142 0.40 Build a prompt plan / The Prompt Plan
-- p143 0.39 Build a prompt plan / Better Prompt
-- p144 0.41 Build a prompt plan / Parts of a Prompt
-- p145 0.33 Build a prompt plan / Safe Prompts
-- p146 0.33 Build a prompt plan / Prompt Words
-- p147 0.42 Build a prompt plan / Prompt Maths
-- p148 0.43 Build a prompt plan / Follow Up
-- p149 0.31 Build a prompt plan / Fix the Prompt
-- p150 0.43 Build a prompt plan / My Prompt Plan
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -137,6 +65,38 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p28 0.26 Hazrat Khadija (RA) / Her Life
 - p29 0.20 Hazrat Khadija (RA) / Her Qualities
 - p30 0.04 Hazrat Khadija (RA) / Supporting Others
+
+## g3-ai (30 pages)
+- p121 0.51 Ethics: who decides? / What Is Ethics?
+- p122 0.31 Ethics: who decides? / Who Decides?
+- p123 0.40 Ethics: who decides? / Five Good Rules
+- p124 0.31 Ethics: who decides? / Which Rule Is Broken?
+- p125 0.56 Ethics: who decides? / Thinking It Through
+- p126 0.44 Ethics: who decides? / The School Camera
+- p127 0.35 Ethics: who decides? / Survey Maths
+- p128 0.28 Ethics: who decides? / Agree or Disagree?
+- p129 0.31 Ethics: who decides? / Ethics Words
+- p130 0.35 Ethics: who decides? / My AI Rules
+- p131 0.51 AI and the environment / AI for the Planet
+- p132 0.56 AI and the environment / How AI Warns of Floods
+- p133 0.30 AI and the environment / Help or Harm?
+- p134 0.47 AI and the environment / Watching From Space
+- p135 0.35 AI and the environment / Green Words
+- p136 0.39 AI and the environment / Energy Maths
+- p137 0.40 AI and the environment / Smart Choices
+- p138 0.40 AI and the environment / Weighing It Up
+- p139 0.32 AI and the environment / Pakistan Cares
+- p140 0.35 AI and the environment / My Green AI Idea
+- p141 0.51 Build a prompt plan / What Is a Prompt?
+- p142 0.40 Build a prompt plan / The Prompt Plan
+- p143 0.39 Build a prompt plan / Better Prompt
+- p144 0.41 Build a prompt plan / Parts of a Prompt
+- p145 0.33 Build a prompt plan / Safe Prompts
+- p146 0.33 Build a prompt plan / Prompt Words
+- p147 0.42 Build a prompt plan / Prompt Maths
+- p148 0.43 Build a prompt plan / Follow Up
+- p149 0.31 Build a prompt plan / Fix the Prompt
+- p150 0.43 Build a prompt plan / My Prompt Plan
 
 ## g1-islamiat (30 pages)
 - p1 0.38 Kalima and Bismillah / Kalima Tayyiba

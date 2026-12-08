@@ -6464,3 +6464,295 @@ DEPTH.push(({addPages})=>{const S='g1-ai';
  mo(76,'Stop, Think, Ask',DR('D. Draw a stop sign to remind you to stop and think.',50));
  mo(80,'Draw Real and Pretend',WR('C. Give your pretend animal a name.',['Name: ______________________']));
 });
+
+/* D123: Grade 1 AI topics 9 to 12 (Voices and speakers; Kind and fair; Pictures and patterns; Instructions for robots).
+   Old pages p81 to p120 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g1-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const HT=['hear','talk'],LQ=['loud','quiet'],KU=['kind','unkind'],FN=['fair','not fair'],CL=['clear','not clear'];
+
+ /* ---- Topic 9: Voices and speakers ---- */
+ mo(81,'Machines That Hear and Talk',
+  CP('B. Can it hear you? Circle yes or no.',[['mobile-phone','a phone with a voice helper',0],['chair','a chair',1],['laptop','a laptop with a microphone',0],['teddy-bear','a soft teddy',1]],YN),
+  WR('C. Write one machine at home that can talk.',[L]));
+ mo(82,'Hear or Talk?',
+  CN(['microphone','speaker-high-volume'],'A <b>microphone</b> takes sound <b>in</b>. A <b>speaker</b> sends sound <b>out</b>. Many phones and laptops have both.','In and out'),
+  CH('B. Does it take sound in or send sound out? Circle.',[['a microphone',0],['a speaker',1],['your ears',0],['your mouth',1]],['in','out']),
+  WR('C. Find a microphone or a speaker at home. Where is it?',[L]));
+ mo(83,'How a Voice Helper Works',
+  CN(['speech-balloon','desktop-computer'],'A voice helper turns your <b>sounds</b> into <b>words</b>. Then it looks for an <b>answer</b>. It can only answer things it has learned.','Inside a voice helper'),
+  CH('B. True or false? Circle.',[['The speaker hears you.',1],['The microphone hears you.',0],['AI turns sounds into words.',0],['A voice helper knows every answer.',1]],TF),
+  WR('C. Write a question you could ask a voice helper.',[L]));
+ mo(84,'Speak Clearly',
+  CN(['speech-balloon','turtle'],'To help a machine understand you: speak <b>slowly</b>, say <b>every word</b>, use your <b>normal voice</b> and make the room <b>quiet</b>.','Speaking tips'),
+  CP('B. Is it a good place to talk to a voice helper? Circle yes or no.',[['drum','next to a loud drum',1],['house','in a quiet room',0],['fire-engine','next to a fire engine',1],['open-book','in a quiet reading corner',0]],YN),
+  BK(['slowly','every','quiet']),
+  F('C. Use the words in the box.',['Speak {{slowly}}.','Say {{every}} word.','Make the room {{quiet}}.'],1));
+ mo(85,'Loud or Quiet?',
+  CN(['speaker-high-volume','speaker-low-volume'],'<b>Volume</b> means how loud a sound is. Turn the volume <b>up</b> to make it louder and <b>down</b> to make it quieter. Very loud sounds can hurt our ears.','Volume'),
+  CH('B. Up or down? Circle.',[['Dada is sleeping.',1],['You cannot hear the story.',0],['The baby cries at the noise.',1]],['turn it up','turn it down']),
+  WR('C. Write one loud sound and one quiet sound you heard today.',['loud: ______________ quiet: ______________']));
+ mo(86,'Volume Maths',
+  WP('B. More problems.',['The volume is on 10. Sana turns it down 3. Now it is on {{7}}.','The volume is on 2. It goes up 2, then up 2 again. Now it is on {{6}}.','A speaker plays 5 songs in the morning and 4 at night. It plays {{9}} songs.']),
+  CH('C. Circle the answer.',[['Volume 6, down 1. What is it now?',['5','7'],0],['Volume 4, up 4. What is it now?',['8','0'],0]]),
+  DR('D. Draw a volume bar with 5 bars. Colour 3 of them.',60));
+ mo(87,'Oops, Wrong Word!',
+  CN(['ear','thinking-face'],'Some words sound alike: <b>cat</b> and <b>hat</b>, <b>bee</b> and <b>tea</b>. A voice helper can mix them up. If it gets it wrong, say it again slowly.','Words that sound alike'),
+  CH('B. Which word could the machine mix up? Circle.',[['cat',['hat','dog'],0],['bee',['tea','cow'],0],['ball',['wall','sun'],0],['fish',['dish','tree'],0]]),
+  WR('C. Write two words that sound alike.',['______________ and ______________']));
+ mo(88,'Machines That Talk',
+  CN(['mobile-phone','speaker-high-volume'],'Talking machines help us every day. A map app tells drivers where to turn. A lift says the floor. A reading app reads stories to us.','Talking machines help'),
+  CP('B. Can it talk? Circle yes or no.',[['mobile-phone','a phone with a map app',0],['pencil','a pencil',1],['radio','a radio',0],['chair','a chair',1]],YN),
+  WR('C. Which talking machine helps your family most?',[L]));
+ mo(89,'Voice Manners',
+  CN(['red-heart','shield'],'Use voice helpers <b>politely</b> and <b>safely</b>. Ask a grown-up first. Never tell a machine your address, phone number or password.','Kind and safe'),
+  SO('B. Write each one in the right box.',['OK to say','keep private'],['Play a song.','my home address','What is a cloud?','my phone number','Tell me a joke.','my password'],[0,1,0,1,0,1]),
+  WR('C. Write one polite thing to say to a voice helper.',[L]));
+ mo(90,'My Talking Machine',
+  CN(['light-bulb','robot'],'Ideas: a plant pot that says "water me", a talking bus stop, a reading buddy, a talking clock for Dadi.','Ideas'),
+  CH('B. Check your machine. Circle yes or no.',[['It has a microphone to hear.',0],['It has a speaker to talk.',0],['It keeps private things safe.',0]],YN));
+ addPages(S,'Voices and speakers',[
+  pg('Voices Warm-up ★','Start here if this topic is new. Find a speaker at home together.','Know that a microphone hears and a speaker talks.',
+   CN(['microphone','speaker-high-volume'],'A <b>microphone</b> hears. A <b>speaker</b> talks. Some machines have both.','Hear and talk'),
+   CP('A. Hear or talk? Circle.',[['microphone','microphone',0],['speaker-high-volume','speaker',1],['ear','ear',0],['speech-balloon','speech bubble',1]],HT),
+   BK(['loud','quiet','clearly']),
+   F('B. Use the words in the box.',['A drum is {{loud}}.','A whisper is {{quiet}}.','Speak {{clearly}} to a machine.'],1),
+   DR('C. Draw a machine that talks.',110)),
+  pg('Voices Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about how voice helpers hear and answer.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A speaker has a real mouth.',1],['A voice helper can mishear words.',0],['Shouting helps a machine understand.',1],['A microphone takes sound in.',0],['We can tell a voice helper our password.',1]],TF),
+   CH('B. Which words could a voice helper mix up? Circle.',[['',['coat and boat','coat and tree'],0],['',['sun and moon','mouse and house'],1]]),
+   WR('C. Bilal asked for a train song. The speaker played rain sounds. What should he do?',[L,L]),
+   WP('D. Work it out.',['The volume is on 9. It goes down 2, then down 2 again. Now it is on {{5}}.','A voice helper answers 3 questions for each of 3 children. It answers {{9}} questions.'])),
+  pg('Topic Test: Voices (1)','A grown-up reads the instructions and marks the test out of 20.','Check talking machines and sounds.',
+   SC(20,10,16),
+   MA('1. Match. Write the letter in the box. (5 marks)',['microphone','speaker','map app','talking lift','reading app'],['hears your voice','lets a machine talk','says "turn left"','says the floor number','reads a story aloud']),
+   CP('2. Loud or quiet? Circle. (5 marks)',[['drum','drum',0],['speaker-low-volume','whisper',1],['fire-engine','fire engine',0],['muted-speaker','speaker on mute',1],['cloud-with-lightning','thunder',0]],LQ),
+   WR('Write the talking machine you like best. (no marks)',[L])),
+  pg('Topic Test: Voices (2)','Add up your marks from both pages.','Check the steps and voice manners.',
+   BK(['speak','hears','words','answers']),
+   F('3. Fill in the steps. (4 marks)',['You {{speak}}.','The microphone {{hears}} you.','AI turns sounds into {{words}}.','The speaker {{answers}}.'],1),
+   CH('4. Does it help the machine understand? Circle. (3 marks)',[['speak slowly',0],['shout',1],['turn off the TV',0]],['helps','does not help']),
+   CH('5. Is it OK to say to a voice helper? Circle yes or no. (3 marks)',[['Tell me a story.',0],['my home address',1],['What is a rainbow?',0]],YN),
+   HOW),
+  pg('Word Mat: Voices and Speakers','Keep this mat on your desk. Read the words together.','Know the words for machines that hear and talk.',
+   CN(['microphone','speaker-high-volume','ear'],'<b>microphone</b>: takes sound in · <b>speaker</b>: sends sound out · <b>voice helper</b>: a machine that hears and answers','Voice machines'),
+   CN(['speaker-high-volume','speaker-low-volume','muted-speaker'],'<b>volume</b>: how loud · turn it <b>up</b> · turn it <b>down</b> · <b>mute</b>: no sound','Volume'),
+   CY('How a voice helper works',[['speech-balloon','you speak'],['microphone','it hears'],['desktop-computer','it finds words'],['speaker-high-volume','it answers']]),
+   CN(['red-heart','shield'],'speak clearly · say please and thank you · ask a grown-up · keep private things private','Voice manners'),
+   BK(['microphone','speaker','voice','hear','talk','loud','quiet','volume','clearly','private']))]);
+
+ /* ---- Topic 10: Kind and fair ---- */
+ mo(91,'Kind and Fair',
+  CP('B. Fair or not fair? Circle.',[['soccer-ball','everyone plays football',0],['crying-face','one child is never picked',1],['handshake','we take turns to bat',0],['birthday-cake','one child eats all the cake',1]],FN),
+  WR('C. Write one way to be fair at school.',[L]));
+ mo(92,'Kind or Unkind?',
+  CN(['red-heart','smiling-face'],'Kind acts make others feel <b>happy</b> and <b>safe</b>. Unkind acts make others feel sad. We can be kind at home, at school and on screens.','Kind acts'),
+  CH('B. Kind or unkind? Circle.',[['sharing your colours',0],['pushing in the line',1],['saying sorry',0],['breaking a friend\'s toy on purpose',1]],KU),
+  WR('C. Write one kind thing you did this week.',[L]));
+ mo(93,'Fair Shares',
+  CN(['balance-scale','cookie'],'A <b>fair share</b> means everyone gets the <b>same</b>. To share fairly, give one each, again and again, until none are left.','Fair shares'),
+  WP('B. More fair shares.',['12 grapes are shared by 2 children. Each gets {{6}}.','9 marbles are shared by 3 children. Each gets {{3}}.','4 children share 8 stickers. Each gets {{2}}.']),
+  CH('C. Is it a fair share? Circle yes or no.',[['Ali has 3 sweets. Sana has 3 sweets.',0],['Ali has 5 sweets. Sana has 1 sweet.',1]],YN));
+ mo(94,'A Robot That Was Not Fair',
+  CN(['robot','child','older-person'],'AI learns from examples. If it learns from only <b>some</b> people, it may not work for <b>others</b>. Fair AI learns from young and old, boys and girls, and many languages.','Fair AI'),
+  CH('B. Will Robo be fair? Circle yes or no.',[['Robo learns from children and grown-ups.',0],['Robo learns only from grown-ups.',1],['Robo learns Urdu and English voices.',0]],YN),
+  WR('C. How can we make Robo fair?',[L]));
+ mo(95,'For Everyone',
+  CN(['child','older-person','ear'],'Good apps have big buttons for older people, read-aloud for children who cannot read yet, and words on screen for people who cannot hear well.','Apps for everyone'),
+  CH('B. Who does it help? Circle.',[['big letters on the screen',['people who cannot see well','nobody'],0],['words on the screen in a video',['people who cannot hear well','nobody'],0],['an app in Urdu and English',['more people','fewer people'],0]]),
+  WR('C. Write one way an app can help Dadi or Nana.',[L]));
+ mo(96,'Kind Words',
+  CN(['speech-balloon','red-heart'],'Kind words help everywhere: in class, at home and in messages. Before you send a message, ask: <b>Is it kind?</b> <b>Is it true?</b> Would I say it face to face?','Think before you send'),
+  BK(['Thank you','Sorry','Well done']),
+  F('B. Use the words in the box.',['{{Thank you}} for sharing.','{{Sorry}}, I bumped you.','{{Well done}} on your drawing!'],1),
+  WR('C. Change it to kind words: "Your hat is ugly."',[L]));
+ mo(97,'Taking Turns',
+  CN(['hourglass-done','handshake'],'Taking turns is fair. A <b>timer</b> helps everyone get the same time. When your turn ends, pass it on with a smile.','Turns'),
+  WP('B. Work it out.',['3 children have 5 minutes each. That is {{15}} minutes.','Sana has had 2 turns. Bilal has had 2 turns. Hina has had 1. {{Hina}} goes next.']),
+  WR('C. What can you do while you wait for your turn?',[L]));
+ mo(98,'Fair or Not Fair?',
+  CN(['balance-scale','thinking-face'],'To check if something is fair, ask: Does <b>everyone</b> get a turn? Does everyone get a <b>chance</b>? Is anyone <b>left out</b>?','Is it fair?'),
+  CP('B. Fair or not fair? Circle.',[['soccer-ball','Only boys may play football.',1],['open-book','Everyone can borrow a library book.',0],['laptop','Each child gets 10 minutes on the computer.',0],['crown','Only the tallest child can win a prize.',1]],FN),
+  WR('C. Make it fair: "Only tall children may go on the slide."',[L]));
+ mo(99,'What Would You Do?',
+  CN(['thinking-face','red-heart'],'When you are not sure what to do, think: How would <b>I</b> feel? What would a <b>kind</b> person do? Tell a grown-up if someone is hurt or upset.','Think first'),
+  CH('B. Circle the kind choice.',[['A friend drops her books.',['Help pick them up','Walk away'],0],['Your friend wins a game on the tablet.',['Say well done','Grab the tablet'],0],['Someone is left out of a game.',['Ask them to join','Leave them out'],0]]),
+  WR('C. Write what you would do if a friend was sad.',[L]));
+ mo(100,'My Kindness Promise',
+  CN(['red-heart','star'],'Small kind acts count: hold the door, share a crayon, say "you can go first", help clean up, smile at someone new.','Kind ideas'),
+  CH('B. Did you keep your promise today? Circle yes or no.',[['I took turns.',0],['I used kind words.',0]],YN));
+ addPages(S,'Kind and fair',[
+  pg('Kind and Fair Warm-up ★','Start here if this topic is new. Share something fairly together first.','Know what kind and fair mean.',
+   CN(['handshake','red-heart'],'<b>Kind</b> means caring how others feel. <b>Fair</b> means everyone gets a turn.','Kind and fair'),
+   CP('A. Kind or unkind? Circle.',[['handshake','helping',0],['crying-face','laughing at someone',1],['waving-hand','saying hello',0],['thumbs-up','saying well done',0]],KU),
+   BK(['turn','share','kind']),
+   F('B. Use the words in the box.',['Everyone gets a {{turn}}.','We {{share}} the toys.','Use {{kind}} words.'],1),
+   DR('C. Draw yourself sharing with a friend.',110)),
+  pg('Kind and Fair Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about fairness for people and for AI.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Fair means everyone gets a chance.',0],['AI that learns only from grown-ups is fair to children.',1],['Kind words matter on screens too.',0],['A fair share means one person gets more.',1],['A timer can help us take turns.',0]],TF),
+   CH('B. Is it fair? Circle.',[['10 sweets: Ali 5, Sana 5',FN,0],['8 sweets: Ali 6, Sana 2',FN,1],['A quiz app only in English for children who read Urdu',FN,1]]),
+   WR('C. A game lets only one child ever be the leader. Is that fair? How can we change it?',[L,L]),
+   WP('D. Work it out.',['15 stickers are shared by 3 children. Each gets {{5}}.','4 children have a 2 minute turn each. That is {{8}} minutes.'])),
+  pg('Topic Test: Kind and Fair (1)','A grown-up reads the instructions and marks the test out of 20.','Check kind acts and fair shares.',
+   SC(20,10,16),
+   CP('1. Kind or unkind? Circle. (5 marks)',[['handshake','helping a friend up',0],['speech-balloon','sending a mean message',1],['waving-hand','saying hello to a new child',0],['crying-face','laughing at a friend',1],['thumbs-up','sharing your snack',0]],KU),
+   WP('2. Fair shares. (5 marks)',['6 apples, 2 children. Each gets {{3}}.','10 crayons, 2 children. Each gets {{5}}.','9 sweets, 3 children. Each gets {{3}}.','4 balls, 4 children. Each gets {{1}}.','12 minutes, 2 children. Each gets {{6}} minutes.'])),
+  pg('Topic Test: Kind and Fair (2)','Add up your marks from both pages.','Check kind words and fair choices.',
+   SO('3. Kind words or unkind words? (4 marks)',['kind','unkind'],['Thank you','Go away!','Well done!','You are silly.'],[0,1,0,1]),
+   CH('4. Fair or not fair? Circle. (4 marks)',[['Every child gets a turn.',0],['A robot only helps girls.',1],['An app reads in many voices.',0],['Only one child may use the tablet.',1]],FN),
+   CH('5. Circle the kind choice. (2 marks)',[['A new child sits alone.',['Ask them to play','Do not look at them'],0],['Your turn on the tablet ends.',['Pass it on','Keep it'],0]]),
+   HOW),
+  pg('Word Mat: Kind and Fair','Keep this mat on your desk. Read the words together.','Know the words for kind and fair.',
+   CN(['red-heart','smiling-face'],'<b>kind</b>: caring how others feel · <b>unkind</b>: making others sad · <b>polite</b>: please, thank you, sorry','Kind'),
+   CN(['balance-scale','handshake'],'<b>fair</b>: everyone gets a turn and a chance · <b>share</b>: everyone gets the same · <b>left out</b>: not given a chance','Fair'),
+   CY('Taking turns',[['child','my turn'],['hourglass-done','timer rings'],['handshake','pass it on'],['smiling-face','your turn']]),
+   CN(['robot','child','older-person'],'Fair AI learns from <b>everyone</b>: young and old, boys and girls, many languages.','Fair AI'),
+   BK(['kind','fair','share','turn','timer','polite','sorry','thank you','left out','everyone']))]);
+
+ /* ---- Topic 11: Pictures and patterns ---- */
+ mo(101,'How AI Knows Pictures',
+  CH('B. True or false? Circle.',[['AI looks at shapes and colours.',0],['AI learns from just one picture.',1],['Stripes are a pattern.',0]],TF),
+  WR('C. Write one clue that helps you know a dog.',[L]));
+ mo(102,'Spot the Clues',
+  CN(['magnifying-glass-tilted-left','eye'],'A <b>clue</b> is a small part that helps us know what something is. Ears, tails, wings, stripes and spots are clues.','Clues'),
+  CP('B. Circle the clue that helps most.',[['giraffe','giraffe',0],['rabbit','rabbit',1],['bird','bird',2]],['long neck','long ears','wings']),
+  WR('C. Write two clues for a cow.',[L]));
+ mo(103,'Which Animal?',
+  CN(['magnifying-glass-tilted-left','thinking-face'],'Read <b>all</b> the clues before you choose. One clue can fit many animals. Two or three clues together tell us the answer.','Use all the clues'),
+  CH('B. More riddles. Circle.',[['It has a mane and it roars.',['lion','horse'],0],['It has a shell and moves slowly.',['snail','ant'],0],['It hops and has long ears.',['rabbit','cow'],0],['It is black and white and swims in icy seas.',['penguin','parrot'],0]]),
+  WR('C. Write a riddle about a cat. Use two clues.',[L,L]));
+ mo(104,'What Comes Next?',
+  CN(['star','crescent-moon'],'A <b>pattern</b> repeats again and again. Find the part that repeats. Then you can tell what comes next.','Repeating patterns'),
+  CH('B. What comes next? Circle.',[['1, 2, 1, 2, 1, ...',['2','3'],0],['circle, square, circle, square, ...',['circle','triangle'],0],['up, down, up, down, ...',['up','left'],0]]),
+  WR('C. Make your own pattern with two colours.',[L]));
+ mo(105,'Shapes in Pictures',
+  CN(['red-circle','yellow-square'],'A <b>circle</b> is round with no corners. A <b>triangle</b> has 3 sides and 3 corners. A <b>square</b> has 4 equal sides and 4 corners.','Shapes'),
+  BK(['3','4','0']),
+  F('B. How many corners? Use the numbers in the box.',['A triangle has {{3}} corners.','A square has {{4}} corners.','A circle has {{0}} corners.'],1),
+  WR('C. Write one round thing in your kitchen.',[L]));
+ mo(106,'Teach the Computer',
+  CN(['framed-picture','robot'],'To teach a computer well, show it <b>many</b> pictures that are <b>different</b>: big and small, many colours, near and far. Then it can spot new ones.','Teaching tip'),
+  CH('B. Which helps the computer learn better? Circle.',[['',['10 photos of one red apple','photos of red, green and yellow apples'],1],['',['cats sleeping, running and eating','one cat sleeping'],0]]),
+  WR('C. What photos would you show to teach a computer about dogs?',[L,L]));
+ mo(107,'Picture Maths',
+  WP('B. More picture maths.',['A photo has 4 birds. 2 fly away. {{2}} are left.','The app found 5 red cars and 5 blue cars. That is {{10}} cars.','Each photo shows 3 ducks. 2 photos show {{6}} ducks.']),
+  CH('C. Circle the answer.',[['3 cat photos and 3 dog photos',['6','9'],0],['8 photos. 2 are blurry. How many are clear?',['6','10'],0]]),
+  DR('D. Draw 2 photos with 2 stars in each. How many stars? ______',60));
+ mo(108,'Animal Patterns',
+  CN(['leopard','tiger'],'Patterns help animals <b>hide</b>. Stripes and spots make it hard to see a tiger in tall grass or a leopard in a tree. AI can learn these patterns too.','Patterns help animals'),
+  CP('B. Stripes or spots? Circle.',[['tiger','tiger',0],['leopard','leopard',1],['lady-beetle','ladybird',1]],['stripes','spots']),
+  WR('C. Write about a pattern you can see on your clothes.',[L]));
+ mo(109,'Wings or No Wings?',
+  CN(['bird','butterfly'],'<b>Wings</b> are a clue. Birds, butterflies and bees have wings. Some things with wings are not animals, like an aeroplane.','Wings are a clue'),
+  CP('B. Wings or no wings? Circle.',[['honeybee','bee',0],['dog','dog',1],['parrot','parrot',0],['snail','snail',1]],['wings','no wings']),
+  SO('C. Sort by legs.',['2 legs','4 legs'],['hen','goat','duck','horse'],[0,1,0,1]));
+ mo(110,'My Picture Pattern',
+  CN(['light-bulb','framed-picture'],'Ideas: sun, moon, sun, moon · apple, apple, banana · big ball, small ball · red, blue, green.','Pattern ideas'),
+  CH('B. Check your pattern. Circle yes or no.',[['My pattern repeats.',0],['Someone guessed what comes next.',0]],YN),
+  WR('C. Write your pattern in words.',[L,L]));
+ addPages(S,'Pictures and patterns',[
+  pg('Patterns Warm-up ★','Start here if this topic is new. Make a pattern with spoons and forks first.','Know shapes and simple patterns.',
+   CN(['sun','cloud'],'A <b>pattern</b> repeats: sun, cloud, sun, cloud. AI looks for patterns in pictures.','Patterns'),
+   CP('A. Which shape is it? Circle.',[['soccer-ball','ball',0],['yellow-square','tile',1],['coin','coin',0],['window','window',1]],['circle','square']),
+   BK(['sun','star','big']),
+   F('B. What comes next? Use the words in the box.',['sun, cloud, sun, cloud, {{sun}}','star, moon, star, moon, {{star}}','big, small, big, small, {{big}}'],1),
+   DR('C. Draw a cat. Show its whiskers.',110)),
+  pg('Patterns Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about clues and patterns.',
+   CH('A. Spot the mistake. True or false? Circle.',[['AI needs many different pictures to learn.',0],['A zebra has spots.',1],['A pattern repeats.',0],['AI that saw only yellow mangoes knows green ones.',1],['A triangle has 3 corners.',0]],TF),
+   CH('B. What comes next? Circle.',[['1, 2, 3, 1, 2, 3, 1, ...',['2','3'],0],['red, red, blue, red, red, ...',['blue','red'],0]]),
+   WR('C. Robo calls a zebra a horse. What clue should Robo learn?',[L,L]),
+   WP('D. Work it out.',['Each ladybird has 7 dots. 2 ladybirds have {{14}} dots.','A pattern goes star, moon. 3 stars and 3 moons make {{6}} pictures.'])),
+  pg('Topic Test: Pictures and Patterns (1)','A grown-up reads the instructions and marks the test out of 20.','Check clues and animal patterns.',
+   SC(20,10,16),
+   MA('1. Match the animal to its pattern. (5 marks)',['zebra','leopard','tiger','ladybird','giraffe'],['black and white stripes','dark spots','orange with black stripes','red with black dots','brown patches']),
+   CH('2. Read the clue. Circle the animal. (5 marks)',[['It has a long trunk.',['elephant','lion'],0],['It has fins and swims.',['fish','cat'],0],['It has a hard shell.',['turtle','dog'],0],['It has whiskers and says meow.',['cat','cow'],0],['It has feathers and a beak.',['parrot','goat'],0]]),
+   WR('Write your favourite animal pattern. (no marks)',[L])),
+  pg('Topic Test: Pictures and Patterns (2)','Add up your marks from both pages.','Check patterns, shapes and how AI learns.',
+   BK(['circle','star','banana','green']),
+   F('3. What comes next? (4 marks)',['circle, square, circle, square, {{circle}}','star, moon, star, moon, {{star}}','apple, banana, apple, banana, apple, {{banana}}','red, green, red, green, red, {{green}}'],1),
+   SO('4. Wings or no wings? (4 marks)',['wings','no wings'],['bee','cow','bird','fish'],[0,1,0,1]),
+   CH('5. True or false? Circle. (2 marks)',[['AI finds patterns in pictures.',0],['One photo is enough for AI to learn.',1]],TF),
+   HOW),
+  pg('Word Mat: Pictures and Patterns','Keep this mat on your desk. Read the words together.','Know the words for pictures and patterns.',
+   CN(['framed-picture','eye'],'<b>pattern</b>: something that repeats · <b>clue</b>: a small part that helps us know · <b>shape</b>: circle, triangle, square','Pictures and patterns'),
+   CN(['tiger','leopard','lady-beetle','giraffe'],'zebra: stripes · tiger: stripes · leopard: spots · ladybird: dots · giraffe: patches','Animal patterns'),
+   CY('How AI learns pictures',[['framed-picture','see many pictures'],['magnifying-glass-tilted-left','find clues'],['robot','make a guess'],['check-mark-button','check']]),
+   CN(['soccer-ball','pizza','window'],'circle: no corners · triangle: 3 corners · square: 4 corners','Shapes'),
+   BK(['pattern','clue','shape','circle','triangle','square','stripes','spots','repeat','picture']))]);
+
+ /* ---- Topic 12: Instructions for robots ---- */
+ mo(111,'Robots Need Instructions',
+  CH('B. True or false? Circle.',[['A robot can guess what we want.',1],['Steps must be in order.',0],['A wrong step gives a wrong result.',0]],TF),
+  WR('C. Write one instruction you could give a robot.',[L]));
+ mo(112,'Arrow Words',
+  CN(['up-arrow','right-arrow'],'Arrows are short <b>instructions</b>. Each arrow means <b>one step</b> that way. Two arrows the same way mean two steps.','Arrows are instructions'),
+  CH('B. Which way? Circle.',[['to go to the top',['up','down'],0],['to go to the left side',['left','right'],0],['to go to the bottom',['up','down'],1]]),
+  WP('C. Count the steps.',['right, right, down: {{3}} steps','up, up, up, left: {{4}} steps']));
+ mo(113,'Help Robo Get There',
+  WR('Write the steps from Start to the battery.',['______________________________']));
+ mo(114,'Steps in Order',
+  CN(['memo','check-mark-button'],'<b>Order</b> matters. If the robot puts the toy in before it opens the box, it will not work. Use <b>first</b>, <b>next</b>, <b>then</b>, <b>last</b>.','Order matters'),
+  BK(['First','Next','Then','Last']),
+  F('B. Brushing teeth. Use the words in the box.',['{{First}}, wet the brush.','{{Next}}, put on toothpaste.','{{Then}}, brush your teeth.','{{Last}}, rinse your mouth.'],1),
+  WR('C. Write the steps for washing your hands.',['1. ______________ 2. ______________ 3. ______________']));
+ mo(115,'Clear or Not Clear?',
+  CN(['thinking-face','check-mark-button'],'A <b>clear</b> instruction says <b>what</b> to do and <b>how much</b>: "Move forward 2 steps." "Go somewhere" is not clear.','Clear instructions'),
+  BK(['3','left','red']),
+  F('B. Make it clear. Use the words in the box.',['Move forward {{3}} steps.','Turn {{left}}.','Pick up the {{red}} cup.'],1),
+  WR('C. Make it clear: "Go over there."',[L]));
+ mo(116,'Silly Robot',
+  CN(['robot','bread'],'A robot does not fill gaps. Every small step must be written: open, pick up, put down, close.','No missing steps'),
+  CH('B. Which step is missing? Circle.',[['Put on shoes. ___ Walk outside.',['Open the door','Eat lunch'],0],['Get a cup. ___ Drink the milk.',['Pour the milk','Sing a song'],0]]),
+  WR('C. Write the missing step: "Get paper. ______. Show your drawing."',[L]),
+  DR('D. Draw the robot doing the missing step.',50));
+ mo(117,'Robot Maths',
+  WP('B. More robot maths.',['Robo moves 4 steps up and 4 steps down. It moves {{8}} steps.','Robo has 10 blocks. It stacks 6. {{4}} are left.','Repeat 2 steps 3 times. That is {{6}} steps.']),
+  CH('C. Circle the answer.',[['2 steps, then 5 steps',['7','3'],0],['9 steps forward, then 3 back. How far from the start?',['6','12'],0]]),
+  DR('D. Draw Robo moving 3 steps right on a line.',60));
+ mo(118,'Instruction Words',
+  CN(['memo','robot'],'<b>forward</b>: go ahead · <b>back</b>: go behind · <b>turn</b>: face a new way · <b>stop</b>: stand still · <b>repeat</b>: do it again','Robot words'),
+  CH('B. Which word? Circle.',[['to do it again',['repeat','stop'],0],['to stand still',['forward','stop'],1],['to go ahead',['forward','back'],0]]),
+  WR('C. Write an instruction with the word "repeat".',[L]));
+ mo(119,'Be the Robot',
+  CY('B. One game round',[['child','give a step'],['robot','robot moves'],['eyes','check'],['thinking-face','fix if wrong']]),
+  WR('C. Write the steps you gave your robot.',[L,L]));
+ mo(120,'My Robot Steps',
+  CN(['light-bulb','robot'],'Ideas: from your bed to the door · from the gate to the class · a robot that brings a book · a robot that waters a plant.','Path ideas'),
+  CH('B. Check your steps. Circle yes or no.',[['Each step is clear.',0],['The steps are in order.',0],['No step is missing.',0]],YN),
+  WR('C. Which step was the hardest to write?',[L]));
+ addPages(S,'Instructions for robots',[
+  pg('Instructions Warm-up ★','Start here if this topic is new. Play "Be the robot" first.','Know that a robot follows steps.',
+   CN(['robot','memo'],'A robot follows <b>instructions</b>, one <b>step</b> at a time.','Instructions'),
+   BK(['up','down','left','right']),
+   FP('A. Look at the arrow. Write where it points.',[['up-arrow','{{up}}'],['down-arrow','{{down}}'],['left-arrow','{{left}}'],['right-arrow','{{right}}']],2),
+   CH('B. Is it a clear step? Circle yes or no.',[['Move 2 steps forward.',0],['Do stuff.',1],['Turn right.',0]],YN),
+   DR('C. Draw a robot and an arrow to show where it goes.',90)),
+  pg('Instructions Challenge ★★★','Read each question on your own first. A grown-up can help.','Find and fix mistakes in robot steps.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A robot can guess a missing step.',1],['Steps must be in the right order.',0],['"Turn left" is a clear step.',0],['"Be clever" is a clear step.',1],['We fix the steps when the robot goes wrong.',0]],TF),
+   CH('B. Find the bug. Which step is wrong? Circle.',[['The door is 2 steps ahead. Steps: forward, forward, back.',['the first step','the last step'],1],['Make tea: boil water, drink the tea, pour the water.',['drink the tea is too early','boil water is wrong'],0]]),
+   WR('C. Robo walked into the wall. How would you fix the steps?',[L,L]),
+   WP('D. Work it out.',['Repeat "forward 2" 4 times. Robo moves {{8}} steps.','Robo needs 10 steps. It has done 7. It needs {{3}} more.'])),
+  pg('Topic Test: Instructions (1)','A grown-up reads the instructions and marks the test out of 20.','Check arrows and robot words.',
+   SC(20,10,16),
+   CH('1. Which way does it point? Circle. (4 marks)',[['↑',['up','down'],0],['→',['left','right'],1],['↓',['up','down'],1],['←',['left','right'],0]]),
+   MA('2. Match the word to what the robot does. (5 marks)',['forward','stop','turn','repeat','pick up'],['goes ahead','stands still','faces a new way','does it again','lifts something']),
+   CH('3. Clear or not clear? Circle. (3 marks)',[['Move forward 2 steps.',0],['Go somewhere.',1],['Pick up the blue ball.',0]],CL)),
+  pg('Topic Test: Instructions (2)','Add up your marks from both pages.','Check order and how robots follow steps.',
+   BK(['First','Next','Then','Last']),
+   F('4. Put the steps in order. (4 marks)',['{{First}}, open the box.','{{Next}}, pick up the toy.','{{Then}}, put the toy in.','{{Last}}, close the box.'],1),
+   CH('5. True or false? Circle. (4 marks)',[['A robot follows steps exactly.',0],['A robot fills in missing steps.',1],['Order does not matter.',1],['If a step is wrong, we fix it.',0]],TF),
+   WR('Write one instruction for a robot in your home. (no marks)',[L]),
+   DR('Draw your robot. (no marks)',45),
+   HOW),
+  pg('Word Mat: Instructions for Robots','Keep this mat on your desk. Read the words together.','Know the words for robot instructions.',
+   CN(['robot','memo'],'<b>instruction</b>: tells a robot what to do · <b>step</b>: one small part · <b>order</b>: which step comes first','Instructions'),
+   CN(['up-arrow','down-arrow','left-arrow','right-arrow'],'up · down · left · right · forward · back · turn · stop · repeat','Robot words'),
+   CY('Plan, test, fix',[['memo','write steps'],['robot','robot tries'],['eyes','watch'],['hammer','fix']]),
+   CN(['check-mark-button','thinking-face'],'Good steps are <b>clear</b>, in <b>order</b>, with <b>no missing</b> steps.','Good steps'),
+   BK(['instruction','step','order','first','next','last','forward','turn','stop','repeat']))]);
+ mo(194,'Topic Test: Good Questions (2)',WR('Write one question you will ask at home today. (no marks)',[L]),CH('Is it a question? Circle yes or no. (no marks)',[['Can birds sing?',0],['Birds can sing.',1]],YN));
+});

@@ -307,79 +307,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p149 0.31 Build a prompt plan / Fix the Prompt
 - p150 0.43 Build a prompt plan / My Prompt Plan
 
-## g1-ai (71 pages)
-- p81 0.45 Voices and speakers / Machines That Hear and Talk
-- p82 0.30 Voices and speakers / Hear or Talk?
-- p83 0.40 Voices and speakers / How a Voice Helper Works
-- p84 0.25 Voices and speakers / Speak Clearly
-- p85 0.37 Voices and speakers / Loud or Quiet?
-- p86 0.39 Voices and speakers / Volume Maths
-- p87 0.33 Voices and speakers / Oops, Wrong Word!
-- p88 0.30 Voices and speakers / Machines That Talk
-- p89 0.25 Voices and speakers / Voice Manners
-- p90 0.39 Voices and speakers / My Talking Machine
-- p91 0.40 Kind and fair / Kind and Fair
-- p92 0.37 Kind and fair / Kind or Unkind?
-- p93 0.32 Kind and fair / Fair Shares
-- p94 0.36 Kind and fair / A Robot That Was Not Fair
-- p95 0.32 Kind and fair / For Everyone
-- p96 0.30 Kind and fair / Kind Words
-- p97 0.40 Kind and fair / Taking Turns
-- p98 0.25 Kind and fair / Fair or Not Fair?
-- p99 0.35 Kind and fair / What Would You Do?
-- p100 0.43 Kind and fair / My Kindness Promise
-- p101 0.46 Pictures and patterns / How AI Knows Pictures
-- p102 0.40 Pictures and patterns / Spot the Clues
-- p103 0.25 Pictures and patterns / Which Animal?
-- p104 0.38 Pictures and patterns / What Comes Next?
-- p105 0.37 Pictures and patterns / Shapes in Pictures
-- p106 0.27 Pictures and patterns / Teach the Computer
-- p107 0.35 Pictures and patterns / Picture Maths
-- p108 0.30 Pictures and patterns / Animal Patterns
-- p109 0.26 Pictures and patterns / Wings or No Wings?
-- p110 0.33 Pictures and patterns / My Picture Pattern
-- p111 0.49 Instructions for robots / Robots Need Instructions
-- p112 0.29 Instructions for robots / Arrow Words
-- p113 0.66 Instructions for robots / Help Robo Get There
-- p114 0.40 Instructions for robots / Steps in Order
-- p115 0.30 Instructions for robots / Clear or Not Clear?
-- p116 0.30 Instructions for robots / Silly Robot
-- p117 0.32 Instructions for robots / Robot Maths
-- p118 0.30 Instructions for robots / Instruction Words
-- p119 0.43 Instructions for robots / Be the Robot
-- p120 0.37 Instructions for robots / My Robot Steps
-- p121 0.49 Learning from mistakes / Mistakes Help Us Learn
-- p122 0.37 Learning from mistakes / Right or Wrong?
-- p123 0.35 Learning from mistakes / Fix Robo's Guess
-- p124 0.25 Learning from mistakes / Try, Check, Fix
-- p125 0.25 Learning from mistakes / Good Ways to Feel
-- p126 0.30 Learning from mistakes / Robo Learns
-- p127 0.39 Learning from mistakes / Mistake Maths
-- p128 0.30 Learning from mistakes / Helpful Words
-- p129 0.43 Learning from mistakes / Checking Matters
-- p130 0.38 Learning from mistakes / My Mistake Story
-- p131 0.49 AI and animals / AI Helps Animals
-- p132 0.32 AI and animals / Name the Animal
-- p133 0.37 AI and animals / Where Does It Live?
-- p134 0.40 AI and animals / How the Camera Helps
-- p135 0.33 AI and animals / Listening to Birds
-- p136 0.31 AI and animals / Smart Collars
-- p137 0.35 AI and animals / Animal Maths
-- p138 0.30 AI and animals / Kind to Animals
-- p139 0.43 AI and animals / People Still Care
-- p140 0.37 AI and animals / My Animal Helper
-- p141 0.49 My AI rules / Rules Keep Us Safe
-- p142 0.40 My AI rules / Rule Pictures
-- p143 0.30 My AI rules / Follow the Rule?
-- p144 0.40 My AI rules / What I Do
-- p145 0.34 My AI rules / Private or OK to Share?
-- p146 0.30 My AI rules / Robo Gets It Wrong
-- p147 0.42 My AI rules / Rule Maths
-- p148 0.20 My AI rules / Good Words for Machines
-- p149 0.31 My AI rules / Rule Words
-- p150 0.37 My AI rules / My AI Rules Poster
-- p194 0.63 Good questions / Topic Test: Good Questions (2)
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -475,6 +402,38 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p28 0.20 Kindness to animals / Kind or Unkind?
 - p29 0.15 Kindness to animals / Caring for Plants
 - p30 0.09 Kindness to animals / Bird Water Pot
+
+## g1-ai (30 pages)
+- p121 0.49 Learning from mistakes / Mistakes Help Us Learn
+- p122 0.37 Learning from mistakes / Right or Wrong?
+- p123 0.35 Learning from mistakes / Fix Robo's Guess
+- p124 0.25 Learning from mistakes / Try, Check, Fix
+- p125 0.25 Learning from mistakes / Good Ways to Feel
+- p126 0.30 Learning from mistakes / Robo Learns
+- p127 0.39 Learning from mistakes / Mistake Maths
+- p128 0.30 Learning from mistakes / Helpful Words
+- p129 0.43 Learning from mistakes / Checking Matters
+- p130 0.38 Learning from mistakes / My Mistake Story
+- p131 0.49 AI and animals / AI Helps Animals
+- p132 0.32 AI and animals / Name the Animal
+- p133 0.37 AI and animals / Where Does It Live?
+- p134 0.40 AI and animals / How the Camera Helps
+- p135 0.33 AI and animals / Listening to Birds
+- p136 0.31 AI and animals / Smart Collars
+- p137 0.35 AI and animals / Animal Maths
+- p138 0.30 AI and animals / Kind to Animals
+- p139 0.43 AI and animals / People Still Care
+- p140 0.37 AI and animals / My Animal Helper
+- p141 0.49 My AI rules / Rules Keep Us Safe
+- p142 0.40 My AI rules / Rule Pictures
+- p143 0.30 My AI rules / Follow the Rule?
+- p144 0.40 My AI rules / What I Do
+- p145 0.34 My AI rules / Private or OK to Share?
+- p146 0.30 My AI rules / Robo Gets It Wrong
+- p147 0.42 My AI rules / Rule Maths
+- p148 0.20 My AI rules / Good Words for Machines
+- p149 0.31 My AI rules / Rule Words
+- p150 0.37 My AI rules / My AI Rules Poster
 
 ## english (29 pages)
 - p1 0.56 Alphabet / Missing Letters

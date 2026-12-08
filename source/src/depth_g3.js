@@ -7047,3 +7047,283 @@ DEPTH.push(({addPages})=>{const S='g3-ai';
    CN(['shield'],'grown-up nearby · keep private things private · check facts · do your own work','Chat safely'),
    BK(['chatbot','prompt','training','predict','pattern','next word','made-up','check','safe','person']))]);
 });
+
+/* D130: Grade 3 AI topics 5 to 8 (Data and bias; Image recognition; AI and creativity; Deepfakes and fake news).
+   Old pages p41 to p80 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now and one thing to practise.',['I can ______________________________.','I will practise ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const FB=['fair data','biased data'],EH=['easy','tricky'],FN=['fair','not fair'],FO=['fact','opinion'],LC=['likely true','check it'];
+
+ /* ---- Topic 5: Data and bias ---- */
+ mo(41,'What Is Data?',
+  CH('B. True or false? Circle.',[['A photo can be data.',0],['AI can learn without any data.',1],['If data leaves people out, the AI may not work for them.',0],['Bias means the data is fair for everyone.',1],['The sound of your voice can be data.',0]],TF),
+  WR('C. Write two kinds of data your school collects.',[L,L]));
+ mo(42,'Kinds of Data',
+  CN(['bar-chart','camera','microphone'],'AI uses different kinds of data for different jobs. A <b>weather app</b> learns from <b>numbers</b> (temperature, rain). A <b>photo app</b> learns from <b>pictures</b>. A <b>voice helper</b> learns from <b>sounds</b>. A <b>chatbot</b> learns from <b>words</b>.','Data for each job'),
+  CH('B. What kind of data does it use? Circle.',[['a weather app that guesses rain',0],['an app that finds your cat in photos',1],['a speaker that knows your voice',2]],['numbers','pictures','sounds']),
+  WR('C. A farm app checks if wheat is healthy. What data would it need?',[L]));
+ mo(43,'The Fruit Robot',
+  CN(['balance-scale','basket'],'Data is <b>balanced</b> when it has enough examples of <b>every</b> kind of thing. The fruit robot needs photos of red apples, green apples, bananas, mangoes and more, from the front, the side and in different light.','Balanced data'),
+  CH('B. Will this help the fruit robot? Circle yes or no.',[['adding 50 photos of mangoes',0],['adding 500 more photos of red apples',1],['adding photos of green and yellow apples',0],['taking away all the banana photos',1]],YN));
+ mo(44,'Fair Data or Not?',
+  CN(['busts-in-silhouette','check-mark-button'],'Fair data <b>includes everyone</b> the AI will help: all ages, boys and girls, every province, cities and villages, every season. Biased data comes from only <b>one kind</b> of person, place or time.','What makes data fair'),
+  WR('B. Choose two biased data sets above. Write how to make each one fair.',[L,L]),
+  CH('C. Fair data or biased data? Circle.',[['Bird songs recorded only in the morning',1],['Bus timings from every route in the city',0]],FB));
+ mo(45,'Make a Tally',
+  CN(['pencil','bar-chart'],'In a tally, draw <b>one line</b> for each answer. The fifth line goes <b>across</b> the first four to make a gate. Then count in fives: 5, 10, 15 and add the lines left over.','How to tally'),
+  NO('Another survey asked: Which fruit do you like best? Answers: mango, apple, mango, banana, mango, apple, mango, orange, banana, mango, apple, mango.'),
+  F('B. Count the answers.',['mango: {{6}}','apple: {{3}}','banana: {{2}}','orange: {{1}}','children: {{12}}','mango beat apple by: {{3}}'],3));
+ mo(46,'Who Was Left Out?',
+  CN(['magnifying-glass-tilted-left','busts-in-silhouette'],'To find bias, ask: <b>Who will use this AI?</b> Then ask: <b>Were all of them in the data?</b> Anyone missing from the data may find that the AI does not work well for them.','Two detective questions'),
+  CH('B. Who might be left out? Circle.',[['A size app learned only from grown-ups\' feet.',['children','grown-ups'],0],['A weather app learned only from summer days.',['winter','summer'],0],['A face app was tested only in bright light.',['photos taken in dim light','photos taken in sunshine'],0]]),
+  WR('C. A spelling app learned only from typed words. Who might it not help?',[L]));
+ mo(47,'Data Words',
+  BK(['data','survey','tally','bias','fair']),
+  F('B. Use the words in the box.',['Our class did a {{survey}} about favourite sports.','We made a {{tally}} to count the answers.','The answers we collected are called {{data}}.','The data only had boys, so it had {{bias}}.','We asked girls too, so now it is {{fair}}.'],1),
+  WR('C. Use the word "bias" in your own sentence.',[L]));
+ mo(48,'Fix the Data',
+  CN(['hammer','clipboard'],'An app could not read children\'s writing. <b>1.</b> The team looked at the data: only adults\' writing. <b>2.</b> They asked who was missing: children. <b>3.</b> They collected writing from many children. <b>4.</b> They tested it again with children of all ages.','How a team fixed it'),
+  CH('B. What should the team do next? Circle.',[['The data has no village roads.',['collect village roads','give up'],0],['They added the missing data.',['test it again','delete the app'],0],['It still gets children wrong.',['add more children\'s data','say it is fine'],0]]),
+  WR('C. A voice app does not understand Pashto speakers. Write the four steps to fix it.',[L,L]));
+ mo(49,'Data Problems',
+  CN(['balance-scale','input-numbers'],'To make a data set fair, we often want <b>about the same number</b> of each group. If one group has 80 examples and another has 20, the second group needs <b>60 more</b>.','Making it equal'),
+  WP('B. More problems.',['A photo set has 70 cats and 30 dogs. It needs {{40}} more dogs to be equal.','A survey asked 15 girls and 15 boys. It asked {{30}} children.','A test used 60 photos. 1 in every 6 was taken at night. {{10}} were night photos.']));
+ mo(50,'My Fair Survey',
+  CN(['clipboard','check-mark-button'],'A fair survey: ask a <b>clear</b> question, ask <b>many different</b> people (not just your best friends), ask everyone the <b>same</b> question, and <b>count</b> carefully with a tally.','Fair survey tips'),
+  CH('B. Is it a fair way to do the survey? Circle yes or no.',[['Asking only your three best friends',1],['Asking every child in the class',0],['Asking the same question to everyone',0],['Changing the answers you do not like',1]],YN));
+ addPages(S,'Data and bias',[
+  pg('Data and Bias Warm-up ★','Start here if this topic is new. Do a quick family survey together.','Know what data is and what makes it fair.',
+   CN(['bar-chart','camera','microphone'],'<b>Data</b> is information: numbers, words, pictures and sounds. AI <b>learns</b> from data. <b>Fair</b> data has everyone in it.','Data'),
+   FP('A. Fill in.',[['input-numbers','test marks are {{numbers}}'],['camera','photos are {{pictures}}'],['microphone','voice notes are {{sounds}}'],['open-book','a story is {{words}}']],2),
+   BK(['data','learns','fair','tally']),
+   F('B. Use the words in the box.',['Information is called {{data}}.','AI {{learns}} from data.','Data with everyone in it is {{fair}}.','We count answers with a {{tally}}.'],2),
+   CH('C. Fair or not fair? Circle.',[['asking children from every class',0],['asking only your best friend',1]],FN),
+   DR('D. Draw a tally of 7.',70)),
+  pg('Data and Bias Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about bias and fixing data.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Kashif says: "More data is always fair data."',1],['Laiba says: "If children are missing from the data, the AI may not work for them."',0],['Faraz says: "A survey of only my friends tells me what the whole school likes."',1],['Mahira says: "We should test AI with all kinds of people."',0]],YN),
+   NO('A shoe-size app learned from 400 feet: 360 grown-ups and 40 children.'),
+   WP('B. Work it out.',['There were {{320}} more grown-ups than children.','To be equal, it needs {{320}} more children\'s feet.','{{9}} out of every 10 feet were grown-ups\'.']),
+   WR('C. Why might the app give children the wrong shoe size? How would you fix it?',[L,L])),
+  pg('Topic Test: Data and Bias (1)','A grown-up reads the instructions and marks the test out of 24.','Check data words and fair data.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. Write the letter in the box. (5 marks)',['data','survey','tally','bias','fair'],['information we collect','asking many people one question','marks used to count','a lopsided picture that leaves some out','works well for everyone']),
+   CH('2. Fair data or biased data? Circle. (4 marks)',[['voices from every province',0],['photos taken only in summer',1],['handwriting from all ages',0],['recipes from one city only',1]],FB),
+   NO('Tally: cricket |||| | &nbsp; football ||| &nbsp; hockey ||'),
+   F('3. Read the tally. (3 marks)',['cricket: {{5}}','football: {{3}}','hockey: {{2}}'],3)),
+  pg('Topic Test: Data and Bias (2)','Add up your marks from both pages.','Check how bias happens and how to fix it.',
+   CH('4. True or false? Circle. (4 marks)',[['AI learns from data.',0],['Bias can make AI unfair.',0],['A survey of one person is fair.',1],['We never need to test AI again.',1]],TF),
+   WP('5. Solve. (4 marks)',['A data set has 50 apples and 20 mangoes. It needs {{30}} more mangoes to be equal.','A survey asked 3 classes of 10 children. It asked {{30}} children.']),
+   WR('6. A voice helper does not understand children. Why? How can we fix it? (4 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Data and Bias','Keep this mat on your desk. Read the words together.','Know the words for data and bias.',
+   CN(['bar-chart','clipboard'],'<b>data</b>: information we collect · <b>survey</b>: asking many people one question · <b>tally</b>: lines to count · <b>bias</b>: a lopsided picture that leaves some out · <b>fair</b>: works for everyone · <b>balanced</b>: enough of every kind','Words'),
+   CN(['input-numbers','camera','microphone','speech-balloon'],'numbers · pictures · sounds · words','Kinds of data'),
+   CY('Fix biased data',[['magnifying-glass-tilted-left','look'],['red-question-mark','who is missing?'],['clipboard','collect more'],['check-mark-button','test again']]),
+   CN(['pencil'],'|||| = 4 &nbsp; the fifth line goes across to make 5. Count in fives.','Tally'),
+   BK(['data','survey','tally','bias','fair','balanced','missing','collect','test','include']))]);
+
+ /* ---- Topic 6: Image recognition ---- */
+ mo(51,'How AI Sees Pictures',
+  CH('B. True or false? Circle.',[['AI learns from labelled photos.',0],['AI sees a picture the way people do.',1],['Features help AI tell a cat from a dog.',0],['AI is always right about pictures.',1]],TF),
+  WR('C. Write two features that help you know a picture shows a bird.',[L]));
+ mo(52,'Spot the Features',
+  CN(['magnifying-glass-tilted-left','tiger'],'A <b>feature</b> is a clue in a picture. Some features help us tell <b>similar</b> things apart. A tiger and a lion are both big cats, but a tiger has <b>stripes</b> and a lion has a <b>mane</b>.','Features that tell things apart'),
+  CH('B. Which feature tells them apart? Circle.',[['a horse and a zebra',['stripes','four legs'],0],['a camel and a horse',['a hump','a tail'],0],['a duck and a chicken',['webbed feet','two eyes'],0],['an orange and a lemon',['round','colour'],1]]),
+  WR('C. Write a feature that tells a cow from a goat.',[L]));
+ mo(53,'Teach the Computer',
+  CN(['label','gear','check-mark-button'],'We <b>train</b> the AI with some labelled photos. Then we <b>test</b> it with <b>new</b> photos it has never seen. If it gets them right, it has really learned the features and not just remembered the photos.','Train, then test'),
+  CH('B. True or false? Circle.',[['We test with photos the AI has never seen.',0],['Wrong labels help the AI learn.',1],['More varied photos help the AI learn better.',0]],TF),
+  WR('C. Why should test photos be new photos?',[L]));
+ mo(54,'Where Is It Used?',
+  CN(['sheaf-of-rice','x-ray','automobile'],'Image recognition helps in many places. <b>Farmers</b> photograph leaves to find disease. <b>Doctors</b> use it to look at X-rays. <b>Cars</b> spot road signs. <b>Phones</b> sort your photos.','Image AI at work'),
+  CP('B. Who does it help? Circle.',[['x-ray','finds places on an X-ray to look at again',0],['leaf-fluttering-in-wind','spots a sick leaf',1],['vertical-traffic-light','reads a red traffic light',2]],['doctors','farmers','drivers']),
+  WR('C. Write one more place image recognition could help.',[L]));
+ mo(55,'Tricky Pictures',
+  CN(['camera','warning'],'Pictures are tricky for AI when they are <b>blurry</b>, <b>dark</b>, taken from a <b>strange angle</b>, <b>hidden</b> behind something, or <b>very different</b> from the training photos.','What makes it tricky'),
+  CH('B. Easy or tricky? Circle.',[['a goat seen from the top of a roof',1],['a clear photo of a bicycle',0]],EH),
+  WR('C. Write two ways to take a photo that is easy for AI.',[L,L]));
+ mo(56,'Pixel Grid',
+  CN(['framed-picture','input-numbers'],'Colour pictures use numbers too. Each pixel has three numbers: how much <b>red</b>, <b>green</b> and <b>blue</b> light it has. Mixing them makes every colour on your screen.','Colour pixels'),
+  NO('A new grid: Row 1 is 1 0 0 1. Row 2 is 0 1 1 0. Row 3 is 1 0 0 1. (1 = black, 0 = white)'),
+  WP('B. Read the new grid.',['Each row has {{2}} black pixels.','The grid has {{6}} black pixels.']));
+ mo(57,'Image Maths',
+  WP('B. More problems.',['A camera takes 5 photos a second. In 8 seconds it takes {{40}} photos.','An AI sorted 72 photos into 8 equal folders. Each folder has {{9}} photos.','A photo is 20 pixels wide and 5 pixels tall. It has {{100}} pixels.','An AI tested 50 photos and got 46 right. It got {{4}} wrong.']),
+  WR('C. Write your own image maths problem.',[L,L]));
+ mo(58,'When AI Gets It Wrong',
+  CN(['warning','magnifying-glass-tilted-left'],'Sometimes AI learns the <b>wrong clue</b>. If every boat photo has water, AI may decide "water means boat". Fix: show it in <b>many places</b>.','The wrong clue'),
+  CH('B. What wrong clue did the AI learn? Circle.',[['It calls every blue sky a "plane".',['sky means plane','wings mean plane'],0],['It calls a brown dog in the desert a "camel".',['sand means camel','a hump means camel'],0]]),
+  WR('C. How would you fix the plane mistake?',[L]));
+ mo(59,'Faces Are Private',
+  CN(['locked-with-key','camera'],'Your face is <b>private data</b>, like a password. Some apps can find a person from a face. Always <b>ask</b> before you take or share a photo of someone, and do not post photos that show your school, home or uniform.','Your face is private'),
+  CH('B. OK or ask first? Circle.',[['photographing a flower in the park',0],['filming your cousin for a video online',1],['taking a selfie with your own phone',0]],['OK','ask first']),
+  WR('C. Your friend wants to post a photo of you in your school uniform. What will you say?',[L,L]));
+ mo(60,'Be the Image AI',
+  CN(['robot','eye'],'Play the image AI game: one person says <b>one feature</b> at a time. The other guesses the object. The fewer features you need, the better your features were!','Feature game'),
+  F('B. Guess the object from its features.',['long neck, spots, very tall: {{giraffe}}','black and white, eats bamboo, likes to climb: {{panda}}','eight legs, spins a web: {{spider}}','yellow, curved, has a peel: {{banana}}'],1),
+  WR('C. Write three features for an object. Ask a friend to guess.',[L]));
+ addPages(S,'Image recognition',[
+  pg('Image Recognition Warm-up ★','Start here if this topic is new. Play "guess from one feature" together.','Know that AI recognises pictures from features.',
+   CN(['camera','cat-face','robot'],'AI looks at many <b>labelled</b> photos. It learns <b>features</b>, like whiskers for a cat. Then it can <b>guess</b> what is in a new photo.','Seeing with AI'),
+   FP('A. Write a feature.',[['elephant','an elephant has a {{trunk}}'],['butterfly','a butterfly has {{wings}}'],['camel','a camel has a {{hump}}'],['tiger','a tiger has {{stripes}}']],2),
+   BK(['photos','label','features','test']),
+   F('B. Use the words in the box.',['Collect many {{photos}}.','{{label}} each photo.','The AI learns the {{features}}.','{{test}} it with new photos.'],2),
+   CH('C. Easy or tricky for AI? Circle.',[['a clear photo of a dog',0],['a very blurry photo',1]],EH)),
+  pg('Image Recognition Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about features, pixels and mistakes.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Shahzaib says: "A cat and a dog both have four legs, so legs are a good feature to tell them apart."',1],['Hafsa says: "We test the AI with new photos."',0],['Umair says: "Background can trick an AI."',0],['Rabia says: "A photo 8 pixels wide and 8 tall has 16 pixels."',1]],YN),
+   WP('B. Work it out.',['A photo is 8 pixels wide and 8 pixels tall. It has {{64}} pixels.','An AI got 3 wrong out of every 20. In 100 photos it got {{15}} wrong.']),
+   WR('C. An AI learned "cow" only from photos of cows in fields. It sees a cow on a beach. What might happen and why?',[L,L]),
+   WR('D. Which is a better feature for spotting a zebra: "four legs" or "black and white stripes"? Why?',[L])),
+  pg('Topic Test: Image Recognition (1)','A grown-up reads the instructions and marks the test out of 24.','Check features and how image AI is trained.',
+   SC(24,12,20),
+   MA('1. Match. Write the letter in the box. (4 marks)',['pixel','feature','label','test'],['a tiny square of colour','a clue like whiskers','a name on a photo','try it with new photos']),
+   F('2. Number the training steps 1 to 4. (4 marks)',['Test with new photos. {{4}}','Collect many photos. {{1}}','The AI learns features. {{3}}','Label each photo. {{2}}'],1),
+   CH('3. Easy or tricky for AI? Circle. (4 marks)',[['a clear apple on a plate',0],['a cat hidden behind a sofa',1],['a dark photo at night',1],['a close-up of a cow',0]],EH)),
+  pg('Topic Test: Image Recognition (2)','Add up your marks from both pages.','Check uses, pixels and privacy.',
+   CH('4. Who does it help? Circle. (3 marks)',[['checks X-rays',0],['finds sick leaves',1],['reads traffic lights',2]],['doctors','farmers','drivers']),
+   WP('5. Solve. (3 marks)',['A photo is 10 pixels wide and 6 tall. It has {{60}} pixels.','Row 1 is 1 1 0 1. It has {{3}} black pixels.','An AI looked at 40 cats and 40 dogs. That is {{80}} photos.']),
+   CH('6. OK or ask first? Circle. (2 marks)',[['posting a photo of a friend',1],['photographing a tree',0]],['OK','ask first']),
+   WR('7. Why might an AI call a white rock on grass a "sheep"? How would you fix it? (4 marks)',[L]),
+   HOW),
+  pg('Word Mat: Image Recognition','Keep this mat on your desk. Read the words together.','Know the words for how AI recognises pictures.',
+   CN(['framed-picture','magnifying-glass-tilted-left'],'<b>pixel</b>: a tiny square of colour · <b>feature</b>: a clue in a picture · <b>label</b>: the name on a photo · <b>train</b>: learn from labelled photos · <b>test</b>: try with new photos · <b>image recognition</b>: AI that says what is in a picture','Words'),
+   CY('Teach the computer',[['camera','collect'],['label','label'],['gear','learn'],['check-mark-button','test']]),
+   CN(['warning'],'blurry · dark · strange angle · hidden · very different from training photos','Tricky pictures'),
+   CN(['locked-with-key'],'Your face is private data. Ask before you take or share a photo of someone.','Faces'),
+   BK(['pixel','feature','label','train','test','photo','camera','blurry','private','recognise']))]);
+
+ /* ---- Topic 7: AI and creativity ---- */
+ mo(61,'Can AI Be Creative?',
+  CH('B. True or false? Circle.',[['AI learned from art made by people.',0],['AI has its own memories of home.',1],['AI can give us ideas.',0],['Only AI can make good art.',1]],TF),
+  WR('C. What can you put into your art that AI cannot?',[L]));
+ mo(62,'Who Made It?',
+  CN(['writing-hand','robot','handshake'],'Giving <b>credit</b> means saying who made something or helped. If AI helped you, say so: "I wrote this poem. AI helped me check the spelling." Honest credit is part of being a good creator.','Give credit'),
+  F('B. Finish the credit line.',['Bilal drew a picture. AI gave him the idea. "Idea from {{AI}}, drawing by Bilal."','Sana wrote a song. Her brother played the drum. "Words by Sana, drum by her {{brother}}."'],1),
+  WR('C. Write a credit line for something you made with help.',[L,L]));
+ mo(63,'Creative Tools',
+  CN(['paintbrush','laptop'],'People have always used tools to create: <b>brushes</b>, <b>pencils</b>, <b>cameras</b> and <b>instruments</b>. A computer and AI are newer tools. The <b>person</b> still chooses the idea and makes the decisions.','Old and new tools'),
+  CH('B. Which tool would you use? Circle.',[['to make a beat for a song',['drum','crayon'],0],['to take a photo of a sunset',['camera','paintbrush'],0],['to sketch a quick plan',['pencil','drum'],0],['to colour a poster',['crayon','camera'],0]]),
+  WR('C. Which tool do you like best? Why?',[L]));
+ mo(64,'Using AI Fairly',
+  CN(['balance-scale','writing-hand'],'Use AI fairly: <b>do your own work</b>, use AI for <b>ideas</b> or <b>checking</b>, <b>say</b> when AI helped, and <b>never copy</b> another artist\'s work.','Fair rules'),
+  CH('B. Fair or not fair? Circle.',[['asking AI for a list of rhyming words, then writing your poem',0],['entering an AI picture in a drawing competition as your own',1]],FN),
+  WR('C. Your teacher asks, "Did you use AI?" You did, for ideas. What will you say?',[L,L]));
+ mo(65,'From Idea to Art',
+  CN(['light-bulb','memo','paintbrush'],'Example: Huma wanted to paint the night sky. <b>Idea:</b> stars over her village. <b>Plan:</b> she asked AI which colours look good at night. <b>Make:</b> she painted it herself. <b>Share:</b> she said, "AI helped me choose colours."','One example'),
+  WR('B. Plan your own artwork with the four steps.',['Idea: ______________________________________','Plan: ______________________________________','Make: ______________________________________','Share: _____________________________________']));
+ mo(66,'Creative Words',
+  BK(['original','copy','inspire','credit','remix']),
+  F('B. Use the words in the box.',['My poem is {{original}}, I made it myself.','Do not {{copy}} someone else\'s drawing.','Truck art can {{inspire}} my painting.','I give {{credit}} to the AI that helped me.','We mixed two songs to make a {{remix}}.'],1),
+  WR('C. Use the word "original" in your own sentence.',[L]));
+ mo(67,'Poem Patterns',
+  CN(['musical-notes','writing-hand'],'Words <b>rhyme</b> when they end with the same sound: cat and hat, rain and train. Poets also use <b>patterns</b>, like the same number of lines in each verse. AI copies these patterns from poems people wrote.','Rhyme and pattern'),
+  F('B. Write a word that rhymes.',['moon: {{spoon}}','tree: {{bee}}','cake: {{lake}}','night: {{kite}}'],2),
+  WR('C. Write two lines of your own that rhyme.',[L,L]));
+ mo(68,'Art Maths',
+  CN(['artist-palette','input-numbers'],'Artists use maths all the time: counting tiles in a pattern, sharing paint equally, measuring paper and repeating shapes.','Maths in art'),
+  WP('B. More problems.',['A mosaic has 7 rows of 8 tiles. It has {{56}} tiles.','36 crayons are shared by 4 children. Each gets {{9}} crayons.','A truck art border repeats 3 flowers and 2 birds. In 5 repeats there are {{15}} flowers.','An AI made 30 pictures. Zara kept 1 in every 5. She kept {{6}}.']));
+ mo(69,'Why People Create',
+  CN(['red-heart','artist-palette'],'People create to <b>remember</b>, to share <b>feelings</b>, to tell <b>stories</b>, to celebrate their <b>culture</b> and to have <b>fun</b>. These reasons come from real lives, which is what makes human art special.','Reasons to create'),
+  CH('B. Why did they create it? Circle.',[['Ammi stitched a quilt from her children\'s old clothes.',['to remember','to sell fast'],0],['The class made a mural of Pakistan\'s provinces.',['to celebrate their country','by accident'],0],['Taimur made up a funny song about his cat.',['to have fun','for homework only'],0]]));
+ mo(70,'My Creative Plan',
+  CN(['check-mark-button','memo'],'Before you start: <b>Is the idea mine?</b> Will I <b>make it myself</b>? If AI helps, will I <b>say so</b>? Am I <b>copying</b> anyone? Will I be <b>proud</b> of it?','Creator\'s checklist'),
+  CH('B. Is it a good creative plan? Circle yes or no.',[['I will ask AI for colour ideas and paint it myself.',0],['I will print an AI picture and sign my name.',1],['I will say that AI checked my spelling.',0]],YN),
+  WR('C. Which question on the checklist matters most to you? Why?',[L]));
+ addPages(S,'AI and creativity',[
+  pg('AI and Creativity Warm-up ★','Start here if this topic is new. Make a quick drawing together.','Know that people create and AI can help.',
+   CN(['artist-palette','robot'],'People make art with <b>feelings</b> and <b>ideas</b>. AI can help with ideas, but <b>you</b> make it your own.','Creating'),
+   FP('A. Write the tool.',[['paintbrush','paint with a {{paintbrush}}'],['pencil','draw with a {{pencil}}'],['camera','take a photo with a {{camera}}'],['drum','make music with a {{drum}}']],2),
+   BK(['own','ideas','say','copy']),
+   F('B. Use the words in the box.',['Make your {{own}} art.','AI can give you {{ideas}}.','{{say}} when AI helped you.','Do not {{copy}} other people\'s work.'],2),
+   CH('C. Fair or not fair? Circle.',[['saying "AI helped me"',0],['handing in an AI poem as yours',1]],FN)),
+  pg('AI and Creativity Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about fair use and what makes art human.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Areeba says: "AI art came from nowhere."',1],['Musa says: "AI learned patterns from people\'s work."',0],['Kinza says: "Using AI for ideas is fine if I say so."',0],['Waleed says: "If AI made it in 2 seconds, it is better art."',1]],YN),
+   WR('B. A competition says "Your own drawing only". Huzaifa used AI to make his picture. Is that fair? What should he do?',[L,L]),
+   WP('C. Work it out.',['An AI makes a picture in 4 seconds. An artist takes 3 days. In 1 minute the AI makes {{15}} pictures.','A poem has 3 verses of 4 lines and 2 lines rhyme in each verse. There are {{6}} rhyming lines.']),
+   WR('D. Write one thing a person can put into a painting that an AI cannot. Explain why.',[L,L])),
+  pg('Topic Test: AI and Creativity (1)','A grown-up reads the instructions and marks the test out of 24.','Check creative words and who made it.',
+   SC(24,12,20),
+   MA('1. Match. Write the letter in the box. (5 marks)',['original','copy','inspire','credit','remix'],['new and made by you','the same as someone else\'s','give someone an idea','say who made it or helped','mix old parts into something new']),
+   CH('2. Who made it? Circle. (4 marks)',[['a picture Nani painted of her garden',0],['a picture an app made from words',1],['a story Ali wrote after AI gave him an idea',2],['a song a class wrote together',0]],['a person','AI','both']),
+   F('3. Write a rhyming word. (3 marks)',['sun: {{fun}}','boat: {{coat}}','star: {{car}}'],3)),
+  pg('Topic Test: AI and Creativity (2)','Add up your marks from both pages.','Check using AI fairly and why people create.',
+   CH('4. Fair or not fair? Circle. (4 marks)',[['using AI to check spelling',0],['selling a copy of a famous painting',1],['saying "AI gave me ideas"',0],['handing in AI homework as your own',1]],FN),
+   WP('5. Solve. (4 marks)',['A mosaic has 6 rows of 5 tiles. It has {{30}} tiles.','An app made 3 pictures for each of 4 prompts. It made {{12}} pictures.']),
+   WR('6. Write two reasons people create art. Give an example of each. (4 marks)',[L,L,L]),
+   HOW),
+  pg('Word Mat: AI and Creativity','Keep this mat on your desk. Read the words together.','Know the words for creating with and without AI.',
+   CN(['artist-palette','writing-hand'],'<b>original</b>: new, made by you · <b>copy</b>: the same as someone else\'s · <b>inspire</b>: give an idea · <b>credit</b>: say who made or helped · <b>remix</b>: mix old parts into something new · <b>rhyme</b>: same end sound','Words'),
+   CY('From idea to art',[['light-bulb','idea'],['memo','plan'],['paintbrush','make'],['clapping-hands','share']]),
+   CN(['balance-scale'],'do your own work · use AI for ideas or checking · say when AI helped · never copy','Use AI fairly'),
+   CN(['red-heart'],'to remember · to share feelings · to tell stories · to celebrate culture · for fun','Why people create'),
+   BK(['create','original','copy','credit','inspire','remix','idea','tool','rhyme','honest']))]);
+
+ /* ---- Topic 8: Deepfakes and fake news ---- */
+ mo(71,'Real or Fake?',
+  CH('B. True or false? Circle.',[['A deepfake can copy a person\'s voice.',0],['If a video looks real, it must be real.',1],['Fake news can spread very fast.',0],['We should check before we share.',0]],TF),
+  WR('C. In your own words, what is a deepfake?',[L]));
+ mo(72,'Clues to Spot a Fake',
+  CN(['detective','magnifying-glass-tilted-left'],'Look closely for clues: <b>blurry</b> edges round a face, eyes that <b>blink oddly</b>, a voice that sounds <b>flat</b>, <b>shadows</b> going the wrong way, strange <b>hands</b>, and <b>jumbled</b> writing on signs.','Fake clues'),
+  CH('B. Clue of a fake or looks fine? Circle.',[['The shadow goes one way and the person\'s shadow goes the other.',0],['The story is on the school\'s own website.',1],['The voice sounds like a robot reading.',0],['A shop sign has letters that make no words.',0]],['clue of a fake','looks fine']));
+ mo(73,'The STOP Steps',
+  CN(['stop-sign','thinking-face'],'Example: Saba got a message: "Free laptops for all children! Click this link." She <b>stopped</b>. She <b>thought</b> about the source: an unknown number. She <b>checked</b> the news: nothing. She <b>paused</b> and asked Abbu. It was a trick.','STOP in action'),
+  WR('B. A post says: "Tomorrow is a holiday for all schools!" Use the STOP steps. Write what you would do at each step.',['Stop: ______________________________________','Think: _____________________________________','Other places: ______________________________','Pause: _____________________________________']));
+ mo(74,'Is It Believable?',
+  CN(['red-question-mark','newspaper'],'Ask: <b>Could this really happen?</b> Does it use <b>ALL CAPITALS</b> or many !!!? Does it say <b>"share now"</b>? Is there a <b>trusted source</b>? Silly or scary headlines are made to make us share without thinking.','Is it believable?'),
+  CH('B. Likely true or check it? Circle.',[['Pakistan plays a cricket match this week',0],['DRINK THIS JUICE AND NEVER GET ILL!!!',1],['Talking cat becomes school head teacher',1],['Fog expected on the motorway this winter',0]],LC),
+  WR('C. Write one headline that is likely true and one you would check.',[L,L]));
+ mo(75,'Detective Words',
+  BK(['source','fact','opinion','rumour','trusted']),
+  F('B. Use the words in the box.',['A newspaper is the {{source}} of the story.','"Lahore is in Punjab" is a {{fact}}.','"Lahore is the best city" is an {{opinion}}.','A story passed on with no proof is a {{rumour}}.','My textbook is a {{trusted}} source.'],1),
+  WR('C. Name a trusted source in your home or school.',[L]));
+ mo(76,'Fact or Opinion?',
+  CN(['check-mark-button','thought-balloon'],'A <b>fact</b> can be checked and proved true. An <b>opinion</b> is what someone thinks or feels. Clue words for opinions: <b>best</b>, <b>worst</b>, <b>I think</b>, <b>boring</b>, <b>beautiful</b>.','Fact or opinion'),
+  CH('B. Fact or opinion? Circle.',[['Pakistan became a country in 1947.',0],['Maths is the most boring subject.',1],['The Badshahi Mosque is in Lahore.',0],['Mangoes taste better than apples.',1]],FO),
+  WR('C. Write one fact and one opinion about your school.',['Fact: ______________________________________','Opinion: ___________________________________']));
+ mo(77,'How Fast It Spreads',
+  CN(['link','mobile-phone'],'If every person shares with <b>2</b> people, the number <b>doubles</b> each time: 1, 2, 4, 8, 16, 32. After only ten rounds, more than a thousand people have it. That is why one stop can make a big difference.','Doubling'),
+  WP('B. More problems.',['After 16, the next numbers are {{32}} and {{64}}.','A fake video had 500 views. A day later it had 4 times as many. It had {{2000}} views.']));
+ mo(78,'Who Is Hurt?',
+  CN(['pensive-face','busts-in-silhouette'],'Fake news can hurt <b>people</b> (their name and feelings), <b>shops</b> (people stop buying), and <b>everyone</b> (people get scared or stop trusting real news).','Fake news hurts'),
+  CH('B. Who is hurt? Circle.',[['A fake post says a cricketer was rude.',['the cricketer','the weather'],0],['A rumour says a school\'s water is dirty.',['the school families','a cat'],0],['A fake video says a storm is coming. It is not.',['people who get scared','nobody'],0]]),
+  WR('C. How can you help someone hurt by a fake story?',[L]));
+ mo(79,'What Would You Do?',
+  CH('B. More choices. Circle the best choice.',[['A video of a lion walking on a busy road in Lahore.',['Check the news first','Share it fast'],0],['A cousin forwards "Send to 10 people or bad luck!"',['Delete it and do not forward','Send it to 10 people'],0],['Your friend shares a fake photo by mistake.',['Kindly tell them it is fake','Laugh at them'],0]]),
+  WR('C. Write what you would say to a friend who shared a fake post.',[L,L]));
+ mo(80,'My Detective Badge',
+  CN(['detective','sports-medal'],'A good detective: <b>stops</b> before sharing, <b>looks</b> for clues, <b>checks</b> the source, <b>asks</b> a grown-up, and is <b>kind</b> to people who were fooled.','Detective rules'),
+  CH('B. Would a good detective do it? Circle yes or no.',[['Check a story in two trusted places',0],['Share a shocking video right away',1],['Ask a grown-up when unsure',0]],YN));
+ addPages(S,'Deepfakes and fake news',[
+  pg('Deepfakes Warm-up ★','Start here if this topic is new. Look at a silly headline together.','Know what a fake is and what to do.',
+   CN(['detective','mobile-phone'],'A <b>deepfake</b> is a fake video, photo or voice made by AI. <b>Fake news</b> is a made-up story. Before you share: <b>stop</b> and <b>check</b>.','Spot a fake'),
+   BK(['fake','stop','check','ask']),
+   F('A. Use the words in the box.',['A made-up story is {{fake}} news.','{{stop}} before you share.','{{check}} a trusted source.','{{ask}} a grown-up.'],2),
+   CH('B. Likely true or check it? Circle.',[['A dog drives a bus',1],['Rain in Lahore today',0],['A cat speaks English on TV',1]],LC),
+   CH('C. Fact or opinion? Circle.',[['Karachi is by the sea.',0],['Pink is the best colour.',1]],FO),
+   DR('D. Draw a detective with a magnifying glass.',70)),
+  pg('Deepfakes Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about fakes, facts and spreading.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Danish says: "It is on the internet, so it is true."',1],['Alina says: "An opinion can be checked and proved."',1],['Rayyan says: "A voice can be faked by AI."',0],['Fiza says: "Not sharing a fake helps stop it."',0]],YN),
+   WP('B. Work it out.',['A rumour doubles every hour: 1, 2, 4, ... After 6 hours, {{64}} people have it.','A fake post reached 120 people. 1 in every 4 shared it. {{30}} people shared it.']),
+   WR('C. A video shows a famous singer saying she will visit your school. How could you find out if it is real?',[L,L]),
+   WR('D. Write a kind message to a friend who believed a fake story.',[L])),
+  pg('Topic Test: Deepfakes and Fake News (1)','A grown-up reads the instructions and marks the test out of 24.','Check detective words and fake clues.',
+   SC(24,12,20),
+   MA('1. Match. Write the letter in the box. (5 marks)',['deepfake','source','fact','opinion','rumour'],['a fake video or voice made by AI','where information came from','can be checked and proved','what someone thinks','a story passed on with no proof']),
+   CH('2. Clue of a fake or looks fine? Circle. (4 marks)',[['lips do not match the words',0],['on a trusted news website',1],['"SHARE NOW!!!"',0],['six fingers on one hand',0]],['clue of a fake','looks fine']),
+   CH('3. Fact or opinion? Circle. (3 marks)',[['K2 is in Pakistan.',0],['Hockey is boring.',1],['Water freezes at 0 degrees Celsius.',0]],FO)),
+  pg('Topic Test: Deepfakes and Fake News (2)','Add up your marks from both pages.','Check the STOP steps and why fakes hurt.',
+   BK(['Stop','source','other','Pause']),
+   F('4. Finish the STOP steps. (4 marks)',['{{Stop}} and do not share yet.','Think: what is the {{source}}?','Check {{other}} trusted places.','{{Pause}} and ask a grown-up.'],1),
+   WP('5. Solve. (4 marks)',['1 person shares with 2, then each shares with 2 more. In the second round {{4}} people get it.','A fake video had 300 views, then 3 times as many. It had {{900}} views.']),
+   WR('6. Who can fake news hurt? Write two ways. (4 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Deepfakes and Fake News','Keep this mat next to the computer. Read the words together.','Know the words for spotting fakes.',
+   CN(['detective','rolled-up-newspaper'],'<b>deepfake</b>: a fake video, photo or voice made by AI · <b>fake news</b>: a made-up story shared as true · <b>source</b>: where it came from · <b>rumour</b>: passed on with no proof · <b>trusted</b>: we can rely on it','Words'),
+   CN(['check-mark-button','thought-balloon'],'<b>fact</b>: can be checked · <b>opinion</b>: what someone thinks (best, worst, I think)','Fact or opinion'),
+   CY('STOP before you share',[['stop-sign','Stop'],['thinking-face','Think: source?'],['newspaper','Other places'],['speaking-head','Pause and ask']]),
+   CN(['magnifying-glass-tilted-left'],'blurry face edges · odd blinking · flat voice · wrong shadows · strange hands · jumbled writing · "SHARE NOW!!!"','Fake clues'),
+   BK(['deepfake','fake news','source','fact','opinion','rumour','trusted','check','share','spread']))]);
+});

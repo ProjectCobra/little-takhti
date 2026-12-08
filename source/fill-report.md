@@ -2,47 +2,7 @@
 
 Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content depth). Pages under target, by subject:
 
-## g3-ai (110 pages)
-- p41 0.46 Data and bias / What Is Data?
-- p42 0.29 Data and bias / Kinds of Data
-- p43 0.41 Data and bias / The Fruit Robot
-- p44 0.39 Data and bias / Fair Data or Not?
-- p45 0.38 Data and bias / Make a Tally
-- p46 0.39 Data and bias / Who Was Left Out?
-- p47 0.33 Data and bias / Data Words
-- p48 0.26 Data and bias / Fix the Data
-- p49 0.39 Data and bias / Data Problems
-- p50 0.36 Data and bias / My Fair Survey
-- p51 0.51 Image recognition / How AI Sees Pictures
-- p52 0.35 Image recognition / Spot the Features
-- p53 0.40 Image recognition / Teach the Computer
-- p54 0.31 Image recognition / Where Is It Used?
-- p55 0.33 Image recognition / Tricky Pictures
-- p56 0.41 Image recognition / Pixel Grid
-- p57 0.35 Image recognition / Image Maths
-- p58 0.30 Image recognition / When AI Gets It Wrong
-- p59 0.25 Image recognition / Faces Are Private
-- p60 0.34 Image recognition / Be the Image AI
-- p61 0.51 AI and creativity / Can AI Be Creative?
-- p62 0.34 AI and creativity / Who Made It?
-- p63 0.38 AI and creativity / Creative Tools
-- p64 0.31 AI and creativity / Using AI Fairly
-- p65 0.40 AI and creativity / From Idea to Art
-- p66 0.31 AI and creativity / Creative Words
-- p67 0.26 AI and creativity / Poem Patterns
-- p68 0.35 AI and creativity / Art Maths
-- p69 0.41 AI and creativity / Why People Create
-- p70 0.35 AI and creativity / My Creative Plan
-- p71 0.51 Deepfakes and fake news / Real or Fake?
-- p72 0.39 Deepfakes and fake news / Clues to Spot a Fake
-- p73 0.40 Deepfakes and fake news / The STOP Steps
-- p74 0.25 Deepfakes and fake news / Is It Believable?
-- p75 0.31 Deepfakes and fake news / Detective Words
-- p76 0.25 Deepfakes and fake news / Fact or Opinion?
-- p77 0.42 Deepfakes and fake news / How Fast It Spreads
-- p78 0.41 Deepfakes and fake news / Who Is Hurt?
-- p79 0.31 Deepfakes and fake news / What Would You Do?
-- p80 0.38 Deepfakes and fake news / My Detective Badge
+## g3-ai (70 pages)
 - p81 0.51 AI and jobs / AI at Work
 - p82 0.40 AI and jobs / People at Work
 - p83 0.30 AI and jobs / Who Is Better At It?

@@ -7605,3 +7605,209 @@ DEPTH.push(({addPages})=>{const S='g3-ai';
    CN(['puzzle-piece'],'If the player comes near, then run away. If the player is stuck, then give a hint.','If-then rules'),
    BK(['game','opponent','character','level','strategy','reward','score','fair','streak','break']))]);
 });
+
+/* D132: Grade 3 AI topics 13 to 15 (Ethics: who decides?; AI and the environment; Build a prompt plan).
+   Old pages p121 to p150 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now and one thing to practise.',['I can ______________________________.','I will practise ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const AD=['agree','disagree'],HH=['helps','harms'],SP=['safe to type','keep private'],GN=['good idea','not a good idea'];
+
+ /* ---- Topic 13: Ethics: who decides? ---- */
+ mo(121,'What Is Ethics?',
+  CH('B. True or false? Circle.',[['AI chooses its own rules.',1],['Governments can make laws about AI.',0],['Ethics means thinking about what is right and fair.',0],['The people who use AI also make choices.',0],['Only robots decide how AI is used.',1]],TF),
+  WR('C. Write your own "Should" question about AI.',['Should ______________________________________?']));
+ mo(122,'Who Decides?',
+  CN(['classical-building','technologist','house'],'<b>Engineers</b> decide what the AI is built and trained to do. The <b>government</b> makes laws everyone must follow. <b>Schools</b> and <b>families</b> make rules for their own place. <b>You</b> decide how you use it and whether you check what it says.','Many people decide'),
+  CH('B. Who decides? Circle.',[['a law that apps must keep children\'s data safe',['the government','a child'],0],['whether a robot vacuum can map the house',['engineers','a teacher'],0],['how long you may use the tablet at home',['parents','engineers'],0],['whether to check a chatbot\'s answer in a book',['you','the government'],0]]));
+ mo(123,'Five Good Rules',
+  CH('B. Which value does it show? Circle.',[['A chatbot says "I am a computer program."',['honest','fair'],0],['A school app locks children\'s marks with a password.',['private','safe'],0],['A robot lawnmower stops when a child comes near.',['safe','honest'],0],['A reading app works in Urdu, English and Sindhi.',['fair','private'],0],['A doctor checks what the AI suggests.',['people in charge','private'],0]]),
+  WR('C. Which of the five rules is most important to you? Why?',[L,L]));
+ mo(124,'Which Rule Is Broken?',
+  CN(['balance-scale','person'],'<b>fair</b>: works for everyone · <b>private</b>: keeps data safe · <b>safe</b>: cannot hurt · <b>honest</b>: tells the truth · <b>people in charge</b>: a person can stop it','The five values'),
+  CH('B. More cases. Circle the rule that is broken.',[['A shop camera keeps every face for ever.',['private','honest'],0],['A voice app only understands grown-ups.',['fair','safe'],0],['A drone has no way to be switched off.',['people in charge','private'],0]]),
+  WR('C. Choose one case. How would you fix it?',[L,L]));
+ mo(125,'Thinking It Through',
+  CN(['robot','old-woman'],'Should a robot remind Nani to take her medicine? <b>Good</b>: she never forgets. <b>Bad</b>: it could break. <b>Decide</b>: yes, and the family still checks.','Worked example'),
+  WR('B. Should a robot read stories to Grade 1 children?',['Good: ________________________________________','Bad: _________________________________________','I decide: ____________________________________']));
+ mo(126,'The School Camera',
+  CH('B. True or false? Circle.',[['The camera would save time.',0],['The camera never makes mistakes.',1],['The photos would stay only in the school.',1],['Parents should be asked before deciding.',0]],TF),
+  WR('C. Should the school use the camera? Give one reason.',[L,L]));
+ mo(127,'Survey Maths',
+  CN(['bar-chart','input-numbers'],'To find how many said <b>no</b>, take away: 50 asked, 32 said yes, so 50 − 32 = <b>18</b> said no. To find <b>half</b>, share by 2: half of 36 is <b>18</b>.','Survey sums'),
+  WP('B. More problems.',['200 people were asked about robot taxis. 135 said yes. {{65}} said no.','Half of 64 children want a robot library helper. That is {{32}} children.','A quarter of 48 parents said "not sure". That is {{12}} parents.']),
+  WR('C. Write a survey question about AI to ask your class.',[L]));
+ mo(128,'Agree or Disagree?',
+  CN(['speech-balloon','thumbs-up','thumbs-down'],'Give your view with a reason: "I <b>agree</b> because ..." or "I <b>disagree</b> because ...". Listen to others. You may <b>change your mind</b> when you hear a good reason.','Giving reasons'),
+  CH('B. More statements. Circle.',[['Chatbots should tell children to ask a grown-up about big worries.',0],['Apps should share your location with anyone who asks.',1],['A robot toy should have an off switch.',0]],AD),
+  WR('C. Choose one statement. Write your reason.',['I agree / disagree because _____________________________','____________________________________________________']));
+ mo(129,'Ethics Words',
+  CH('B. Which word fits? Circle.',[['Ammi says yes before the school puts my photo online.',['consent','law'],0],['My diary has a lock.',['privacy','ethics'],0],['The company must fix the mistake its app made.',['responsible','consent'],0],['The government says apps must protect children.',['law','privacy'],0]]),
+  WR('C. Use the word "privacy" in your own sentence.',[L]),
+  WR('D. Use the word "consent" in your own sentence.',[L]));
+ mo(130,'My AI Rules',
+  CN(['memo','check-mark-button'],'Good rules are <b>short</b>, <b>clear</b> and <b>fair</b>. Examples: An AI must say it is an AI. A person checks big decisions. Children\'s photos stay private.','Example rules'),
+  CH('B. Is it a good rule? Circle yes or no.',[['AI must always tell the truth about being a machine.',0],['AI can do anything it likes.',1],['People can switch AI off if it goes wrong.',0]],YN));
+ addPages(S,'Ethics: who decides?',[
+  pg('Ethics Warm-up ★','Start here if this topic is new. Talk about fair and unfair together.','Know that people decide how AI is used.',
+   CN(['balance-scale','busts-in-silhouette'],'<b>Ethics</b> means thinking about what is <b>right</b> and <b>fair</b>. <b>People</b> decide the rules for AI. Good AI is <b>fair</b>, <b>safe</b>, <b>honest</b> and <b>private</b>.','Ethics'),
+   BK(['fair','safe','honest','private']),
+   FP('A. Write the value.',[['balance-scale','the same for everyone: {{fair}}'],['shield','cannot hurt you: {{safe}}'],['check-mark-button','tells the truth: {{honest}}'],['locked','kept secret: {{private}}']],2),
+   CH('B. Who decides the rules for AI? Circle.',[['people',['yes','no'],0],['the robot by itself',['yes','no'],1]]),
+   CH('C. Fair or unfair? Circle.',[['an app that works for every child',0],['a game that never lets girls win',1],['a robot that waits its turn',0],['a toy that only speaks to grown-ups',1]],['fair','unfair'])),
+  pg('Ethics Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about fair, safe and honest AI.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Faizan says: "If an app is clever, it is always fair."',1],['Hira says: "A person should check big AI decisions."',0],['Danish says: "Ethics questions have only one right answer."',1],['Maryam says: "A chatbot should say it is a chatbot."',0]],YN),
+   WP('B. Work it out.',['180 parents voted on a homework app. 2 in every 3 said yes. {{120}} said yes and {{60}} said no.','A class of 36 split into groups of 4 to debate. There were {{9}} groups.']),
+   WR('C. A toy robot records everything children say and sends it to a company. Which values does it break? What should change?',[L,L,L]),
+   WR('D. Write one question you would ask before letting AI choose class monitors.',[L])),
+  pg('Topic Test: Ethics (1)','A grown-up reads the instructions and marks the test out of 24.','Check ethics words and who decides.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. Write the letter in the box. (5 marks)',['ethics','privacy','consent','law','responsible'],['thinking about right and wrong','keeping your information safe','saying yes before your data is used','a rule made by the government','must answer for a decision']),
+   CH('2. Who decides? Circle. (4 marks)',[['laws for the whole country',['the government','a robot'],0],['what the AI is trained to do',['engineers','the AI itself'],0],['tablet time at home',['parents','the app'],0],['whether to check an answer',['you','the chatbot'],0]]),
+   CH('3. Which rule is broken? Circle. (3 marks)',[['A game app sells children\'s names.',['private','safe'],0],['A chatbot says it is a real girl.',['honest','fair'],0],['A face app does not work on dark skin.',['fair','private'],0]])),
+  pg('Topic Test: Ethics (2)','Add up your marks from both pages.','Check reasons, survey maths and your own views.',
+   CH('4. Agree or disagree? Circle. (4 marks)',[['A person should be able to stop a robot.',0],['Apps may share children\'s photos with strangers.',1],['AI should be fair to every family.',0],['AI should make every choice for us.',1]],AD),
+   WP('5. Solve. (4 marks)',['90 children were asked. 54 said yes. {{36}} said no.','Half of 70 teachers use an AI helper. That is {{35}} teachers.']),
+   WR('6. Should an AI decide who wins a school art prize? Give your view and two reasons. (4 marks)',[L,L,L]),
+   HOW),
+  pg('Word Mat: Ethics','Keep this mat on your desk. Read the words together.','Know the words for AI ethics.',
+   CN(['balance-scale','books'],'<b>ethics</b>: thinking about right and wrong · <b>privacy</b>: keeping information safe · <b>consent</b>: saying yes first · <b>law</b>: a government rule · <b>responsible</b>: must answer for it · <b>value</b>: something important to us','Words'),
+   CN(['balance-scale','locked','shield','check-mark-button','person'],'fair · private · safe · honest · people in charge','Five good rules'),
+   CN(['classical-building','technologist','house','school'],'government: laws · engineers: how it is built · families and schools: their rules · you: how you use it','Who decides?'),
+   CY('Thinking it through',[['red-question-mark','problem'],['busts-in-silhouette','who?'],['thumbs-up','good'],['thumbs-down','bad'],['balance-scale','decide']]),
+   BK(['ethics','fair','private','safe','honest','consent','law','responsible','agree','disagree']))]);
+
+ /* ---- Topic 14: AI and the environment ---- */
+ mo(131,'AI for the Planet',
+  CH('B. True or false? Circle.',[['AI can spot forest fires in satellite pictures.',0],['AI uses no electricity.',1],['Data centres use water to keep computers cool.',0],['AI can help predict floods.',0],],TF),
+  WR('C. Write one way AI helps the planet and one way it can harm it.',['Helps: _______________________________________','Harms: _______________________________________']));
+ mo(132,'How AI Warns of Floods',
+  CN(['cloud-with-rain','satellite','mobile-phone'],'Flood warnings use <b>many kinds of data</b>: rain gauges, river sensors, weather satellites and maps of the land. AI finds patterns from <b>past floods</b>, so it can warn people <b>days</b> before the water comes.','More about flood warnings'),
+  WR('C. Why is a warning two days early better than one hour early?',[L,L]));
+ mo(133,'Help or Harm?',
+  CN(['recycling-symbol','wastebasket'],'Old phones and computers are <b>e-waste</b>. They have metals that can be <b>recycled</b>, and some parts can poison soil and water if they are just thrown away.','E-waste'),
+  CH('B. More choices. Circle.',[['Giving an old tablet to a recycling centre',0],['Burning old wires in the street',1],['Turning off the TV at the switch at night',0],['Charging a phone that is already full all night',1]],HH),
+  WR('C. Write one thing your family can do with an old phone.',[L]));
+ mo(134,'Watching From Space',
+  CH('B. True or false? Circle.',[['Satellites take pictures of the Earth.',0],['People look at every single picture.',1],['AI can mark places where a forest is getting smaller.',0],['Scientists check what the AI marks.',0]],TF),
+  WR('C. Name one change in Pakistan that satellites could watch.',[L]));
+ mo(135,'Green Words',
+  BK(['environment','energy','recycle','data centre','climate change']),
+  F('B. Use the words in the box.',['Trees, rivers and animals are part of the {{environment}}.','Fans and lights need {{energy}} to work.','We {{recycle}} old bottles to make new things.','A {{data centre}} is full of computers that run AI.','Hotter summers and melting glaciers are signs of {{climate change}}.'],1),
+  WR('C. Use the word "recycle" in your own sentence.',[L]));
+ mo(136,'Energy Maths',
+  CN(['light-bulb','input-numbers'],'To find the <b>total</b>, add or multiply. To find what is <b>saved</b>, take away: old bill − new bill = saving.','Energy sums'),
+  WP('B. More problems.',['A fan uses 75 units a month. 4 fans use {{300}} units.','Last month: 620 units. This month: 545 units. The family saved {{75}} units.','A solar panel makes 9 units a day. In a week it makes {{63}} units.']),
+  WR('C. Write your own energy maths problem.',[L]));
+ mo(137,'Smart Choices',
+  CH('B. Helps or harms? Circle.',[['turning off the tap while brushing teeth',0],['leaving the AC on in an empty room',1],['walking to the shop next door',0],['throwing batteries in the bin',1]],HH),
+  WR('C. Write three green choices you will make this week.',['1. ______________________________','2. ______________________________','3. ______________________________']));
+ mo(138,'Weighing It Up',
+  CN(['balance-scale','satellite','video-game'],'<b>Worth it</b>: AI that warns of floods, spots fires or helps farmers save water. <b>Think twice</b>: asking a chatbot the same silly thing 50 times, or making hundreds of pictures you never use.','Worth it or think twice?'),
+  CH('B. Worth it or think twice? Circle.',[['AI that spots a fire in a forest',0],['Making 100 pictures of a cat for fun',1],['AI that tells farmers when to water crops',0]],['worth it','think twice']),
+  WR('C. Why should we think before using AI for silly things?',[L]));
+ mo(139,'Pakistan Cares',
+  CN(['snow-capped-mountain','fog','water-wave','deciduous-tree'],'Pakistan faces <b>smog</b> in winter, <b>floods</b> in the monsoon, <b>melting glaciers</b> in the north and <b>heatwaves</b> in summer. Planting trees and using water carefully help too.','Our challenges'),
+  CH('B. Match the problem to the helper. Circle.',[['smog in the city',['air sensors','soil sensors'],0],['a river rising fast',['flood warning','smart lights'],0],['a hot dry field',['soil sensors','air sensors'],0]]),
+  WR('C. Which problem affects your city most? How could AI help?',[L,L]));
+ mo(140,'My Green AI Idea',
+  CN(['light-bulb','seedling'],'Example idea: a <b>Tap Watcher</b>. A sensor listens for a dripping tap at school. AI tells the caretaker which tap is dripping, so less water is wasted.','An example idea'),
+  CH('B. Is it a good green idea? Circle.',[['a bin that sorts plastic from paper',0],['a robot that leaves lights on',1],['an app that reminds you to switch off the fan',0]],GN));
+ addPages(S,'AI and the environment',[
+  pg('Green AI Warm-up ★','Start here if this topic is new. Look outside together and talk about nature.','Know ways AI and people help the planet.',
+   CN(['globe-showing-asia-australia','satellite','seedling'],'AI can help the <b>planet</b>. It looks at <b>satellite</b> pictures and warns of <b>floods</b>. But computers use <b>electricity</b>, so we use them wisely.','Green AI'),
+   BK(['switch off','recycle','plant','save']),
+   FP('A. Write the green choice.',[['light-bulb','{{switch off}} lights'],['recycling-symbol','{{recycle}} bottles'],['seedling','{{plant}} trees'],['droplet','{{save}} water']],2),
+   CH('B. Helps or harms? Circle.',[['planting a tree',0],['throwing litter in a river',1],['a flood warning',0],['leaving the fan on all day',1]],HH),
+   DR('C. Draw something that helps the planet.',70)),
+  pg('Green AI Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about the good and bad sides of AI for the planet.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Shahid says: "AI is always good for the planet."',1],['Noor says: "A flood warning can save lives."',0],['Ahsan says: "Old phones should go in the river."',1],['Iqra says: "AI needs power, so we should use it wisely."',0]],YN),
+   WP('B. Work it out.',['Smart lights cut a school bill from 12,000 rupees to 9,500 rupees. It saved {{2500}} rupees a month.','In 4 months it saved {{10000}} rupees.','A forest camera checks every 15 minutes. In 2 hours it checks {{8}} times.']),
+   WR('C. A town wants AI to switch street lights on only when people walk past. Write one good point and one worry.',[L,L]),
+   WR('D. Plan an AI idea to help with smog. What would it sense?',[L])),
+  pg('Topic Test: Green AI (1)','A grown-up reads the instructions and marks the test out of 24.','Check green words and how AI helps.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. Write the letter in the box. (5 marks)',['environment','energy','recycle','data centre','satellite'],['the world around us','the power that makes things work','use again to make something new','a building full of computers','takes pictures from space']),
+   CH('2. Helps or harms the environment? Circle. (4 marks)',[['AI spots a fire early',0],['burning plastic',1],['smart lights in empty rooms switch off',0],['a new phone every month',1]],HH),
+   BK(['rain','predicts','warning']),
+   F('3. Fill in the flood steps. (3 marks)',['Sensors measure {{rain}}. AI {{predicts}} a flood. A {{warning}} goes out.'],1)),
+  pg('Topic Test: Green AI (2)','Add up your marks from both pages.','Check energy maths and weighing up both sides.',
+   CH('4. True or false? Circle. (4 marks)',[['AI uses electricity.',0],['Satellites help watch glaciers.',0],['E-waste is safe to burn.',1],['Air sensors can warn about smog.',0]],TF),
+   WP('5. Solve. (4 marks)',['A bill went from 5,200 to 4,600 rupees. It saved {{600}} rupees.','Each class plants 8 trees. 9 classes plant {{72}} trees.']),
+   WR('6. Is it worth using AI for flood warnings? Explain. (4 marks)',[L,L,L]),
+   HOW),
+  pg('Word Mat: Green AI','Keep this mat on your desk. Read the words together.','Know the words for AI and the environment.',
+   CN(['globe-showing-asia-australia','books'],'<b>environment</b>: the world around us · <b>energy</b>: power to make things work · <b>recycle</b>: use again · <b>data centre</b>: a building of computers · <b>climate change</b>: long-term change in weather · <b>e-waste</b>: old gadgets','Words'),
+   CN(['satellite','fire','water-wave','fog'],'spots fires · predicts floods · warns of smog · watches glaciers · saves energy','AI helps'),
+   CN(['high-voltage','droplet'],'data centres use lots of electricity and water','AI costs'),
+   CY('Flood warning',[['cloud-with-rain','rain'],['water-wave','river levels'],['robot','predicts'],['megaphone','warning'],['houses','safety']]),
+   BK(['environment','energy','recycle','satellite','flood','smog','glacier','e-waste','electricity','wisely']))]);
+
+ /* ---- Topic 15: Build a prompt plan ---- */
+ mo(141,'What Is a Prompt?',
+  CH('B. True or false? Circle.',[['A prompt is what you type or say to a chatbot.',0],['A short, unclear prompt gets the best answer.',1],['You should check the chatbot\'s answer.',0],['A prompt can say the form of the answer, like a list.',0],['Children should use chatbots with a grown-up.',0]],TF),
+  WR('C. Write a prompt asking for 3 facts about the moon.',[L]));
+ mo(142,'The Prompt Plan',
+  CN(['bullseye','clipboard','memo'],'Example: <b>Goal</b>: ideas for a picnic. <b>Who</b>: my family of 6. <b>Details</b>: in winter, no cooking. <b>Form</b>: a list of 8 foods. <b>Check</b>: ask Ammi if the list makes sense.','Plan in action'),
+  CH('B. Which part of the plan is it? Circle.',[['"for a Grade 3 child"',['Who','Form'],0],['"as a table"',['Form','Goal'],0],['"use the words seed and root"',['Details','Who'],0],['"I want ideas for a class play"',['Goal','Check'],0]]));
+ mo(143,'Better Prompt',
+  CH('B. More pairs. Circle the better prompt.',[['Maths help',['Maths.','Give 4 practice sums for adding 3-digit numbers.'],1],['Science project',['Suggest 3 simple experiments with magnets for children.','Science please.'],0]]),
+  WR('C. Make this prompt better: "Tell me about Pakistan."',[L,L]));
+ mo(144,'Parts of a Prompt',
+  NO('Prompt 2: Give a Grade 3 class 5 ideas for a recycling poster, using pictures of bottles and paper, as a numbered list.'),
+  WP('B. Fill in each part.',['Goal: ideas for a {{recycling}} poster.','Who it is for: a Grade 3 {{class}}.','Details: pictures of bottles and {{paper}}.','Form: a {{numbered}} list of 5.']));
+ mo(145,'Safe Prompts',
+  CN(['locked','warning'],'Never put in a prompt: your <b>full name</b>, <b>address</b>, <b>school</b>, <b>phone number</b>, <b>passwords</b>, <b>photos of people</b> or <b>card numbers</b>. Write "a Grade 3 child" instead of your name.','Keep it private'),
+  CH('B. More prompts. Circle.',[['Facts about the snow leopard',0],['My mother\'s phone number',1],['A riddle about rain',0],['A photo of my friend\'s face',1]],SP),
+  WR('C. Rewrite safely: "I am Ali Khan from Gulberg School. Help me with fractions."',[L]));
+ mo(146,'Prompt Words',
+  BK(['prompt','goal','format','audience','follow-up']),
+  F('B. Use the words in the box.',['What I type to a chatbot is a {{prompt}}.','What I want to get is my {{goal}}.','A list or a table is the {{format}}.','Grade 3 children are the {{audience}}.','"Make it shorter" is a {{follow-up}}.'],1),
+  WR('C. Use the word "audience" in your own sentence.',[L]));
+ mo(147,'Prompt Maths',
+  CN(['input-numbers','memo'],'Count the parts of a prompt plan: Goal, Who, Details, Form, Check = <b>5</b> parts. A prompt with 3 parts is missing <b>2</b>.','Counting parts'),
+  WP('B. More problems.',['A chatbot gave 12 ideas. Rida kept 1 in every 3. She kept {{4}} ideas.','A prompt had 9 words. The follow-up added 14 more. That is {{23}} words.','Zain wrote 3 prompts a day for 6 days. He wrote {{18}} prompts.']));
+ mo(148,'Follow Up',
+  BK(['shorter','simpler','example','table']),
+  F('B. Write the follow-up. Use the words in the box.',['The answer is too long: "Make it {{shorter}}."','The words are too hard: "Use {{simpler}} words."','I do not understand: "Give one {{example}}."','I want to compare: "Put it in a {{table}}."'],1),
+  WR('C. Write a follow-up you could use for a story that is too sad.',[L]));
+ mo(149,'Fix the Prompt',
+  CN(['pencil','check-mark-button'],'To fix a weak prompt, add what is <b>missing</b>: How many? Who for? What details? What form?','How to fix it'),
+  WR('B. Fix these prompts yourself.',['"Write a poem." → ____________________________________','"Tell me about water." → _______________________________','"Make a plan." → ____________________________________','"Draw a picture." → __________________________________']),
+  CH('C. What is missing? Circle.',[['"Write a story."',['who it is for','nothing'],0],['"Give 5 ideas for a class garden, as a list."',['nothing','the number'],0]]));
+ mo(150,'My Prompt Plan',
+  CH('B. Check your prompt. Circle yes or no.',[['Did I say my goal?',['yes','no'],0],['Did I say who it is for?',['yes','no'],0],['Did I keep personal details out?',['yes','no'],0],['Will I check the answer?',['yes','no'],0]]),
+  WR('C. Write a follow-up you might need.',[L]));
+ addPages(S,'Build a prompt plan',[
+  pg('Prompt Plan Warm-up ★','Start here if this topic is new. Play "human chatbot" together.','Know what a clear prompt is.',
+   CN(['speech-balloon','robot','memo'],'A <b>prompt</b> is what you say or type to a <b>chatbot</b>. A <b>clear</b> prompt gets a better answer. Always <b>check</b> the answer with a grown-up.','Prompts'),
+   BK(['Goal','Who','Details','Form','Check']),
+   CY('A. Fill in the prompt plan.',[['bullseye','{{Goal}}'],['busts-in-silhouette','{{Who}}'],['clipboard','{{Details}}'],['memo','{{Form}}'],['magnifying-glass-tilted-left','{{Check}}']]),
+   CH('B. Circle the clearer prompt.',[['about cats',['Cats.','Give 3 facts about cats for a child.'],1],['a story',['Write a 5-line story about a kite.','Story now.'],0]]),
+   CH('C. Safe to type or keep private? Circle.',[['my password',1],['a riddle about the sun',0],['my home address',1]],SP)),
+  pg('Prompt Plan Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about clear, safe and honest prompts.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Ahmed says: "Chatbots are always right."',1],['Sana says: "I can ask a follow-up to improve the answer."',0],['Bilal says: "I will put my school name in the prompt."',1],['Aiman says: "I should not hand in a chatbot\'s work as mine."',0]],YN),
+   WP('B. Work it out.',['A chatbot gave 15 facts. Rida checked them in a book. 3 were wrong. {{12}} were right.','A prompt plan has 5 parts. Zain wrote 4 plans but each one missed 1 part. He wrote {{16}} parts.']),
+   WR('C. Write a full prompt for a packing list for a trip to Murree in winter. Include all four parts.',[L,L]),
+   WR('D. Why should you check a chatbot\'s answer before using it?',[L])),
+  pg('Topic Test: Prompts (1)','A grown-up reads the instructions and marks the test out of 24.','Check prompt words and the prompt plan.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. Write the letter in the box. (5 marks)',['prompt','goal','format','audience','follow-up'],['what you type','what you want','the shape of the answer','who it is for','asking again to improve']),
+   CH('2. Circle the better prompt. (3 marks)',[['birds',['Birds?','List 4 birds of Pakistan.'],1],['a poem',['A 4-line rain poem for children.','Poem.'],0],['a plan',['Plan.','A 3-step plan to tidy our class.'],1]]),
+   CH('3. Safe to type or keep private? Circle. (4 marks)',[['my phone number',1],['ideas for a science fair',0],['my password',1],['a joke about cats',0]],SP)),
+  pg('Topic Test: Prompts (2)','Add up your marks from both pages.','Check parts of a prompt, follow-ups and prompt maths.',
+   NO('Prompt: Explain how plants drink water to a Grade 2 child, using the word roots, in 3 short sentences.'),
+   WP('4. Fill in each part. (4 marks)',['Goal: explain how {{plants}} drink water.','Who: a Grade {{2}} child.','Details: use the word {{roots}}.','Form: {{3}} short sentences.']),
+   WP('5. Solve. (4 marks)',['A chatbot gave 10 ideas. Sana used 4. She did not use {{6}}.','6 children each wrote 3 prompts. That is {{18}} prompts.']),
+   WR('6. The answer is too hard to read. Write a follow-up. (4 marks)',[L]),
+   HOW),
+  pg('Word Mat: Prompts','Keep this mat next to the computer. Read the words together.','Know the words for writing good prompts.',
+   CN(['speech-balloon','books'],'<b>prompt</b>: what you type or say · <b>goal</b>: what you want · <b>audience</b>: who it is for · <b>details</b>: facts to include · <b>format</b>: list, story or table · <b>follow-up</b>: ask again to improve','Words'),
+   CY('The prompt plan',[['bullseye','Goal'],['busts-in-silhouette','Who'],['clipboard','Details'],['memo','Form'],['magnifying-glass-tilted-left','Check']]),
+   CN(['repeat-button'],'Make it shorter · Use simpler words · Give one example · Put it in a table','Follow-ups'),
+   CN(['locked'],'name · address · school · phone · password · photos · card numbers','Never type'),
+   BK(['prompt','goal','audience','details','format','follow-up','check','clear','private','honest']))]);
+});

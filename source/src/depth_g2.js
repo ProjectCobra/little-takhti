@@ -7868,3 +7868,159 @@ DEPTH.push(({addPages})=>{const S="g2-ai";
    CN(["shield"],"useful · safe · kind · private · says it is a machine","A good helper"),
    BK(["designer","user","problem","idea","model","test","feedback","improve","input","output"]))]);
 });
+
+/* D140: Grade 2 Islamiat (g2-islamiat) topics 1 to 4 (Allah the Creator; Wudu and Salah; Islamic months; Angels).
+   Facts only from the Single National Curriculum Islamiyat outline (SNC 2022, Classes 1 and 2) and the SNC-based KP primary
+   Islamiyat outcomes for grades 2 and 3: Allah is One and the only Creator, His greatness, thanking Him for His blessings,
+   Alhamdulillah and Yarhamukallah with their meanings, the articles of faith in brief, the revealed books and the prophets
+   they came to, the Holy Quran as the last book, wudu is necessary for Salah, Salah as a basic pillar, the azan, the names of
+   the five prayers and their fard rakaat, angels made of light who always obey Allah, the names of four great angels,
+   good manners and respect for elders. No Arabic text, Quran verses, Hadith or duas.
+   Left out (not found in the outline, needs Sumbul's book): Topic 3 Islamic months (month names and order, special months,
+   moon sighting), so p7 to p9 are not topped up and Topic 3 gets no new pages; the detailed steps of wudu are not added to. */
+DEPTH.push(({addPages})=>{const S='g2-islamiat';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you know now.',['I know ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const GR=['grateful','not grateful'],AL=['Alhamdulillah','Yarhamukallah'];
+ const PRAY=(h)=>CY(h,[['sunrise','{{Fajr}}: 2 fard'],['sun','{{Zuhr}}: 4 fard'],['sun-behind-cloud','{{Asr}}: 4 fard'],['sunset','{{Maghrib}}: 3 fard'],['crescent-moon','{{Isha}}: 4 fard']]);
+ const BOOKS=['Hazrat Musa (AS)','Hazrat Dawood (AS)','Hazrat Isa (AS)','Hazrat Muhammad (PBUH)'],BKN=['the Taurat','the Zaboor','the Injeel','the Holy Quran'];
+
+ /* ---- Topic 1: Allah the Creator ---- */
+ mo(1,'Allah Is One',
+  CN(['sun','crescent-moon','mountain','bird'],'<b>Allah is One.</b> He alone is the <b>Creator</b>. He made the sky, the earth, the mountains, the seas, the animals and people. Nothing is like Him and nothing is greater than Him.','Tawheed: Allah is One'),
+  CH('True or false? Circle.',[['Allah alone is the Creator.',0],['Allah needs help to make things.',1],['Allah made the sun and the stars.',0],['Nothing is greater than Allah.',0],['People made the mountains.',1]],TF),
+  WR('Write two things Allah made that you saw today.',['1. ______________________ 2. ______________________']));
+ mo(2,'Blessings',
+  CN(['cooked-rice','droplet','sun','red-heart'],'Food, water, sunlight, our eyes and ears, our family and our home are all <b>blessings</b> from Allah. We show we are grateful by saying <b>Alhamdulillah</b>, by not wasting and by sharing.','Allah’s blessings'),
+  CH('Grateful or not grateful? Circle.',[['Turning off the tap after use',0],['Throwing half my roti in the bin',1],['Sharing my lunch with a friend',0],['Saying Alhamdulillah after a meal',0],['Breaking my toys on purpose',1]],GR));
+ mo(3,'Saying Thank You',
+  CN(['smiling-face-with-smiling-eyes','cooked-rice'],'<b>Alhamdulillah</b> means <b>all praise is for Allah</b>. We say it after eating, when we feel well and when something good happens.','Alhamdulillah'),
+  CN(['sneezing-face','speech-balloon'],'When we sneeze we say <b>Alhamdulillah</b>. The person who hears it says <b>Yarhamukallah</b>, which means <b>may Allah have mercy on you</b>.','When someone sneezes'),
+  CH('What do we say? Circle.',[['You sneeze.',AL,0],['Your friend sneezes and says Alhamdulillah.',AL,1],['You finish your dinner.',AL,0]]),
+  MA('Match the words to their meaning. Write the letter.',['Alhamdulillah','Yarhamukallah'],['all praise is for Allah','may Allah have mercy on you']));
+
+ /* ---- Topic 2: Wudu and Salah ---- */
+ mo(4,'Steps of Wudu',
+  CN(['droplet','mosque'],'<b>Wudu is necessary for Salah.</b> We cannot pray without wudu. We make wudu with clean water and we do not waste water.','Why wudu?'),
+  CH('Circle the answer.',[['Before Salah we must make ...',['wudu','a drawing'],0],['We make wudu with ...',['clean water','muddy water'],0],['During wudu we should ...',['not waste water','play with water'],0]]),
+  WR('How can you save water when you make wudu?',[L]));
+ mo(5,'Wudu Facts',
+  CN(['potable-water','sparkles'],'Wudu keeps us <b>clean</b> and ready for Salah. A Muslim is clean in body, clothes and place.','Clean for Salah'),
+  CH('Good or not good? Circle.',[['Making wudu calmly',0],['Splashing water on others',1],['Closing the tap when it is not needed',0],['Praying without wudu',1]],['good','not good']),
+  BK(['necessary','clean','waste']),
+  F('Use the words in the box.',['Wudu is {{necessary}} for Salah.','Wudu keeps us {{clean}}.','We do not {{waste}} water.'],1));
+ mo(6,'Salah',
+  CN(['mosque','loudspeaker'],'<b>Salah</b> is a basic pillar of Islam. The <b>azan</b> calls Muslims to prayer five times a day. Hazrat Bilal (RA) gave the azan in the time of the Holy Prophet (PBUH).','Salah and azan'),
+  PRAY('Write the five prayers in order with their fard rakaat.'),
+  BK(['Fajr','Zuhr','Asr','Maghrib','Isha']));
+
+ /* ---- Topic 4: Angels ---- */
+ mo(10,'Four Angels',
+  CN(['sparkles','glowing-star'],'Allah made angels from <b>light</b> (noor). Four great angels are <b>Hazrat Jibrael (AS)</b>, <b>Hazrat Mikaeel (AS)</b>, <b>Hazrat Israfeel (AS)</b> and <b>Hazrat Izraeel (AS)</b>.','Four great angels'),
+  BK(['Jibrael','Mikaeel','Israfeel','Izraeel']),
+  F('Write the names of the four great angels. Use the box.',['Hazrat {{Jibrael}} (AS)','Hazrat {{Mikaeel}} (AS)','Hazrat {{Israfeel}} (AS)','Hazrat {{Izraeel}} (AS)'],2),
+  WR('Which angel brought Allah’s messages to the prophets?',['Hazrat ______________________ (AS)']));
+ mo(11,'About Angels',
+  CN(['sparkles','check-mark-button'],'Angels are made of <b>light</b>. They <b>always obey Allah</b> and never disobey Him. We cannot see them. Believing in angels is part of our <b>faith</b>.','Angels'),
+  CH('Circle the answer.',[['Angels are made of ...',['light','clay'],0],['Angels always ... Allah.',['obey','forget'],0],['Who made the angels?',['Allah','people'],0],['Believing in angels is part of our ...',['faith','games'],0]]),
+  WR('Write one fact about angels.',[L]));
+ mo(12,'Good Deeds',
+  CN(['old-woman','red-heart','handshake'],'Good deeds: <b>respect</b> elders, <b>obey</b> parents, tell the <b>truth</b>, <b>share</b> and <b>help</b>. The Holy Prophet (PBUH) is our best example of good manners.','Good deeds'),
+  CH('Good deed or not? Circle.',[['Carrying Nani’s bag',0],['Telling a lie',1],['Helping a friend who fell',0],['Pushing in a line',1],['Thanking Ammi for food',0]],['good deed','not good']),
+  DR('Draw yourself doing a good deed at school.',150));
+
+ /* ---- new pages: Topic 1 ---- */
+ addPages(S,'Allah the Creator',[
+  pg('Allah the Creator Warm-up ★','Start here if this topic is new. Look around the room and outside and talk about what Allah made.','Know that Allah is One and the Creator of everything.',
+   CN(['sun','evergreen-tree','fish','cow'],'<b>Allah is One.</b> Allah made the sun, the trees, the fish, the animals and people.','Allah the Creator'),
+   CP('A. Who made it? Circle.',[['sun','the sun',0],['mountain','a mountain',0],['fish','a fish',0],['cloud-with-rain','the rain',0]],['Allah','people']),
+   BK(['One','Creator','Alhamdulillah']),
+   F('B. Use the words in the box.',['Allah is {{One}}.','Allah is the {{Creator}}.','After a meal we say {{Alhamdulillah}}.'],1),
+   DR('C. Draw one blessing from Allah.',110)),
+  pg('Allah the Creator Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about Allah’s greatness, blessings and the revealed books.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Allah has helpers who made the world with Him.',1],['Allah alone is the Creator.',0],['The Holy Quran is the last book from Allah.',0],['The Injeel came to Hazrat Musa (AS).',1],['When a friend sneezes and says Alhamdulillah, we say Yarhamukallah.',0]],TF),
+   CH('B. Which is the odd one out? Circle it.',[['Made by Allah',['a river','a mountain','a cricket bat'],2],['Revealed books',['the Taurat','the Zaboor','the newspaper'],2]]),
+   MA('C. Match the book to the prophet it came to. Write the letter.',BKN,BOOKS),
+   WR('D. Write one way to show you are grateful to Allah.',[L])),
+  pg('Topic Test: Allah the Creator (1)','A grown-up reads the instructions and marks the test out of 20.','Check that Allah is One and the Creator, and His blessings.',
+   SC(20,10,16),
+   CH('1. Circle the answer. (5 marks)',[['How many gods are there?',['only One, Allah','many'],0],['Who made the earth and the sky?',['Allah','people'],0],['Who is greater than everything?',['Allah','a king'],0],['Our eyes and ears are ...',['blessings','toys'],0],['We thank Allah by saying ...',['Alhamdulillah','nothing'],0]]),
+   FP('2. Name the blessing. (5 marks)',[['droplet','{{water}}'],['sun','{{sunlight}}'],['cooked-rice','{{food}}'],['eye','my {{eyes}}'],['house','a {{home}}']],3),
+   BK(['water','sunlight','food','eyes','home'])),
+  pg('Topic Test: Allah the Creator (2)','Add up your marks from both pages.','Check Alhamdulillah, Yarhamukallah and the revealed books.',
+   MA('3. Match the book to the prophet. Write the letter. (4 marks)',BKN,BOOKS),
+   CH('4. What do we say? Circle. (2 marks)',[['After we sneeze.',AL,0],['When we hear someone sneeze and say Alhamdulillah.',AL,1]]),
+   CH('5. Grateful or not grateful? Circle. (4 marks)',[['Eating without wasting',0],['Leaving the lights on all day',1],['Saying thank you for gifts',0],['Complaining about my food',1]],GR),
+   WR('6. Write one blessing you are thankful for. (no marks)',['I thank Allah for ______________________.']),
+   HOW),
+  pg('Word Mat: Allah the Creator','Keep this mat on your desk. Read the words together.','Know the key words about Allah, His blessings and His books.',
+   CN(['sun','crescent-moon','mountain','water-wave'],'<b>Tawheed</b>: Allah is <b>One</b>. He alone is the <b>Creator</b> of the sky, the earth, the seas and everything in them.','Allah is One'),
+   CN(['droplet','cooked-rice','eye','red-heart'],'water · food · sunlight · eyes · ears · family · home','Blessings'),
+   NO('<b>Alhamdulillah</b>: all praise is for Allah · <b>Yarhamukallah</b>: may Allah have mercy on you (said to someone who sneezes and says Alhamdulillah)'),
+   NO('<b>Books from Allah</b>: the Taurat to Hazrat Musa (AS) · the Zaboor to Hazrat Dawood (AS) · the Injeel to Hazrat Isa (AS) · the Holy Quran, the last book, to Hazrat Muhammad (PBUH)'),
+   BK(['Allah','One','Creator','Tawheed','blessing','grateful','Alhamdulillah','Holy Quran']))]);
+
+ /* ---- new pages: Topic 2 ---- */
+ addPages(S,'Wudu and Salah',[
+  pg('Wudu and Salah Warm-up ★','Start here if this topic is new. Say the prayer names together, from morning to night.','Know that wudu comes before Salah and name the five prayers.',
+   CN(['droplet','mosque'],'First we make <b>wudu</b>. Then we pray <b>Salah</b>. Muslims pray <b>five</b> times a day.','Wudu, then Salah'),
+   CY('A. Write the prayer names in order.',[['sunrise','{{Fajr}}'],['sun','{{Zuhr}}'],['sun-behind-cloud','{{Asr}}'],['sunset','{{Maghrib}}'],['crescent-moon','{{Isha}}']]),
+   BK(['Fajr','Zuhr','Asr','Maghrib','Isha']),
+   CH('B. Circle the answer.',[['What do we do before Salah?',['make wudu','eat sweets'],0],['How many prayers in a day?',['five','three'],0],['What calls us to prayer?',['the azan','a bell'],0]]),
+   DR('C. Draw yourself getting ready for Salah.',100)),
+  pg('Wudu and Salah Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about wudu, the prayers and their rakaat.',
+   CH('A. Spot the mistake. True or false? Circle.',[['We can pray without wudu.',1],['Maghrib has 3 fard rakaat.',0],['Fajr has 4 fard rakaat.',1],['Salah is a basic pillar of Islam.',0],['Hazrat Bilal (RA) gave the azan.',0]],TF),
+   WP('B. Rakaat maths. Use the fard rakaat.',['Fajr and Maghrib together: 2 + 3 = {{5}} rakaat.','Zuhr and Asr together: {{8}} rakaat.','All five prayers: 2 + 4 + 4 + 3 + 4 = {{17}} rakaat.','Isha has {{1}} more rakaat than Maghrib.']),
+   CH('C. Which prayer comes next? Circle.',[['Zuhr, Asr, ...',['Maghrib','Fajr'],0],['Maghrib, Isha, ...',['Fajr','Asr'],0]]),
+   WR('D. Why do we make wudu before Salah?',[L])),
+  pg('Topic Test: Wudu and Salah (1)','A grown-up reads the instructions and marks the test out of 20.','Check the five prayers and their fard rakaat.',
+   SC(20,10,16),
+   MA('1. Match the prayer to its fard rakaat. Write the letter. (5 marks)',['Fajr','Zuhr','Asr','Maghrib','Isha'],['2 rakaat','4 rakaat (after midday)','4 rakaat (afternoon)','3 rakaat','4 rakaat (night)']),
+   CH('2. Circle the answer. (5 marks)',[['Salah is a basic ... of Islam.',['pillar','story'],0],['How many times a day do Muslims pray?',['five','two'],0],['The call to prayer is the ...',['azan','song'],0],['Which prayer is at night?',['Isha','Fajr'],0],['Which prayer is just after sunset?',['Maghrib','Zuhr'],0]])),
+  pg('Topic Test: Wudu and Salah (2)','Add up your marks from both pages.','Check facts about wudu and the azan.',
+   CH('3. True or false? Circle. (4 marks)',[['Wudu is necessary for Salah.',0],['We waste water in wudu.',1],['Wudu is made with clean water.',0],['Isha is the first prayer of the day.',1]],TF),
+   BK(['wudu','azan','five','Bilal']),
+   F('4. Use the words in the box. (4 marks)',['Before Salah we make {{wudu}}.','The {{azan}} calls us to prayer.','Muslims pray {{five}} times a day.','Hazrat {{Bilal}} (RA) gave the azan.'],1),
+   WP('5. Solve. (2 marks)',['Fajr has 2 fard rakaat and Zuhr has 4. Together: {{6}}.','Asr has 4 and Maghrib has 3. Together: {{7}}.']),
+   HOW),
+  pg('Word Mat: Wudu and Salah','Keep this mat on your desk. Read the words together.','Know the words for wudu, Salah and the five prayers.',
+   PRAY('The five daily prayers and their fard rakaat'),
+   CN(['droplet','potable-water'],'<b>Wudu</b> is necessary for Salah. Make it with clean water and do not waste water.','Wudu'),
+   CN(['mosque','loudspeaker'],'<b>Salah</b> is a basic pillar of Islam. The <b>azan</b> is the call to prayer. Hazrat Bilal (RA) gave the azan.','Salah and azan'),
+   NO('<b>Fard rakaat</b>: Fajr 2 · Zuhr 4 · Asr 4 · Maghrib 3 · Isha 4 · all together 17'),
+   BK(['wudu','Salah','pillar','azan','rakaat','fard','Fajr','Zuhr','Asr','Maghrib','Isha']))]);
+
+ /* ---- new pages: Topic 4 ---- */
+ addPages(S,'Angels',[
+  pg('Angels Warm-up ★','Start here if this topic is new. Read the facts together and say the names slowly.','Know that Allah made angels and name four great angels.',
+   CN(['sparkles','glowing-star'],'Allah made <b>angels</b> from <b>light</b>. Angels always obey Allah. We cannot see them.','Angels'),
+   BK(['Jibrael','Mikaeel','Israfeel','Izraeel']),
+   F('A. Trace or write the four names. Use the box.',['Hazrat {{Jibrael}} (AS)','Hazrat {{Mikaeel}} (AS)','Hazrat {{Israfeel}} (AS)','Hazrat {{Izraeel}} (AS)'],2),
+   CH('B. Circle the answer.',[['Who made the angels?',['Allah','people'],0],['Angels are made of ...',['light','wood'],0],['Angels always ... Allah.',['obey','disobey'],0]]),
+   WR('C. Write the name of one great angel.',['Hazrat ______________________ (AS)'])),
+  pg('Angels Challenge ★★★','Read each question on your own first. A grown-up can help.','Check facts about angels and faith.',
+   CH('A. Spot the mistake. True or false? Circle.',[['Angels are made of clay.',1],['Angels never disobey Allah.',0],['Hazrat Jibrael (AS) brought Allah’s messages to the prophets.',0],['We can see angels.',1],['Believing in angels is part of our faith.',0]],TF),
+   CH('B. Which is the odd one out? Circle it.',[['Great angels',['Hazrat Mikaeel (AS)','Hazrat Israfeel (AS)','Hazrat Musa (AS)'],2]]),
+   MA('C. Match. Write the letter.',['made of','always','brought messages','part of'],['light','obey Allah','Hazrat Jibrael (AS)','our faith']),
+   WR('D. Angels always obey Allah. Write one way you can obey your parents.',[L])),
+  pg('Topic Test: Angels (1)','A grown-up reads the instructions and marks the test out of 20.','Check facts about angels.',
+   SC(20,10,16),
+   CH('1. Circle the answer. (5 marks)',[['Who made the angels?',['Allah','people'],0],['Angels are made of ...',['light','fire'],0],['Angels ... obey Allah.',['always','sometimes'],0],['Can we see angels?',['no','yes'],0],['Believing in angels is part of ...',['faith','sport'],0]]),
+   BK(['Jibrael','Mikaeel','Israfeel','Izraeel']),
+   F('2. Write the names of the four great angels. (4 marks)',['Hazrat {{Jibrael}} (AS)','Hazrat {{Mikaeel}} (AS)','Hazrat {{Israfeel}} (AS)','Hazrat {{Izraeel}} (AS)'],2),
+   WR('3. Which angel brought Allah’s messages to the prophets? (1 mark)',['Hazrat ______________________ (AS)'])),
+  pg('Topic Test: Angels (2)','Add up your marks from both pages.','Check angels and good deeds.',
+   CH('4. True or false? Circle. (4 marks)',[['Angels never disobey Allah.',0],['Angels are made of clay.',1],['Hazrat Israfeel (AS) is an angel.',0],['Hazrat Isa (AS) is an angel.',1]],TF),
+   CH('5. Good deed or not? Circle. (4 marks)',[['Respecting my teacher',0],['Telling the truth',0],['Being rude to Dada',1],['Sharing my colours',0]],['good deed','not good']),
+   WR('6. Write two good deeds you did this week. (2 marks)',['1. '+L,'2. '+L]),
+   HOW),
+  pg('Word Mat: Angels','Keep this mat on your desk. Read the words together.','Know the key words about angels.',
+   CN(['sparkles','glowing-star'],'Angels are made of <b>light</b> (noor). They always <b>obey</b> Allah. We cannot see them.','Angels'),
+   NO('<b>Four great angels</b><br>Hazrat Jibrael (AS) · Hazrat Mikaeel (AS) · Hazrat Israfeel (AS) · Hazrat Izraeel (AS)'),
+   NO('<b>Hazrat Jibrael (AS)</b> brought Allah’s messages to the prophets.'),
+   NO('<b>Our faith</b>: we believe in Allah, His angels, His books and His prophets.'),
+   CN(['old-woman','handshake','red-heart'],'respect elders · obey parents · tell the truth · share · help','Good deeds'),
+   BK(['angel','light','obey','faith','Jibrael','Mikaeel','Israfeel','Izraeel']))]);
+});

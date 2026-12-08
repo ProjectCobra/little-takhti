@@ -2,38 +2,6 @@
 
 Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content depth). Pages under target, by subject:
 
-## g2-islamiat (30 pages)
-- p1 0.31 Allah the Creator / Allah Is One
-- p2 0.30 Allah the Creator / Blessings
-- p3 0.19 Allah the Creator / Saying Thank You
-- p4 0.33 Wudu and Salah / Steps of Wudu
-- p5 0.20 Wudu and Salah / Wudu Facts
-- p6 0.26 Wudu and Salah / Salah
-- p7 0.26 Islamic months / Months in Order
-- p8 0.26 Islamic months / Special Months
-- p9 0.20 Islamic months / The Moon
-- p10 0.29 Angels / Four Angels
-- p11 0.20 Angels / About Angels
-- p12 0.09 Angels / Good Deeds
-- p13 0.31 The Holy Prophet's childhood / Early Years
-- p14 0.20 The Holy Prophet's childhood / Good Qualities
-- p15 0.04 The Holy Prophet's childhood / Like the Holy Prophet (PBUH)
-- p16 0.26 Zakat and charity / Giving
-- p17 0.15 Zakat and charity / Ways to Give
-- p18 0.09 Zakat and charity / My Giving Box
-- p19 0.26 Hajj / Hajj Facts
-- p20 0.15 Hajj / Hajj and Eid
-- p21 0.36 Hajj / Kaaba
-- p22 0.15 Keeping promises / Promises
-- p23 0.18 Keeping promises / Trust
-- p24 0.04 Keeping promises / A Promise
-- p25 0.20 Neighbours and guests / Good Neighbours
-- p26 0.14 Neighbours and guests / Welcoming Guests
-- p27 0.04 Neighbours and guests / Help a Neighbour
-- p28 0.26 Hazrat Ibrahim (AS) / His Story
-- p29 0.15 Hazrat Ibrahim (AS) / Lessons
-- p30 0.09 Hazrat Ibrahim (AS) / Eid-ul-Adha
-
 ## g3-islamiat (30 pages)
 - p1 0.34 The Holy Quran / Quran Facts
 - p2 0.25 The Holy Quran / Respecting the Quran
@@ -65,6 +33,36 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p28 0.26 Hazrat Khadija (RA) / Her Life
 - p29 0.20 Hazrat Khadija (RA) / Her Qualities
 - p30 0.04 Hazrat Khadija (RA) / Supporting Others
+
+## g2-islamiat (28 pages)
+- p7 0.26 Islamic months / Months in Order
+- p8 0.26 Islamic months / Special Months
+- p9 0.20 Islamic months / The Moon
+- p13 0.31 The Holy Prophet's childhood / Early Years
+- p14 0.20 The Holy Prophet's childhood / Good Qualities
+- p15 0.04 The Holy Prophet's childhood / Like the Holy Prophet (PBUH)
+- p16 0.26 Zakat and charity / Giving
+- p17 0.15 Zakat and charity / Ways to Give
+- p18 0.09 Zakat and charity / My Giving Box
+- p19 0.26 Hajj / Hajj Facts
+- p20 0.15 Hajj / Hajj and Eid
+- p21 0.36 Hajj / Kaaba
+- p22 0.15 Keeping promises / Promises
+- p23 0.18 Keeping promises / Trust
+- p24 0.04 Keeping promises / A Promise
+- p25 0.20 Neighbours and guests / Good Neighbours
+- p26 0.14 Neighbours and guests / Welcoming Guests
+- p27 0.04 Neighbours and guests / Help a Neighbour
+- p28 0.26 Hazrat Ibrahim (AS) / His Story
+- p29 0.15 Hazrat Ibrahim (AS) / Lessons
+- p30 0.09 Hazrat Ibrahim (AS) / Eid-ul-Adha
+- p33 0.73 Allah the Creator / Topic Test: Allah the Creator (1)
+- p35 0.66 Allah the Creator / Word Mat: Allah the Creator
+- p38 0.70 Wudu and Salah / Topic Test: Wudu and Salah (1)
+- p41 0.67 Angels / Angels Warm-up ★
+- p43 0.70 Angels / Topic Test: Angels (1)
+- p44 0.74 Angels / Topic Test: Angels (2)
+- p45 0.66 Angels / Word Mat: Angels
 
 ## g3-english (11 pages)
 - p40 0.68 Adverbs and adverbials / Write with Adverbials

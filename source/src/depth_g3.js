@@ -6759,3 +6759,291 @@ DEPTH.push(({addPages})=>{const S='g3-computer';
    CY('If someone is mean online',[['stop-sign','stop'],['camera-with-flash','save'],['prohibited','block'],['speaking-head','tell']]),
    BK(['kind','unkind','online','bully','upstander','block','save','tell','THINK','pledge']))]);
 });
+
+/* D129: Grade 3 AI topics 1 to 4 (How AI sees, hears and talks; Good prompts and checking answers; AI, fairness and being responsible; How chatbots work).
+   Old pages p1 to p40 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g3-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now and one thing to practise.',['I can ______________________________.','I will practise ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const SNS=['camera','microphone','other sensor'],CF=['check it','fine as it is'],FU=['fair','unfair'],RN=['responsible','not responsible'];
+
+ /* ---- Topic 1: How AI sees, hears and talks ---- */
+ mo(1,'Sensing the World',
+  CH('B. Which sensor does the machine use? Circle.',[['a phone that unlocks when it sees your face',0],['a speaker that wakes when you say its name',1],['an air conditioner that switches on when the room is hot',2]],SNS),
+  WR('C. Name one machine at home that senses something. What does it sense?',[L]));
+ mo(2,'Seeing With AI',
+  CN(['framed-picture','magnifying-glass-tilted-left'],'To a computer, a photo is a grid of numbers, one for each <b>pixel</b>. AI was trained on many labelled photos, so it learned the <b>patterns</b> that go with a cat (pointy ears, whiskers) or a stop sign (red, eight sides).','How AI sees'),
+  CH('B. True or false? Circle.',[['AI sees a photo as numbers.',0],['AI understands a photo the way you do.',1],['A blurry photo is harder for AI to read.',0],['AI learned patterns from labelled photos.',0]],TF),
+  WR('C. Write one pattern AI could use to spot a cricket ball.',[L]));
+ mo(3,'Hearing and Talking',
+  CN(['microphone','speech-balloon','loudspeaker'],'A voice helper works in four steps. The <b>microphone</b> records sound. <b>Speech recognition</b> turns the sound into words. The AI works out an <b>answer</b>. A computer voice says it through the <b>speaker</b>.','From sound to answer'),
+  CY('B. How a voice helper answers',[['microphone','records sound'],['memo','turns it into words'],['brain','works out an answer'],['loudspeaker','speaks the answer']]));
+ mo(4,'Real or Made by AI?',
+  CH('B. Real or maybe AI-made? Circle.',[['a photo of your class on sports day, taken by your teacher',0],['a video of a goat flying a plane',1],['a picture of a man with six fingers on one hand',1],['a shop sign where the letters are jumbled nonsense',1]],['real','maybe AI-made']),
+  WR('C. A friend sends you a video of a lion in a Lahore bazaar. What will you do?',[L,L]));
+ mo(5,'Design a Helper',
+  CY('B. Plan your helper',[['thinking-face','problem'],['camera','sensors (input)'],['brain','what it works out'],['loudspeaker','output']]),
+  WR('C. What problem does your helper solve? Who will use it?',[L]),
+  WR('D. How will you keep it safe and fair?',[L]));
+ mo(6,'Pixels Up Close',
+  CN(['framed-picture','input-numbers'],'Each pixel has a number for its colour. A photo 100 pixels wide and 100 pixels tall has 100 × 100 = <b>10,000</b> pixels. More pixels show more detail, so the picture looks <b>sharp</b>. Few pixels look <b>blocky</b>.','Counting pixels'),
+  WP('B. Count the pixels.',['A tiny picture is 4 pixels wide and 3 pixels tall. It has {{12}} pixels.','A picture is 10 pixels wide and 10 pixels tall. It has {{100}} pixels.','A grid has 8 rows of 5 pixels. That is {{40}} pixels.','A picture has 60 pixels. 25 are blue. {{35}} are not blue.']),
+  WR('C. Why do you think phone cameras have millions of pixels?',[L]));
+ mo(7,'Pixel Art',
+  CN(['artist-palette','input-numbers'],'Computers store pixel art as <b>codes</b>. Code: 0 = white, 1 = black. The row <b>0 1 1 0</b> means white, black, black, white. Read each row from left to right.','Colour by code'),
+  F('B. Read the code. Write the colours (W = white, B = black).',['1 0 1 0 → {{B W B W}}','0 0 1 1 → {{W W B B}}','1 1 1 0 → {{B B B W}}'],1),
+  WR('C. Write the code for one row of your pixel picture.',[L]));
+ mo(8,'Speech to Text',
+  CN(['microphone','memo'],'<b>Speech to text</b> turns spoken words into written words. It helps people type without a keyboard, makes subtitles for videos, and helps people who cannot hear well read what is said.','Speech to text'),
+  CH('B. AI typed what Hamza said. Did it get it right? Circle.',[['Hamza: "Please bring two pens." AI: "Please bring to pens."',1],['Hamza: "It is hot today." AI: "It is hot today."',0],['Hamza: "I ate an apple." AI: "I eight an apple."',1],['Hamza: "Our class went to the zoo." AI: "Our class went to the zoo."',0]],['right','wrong']),
+  WR('C. Fix the AI mistakes above.',['to → ______________','eight → ______________']));
+ mo(9,'Sensors Everywhere',
+  CN(['automobile','mobile-phone','house'],'Sensors are all around us. A phone screen senses <b>touch</b>. A street light senses <b>dark</b>. A car senses <b>distance</b>. A smart watch senses <b>steps</b>. The sensor gives the <b>input</b> and the machine decides what to do.','Sensors all around'),
+  CP('B. What does the sensor notice? Circle.',[['mobile-phone','the screen knows where you tap',0],['light-bulb','a garden light turns on at night',1],['automobile','a car beeps when it is close to a wall',2],['thermometer','a fridge keeps food cold',3]],['touch','light','distance','heat']));
+ mo(10,'Think Like a Scientist',
+  CN(['scientist','magnifying-glass-tilted-left'],'Scientists <b>test</b> ideas. Question: does a voice helper understand better in a quiet room? Plan: ask the same 10 questions in a quiet room and a noisy room. Count how many it gets right. Make it a <b>fair test</b>: only change one thing.','A fair test'),
+  NO('Results: quiet room 9 out of 10 right, noisy room 5 out of 10 right.'),
+  WP('B. Use the results.',['In the quiet room it got {{1}} wrong.','In the noisy room it got {{5}} wrong.','It got {{4}} more right in the quiet room.']));
+ addPages(S,'How AI sees, hears and talks',[
+  pg('Seeing and Hearing Warm-up ★','Start here if this topic is new. Find sensors at home together.','Know that machines use sensors to see and hear.',
+   CN(['camera','microphone','robot'],'Machines use <b>sensors</b>. A <b>camera</b> helps AI see. A <b>microphone</b> helps AI hear. A <b>speaker</b> lets AI talk.','Sensors'),
+   FP('A. Fill in.',[['camera','A {{camera}} helps AI see.'],['microphone','A {{microphone}} helps AI hear.'],['loudspeaker','A {{speaker}} lets AI talk.'],['framed-picture','A photo is made of {{pixels}}.']],2),
+   BK(['see','hear','check']),
+   F('B. Use the words in the box.',['A camera lets AI {{see}}.','A microphone lets AI {{hear}}.','If a video looks strange, {{check}} it.'],1),
+   DR('C. Draw a machine with a camera.',90)),
+  pg('Seeing and Hearing Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about pixels, sensors and AI-made pictures.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Ayan says: "AI sees a photo the same way I do."',1],['Mehr says: "A photo 10 pixels wide and 5 tall has 50 pixels."',0],['Daniyal says: "If a video looks real, it must be real."',1],['Rida says: "A noisy room can make a voice helper get words wrong."',0],['Usman says: "A car parking sensor uses a microphone."',1]],YN),
+   WP('B. Work it out.',['A picture is 20 pixels wide and 10 pixels tall. It has {{200}} pixels.','A voice helper got 18 out of 20 questions right. It got {{2}} wrong.','A camera takes 30 photos every second. In 4 seconds it takes {{120}} photos.']),
+   WR('C. Plan a fair test: does a face unlock work as well in the dark? What will you keep the same?',[L,L])),
+  pg('Topic Test: Seeing and Hearing (1)','A grown-up reads the instructions and marks the test out of 24.','Check sensors, pixels and voice helpers.',
+   SC(24,12,20),
+   MA('1. Match. Write the letter in the box. (5 marks)',['camera','microphone','speaker','pixel','sensor'],['lets AI see','lets AI hear','lets AI talk back','a tiny square of colour','a part that notices the world']),
+   BK(SNS),
+   F('2. Which sensor does it use? Write it. (4 marks)',['face unlock: {{camera}}','voice helper: {{microphone}}','parking beeper: {{other sensor}}','night light: {{other sensor}}'],2),
+   WP('3. Solve. (3 marks)',['A picture is 6 pixels wide and 4 tall. It has {{24}} pixels.','A picture is 10 by 10 pixels. It has {{100}} pixels.','20 photos were checked. 7 were AI-made. {{13}} were real.'])),
+  pg('Topic Test: Seeing and Hearing (2)','Add up your marks from both pages.','Check how voice helpers work and AI-made pictures.',
+   F('4. Number the steps of a voice helper 1 to 4. (4 marks)',['It speaks the answer. {{4}}','The microphone records you. {{1}}','It works out an answer. {{3}}','It turns sound into words. {{2}}'],1),
+   CH('5. True or false? Circle. (4 marks)',[['AI sees a photo as numbers.',0],['AI-made videos are always easy to spot.',1],['Noise can confuse a voice helper.',0],['More pixels show more detail.',0]],TF),
+   WR('6. You see a strange video of a cow flying. Write two things you will do. (4 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: How AI Sees, Hears and Talks','Keep this mat on your desk. Read the words together.','Know the words for how AI senses the world.',
+   CN(['camera','microphone','loudspeaker'],'<b>sensor</b>: a part that notices the world · <b>camera</b>: input for seeing · <b>microphone</b>: input for hearing · <b>speaker</b>: output for talking · <b>input</b>: what goes in · <b>output</b>: what comes out','Words'),
+   CN(['framed-picture','input-numbers'],'A <b>pixel</b> is a tiny square of one colour. 10 pixels wide × 10 pixels tall = 100 pixels. More pixels, more detail.','Pixels'),
+   CY('How a voice helper answers',[['microphone','record'],['memo','words'],['brain','answer'],['loudspeaker','speak']]),
+   CN(['warning','magnifying-glass-tilted-left'],'strange hands · jumbled writing · things that could not happen. Check before you share.','AI-made clues'),
+   BK(['sensor','camera','microphone','speaker','pixel','pattern','input','output','speech to text','AI-made']))]);
+
+ /* ---- Topic 2: Good prompts and checking answers ---- */
+ mo(11,'What Is a Prompt?',
+  CH('B. Is it a prompt? Circle yes or no.',[['"Explain how rain forms, for a Grade 3 child."',0],['Switching the computer off',1],['"Give me 3 facts about the Indus River."',0],['"Make a 5-question quiz on planets."',0]],YN),
+  WR('C. Write a prompt to learn about camels. Say who it is for and how long.',[L,L]));
+ mo(12,'Better Prompts',
+  CH('B. Circle the better prompt.',[['',['Food.','List 5 healthy lunch ideas for a school tiffin.'],1],['',['Explain what a volcano is in 4 short sentences.','Volcano.'],0],['',['Write a poem.','Write an 8-line poem about the monsoon for children.'],1]]),
+  WR('C. Make this prompt better: "Tell me about space." What did you add?',[L,L]));
+ mo(13,'Fact or Made Up?',
+  CN(['robot','red-exclamation-mark'],'AI can sometimes make up facts that <b>sound true</b> but are wrong. Facts (dates, numbers, names, places) must be <b>checked</b>. Ideas (stories, games, poems) are fine as they are, because they are not meant to be facts.','Check facts, enjoy ideas'),
+  CH('B. Check it or fine as it is? Circle.',[['AI says K2 is the tallest mountain in Pakistan.',0],['AI gives you a name for your pet goldfish.',1],['AI says how many bones a person has.',0],['AI writes a funny rhyme about a cat.',1]],CF),
+  WR('C. Write one fact you would check, and where.',[L]));
+ mo(14,'How to Check',
+  CN(['books','woman-teacher','magnifying-glass-tilted-left'],'Use <b>two</b> trusted sources. If the AI answer and a textbook say the same thing, it is more likely to be true. If they are different, trust the textbook and ask a teacher.','Check with two sources'),
+  CH('B. AI said these. Right or wrong? Circle.',[['Water boils at 100 degrees Celsius.',0],['The Sun is a planet.',1],['A spider has 8 legs.',0],['Karachi is the capital of Pakistan.',1],['Plants need sunlight to make food.',0]],['right','wrong']),
+  WR('C. Fix the wrong facts above.',[L,L]));
+ mo(15,'Improve the Prompt',
+  CN(['writing-hand','sparkles'],'To improve a prompt, add: <b>what</b> you want (a list, a story, a quiz), <b>who</b> it is for, the <b>topic</b>, and <b>how long</b>. Example: "Make a quiz." becomes "Make a 5-question quiz on the water cycle for Grade 3, with answers."','How to improve'),
+  CH('B. What is missing from the prompt? Circle.',[['"Write a story for a 9-year-old."',['topic','who it is for'],0],['"Make 10 questions about fractions."',['who it is for','what you want'],0],['"Something about Lahore, 5 lines."',['what you want','how long'],0],['"A poem about the moon."',['who it is for','topic'],0]]),
+  WR('C. Improve this prompt: "Help me with maths."',[L,L]));
+ mo(16,'Parts of a Good Prompt',
+  CN(['speech-balloon','puzzle-piece'],'Look at this prompt: "<b>Write</b> a <b>6-line</b> poem about <b>the monsoon</b> for <b>Grade 3 children</b>." What: a poem. How long: 6 lines. Topic: the monsoon. Who: Grade 3 children.','Spot the parts'),
+  NO('Prompt: "Make a quiz with 5 questions about the planets for my class of 8-year-olds."'),
+  F('B. Find the parts in the prompt above.',['What: {{a quiz}}','How long: {{5 questions}}','Topic: {{the planets}}','Who: {{8-year-olds}}'],2),
+  WR('C. Write your own prompt with all four parts.',[L,L]));
+ mo(17,'Fix the Prompt',
+  CN(['hammer','speech-balloon'],'When a prompt is missing a part, the AI has to <b>guess</b>. "Write a poem." could be about anything, any length, for anyone. Adding parts stops the guessing.','Stop the guessing'),
+  CH('B. What is missing? Circle.',[['"Explain fractions."',['who it is for','topic'],0],['"Make a list for Grade 3."',['topic','who it is for'],0],['"Tell me about tigers."',['how long','topic'],0]]),
+  WR('C. Fix each prompt.',['"Write a poem." → ____________________________________','"Explain it." → ______________________________________','"Draw a picture." → __________________________________']));
+
+ mo(18,'Follow-up Questions',
+  CN(['speech-balloon','repeat-button'],'A chat can go on. If the answer is too hard, ask it to be <b>simpler</b>. If you want to see it in action, ask for an <b>example</b>. If you are curious, ask <b>why</b> or ask for <b>more</b>.','Keep asking'),
+  CH('B. Which follow-up would you use? Circle.',[['The answer used hard words.',['Say it in simpler words.','Tell me more.'],0],['You do not see how it works in real life.',['Give me an example.','Make it shorter.'],0],['The answer was too long.',['Make it shorter.','Give me an example.'],0],['You want to know the reason.',['Tell me why.','Use simpler words.'],0]]));
+
+ mo(19,'Sources',
+  CN(['books','newspaper','mobile-phone'],'A <b>source</b> is where information comes from. Trusted sources are written by people who know the topic and check their work: <b>textbooks</b>, <b>encyclopedias</b>, <b>teachers</b>, and official websites. A forwarded message or a random comment may not be true.','What is a source?'),
+  CH('B. Trusted or not sure? Circle.',[['a dictionary',0],['a post that says "share this or bad luck"',1],['the Pakistan weather office website',0],['a video by someone you do not know saying the Moon is made of cheese',1]],['trusted','not sure']));
+
+ mo(20,'Prompt Challenge',
+  CN(['trophy','speech-balloon'],'Challenge: each prompt must have <b>what</b>, <b>who</b>, <b>topic</b> and <b>how long</b>. Then plan how you will <b>check</b> the answer.','The rules'),
+  CH('B. Score these prompts. How many of the 4 parts do they have? Circle.',[['"Write a story."',['1','4'],0],['"Write a 10-line story about a lost kite for 8-year-olds."',['2','4'],1],['"Make a list of fruits for children."',['3','4'],0]]),
+  WR('C. Rewrite the first prompt above so it has all 4 parts.',[L,L]),
+  WR('D. How will you check the answer to "A quiz on planets"?',[L]));
+
+ addPages(S,'Good prompts and checking answers',[
+  pg('Prompts Warm-up ★','Start here if this topic is new. Try asking clear questions together.','Know what a prompt is and why we check answers.',
+   CN(['speech-balloon','check-mark-button'],'A <b>prompt</b> is what you ask AI. A <b>clear</b> prompt gets a better answer. Always <b>check</b> facts in a book.','Prompts'),
+   CH('A. Circle the clearer prompt.',[['',['Cats.','Tell me 3 facts about cats.'],1],['',['Write a short poem about rain.','Poem.'],0],['',['Maths.','Give me 5 easy adding sums.'],1]]),
+   BK(['prompt','clear','check','book']),
+   F('B. Use the words in the box.',['What we ask AI is a {{prompt}}.','Good prompts are {{clear}}.','We {{check}} facts.','We can check in a {{book}}.'],2),
+   WR('C. Write a clear prompt about your favourite animal.',[L])),
+  pg('Prompts Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about prompts, facts and sources.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Saad says: "If AI says it, it must be true."',1],['Hania says: "A prompt should say who the answer is for."',0],['Zoya says: "A forwarded message is always a trusted source."',1],['Farhan says: "I check a fact in two places."',0],['Mahnoor says: "Story ideas from AI need checking like facts."',1]],YN),
+   NO('AI answer: "Pakistan has 5 provinces. The longest river is the Indus. Islamabad is the capital."'),
+   WR('B. Which part of the answer is wrong? How would you check it?',[L,L]),
+   WP('C. Work it out.',['A quiz prompt asks for 6 questions with 4 choices each. That is {{24}} choices.','Ali checked 12 AI facts. 3 were wrong. {{9}} were right.'])),
+  pg('Topic Test: Prompts (1)','A grown-up reads the instructions and marks the test out of 24.','Check prompt parts and clear prompts.',
+   SC(24,12,20),
+   MA('1. Match the part to the example. (4 marks)',['what','who','topic','how long'],['a quiz','for Grade 3','the water cycle','5 questions']),
+   CH('2. Vague or clear? Circle. (4 marks)',[['"Birds."',0],['"Tell me how birds build nests in 5 sentences."',1],['"Make 6 times-table questions for Grade 3."',1],['"Space stuff."',0]],['vague','clear']),
+   CH('3. Check it or fine as it is? Circle. (4 marks)',[['the height of K2',0],['a funny poem',1],['the number of provinces',0],['a game idea for break time',1]],CF)),
+  pg('Topic Test: Prompts (2)','Add up your marks from both pages.','Check sources and follow-up questions.',
+   CH('4. Trusted or not sure? Circle. (4 marks)',[['your science textbook',0],['a random comment under a video',1],['an encyclopedia',0],['a message saying "forward this to 10 people"',1]],['trusted','not sure']),
+   BK(['simpler','example','why','check']),
+   F('5. Use the words in the box. (4 marks)',['Ask for {{simpler}} words if it is hard.','Ask for an {{example}} to see it in real life.','Ask {{why}} to know the reason.','Always {{check}} facts.'],1),
+   WR('6. Improve this prompt: "Tell me about animals." (4 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: Good Prompts','Keep this mat next to the computer. Read the words together.','Know the words for prompts and checking.',
+   CN(['speech-balloon','writing-hand'],'<b>prompt</b>: what you ask or tell AI · <b>clear</b>: easy to understand · <b>follow-up</b>: the next question · <b>source</b>: where information comes from · <b>fact</b>: something true you can check','Words'),
+   CN(['puzzle-piece','check-mark-button'],'<b>what</b>: a list, story or quiz · <b>who</b>: for Grade 3 · <b>topic</b>: the water cycle · <b>how long</b>: 5 sentences','Four parts of a good prompt'),
+   CY('Check an answer',[['open-book','read it'],['books','look it up'],['balance-scale','compare'],['woman-teacher','ask a teacher']]),
+   CN(['repeat-button','speech-balloon'],'Say it in simpler words. · Give me an example. · Tell me why. · Tell me more.','Follow-up questions'),
+   BK(['prompt','clear','details','topic','follow-up','fact','check','source','trusted','compare']))]);
+
+ /* ---- Topic 3: AI, fairness and being responsible ---- */
+ mo(21,'Fair for Everyone',
+  CH('B. Fair or unfair? Circle.',[['A face unlock that works for people of all skin colours',0],['A spelling helper that only knows British spellings and marks American ones wrong',1],['A map app that only shows roads in big cities',1],['A reading app that speaks Urdu and English',0]],FU),
+  WR('C. How could we make the unfair ones fair?',[L,L]));
+ mo(22,'Fair or Unfair?',
+  CN(['balance-scale','busts-in-silhouette'],'AI is <b>unfair</b> when it works well for some people but badly for others. This often happens when the <b>training data</b> left some people out. The fix is to add <b>more varied data</b> and to <b>test</b> with all kinds of people.','Why AI can be unfair'),
+  CH('B. Why is it unfair? Circle.',[['A voice helper was trained only on men\'s voices. It cannot understand women.',['data left people out','the screen was too small'],0],['A photo app was tested only on grown-ups. It misses children.',['not tested with everyone','battery was low'],0]]),
+  WR('C. A school robot only understands children who speak fast. How would you fix it?',[L]));
+ mo(23,'Privacy',
+  CN(['locked-with-key','shield'],'<b>Private</b> information can be used to find you or get into your accounts: your full name with your address, your phone number, your passwords, your school and class, and photos of you in uniform. Never type these into an AI or a game chat.','Keep it private'),
+  CH('B. Keep private or OK to share? Circle.',[['your phone number',0],['your favourite colour',1],['your school name and class',0]],['keep private','OK to share']),
+  WR('C. A game chat asks, "Which street do you live on?" What will you do?',[L,L]));
+ mo(24,'AI Helping Pakistan',
+  CP('B. Who does this AI help? Circle.',[['sheaf-of-rice','finds sick wheat plants from a leaf photo',0],['x-ray','helps check X-rays',1],['umbrella-with-rain-drops','warns when heavy rain is coming',2]],['farmers','doctors','families near rivers']),
+  WR('C. Write one more way AI could help people in Pakistan.',[L,L]));
+ mo(25,'Be a Responsible User',
+  CN(['check-mark-button','handshake'],'A responsible user: uses AI with a <b>grown-up</b>, keeps private things <b>private</b>, <b>checks</b> facts, does their <b>own work</b>, and is <b>kind</b> online.','Responsible user'),
+  CH('B. Responsible or not responsible? Circle.',[['Asking AI to explain a hard word, then writing in your own words',0],['Making a fake photo of a friend to tease them',1],['Telling a grown-up when AI says something strange',0]],RN));
+ mo(26,'Strong Passwords',
+  CN(['locked-with-key','key'],'A <b>strong</b> password is long (12 or more characters) and mixes <b>capital letters</b>, <b>small letters</b>, <b>numbers</b> and <b>symbols</b>. It does not use your name or birthday. A good trick: join three random words, like Kite!Mango7River.','Strong passwords'),
+  CH('B. Strong or weak? Circle.',[['ali2017',1],['Tiger!Cloud9Spoon',0],['qwerty',1],['Rain#Lamp52Goat',0],['abcdef',1]],['strong','weak']),
+  WR('C. Why is your name or birthday a weak password?',[L]));
+ mo(27,'Be Kind Online',
+  CN(['red-heart','speech-balloon'],'Before you post, <b>THINK</b>: is it <b>T</b>rue? <b>H</b>elpful? <b>I</b>nspiring? <b>N</b>ecessary? <b>K</b>ind? Remember there is a real person behind every screen.','THINK before you post'),
+  CH('B. Kind or unkind? Circle.',[['"Well done on your project!"',0],['Sharing a funny photo of a friend without asking',1],['"Can I help you with that game level?"',0],['Leaving someone out of a group chat on purpose',1]],['kind','unkind']),
+  WR('C. Write a kind message to a friend who lost a match.',[L,L]));
+ mo(28,'AI and Jobs',
+  CN(['construction-worker','robot','health-worker'],'AI and people make a good <b>team</b>. AI is fast at sorting, counting and spotting patterns. People are good at <b>caring</b>, <b>creating</b>, <b>deciding</b> what is right, and understanding feelings.','A good team'),
+  CH('B. Better for AI or for people? Circle.',[['sorting 10,000 photos by colour',0],['comforting a sad friend',1],['checking spelling in a long story',0],['deciding if a rule is fair',1],['inventing a new game for your class',1]],['AI','people']),
+  WR('C. Write a job you would like. How could AI help you in it?',[L]));
+ mo(29,'Fair Robot Design',
+  CN(['robot','busts-in-silhouette','check-mark-button'],'A fair robot works for <b>everyone</b>: people who speak different languages, people of different ages, people who use a wheelchair, and people who cannot see or hear well. Designers <b>test</b> with all of them.','Design for everyone'),
+  CH('B. Fair design or not? Circle.',[['A robot with buttons high up that a child in a wheelchair cannot reach',1],['A robot that can speak and also show words on a screen',0],['A robot that understands Urdu and English',0]],['fair','not fair']));
+
+ mo(30,'Responsible Choices',
+  CN(['thinking-face','balance-scale'],'Before you use AI, ask: Is it <b>safe</b>? Is it <b>honest</b>? Is it <b>kind</b>? Could it <b>hurt</b> anyone? If you are not sure, ask a grown-up.','Ask yourself'),
+  WR('B. Nida used AI to write her whole story and put her name on it. What should she have done?',[L,L]),
+  WR('C. Write one responsible choice you made online this week.',[L]));
+ addPages(S,'AI, fairness and being responsible',[
+  pg('Fairness Warm-up ★','Start here if this topic is new. Talk about fair and unfair together.','Know what fair, private and responsible mean.',
+   CN(['balance-scale','locked-with-key','red-heart'],'<b>Fair</b>: works for everyone. <b>Private</b>: keep it to yourself. <b>Responsible</b>: make safe, honest and kind choices.','Big words'),
+   CH('A. Fair or unfair? Circle.',[['A game everyone can play',0],['A helper that only understands boys',1],['An app in Urdu and English',0]],FU),
+   CH('B. Keep private or OK to share? Circle.',[['your password',0],['your favourite fruit',1],['your home address',0]],['keep private','OK to share']),
+   BK(['kind','check','grown-up']),
+   F('C. Use the words in the box.',['Be {{kind}} online.','{{check}} facts before sharing.','Ask a {{grown-up}} when unsure.'],1),
+   DR('D. Draw a robot that helps everyone.',80)),
+  pg('Fairness Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about fairness, privacy and responsibility.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Bushra says: "An AI that works for most people is fair enough."',1],['Taha says: "Testing with all kinds of people makes AI fairer."',0],['Sana says: "My birthday is a good password."',1],['Hassan says: "People should decide how AI is used."',0]],YN),
+   WR('B. A homework helper marks every answer written in Urdu as wrong. Why might this happen? How would you fix it?',[L,L,L]),
+   WP('C. Work it out.',['A face app was tested on 100 people. It failed for 25 of them. It worked for {{75}}.','Training data had 80 photos of grown-ups and 20 of children. There were {{60}} more photos of grown-ups.'])),
+  pg('Topic Test: Fairness (1)','A grown-up reads the instructions and marks the test out of 24.','Check fairness and privacy.',
+   SC(24,12,20),
+   CH('1. Fair or unfair? Circle. (4 marks)',[['a voice helper that understands many accents',0],['a photo app that misses children',1],['a map that only shows big cities',1],['a reader that speaks for people who cannot see',0]],FU),
+   CH('2. Keep private or OK to share? Circle. (4 marks)',[['phone number',0],['favourite book',1],['password',0],['favourite sport',1]],['keep private','OK to share']),
+   CH('3. Strong or weak password? Circle. (4 marks)',[['12345',0],['Sun!Brick8Kite',1],['password',0],['Lamp#Tree42Owl',1]],['weak','strong'])),
+  pg('Topic Test: Fairness (2)','Add up your marks from both pages.','Check responsible choices and AI and jobs.',
+   CH('4. Responsible or not responsible? Circle. (4 marks)',[['checking a fact before sharing',0],['sharing a friend\'s photo without asking',1],['doing your own homework after practising with AI',0],['telling AI your address',1]],RN),
+   CH('5. Better for AI or for people? Circle. (4 marks)',[['counting cars in 1,000 photos',0],['caring for a sick grandparent',1],['finding spelling mistakes',0],['deciding what is fair',1]],['AI','people']),
+   WR('6. Why can AI be unfair? How can we fix it? (4 marks)',[L,L]),
+   HOW),
+  pg('Word Mat: AI, Fairness and Being Responsible','Keep this mat on your desk. Read the words together.','Know the words for using AI fairly and responsibly.',
+   CN(['balance-scale','busts-in-silhouette'],'<b>fair</b>: works well for everyone · <b>unfair</b>: works for some, not others · <b>data</b>: examples AI learns from · <b>test</b>: check with all kinds of people','Fairness words'),
+   CN(['locked-with-key','shield'],'Keep private: full name with address, phone number, passwords, school and class, photos in uniform.','Privacy'),
+   CN(['key'],'Long (12 or more) · capitals and small letters · numbers · symbols · no names or birthdays · e.g. Kite!Mango7River','Strong passwords'),
+   CN(['red-heart'],'Is it True? Helpful? Inspiring? Necessary? Kind?','THINK'),
+   BK(['fair','unfair','data','test','private','password','responsible','kind','honest','team']))]);
+
+ /* ---- Topic 4: How chatbots work ---- */
+ mo(31,'What Is a Chatbot?',
+  CH('B. True or false? Circle.',[['A chatbot predicts words one after another.',0],['A chatbot has feelings like a person.',1]],TF),
+  WR('C. In your own words, how does a chatbot write an answer?',[L]));
+ mo(32,'Guess the Next Word',
+  CN(['thinking-face','speech-balloon'],'You just guessed the next word, like a chatbot does! A chatbot has seen <b>so much</b> text that it knows which word usually comes next. It picks a likely word, adds it, then guesses again.','You are a chatbot'),
+  F('B. Guess the next word.',['Twinkle, twinkle, little {{star}}.','One, two, three, {{four}}.','The cat sat on the {{mat}}.'],1),
+  WR('C. Why is it easy to guess the next word in these sentences?',[L]));
+ mo(33,'Chatbot or Person?',
+  CN(['robot','person'],'A chatbot is <b>fast</b> and has read a <b>lot</b> of text. A person has <b>feelings</b>, <b>memories</b> and real <b>experiences</b>, and knows what is happening around them right now.','Different strengths'),
+  WR('B. Write one thing only a person can do.',[L]),
+  WR('C. Write one thing a chatbot can do faster than you.',[L]));
+ mo(34,'How a Chat Works',
+  CN(['books','brain','speech-balloon'],'Before you ever chat, the chatbot was <b>trained</b> on a huge amount of text. When you type a prompt, it uses the <b>patterns</b> it learned to predict an answer. It does not look in a big book of answers.','Before and during a chat'),
+  CH('B. True or false? Circle.',[['The chatbot was trained before you chatted.',0],['It looks up every answer in one big book.',1],['You should check its answer.',0]],TF),
+  WR('C. Why should you read the answer carefully?',[L]));
+ mo(35,'Chatbot Words',
+  BK(['chatbot','prompt','predict','training','made-up answer']),
+  F('B. Use the words in the box.',['Sara typed a {{prompt}} into the chatbot.','The {{chatbot}} replied in two seconds.','Learning from lots of text is called {{training}}.','A chatbot can {{predict}} the next word.','A wrong fact said as true is a {{made-up answer}}.'],1),
+  WR('C. Use the word "prompt" in your own sentence.',[L]));
+ mo(36,'True or False?',
+  CN(['check-mark-button','cross-mark'],'Chatbots are useful, but they <b>can be wrong</b>, they <b>do not have feelings</b>, and they do not always know <b>today\'s news</b>. Use them with a grown-up and check what they say.','Remember'),
+  WR('B. Choose one false sentence above. Rewrite it to make it true.',[L,L]),
+  WR('C. Write your own true sentence about chatbots.',[L]));
+ mo(37,'Chatbot Maths',
+  WP('B. More problems.',['A chatbot answered 9 questions every minute. In 6 minutes it answered {{54}} questions.','A class asked 30 questions. 6 answers needed fixing. {{24}} were fine.','A prompt had 15 words. The answer had 4 times as many. The answer had {{60}} words.']),
+  WR('C. Write your own chatbot word problem.',[L]));
+ mo(38,'Spot the Mistake',
+  NO('Zain: Tell me about the Moon. Chatbot: The Moon goes around the Earth. It makes its own light. People have walked on the Moon.'),
+  CH('B. Right or wrong? Circle.',[['The Moon goes around the Earth.',0],['The Moon makes its own light.',1],['People have walked on the Moon.',0]],['right','wrong']),
+  WR('C. Fix the wrong fact.',[L]));
+ mo(39,'Chat Safely',
+  CN(['shield','locked-with-key'],'Chat safely: use a chatbot with a <b>grown-up</b> nearby, never share <b>private</b> information, <b>check</b> facts, do your <b>own work</b>, and tell a grown-up if anything feels strange or upsetting.','Safe chatting'),
+  WR('B. A chatbot asks, "What is your full name and school?" What will you do?',[L,L]),
+  WR('C. Write one chat safety rule for your class.',[L]));
+ mo(40,'My Chatbot Questions',
+  CN(['red-question-mark','speech-balloon'],'Good chatbot questions are <b>clear</b>, have a <b>topic</b>, say <b>who</b> they are for, and are <b>safe</b> (no private information). Plan how you will <b>check</b> the answers.','Planning questions'),
+  CH('B. Is it a good chatbot question? Circle yes or no.',[['"Explain in 4 sentences why leaves fall, for Grade 3."',0],['"My address is 12 Mall Road. Is it near a park?"',1],['"Stuff."',1]],YN),
+  WR('C. Which question above would you ask? Why?',[L]));
+ addPages(S,'How chatbots work',[
+  pg('Chatbots Warm-up ★','Start here if this topic is new. Play "guess the next word" together.','Know what a chatbot is and how it answers.',
+   CN(['robot','speech-balloon'],'A <b>chatbot</b> is an AI you can type or talk to. It guesses the <b>next word</b>, again and again, to make an answer.','Chatbots'),
+   F('A. Guess the next word.',['Good {{night}}.','Thank {{you}}.','Red, yellow, {{green}}.','Bread and {{butter}}.'],2),
+   CH('B. True or false? Circle.',[['A chatbot is a person.',1],['A chatbot can be wrong.',0],['A chatbot learned from text.',0]],TF),
+   BK(['type','check','private']),
+   F('C. Use the words in the box.',['You {{type}} a question.','You {{check}} the answer.','Keep your address {{private}}.'],1),
+   DR('D. Draw a chatbot on a screen.',80)),
+  pg('Chatbots Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about how chatbots predict and why they make mistakes.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Ahmed says: "A chatbot thinks and feels like me."',1],['Iqra says: "A chatbot predicts words from patterns."',0],['Junaid says: "A chatbot always knows today\'s news."',1],['Hira says: "A chatbot can sound sure and still be wrong."',0]],YN),
+   NO('Chatbot: "A week has 7 days. A year has 12 months. A day has 20 hours."'),
+   WR('B. Find the mistake and fix it.',[L]),
+   WR('C. Why might a chatbot make up a fact?',[L,L]),
+   WP('D. Work it out.',['A chatbot writes 8 words a second. A 96-word answer takes {{12}} seconds.','Out of 40 answers, 1 in every 10 had a mistake. That is {{4}} answers with mistakes.'])),
+  pg('Topic Test: Chatbots (1)','A grown-up reads the instructions and marks the test out of 24.','Check chatbot words and how chatbots work.',
+   SC(24,12,20),
+   MA('1. Match. Write the letter in the box. (4 marks)',['chatbot','prompt','training','predict'],['an AI you type or talk to','what you ask it','learning from lots of text','guess what comes next']),
+   CH('2. True or false? Circle. (4 marks)',[['A chatbot learned from text people wrote.',0],['A chatbot has feelings.',1],['A chatbot can make up facts.',0],['A chatbot never needs checking.',1]],TF),
+   CH('3. Chatbot, person or both? Circle. (4 marks)',[['remember your first day at school',1],['write a list in seconds',0],['answer a question',2],['feel happy',1]],['chatbot','person','both'])),
+  pg('Topic Test: Chatbots (2)','Add up your marks from both pages.','Check safe chatting and spotting mistakes.',
+   CH('4. Safe or not safe? Circle. (4 marks)',[['chatting with a grown-up nearby',0],['sharing your phone number',1],['checking a fact in a book',0],['handing in its answer as your own',1]],['safe','not safe']),
+   NO('Chatbot: "Pakistan has 4 provinces. Its capital is Karachi."'),
+   WR('5. Which fact is wrong? Write the right fact. (4 marks)',[L,L]),
+   WP('6. Solve. (4 marks)',['A chatbot answered 7 questions a minute for 5 minutes. That is {{35}} answers.','20 answers were checked. 3 were wrong. {{17}} were right.']),
+   HOW),
+  pg('Word Mat: How Chatbots Work','Keep this mat next to the computer. Read the words together.','Know the words for how chatbots work.',
+   CN(['robot','speech-balloon'],'<b>chatbot</b>: an AI you type or talk to · <b>prompt</b>: what you ask · <b>training</b>: learning from lots of text · <b>predict</b>: guess what comes next · <b>made-up answer</b>: a wrong fact said as true','Words'),
+   CY('How a chat works',[['books','trained on text'],['writing-hand','you type'],['speech-balloon','it predicts'],['thinking-face','you check']]),
+   CN(['robot','person'],'Chatbot: fast, read lots of text · Person: feelings, memories, knows today','Chatbot or person'),
+   CN(['shield'],'grown-up nearby · keep private things private · check facts · do your own work','Chat safely'),
+   BK(['chatbot','prompt','training','predict','pattern','next word','made-up','check','safe','person']))]);
+});

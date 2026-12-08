@@ -2,47 +2,7 @@
 
 Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content depth). Pages under target, by subject:
 
-## g3-ai (150 pages)
-- p1 0.44 How AI sees, hears and talks / Sensing the World
-- p2 0.26 How AI sees, hears and talks / Seeing With AI
-- p3 0.25 How AI sees, hears and talks / Hearing and Talking
-- p4 0.33 How AI sees, hears and talks / Real or Made by AI?
-- p5 0.35 How AI sees, hears and talks / Design a Helper
-- p6 0.23 How AI sees, hears and talks / Pixels Up Close
-- p7 0.34 How AI sees, hears and talks / Pixel Art
-- p8 0.19 How AI sees, hears and talks / Speech to Text
-- p9 0.25 How AI sees, hears and talks / Sensors Everywhere
-- p10 0.32 How AI sees, hears and talks / Think Like a Scientist
-- p11 0.43 Good prompts and checking answers / What Is a Prompt?
-- p12 0.29 Good prompts and checking answers / Better Prompts
-- p13 0.25 Good prompts and checking answers / Fact or Made Up?
-- p14 0.19 Good prompts and checking answers / How to Check
-- p15 0.15 Good prompts and checking answers / Improve the Prompt
-- p16 0.26 Good prompts and checking answers / Parts of a Good Prompt
-- p17 0.18 Good prompts and checking answers / Fix the Prompt
-- p18 0.26 Good prompts and checking answers / Follow-up Questions
-- p19 0.25 Good prompts and checking answers / Sources
-- p20 0.15 Good prompts and checking answers / Prompt Challenge
-- p21 0.46 AI, fairness and being responsible / Fair for Everyone
-- p22 0.23 AI, fairness and being responsible / Fair or Unfair?
-- p23 0.25 AI, fairness and being responsible / Privacy
-- p24 0.31 AI, fairness and being responsible / AI Helping Pakistan
-- p25 0.28 AI, fairness and being responsible / Be a Responsible User
-- p26 0.20 AI, fairness and being responsible / Strong Passwords
-- p27 0.26 AI, fairness and being responsible / Be Kind Online
-- p28 0.23 AI, fairness and being responsible / AI and Jobs
-- p29 0.30 AI, fairness and being responsible / Fair Robot Design
-- p30 0.31 AI, fairness and being responsible / Responsible Choices
-- p31 0.51 How chatbots work / What Is a Chatbot?
-- p32 0.36 How chatbots work / Guess the Next Word
-- p33 0.36 How chatbots work / Chatbot or Person?
-- p34 0.40 How chatbots work / How a Chat Works
-- p35 0.34 How chatbots work / Chatbot Words
-- p36 0.30 How chatbots work / True or False?
-- p37 0.42 How chatbots work / Chatbot Maths
-- p38 0.41 How chatbots work / Spot the Mistake
-- p39 0.30 How chatbots work / Chat Safely
-- p40 0.25 How chatbots work / My Chatbot Questions
+## g3-ai (110 pages)
 - p41 0.46 Data and bias / What Is Data?
 - p42 0.29 Data and bias / Kinds of Data
 - p43 0.41 Data and bias / The Fruit Robot

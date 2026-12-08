@@ -66,29 +66,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p29 0.20 Hazrat Khadija (RA) / Her Qualities
 - p30 0.04 Hazrat Khadija (RA) / Supporting Others
 
-## g1-islamiat (21 pages)
-- p2 0.34 Kalima and Bismillah / Bismillah
-- p6 0.20 Pillars of Islam / Ramadan
-- p10 0.25 Allah's beautiful names / Names and Meanings
-- p13 0.25 Cleanliness / Clean Habits
-- p14 0.25 Cleanliness / Keep It Clean
-- p15 0.15 Cleanliness / My Clean Routine
-- p16 0.25 Respecting parents / Respect at Home
-- p17 0.09 Respecting parents / Ways to Help
-- p18 0.36 Respecting parents / A Card for Parents
-- p19 0.20 Truthfulness / True or Not?
-- p20 0.10 Truthfulness / Honest Choices
-- p21 0.04 Truthfulness / My Promise
-- p22 0.20 The mosque / At the Mosque
-- p23 0.25 The mosque / Mosque Words
-- p24 0.36 The mosque / Our Mosque
-- p25 0.25 Ramadan and Eid / Ramadan Words
-- p26 0.20 Ramadan and Eid / Good Deeds
-- p27 0.36 Ramadan and Eid / My Eid
-- p28 0.20 Kindness to animals / Kind or Unkind?
-- p29 0.15 Kindness to animals / Caring for Plants
-- p30 0.09 Kindness to animals / Bird Water Pot
-
 ## g3-english (11 pages)
 - p40 0.68 Adverbs and adverbials / Write with Adverbials
 - p50 0.48 Figurative language / Write with Figurative Language
@@ -101,6 +78,17 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p154 0.65 Adverbs and adverbials / Topic Test: Adverbs and Adverbials (2)
 - p159 0.74 Figurative language / Topic Test: Figurative Language (2)
 - p160 0.72 Figurative language / Word Mat: Figurative Language
+
+## g1-islamiat (9 pages)
+- p2 0.34 Kalima and Bismillah / Bismillah
+- p6 0.20 Pillars of Islam / Ramadan
+- p10 0.25 Allah's beautiful names / Names and Meanings
+- p25 0.25 Ramadan and Eid / Ramadan Words
+- p26 0.20 Ramadan and Eid / Good Deeds
+- p27 0.36 Ramadan and Eid / My Eid
+- p28 0.20 Kindness to animals / Kind or Unkind?
+- p29 0.15 Kindness to animals / Caring for Plants
+- p30 0.09 Kindness to animals / Bird Water Pot
 
 ## g3-science (7 pages)
 - p73 0.74 Earth and the Moon / Light or Reflected Light?

@@ -7906,3 +7906,204 @@ DEPTH.push(({addPages})=>{const S='g1-islamiat';
    BK(['blessing','grateful','thank','Allah','share','waste']),
    DR('Draw one blessing you are thankful for.',165))]);
 });
+
+/* D138: Grade 1 Islamiat (g1-islamiat) topics 5 to 8 (Cleanliness; Respecting parents; Truthfulness; The mosque).
+   Religious facts only from the Single National Curriculum Class 1 Islamiat (FDE Class 1 instructional guide): we must be clean (body and clothes)
+   and do wudu before Salah; go to the mosque clean and with wudu, keep it clean, sit quietly, respect every place of worship; the mosque is the place
+   of prayer; the azan is the call to prayer, we listen and repeat its words, Hazrat Bilal (RA); obeying Ammi and Abbu, respecting elders, loving
+   younger children, telling the truth, keeping promises, sharing; salam when entering the home; the Holy Prophet (PBUH) was Sadiq and Amin.
+   Everyday habits (washing hands, brushing teeth, tidying) are given as good habits, not as religious rulings. No Arabic text, Quran verses, Hadith or duas.
+   Not used (not in the outline): steps of wudu in detail, imam, minaret, Jumu'ah. */
+DEPTH.push(({addPages})=>{const S='g1-islamiat';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you know now.',['I know ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const CL=['clean','not clean'],RS=['respectful','not respectful'],TR=['truthful','not truthful'],GD=['good','not good'];
+
+ /* ---- Topic 5: Cleanliness ---- */
+ mo(13,'Clean Habits',
+  CN(['soap','toothbrush','shower'],'Keeping clean keeps us healthy. Before <b>Salah</b> our body and clothes must be clean, and we do <b>wudu</b>.','Keeping clean'),
+  BK(['soap','teeth','bath','clothes','bin','nails']),
+  FP('Write the missing word. Use the words in the box.',[['soap','I wash my hands with {{soap}}.'],['toothbrush','I brush my {{teeth}}.'],['bathtub','I take a {{bath}}.'],['t-shirt','I wear clean {{clothes}}.'],['wastebasket','I put litter in the {{bin}}.'],['scissors','A grown-up cuts my {{nails}}.']],2));
+ mo(14,'Keep It Clean',
+  CP('Clean or not clean? Circle.',[['broom','sweeping the floor',0],['litter-in-bin-sign','using the dustbin',0],['wastebasket','dropping wrappers on the road',1],['potable-water','leaving the tap running',1]],CL),
+  CH('Circle the answer.',[['Where does litter go?',['in the bin','on the floor'],0],['Before Salah our clothes must be ...',['clean','muddy'],0],['After playing, my toys go ...',['back in the box','all over the floor'],0],['Before we pray we do ...',['wudu','a dance'],0]]),
+  WR('Write one way you keep your school clean.',['I keep my school clean by ______________________________.']));
+ mo(15,'My Clean Routine',
+  CY('Fill in my clean day.',[['sunrise','Morning: I {{brush}} my teeth.'],['soap','Before lunch: I {{wash}} my hands.'],['broom','After play: I {{tidy}} my toys.'],['bathtub','Evening: I have a {{bath}}.'],['crescent-moon','Night: I brush my teeth {{again}}.']]),
+  BK(['brush','wash','tidy','bath','again']),
+  CH('True or false? Circle.',[['We need a clean body and clean clothes for Salah.',0],['Dirty hands are fine for eating.',1],['We do wudu before Salah.',0]],TF));
+
+ /* ---- Topic 6: Respecting parents ---- */
+ mo(16,'Respect at Home',
+  CN(['woman-with-headscarf','man','old-man','baby'],'We <b>obey</b> Ammi and Abbu. We <b>respect</b> our elders. We <b>love</b> younger children.','Good manners at home'),
+  CP('Respectful or not respectful? Circle.',[['old-woman','talking softly to Nani',0],['teapot','bringing tea for Dada',0],['speaking-head','talking back to Abbu',1],['baby','playing kindly with a baby',0]],RS),
+  BK(['obey','respect','love']),
+  F('Use the words in the box.',['We {{obey}} our parents.','We {{respect}} our elders.','We {{love}} younger children.'],1));
+ mo(17,'Ways to Help',
+  FP('How can you help at home? Write the word.',[['broom','I help to {{sweep}}.'],['fork-and-knife-with-plate','I lay the {{table}}.'],['potted-plant','I water the {{plants}}.'],['teddy-bear','I tidy my {{toys}}.'],['shopping-bags','I carry the {{bags}}.'],['socks','I fold my {{socks}}.']],2),
+  BK(['sweep','table','plants','toys','bags','socks']),
+  CH('What should you do? Circle.',[['Ammi says, “Time for bed.”',['go to bed','say no'],0],['Abbu is carrying heavy bags.',['help him','keep watching TV'],0],['Dada calls your name.',['answer politely','ignore him'],0],['Your little brother wants to play.',['share your toys','push him away'],0]]));
+ mo(18,'A Card for Parents',
+  CH('Circle the kind words for your card.',[['Thank you, Ammi',0],['Go away',1],['I love you, Abbu',0],['You are the best',0]],['kind','not kind']),
+  WR('Write two things your parents do for you.',['1. ______________________________','2. ______________________________']),
+  WR('Write a promise to your parents.',['I promise to ______________________________.']));
+
+ /* ---- Topic 7: Truthfulness ---- */
+ mo(19,'True or Not?',
+  CN(['star','red-heart'],'The Holy Prophet (PBUH) always told the truth. People called him <b>Sadiq</b> (truthful) and <b>Amin</b> (trustworthy).','Sadiq and Amin'),
+  CP('Truthful or not truthful? Circle.',[['speech-balloon','telling the teacher what really happened',0],['red-apple','saying “I ate it” when I did',0],['thinking-face','saying “I did my homework” when I did not',1],['gem-stone','handing in a ring I found',0]],TR),
+  F('Fill in.',['People called the Holy Prophet (PBUH) {{Sadiq}}, the truthful.','People called him {{Amin}}, the trustworthy.'],1),
+  BK(['Sadiq','Amin']));
+ mo(20,'Honest Choices',
+  CH('What should you do? Circle.',[['You spilled the juice.',['say “I did it”','blame the cat'],0],['Your friend asks to borrow a book.',['give it back on time','lose it'],0],['You promised to help Ammi.',['keep your promise','forget it'],0],['The teacher asks who drew on the desk. It was you.',['tell the truth','stay quiet'],0]]),
+  CH('True or false? Circle.',[['Telling the truth is a good habit.',0],['We keep our promises.',0],['It is fine to lie if no one sees.',1],['Sadiq means truthful.',0]],TF),
+  WR('Write about a time you told the truth.',['I told the truth when ______________________________.']),
+  DR('Draw yourself telling the truth.',80));
+ mo(21,'My Promise',
+  CN(['handshake','check-mark-button'],'A <b>promise</b> is when we say we will do something. Good Muslims <b>keep</b> their promises and tell the truth.','Keeping promises'),
+  CH('Kept or broken? Circle.',[['I said I would tidy my room and I did.',0],['I said I would share and then I did not.',1],['I promised to return the pencil and I did.',0],['I promised to come home on time and I was late.',1]],['kept','broken']),
+  BK(['truth','promise','Amin']),
+  F('Use the words in the box.',['I always tell the {{truth}}.','I keep my {{promise}}.','A trustworthy person is {{Amin}}.'],1),
+  WR('Write one more promise.',['I promise to ______________________________.']));
+
+ /* ---- Topic 8: The mosque ---- */
+ mo(22,'At the Mosque',
+  CN(['mosque','droplet'],'The <b>mosque</b> is the place where Muslims pray together. We go to the mosque clean and with <b>wudu</b>. We keep it clean and sit quietly.','The mosque'),
+  CH('Circle the answer.',[['The mosque is a place to ...',['pray','play cricket'],0],['We go to the mosque with ...',['wudu','muddy feet'],0],['In the mosque we sit ...',['quietly','noisily'],0],['We keep the mosque ...',['clean','messy'],0]]),
+  CP('Good or not good in the mosque? Circle.',[['shushing-face','keeping quiet',0],['wastebasket','leaving wrappers on the floor',1],['person-running','running about',1],['droplet','coming with wudu',0]],GD));
+ mo(23,'Mosque Words',
+  CN(['loudspeaker','mosque'],'The <b>azan</b> is the call to prayer. When we hear it, we stop, listen quietly and repeat its words. Hazrat Bilal (RA) gave the azan.','The azan'),
+  BK(['mosque','azan','wudu','pray','clean']),
+  F('Use the words in the box.',['Muslims {{pray}} together in the {{mosque}}.','The {{azan}} is the call to prayer.','We do {{wudu}} before Salah.','We keep the mosque {{clean}}.'],1),
+  CH('True or false? Circle.',[['We talk loudly when the azan is called.',1],['Hazrat Bilal (RA) gave the azan.',0],['We respect every place of worship.',0]],TF));
+ mo(24,'Our Mosque',
+  WR('Write about a mosque you know.',['The mosque is near ______________________________.','I go there with ______________________________.']),
+  CH('Before you go to the mosque. Yes or no? Circle.',[['I am clean.',0],['I have done wudu.',0],['I bring a ball to play.',1]],YN),
+  NO('<b>Remember</b>: the mosque is a place of prayer. Go clean and with wudu, sit quietly and keep it clean.'));
+
+ /* ---- new pages: Topic 5 ---- */
+ addPages(S,'Cleanliness',[
+  pg('Keeping Clean Warm-up ★','Start here if this topic is new. Act out washing your hands together.','Name everyday clean habits and know we are clean for Salah.',
+   CN(['soap','toothbrush','t-shirt'],'We wash our hands, brush our teeth and wear clean clothes. Before <b>Salah</b> we are clean and do <b>wudu</b>.','Keeping clean'),
+   CP('A. Clean or not clean? Circle.',[['soap','washing hands',0],['toothbrush','brushing teeth',0],['wastebasket','litter on the floor',1],['t-shirt','muddy shirt',1]],CL),
+   BK(['soap','teeth']),
+   F('B. Use the words in the box.',['I wash my hands with {{soap}}.','I brush my {{teeth}}.'],1),
+   DR('C. Draw something you use to keep clean.',140)),
+  pg('Keeping Clean Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain why we keep clean and choose clean habits.',
+   CH('A. True or false? Circle.',[['Our body and clothes must be clean for Salah.',0],['We do wudu before Salah.',0],['It is fine to eat with dirty hands.',1],['We go to the mosque clean.',0],['Litter belongs on the road.',1]],TF),
+   CH('B. Which is the odd one out? Circle it.',[['Clean habits',['brushing teeth','washing hands','throwing litter'],2],['Things that help us keep clean',['soap','mud','toothbrush'],1]]),
+   CH('C. What should you do? Circle.',[['You come in from playing football.',['wash your hands','eat straight away'],0],['There is a wrapper on the classroom floor.',['put it in the bin','kick it'],0],['It is time for Salah and your shirt is muddy.',['change into clean clothes','pray in it anyway'],0]]),
+   WR('D. Why should we keep clean? Write one reason.',['We keep clean because ______________________________.'])),
+  pg('Topic Test: Cleanliness (1)','A grown-up reads the instructions and marks the test out of 20.','Check clean habits.',
+   SC(20,10,16),
+   FP('1. Write the missing word. (5 marks)',[['soap','wash with {{soap}}'],['toothbrush','brush my {{teeth}}'],['bathtub','take a {{bath}}'],['wastebasket','litter in the {{bin}}'],['broom','{{sweep}} the floor']],2),
+   BK(['soap','teeth','bath','bin','sweep']),
+   CP('2. Clean or not clean? Circle. (5 marks)',[['soap','washing hands before eating',0],['potable-water','leaving the tap running',1],['t-shirt','wearing clean clothes',0],['wastebasket','dropping litter',1],['broom','tidying my room',0]],CL)),
+  pg('Topic Test: Cleanliness (2)','Add up your marks from both pages.','Check being clean for Salah.',
+   CH('3. Circle the answer. (4 marks)',[['Before Salah our body must be ...',['clean','dirty'],0],['Before Salah we do ...',['wudu','homework'],0],['We wash hands after using the ...',['toilet','swing'],0],['We go to the mosque ...',['clean','muddy'],0]]),
+   CH('4. True or false? Circle. (4 marks)',[['Keeping clean keeps us healthy.',0],['We brush our teeth once a week.',1],['We put litter in the bin.',0],['Clean clothes are needed for Salah.',0]],TF),
+   BK(['clean','wudu']),
+   F('5. Use the words in the box. (2 marks)',['We keep our body {{clean}}.','We do {{wudu}} before Salah.'],1),
+   HOW),
+  pg('Word Mat: Cleanliness','Keep this mat on the table. Read the words together.','Know the words for keeping clean.',
+   CN(['soap','toothbrush','bathtub'],'<b>wash</b> hands with soap · <b>brush</b> teeth morning and night · have a <b>bath</b>','My body'),
+   CN(['t-shirt','socks'],'Wear <b>clean clothes</b>. Our body and clothes must be clean for <b>Salah</b>, and we do <b>wudu</b>.','Clean for Salah'),
+   CN(['broom','litter-in-bin-sign'],'<b>sweep</b> · <b>tidy</b> · put litter in the <b>bin</b> · keep the mosque, school and home clean','Clean places'),
+   BK(['clean','soap','wash','brush','bath','wudu','tidy','bin']),
+   DR('Draw your clean routine.',150))]);
+
+ /* ---- new pages: Topic 6 ---- */
+ addPages(S,'Respecting parents',[
+  pg('Respecting Parents Warm-up ★','Start here if this topic is new. Talk about who looks after you.','Say how we obey parents, respect elders and love little ones.',
+   CN(['woman-with-headscarf','man'],'Ammi and Abbu look after us. We <b>obey</b> them and <b>help</b> them.','Our parents'),
+   CP('A. Respectful or not respectful? Circle.',[['waving-hand','saying salam to Dada',0],['speaking-head','shouting at Ammi',1],['broom','helping Abbu',0],['thumbs-down','not listening',1]],RS),
+   BK(['obey','help']),
+   F('B. Use the words in the box.',['I {{obey}} Ammi and Abbu.','I {{help}} at home.'],1),
+   DR('C. Draw your family.',140)),
+  pg('Respecting Parents Challenge ★★★','Read each question on your own first. A grown-up can help.','Choose respectful actions and explain them.',
+   CH('A. True or false? Circle.',[['We obey our parents.',0],['We can be rude to elders.',1],['We love younger children.',0],['We say salam when we come home.',0],['Sharing is a bad habit.',1]],TF),
+   CH('B. What is the best thing to do? Circle.',[['Ammi is tired after cooking.',['help clear the plates','ask for more snacks'],0],['Nana cannot reach his stick.',['pass it to him','laugh'],0],['Your baby cousin wants your crayon.',['share one','grab it back'],0],['Abbu says to switch off the TV.',['switch it off','turn it up'],0]]),
+   CH('C. Which is the odd one out? Circle it.',[['',['obeying','helping','shouting'],2],['',['being rude','respecting','sharing'],0]]),
+   WR('D. Your parents look after you. How can you thank them?',['I can ______________________________.'])),
+  pg('Topic Test: Respecting Parents (1)','A grown-up reads the instructions and marks the test out of 20.','Check respectful actions at home.',
+   SC(20,10,16),
+   CP('1. Respectful or not respectful? Circle. (5 marks)',[['teapot','bringing water for Dadi',0],['speaking-head','talking back',1],['old-man','helping Nana walk',0],['baby','being kind to a baby',0],['thumbs-down','ignoring Ammi',1]],RS),
+   CH('2. Circle the answer. (5 marks)',[['We ... our parents.',['obey','shout at'],0],['We ... our elders.',['respect','push'],0],['We ... younger children.',['love','tease'],0],['When we come home we say ...',['salam','nothing'],0],['We ... our toys with others.',['share','hide'],0]])),
+  pg('Topic Test: Respecting Parents (2)','Add up your marks from both pages.','Check helping and kind words.',
+   FP('3. How can you help? Write the word. (4 marks)',[['broom','{{sweep}} the floor'],['potted-plant','water the {{plants}}'],['teddy-bear','tidy my {{toys}}'],['fork-and-knife-with-plate','lay the {{table}}']],2),
+   BK(['sweep','plants','toys','table']),
+   CH('4. Kind words or unkind words? Circle. (4 marks)',[['Thank you, Ammi.',0],['I won’t do it.',1],['May I help you, Abbu?',0],['Leave me alone, Dadi.',1]],['kind','unkind']),
+   BK(['obey','respect']),
+   F('5. Use the words in the box. (2 marks)',['We {{obey}} Ammi and Abbu.','We {{respect}} our elders.'],1),
+   HOW),
+  pg('Word Mat: Respecting Parents','Keep this mat on the table. Read the words together.','Know the words for good manners at home.',
+   CN(['woman-with-headscarf','man'],'<b>obey</b> Ammi and Abbu · <b>help</b> at home · say <b>thank you</b>','Parents'),
+   CN(['old-man','old-woman'],'<b>respect</b> elders · talk softly · listen when they speak','Elders'),
+   CN(['baby','teddy-bear'],'<b>love</b> younger children · <b>share</b> toys · be gentle','Little ones'),
+   NO('<b>Coming home</b>: say salam when you go into and out of your home.'),
+   BK(['obey','respect','love','help','share','salam','thank you','kind']),
+   DR('Draw a way you help at home.',180))]);
+
+ /* ---- new pages: Topic 7 ---- */
+ addPages(S,'Truthfulness',[
+  pg('Telling the Truth Warm-up ★','Start here if this topic is new. Talk about what telling the truth means.','Know that we tell the truth like the Holy Prophet (PBUH).',
+   CN(['star','speech-balloon'],'Telling the <b>truth</b> means saying what really happened. The Holy Prophet (PBUH) always told the truth.','The truth'),
+   CH('A. Truthful or not truthful? Circle.',[['I broke it, I am sorry.',0],['It was not me! (but it was)',1],['I found this, it is yours.',0],['I did my homework. (but I did not)',1]],TR),
+   BK(['truth','Sadiq']),
+   F('B. Use the words in the box.',['I tell the {{truth}}.','The Holy Prophet (PBUH) was called {{Sadiq}}.'],1),
+   DR('C. Draw yourself telling the truth.',130)),
+  pg('Telling the Truth Challenge ★★★','Read each question on your own first. A grown-up can help.','Make honest choices and explain Sadiq and Amin.',
+   CH('A. True or false? Circle.',[['Sadiq means truthful.',0],['Amin means trustworthy.',0],['A small lie is fine.',1],['We keep our promises.',0]],TF),
+   CH('B. What should you do? Circle.',[['Your sister is blamed for something you did.',['say “It was me”','stay quiet'],0],['A friend gives you a toy to keep safe.',['look after it','give it away'],0],['You get a sum wrong.',['tell the truth','rub out the teacher’s tick'],0]]),
+   MA('C. Match. Write the letter in the box.',['Sadiq','Amin','promise','truth'],['truthful','trustworthy','I say I will and I do','what really happened']),
+   WR('D. Why do people trust a truthful person?',['Because ______________________________.'])),
+  pg('Topic Test: Truthfulness (1)','A grown-up reads the instructions and marks the test out of 20.','Check telling the truth.',
+   SC(20,10,16),
+   CH('1. Truthful or not truthful? Circle. (5 marks)',[['Saying sorry when I break something',0],['Blaming my friend',1],['Giving back extra money',0],['Saying I tidied when I did not',1],['Telling Abbu what really happened',0]],TR),
+   CH('2. Circle the answer. (5 marks)',[['The Holy Prophet (PBUH) was called Sadiq. Sadiq means ...',['truthful','strong'],0],['Amin means ...',['trustworthy','fast'],0],['A promise should be ...',['kept','broken'],0],['If I find something, I ...',['give it back','keep it'],0],['Telling the truth is a ...',['good habit','bad habit'],0]]),
+   WR('Write one true sentence about yourself. (no marks)',['______________________________________'])),
+  pg('Topic Test: Truthfulness (2)','Add up your marks from both pages.','Check keeping promises.',
+   CH('3. Kept or broken? Circle. (4 marks)',[['I said I would help and I did.',0],['I said I would share and I did not.',1],['I promised to be on time and I was.',0],['I promised to return a book and I lost it.',1]],['kept','broken']),
+   MA('4. Match. Write the letter in the box. (4 marks)',['Sadiq','Amin','truth','promise'],['truthful','trustworthy','what really happened','I say I will and I do']),
+   BK(['truth','promises']),
+   F('5. Use the words in the box. (2 marks)',['I always tell the {{truth}}.','I keep my {{promises}}.'],1),
+   HOW),
+  pg('Word Mat: Truthfulness','Keep this mat on the table. Read the words together.','Know the words about telling the truth.',
+   CN(['star','red-heart'],'The Holy Prophet (PBUH) was <b>Sadiq</b> (truthful) and <b>Amin</b> (trustworthy).','Our best example'),
+   CN(['speech-balloon','check-mark-button'],'<b>truth</b>: what really happened · <b>honest</b>: I do not lie or cheat','Telling the truth'),
+   CN(['handshake'],'A <b>promise</b>: I say I will do something, and I do it.','Promises'),
+   NO('<b>Honest choices</b>: say sorry · give back what I find · do not blame others · keep my promises'),
+   BK(['truth','truthful','honest','Sadiq','Amin','trustworthy','promise','sorry']),
+   DR('Draw yourself keeping a promise.',110))]);
+
+ /* ---- new pages: Topic 8 ---- */
+ addPages(S,'The mosque',[
+  pg('The Mosque Warm-up ★','Start here if this topic is new. Look at a picture of a mosque together.','Know that the mosque is where Muslims pray.',
+   CN(['mosque'],'The <b>mosque</b> is where Muslims pray together. We go there clean and with wudu.','The mosque'),
+   CP('A. Good or not good in the mosque? Circle.',[['shushing-face','sitting quietly',0],['person-running','running',1],['droplet','coming with wudu',0],['megaphone','shouting',1]],GD),
+   BK(['pray','quietly']),
+   F('B. Use the words in the box.',['In the mosque we {{pray}}.','We sit {{quietly}}.'],1),
+   DR('C. Draw a mosque.',140)),
+  pg('The Mosque Challenge ★★★','Read each question on your own first. A grown-up can help.','Explain good manners in the mosque and the azan.',
+   CH('A. True or false? Circle.',[['The mosque is a place of prayer.',0],['We can drop litter in the mosque.',1],['We go to the mosque with wudu.',0],['We respect every place of worship.',0],['We play loud games in the mosque.',1]],TF),
+   CH('B. What should you do? Circle.',[['You hear the azan while playing.',['stop and listen','play louder'],0],['You see a wrapper on the mosque floor.',['pick it up','leave it'],0],['Your friend is talking loudly in the mosque.',['ask him to be quiet','join in'],0]]),
+   CH('C. Which is the odd one out? Circle it.',[['In the mosque',['praying','sitting quietly','shouting'],2],['Before going to the mosque',['wudu','clean clothes','muddy shoes'],2]]),
+   WR('D. Why do we sit quietly in the mosque?',['So that ______________________________.'])),
+  pg('Topic Test: The Mosque (1)','A grown-up reads the instructions and marks the test out of 20.','Check manners in the mosque.',
+   SC(20,10,16),
+   CP('1. Good or not good in the mosque? Circle. (5 marks)',[['shushing-face','keeping quiet',0],['person-running','running',1],['droplet','coming with wudu',0],['wastebasket','dropping litter',1],['broom','keeping it clean',0]],GD),
+   CH('2. Circle the answer. (5 marks)',[['Muslims pray together in the ...',['mosque','market'],0],['We go to the mosque ...',['clean','muddy'],0],['The call to prayer is the ...',['azan','bell'],0],['When we hear the azan we ...',['listen quietly','shout'],0],['Who gave the azan?',['Hazrat Bilal (RA)','a shopkeeper'],0]])),
+  pg('Topic Test: The Mosque (2)','Add up your marks from both pages.','Check words about the mosque and the azan.',
+   CH('3. True or false? Circle. (4 marks)',[['We keep the mosque clean.',0],['We talk loudly in the mosque.',1],['We respect every place of worship.',0],['The azan is a song for playing.',1]],TF),
+   BK(['mosque','azan','wudu','quietly']),
+   F('4. Use the words in the box. (4 marks)',['We pray in the {{mosque}}.','The {{azan}} is the call to prayer.','We do {{wudu}} before Salah.','We sit {{quietly}}.'],1),
+   CH('5. Circle the answer. (2 marks)',[['We go to the mosque to ...',['pray','play'],0],['We keep the mosque ...',['clean','dirty'],0]]),
+   HOW),
+  pg('Word Mat: The Mosque','Keep this mat on the table. Read the words together.','Know the words for the mosque and the azan.',
+   CN(['mosque'],'The <b>mosque</b> is the place where Muslims <b>pray</b> together.','Mosque'),
+   CN(['loudspeaker'],'The <b>azan</b> is the call to prayer. We listen quietly and repeat its words. Hazrat <b>Bilal</b> (RA) gave the azan.','Azan'),
+   NO('<b>Mosque manners</b>: go clean and with <b>wudu</b> · sit <b>quietly</b> · keep it <b>clean</b> · respect every place of worship'),
+   BK(['mosque','pray','azan','wudu','clean','quietly','respect','Salah']),
+   DR('Draw a mosque you know.',205))]);
+});

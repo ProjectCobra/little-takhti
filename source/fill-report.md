@@ -459,40 +459,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p149 0.31 My AI rules / Rule Words
 - p150 0.37 My AI rules / My AI Rules Poster
 
-## g3-computer (32 pages)
-- p51 0.40 Coding with loops and conditions / Algorithms and Sequences
-- p52 0.38 Coding with loops and conditions / What Is a Loop?
-- p53 0.39 Coding with loops and conditions / Loops in Real Life
-- p54 0.31 Coding with loops and conditions / Draw with Loops
-- p55 0.45 Coding with loops and conditions / What Is a Condition?
-- p56 0.33 Coding with loops and conditions / If Then Else
-- p57 0.34 Coding with loops and conditions / Loops or Conditions?
-- p58 0.36 Coding with loops and conditions / Run the Code
-- p59 0.49 Coding with loops and conditions / Debug It!
-- p60 0.50 Coding with loops and conditions / Design a Game
-- p61 0.48 Online research and checking sources / What Is Research?
-- p62 0.38 Online research and checking sources / Keywords
-- p63 0.53 Online research and checking sources / Reading Search Results
-- p64 0.62 Online research and checking sources / Can I Trust It?
-- p65 0.40 Online research and checking sources / Fact Check
-- p66 0.50 Online research and checking sources / Real or Fake?
-- p67 0.41 Online research and checking sources / Your Own Words
-- p68 0.56 Online research and checking sources / Research Steps
-- p69 0.37 Online research and checking sources / Safe Searching
-- p70 0.45 Online research and checking sources / My Research Project
-- p71 0.53 Cyberbullying and kindness / What Is Cyberbullying?
-- p72 0.40 Cyberbullying and kindness / Kind or Unkind?
-- p73 0.50 Cyberbullying and kindness / How Does It Feel?
-- p74 0.56 Cyberbullying and kindness / Stop, Block, Tell
-- p75 0.53 Cyberbullying and kindness / Be an Upstander
-- p76 0.41 Cyberbullying and kindness / THINK Before You Post
-- p77 0.40 Cyberbullying and kindness / Kind Words Online
-- p78 0.49 Cyberbullying and kindness / What Would You Do?
-- p79 0.54 Cyberbullying and kindness / Kindness Maths
-- p80 0.42 Cyberbullying and kindness / My Kindness Pledge
-- p119 0.74 Loops / Topic Test: Loops (2)
-- p127 0.74 Kindness online / Kindness Online Challenge ★★★
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -694,6 +660,10 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 ## kg-urdu (2 pages)
 - p115 0.69 نظم: ہماری گائے / آسان مشق ★: ہماری گائے
 - p132 0.68 آسان متضاد / جانچ: آسان متضاد (۱)
+
+## g3-computer (2 pages)
+- p119 0.74 Loops / Topic Test: Loops (2)
+- p127 0.74 Kindness online / Kindness Online Challenge ★★★
 
 ## g2-english (1 pages)
 - p85 0.73 Writing practice / Story: The Lion and the Mouse

@@ -6567,3 +6567,195 @@ DEPTH.push(({addPages})=>{const S='g3-computer';
    CY('Steps to a poster',[['thinking-face','plan'],['pencil','sketch'],['laptop','make'],['magnifying-glass-tilted-left','check'],['printer','print']]),
    BK(['purpose','audience','title','slogan','details','font','contrast','text box','sketch','print']))]);
 });
+
+/* D120: Grade 3 ICT topics 13 to 15 (Coding with loops and conditions; Online research and checking sources; Cyberbullying and kindness).
+   Old pages topped up (g3-computer p51 to p80); new Warm-up, Challenge, Topic Test and Word Mat pages appended at the end. */
+DEPTH.push(({addPages})=>{const S='g3-computer';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now and one thing to practise.',['I can ______________________________.','I will practise ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const TBL=rows=>NO('<table style="border-collapse:collapse;margin:2px auto">'+rows.map((r,i)=>'<tr>'+r.split('|').map((c,j)=>`<td style="border:1.5px solid #555;padding:2px 12px;text-align:center;${i===0||j===0?'background:#E8F3EC;font-weight:700':''}">${c}</td>`).join('')+'</tr>').join('')+'</table>');
+ const LC=['loop','condition'];
+
+ /* ---- Topic 13: Coding with loops and conditions ---- */
+ mo(51,'Algorithms and Sequences',
+  F('B. Put the steps for making a cup of tea in order. Write 1 to 5.',['Pour the tea into a cup. {{4}}','Boil the water. {{1}}','Add milk and drink it. {{5}}','Put the tea leaves in the pot. {{2}}','Pour the hot water into the pot. {{3}}'],1),
+  WR('C. Write an algorithm with 4 clear steps for washing your hands.',['1. ______________________________','2. ______________________________','3. ______________________________','4. ______________________________']));
+ mo(52,'What Is a Loop?',
+  WR('B. Write each one as a loop.',['turn, turn, turn, turn = ______________________','hop, hop, hop, hop, hop, hop = ______________________','clap, stamp, clap, stamp, clap, stamp = repeat ____ times: ______________']),
+  CH('C. A repeat loop or a forever loop? Circle.',[['A fan that spins until you switch it off',1],['Knock on the door 3 times',0],['A clock that keeps ticking',1],['Jump 10 times',0]],['repeat loop','forever loop']));
+ mo(53,'Loops in Real Life',
+  CN(['repeat-button','spiral-calendar','mantelpiece-clock'],'Loops are all around us. The days of the week repeat every 7 days. A clock hand goes round and round. A song chorus is sung again and again. Spotting repeats helps us write shorter code.','Repeats everywhere'),
+  WP('B. Work it out.',['A bird flaps its wings 5 times a second. In 4 seconds it flaps {{20}} times.','A chorus has 4 lines and is sung 3 times. That is {{12}} lines.','Ali skips 10 times, then does it 6 times over. That is {{60}} skips.']));
+ mo(54,'Draw with Loops',
+  CN(['triangular-ruler','repeat-button'],'The turns in a whole shape always add up to <b>360 degrees</b>. So each turn = 360 ÷ the number of sides. Square: 360 ÷ 4 = 90. Triangle: 360 ÷ 3 = 120.','The turn rule'),
+  CH('B. Which shape does the code draw? Circle.',[['repeat 4 times: move 10, turn 90',['square','triangle'],0],['repeat 3 times: move 10, turn 120',['hexagon','triangle'],1],['repeat 6 times: move 10, turn 60',['hexagon','square'],0],['repeat 8 times: move 10, turn 45',['pentagon','octagon'],1]]),
+  DR('Draw the path: repeat 4 times: move 2 squares, turn right',110));
+ mo(55,'What Is a Condition?',
+  CH('B. Is it a condition? Circle yes or no.',[['If it is sunny, then wear a cap.',0],['Move 10 steps.',1],['If the cat touches the ball, then say Got it!',0],['Repeat 4 times: jump.',1]],YN),
+  WR('C. Finish each condition.',['If I am thirsty, then ______________________________','If the bus is late, then ______________, else ______________']));
+ mo(56,'If Then Else',
+  CN(['vertical-traffic-light','right-arrow'],'<b>if</b> asks a yes or no question. <b>then</b> says what to do when the answer is yes. <b>else</b> says what to do when the answer is no. Only one of them happens each time.','if ... then ... else'),
+  F('B. Write then or else.',['If it is raining, {{then}} take an umbrella, {{else}} wear a cap.','If the answer is right, {{then}} add a point, {{else}} try again.'],1),
+  CH('C. Code: if score > 10, then say You win!, else say Keep going. What does the sprite say?',[['score = 12',['You win!','Keep going'],0],['score = 7',['You win!','Keep going'],1],['score = 10',['You win!','Keep going'],1]]));
+ mo(57,'Loops or Conditions?',
+  CN(['repeat-button','thinking-face'],'A <b>loop</b> does the same thing again and again. Look for the words <b>repeat</b>, <b>forever</b> and <b>until</b>. A <b>condition</b> makes a choice. Look for the words <b>if</b>, <b>then</b> and <b>else</b>.','How to tell'),
+  SO('B. Sort these too.',LC,['forever: move 5','if the door is locked, then knock','repeat 3 times: clap','if it is 1 pm, then eat lunch'],[0,1,0,1]));
+ mo(58,'Run the Code',
+  NO('Code 2: lives = 3. Repeat 3 times: take away 1 from lives. If lives = 0, then say Game over, else say Play on.'),
+  TBL(['Loop turn|lives','start|3','after 1|2','after 2|______','after 3|______']),
+  F('B. Trace code 2.',['The loop runs {{3}} times.','After the loop, lives = {{0}}.','The sprite says {{Game over}}.','If the loop ran 2 times, the sprite would say {{Play on}}.'],1));
+ mo(59,'Debug It!',
+  F('B. Fix the bug.',['Triangle: repeat 4 times: turn 120. It should be repeat {{3}} times.'],1),
+  CY('C. Debugging steps',[['eyes','run it and watch'],['magnifying-glass-tilted-left','find where it goes wrong'],['hammer','fix one thing'],['repeat-button','test again']]));
+ mo(60,'Design a Game',
+  CN(['joystick','light-bulb'],'Good games have a <b>goal</b>, a <b>loop</b> that keeps the game running, <b>conditions</b> that check for points or crashes, and a <b>score</b> or a timer.','Parts of a game'),
+  CH('B. Loop or condition? Circle.',[['forever: move the mouse',0],['if touching the mouse, then add 1 to score',1]],LC));
+ addPages(S,'Coding with loops and conditions',[
+  pg('Loops and Conditions Warm-up ★','Start here if this topic is new. Act out the code together.','Know what loops and conditions do.',
+   CN(['repeat-button','vertical-traffic-light'],'A <b>loop</b> repeats steps: <b>repeat 3 times: clap</b>. A <b>condition</b> makes a choice: <b>if</b> the light is red, <b>then</b> stop.','Two big ideas'),
+   BK(['repeat','if','then','order']),
+   F('A. Use the words in the box.',['An algorithm is steps in the right {{order}}.','A loop says {{repeat}} 3 times.','A condition starts with {{if}}.','If it is cold, {{then}} wear a jumper.'],1),
+   FP('B. How many times? Fill in.',[['clapping-hands','clap, clap, clap = repeat {{3}} times'],['running-shoe','step, step, step, step = repeat {{4}} times'],['bell','ring, ring = repeat {{2}} times'],['frog','hop, hop, hop, hop, hop = repeat {{5}} times']],2),
+   CH('C. Circle the action.',[['If the light is red, then',['stop','go'],0],['If it is raining, then take an',['umbrella','ice cream'],0],['If you are tired, then',['rest','run'],0]])),
+  pg('Loops and Conditions Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about loops and conditions.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Faris says: "repeat 4 times: move 10, turn 90 draws a triangle."',1],['Hiba says: "A forever loop never stops by itself."',0],['Danish says: "With if, then, else, both actions happen."',1],['Laiba says: "A loop makes code shorter."',0]],YN),
+   NO('Code: coins = 0. Repeat 4 times: add 3 to coins. If coins > 10, then say Rich!, else say Collect more.'),
+   F('B. Trace the code.',['After the loop, coins = {{12}}.','The sprite says {{Rich!}}','If it repeated 3 times, coins = {{9}} and the sprite says {{Collect more}}.'],1),
+   WP('C. Work it out.',['A pentagon has 5 sides. Each turn is 360 ÷ 5 = {{72}} degrees.','A loop runs 6 times and moves 15 steps each time. The sprite moves {{90}} steps.']),
+   WR('D. Write code for a sprite that walks forever and turns around if it touches the edge.',[L])),
+  pg('Topic Test: Loops and Conditions (1)','A grown-up reads the instructions and marks the test out of 24.','Check loop and condition words.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. (6 marks)',['algorithm','sequence','loop','forever','condition','bug'],['clear steps to do a job','steps in the right order','repeats instructions','repeats and never stops','a yes or no question that makes a choice','a mistake in code']),
+   SO('2. Sort: loop or condition? (6 marks)',LC,['repeat 5 times: jump','if it is hot, then drink water','forever: spin','if the score is 3, then say Well done','repeat until the bell rings','if touching the wall, then turn'],[0,1,0,1,0,1])),
+  pg('Topic Test: Loops and Conditions (2)','Add up your marks from both pages.','Check tracing, shapes and debugging.',
+   CH('3. True or false? Circle. (4 marks)',[['A square needs repeat 4 times.',0],['A triangle turns 90 degrees each time.',1],['else happens when the answer is no.',0],['Debugging means adding more bugs.',1]],TF),
+   F('4. Code: stars = 10. Repeat 2 times: take away 4 from stars. If stars < 5, then say Low, else say Lots. Trace it. (4 marks)',['The loop runs {{2}} times.','After turn 1, stars = {{6}}.','After the loop, stars = {{2}}.','The sprite says {{Low}}.'],1),
+   WR('5. (a) Fix the bug: "Hexagon: repeat 5 times: move 10, turn 60." (b) Write one condition for a game. (2 marks each)',['(a) '+L,'(b) '+L]),
+   HOW),
+  pg('Word Mat: Loops and Conditions','Keep this mat next to the computer. Read the words together.','Know words for loops and conditions.',
+   CN(['robot','memo'],'<b>algorithm</b>: clear steps to do a job · <b>sequence</b>: steps in order · <b>loop</b>: repeats steps · <b>forever</b>: never stops · <b>condition</b>: a yes or no question · <b>bug</b>: a mistake · <b>debug</b>: find and fix','Coding words'),
+   CN(['repeat-button','triangular-ruler'],'Square: repeat 4, turn 90 · Triangle: repeat 3, turn 120 · Pentagon: repeat 5, turn 72 · Hexagon: repeat 6, turn 60 · turn = 360 ÷ sides','Shapes with loops'),
+   CN(['vertical-traffic-light','thinking-face'],'<b>if</b> the question is true, <b>then</b> do this, <b>else</b> do that. Example: if touching the wall, then turn around, else keep walking.','if ... then ... else'),
+   CY('Debugging steps',[['eyes','run'],['magnifying-glass-tilted-left','find'],['hammer','fix'],['repeat-button','test']]),
+   BK(['algorithm','sequence','repeat','forever','until','if','then','else','sprite','debug']))]);
+
+ /* ---- Topic 14: Online research and checking sources ---- */
+ mo(61,'What Is Research?',
+  CH('B. Circle the best place to find out.',[['how old dinosaur bones are',['a museum website','a game chat'],0],['what a word means',['a dictionary','a weather app'],0]]),
+  BK(['information','search engine','books']),
+  F('C. Use the words in the box.',['Research means looking for {{information}}.','A {{search engine}} finds web pages for us.','We can also do research in {{books}}.'],1));
+ mo(62,'Keywords',
+  WR('B. Write the keywords for each question.',['How fast can a cheetah run? ______________________','What do camels eat? ______________________','How many players are in a cricket team? ______________________']),
+  CH('C. Which search will find better results? Circle.',[['To find the height of Minar-e-Pakistan',['Minar-e-Pakistan height','tall tower'],0],['To find what owls eat',['birds','owls food'],1],['To find the weather in Lahore today',['weather Lahore today','weather'],0]]));
+ mo(63,'Reading Search Results',
+  NO('<b>Search: Indus river dolphin food</b><br>① <u>Buy Dolphin Toys Now!</u> <b>Sponsored</b>. Soft toys for kids, half price.<br>② <u>Indus River Dolphin: a wildlife charity</u>. The Indus river dolphin is almost blind. It eats fish and prawns.<br>③ <u>Ocean dolphin facts</u>. Fun facts about dolphins in the sea.'),
+  CH('B. Look at the results above. Circle.',[['Which result is an ad?',['①','②'],0],['Which result best answers the question?',['②','③'],0],['Result ③ is about',['ocean dolphins','Indus dolphins'],0],['What does the Indus river dolphin eat?',['fish and prawns','soft toys'],0]]));
+ mo(64,'Can I Trust It?',
+  BK(['Who','When','sell','two']),
+  F('B. Fill in the questions a good researcher asks.',['{{Who}} wrote it?','{{When}} was it written?','Is it trying to {{sell}} me something?','Can I find the same fact on {{two}} other good websites?'],1));
+ mo(65,'Fact Check',
+  CN(['magnifying-glass-tilted-left','books','check-mark-button'],'A <b>fact</b> can be checked and proved true. An <b>opinion</b> is what someone thinks or feels. "Islamabad is the capital of Pakistan" is a fact. "Islamabad is the best city" is an opinion.','Fact or opinion?'),
+  CH('B. Circle fact or opinion.',[['Mangoes grow on trees.',0],['Mangoes are the tastiest fruit.',1],['A week has seven days.',0],['Cricket is the most fun sport.',1],['The Sun is a star.',0]],['fact','opinion']));
+ mo(66,'Real or Fake?',
+  CH('B. Circle check it or seems OK.',[['NEWS!!! Cats can now fly, say scientists!',0],['A weather website says rain in Lahore tomorrow.',1],['You won a free phone! Click now!',0],['A museum website says dinosaurs lived long ago.',1]],['check it','seems OK']),
+  WR('C. Ahmed sees a video of a car flying over Karachi. Write two things he should do.',[L,L]));
+ mo(67,'Your Own Words',
+  NO('Original: "Honeybees collect nectar from flowers. They carry it back to the hive and turn it into honey."'),
+  WR('B. Write it in your own words.',[L,L]),
+  WR('C. Write a source you could use for a project on bees.',['Book or website: ______________________________']));
+ mo(68,'Research Steps',
+  F('B. Number the steps of a research project. Write 1 to 5.',['Make short notes. {{4}}','Write your question. {{1}}','Check the source. {{3}}','Type good keywords. {{2}}','Write it in your own words. {{5}}'],1));
+ mo(69,'Safe Searching',
+  CN(['shield','raised-hand'],'Search with a <b>grown-up</b> nearby. Use a <b>child-safe</b> search engine. Never type your <b>name, address or school</b>. Do not click <b>pop-ups</b> or download things without asking. If something upsets you, close it and tell a grown-up.','Safe search rules'),
+  CH('B. Safe or not safe? Circle.',[['Searching with a grown-up in the room',0],['Clicking a pop-up that says you won',1],['Typing your home address into a website',1],['Closing a scary page and telling a grown-up',0],['Downloading a game without asking',1]],['safe','not safe']));
+ mo(70,'My Research Project',
+  CN(['memo','check-mark-button'],'A good project has a clear <b>question</b>, facts from at least <b>two</b> trusted <b>sources</b>, notes in your <b>own words</b>, a picture and a list of sources.','Project checklist'),
+  WR('B. Think about your project.',['The most helpful source was ______________ because ______________','One new fact I learned: ______________________________']));
+ addPages(S,'Online research and checking sources',[
+  pg('Online Research Warm-up ★','Start here if this topic is new. Search together with a grown-up.','Know the first steps of online research.',
+   CN(['magnifying-glass-tilted-left','laptop'],'<b>Research</b> means finding out. A <b>search engine</b> finds web pages. We type <b>keywords</b>: the important words in our question.','Finding out'),
+   BK(['keywords','search','grown-up','check']),
+   F('A. Use the words in the box.',['We {{search}} to find out new things.','The important words are {{keywords}}.','Search with a {{grown-up}} nearby.','{{check}} facts on two websites.'],1),
+   CH('B. Circle the keywords.',[['What do rabbits eat?',['rabbits food','what do'],0],['How tall is a giraffe?',['how is a','giraffe height'],1],['Where do penguins live?',['penguins home','where do'],0]]),
+   FP('C. Fill in.',[['books','Books are good {{sources}}.'],['newspaper','A news website has {{news}}.'],['money-bag','An advert wants to {{sell}} things.'],['shield','Never type your {{address}}.']],2)),
+  pg('Online Research Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about sources and facts.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Rehan says: "The first result is always the best."',1],['Anum says: "Ads can be at the top of the results."',0],['Junaid says: "If one website says it, it must be true."',1],['Sobia says: "I should list my sources."',0]],YN),
+   WR('B. Website A says the Indus is about 3,180 km long. Website B says about 3,200 km. Website C says 30 km. Which one is wrong? How can you tell?',[L,L]),
+   WP('C. Work it out.',['Sana read 3 websites for each of 4 questions. She read {{12}} websites.','A search found 20 results. 4 were ads. {{16}} were not ads.','Each website took 5 minutes to read. 12 websites took {{60}} minutes.']),
+   WR('D. Turn this question into keywords: "How many teeth does a crocodile have?"',[L])),
+  pg('Topic Test: Online Research (1)','A grown-up reads the instructions and marks the test out of 24.','Check research words and trusted sources.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. (6 marks)',['research','search engine','keywords','snippet','source','advert'],['looking for information','a website that finds web pages','the important words in a question','a short summary in the results','where we found a fact','a paid result marked Sponsored']),
+   CH('2. Trust it or check it carefully? Circle. (6 marks)',[['a museum website',0],['a comment with no name',1],['an online encyclopedia for children',0],['a pop-up that says you won a prize',1],['a well-known news service',0],['a page full of spelling mistakes and no author',1]],['trust','check carefully'])),
+  pg('Topic Test: Online Research (2)','Add up your marks from both pages.','Check facts, steps and keywords.',
+   CH('3. Fact or opinion? Circle. (4 marks)',[['Water boils at 100 degrees Celsius.',0],['Blue is the best colour.',1],['K2 is in Pakistan.',0],['Maths is boring.',1]],['fact','opinion']),
+   F('4. Number the research steps 1 to 5. (5 marks)',['Check the source. {{3}}','Write your question. {{1}}','Write it in your own words. {{5}}','Type keywords. {{2}}','Make notes. {{4}}'],1),
+   WR('5. Write the keywords. (3 marks)',['How long do elephants live? ______________','What is the capital of Japan? ______________','How hot is the Sun? ______________']),
+   HOW),
+  pg('Word Mat: Online Research','Keep this mat next to the computer. Read the words together.','Know words for online research.',
+   CN(['magnifying-glass-tilted-left','laptop'],'<b>research</b>: looking for information · <b>search engine</b>: finds web pages · <b>keywords</b>: important words · <b>result</b> · <b>snippet</b>: short summary · <b>link</b> · <b>advert</b> or <b>sponsored</b>: someone paid for it','Search words'),
+   CN(['bust-in-silhouette','spiral-calendar','books'],'Who wrote it? · When was it written? · Is it selling something? · Do two other good sources agree?','Can I trust it?'),
+   CN(['check-mark-button','thinking-face'],'<b>fact</b>: can be checked and proved · <b>opinion</b>: what someone thinks · <b>fake</b>: made up to trick people · <b>source</b>: where a fact came from · <b>own words</b>: not copied','Checking words'),
+   CY('Research steps',[['red-question-mark','question'],['keyboard','keywords'],['magnifying-glass-tilted-left','check'],['memo','notes'],['writing-hand','own words']]),
+   BK(['research','search','keywords','result','link','advert','source','fact','opinion','fake']))]);
+
+ /* ---- Topic 15: Cyberbullying and kindness ---- */
+ mo(71,'What Is Cyberbullying?',
+  CH('B. Is it cyberbullying? Circle yes or no.',[['Someone sends mean messages to a child every day.',0],['A friend says sorry for a mistake.',1],['A group posts lies about a classmate.',0],['Two friends play a game and one wins.',1]],YN),
+  F('C. Fill in.',['Cyberbullying happens {{online}}.','Bullying is unkind on purpose, again and {{again}}.'],1));
+ mo(72,'Kind or Unkind?',
+  CN(['thumbs-up','red-heart'],'<b>Kind</b> online actions help people feel happy and safe: saying well done, welcoming new players, asking before sharing photos and saying sorry. <b>Unkind</b> actions hurt: name-calling, leaving people out, sharing secrets and spreading lies.','Kind and unkind'),
+  WR('B. Turn the unkind message into a kind one.',['Unkind: "Your drawing is rubbish." Kind: ______________________','Unkind: "You can\'t play with us." Kind: ______________________']));
+ mo(73,'How Does It Feel?',
+  BK(['sad','scared','lonely','happy']),
+  FP('B. Name the feeling.',[['crying-face','Mean messages can make you feel {{sad}}.'],['fearful-face','A threat can make you feel {{scared}}.'],['pensive-face','Being left out can make you feel {{lonely}}.'],['smiling-face-with-smiling-eyes','A kind message makes you feel {{happy}}.']],2));
+ mo(74,'Stop, Block, Tell',
+  CH('B. Circle the right thing to do.',[['You get a mean message.',['do not reply','send a mean one back'],0],['The mean messages keep coming.',['give them your address','block the sender'],1],['You feel upset.',['tell a trusted grown-up','keep it a secret'],0]]));
+ mo(75,'Be an Upstander',
+  CH('B. Bystander or upstander? Circle.',[['Mina reads a mean comment and scrolls on.',0],['Bilal tells a teacher about a mean group chat.',1],['Zara sends a kind message to the child who was teased.',1],['Omar laughs at the photo and says nothing.',0]],['bystander','upstander']));
+ mo(76,'THINK Before You Post',
+  CH('B. Use THINK. Should you post it? Circle yes or no.',[['"Well done on your science project!"',0],['"Look at this silly photo of Sara, ha ha."',1],['"Our class trip is on Friday. Bring a hat."',0],['"Nobody likes you."',1]],YN),
+  WR('C. Write a post that passes all five THINK questions.',[L]));
+ mo(77,'Kind Words Online',
+  CN(['speech-balloon','red-heart'],'please · thank you · well done · welcome · sorry · get well soon · great idea · can I help?','Kind words to use often'),
+  WR('B. Write a kind reply.',['Your friend: "I lost the match today." You: ______________________','A new player: "Hi, I\'m new here." You: ______________________','Your cousin: "I got a gold star!" You: ______________________']));
+ mo(78,'What Would You Do?',
+  WR('B. Someone makes a fake account with your friend\'s name and posts silly things. What should you do?',[L,L]),
+  BK(['tell','block']),
+  F('C. Fill in.',['If I am bullied online, I {{tell}} a trusted grown-up.','I can {{block}} someone who is unkind.'],1));
+ mo(79,'Kindness Maths',
+  WP('B. More problems.',['A kindness chart has 4 rows with 6 stars in each row. That is {{24}} stars.','Amna made 18 thank-you cards. She gave 9 at school. She gave {{9}} at home.','6 groups each write 5 kind notes. That is {{30}} notes.']));
+ mo(80,'My Kindness Pledge',
+  CN(['handshake','red-heart'],'A <b>pledge</b> is a promise. Keep your pledge next to the computer and read it before you go online.','A promise'),
+  CH('B. Does it belong in a kindness pledge? Circle yes or no.',[['I will think before I post.',0],['I will share my password.',1],['I will stand up for others.',0],['I will tell a grown-up if I see bullying.',0]],YN));
+ addPages(S,'Cyberbullying and kindness',[
+  pg('Cyberbullying and Kindness Warm-up ★','Start here if this topic is new. Talk about kind and unkind words.','Know what to do about unkind messages.',
+   CN(['mobile-phone','red-heart'],'<b>Cyberbullying</b> is being unkind to someone online, on purpose, again and again. If it happens: <b>stop</b>, <b>block</b> and <b>tell</b> a grown-up.','Be kind online'),
+   BK(['kind','block','tell','sorry']),
+   F('A. Use the words in the box.',['Be {{kind}} online.','{{block}} someone who is mean.','{{tell}} a grown-up you trust.','Say {{sorry}} if you upset someone.'],1),
+   CH('B. Circle kind or unkind.',[['"Great goal!"',0],['"You are so slow."',1],['"Go away, loser."',1]],['kind','unkind']),
+   FP('C. Fill in.',[['stop-sign','{{Stop}}: do not reply.'],['prohibited','{{Block}} the bully.'],['speaking-head','{{Tell}} a grown-up.'],['red-heart','Be an {{upstander}}.']],2)),
+  pg('Cyberbullying and Kindness Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about kind and safe choices online.',
+   CH('A. Spot the mistake. Is the child right? Circle yes or no.',[['Kamran says: "It is only a joke if everyone laughs, even the person it is about."',0],['Saima says: "I should send a mean reply to a bully."',1],['Fahad says: "Liking a mean post helps the bully."',0],['Noor says: "Words online cannot hurt."',1]],YN),
+   WR('B. In a group chat, 3 children keep posting jokes about Hamid\'s glasses. Hamid stops replying. What could an upstander do? Write two ideas.',[L,L]),
+   WP('C. Work it out.',['A mean post was shared by 5 children. Each showed it to 4 more. That is {{20}} more children.','A class of 30 signed a pledge. 6 were away and signed later. {{24}} signed on the first day.']),
+   WR('D. Why should you save mean messages before blocking?',[L])),
+  pg('Topic Test: Cyberbullying and Kindness (1)','A grown-up reads the instructions and marks the test out of 24.','Check cyberbullying words and kind actions.',
+   SC(24,12,20),
+   MA('1. Match the word to its meaning. (6 marks)',['cyberbullying','bystander','upstander','block','pledge','trusted adult'],['being unkind online again and again','sees bullying and does nothing','does something kind to help','stop someone sending you messages','a promise','a grown-up who helps you']),
+   CH('2. Kind or unkind? Circle. (6 marks)',[['welcoming a new player',0],['calling someone names',1],['sharing a photo without asking',1],['saying sorry',0],['leaving someone out on purpose',1],['cheering up a sad friend',0]],['kind','unkind'])),
+  pg('Topic Test: Cyberbullying and Kindness (2)','Add up your marks from both pages.','Check what to do and THINK.',
+   CH('3. True or false? Circle. (4 marks)',[['We should reply to bullies with mean words.',1],['We should tell a trusted grown-up.',0],['There is a real person behind every screen.',0],['Cyberbullying only happens at school.',1]],TF),
+   BK(['True','Helpful','Inspiring','Necessary','Kind']),
+   F('4. What does THINK stand for? (5 marks)',['T: {{True}}','H: {{Helpful}}','I: {{Inspiring}}','N: {{Necessary}}','K: {{Kind}}'],1),
+   WR('5. Write the 3 steps if someone is mean to you online. (3 marks)',['1. ______________ 2. ______________ 3. ______________']),
+   HOW),
+  pg('Word Mat: Cyberbullying and Kindness','Keep this mat next to the computer. Read the words together.','Know words for staying kind and safe online.',
+   CN(['mobile-phone','pensive-face'],'<b>cyberbullying</b>: unkind online, again and again · <b>bystander</b>: sees it, does nothing · <b>upstander</b>: does something kind to help · <b>block</b>: stop messages · <b>report</b>: tell the website · <b>pledge</b>: a promise','Words to know'),
+   CN(['thinking-face','check-mark-button'],'Is it <b>T</b>rue? <b>H</b>elpful? <b>I</b>nspiring? <b>N</b>ecessary? <b>K</b>ind? If not, do not post it.','THINK before you post'),
+   CN(['red-heart','thumbs-up'],'well done · welcome · thank you · sorry · get well soon · great idea · can I help?','Kind words'),
+   CY('If someone is mean online',[['stop-sign','stop'],['camera-with-flash','save'],['prohibited','block'],['speaking-head','tell']]),
+   BK(['kind','unkind','online','bully','upstander','block','save','tell','THINK','pledge']))]);
+});

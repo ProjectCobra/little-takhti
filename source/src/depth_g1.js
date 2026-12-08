@@ -6171,3 +6171,296 @@ DEPTH.push(({addPages})=>{const S='g1-ai';
    CN(['shield','woman-with-headscarf'],'grown-up nearby · speak kindly · keep it private · turn it off · a machine, not a person','Helper rules'),
    BK(['smart','helper','machine','timer','alarm','microphone','camera','speaker','wake word','electricity']))]);
 });
+
+/* D122: Grade 1 AI topics 5 to 8 (Robots around us; Sorting like a computer; Good questions; Real or pretend?).
+   Old pages p41 to p80 topped up by page number (checked by title), plus a Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat for each topic.
+   Added at the end so no page number moves. All exercises original. */
+DEPTH.push(({addPages})=>{const S='g1-ai';
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn('depth: page mismatch',S,n,title)};
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L='______________________________________________';
+ const RP=['real','pretend'],STA=['sense','think','act'];
+
+ /* ---- Topic 5: Robots around us ---- */
+ mo(41,'What Is a Robot?',
+  CP('B. Is it a robot? Circle yes or no.',[['mechanical-arm','a machine arm that builds cars',0],['teddy-bear','a teddy bear',1],['robot','a robot that carries trays',0],['bicycle','a bicycle',1]],YN),
+  WR('C. Write one job a robot can do.',[L]));
+ mo(42,'Robot or Not?',
+  CN(['robot','gear'],'A robot can <b>sense</b>, <b>think</b> and <b>move</b> by itself to do a job. A bicycle moves only when we pedal, so it is not a robot.','How to tell'),
+  CH('B. Does it move by itself to do a job? Circle yes or no.',[['a toy car you push',1],['a robot floor cleaner',0],['a swing',1]],YN),
+  WR('C. Write one thing that is not a robot.',[L]));
+ mo(43,'Robot Jobs',
+  CN(['factory','tractor','hospital','rocket'],'Robots work in <b>factories</b>, on <b>farms</b>, in <b>hospitals</b>, in <b>homes</b> and even in <b>space</b>. They do jobs that are heavy, dirty, boring or far away.','Where robots work'),
+  CP('B. Where does this robot work? Circle.',[['tractor','a robot that picks fruit',0],['factory','a robot that builds cars',1],['rocket','a rover on Mars',2]],['farm','factory','space']),
+  WR('C. Write a job you would give a robot at school.',[L]),
+  DR('D. Draw a robot doing its job.',55));
+ mo(44,'Sense, Think, Act',
+  CH('B. Is it sense, think or act? Circle.',[['The robot hears a clap.',0],['The robot decides to stop.',1],['The robot rolls forward.',2],['The robot sees a ball.',0]],STA),
+  WR('C. A robot sees a cup on the floor. What could it do next?',[L]));
+ mo(45,'Robot Parts',
+  MA('B. Match the part to its job. Write the letter in the box.',['camera','microphone','wheels','battery'],['helps it see','helps it hear','help it move','gives it power']),
+  CN(['battery','electric-plug'],'A robot needs a <b>battery</b> or electricity to work. When the battery is low, the robot stops until it is charged.','Power'),
+  CH('C. True or false? Circle.',[['A robot eats food for energy.',1],['A battery gives a robot power.',0]],TF));
+ mo(46,'Robot or Person?',
+  CH('B. More jobs. Circle.',[['Checking 1000 bottles in a factory',0],['Comforting a crying baby',1]],['good for a robot','better for a person']),
+  WR('C. Write one job you think a person should always do.',[L]));
+ mo(47,'Robot Maths',
+  WP('B. More robot problems.',['3 robots each carry 2 boxes. They carry {{6}} boxes.','A robot battery has 10 bars. It uses 4. {{6}} bars are left.','A robot sorts 7 red balls and 3 blue balls. It sorts {{10}} balls.']),
+  CH('C. Circle the answer.',[['5 robots. 2 go away. How many are left?',['3','7'],0],['2 robots. 2 more come. How many now?',['4','2'],0]]),
+  DR('D. Draw 3 robots with 2 wheels each. How many wheels in all? ______',80));
+ mo(48,'Can a Robot?',
+  CN(['robot','red-heart'],'A robot can <b>lift</b>, <b>carry</b>, <b>sweep</b> and <b>count</b>. A robot cannot <b>feel</b>, <b>love</b>, <b>eat</b> or <b>grow</b>. It is a machine, not a living thing.','Robots can and cannot'),
+  CH('B. Can a robot do it? Circle yes or no.',[['paint a car',0],['feel happy on Eid',1],['carry medicine',0],['grow taller',1],['count boxes',0],['get hungry',1]],YN),
+  WR('C. Write one thing a robot cannot do.',[L]));
+ mo(49,'Robots Need People',
+  CY('B. How people look after robots',[['thinking-face','plan it'],['hammer','build it'],['memo','give instructions'],['battery','charge it'],['screwdriver','fix it']]),
+  CH('C. Who does it? Circle.',[['builds the robot',['people','the robot'],0],['charges the battery',['people','the robot'],0],['follows the instructions',['people','the robot'],1]]),
+  );
+ mo(50,'Design a Robot',
+  CN(['robot','light-bulb'],'Ideas: a robot that waters plants, carries school bags, sorts recycling or finds lost toys. Think: what will it sense? What will it do?','Robot ideas'),
+  CH('B. Check your robot. Circle yes or no.',[['It has a camera to see.',0],['It has wheels or legs to move.',0]],YN),
+  WR('C. Write one safety rule for your robot.',[L]));
+ addPages(S,'Robots around us',[
+  pg('Robots Warm-up ★','Start here if this topic is new. Read the big idea together.','Know that a robot is a machine that moves to do a job.',
+   CN(['robot','gear'],'A <b>robot</b> is a <b>machine</b>. It can <b>move</b> to do a job. People build it.','Robot'),
+   CP('A. Is it a robot? Circle yes or no.',[['robot','a robot',0],['banana','a banana',1],['mechanical-arm','a robot arm',0],['teddy-bear','a teddy bear',1]],YN),
+   BK(['machine','move','people']),
+   F('B. Use the words in the box.',['A robot is a {{machine}}.','A robot can {{move}}.','Robots are built by {{people}}.'],1),
+   CH('C. Is a robot alive? Circle.',[['A robot is ...',['alive','not alive'],1]]),
+   DR('D. Draw a robot with wheels.',110)),
+  pg('Robots Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about what robots can and cannot do.',
+   CH('A. Spot the mistake. True or false? Circle.',[['All robots look like people.',1],['A robot follows instructions.',0],['A robot gets tired and sleepy.',1],['A robot needs power to work.',0],['A camera helps a robot see.',0]],TF),
+   CH('B. Sense, think or act? Circle.',[['The robot hears "stop".',STA,0],['It decides to stop.',STA,1],['Its wheels stop.',STA,2]]),
+   WR('C. Ayaan says, "My robot is sad because I switched it off." Is he right? Why?',[L,L]),
+   WP('D. Work it out.',['A robot has 4 wheels. 3 robots have {{12}} wheels.','A robot picks 10 mangoes. 4 fall. {{6}} are left.'])),
+  pg('Topic Test: Robots (1)','A grown-up reads the instructions and marks the test out of 20.','Check robots and their jobs.',
+   SC(20,10,16),
+   MA('1. Match the robot to its job. Write the letter in the box. (5 marks)',['factory robot','farm robot','space rover','floor robot','hospital robot'],['builds cars','picks fruit','explores Mars','cleans the floor','carries medicine']),
+   CP('2. Robot or not a robot? Circle. (5 marks)',[['robot','a robot that carries trays',0],['kite','a kite',1],['mechanical-arm','a robot arm',0],['pencil','a pencil',1],['rocket','a Mars rover',0]],['robot','not a robot']),
+   WR('Write the robot you would like to have. (no marks)',[L])),
+  pg('Topic Test: Robots (2)','Add up your marks from both pages.','Check robot parts and steps.',
+   BK(['see','hear','move','power']),
+   F('3. Use the words in the box. (4 marks)',['A camera helps a robot {{see}}.','A microphone helps a robot {{hear}}.','Wheels help a robot {{move}}.','A battery gives a robot {{power}}.'],1),
+   CH('4. Sense, think or act? Circle. (3 marks)',[['sees a wall',STA,0],['decides to turn',STA,1],['turns left',STA,2]]),
+   CH('5. Can a robot do it? Circle yes or no. (3 marks)',[['lift heavy boxes',0],['love its family',1],['eat lunch',1]],YN),
+   HOW),
+  pg('Word Mat: Robots','Keep this mat on your desk. Read the words together.','Know the words for robots.',
+   CN(['robot','gear'],'<b>robot</b>: a machine that senses, thinks and moves to do a job · <b>machine</b>: a thing people make to do work','Robots'),
+   CN(['camera','microphone','battery','mechanical-arm'],'<b>camera</b>: sees · <b>microphone</b>: hears · <b>wheels</b>: move · <b>arm</b>: picks up · <b>battery</b>: power','Robot parts'),
+   CY('Sense, think, act',[['eye','sense'],['thinking-face','think'],['right-arrow','act']]),
+   CN(['factory','tractor','hospital','rocket'],'factory · farm · hospital · home · space · robots are <b>not alive</b>','Where robots work'),
+   BK(['robot','machine','sense','think','act','camera','wheels','battery','instructions','job']))]);
+
+ /* ---- Topic 6: Sorting like a computer ---- */
+ mo(51,'What Is Sorting?',
+  CP('B. Sort by shape. Circle round or not round.',[['soccer-ball','ball',0],['open-book','book',1],['coin','coin',0],['window','window',1]],['round','not round']),
+  WR('C. Write one rule for sorting your clothes.',['My rule: ______________________________']));
+ mo(52,'Fruit or Toy?',
+  CN(['grapes','teddy-bear'],'A <b>group</b> is things that belong together. All fruits go in one group. All toys go in another group.','Groups'),
+  SO('B. Write each word in the right box.',['fruit','toy'],['mango','kite','orange','doll','guava','ball'],[0,1,0,1,0,1]),
+  WR('C. Write one more fruit and one more toy.',['fruit: ______________ toy: ______________']));
+ mo(53,'Sort by Colour',
+  CN(['red-circle','yellow-circle','green-circle','blue-circle'],'One rule for sorting is <b>colour</b>. Look at each thing and ask: what colour is it? Then put it with things of the same colour.','Sorting by colour'),
+  CP('B. Red or green? Circle.',[['tomato','tomato',0],['cucumber','cucumber',1],['cherries','cherries',0],['broccoli','broccoli',1]],['red','green']),
+  BK(['green','yellow','red','blue']),
+  F('C. Fill in the colour.',['Grass is {{green}}.','A lemon is {{yellow}}.','A ripe tomato is {{red}}.','A clear sky is {{blue}}.'],2));
+ mo(54,'Sort by Legs',
+  CN(['rooster','cow','spider'],'We can sort animals by their <b>legs</b>. A hen has 2 legs. A cow has 4 legs. A spider has 8 legs. A fish has no legs.','Counting legs'),
+  CP('B. How many legs? Circle.',[['duck','duck',0],['dog','dog',1],['spider','spider',2],['goat','goat',1]],['2','4','8']),
+  WP('C. Work it out.',['2 hens have {{4}} legs.','2 cows have {{8}} legs.']));
+ mo(55,'Is It Round?',
+  CH('B. A new sorting question: Can it fly? Circle yes or no.',[['a parrot',0],['a cow',1],['an aeroplane',0],['a car',1]],YN),
+  WR('C. Write your own yes or no sorting question.',['Is it ______________________?']));
+ mo(56,'Summer or Winter?',
+  CN(['sun','snowflake'],'<b>Summer</b> in Pakistan is hot: light clothes, mangoes. <b>Winter</b> is cold: jumpers, hot tea.','Seasons'),
+  SO('B. Write each word in the right box.',['summer','winter'],['fan','jumper','mango','quilt','swimming','soup'],[0,1,0,1,0,1]),
+  WR('C. Which season do you like best? Why?',[L]));
+ mo(57,'Odd One Out',
+  CN(['magnifying-glass-tilted-left','thinking-face'],'To find the odd one out, find the <b>rule</b> that fits most things. The one that breaks the rule is the odd one out.','Find the rule'),
+  CH('B. More rows. Circle the odd one out.',[['',['duck','parrot','cow','crow'],2],['',['2','apple','4','6'],1],['',['shirt','socks','cap','spoon'],3],['',['bus','banana','car','train'],1]]),
+  WR('C. Pick one row. Write the rule.',['The rule is ______________________. The odd one out is ______________.']),
+  DR('D. Draw 3 fruits and 1 toy. Circle the odd one out.',80));
+ mo(58,'Sorting Steps',
+  CH('B. A machine asks, "Is it red?" Where does each thing go? Circle.',[['a red ball',['yes box','no box'],0],['a green leaf',['yes box','no box'],1],['a red car',['yes box','no box'],0],['a yellow sun',['yes box','no box'],1]]),
+  WR('C. Write the sorting question you would use for your socks.',[L]));
+ mo(59,'Photo App Problems',
+  CN(['camera','mobile-phone'],'A photo app looks at each photo and finds a pattern: a face, a cat, the sea. Then it puts the same kind of photos in one <b>group</b>. It can make mistakes, so we check.','How a photo app sorts'),
+  CH('B. True or false? Circle.',[['A photo app sorts photos into groups.',0],['A photo app is never wrong.',1],['We can check the groups ourselves.',0]],TF));
+ mo(60,'My Sorting Rule',
+  CH('B. Which rule did each child use? Circle.',[['Ali put red cars in one box and blue cars in another.',['colour','size'],0],['Hina put big balls in one box and small balls in another.',['colour','size'],1],['Omar put all the round things in one box.',['shape','colour'],0]]));
+ addPages(S,'Sorting like a computer',[
+  pg('Sorting Warm-up ★','Start here if this topic is new. Sort some real things together first.','Put things into two groups.',
+   CN(['red-apple','soccer-ball'],'<b>Sorting</b> means putting things into <b>groups</b>. Fruits go together. Toys go together.','Sorting'),
+   CP('A. Fruit or toy? Circle.',[['banana','banana',0],['kite','kite',1],['grapes','grapes',0],['teddy-bear','teddy',1]],['fruit','toy']),
+   BK(['groups','rule','same']),
+   F('B. Use the words in the box.',['Sorting makes {{groups}}.','A {{rule}} tells us how to sort.','Things in a group are the {{same}} in some way.'],1),
+   DR('C. Draw 2 red things and 2 yellow things.',100)),
+  pg('Sorting Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about sorting rules.',
+   CH('A. Spot the mistake. True or false? Circle.',[['A duck goes in the 4 legs group.',1],['Computers sort very fast.',0],['One thing can fit two rules.',0],['A photo app never makes mistakes.',1]],TF),
+   CH('B. Odd one out. Circle.',[['',['goat','cow','hen','dog'],2],['',['ball','coin','book','orange'],2],['',['scarf','sunglasses','gloves','jumper'],1]]),
+   WR('C. A tomato is red and round. Can it go in the red group and in the round group? Why?',[L]),
+   WP('D. Work it out.',['12 socks are sorted into pairs. There are {{6}} pairs.','A machine sorts 3 apples every minute. In 2 minutes it sorts {{6}} apples.'])),
+  pg('Topic Test: Sorting (1)','A grown-up reads the instructions and marks the test out of 20.','Check sorting into groups.',
+   SC(20,10,16),
+   SO('1. Sort by legs. (6 marks)',['2 legs','4 legs'],['parrot','goat','duck','lion','crow','horse'],[0,1,0,1,0,1]),
+   CP('2. Summer or winter? Circle. (4 marks)',[['soft-ice-cream','ice cream',0],['scarf','scarf',1],['watermelon','watermelon',0],['gloves','gloves',1]],['summer','winter']),
+   WR('Write one thing you sorted at home this week. (no marks)',[L])),
+  pg('Topic Test: Sorting (2)','Add up your marks from both pages.','Check sorting rules.',
+   BK(['groups','rule','fast','check']),
+   F('3. Use the words in the box. (4 marks)',['Sorting puts things into {{groups}}.','We sort using a {{rule}}.','Computers sort very {{fast}}.','We {{check}} the groups at the end.'],1),
+   CH('4. Odd one out. Circle. (3 marks)',[['',['red','blue','Monday','green'],2],['',['circle','square','triangle','kite'],3],['',['mango','cat','apple','banana'],1]]),
+   CH('5. Is it round? Circle yes or no. (3 marks)',[['a coin',0],['a book',1],['a ball',0]],YN),
+   HOW),
+  pg('Word Mat: Sorting','Keep this mat on your desk. Read the words together.','Know the words for sorting.',
+   CN(['basket','package'],'<b>sort</b>: put into groups · <b>group</b>: things that belong together · <b>rule</b>: how we sort','Sorting'),
+   CN(['red-circle','blue-square','yellow-circle'],'sort by <b>colour</b> · <b>shape</b> · <b>size</b> · <b>legs</b> · <b>season</b>','Sorting rules'),
+   CY('How a computer sorts',[['basket','look'],['thinking-face','ask'],['package','put in a box'],['check-mark-button','check']]),
+   CN(['camera','mobile-phone'],'A photo app sorts photos into groups. It can make <b>mistakes</b>, so we check.','AI sorting'),
+   BK(['sort','group','rule','colour','shape','size','same','different','odd one out','check']))]);
+
+ /* ---- Topic 7: Good questions ---- */
+ mo(61,'What Is a Good Question?',
+  CH('B. Circle the good question.',[['',['What do bees eat?','Bees thing?'],0],['',['Tell!','Where does rain come from?'],1]]),
+  WR('C. Write a good question about the sun.',[L]));
+ mo(62,'Question Words',
+  CN(['red-question-mark','speech-balloon'],'<b>Who</b> asks about a person. <b>What</b> asks about a thing. <b>Where</b> asks about a place. <b>When</b> asks about a time. <b>Why</b> asks for a reason. <b>How</b> asks about the way.','Question words'),
+  CH('B. Which question word? Circle.',[['to ask about a place',['Where','Who'],0],['to ask about a person',['When','Who'],1],['to ask about a time',['When','What'],0],['to ask for a reason',['Where','Why'],1]]),
+  WR('C. Write a question that starts with Why.',['Why ______________________________?']));
+ mo(63,'Clear or Not Clear?',
+  CN(['thinking-face','check-mark-button'],'A <b>clear</b> question has a question word and says exactly what you want to know. "Cat?" is not clear. "What do cats eat?" is clear.','Clear questions'),
+  BK(['eat','shine','from']),
+  F('B. Make it clear. Use the words in the box.',['Dog? What do dogs {{eat}}?','Sun? Why does the sun {{shine}}?','Rain? Where does rain come {{from}}?'],1),
+  WR('C. Make this question clear: "Bird?"',[L]));
+ mo(64,'The Better Question',
+  CN(['speech-balloon','thumbs-up'],'A better question has more <b>detail</b>. "How tall is a giraffe?" is better than "Giraffe?" because it says what you want to know.','Add a detail'),
+  CH('B. More pairs. Circle the better question.',[['',['Fish?','How do fish breathe?'],1],['',['What do pandas eat?','Panda food?'],0],['',['Penguin place?','Where do penguins live?'],1]]),
+  WR('C. Make it better. Change "Elephant?" into a clear question.',[L]),
+  DR('D. Draw the animal you asked about.',50));
+ mo(65,'Picture Questions',
+  CN(['eyes','red-question-mark'],'Look carefully at a picture. Ask <b>who</b> is in it, <b>what</b> is happening, <b>where</b> it is and <b>why</b>.','Asking about pictures'),
+  CP('B. Which question word fits? Circle.',[['camel','___ do camels eat?',0],['owl','___ do owls go to sleep?',1],['rainbow','___ colours are in a rainbow?',0]],['What','When']),
+  WR('C. Look at a picture in a book. Write one question about it.',[L]));
+ mo(66,'Kind or Not Kind?',
+  CN(['red-heart','speech-balloon'],'Kind questions use <b>please</b>, <b>thank you</b> and a calm voice. We are polite to people, and we use good manners with machines too.','Kind words'),
+  F('B. Write please or thank you.',['{{Please}} can you tell me a story?','{{Thank you}} for helping me.','Can you say it again, {{please}}?'],1),
+  WR('C. Change it to a kind question: "Tell me now!"',[L]));
+ mo(67,'Think, Ask, Listen, Check',
+  CH('B. What comes next? Circle.',[['After you ask, you ...',['listen','shout'],0],['After you listen, you ...',['check','forget'],0],['Before you ask, you ...',['think','sleep'],0]]),
+  WR('C. Where can you check an answer? Write two places.',['1. ______________ 2. ______________']));
+ mo(68,'Question or Telling?',
+  F('B. Write ? or . at the end.',['Where is the cat{{?}}','The cat is on the bed{{.}}','Can you swim{{?}}','I can swim{{.}}'],2),
+  WR('C. Change it into a question: "The sky is blue."',['Is ______________________________?']));
+ mo(69,'Question Puzzles',
+  WP('B. More puzzles.',['Hina wants to know why it is dark at night. Her question starts with {{Why}}.','Omar asks 4 questions at school and 4 at home. He asks {{8}} questions.','A class asks 10 questions. 7 are clear. {{3}} are not clear.']),
+  CH('C. Which question word? Circle.',[['to know who baked the cake',['Who','Where'],0],['to know how a plane flies',['When','How'],1]]));
+ mo(70,'My Questions',
+  CN(['thinking-face','books'],'Ideas: animals, space, plants, weather, the body, how machines work. Start with who, what, where, when, why or how.','Question ideas'),
+  CH('B. Check your questions. Circle yes or no.',[['Did I start with a question word?',0],['Did I end with a question mark?',0],['Did I ask kindly?',0]],YN));
+ addPages(S,'Good questions',[
+  pg('Questions Warm-up ★','Start here if this topic is new. Take turns asking questions.','Know that a question asks something and ends with ?',
+   CN(['thinking-face','red-question-mark'],'A <b>question</b> asks something. It ends with a <b>question mark</b> (?).','Questions'),
+   CH('A. Is it a question? Circle yes or no.',[['What is your name?',0],['I like cake.',1],['Where is my bag?',0],['The cat is black.',1]],YN),
+   BK(['What','Where','Who']),
+   F('B. Use the words in the box.',['{{What}} is your name?','{{Where}} is my bag?','{{Who}} is your teacher?'],1),
+   DR('C. Draw something you want to ask about.',110)),
+  pg('Questions Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about clear, kind questions.',
+   CH('A. Spot the mistake. True or false? Circle.',[['"Stuff?" is a clear question.',1],['A question ends with a question mark.',0],['We say please to be kind.',0],['If AI answers, we never need to check.',1],['"Why" asks for a reason.',0]],TF),
+   WR('B. Make these questions clear.',['"Moon?" ______________________________','"Dogs?" ______________________________']),
+   CH('C. Which question word? Circle.',[['to find out the time of the match',['When','Who'],0],['to find out why leaves fall',['Where','Why'],1],['to find out who wrote a book',['Who','How'],0]]),
+   WP('D. Work it out.',['A class asks 3 questions each day. In 5 days they ask {{15}} questions.','Mina has 9 questions. She finds 6 answers. {{3}} are still to find.'])),
+  pg('Topic Test: Good Questions (1)','A grown-up reads the instructions and marks the test out of 20.','Check question words and clear questions.',
+   SC(20,10,16),
+   BK(['Where','What','When','Who','Why']),
+   F('1. Write the question word. (5 marks)',['{{Where}} do fish live?','{{What}} do rabbits eat?','{{When}} do you wake up?','{{Who}} cooks dinner?','{{Why}} do we sleep?'],1),
+   CH('2. Clear or not clear? Circle. (5 marks)',[['Cat?',1],['How many legs does a cow have?',0],['Thing?',1],['Where is Lahore?',0],['What colour is a parrot?',0]],['clear','not clear']),
+   WR('Write a question you want to ask your teacher. (no marks)',[L])),
+  pg('Topic Test: Good Questions (2)','Add up your marks from both pages.','Check kind questions and question marks.',
+   CH('3. Kind or not kind? Circle. (4 marks)',[['Please tell me about stars.',0],['Answer me now, silly!',1],['Thank you for helping.',0],['You are useless.',1]],['kind','not kind']),
+   F('4. Write ? or . at the end. (4 marks)',['Can you read{{?}}','I can read{{.}}','Where is Dadi{{?}}','Dadi is at home{{.}}'],2),
+   CH('5. Which comes first? Circle. (2 marks)',[['think or ask',['think','ask'],0],['listen or check',['listen','check'],0]]),
+   HOW),
+  pg('Word Mat: Good Questions','Keep this mat on your desk. Read the words together.','Know the words for asking good questions.',
+   CN(['red-question-mark','speech-balloon'],'<b>Who</b>: a person · <b>What</b>: a thing · <b>Where</b>: a place · <b>When</b>: a time · <b>Why</b>: a reason · <b>How</b>: the way','Question words'),
+   CN(['thinking-face','check-mark-button'],'A good question is <b>clear</b> and <b>kind</b>. It ends with a <b>question mark</b> (?).','Good questions'),
+   CY('Think, ask, listen, check',[['thinking-face','think'],['speech-balloon','ask'],['ear','listen'],['open-book','check']]),
+   CN(['red-heart','waving-hand'],'please · thank you · excuse me · a calm voice','Kind words'),
+   BK(['question','clear','kind','who','what','where','when','why','how','question mark']))]);
+
+ /* ---- Topic 8: Real or pretend? ---- */
+ mo(71,'Real or Pretend?',
+  CP('B. Real or pretend? Circle.',[['dragon','a dragon',1],['dog','a dog',0],['unicorn','a unicorn',1],['cow','a cow',0]],RP),
+  WR('C. Write the name of one pretend animal from a story.',[L]));
+ mo(72,'Real or Pretend Animal?',
+  CN(['elephant','dragon'],'A <b>real</b> animal lives in our world, on a farm, in a zoo or in the wild. A <b>pretend</b> animal lives only in stories.','Real or pretend animals'),
+  SO('B. Write each animal in the right box.',RP,['camel','dragon','parrot','unicorn','lion','talking teddy'],[0,1,0,1,0,1]),
+  WR('C. Where can you see a real animal?',[L]));
+ mo(73,'Could It Happen?',
+  CN(['thinking-face','sun'],'Ask: <b>could this happen in our world?</b> A boy riding a bicycle could happen. A fish driving a bus is pretend.','Could it happen?'),
+  CH('B. More. Circle.',[['A dog barks at a cat.',0],['A mango tree grows ice cream.',1],['A girl flies like a bird with no plane.',1],['Snow falls on the mountains.',0]],['could happen','pretend']),
+  WR('C. Write one thing that could happen and one that is pretend.',['could happen: ______________________','pretend: ______________________']));
+ mo(74,'Pretend Pictures',
+  CN(['raised-hand','thinking-face'],'Pretend pictures are fun in stories. But if a picture says it is <b>real</b> or <b>news</b>, we stop, think and ask a grown-up.','Stop and think'),
+  CH('B. Real photo or pretend picture? Circle.',[['a photo of your class trip',RP,0],['a picture of a horse with wings',RP,1],['a picture of a car driving under the sea',RP,1]]),
+  WR('C. What would you do if you saw a picture of a flying elephant?',[L]));
+ mo(75,'Spot the Clue',
+  CN(['magnifying-glass-tilted-left','eyes'],'Clues that a picture is pretend: too many <b>legs</b> or <b>eyes</b>, things that are the wrong <b>size</b>, animals doing people jobs, or things that <b>cannot happen</b>.','Clues'),
+  CH('B. More. Is it a clue? Circle yes or no.',[['A horse has wings.',0],['A boy has two hands.',1],['A cup is as big as a house.',0],['A cow eats grass.',1]],YN),
+  WR('C. Write one clue you look for.',[L]),
+  DR('D. Draw a pretend picture with one silly clue.',45));
+ mo(76,'Stop, Think, Ask',
+  CH('B. What should you do? Circle.',[['You see a video of a talking cat.',['stop and think','believe it'],0],['You are not sure if it is real.',['ask a grown-up','tell everyone'],0],['A grown-up says it is pretend.',['enjoy it as pretend','share it as true'],0]]),
+  WR('C. Write the four steps.',['1. ____________ 2. ____________ 3. ____________ 4. ____________']));
+ mo(77,'Fact or Pretend?',
+  CN(['open-book','unicorn'],'A <b>fact</b> is true. We can check it in a book or with a grown-up. A <b>pretend</b> sentence comes from a story or our imagination.','Fact or pretend'),
+  CH('B. More. Circle fact or pretend.',[['Water is wet.',0],['The moon is made of cheese.',1],['Birds have feathers.',0],['My shoes can talk.',1]],['fact','pretend']),
+  WR('C. Write one fact about animals.',[L]));
+ mo(78,'Real and Pretend Maths',
+  WP('B. More problems.',['A real cow has {{4}} legs.','A pretend monster has 3 heads. 2 monsters have {{6}} heads.','A real bird has 2 wings. 3 birds have {{6}} wings.']),
+  CH('C. Real or pretend? Circle.',[['a cat with 2 eyes',RP,0],['a cat with 3 eyes',RP,1],['a spider with 8 legs',RP,0]]));
+ mo(79,'Match the Pretend Creature',
+  CN(['dragon','unicorn','alien'],'Pretend creatures come from <b>stories</b>, <b>cartoons</b> and our <b>imagination</b>. They are fun to read about and draw, but we will never meet one in real life.','Pretend creatures'),
+  CH('B. True or false? Circle.',[['Unicorns live in our zoo.',1],['Dragons are in stories.',0],['A real horse has no horn.',0],['We can draw pretend creatures.',0]],TF),
+  WR('C. Make up a pretend creature.',['Name: ______________ It can ______________.']),
+  DR('D. Draw your pretend creature.',80));
+ mo(80,'Draw Real and Pretend',
+  CN(['horse','unicorn'],'Tip: a real animal looks the way it does in our world. To make it pretend, add something it cannot have, like a horn, wings or a crown.','Drawing tip'),
+  WR('B. How is your pretend animal different from a real one?',[L]));
+ addPages(S,'Real or pretend?',[
+  pg('Real or Pretend Warm-up ★','Start here if this topic is new. Look at a storybook together.','Know the difference between real and pretend animals.',
+   CN(['horse','unicorn'],'A horse is <b>real</b>. A unicorn is <b>pretend</b>. Pretend things come from stories.','Real and pretend'),
+   CP('A. Real or pretend? Circle.',[['cat','cat',0],['dragon','dragon',1],['cow','cow',0],['unicorn','unicorn',1]],RP),
+   BK(['real','pretend','stories']),
+   F('B. Use the words in the box.',['A dog is {{real}}.','A dragon is {{pretend}}.','Pretend animals live in {{stories}}.'],1),
+   DR('C. Draw a real animal.',110)),
+  pg('Real or Pretend Challenge ★★★','Read each question on your own first. A grown-up can help.','Reason about real and pretend pictures.',
+   CH('A. Spot the mistake. True or false? Circle.',[['If a picture looks real, it must be real.',1],['AI can make pretend pictures.',0],['A real spider has 8 legs.',0],['Pretend stories are always bad.',1],['We can ask a grown-up if we are not sure.',0]],TF),
+   WR('B. Hamza sees a video of a dog driving a car. Is it real? How can he tell?',[L,L]),
+   CH('C. Find the clue. Circle the pretend part.',[['A girl walks her dog. The dog has 2 tails.',['the girl','the 2 tails'],1],['A boy eats a mango as big as a bus.',['the boy','the big mango'],1]]),
+   WP('D. Work it out.',['A pretend dragon has 4 legs and 2 wings. That is {{6}} in all.','A real hen has 2 legs. 4 hens have {{8}} legs.'])),
+  pg('Topic Test: Real or Pretend (1)','A grown-up reads the instructions and marks the test out of 20.','Check real and pretend.',
+   SC(20,10,16),
+   CP('1. Real or pretend? Circle. (6 marks)',[['elephant','elephant',0],['dragon','dragon',1],['penguin','penguin',0],['alien','alien',1],['horse','horse',0],['unicorn','unicorn',1]],RP),
+   CH('2. Could it happen? Circle. (4 marks)',[['A cat sleeps on a chair.',0],['A car swims like a fish.',1],['It is hot in June.',0],['A tree walks to school.',1]],['could happen','pretend']),
+   WR('Write your favourite pretend creature. (no marks)',[L])),
+  pg('Topic Test: Real or Pretend (2)','Add up your marks from both pages.','Check the steps and facts.',
+   BK(['Stop','Think','Ask','Check']),
+   F('3. Fill in the steps. (4 marks)',['{{Stop}} before you believe it.','{{Think}}: could this happen?','{{Ask}} a grown-up.','{{Check}} in a book.'],1),
+   SO('4. Fact or pretend? (4 marks)',['fact','pretend'],['Fish swim.','My pillow sings.','Ice is cold.','A cow can fly.'],[0,1,0,1]),
+   CH('5. Is it a clue that a picture is pretend? Circle yes or no. (2 marks)',[['A dog has 6 legs.',0],['A dog has 4 legs.',1]],YN),
+   HOW),
+  pg('Word Mat: Real or Pretend','Keep this mat on your desk. Read the words together.','Know the words for real and pretend.',
+   CN(['horse','unicorn'],'<b>real</b>: in our world · <b>pretend</b>: from stories and imagination · <b>fact</b>: something true we can check','Real or pretend'),
+   CN(['magnifying-glass-tilted-left','eyes'],'too many legs or eyes · the wrong size · animals doing people jobs · things that cannot happen','Clues it is pretend'),
+   CY('Stop, think, ask, check',[['raised-hand','stop'],['thinking-face','think'],['speech-balloon','ask'],['open-book','check']]),
+   CN(['dragon','alien'],'unicorn · dragon · alien · talking teddy · flying carpet','Pretend in stories'),
+   BK(['real','pretend','fact','story','imagine','clue','picture','check','grown-up','sure']))]);
+ /* small top-ups for pages that came out just under 0.75 */
+ mo(60,'My Sorting Rule',CN(['basket','package'],'A good sorting rule is <b>clear</b>: everyone can tell which box a thing goes in. "Is it red?" is a clear rule.','A clear rule'));
+ mo(61,'What Is a Good Question?',WR('D. Write a good question about birds.',[L]));
+ mo(67,'Think, Ask, Listen, Check',DR('D. Draw yourself listening to an answer.',50));
+ mo(68,'Question or Telling?',CH('D. Question or telling? Circle.',[['Is it hot today?',0],['It is hot today.',1],['Do you like rice?',0]],['question','telling']));
+ mo(70,'My Questions',WR('C. Which question will you ask first? Who will you ask?',[L]));
+ mo(76,'Stop, Think, Ask',DR('D. Draw a stop sign to remind you to stop and think.',50));
+ mo(80,'Draw Real and Pretend',WR('C. Give your pretend animal a name.',['Name: ______________________']));
+});

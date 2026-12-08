@@ -307,47 +307,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p149 0.31 Build a prompt plan / Fix the Prompt
 - p150 0.43 Build a prompt plan / My Prompt Plan
 
-## g1-ai (110 pages)
-- p41 0.45 Robots around us / What Is a Robot?
-- p42 0.43 Robots around us / Robot or Not?
-- p43 0.30 Robots around us / Robot Jobs
-- p44 0.57 Robots around us / Sense, Think, Act
-- p45 0.29 Robots around us / Robot Parts
-- p46 0.49 Robots around us / Robot or Person?
-- p47 0.32 Robots around us / Robot Maths
-- p48 0.30 Robots around us / Can a Robot?
-- p49 0.26 Robots around us / Robots Need People
-- p50 0.39 Robots around us / Design a Robot
-- p51 0.46 Sorting like a computer / What Is Sorting?
-- p52 0.37 Sorting like a computer / Fruit or Toy?
-- p53 0.26 Sorting like a computer / Sort by Colour
-- p54 0.26 Sorting like a computer / Sort by Legs
-- p55 0.46 Sorting like a computer / Is It Round?
-- p56 0.37 Sorting like a computer / Summer or Winter?
-- p57 0.20 Sorting like a computer / Odd One Out
-- p58 0.40 Sorting like a computer / Sorting Steps
-- p59 0.39 Sorting like a computer / Photo App Problems
-- p60 0.39 Sorting like a computer / My Sorting Rule
-- p61 0.46 Good questions / What Is a Good Question?
-- p62 0.31 Good questions / Question Words
-- p63 0.30 Good questions / Clear or Not Clear?
-- p64 0.25 Good questions / The Better Question
-- p65 0.29 Good questions / Picture Questions
-- p66 0.30 Good questions / Kind or Not Kind?
-- p67 0.40 Good questions / Think, Ask, Listen, Check
-- p68 0.40 Good questions / Question or Telling?
-- p69 0.35 Good questions / Question Puzzles
-- p70 0.37 Good questions / My Questions
-- p71 0.45 Real or pretend? / Real or Pretend?
-- p72 0.37 Real or pretend? / Real or Pretend Animal?
-- p73 0.30 Real or pretend? / Could It Happen?
-- p74 0.36 Real or pretend? / Pretend Pictures
-- p75 0.25 Real or pretend? / Spot the Clue
-- p76 0.40 Real or pretend? / Stop, Think, Ask
-- p77 0.34 Real or pretend? / Fact or Pretend?
-- p78 0.35 Real or pretend? / Real and Pretend Maths
-- p79 0.25 Real or pretend? / Match the Pretend Creature
-- p80 0.41 Real or pretend? / Draw Real and Pretend
+## g1-ai (71 pages)
 - p81 0.45 Voices and speakers / Machines That Hear and Talk
 - p82 0.30 Voices and speakers / Hear or Talk?
 - p83 0.40 Voices and speakers / How a Voice Helper Works
@@ -418,6 +378,7 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p148 0.20 My AI rules / Good Words for Machines
 - p149 0.31 My AI rules / Rule Words
 - p150 0.37 My AI rules / My AI Rules Poster
+- p194 0.63 Good questions / Topic Test: Good Questions (2)
 
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One

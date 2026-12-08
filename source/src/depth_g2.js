@@ -7662,3 +7662,209 @@ DEPTH.push(({addPages})=>{const S="g2-ai";
    CN(["tangerine","mango"],"wheat · rice · cotton · sugarcane · mangoes · kinnow","Crops of Pakistan"),
    BK(["farmer","crop","harvest","soil","sensor","drone","tractor","weather","drought","decide"]))]);
 });
+
+/* D128: Grade 2 AI topics 13 to 15 (Training a model (unplugged); Fair or unfair?; Designing an AI helper). Original. */
+DEPTH.push(({addPages})=>{const S="g2-ai";
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn("depth: page mismatch",S,n,title)};
+ const HOW=WR("How did I do? Write one thing you can do now.",["I can ______________________________."]);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L="______________________________________________";
+ const GD=["good data","poor data"],FU=["fair","unfair"],GI=["good idea","not a good idea"],SA=["safe","not safe"],IO=["input (senses)","output (does)"];
+
+ /* ---- Topic 13: Training a model (unplugged) ---- */
+ mo(121,"What Is a Model?",
+  CH("B. True or false? Circle.",[["A model learns from examples.",0],["A model learns from one example only.",1],["People label the examples.",0],["We test a model with new examples.",0],["A model never makes mistakes.",1]],TF),
+  WR("C. In your own words, what does a model do?",[L,L]));
+ mo(122,"Steps to Train a Model",
+  CN(["camera","label","robot"],"First we <b>collect</b> lots of examples. Then we <b>label</b> each one. The model <b>trains</b> by finding patterns. We <b>test</b> it with new examples and <b>improve</b> it by adding more.","Five steps"),
+  CH("B. Which step is it? Circle.",[["Hira takes 50 photos of leaves.",["collect","test"],0],["Bilal writes 'cat' on each cat photo.",["label","improve"],0],["We show the model 10 new photos.",["train","test"],1],["We add more photos of oranges.",["improve","collect"],0]]));
+ mo(123,"Label the Training Data",
+  CN(["label","basket"],"A <b>label</b> is a name tag. If a label is wrong, the model learns the wrong thing. So we check every label <b>carefully</b>.","Careful labels"),
+  CH("B. More examples. Circle the right label.",[["mango",0],["potato",1],["guava",0],["spinach",1],["watermelon",0]],["fruit","vegetable"]));
+ mo(124,"Be the Model",
+  NO("A new model learned this rule: If it is round, it is a ball."),
+  CH("B. What will this model say? Circle.",[["a football",0],["a cricket ball",0],["an orange",0],["a book",1]],["ball","not a ball"]),
+  WR("C. Which answer is a mistake? How can we fix the model?",[L]));
+ mo(125,"Test Results",
+  CN(["clipboard","chart-increasing"],"<b>Accuracy</b> tells us how many answers were right. 7 right out of 10 is better than 5 right out of 10.","Accuracy"),
+  WP("B. More results.",["A model got 9 out of 10 right. It got {{1}} wrong.","Model A got 6 right. Model B got 8 right. Model {{B}} did better.","A model got 4 wrong out of 10. It got {{6}} right.","After more training, a score went from 5 to 9. It went up by {{4}}."]));
+ mo(126,"Good Training Data?",
+  CN(["camera","check-mark-button"],"Good training data is <b>many</b> examples, <b>different</b> examples (big, small, day, night), <b>clear</b> pictures and <b>right labels</b>. Poor data is too few, all the same, blurry or labelled wrong.","Good data"),
+  CH("B. More examples. Circle.",[["Mango photos from many trees",0],["Ten copies of the same photo",1],["Dog photos with dogs of many sizes",0],["Car photos labelled 'bus'",1],["Bird photos taken in sun and rain",0]],GD));
+ mo(127,"Model Maths",
+  WP("B. More problems.",["We had 60 photos. We used 50 to train. {{10}} were left to test.","3 children each took 20 leaf photos. They took {{60}} photos.","The model got 18 right and 2 wrong. It was tested on {{20}} photos.","We labelled 45 photos on Monday and 55 on Tuesday. That is {{100}} photos."]),
+  WR("C. Write a model maths problem for a friend.",[L,L]));
+ mo(128,"Training Words",
+  CN(["books","robot"],"<b>model</b>: the part of AI that learns · <b>example</b>: one thing to learn from · <b>label</b>: the name tag · <b>training</b>: learning from examples · <b>test</b>: checking with new examples · <b>accuracy</b>: how many are right","Words"),
+  BK(["label","test","accuracy","training"]),
+  F("B. Use the words in the box.",["Writing 'dog' on a dog photo is a {{label}}.","Showing new photos to check is a {{test}}.","9 right out of 10 is good {{accuracy}}.","Learning from many examples is {{training}}."],1),
+  WR("C. Write a sentence with the word model.",[L]));
+ mo(129,"Unplugged Game",
+  NO("Yes cards: tomato, strawberry, fire engine, apple. No cards: grass, sky, banana, milk."),
+  CH("B. Guess the rule. Then sort the new cards. Circle.",[["a red rose",0],["a green leaf",1],["a red ball",0]],["yes","no"]),
+  WR("C. The secret rule is: things that are ________.",[L]));
+ mo(130,"My Own Model",
+  CN(["light-bulb","robot"],"Ideas: a model that tells <b>cats from dogs</b>, <b>ripe from green</b> mangoes, <b>happy from sad</b> faces in drawings, or <b>leaves</b> from different trees.","Model ideas"),
+  CH("B. Check your plan. Circle yes or no.",[["I chose two labels.",0],["I will collect many different examples.",0],["I will test with new examples.",0],["My examples have the right labels.",0]],YN));
+ addPages(S,"Training a model (unplugged)",[
+  pg("Training Warm-up ★","Start here if this topic is new. Sort real things at home together.","Know that a model learns from labelled examples.",
+   CN(["robot","label"],"A <b>model</b> learns from <b>examples</b>. Each example has a <b>label</b>, like 'cat' or 'dog'.","Learning from examples"),
+   CP("A. Write the label. Circle.",[["cat","a cat",0],["dog","a dog",1],["cat","a kitten",0],["dog","a puppy",1]],["cat","dog"]),
+   BK(["examples","label","test"]),
+   F("B. Use the words in the box.",["A model learns from many {{examples}}.","A name tag on an example is a {{label}}.","We check the model with a {{test}}."],1),
+   CH("C. Which helps a model learn more? Circle.",[["",["1 photo","100 photos"],1]]),
+   DR("D. Draw two examples with their labels.",80)),
+  pg("Training Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about training data, rules and test scores.",
+   CH("A. Spot the mistake. True or false? Circle.",[["More different examples help a model learn.",0],["A wrong label does not matter.",1],["We should test with the same photos we trained with.",1],["A model can learn a wrong rule.",0],["People collect and label the examples.",0]],TF),
+   NO("A fruit model was trained with 20 red apples and 20 yellow bananas. In the test it called a green apple a banana and a red ball an apple."),
+   WP("B. Think like a trainer.",["The model saw {{40}} training photos.","It got {{2}} answers wrong in this story.","It saw only {{red}} apples, so it was mixed up by a green one.","To fix it, add photos of {{green}} apples."]),
+   WR("C. What rule do you think the model learned by mistake?",[L,L])),
+  pg("Topic Test: Training (1)","A grown-up reads the instructions and marks the test out of 20.","Check the training steps and labels.",
+   SC(20,10,16),
+   BK(["Collect","Label","Train","Test"]),
+   F("1. Write the steps in order. Use the words in the box. (4 marks)",["{{Collect}} examples.","{{Label}} each one.","{{Train}} the model.","{{Test}} with new ones."],1),
+   CH("2. Fruit or vegetable? Circle. (3 marks)",[["banana",0],["carrot",1],["grapes",0]],["fruit","vegetable"]),
+   CH("3. Good data or poor data? Circle. (3 marks)",[["photos of many kinds of cats",0],["one blurry photo",1],["dog photos labelled 'cat'",1]],GD)),
+  pg("Topic Test: Training (2)","Add up your marks from both pages.","Check test scores, words and maths.",
+   MA("4. Match the word to its meaning. Write the letter in the box. (4 marks)",["model","label","test","accuracy"],["the part of AI that learns","the name tag on an example","checking with new examples","how many answers are right"]),
+   WP("5. Solve. (4 marks)",["A model got 8 out of 10 right. It got {{2}} wrong.","We took 30 cat photos and 30 dog photos. That is {{60}} photos.","Model A got 5 right and Model B got 7 right. Model {{B}} did better.","4 children each labelled 10 photos. They labelled {{40}} photos."]),
+   WR("6. A model mixes up oranges and balls. How can we fix it? (2 marks)",[L,L]),
+   HOW),
+  pg("Word Mat: Training a Model","Keep this mat on your desk. Read the words together.","Know the words for training a model.",
+   CN(["robot","label"],"<b>model</b>: the part of AI that learns · <b>example</b>: one thing to learn from · <b>label</b>: a name tag · <b>accuracy</b>: how many answers are right","Words"),
+   CY("How to train a model",[["camera","collect"],["label","label"],["robot","train"],["clipboard","test"],["chart-increasing","improve"]]),
+   CN(["check-mark-button"],"many · different · clear · labelled right","Good training data"),
+   CN(["red-question-mark"],"too few · all the same · blurry · wrong labels","Poor training data"),
+   BK(["model","example","label","train","test","collect","improve","accuracy","rule","data"]))]);
+
+ /* ---- Topic 14: Fair or unfair? ---- */
+ mo(131,"What Is Fair?",
+  CH("B. True or false? Circle.",[["Fair means everyone gets the same chance.",0],["AI is always fair.",1],["AI can be unfair if examples leave people out.",0],["People can check and fix AI.",0]],TF),
+  WR("C. Write about a time something was fair at school.",[L,L]));
+ mo(132,"Fair or Unfair?",
+  CN(["balance-scale","thinking-face"],"To decide, ask: <b>Does everyone get a chance?</b> <b>Is anyone left out?</b> <b>Are the rules the same for all?</b> If someone is left out for no good reason, it is unfair.","How to decide"),
+  CH("B. More. Circle.",[["Everyone gets a slice of the same size",0],["Only boys may answer questions",1],["We take turns to be the leader",0],["A game only works in one language",1]],FU),
+  WR("C. Change one unfair rule above to make it fair.",[L,L]));
+ mo(133,"The Unfair Camera",
+  CN(["camera","child"],"The camera was not mean. It was <b>missing examples</b>. AI only knows what it has been shown. When we show it <b>everyone</b>, it can work for everyone.","Why it happened"),
+  CH("B. True or false? Circle.",[["The camera was trained with photos of children at first.",1],["Adding children's photos fixed it.",0],["The camera knew Hira was there.",1]],TF));
+ mo(134,"Fixing Unfair AI",
+  NO("A spelling app marked Dadi's Urdu words wrong, because it only knew English words. The makers added Urdu words and tested it with many families."),
+  F("B. Number the steps in order.",["They tested it with many families. {{4}}","Someone noticed Dadi's words were marked wrong. {{1}}","They added Urdu words. {{3}}","They found the app only knew English. {{2}}"],1),
+  WR("C. Who should you tell if an app seems unfair?",[L]));
+ mo(135,"Who Is Missing?",
+  CN(["magnifying-glass-tilted-left","busts-in-silhouette"],"To find who is missing, look at the examples and ask: <b>who</b> or <b>what</b> is not here? Old and young, many <b>languages</b> and <b>places</b> should all be there.","Look for gaps"),
+  WP("B. More examples.",["A pet app saw cats and dogs, but no {{parrots}}. It cannot name Ali's parrot.","A handwriting app learned only from grown-ups, never {{children}}.","A map app knows city roads but not {{village}} roads."]));
+ mo(136,"Sharing Fairly",
+  CN(["balance-scale","pie"],"Sharing fairly means <b>equal</b> shares. We can <b>divide</b>: 12 shared by 3 is 4 each. Check: 4 + 4 + 4 = 12.","Equal shares"),
+  WP("B. More problems.",["16 crayons shared by 4 children. Each gets {{4}}.","18 minutes of game time shared by 2 children. Each gets {{9}} minutes.","10 laddoos shared by 5 friends. Each gets {{2}}."]));
+ mo(137,"Fair Words",
+  CN(["balance-scale","handshake"],"<b>fair</b>: same chance for all · <b>equal</b>: the same amount · <b>include</b>: let everyone join · <b>left out</b>: not given a place · <b>speak up</b>: say something kindly when it is wrong","Words"),
+  BK(["equal","include","left out","fair"]),
+  F("B. Use the words in the box.",["Four children got 3 apples each. The shares were {{equal}}.","Let's {{include}} the new girl in our game.","Usman sat alone. He felt {{left out}}.","Taking turns is {{fair}}."],1),
+  WR("C. Write a sentence with the word include.",[L]));
+ mo(138,"Picture Sort",
+  CN(["trophy","handshake"],"Fair games have the <b>same rules</b> for everyone, give everyone a <b>turn</b> and let everyone <b>join in</b>.","Fair play"),
+  CH("B. More. Circle.",[["Everyone gets a medal for taking part",0],["The ball is only passed to best friends",1],["A ramp so every child can get into class",0],["Only older children may use the library",1]],FU),
+  WR("C. Draw or write a fair rule for your class game.",[L]));
+ mo(139,"Speak Up",
+  CH("B. What should you do? Circle.",[["A game never lets your little sister win a turn.",["tell a grown-up","say nothing"],0],["A friend is left out of the team.",["invite them","laugh"],0],["A voice app cannot understand Nani.",["tell the makers with a grown-up","throw it away"],0]]),
+  WR("C. Write what you could say kindly when something is unfair.",[L,L]));
+ mo(140,"Make It Fair",
+  CN(["light-bulb","balance-scale"],"Ideas: a reading app in <b>Urdu and English</b>, a game with an <b>easy and a hard level</b>, a camera that works for <b>children and grown-ups</b>, a helper that <b>talks and shows pictures</b>.","Fair ideas"),
+  CH("B. Check your design. Circle yes or no.",[["It works for children and grown-ups.",0],["It works in more than one language.",0],["Nobody is left out.",0]],YN));
+ addPages(S,"Fair or unfair?",[
+  pg("Fair Warm-up ★","Start here if this topic is new. Talk about taking turns.","Know what fair means.",
+   CN(["balance-scale","handshake"],"<b>Fair</b> means everyone gets the <b>same chance</b>. Nobody is left out.","Fair"),
+   CP("A. Fair or unfair? Circle.",[["game-die","everyone rolls the dice",0],["prohibited","no girls allowed",1],["handshake","shake hands after the game",0],["trophy","only one child gets all the prizes",1]],FU),
+   BK(["turn","share","include"]),
+   F("B. Use the words in the box.",["Everyone gets a {{turn}}.","We {{share}} the crayons.","We {{include}} new friends."],1),
+   CH("C. Circle the fair choice.",[["",["one child eats all the sweets","everyone gets 2 sweets"],1]]),
+   DR("D. Draw children taking turns.",80)),
+  pg("Fair Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about fairness and missing examples.",
+   CH("A. Spot the mistake. True or false? Circle.",[["An AI that learned from everyone is fairer.",0],["If an app works for me, it works for everyone.",1],["Unfair AI can be fixed with new examples.",0],["Equal shares means some get more.",1],["Speaking up kindly can help fix things.",0]],TF),
+   NO("A school voice helper was trained with 90 grown-up voices and 10 child voices. It understood grown-ups well but often got children wrong."),
+   WP("B. Think about it.",["It heard {{100}} voices in all.","It heard {{80}} more grown-up voices than child voices.","It was unfair to {{children}}.","To fix it, add more {{child}} voices."]),
+   WR("C. Is it fair if 20 stickers are shared 15 and 5? How would you share them?",[L,L])),
+  pg("Topic Test: Fair (1)","A grown-up reads the instructions and marks the test out of 20.","Check fair and unfair, and missing examples.",
+   SC(20,10,16),
+   CH("1. Fair or unfair? Circle. (4 marks)",[["everyone gets a turn",0],["only tall children may play",1],["names picked from a hat",0],["one child always goes first",1]],FU),
+   WP("2. Who is missing? (3 marks)",["A fruit app saw apples, but never {{mangoes}}.","A voice app heard English, but never {{Urdu}}.","A door camera saw grown-ups, but never {{children}}."]),
+   CH("3. True or false? Circle. (3 marks)",[["AI learns from examples.",0],["AI is always fair.",1],["People can fix unfair AI.",0]],TF)),
+  pg("Topic Test: Fair (2)","Add up your marks from both pages.","Check fixing steps, sharing and words.",
+   BK(["Notice","Find","Add","Test"]),
+   F("4. Write the steps to fix unfair AI. Use the words in the box. (4 marks)",["{{Notice}} who is left out.","{{Find}} the missing examples.","{{Add}} new examples.","{{Test}} it with everyone."],1),
+   WP("5. Share fairly. (4 marks)",["20 sweets for 4 children: {{5}} each.","12 pencils for 3 children: {{4}} each.","15 minutes for 3 children: {{5}} minutes each.","Ali has 6 and Amna has 2. Ali gives Amna {{2}} so they have the same."]),
+   WR("6. What can you do if something is unfair? (2 marks)",[L,L]),
+   HOW),
+  pg("Word Mat: Fair or Unfair?","Keep this mat on your desk. Read the words together.","Know the words for fairness.",
+   CN(["balance-scale"],"<b>fair</b>: same chance for all · <b>unfair</b>: some do not get a chance · <b>equal</b>: the same amount · <b>include</b>: let everyone join · <b>left out</b>: not given a place","Words"),
+   CY("Fixing unfair AI",[["eye","notice"],["magnifying-glass-tilted-left","find"],["camera","add"],["check-mark-button","test"]]),
+   CN(["busts-in-silhouette"],"children and grown-ups · girls and boys · Urdu and English · cities and villages","Include everyone"),
+   CN(["speaking-head"],"If something is unfair, <b>speak up kindly</b> and <b>tell</b> a grown-up.","Remember"),
+   BK(["fair","unfair","equal","share","turn","include","left out","examples","speak up","everyone"]))]);
+
+ /* ---- Topic 15: Designing an AI helper ---- */
+ mo(141,"Designers Solve Problems",
+  CH("B. True or false? Circle.",[["Designers start with a problem.",0],["The first idea is always the best.",1],["People test the helper and give ideas.",0],["A good helper is safe and kind.",0]],TF),
+  WR("C. Write one problem at home a helper could solve.",[L,L]));
+ mo(142,"The Design Steps",
+  CN(["light-bulb","hammer"],"Designers do not stop after one try. They <b>test</b>, listen to what people say, and <b>improve</b>. Then they test again. This is called a <b>design loop</b>.","Round and round"),
+  F("B. Number the steps in order.",["Choose the best idea. {{3}}","Find the problem. {{1}}","Build a model. {{4}}","Draw lots of ideas. {{2}}","Test and improve. {{5}}"],1));
+ mo(143,"Helper Senses",
+  CN(["eye","speaker-high-volume"],"An AI helper takes in <b>input</b> with its senses: a camera, a microphone or a sensor. Then it gives <b>output</b>: it talks with a speaker, shows a screen, beeps or moves.","Input and output"),
+  CH("B. Input or output? Circle.",[["camera",0],["speaker",1],["microphone",0],["screen",1]],IO));
+ mo(144,"Good Problem to Solve?",
+  CN(["light-bulb","check-mark-button"],"A good problem for a helper is <b>real</b>, <b>helps someone</b> and is <b>safe</b>. A helper should not do our learning for us, trick people or spy on anyone.","Choose well"),
+  CH("B. More. Circle.",[["Telling a family when the water tank is full",0],["Writing my test answers for me",1],["Reminding me to drink water",0],["Taking photos of people without asking",1]],GI));
+ mo(145,"Who Needs Help?",
+  CN(["busts-in-silhouette","thinking-face"],"The <b>user</b> is the person the helper is for. Designers ask: What is hard for them? What do they need? A helper for Nani needs <b>big letters</b> and a <b>loud voice</b>.","Think about the user"),
+  CH("B. Which helper is best for each user? Circle.",[["Dada cannot hear well.",["a helper with a screen and flashing light","a helper that whispers"],0],["Baby brother cannot read.",["a helper with pictures and sounds","a helper with long words"],0],["A shopkeeper is very busy.",["a helper that counts stock","a helper that plays games all day"],0]]));
+ mo(146,"Ali's Plant Helper",
+  CH("B. True or false? Circle.",[["Ali started with a real problem.",0],["Ali tested his helper.",0],["The helper used a camera.",1],["Ali improved the helper after testing.",0]],TF),
+  WR("C. What else could Ali add to his plant helper?",[L,L]));
+ mo(147,"Design Maths",
+  WP("B. More problems.",["A helper has 4 sensors. 3 helpers have {{12}} sensors.","Hira tested her helper 5 times on Monday and 7 times on Tuesday. That is {{12}} tests.","A model needs 20 bottle tops. Ali has 14. He needs {{6}} more.","A helper beeps 3 times each hour. In 4 hours it beeps {{12}} times."]),
+  WR("C. Write a design maths problem for a friend.",[L,L]));
+ mo(148,"Safe and Kind Helpers",
+  CN(["shield","red-heart"],"Safe helper rules: <b>no sharp edges</b>, <b>no hot parts</b>, keeps information <b>private</b>, <b>asks a grown-up</b> before buying or sharing, uses <b>kind words</b> and says it is a <b>machine</b>.","Helper rules"),
+  CH("B. More. Circle.",[["It uses kind words",0],["It shouts at children",1],["It keeps names and addresses private",0],["It has a loose wire",1]],SA),
+  WR("C. Write one safety rule for your own helper.",[L]));
+ mo(149,"Design Words",
+  CN(["pencil","hammer"],"<b>designer</b>: plans new things · <b>user</b>: the person it is for · <b>model</b>: a first try from card or clay · <b>test</b>: try it out · <b>improve</b>: make it better · <b>feedback</b>: what people say after trying","Words"),
+  MA("B. Match the word to its meaning. Write the letter in the box.",["problem","idea","feedback","input","output"],["something that needs fixing","a plan in your head","what users say after trying","what a helper senses","what a helper does"]),
+  WR("C. Write a sentence with the word designer.",[L]));
+ mo(150,"My AI Helper Plan",
+  CN(["light-bulb","robot"],"Ideas: a helper that <b>waters plants</b>, one that <b>reads stories</b> aloud, one that <b>reminds</b> Dada about medicine, or one that <b>finds lost keys</b>.","Helper ideas"),
+  CH("B. Check your plan. Circle yes or no.",[["It solves a real problem.",0],["I know who the user is.",0],["It is safe and kind.",0]],YN));
+ addPages(S,"Designing an AI helper",[
+  pg("Design Warm-up ★","Start here if this topic is new. Look at a gadget at home together.","Know that designers make helpers to solve problems.",
+   CN(["light-bulb","robot"],"A <b>designer</b> finds a <b>problem</b> and makes a <b>helper</b> to fix it.","Designers"),
+   FP("A. Name the part.",[["eye","to see: a {{camera}}"],["ear","to hear: a {{microphone}}"],["speaker-high-volume","to talk: a {{speaker}}"],["television","to show: a {{screen}}"]],2),
+   BK(["problem","test","safe"]),
+   F("B. Use the words in the box.",["A designer starts with a {{problem}}.","People {{test}} the helper.","A good helper is {{safe}}."],1),
+   CH("C. Good idea or not? Circle.",[["",["a helper that reminds Nani to drink water","a helper that does my homework"],0]]),
+   DR("D. Draw a helper for your classroom.",80)),
+  pg("Design Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about users, safety and the design steps.",
+   CH("A. Spot the mistake. True or false? Circle.",[["Designers never change their first idea.",1],["Feedback helps make a helper better.",0],["A helper for someone who cannot see should use sound.",0],["A helper may share your address with anyone.",1],["A camera is an input.",0]],TF),
+   NO("Sana made a reading helper for her little brother. In the test, he said the words were too small and the voice was too fast. 4 out of 5 family members liked the pictures."),
+   WP("B. Think like a designer.",["The user is Sana's {{brother}}.","She should make the words {{bigger}}.","She should make the voice {{slower}}.","{{1}} family member did not like the pictures."]),
+   WR("C. Plan a helper for someone who cannot hear well. What will it use?",[L])),
+  pg("Topic Test: Design (1)","A grown-up reads the instructions and marks the test out of 20.","Check the design steps and helper parts.",
+   SC(20,10,16),
+   BK(["Problem","Ideas","Choose","Build"]),
+   F("1. Write the steps in order. Use the words in the box. (4 marks)",["Find the {{Problem}}.","Draw {{Ideas}}.","{{Choose}} the best.","{{Build}} a model."],1),
+   CH("2. Input or output? Circle. (3 marks)",[["microphone",0],["speaker",1],["camera",0]],IO),
+   CH("3. Good idea or not? Circle. (3 marks)",[["reminding Dada about medicine",0],["spying on neighbours",1],["telling a farmer the soil is dry",0]],GI)),
+  pg("Topic Test: Design (2)","Add up your marks from both pages.","Check safety, users and design maths.",
+   CH("4. Safe or not safe? Circle. (4 marks)",[["It asks a grown-up before buying",0],["It has sharp edges",1],["It keeps information private",0],["It tells strangers where you live",1]],SA),
+   WP("5. Solve. (4 marks)",["Each helper needs 2 batteries. 4 helpers need {{8}} batteries.","Ali drew 10 ideas and kept 3. He put away {{7}}.","8 people tested it. 6 liked it. {{2}} wanted changes.","A helper has 1 camera, 1 speaker and 2 sensors. That is {{4}} parts."]),
+   WR("6. Who would you design a helper for? What would it do? (2 marks)",[L,L]),
+   HOW),
+  pg("Word Mat: Designing an AI Helper","Keep this mat on your desk. Read the words together.","Know the words for designing a helper.",
+   CN(["pencil","robot"],"<b>designer</b>: plans new things · <b>user</b>: the person it is for · <b>model</b>: a first try · <b>feedback</b>: what users say · <b>improve</b>: make it better","Words"),
+   CY("The design steps",[["red-question-mark","problem"],["light-bulb","ideas"],["check-mark-button","choose"],["hammer","build"],["repeat-button","test and improve"]]),
+   CN(["eye","ear"],"<b>Input</b>: camera, microphone, sensor · <b>Output</b>: speaker, screen, beep, move","Helper parts"),
+   CN(["shield"],"useful · safe · kind · private · says it is a machine","A good helper"),
+   BK(["designer","user","problem","idea","model","test","feedback","improve","input","output"]))]);
+});

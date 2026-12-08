@@ -154,41 +154,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p149 0.31 Build a prompt plan / Fix the Prompt
 - p150 0.43 Build a prompt plan / My Prompt Plan
 
-## g2-ai (33 pages)
-- p121 0.49 Training a model (unplugged) / What Is a Model?
-- p122 0.40 Training a model (unplugged) / Steps to Train a Model
-- p123 0.40 Training a model (unplugged) / Label the Training Data
-- p124 0.46 Training a model (unplugged) / Be the Model
-- p125 0.41 Training a model (unplugged) / Test Results
-- p126 0.33 Training a model (unplugged) / Good Training Data?
-- p127 0.39 Training a model (unplugged) / Model Maths
-- p128 0.30 Training a model (unplugged) / Training Words
-- p129 0.46 Training a model (unplugged) / Unplugged Game
-- p130 0.32 Training a model (unplugged) / My Own Model
-- p131 0.49 Fair or unfair? / What Is Fair?
-- p132 0.30 Fair or unfair? / Fair or Unfair?
-- p133 0.44 Fair or unfair? / The Unfair Camera
-- p134 0.40 Fair or unfair? / Fixing Unfair AI
-- p135 0.39 Fair or unfair? / Who Is Missing?
-- p136 0.39 Fair or unfair? / Sharing Fairly
-- p137 0.31 Fair or unfair? / Fair Words
-- p138 0.37 Fair or unfair? / Picture Sort
-- p139 0.43 Fair or unfair? / Speak Up
-- p140 0.36 Fair or unfair? / Make It Fair
-- p141 0.49 Designing an AI helper / Designers Solve Problems
-- p142 0.40 Designing an AI helper / The Design Steps
-- p143 0.40 Designing an AI helper / Helper Senses
-- p144 0.39 Designing an AI helper / Good Problem to Solve?
-- p145 0.31 Designing an AI helper / Who Needs Help?
-- p146 0.44 Designing an AI helper / Ali's Plant Helper
-- p147 0.32 Designing an AI helper / Design Maths
-- p148 0.25 Designing an AI helper / Safe and Kind Helpers
-- p149 0.31 Designing an AI helper / Design Words
-- p150 0.36 Designing an AI helper / My AI Helper Plan
-- p154 0.65 Practice paper / AI Practice Paper (4)
-- p183 0.72 Predictions / Topic Test: Predictions (1)
-- p198 0.68 Checking answers / Topic Test: Checking (1)
-
 ## g2-islamiat (30 pages)
 - p1 0.31 Allah the Creator / Allah Is One
 - p2 0.30 Allah the Creator / Blessings
@@ -374,6 +339,11 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p115 0.70 Quaid-e-Azam / Word Mat: Quaid-e-Azam
 - p120 0.73 Ancient Greece / Word Mat: Ancient Greece
 - p124 0.73 The Mughals / Topic Test: The Mughals (2)
+
+## g2-ai (3 pages)
+- p154 0.65 Practice paper / AI Practice Paper (4)
+- p183 0.72 Predictions / Topic Test: Predictions (1)
+- p198 0.68 Checking answers / Topic Test: Checking (1)
 
 ## g1-english (2 pages)
 - p116 0.69 Writing practice / Story: The Thirsty Crow

@@ -8207,3 +8207,110 @@ DEPTH.push(({addPages})=>{const S="g3-islamiat";
    CN(["old-woman","child","house"],"say salaam · help at home · share food · visit the sick · be gentle with younger children","Kind every day"),
    BK(["rights","fair","kind","parents","neighbours","orphans","elders","promise","share","respect"]))]);
 });
+
+/* D145: Grade 3 Islamiat (g3-islamiat) topics 9 and 10 (Patience and gratitude; Hazrat Khadija (RA)).
+   Facts only from the Single National Curriculum Islamiyat outline for the primary classes (Akhlaq: sabr and shukr,
+   Islamic expressions; Seerah: the family of the Holy Prophet (PBUH), Hazrat Khadija-tul-Kubra (RA)): sabr means patience,
+   shukr means gratitude, Alhamdulillah, InshaAllah and MashaAllah with their meanings; Hazrat Khadija (RA) was a respected,
+   wealthy trader of Makkah, sent her goods for trade to Syria with the Holy Prophet (PBUH), who traded honestly, then became
+   his wife; she was the first person to accept Islam, comforted him after the first revelation in the Cave of Hira, spent her
+   wealth for Islam and the poor, was called Tahira (the pure one) and Umm-ul-Momineen, and was the mother of Hazrat Fatima (RA).
+   No Arabic text, Quran verses, Hadith or duas. Left out (needs Sumbul's book): her age and dates, the Year of Sorrow,
+   stories of the patience of other prophets. */
+DEPTH.push(({addPages})=>{const S="g3-islamiat";
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn("depth: page mismatch",S,n,title)};
+ const HOW=WR("How did I do? Write one thing you know now.",["I know ______________________________."]);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L="______________________________________________";
+ const GD=["good","not good"],PS=["patient","not patient"];
+
+ /* ---- Topic 9: Patience and gratitude ---- */
+ mo(25,"Sabr and Shukr",
+  CN(["hourglass-done","relieved-face","red-heart"],"<b>Sabr</b> means <b>patience</b>. We stay calm when we wait, when things are hard and when we feel angry. <b>Shukr</b> means <b>gratitude</b>. We thank Allah for His blessings and we thank the people who help us.","Sabr and Shukr"),
+  CN(["sparkles","glowing-star"],"<b>Alhamdulillah</b>: all praise is for Allah. We say it when we are thankful. <b>InshaAllah</b>: if Allah wills. We say it when we plan to do something. <b>MashaAllah</b>: what Allah has willed. We say it when we see something good.","Words we say"),
+  CH("What do we say? Circle.",[["You finish your dinner.",["Alhamdulillah","InshaAllah"],0],["\"I will visit you tomorrow, ...\"",["InshaAllah","MashaAllah"],0],["Your friend shows you a lovely drawing.",["MashaAllah","InshaAllah"],0],["You feel well after being ill.",["Alhamdulillah","InshaAllah"],0]]));
+ mo(26,"What Would You Do?",
+  CN(["hourglass-done","relieved-face"],"Being <b>patient</b> means we <b>wait our turn</b>, stay <b>calm</b>, do not <b>shout</b> or <b>give up</b>, and keep trying. When something sad happens, we stay calm and trust Allah.","Patience"),
+  CP("Patient or not patient? Circle.",[["hourglass-done","waiting quietly in the lunch line",0],["pouting-face","shouting when the game is lost",1],["puzzle-piece","trying a hard puzzle again and again",0],["person-running","pushing to the front of the queue",1],["face-with-thermometer","resting calmly while you are ill",0]],PS),
+  WR("Write about a time you were patient.",[L]));
+ mo(27,"Gratitude List",
+  CN(["wrapped-gift","sun","droplet","house"],"Allah has given us many <b>blessings</b>: our family, food, water, a home, eyes to see, ears to hear and good health. We show <b>shukr</b> by saying Alhamdulillah, <b>not wasting</b> things, <b>sharing</b> and using our blessings well.","Our blessings"),
+  FP("Name the blessing.",[["droplet","clean {{water}}"],["eye","{{eyes}} to see"],["bread","{{food}} to eat"],["house","a {{home}}"],["ear","{{ears}} to hear"],["sun","{{sunlight}}"]],3),
+  WR("Write a thank-you note to someone who helps you.",[L,L]));
+
+ /* ---- Topic 10: Hazrat Khadija (RA) ---- */
+ mo(28,"Her Life",
+  CN(["woman-with-headscarf","camel","coin"],"Hazrat Khadija (RA) was a <b>respected trader</b> of <b>Makkah</b>. She sent her goods for trade to <b>Syria</b> with the Holy Prophet (PBUH). He traded <b>honestly</b> and brought back a good profit. Later she became his <b>wife</b>.","Hazrat Khadija (RA)"),
+  CN(["mountain","house","red-heart"],"When the first revelation came in the <b>Cave of Hira</b>, the Holy Prophet (PBUH) came home. Hazrat Khadija (RA) <b>comforted</b> him and <b>believed</b> him. She was the <b>first</b> person to accept Islam.","The first Muslim"),
+  CH("True or false? Circle.",[["Hazrat Khadija (RA) was a trader.",0],["She lived in Madinah all her life.",1],["She believed the Holy Prophet (PBUH) at once.",0],["Hazrat Fatima (RA) was her daughter.",0]],TF));
+ mo(29,"Her Qualities",
+  CN(["red-heart","handshake","money-bag"],"Hazrat Khadija (RA) was <b>kind</b>, <b>honest</b>, <b>wise</b> and <b>generous</b>. She spent her <b>wealth</b> for Islam and to help the <b>poor</b>. People called her <b>Tahira</b>, the pure one. She is one of the <b>Umm-ul-Momineen</b>, the mothers of the believers.","Her qualities"),
+  MA("Match. Write the letter.",["Tahira","Umm-ul-Momineen","generous","honest"],["the pure one","mother of the believers","gives freely to others","always tells the truth"]),
+  CH("Which quality is this? Circle.",[["She used her money to help the poor.",["generous","proud"],0],["She stood by the Holy Prophet (PBUH) when it was hard.",["supportive","lazy"],0],["She made careful choices in her trade.",["wise","careless"],0]]));
+ mo(30,"Supporting Others",
+  CN(["red-heart","handshake","house"],"Hazrat Khadija (RA) <b>supported</b> the Holy Prophet (PBUH). She listened to him, <b>comforted</b> him and helped him with her <b>wealth</b>. We can support our family and friends too: listen, help, share and say kind words.","Supporting others"),
+  CH("Supportive or not? Circle.",[["Listening when your friend is sad",0],["Helping Ammi when she is tired",0],["Laughing when someone makes a mistake",1],["Ignoring a friend who is hurt",1]],["supportive","not supportive"]),
+  CY("How to support a friend.",[["ear","{{listen}}"],["speech-balloon","say kind {{words}}"],["handshake","{{help}}"],["wrapped-gift","{{share}}"]]),
+  WR("Write one way you will support someone this week.",[L]));
+
+ /* ---- new pages: Topic 9 ---- */
+ addPages(S,"Patience and gratitude",[
+  pg("Patience and Gratitude Warm-up ★","Start here if this topic is new. Name one thing you are thankful for today.","Know what sabr and shukr mean.",
+   CN(["hourglass-done","red-heart"],"<b>Sabr</b> means being <b>patient</b>. <b>Shukr</b> means being <b>thankful</b>.","Sabr and Shukr"),
+   BK(["patient","thankful","Alhamdulillah","wait"]),
+   F("A. Use the words in the box.",["Sabr means being {{patient}}.","Shukr means being {{thankful}}.","When I am thankful I say {{Alhamdulillah}}.","I {{wait}} for my turn."],1),
+   CP("B. Patient or not patient? Circle.",[["hourglass-done","waiting your turn",0],["pouting-face","shouting",1],["relieved-face","staying calm",0]],PS),
+   DR("C. Draw one blessing you are thankful for.",120)),
+  pg("Patience and Gratitude Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about patience, gratitude and Islamic expressions.",
+   CH("A. Spot the mistake. True or false? Circle.",[["Shukr means patience.",1],["We say InshaAllah when we plan to do something.",0],["Wasting food shows gratitude.",1],["MashaAllah is said when we see something good.",0],["A patient person gives up quickly.",1]],TF),
+   WP("B. Patience maths.",["Ali waits 5 minutes for each of 3 turns. He waits {{15}} minutes.","Sana had 10 sweets and shared 4. She has {{6}} left.","There are 8 children in the line. Hira is last. {{7}} children are before her."]),
+   CH("C. Which is the odd one out? Circle it.",[["Ways to show shukr",["say Alhamdulillah","share","waste water"],2],["Ways to show sabr",["wait calmly","keep trying","shout"],2]]),
+   WR("D. What helps you to be patient?",[L])),
+  pg("Topic Test: Patience and gratitude (1)","A grown-up reads the instructions and marks the test out of 20.","Check the meanings of sabr, shukr and Islamic expressions.",
+   SC(20,10,16),
+   BK(["Sabr","Shukr","Alhamdulillah","InshaAllah","MashaAllah","blessings"]),
+   F("1. Use the words in the box. (6 marks)",["{{Sabr}} means patience.","{{Shukr}} means gratitude.","{{Alhamdulillah}} means all praise is for Allah.","{{InshaAllah}} means if Allah wills.","{{MashaAllah}} means what Allah has willed.","Food, water and family are {{blessings}} from Allah."],1),
+   CH("2. What do we say? Circle. (4 marks)",[["You get well after a fever.",["Alhamdulillah","InshaAllah"],0],["\"I will finish my work tomorrow, ...\"",["InshaAllah","MashaAllah"],0],["You see a beautiful garden.",["MashaAllah","InshaAllah"],0],["You drink cold water on a hot day.",["Alhamdulillah","MashaAllah"],0]])),
+  pg("Topic Test: Patience and gratitude (2)","Add up your marks from both pages.","Check patient and grateful actions.",
+   CH("3. Patient or not patient? Circle. (4 marks)",[["waiting quietly at the doctor's",0],["grabbing the ball from a friend",1],["trying again after a mistake",0],["crying when you lose a game",1]],PS),
+   CH("4. Grateful or not grateful? Circle. (4 marks)",[["saying thank you",0],["leaving lights on in an empty room",1],["eating all the food on your plate",0],["complaining about a gift",1]],["grateful","not grateful"]),
+   WR("5. Write two things you are thankful for. (2 marks)",["1. "+L,"2. "+L]),
+   NO("Total for both pages: ______ / 20"),
+   HOW),
+  pg("Word Mat: Patience and gratitude","Keep this mat on your desk. Read the words together.","Know the key words about sabr and shukr.",
+   CN(["hourglass-done","relieved-face"],"<b>Sabr</b>: patience · wait your turn · stay calm · keep trying · trust Allah when things are hard","Sabr"),
+   CN(["wrapped-gift","red-heart"],"<b>Shukr</b>: gratitude · say Alhamdulillah · say thank you · do not waste · share your blessings","Shukr"),
+   NO("<b>Alhamdulillah</b>: all praise is for Allah · <b>InshaAllah</b>: if Allah wills · <b>MashaAllah</b>: what Allah has willed"),
+   CY("When it is hard",[["pensive-face","feel sad"],["relieved-face","stay calm"],["thinking-face","think"],["repeat-button","try again"]]),
+   BK(["sabr","shukr","patient","grateful","blessing","calm","wait","Alhamdulillah","InshaAllah","MashaAllah"]))]);
+
+ /* ---- new pages: Topic 10 ---- */
+ addPages(S,"Hazrat Khadija (RA)",[
+  pg("Hazrat Khadija (RA) Warm-up ★","Start here if this topic is new. Read her story together from your Islamiat book.","Know who Hazrat Khadija (RA) was.",
+   CN(["woman-with-headscarf","red-heart"],"Hazrat Khadija (RA) was the <b>wife</b> of the Holy Prophet (PBUH). She was the <b>first</b> person to accept Islam.","Hazrat Khadija (RA)"),
+   BK(["wife","Makkah","first","kind"]),
+   F("A. Use the words in the box.",["She was the {{wife}} of the Holy Prophet (PBUH).","She lived in {{Makkah}}.","She was the {{first}} person to accept Islam.","She was {{kind}} to the poor."],1),
+   CH("B. True or false? Circle.",[["She was a trader.",0],["She helped the poor.",0],["She was unkind.",1]],TF),
+   DR("C. Draw a camel carrying goods for trade.",120)),
+  pg("Hazrat Khadija (RA) Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about the life and qualities of Hazrat Khadija (RA).",
+   CH("A. Spot the mistake. True or false? Circle.",[["Hazrat Khadija (RA) was the first person to accept Islam.",0],["She sent her goods for trade to Syria.",0],["Tahira means the brave one.",1],["Hazrat Fatima (RA) was her daughter.",0],["She kept her wealth only for herself.",1]],TF),
+   WP("B. Trade maths.",["A caravan had 6 camels. Each carried 5 bags. That is {{30}} bags.","She gave 20 dates to the poor and 15 to neighbours. That is {{35}} dates.","A trader had 50 coins and spent 18. {{32}} coins were left."]),
+   CH("C. Which is the odd one out? Circle it.",[["Her qualities",["generous","wise","proud"],2]]),
+   WR("D. Why was her support important to the Holy Prophet (PBUH)?",[L,L])),
+  pg("Topic Test: Hazrat Khadija (RA) (1)","A grown-up reads the instructions and marks the test out of 20.","Check facts about the life of Hazrat Khadija (RA).",
+   SC(20,10,16),
+   BK(["trader","Syria","wife","first","Hira","Fatima"]),
+   F("1. Use the words in the box. (6 marks)",["She was a respected {{trader}} of Makkah.","She sent her goods for trade to {{Syria}}.","She became the {{wife}} of the Holy Prophet (PBUH).","She was the {{first}} person to accept Islam.","The first revelation came in the Cave of {{Hira}}.","Hazrat {{Fatima}} (RA) was her daughter."],1),
+   CH("2. Circle the answer. (4 marks)",[["She lived in ...",["Makkah","Lahore"],0],["The Holy Prophet (PBUH) traded ...",["honestly","unfairly"],0],["After the first revelation, she ...",["comforted him","laughed at him"],0],["She spent her wealth ...",["for Islam and the poor","on nothing good"],0]])),
+  pg("Topic Test: Hazrat Khadija (RA) (2)","Add up your marks from both pages.","Check her qualities and titles.",
+   MA("3. Match. Write the letter. (4 marks)",["Tahira","Umm-ul-Momineen","trader","generous"],["the pure one","mother of the believers","buys and sells goods","gives freely"]),
+   CH("4. Supportive or not? Circle. (4 marks)",[["listening to a sad friend",0],["helping at home",0],["making fun of a mistake",1],["leaving a hurt friend alone",1]],["supportive","not supportive"]),
+   WR("5. Write two of her qualities. (2 marks)",["1. "+L,"2. "+L]),
+   HOW),
+  pg("Word Mat: Hazrat Khadija (RA)","Keep this mat on your desk. Read the words together.","Know the key words about Hazrat Khadija (RA).",
+   CN(["woman-with-headscarf","camel","coin"],"a respected <b>trader</b> of Makkah · sent her goods to <b>Syria</b> · the <b>wife</b> of the Holy Prophet (PBUH)","Her life"),
+   CY("Her story",[["camel","trade"],["red-heart","marriage"],["mountain","Cave of Hira"],["glowing-star","first Muslim"]]),
+   NO("<b>Tahira</b>: the pure one · <b>Umm-ul-Momineen</b>: mother of the believers · <b>Hazrat Fatima (RA)</b>: her daughter"),
+   CN(["red-heart","handshake","money-bag"],"kind · honest · wise · generous · supportive · spent her wealth for Islam and the poor","Her qualities"),
+   BK(["trader","wife","first","Tahira","generous","honest","wise","support","comfort","wealth"]))]);
+});

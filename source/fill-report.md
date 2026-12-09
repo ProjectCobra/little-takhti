@@ -39,14 +39,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p104 0.55 States of matter / Topic Test: States of Matter (2)
 - p109 0.65 Life cycles / Topic Test: Life Cycles (2)
 
-## g3-islamiat (6 pages)
-- p25 0.25 Patience and gratitude / Sabr and Shukr
-- p26 0.10 Patience and gratitude / What Would You Do?
-- p27 0.15 Patience and gratitude / Gratitude List
-- p28 0.26 Hazrat Khadija (RA) / Her Life
-- p29 0.20 Hazrat Khadija (RA) / Her Qualities
-- p30 0.04 Hazrat Khadija (RA) / Supporting Others
-
 ## g1-islamiat (5 pages)
 - p2 0.34 Kalima and Bismillah / Bismillah
 - p6 0.20 Pillars of Islam / Ramadan

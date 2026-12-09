@@ -8010,3 +8010,200 @@ DEPTH.push(({addPages})=>{const S="g3-islamiat";
    CN(["red-heart","handshake"],"fair · honest · simple · cares for the poor · listens · keeps promises","A good leader"),
    BK(["caliph","leader","rightly guided","Siddiq","Farooq","Ghani","justice","fair","honest","simple"]))]);
 });
+
+/* D144: Grade 3 Islamiat (g3-islamiat) topics 5 to 8 (Madinah; Articles of faith; Jumu'ah and congregation; Rights of others).
+   Facts only from the Single National Curriculum Islamiyat outline for the primary classes (Iman: Tawheed, angels, books,
+   messengers, the Last Day, taqdeer; Ibadat: prayer in congregation and Jumu'ah; Seerah: the Hijrah, Masjid-e-Nabawi, the
+   Muhajirin and the Ansar; Husn-e-Muamlaat: huqooq-ul-ibaad, the rights of parents, neighbours, orphans, relatives, elders,
+   the young and non-Muslims): Madinah was earlier called Yathrib; the brotherhood (Mawakhat) of the Muhajirin and the Ansar;
+   the four well-known angels and their work as taught in primary books; Jumu'ah prayer on Friday in place of Zuhr, 2 rakats
+   fard in congregation after the khutbah; the imam leads, rows straight. No Arabic text, Quran verses, Hadith or duas. */
+DEPTH.push(({addPages})=>{const S="g3-islamiat";
+ const mo=(n,title,...b)=>{const p=PAGES[S][n-1];if(p&&p.title===title)p.blocks=p.blocks.concat(b);else console.warn("depth: page mismatch",S,n,title)};
+ const HOW=WR("How did I do? Write one thing you know now.",["I know ______________________________."]);
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const L="______________________________________________";
+ const GD=["good","not good"],FU=["fair","unfair"];
+ const AOF=["Allah","His angels","His books","His messengers","the Last Day"];
+
+ /* ---- Topic 5: Madinah ---- */
+ mo(13,"Hijrah to Madinah",
+  CN(["kaaba","camel","mosque"],"The people of Makkah were unkind to the Muslims. So, by Allah’s command, the Holy Prophet (PBUH) moved to <b>Madinah</b>. This move is called the <b>Hijrah</b>. Madinah was earlier called <b>Yathrib</b>.","The Hijrah"),
+  CH("Circle the answer.",[["Madinah was earlier called ...",["Yathrib","Taif"],0],["The Muhajirin came from ...",["Makkah","Madinah"],0],["The Ansar lived in ...",["Madinah","Makkah"],0],["The Islamic calendar starts from ...",["the Hijrah","his birth"],0]]),
+  WR("Why did the Muslims leave Makkah?",[L]));
+ mo(14,"Brotherhood",
+  CN(["handshake","house","red-heart"],"In Madinah, the Holy Prophet (PBUH) made each <b>Muhajir</b> a brother of one of the <b>Ansar</b>. This is called <b>Mawakhat</b>, brotherhood. The Ansar shared their <b>homes</b>, <b>food</b> and <b>work</b> with their new brothers.","Mawakhat"),
+  CH("More. True or false? Circle.",[["The Ansar helped the Muhajirin.",0],["The Muhajirin brought all their things from Makkah.",1],["Mawakhat means brotherhood.",0],["The Muslims of Madinah were called the Ansar.",0],["Brothers in Islam should not help each other.",1]],TF),
+  WR("Write one thing you can share with a friend.",[L]));
+ mo(15,"Helping New Friends",
+  CN(["school","waving-hand","handshake"],"The Ansar made the Muhajirin feel <b>welcome</b>. We can welcome new people too: say <b>salaam</b>, smile, <b>share</b>, show them around and <b>include</b> them in games.","Welcome, friend!"),
+  CH("Kind or not kind? Circle.",[["Showing a new student where the water tap is",0],["Leaving the new student to sit alone",1],["Sharing your colours",0],["Laughing at how the new student talks",1],["Asking the new student to play",0]],["kind","not kind"]),
+  DR("Draw yourself welcoming a new student to your class.",105),
+  WR("Write what you would say to a new student on the first day.",[L,L]));
+
+ /* ---- Topic 6: Articles of faith ---- */
+ mo(16,"What Muslims Believe",
+  CN(["glowing-star","open-book","sparkles"],"<b>Iman</b> means faith. A Muslim believes in <b>Allah</b>, His <b>angels</b>, His <b>books</b>, His <b>messengers</b>, the <b>Last Day</b>, that <b>good and bad fate</b> is from Allah, and <b>life after death</b>. These are the articles of faith in <b>Iman-e-Mufassal</b>.","Articles of faith"),
+  CH("Is this an article of faith? Circle.",[["Belief in the angels",0],["Belief in the Last Day",0],["Belief in lucky charms",1],["Belief in the books of Allah",0]],["yes","no"]));
+ mo(17,"More Beliefs",
+  CN(["sparkles","open-book"],"<b>Angels</b> are made by Allah from <b>light</b>. They always obey Allah. Hazrat <b>Jibrael</b> (AS) brought Allah’s messages to the prophets. Hazrat <b>Mikael</b> (AS) is in charge of rain. Hazrat <b>Israfeel</b> (AS) will blow the trumpet on the Last Day. Hazrat <b>Izraeel</b> (AS) is the angel of death.","Angels"),
+  MA("Match the angel to his work. Write the letter.",["Hazrat Jibrael (AS)","Hazrat Mikael (AS)","Hazrat Israfeel (AS)"],["brought Allah’s messages","in charge of rain","will blow the trumpet"]),
+  CH("More. True or false? Circle.",[["Angels are made from light.",0],["Angels disobey Allah.",1],["Allah has no partner.",0]],TF));
+ mo(18,"In My Words",
+  CN(["glowing-star","red-heart"],"<b>Tawheed</b> means Allah is <b>One</b>. He has no partner, no parents and no children. He made everything. The Holy Prophet (PBUH) is the <b>last messenger</b>. No prophet will come after him.","Tawheed"),
+  BK(["One","angels","last","Last Day"]),
+  F("Use the words in the box.",["Allah is {{One}}.","Allah made the {{angels}} from light.","The Holy Prophet (PBUH) is the {{last}} messenger.","On the {{Last Day}}, everyone will see what they did."],1),
+  WR("Write one good deed you will do because you believe in Allah.",[L]),
+  CH("True or false? Circle.",[["Allah has no partner.",0],["A new prophet will come after the Holy Prophet (PBUH).",1]],TF));
+
+ /* ---- Topic 7: Jumu'ah and congregation ---- */
+ mo(19,"Friday Prayer",
+  CN(["mosque","calendar","speaking-head"],"<b>Jumu'ah</b> prayer is offered on <b>Friday</b> at the time of <b>Zuhr</b>, in place of Zuhr. First the imam gives the <b>khutbah</b>. Then everyone prays <b>2 rakats fard</b> together behind the imam.","Jumu'ah"),
+  CH("Circle the answer.",[["Jumu'ah is prayed in place of ...",["Zuhr","Fajr"],0],["How many fard rakats in Jumu'ah?",["2","4"],0],["Who leads the prayer?",["the imam","a child"],0],["Which comes first?",["the khutbah","the fard prayer"],0]]),
+  WR("Write the day of Jumu'ah and the prayer it replaces.",[L]));
+ mo(20,"Getting Ready",
+  CN(["shower","t-shirt","person-walking","mosque"],"To get ready for Jumu'ah we take a <b>bath</b>, wear <b>clean clothes</b>, go to the mosque <b>early</b>, sit <b>quietly</b> and <b>listen</b> to the khutbah.","Ready for Jumu'ah"),
+  CY("Put the steps in order.",[["shower","take a {{bath}}"],["t-shirt","wear {{clean}} clothes"],["mosque","go {{early}}"],["ear","{{listen}} to the khutbah"]]),
+  CH("More. Good or not good? Circle.",[["Pushing to the front row",1],["Sitting quietly",0]],GD));
+ mo(21,"Our Friday",
+  CN(["busts-in-silhouette","mosque","handshake"],"Praying in <b>congregation</b> (jama'at) means praying <b>together</b> behind an imam. We stand in <b>straight rows</b>, shoulder to shoulder. Rich and poor stand side by side. It brings Muslims <b>closer</b>.","Praying together"),
+  CH("True or false? Circle.",[["In congregation, everyone follows the imam.",0],["Rows should be straight.",0],["Only rich people stand in the front row.",1],["Praying together makes us feel like one family.",0]],TF),
+  DR("Draw people praying in straight rows in a mosque.",130));
+
+ /* ---- Topic 8: Rights of others ---- */
+ mo(22,"Whose Right?",
+  CN(["busts-in-silhouette","balance-scale","red-heart"],"<b>Huqooq-ul-Ibaad</b> are the <b>rights of people</b>. Islam teaches us to care for parents, relatives, neighbours, orphans, elders, younger children and <b>non-Muslims</b> too. Everyone has a right to <b>kindness</b> and <b>fairness</b>.","Rights of people"),
+  CH("Circle the right thing to do.",[["Your neighbour is ill.",["take them some food","make a lot of noise"],0],["An elder comes into the room.",["stand up and greet them","keep lying down"],0],["A younger child falls.",["help them up","laugh"],0],["Your non-Muslim classmate needs help.",["help them kindly","ignore them"],0]]));
+ mo(23,"Fair or Unfair?",
+  CN(["balance-scale","handshake"],"Being <b>fair</b> means giving everyone their <b>right</b>. We keep <b>promises</b>, give back what we <b>borrow</b>, take <b>turns</b> and never <b>cheat</b> or hurt others.","Fairness"),
+  CH("More. Fair or unfair? Circle.",[["Giving back a borrowed pencil",0],["Breaking a promise",1],["Cheating in a game",1],["Giving the smaller sweet to yourself",0]],FU),
+  MA("Match. Write the letter.",["parents","orphans","elders","the young"],["obey and serve them","care for and protect them","respect them","love them and be gentle"]));
+ mo(24,"Being Fair",
+  CN(["old-woman","child","house"],"<b>Parents</b> have the greatest right after Allah. We obey them, speak <b>softly</b>, help at home and pray for them. <b>Neighbours</b> have a right to our help, and we never <b>disturb</b> them.","Parents and neighbours"),
+  CH("Good or not good? Circle.",[["Helping Ammi lay the table",0],["Shouting at Abbu",1],["Throwing rubbish at the neighbour’s door",1],["Sharing Eid food with neighbours",0]],GD),
+  WR("Write about a time you were fair.",[L,L]),
+  WR("Write one way you will help your neighbour this week.",[L]));
+
+ /* ---- new pages: Topic 5 ---- */
+ addPages(S,"Madinah",[
+  pg("Madinah Warm-up ★","Start here if this topic is new. Find Makkah and Madinah on a map together.","Know about the Hijrah and the Muslims of Madinah.",
+   CN(["kaaba","camel","mosque"],"The Holy Prophet (PBUH) moved from <b>Makkah</b> to <b>Madinah</b>. The people of Madinah welcomed him.","Makkah to Madinah"),
+   BK(["Madinah","Ansar","Muhajirin","Masjid-e-Nabawi"]),
+   F("A. Use the words in the box.",["The Holy Prophet (PBUH) moved to {{Madinah}}.","The Muslims who moved were the {{Muhajirin}}.","The helpers of Madinah were the {{Ansar}}.","He built {{Masjid-e-Nabawi}} in Madinah."],1),
+   CH("B. Kind or not kind? Circle.",[["sharing food",0],["saying welcome",0],["shutting the door on a guest",1]],["kind","not kind"]),
+   DR("C. Draw a camel walking to Madinah.",120)),
+  pg("Madinah Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about the Hijrah and the brotherhood in Madinah.",
+   CH("A. Spot the mistake. True or false? Circle.",[["The Ansar moved from Makkah to Madinah.",1],["Madinah was earlier called Yathrib.",0],["Masjid-e-Nabawi is in Makkah.",1],["Mawakhat means brotherhood.",0],["The Islamic calendar starts from the Hijrah.",0]],TF),
+   WP("B. Madinah maths.",["10 Muhajirin each had 1 Ansari brother. That is {{20}} people in all.","An Ansari had 2 rooms and gave 1 to his brother. He kept {{1}} room.","An Ansari shared 12 dates equally with his brother. Each got {{6}} dates."]),
+   CH("C. Which is the odd one out? Circle it.",[["Places in Madinah",["Masjid-e-Nabawi","Masjid-e-Quba","the Cave of Hira"],2]]),
+   WR("D. Why was it hard for the Muhajirin to leave Makkah?",[L])),
+  pg("Topic Test: Madinah (1)","A grown-up reads the instructions and marks the test out of 20.","Check facts about the Hijrah and Madinah.",
+   SC(20,10,16),
+   BK(["Hijrah","Yathrib","Muhajirin","Ansar","Mawakhat","Masjid-e-Nabawi"]),
+   F("1. Use the words in the box. (6 marks)",["The move to Madinah is the {{Hijrah}}.","Madinah was earlier called {{Yathrib}}.","The Muslims from Makkah were the {{Muhajirin}}.","The Muslims of Madinah were the {{Ansar}}.","The brotherhood was called {{Mawakhat}}.","The mosque of the Holy Prophet (PBUH) is {{Masjid-e-Nabawi}}."],1),
+   CH("2. Circle the answer. (4 marks)",[["Who went with him on the Hijrah?",["Hazrat Abu Bakr (RA)","Hazrat Ali (RA)"],0],["Ansar means ...",["helpers","travellers"],0],["The Ansar shared their ...",["homes and food","nothing"],0],["Which city did he leave?",["Makkah","Madinah"],0]])),
+  pg("Topic Test: Madinah (2)","Add up your marks from both pages.","Check brotherhood and welcoming others.",
+   MA("3. Match. Write the letter. (4 marks)",["Muhajirin","Ansar","Mawakhat","Yathrib"],["the Muslims who moved","the helpers of Madinah","brotherhood","the old name of Madinah"]),
+   CH("4. Kind or not kind? Circle. (4 marks)",[["welcoming a new neighbour",0],["sharing your lunch",0],["laughing at a new student",1],["leaving a guest outside",1]],["kind","not kind"]),
+   WR("5. Write two ways the Ansar helped the Muhajirin. (2 marks)",["1. "+L,"2. "+L]),
+   HOW),
+  pg("Word Mat: Madinah","Keep this mat on your desk. Read the words together.","Know the key words about Madinah.",
+   CY("The Hijrah",[["kaaba","Makkah"],["camel","the journey"],["mosque","Madinah"]]),
+   NO("<b>Hijrah</b>: the move from Makkah to Madinah · <b>Yathrib</b>: the old name of Madinah · the Islamic calendar starts from the Hijrah"),
+   CN(["handshake","house"],"<b>Muhajirin</b>: the Muslims who moved from Makkah · <b>Ansar</b>: the helpers of Madinah · <b>Mawakhat</b>: the brotherhood between them","Brothers"),
+   CN(["mosque"],"<b>Masjid-e-Nabawi</b>: the mosque the Holy Prophet (PBUH) built in Madinah · <b>Masjid-e-Quba</b>: the first mosque","Mosques"),
+   BK(["Madinah","Hijrah","Yathrib","Muhajirin","Ansar","Mawakhat","welcome","share","brotherhood","Masjid-e-Nabawi"]))]);
+
+ /* ---- new pages: Topic 6 ---- */
+ addPages(S,"Articles of faith",[
+  pg("Articles of Faith Warm-up ★","Start here if this topic is new. Read each belief together slowly.","Know the main things Muslims believe.",
+   CN(["glowing-star","sparkles"],"<b>Iman</b> means faith. Muslims believe in Allah, His angels, His books, His messengers and the Last Day.","Iman"),
+   BK(["Allah","angels","books","messengers"]),
+   F("A. Use the words in the box.",["We believe in {{Allah}}.","We believe in His {{angels}}.","We believe in His {{books}}.","We believe in His {{messengers}}."],1),
+   CH("B. True or false? Circle.",[["Allah is One.",0],["Angels are made from light.",0],["There are many gods.",1]],TF),
+   DR("C. Draw something Allah made that you love.",110)),
+  pg("Articles of Faith Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about the articles of faith and the angels.",
+   CH("A. Spot the mistake. True or false? Circle.",[["Hazrat Mikael (AS) brought the Quran.",1],["Angels always obey Allah.",0],["Allah has a son.",1],["The Holy Prophet (PBUH) is the last messenger.",0],["Good and bad fate is from Allah.",0]],TF),
+   CH("B. Which is the odd one out? Circle it.",[["Angels",["Hazrat Jibrael (AS)","Hazrat Israfeel (AS)","Hazrat Nuh (AS)"],2],["Books of Allah",["the Zaboor","the Injeel","a storybook"],2]]),
+   WP("C. Faith numbers.",["Allah, angels, books, messengers, the Last Day: {{5}} beliefs.","Four angels are named. Jibrael (AS) is one. {{3}} more."]),
+   WR("D. Allah sees us. What do you do when no one is looking?",[L])),
+  pg("Topic Test: Articles of faith (1)","A grown-up reads the instructions and marks the test out of 20.","Check the articles of faith.",
+   SC(20,10,16),
+   BK(["angels","books","messengers","Last Day","fate","death"]),
+   F("1. Complete the articles of faith. (6 marks)",["Belief in His {{angels}}","Belief in His {{books}}","Belief in His {{messengers}}","Belief in the {{Last Day}}","Good and bad {{fate}} is from Allah","Life after {{death}}"],1),
+   CH("2. Circle the answer. (4 marks)",[["Iman means ...",["faith","prayer"],0],["Tawheed means Allah is ...",["One","many"],0],["Angels are made from ...",["light","clay"],0],["The last messenger is ...",["Hazrat Muhammad (PBUH)","Hazrat Isa (AS)"],0]])),
+  pg("Topic Test: Articles of faith (2)","Add up your marks from both pages.","Check the angels and belief in Allah.",
+   MA("3. Match the angel to his work. Write the letter. (4 marks)",["Hazrat Jibrael (AS)","Hazrat Mikael (AS)","Hazrat Israfeel (AS)","Hazrat Izraeel (AS)"],["brought Allah’s messages","in charge of rain","will blow the trumpet","the angel of death"]),
+   CH("4. True or false? Circle. (4 marks)",[["Allah has no partner.",0],["Angels eat and sleep like us.",1],["Allah made everything.",0],["A new prophet will come after the Holy Prophet (PBUH).",1]],TF),
+   WR("5. Write two things a Muslim believes. (2 marks)",["1. "+L,"2. "+L]),
+   HOW),
+  pg("Word Mat: Articles of faith","Keep this mat on your desk. Read the words together.","Know the key words about Iman.",
+   CN(["glowing-star","sparkles"],"<b>Iman</b>: faith · <b>Tawheed</b>: Allah is One, with no partner · <b>Iman-e-Mufassal</b>: the articles of faith in detail","Iman"),
+   NO("<b>We believe in</b>: Allah · His angels · His books · His messengers · the Last Day · good and bad fate is from Allah · life after death"),
+   CN(["sparkles"],"Hazrat <b>Jibrael</b> (AS): Allah’s messages · Hazrat <b>Mikael</b> (AS): rain · Hazrat <b>Israfeel</b> (AS): the trumpet · Hazrat <b>Izraeel</b> (AS): the angel of death","Angels"),
+   NO("<b>Books</b>: the Taurat · the Zaboor · the Injeel · the Holy Quran, the last book. <b>Messengers</b>: first Hazrat Adam (AS), last Hazrat Muhammad (PBUH)."),
+   CN(["red-heart","glowing-star"],"Because we believe Allah sees us, we tell the truth, pray, help others and stay away from bad deeds.","Faith in action"),
+   BK(["Iman","Tawheed","angels","books","messengers","Last Day","fate","believe","Jibrael","Mikael"]))]);
+
+ /* ---- new pages: Topic 7 ---- */
+ addPages(S,"Jumu'ah and congregation",[
+  pg("Jumu'ah Warm-up ★","Start here if this topic is new. Talk about what your family does on Friday.","Know when Jumu'ah is and how to get ready.",
+   CN(["mosque","calendar"],"<b>Jumu'ah</b> prayer is on <b>Friday</b>. We pray it together in the <b>mosque</b>.","Jumu'ah"),
+   BK(["Friday","bath","clean","quietly"]),
+   F("A. Use the words in the box.",["Jumu'ah is on {{Friday}}.","We take a {{bath}}.","We wear {{clean}} clothes.","We listen {{quietly}} to the khutbah."],1),
+   CP("B. Ready for Jumu'ah? Circle.",[["shower","taking a bath",0],["t-shirt","wearing clean clothes",0],["mobile-phone","playing games in the mosque",1]],GD),
+   DR("C. Draw your family going to the mosque.",110)),
+  pg("Jumu'ah Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about Jumu'ah and praying in congregation.",
+   CH("A. Spot the mistake. True or false? Circle.",[["Jumu'ah is prayed on Monday.",1],["The khutbah comes before the fard prayer.",0],["Jumu'ah has 4 fard rakats.",1],["Rows in the mosque should be straight.",0],["Jumu'ah is prayed in place of Zuhr.",0]],TF),
+   WP("B. Mosque maths.",["A row has 10 people. 4 rows have {{40}} people.","Jumu'ah has 2 fard rakats. In 4 Fridays that is {{8}} fard rakats.","The khutbah starts at 1:15 and the prayer at 1:30. That is {{15}} minutes."]),
+   CH("C. Which is the odd one out? Circle it.",[["Getting ready for Jumu'ah",["bath","clean clothes","arriving late"],2]]),
+   WR("D. Why do rich and poor stand side by side?",[L])),
+  pg("Topic Test: Jumu'ah and congregation (1)","A grown-up reads the instructions and marks the test out of 20.","Check facts about Jumu'ah.",
+   SC(20,10,16),
+   BK(["Friday","Zuhr","khutbah","imam","2","mosque"]),
+   F("1. Use the words in the box. (6 marks)",["Jumu'ah is on {{Friday}}.","It is prayed in place of {{Zuhr}}.","The talk before the prayer is the {{khutbah}}.","The {{imam}} leads the prayer.","Jumu'ah has {{2}} fard rakats.","We pray it in the {{mosque}}."],1),
+   CH("2. Circle the answer. (4 marks)",[["Jama'at means praying ...",["together","alone"],0],["Rows should be ...",["straight","crooked"],0],["In the khutbah we ...",["listen quietly","talk"],0],["We go to the mosque ...",["early","very late"],0]])),
+  pg("Topic Test: Jumu'ah and congregation (2)","Add up your marks from both pages.","Check getting ready and good manners in the mosque.",
+   CH("3. Good or not good? Circle. (4 marks)",[["taking a bath before Jumu'ah",0],["running in the mosque",1],["filling the front rows first",0],["pushing past people",1]],GD),
+   MA("4. Match. Write the letter. (4 marks)",["imam","khutbah","jama'at","Jumu'ah"],["leads the prayer","the talk before Jumu'ah","praying together","the Friday prayer"]),
+   WR("5. Write two ways to get ready for Jumu'ah. (2 marks)",["1. "+L,"2. "+L]),
+   HOW),
+  pg("Word Mat: Jumu'ah and congregation","Keep this mat on your desk. Read the words together.","Know the key words about Jumu'ah.",
+   CN(["mosque","calendar"],"<b>Jumu'ah</b>: the Friday prayer, in place of Zuhr · <b>khutbah</b> first, then <b>2 rakats fard</b> together behind the imam","Jumu'ah"),
+   CY("Getting ready",[["shower","bath"],["t-shirt","clean clothes"],["person-walking","go early"],["ear","listen"]]),
+   CN(["busts-in-silhouette","handshake"],"<b>jama'at</b>: praying together · <b>imam</b>: leads the prayer · <b>straight rows</b>, shoulder to shoulder · rich and poor side by side","Congregation"),
+   NO("<b>Good manners in the mosque</b>: walk calmly · speak softly · do not step over people · keep the mosque clean"),
+   BK(["Jumu'ah","Friday","khutbah","imam","jama'at","rakat","fard","Zuhr","rows","mosque"]))]);
+
+ /* ---- new pages: Topic 8 ---- */
+ addPages(S,"Rights of others",[
+  pg("Rights of Others Warm-up ★","Start here if this topic is new. Name the people who help you every day.","Know that people around us have rights.",
+   CN(["busts-in-silhouette","red-heart"],"Everyone around us has <b>rights</b>. We must be <b>kind</b> and <b>fair</b> to them.","Rights of people"),
+   BK(["parents","neighbours","elders","orphans"]),
+   F("A. Use the words in the box.",["We obey our {{parents}}.","We help our {{neighbours}}.","We respect our {{elders}}.","We care for {{orphans}}."],1),
+   CH("B. Fair or unfair? Circle.",[["taking turns",0],["grabbing toys",1],["sharing sweets",0]],FU),
+   DR("C. Draw yourself helping someone at home.",110)),
+  pg("Rights of Others Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about rights, fairness and kindness.",
+   CH("A. Spot the mistake. True or false? Circle.",[["Only Muslims have rights.",1],["Parents have a great right after Allah.",0],["Neighbours have a right to our help.",0],["It is fine to keep things we borrow.",1],["Orphans need our care.",0]],TF),
+   WP("B. Sharing sums.",["Sara has 12 sweets. She shares equally with 3 friends and herself. Each gets {{3}}.","Ali gives 5 of his 20 books to an orphanage. He keeps {{15}}.","4 friends take turns on the swing for 5 minutes each. That is {{20}} minutes."]),
+   CH("C. What should you do? Circle.",[["Your friend has no lunch.",["share yours","eat in front of him"],0],["An old man needs to cross the road.",["help him","run past"],0]]),
+   WR("D. What if nobody cared about the rights of others?",[L])),
+  pg("Topic Test: Rights of others (1)","A grown-up reads the instructions and marks the test out of 20.","Check whose rights we must care for.",
+   SC(20,10,16),
+   MA("1. Match the person to their right. Write the letter. (5 marks)",["parents","neighbours","orphans","elders","the young"],["respect and obedience","help and no disturbance","care and protection","respect","love and gentleness"]),
+   CH("2. Fair or unfair? Circle. (5 marks)",[["keeping a promise",0],["cheating in a test",1],["giving back what you borrowed",0],["making fun of someone",1],["waiting for your turn",0]],FU),
+   WR("Name one person whose rights you care for. (no marks)",[L])),
+  pg("Topic Test: Rights of others (2)","Add up your marks from both pages.","Check good ways to give people their rights.",
+   BK(["Huqooq-ul-Ibaad","softly","non-Muslims","promises"]),
+   F("3. Use the words in the box. (4 marks)",["The rights of people are {{Huqooq-ul-Ibaad}}.","We speak {{softly}} to our parents.","We are kind to {{non-Muslims}} too.","We keep our {{promises}}."],1),
+   CH("4. Good or not good? Circle. (4 marks)",[["sharing Eid food with neighbours",0],["shouting at parents",1],["helping an elder carry bags",0],["playing loud music late at night",1]],GD),
+   WR("5. Write two ways you can give others their rights. (2 marks)",["1. "+L,"2. "+L]),
+   HOW),
+  pg("Word Mat: Rights of others","Keep this mat on your desk. Read the words together.","Know the key words about the rights of others.",
+   CN(["busts-in-silhouette","balance-scale"],"<b>Huqooq-ul-Ibaad</b>: the rights of people · everyone has a right to <b>kindness</b> and <b>fairness</b>, Muslims and non-Muslims","Rights of people"),
+   NO("<b>parents</b>: obey, serve, speak softly · <b>neighbours</b>: help, do not disturb · <b>orphans</b>: care and protect · <b>elders</b>: respect · <b>the young</b>: love and be gentle"),
+   CN(["handshake","balance-scale"],"keep promises · give back what you borrow · take turns · never cheat · share fairly","Being fair"),
+   NO("<b>right</b>: what someone should get from us · <b>fair</b>: giving everyone their right · <b>orphan</b>: a child whose father has died"),
+   CN(["old-woman","child","house"],"say salaam · help at home · share food · visit the sick · be gentle with younger children","Kind every day"),
+   BK(["rights","fair","kind","parents","neighbours","orphans","elders","promise","share","respect"]))]);
+});

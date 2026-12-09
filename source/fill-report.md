@@ -2,26 +2,6 @@
 
 Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content depth). Pages under target, by subject:
 
-## g3-islamiat (18 pages)
-- p13 0.26 Madinah / Hijrah to Madinah
-- p14 0.15 Madinah / Brotherhood
-- p15 0.04 Madinah / Helping New Friends
-- p16 0.31 Articles of faith / What Muslims Believe
-- p17 0.15 Articles of faith / More Beliefs
-- p18 0.09 Articles of faith / In My Words
-- p19 0.26 Jumu'ah and congregation / Friday Prayer
-- p20 0.20 Jumu'ah and congregation / Getting Ready
-- p21 0.09 Jumu'ah and congregation / Our Friday
-- p22 0.25 Rights of others / Whose Right?
-- p23 0.20 Rights of others / Fair or Unfair?
-- p24 0.04 Rights of others / Being Fair
-- p25 0.25 Patience and gratitude / Sabr and Shukr
-- p26 0.10 Patience and gratitude / What Would You Do?
-- p27 0.15 Patience and gratitude / Gratitude List
-- p28 0.26 Hazrat Khadija (RA) / Her Life
-- p29 0.20 Hazrat Khadija (RA) / Her Qualities
-- p30 0.04 Hazrat Khadija (RA) / Supporting Others
-
 ## g2-islamiat (13 pages)
 - p7 0.26 Islamic months / Months in Order
 - p8 0.26 Islamic months / Special Months
@@ -58,6 +38,14 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p103 0.62 States of matter / Topic Test: States of Matter (1)
 - p104 0.55 States of matter / Topic Test: States of Matter (2)
 - p109 0.65 Life cycles / Topic Test: Life Cycles (2)
+
+## g3-islamiat (6 pages)
+- p25 0.25 Patience and gratitude / Sabr and Shukr
+- p26 0.10 Patience and gratitude / What Would You Do?
+- p27 0.15 Patience and gratitude / Gratitude List
+- p28 0.26 Hazrat Khadija (RA) / Her Life
+- p29 0.20 Hazrat Khadija (RA) / Her Qualities
+- p30 0.04 Hazrat Khadija (RA) / Supporting Others
 
 ## g1-islamiat (5 pages)
 - p2 0.34 Kalima and Bismillah / Bismillah

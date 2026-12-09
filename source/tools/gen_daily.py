@@ -1961,6 +1961,443 @@ G3 = {
     'bonus': {(2, 0), (2, 1), (5, 1), (5, 2), (5, 3), (5, 4), (6, 0), (6, 1), (6, 3), (7, 2), (10, 2), (12, 0), (12, 2), (12, 4), (13, 0), (13, 3), (15, 1), (17, 1)},
 }
 
+# =====================================================================================
+# KG MATHS (ages 5 to 6: numbers to 20, then to 50; a grown-up reads the questions aloud)
+# =====================================================================================
+def seqrow(r, lo, hi, n=6, gaps=2, step=1):
+    s = r.randint(lo, hi - step * (n - 1)); seq = [str(s + step * i) for i in range(n)]
+    for i in r.sample(range(1, n), gaps): seq[i] = B(seq[i])
+    return '|'.join(seq)
+
+def k_n20(r, v):
+    v %= 5
+    if v == 0: return [BX('Write the missing numbers.', [seqrow(r, 1, 20), seqrow(r, 1, 20)])]
+    if v == 1: return [F('Write the number that comes next.', [f'{n}, {B(n+1)}' for n in r.sample(range(1, 19), 4)], 2)]
+    if v == 2: return [CT('Count and write the number.', [[r.randint(5, 15), s] for s in r.sample(['star', 'heart', 'circle', 'square'], 2)])]
+    if v == 3:
+        it = []
+        for _ in range(4):
+            a, b = r.sample(range(1, 21), 2); o, i = opt2(r, str(max(a, b)), str(min(a, b))); it.append([f'{o[0]} or {o[1]}', o, i])
+        return [CH('Circle the bigger number.', it)]
+    ns = r.sample(range(1, 11), 4)
+    return [MA('Match the number to its name.', [str(n) for n in ns], [NW[n] for n in ns])]
+
+def k_more(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for _ in range(4):
+            a, b = r.sample(range(1, 11), 2); o, i = opt2(r, str(max(a, b)), str(min(a, b))); it.append([f'Which is more: {o[0]} or {o[1]}?', o, i])
+        return [CH('More. Circle.', it)]
+    if v == 1:
+        it = []
+        for _ in range(4):
+            a, b = r.sample(range(1, 11), 2); o, i = opt2(r, str(min(a, b)), str(max(a, b))); it.append([f'Which is less: {o[0]} or {o[1]}?', o, i])
+        return [CH('Less. Circle.', it)]
+    if v == 2: return [F('One more.', [f'One more than {n} is {B(n+1)}.' for n in r.sample(range(1, 15), 2)] + [f'One less than {n} is {B(n-1)}.' for n in r.sample(range(2, 15), 2)], 1)]
+    n1, n2 = r.sample(NAMES, 2); a, b = r.sample(range(2, 10), 2); t = r.choice(['sweets', 'balloons', 'stickers', 'apples'])
+    return [WP('Who has more?', [f'{n1} has {a} {t}. {n2} has {b} {t}. {B(n1 if a > b else n2)} has more.', f'{n1} has {a} {t}. {n2} has {b} {t}. {B(n1 if a < b else n2)} has less.'])]
+
+PAT_W = [['red', 'blue'], ['big', 'small'], ['up', 'down'], ['sun', 'moon'], ['cat', 'dog'], ['clap', 'jump']]
+PAT_3 = [['A', 'B', 'C'], ['1', '2', '3'], ['cat', 'dog', 'pig'], ['sun', 'sky', 'sea']]
+PAT_BX = [['cat', 'dog'], ['A', 'B'], ['O', 'X'], ['up', 'in'], ['sun', 'sky'], ['5', '6']]  # short words: they sit in small boxes
+def k_pat(r, v):
+    v %= 4
+    if v == 0:
+        rows = []
+        for p in pick(r, PAT_BX, 2):
+            seq = [p[i % 2] for i in range(6)]; seq[4] = B(seq[4]); seq[5] = B(seq[5]); rows.append('|'.join(seq))
+        return [BX('Finish the pattern.', rows)]
+    if v == 1:
+        rows = []
+        for p in pick(r, PAT_3, 2):
+            seq = [p[i % 3] for i in range(6)]; seq[3] = B(seq[3]); seq[5] = B(seq[5]); rows.append('|'.join(seq))
+        return [BX('Finish the pattern.', rows)]
+    if v == 2:
+        it = []
+        for p in pick(r, PAT_W, 3):
+            o, i = opt2(r, p[0], p[1]); it.append([', '.join(p * 2) + ', ...', o, i])
+        return [CH('What comes next? Circle.', it)]
+    return [BX('Number patterns. Fill in.', [seqrow(r, 1, 12, 6, 2, 1), '|'.join(B(x) if i in (3, 5) else x for i, x in enumerate(['1', '2', '1', '2', '1', '2']))])]
+
+def k_add(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for _ in range(4):
+            a = r.randint(1, 6); b = r.randint(1, 10 - a); it.append(f'{a} + {b} = {B(a+b)}')
+        return [F('Add.', it, 2)]
+    if v == 1: return [F('Doubles. Add.', [f'{n} + {n} = {B(2*n)}' for n in r.sample(range(1, 6), 4)], 2)]
+    if v == 2:
+        it = []
+        for _ in range(4):
+            a = r.randint(1, 9); it.append(f'{a} + 1 = {B(a+1)}')
+        return [F('Add 1 or add 0.', it[:2] + [f'{a} + 0 = {B(a)}' for a in r.sample(range(1, 10), 2)], 2)]
+    n = r.choice(NAMES); a, b = r.randint(1, 5), r.randint(1, 5); t = r.choice(['ducks', 'kites', 'cars', 'books'])
+    a2, b2 = r.randint(2, 6), r.randint(1, 4)
+    return [WP('Story sums.', [f'{n} has {a} {t}. {n} gets {b} more. Now {n} has {B(a+b)} {t}.', f'{a2} birds sit on a tree. {b2} more come. Now there are {B(a2+b2)} birds.'])]
+
+def k_sub(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for _ in range(4):
+            a = r.randint(3, 10); b = r.randint(1, a - 1); it.append(f'{a} − {b} = {B(a-b)}')
+        return [F('Take away.', it, 2)]
+    if v == 1: return [BX('Count back. Fill in.', ['|'.join(B(x) if i in (2, 4) else x for i, x in enumerate([str(s - j) for j in range(6)])) for s in r.sample(range(6, 11), 2)])]
+    if v == 2: return [F('Take away 1, or take away all.', [f'{a} − 1 = {B(a-1)}' for a in r.sample(range(2, 11), 2)] + [f'{a} − {a} = {B(0)}' for a in r.sample(range(2, 10), 2)], 2)]
+    a, b = r.randint(5, 10), r.randint(1, 4); c, d = r.randint(4, 9), r.randint(1, 3)
+    return [WP('Story sums.', [f'There are {a} apples on a plate. Ali eats {b}. {B(a-b)} apples are left.', f'{c} balloons are at a party. {d} pop. {B(c-d)} balloons are left.'])]
+
+SHP2 = [('circle', 0, 0), ('triangle', 3, 3), ('square', 4, 4), ('rectangle', 4, 4)]
+SHOBJ = [('a coin', 'circle', 'square'), ('a clock', 'circle', 'triangle'), ('a door', 'rectangle', 'circle'), ('a pizza', 'circle', 'square'), ('a window', 'square', 'circle'),
+         ('a slice of pizza', 'triangle', 'circle'), ('a book', 'rectangle', 'triangle'), ('a ball', 'circle', 'rectangle'), ('a flag on a stick', 'triangle', 'circle'), ('a dice face', 'square', 'triangle')]
+def k_shapes(r, v):
+    v %= 4
+    if v == 0: return [F('Sides and corners.', [f'A {n} has {B(s)} sides and {B(c)} corners.' for n, s, c in pick(r, SHP2[1:], 2)], 1)]
+    if v == 1: return [CH('What shape is it? Circle.', chs(r, SHOBJ, 4))]
+    if v == 2: return [CT('Count the shapes.', [[r.randint(3, 9), s] for s in r.sample(['tri', 'circle', 'square', 'star'], 2)])]
+    pool = ['I am round. I have no corners. I am a {{circle}}.', 'I have 3 sides. I am a {{triangle}}.', 'I have 4 sides that are all the same. I am a {{square}}.',
+            'I have 4 sides: 2 long and 2 short. I am a {{rectangle}}.']
+    return [F('Shape riddles.', pick(r, pool, 2), 1)]
+
+ORD = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th', '9th', '10th']
+ORDW = ['first', 'second', 'third', 'fourth', 'fifth']
+def k_ord(r, v):
+    v %= 4
+    if v == 0:
+        rows = []
+        for s in r.sample(range(0, 5), 2):
+            seq = ORD[s:s + 5]; seq = [B(x) if i in (2, 4) else x for i, x in enumerate(seq)]; rows.append('|'.join(seq))
+        return [BX('Write what comes next.', rows)]
+    if v == 1:
+        it = []
+        for i in r.sample(range(5), 3):
+            o, ix = opt2(r, ORD[i], ORD[(i + 1) % 5]); it.append([ORDW[i], o, ix])
+        return [CH('Match the word. Circle.', it)]
+    if v == 2:
+        rc = shuf(r, NAMES[:6])[:4]
+        return [NO('Race: ' + ', '.join(f'{n} came {ORDW[i]}' for i, n in enumerate(rc)) + '.'),
+                F('Who came...', [f'1st? {B(rc[0])}', f'3rd? {B(rc[2])}'], 2)]
+    it = []
+    for i in r.sample(range(1, 9), 3):
+        o, ix = opt2(r, ORD[i + 1], ORD[i - 1]); it.append([f'What comes after {ORD[i]}?', o, ix])
+    return [CH('Circle.', it)]
+
+def k_skip(r, v):
+    v %= 4
+    if v == 0: return [BX('Count in 2s.', ['|'.join(B(x) if i in (2, 4) else x for i, x in enumerate([str(2 * j + s) for j in range(6)])) for s in r.sample([0, 2, 4], 2)])]
+    if v == 1: return [BX('Count in 5s.', ['|'.join(B(x) if i in (2, 4) else x for i, x in enumerate([str(5 * j + s) for j in range(6)])) for s in r.sample([0, 5, 10], 2)])]
+    if v == 2: return [BX('Count in 10s.', ['|'.join(B(x) if i in (1, 3, 4) else x for i, x in enumerate([str(10 * j + s) for j in range(6)])) for s in r.sample([0, 10, 20], 2)])]
+    a, b = r.randint(2, 6), r.randint(2, 5)
+    return [WP('Count the legs and fingers.', [f'{a} birds. Each bird has 2 legs. Count in 2s: {B(2*a)} legs.', f'{b} hands. Each hand has 5 fingers. Count in 5s: {B(5*b)} fingers.'])]
+
+def k_money(r, v):
+    v %= 4
+    if v == 0:
+        pool = [('Rs 1', 0), ('Rs 2', 0), ('Rs 5', 0), ('Rs 20', 1), ('Rs 50', 1), ('Rs 100', 1), ('Rs 500', 1), ('Rs 1000', 1)]
+        return [CH('Coin or note? Circle.', [list(x) for x in pick(r, pool, 4)], ['coin', 'note'])]
+    if v == 1:
+        it = []
+        for _ in range(4):
+            a, b = r.choice([1, 2, 5]), r.choice([1, 2, 5]); it.append(f'Rs {a} + Rs {b} = Rs {B(a+b)}')
+        return [F('How much altogether?', it, 2)]
+    if v == 2:
+        vals = [1, 2, 5, 10, 20, 50, 100]; it = []
+        for _ in range(4):
+            a, b = r.sample(vals, 2); o, i = opt2(r, f'Rs {max(a,b)}', f'Rs {min(a,b)}'); it.append(['', o, i])
+        return [CH('Circle the one worth more.', it)]
+    n = r.choice(NAMES); a, b = r.choice([2, 5]), r.choice([1, 2, 5]); p = r.choice([3, 4, 6, 7])
+    return [WP('Shopping.', [f'{n} has a Rs {a} coin and a Rs {b} coin. {n} has Rs {B(a+b)}.', f'A sweet costs Rs {p}. {n} has Rs 10. Can {n} buy it? {B("yes")}'])]
+
+def k_time(r, v):
+    v %= 4
+    if v == 0:
+        pool = [('We eat breakfast in the ...', 0), ('We see the moon and stars at ...', 2), ('We come home from school in the ...', 1), ('The sun comes up in the ...', 0),
+                ('We go to bed at ...', 2), ('We eat lunch in the ...', 1)]
+        return [CH('Morning, afternoon or night? Circle.', [list(x) for x in pick(r, pool, 3)], ['morning', 'afternoon', 'night'])]
+    if v == 1: return [F('Days of the week.', [f'The day after {DAYS_W[i]} is {B(DAYS_W[(i+1)%7])}.' for i in r.sample(range(7), 2)], 1)]
+    if v == 2: return [F("O'clock. Read and write the time.", [f"The long hand is on 12. The short hand is on {h}. It is {B(h)} o'clock." for h in r.sample(range(1, 13), 2)], 1)]
+    pool = [['Which takes longer?', ['brushing teeth', 'a night of sleep'], 1], ['Which takes longer?', ['a school day', 'a clap'], 0], ['Today is Monday. Tomorrow is ...', ['Sunday', 'Tuesday'], 1],
+            ['Today is Friday. Yesterday was ...', ['Thursday', 'Saturday'], 0], ['How many days in a week?', ['7', '10'], 0], ['Which is faster?', ['a blink', 'a walk to school'], 0]]
+    return [CH('Circle the answer.', pick(r, pool, 3))]
+
+def k_n50(r, v):
+    v %= 4
+    if v == 0: return [BX('Write the missing numbers.', [seqrow(r, 21, 50), seqrow(r, 21, 50)])]
+    if v == 1: return [F('Tens and ones.', [f'{n//10} tens and {n%10} ones = {B(n)}' for n in r.sample(range(21, 50), 4)], 2)]
+    if v == 2:
+        it = []
+        for _ in range(4):
+            a, b = r.sample(range(15, 51), 2); o, i = opt2(r, str(max(a, b)), str(min(a, b))); it.append([f'{o[0]} or {o[1]}', o, i])
+        return [CH('Circle the bigger number.', it)]
+    return [F('Before and after.', [f'{B(n-1)}, {n}, {B(n+1)}' for n in r.sample(range(21, 49), 4)], 2)]
+
+def k_bonds(r, v):
+    v %= 4
+    if v == 0: return [F('Make 10.', [f'{a} + {B(10-a)} = 10' for a in r.sample(range(0, 11), 4)], 2)]
+    if v == 1: return [F('Make 5.', [f'{a} + {B(5-a)} = 5' for a in r.sample(range(0, 6), 4)], 2)]
+    if v == 2:
+        w = r.randint(6, 9); a, b = r.sample(range(1, w), 2)
+        return [F(f'Number bonds for {w}.', [f'{a} + {B(w-a)} = {w}', f'{b} + {B(w-b)} = {w}', f'{w} = {B(w)} + 0', f'{B(w-1)} + 1 = {w}'], 2)]
+    a = r.randint(1, 9)
+    return [WP('Bond stories.', [f'There are 10 fingers. {a} are up. {B(10-a)} are down.', f'10 eggs fit in a box. There are {10-a} eggs. {B(a)} more will fill it.'])]
+
+def k_stories(r, v):
+    v %= 3
+    if v == 2:
+        pool = [('Ali had 6 sweets and ate 2.', 1), ('Sara has 3 red beads and 4 blue beads.', 0), ('7 birds sat on a wall. 2 flew away.', 1), ('Zain got 5 cards, then 3 more.', 0),
+                ('There were 8 eggs. 3 broke.', 1), ('Hira picked 4 flowers and then 4 more.', 0)]
+        return [CH('Add or take away? Circle.', [list(x) for x in pick(r, pool, 4)], ['add', 'take away'])]
+    def st():
+        n = r.choice(NAMES); t = r.choice(['apples', 'marbles', 'stickers', 'pencils', 'balloons']); k = r.randint(0, 1)
+        if k == 0:
+            a, b = r.randint(2, 8), r.randint(1, 5); return f'{n} has {a} {t}. {n} gets {b} more. Now {n} has {B(a+b)} {t}.'
+        a = r.randint(5, 12); b = r.randint(1, 4); return f'{n} has {a} {t}. {n} gives away {b}. {n} has {B(a-b)} {t} left.'
+    return [WP('Story sums.', [st() for _ in range(2)])]
+
+LONG = [('a pencil', 'a bus'), ('a spoon', 'a bed'), ('a crayon', 'a ruler'), ('an ant', 'a snake'), ('a key', 'a door'), ('a shoe', 'a table')]
+TALL = [('a cat', 'a giraffe'), ('a flower', 'a tree'), ('a baby', 'Abbu'), ('a chair', 'a house'), ('a cup', 'a fridge')]
+HEAVY = [('a feather', 'a brick'), ('a balloon', 'a watermelon'), ('a leaf', 'a book'), ('a sock', 'a school bag'), ('an apple', 'a pumpkin')]
+def k_measure(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for s, l in pick(r, LONG, 3):
+            o, i = opt2(r, l, s); it.append(['Longer:', o, i])
+        return [CH('Which is longer? Circle.', it)]
+    if v == 1:
+        it = []
+        for s, l in pick(r, TALL, 3):
+            o, i = opt2(r, l, s); it.append(['Taller:', o, i])
+        return [CH('Which is taller? Circle.', it)]
+    if v == 2:
+        it = []
+        for l, h in pick(r, HEAVY, 3):
+            o, i = opt2(r, h, l); it.append(['Heavier:', o, i])
+        return [CH('Which is heavier? Circle.', it)]
+    a, b = r.sample(range(4, 13), 2); c, d = r.sample(range(3, 10), 2)
+    return [WP('Hands and feet.', [f'The table is {a} hands long. The bed is {b} hands long. The {B("bed" if b > a else "table")} is longer.',
+                                   f'The rug is {c} feet long. The mat is {d} feet long. The {B("rug" if c < d else "mat")} is shorter.'])]
+
+def k_half(r, v):
+    v %= 4
+    if v == 0: return [F('Half of a number.', [f'Half of {2*n} is {B(n)}.' for n in r.sample(range(1, 6), 4)], 2)]
+    if v == 1:
+        pool = [('A half is one of 2 equal parts.', 0), ('Two halves make one whole.', 0), ('If I cut a roti into 2 equal parts, each part is a half.', 0),
+                ('A big piece and a small piece are two halves.', 1), ('Half of 4 is 3.', 1), ('Half of 10 is 5.', 0)]
+        return [CH('True or false? Circle.', tf(r, pool, 3), ['true', 'false'])]
+    if v == 2:
+        pool = [('a circle cut into 2 equal parts', 'halves', 'not halves'), ('an apple cut into a big piece and a small piece', 'not halves', 'halves'),
+                ('a square cut down the middle', 'halves', 'not halves'), ('a roti torn into 2 different pieces', 'not halves', 'halves'), ('a sandwich cut corner to corner', 'halves', 'not halves')]
+        return [CH('Halves or not halves? Circle.', chs(r, pool, 3))]
+    n1, n2 = r.sample(NAMES, 2); a = 2 * r.randint(2, 5); b = 2 * r.randint(1, 4)
+    return [WP('Sharing in half.', [f'{n1} and {n2} share {a} grapes equally. Each gets {B(a//2)} grapes.', f'Ammi cuts {b//2} rotis in half. There are {B(b)} halves.'])]
+
+GK = {
+    'name': 'KG', 'sid': 'kg-maths',
+    'maths': {1: ('Numbers to 20', k_n20), 2: ('More and less', k_more), 3: ('Patterns', k_pat), 4: ('Adding to 10', k_add), 5: ('Taking away', k_sub),
+              6: ('Shapes all around', k_shapes), 7: ('Ordinal numbers', k_ord), 8: ('Counting in 2s, 5s and 10s', k_skip), 9: ('Coins and notes', k_money), 10: ('Time words', k_time),
+              12: ('Numbers to 50', k_n50), 13: ('Number bonds to 10', k_bonds), 14: ('Adding and taking away stories', k_stories), 15: ('Measuring with hands and feet', k_measure), 16: ('Halves', k_half)},
+    'mrev': {11: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 17: [12, 13, 14, 15, 16]},
+}
+
+# =====================================================================================
+# KG ENGLISH (phonics, CVC words, sight words, first sentences; a grown-up reads the questions aloud)
+# =====================================================================================
+SVOW = [('cat', 'c{{a}}t'), ('bat', 'b{{a}}t'), ('ant', '{{a}}nt'), ('dog', 'd{{o}}g'), ('fox', 'f{{o}}x'), ('pig', 'p{{i}}g'), ('sun', 's{{u}}n'), ('bug', 'b{{u}}g'),
+        ('bus', 'b{{u}}s'), ('bed', 'b{{e}}d'), ('pen', 'p{{e}}n'), ('egg', '{{e}}gg'), ('top-hat', 'h{{a}}t'), ('fish', 'f{{i}}sh')]
+VOWQ = [('cat', 'a', 'o'), ('dog', 'o', 'a'), ('pig', 'i', 'e'), ('sun', 'u', 'a'), ('bed', 'e', 'i'), ('hen', 'e', 'u'), ('cup', 'u', 'o'), ('map', 'a', 'i'),
+        ('pot', 'o', 'u'), ('sit', 'i', 'a'), ('net', 'e', 'o'), ('rug', 'u', 'i')]
+def ek_vowel(r, v):
+    v %= 3
+    if v == 0: return [FP('Write the missing vowel.', [list(x) for x in pick(r, SVOW, 4)], 2)]
+    if v == 1: return [CH('Which vowel do you hear in the middle? Circle.', chs(r, VOWQ, 4))]
+    pool = [('a', 'apple', 'egg'), ('e', 'egg', 'ant'), ('i', 'insect', 'orange'), ('o', 'octopus', 'umbrella'), ('u', 'umbrella', 'insect')]
+    return [CH('Which word starts with this vowel? Circle.', chs(r, pool, 3))]
+
+CVCF = [('cat', '{{c}}at'), ('dog', '{{d}}og'), ('pig', '{{p}}ig'), ('sun', '{{s}}un'), ('bed', '{{b}}ed'), ('fox', '{{f}}ox'), ('bus', '{{b}}us'), ('bat', '{{b}}at'), ('pen', '{{p}}en'), ('bug', '{{b}}ug')]
+CVCL = [('cat', 'ca{{t}}'), ('dog', 'do{{g}}'), ('pig', 'pi{{g}}'), ('sun', 'su{{n}}'), ('bed', 'be{{d}}'), ('fox', 'fo{{x}}'), ('bus', 'bu{{s}}'), ('bat', 'ba{{t}}'), ('pen', 'pe{{n}}'), ('bug', 'bu{{g}}')]
+BLENDW = ['c-a-t', 'd-o-g', 'p-i-g', 's-u-n', 'b-e-d', 'm-a-p', 'h-e-n', 'c-u-p', 'r-e-d', 'b-i-n', 'h-o-t', 'm-u-d', 'j-a-m', 'l-e-g']
+CVCR = [('cat', 'hat', 'cup'), ('pig', 'wig', 'pan'), ('sun', 'run', 'sit'), ('hen', 'pen', 'hot'), ('dog', 'log', 'dig'), ('bug', 'rug', 'bag'), ('map', 'cap', 'mop'), ('pot', 'dot', 'pet')]
+def ek_cvc(r, v):
+    v %= 4
+    if v == 0: return [FP('Write the first sound.', [list(x) for x in pick(r, CVCF, 4)], 2)]
+    if v == 1: return [FP('Write the last sound.', [list(x) for x in pick(r, CVCL, 4)], 2)]
+    if v == 2: return [F('Blend the sounds. Write the word.', [f'{w} → {B(w.replace("-", ""))}' for w in pick(r, BLENDW, 4)], 2)]
+    it = []
+    for a, b, c in pick(r, CVCR, 3):
+        o, i = opt2(r, b, c); it.append([f'{a} rhymes with', o, i])
+    return [CH('Circle the rhyming word.', it)]
+
+SIGHT = [('I {{can}} run.', 'can'), ('{{The}} sun is hot.', 'The'), ('I {{see}} a cat.', 'see'), ('This {{is}} my bag.', 'is'), ('We {{go}} to school.', 'go'),
+         ('I {{like}} mangoes.', 'like'), ('This is {{my}} pen.', 'my'), ('Ali {{and}} Sara play.', 'and'), ('{{We}} are happy.', 'We'), ('It is {{a}} big dog.', 'a'),
+         ('Look {{at}} the bird.', 'at'), ('I am {{in}} the park.', 'in')]
+SIGHTS = [('the', 'teh'), ('see', 'sea'), ('said', 'sed'), ('was', 'wos'), ('you', 'yu'), ('like', 'lik'), ('come', 'cum'), ('they', 'thay'), ('have', 'hav'), ('here', 'hear')]
+def ek_sight(r, v):
+    v %= 3
+    if v == 0:
+        s = pick(r, SIGHT, 3); return [BK(shuf(r, [x[1] for x in s])), F('Write a word from the box.', [x[0] for x in s], 1)]
+    if v == 1:
+        it = []
+        for a, b in pick(r, SIGHTS, 4):
+            o, i = opt2(r, a, b); it.append(['', o, i])
+        return [CH('Circle the right spelling.', it)]
+    s = pick(r, SIGHT, 2); return [F('Read and copy the sentence.', [x[0].replace('{{', '').replace('}}', '') + ' → ________________' for x in s], 1)]
+
+POSQ = [('Fish swim ... the water.', 'in', 'on'), ('Birds fly ... the trees.', 'over', 'under'), ('We put socks ... our feet.', 'on', 'under'), ('The cat hides ... the bed.', 'under', 'over'),
+        ('The book is ... the table.', 'on', 'in'), ('The pencils are ... the box.', 'in', 'over'), ('The sun is ... the clouds.', 'above', 'below'), ('My shoes are ... the chair.', 'under', 'above')]
+CMPQ = [('An elephant is ... than a mouse.', 'bigger', 'smaller'), ('A snail is ... than a car.', 'slower', 'faster'), ('A giraffe is ... than a cat.', 'taller', 'shorter'),
+        ('An ant is ... than a dog.', 'smaller', 'bigger'), ('A rocket is ... than a bicycle.', 'faster', 'slower'), ('A baby is ... than Dada.', 'younger', 'older')]
+POSO = [('in', 'out'), ('up', 'down'), ('on', 'off'), ('over', 'under'), ('above', 'below'), ('front', 'back')]
+def ek_pos(r, v):
+    v %= 3
+    if v == 0: return [CH('Where is it? Circle.', chs(r, POSQ, 4))]
+    if v == 1: return [CH('Compare. Circle.', chs(r, CMPQ, 3))]
+    return [F('Write the opposite.', [f'{a} → {B(b)}' for a, b in pick(r, POSO, 4)], 2)]
+
+DIG = [('ship', '{{sh}}ip'), ('spiral-shell', '{{sh}}ell'), ('shorts', '{{sh}}orts'), ('shark', '{{sh}}ark'), ('chair', '{{ch}}air'), ('cheese-wedge', '{{ch}}eese'),
+       ('chicken', '{{ch}}icken'), ('cherries', '{{ch}}erries'), ('fish', 'fi{{sh}}'), ('tooth', 'too{{th}}'), ('thumbs-up', '{{th}}umb'), ('toothbrush', 'toothbru{{sh}}')]
+DIGQ = [('ship', 'sh', 'ch'), ('chin', 'ch', 'th'), ('three', 'th', 'sh'), ('shop', 'sh', 'th'), ('chips', 'ch', 'sh'), ('thin', 'th', 'ch'), ('shoe', 'sh', 'ch'), ('cheese', 'ch', 'th')]
+DIGE = [('fish', 'sh', 'ch'), ('lunch', 'ch', 'th'), ('bath', 'th', 'sh'), ('dish', 'sh', 'th'), ('much', 'ch', 'sh'), ('moth', 'th', 'ch')]
+def ek_dig(r, v):
+    v %= 3
+    if v == 0: return [FP('Write sh, ch or th.', [list(x) for x in pick(r, DIG, 4)], 2)]
+    if v == 1: return [CH('Which sound does it start with? Circle.', chs(r, DIGQ, 4))]
+    return [CH('Which sound does it end with? Circle.', chs(r, DIGE, 3))]
+
+RHYK = [('cat', 'hat', 'dog'), ('sun', 'bun', 'sit'), ('bee', 'tree', 'bed'), ('cake', 'lake', 'cup'), ('star', 'car', 'stop'), ('ball', 'wall', 'bell'), ('moon', 'spoon', 'man'),
+        ('frog', 'log', 'fan'), ('goat', 'boat', 'gate'), ('king', 'ring', 'kite')]
+RHYYN = [('cat, mat', 0), ('sun, fun', 0), ('pig, dog', 1), ('hen, ten', 0), ('box, fox', 0), ('bed, cup', 1), ('car, star', 0), ('fish, ball', 1), ('cake, lake', 0), ('bus, pen', 1)]
+RHYF = ['Twinkle, twinkle, little star. I can see you from my {{car}}.', 'The fat cat sat on a {{mat}}.', 'A big red hen sat in a {{pen}}.', 'The little bee sat in a {{tree}}.',
+        'Look at the frog sit on a {{log}}.', 'I like my goat and my little {{boat}}.']
+def ek_rhyme(r, v):
+    v %= 3
+    if v == 0:
+        it = []
+        for a, b, c in pick(r, RHYK, 3):
+            o, i = opt2(r, b, c); it.append([f'{a} rhymes with', o, i])
+        return [CH('Circle the rhyming word.', it)]
+    if v == 1: return [CH('Do they rhyme? Circle.', tf(r, RHYYN, 4), ['yes', 'no'])]
+    return [BK(['car', 'mat', 'pen', 'tree', 'log', 'boat']), F('Finish the rhyme with a word from the box.', pick(r, RHYF, 2), 1)]
+
+KSTO = [
+    ('My Cat', 'I have a cat. My cat is black. It likes milk. It naps on my bed.', [('The cat is black.', 0), ('The cat likes milk.', 0), ('The cat naps on a tree.', 1)], ('What does the cat like?', 'milk', 'jam')),
+    ('At the Park', 'Sara and Ali go to the park. Sara gets on the swing. Ali kicks a red ball. They have fun.', [('Sara gets on the swing.', 0), ('The ball is red.', 0), ('Ali is sad.', 1)], ('Where do they go?', 'the park', 'the shop')),
+    ('The Big Bus', 'The bus is big and yellow. It stops at the school. Ten children get on. The bus goes fast.', [('The bus is yellow.', 0), ('The bus stops at the shop.', 1), ('Ten children get on.', 0)], ('What colour is the bus?', 'yellow', 'red')),
+    ('Rain', 'It is wet. The rain falls on the roof. I put on my coat. I jump in a big puddle.', [('It is a hot day.', 1), ('I put on my coat.', 0), ('I jump in a puddle.', 0)], ('What falls on the roof?', 'rain', 'snow')),
+    ('Hen and Eggs', 'The red hen has six eggs. She sits on them. One day the eggs crack. Out come six chicks!', [('The hen is red.', 0), ('The hen has ten eggs.', 1), ('Out come the chicks.', 0)], ('How many eggs?', 'six', 'two')),
+    ('My Kite', 'Dada got me a kite. It is green and pink. We go up on the roof. My kite flies up high.', [('Dada got me a kite.', 0), ('The kite is blue.', 1), ('The kite flies high.', 0)], ('Who got the kite?', 'Dada', 'Nani')),
+]
+def ek_read(r, v, k=None):
+    t, txt, yn, (q, a, b) = KSTO[(v if k is None else k) % len(KSTO)]
+    o, i = opt2(r, a, b)
+    return [PA(f'<b>{t}</b><br>{txt}'), CH('Yes or no? Circle.', [list(x) for x in yn[:2]], ['yes', 'no']), CH('Circle the answer.', [[q, o, i], [yn[2][0], ['yes', 'no'], yn[2][1]]])]
+ek_read.reads = len(KSTO)
+
+WRW = [('cat', '{{cat}}'), ('dog', '{{dog}}'), ('sun', '{{sun}}'), ('bus', '{{bus}}'), ('pig', '{{pig}}'), ('bed', '{{bed}}'), ('fox', '{{fox}}'), ('egg', '{{egg}}'), ('pen', '{{pen}}'), ('ant', '{{ant}}')]
+JUMB = [('t-a-c', 'cat'), ('g-o-d', 'dog'), ('n-u-s', 'sun'), ('g-i-p', 'pig'), ('n-e-h', 'hen'), ('p-u-c', 'cup'), ('d-e-b', 'bed'), ('t-o-h', 'hot')]
+PLS = ['cat', 'dog', 'pen', 'bag', 'cup', 'hat', 'bed', 'pig', 'book', 'kite']
+def ek_write(r, v):
+    v %= 3
+    if v == 0: return [FP('Look at the picture. Write the word.', [list(x) for x in pick(r, WRW, 4)], 2)]
+    if v == 1: return [F('Put the letters in order.', [f'{a} → {B(b)}' for a, b in pick(r, JUMB, 4)], 2)]
+    return [F('One and more than one. Add s.', [f'one {w}, two {B(w + "s")}' for w in pick(r, PLS, 4)], 2)]
+
+LET = 'abdefghmnqrt'
+def ek_caps(r, v):
+    v %= 4
+    if v == 0: return [F('Write the capital letter.', [f'{c} → {B(c.upper())}' for c in r.sample(LET, 6)], 3)]
+    if v == 1: return [F('Write the small letter.', [f'{c.upper()} → {B(c)}' for c in r.sample(LET, 6)], 3)]
+    if v == 2:
+        pool = [('Ali', 'ali'), ('Lahore', 'lahore'), ('Monday', 'monday'), ('Sara', 'sara'), ('Karachi', 'karachi'), ('Pakistan', 'pakistan'), ('I am six.', 'i am six.')]
+        it = []
+        for a, b in pick(r, pool, 3):
+            o, i = opt2(r, a, b); it.append(['', o, i])
+        return [CH('Circle the one written correctly.', it)]
+    pool = [('the cat sat.', 'The cat sat.'), ('my bag is red.', 'My bag is red.'), ('we can run.', 'We can run.'), ('it is hot.', 'It is hot.')]
+    return [F('Write it with a capital letter at the start.', [f'{a} → {B(b)}' for a, b in pick(r, pool, 2)], 1)]
+
+KNV = [('cat', 0), ('run', 1), ('book', 0), ('jump', 1), ('ball', 0), ('eat', 1), ('tree', 0), ('swim', 1), ('mango', 0), ('sing', 1), ('bus', 0), ('clap', 1)]
+KVS = [('Fish {{swim}}.', 'swim'), ('Birds {{fly}}.', 'fly'), ('Dogs {{bark}}.', 'bark'), ('I {{eat}} rice.', 'eat'), ('We {{sing}} a song.', 'sing'), ('Frogs {{hop}}.', 'hop'), ('I {{read}} a book.', 'read')]
+KNS = [('The cat sleeps.', 'cat', 'sleeps'), ('Birds sing.', 'Birds', 'sing'), ('The dog runs.', 'dog', 'runs'), ('The sun shines.', 'sun', 'shines'), ('The baby claps.', 'baby', 'claps'), ('The frog jumps.', 'frog', 'jumps')]
+def ek_nv(r, v):
+    v %= 3
+    if v == 0: return [CH('Naming word or doing word? Circle.', tf(r, KNV, 4), ['naming', 'doing'])]
+    if v == 1:
+        s = pick(r, KVS, 3); return [BK(shuf(r, [x[1] for x in s])), F('Write the doing word.', [x[0] for x in s], 1)]
+    it = []
+    for s, n, vb in pick(r, KNS, 3):
+        o, i = opt2(r, n, vb); it.append([s, o, i])
+    return [CH('Circle the naming word.', it)]
+
+LE = [('honeybee', 'b{{ee}}'), ('deciduous-tree', 'tr{{ee}}'), ('seedling', 's{{ee}}d'), ('sleeping-face', 'sl{{ee}}p'), ('leaf-fluttering-in-wind', 'l{{ea}}f'), ('hot-beverage', 't{{ea}}'),
+      ('spouting-whale', 's{{ea}}'), ('ewe', 'sh{{ee}}p')]
+LESH = [('bed', 0), ('bee', 1), ('pen', 0), ('tree', 1), ('hen', 0), ('see', 1), ('leg', 0), ('leaf', 1), ('net', 0), ('sea', 1)]
+LEJ = ['w{{e}}', 'h{{e}}', 'm{{e}}', 'sh{{e}}', 'b{{e}}']
+def ek_longe(r, v):
+    v %= 3
+    if v == 0: return [FP('Write ee or ea.', [list(x) for x in pick(r, LE, 4)], 2)]
+    if v == 1: return [CH('Short e or long e? Circle.', tf(r, LESH, 4), ['short e', 'long e'])]
+    return [NO('Little words like we, he and me end with e. The e says /ee/.'), F('Write e to finish the word.', pick(r, LEJ, 3), 3)]
+
+BLFL = [('blue-circle', '{{bl}}ue'), ('black-circle', '{{bl}}ack'), ('blossom', '{{bl}}ossom'), ('cloud', '{{cl}}oud'), ('clapping-hands', '{{cl}}ap'), ('clown-face', '{{cl}}own'),
+        ('mantelpiece-clock', '{{cl}}ock'), ('fly', '{{fl}}y'), ('triangular-flag', '{{fl}}ag'), ('flamingo', '{{fl}}amingo')]
+BLQ = [('flag', 'fl', 'bl'), ('clap', 'cl', 'fl'), ('blue', 'bl', 'cl'), ('flower', 'fl', 'bl'), ('clock', 'cl', 'bl'), ('block', 'bl', 'fl'), ('class', 'cl', 'fl'), ('flat', 'fl', 'cl')]
+BLS = ['The sky is {{blue}}.', 'We {{clap}} our hands.', 'A {{fly}} is on the jam.', 'The {{clock}} says 3 o\'clock.', 'I wave the {{flag}}.', 'The {{cloud}} is white.']
+def ek_blend(r, v):
+    v %= 3
+    if v == 0: return [FP('Write bl, cl or fl.', [list(x) for x in pick(r, BLFL, 4)], 2)]
+    if v == 1: return [CH('Which blend does it start with? Circle.', chs(r, BLQ, 4))]
+    s = pick(r, BLS, 3)
+    return [BK(shuf(r, [re.search(r'\{\{(.*?)\}\}', x).group(1) for x in s])), F('Write a word from the box.', s, 1)]
+
+ICAN = ['I can {{run}}.', 'I can {{jump}}.', 'I can {{read}}.', 'I can {{swim}}.', 'I can {{clap}}.', 'I can {{draw}}.', 'I can {{sing}}.', 'I can {{hop}}.']
+ICJ = [('can / I / run', 'I can run.'), ('I / jump / can', 'I can jump.'), ('can / I / sing', 'I can sing.'), ('see / I / can / a cat', 'I can see a cat.'), ('can / I / hop', 'I can hop.')]
+ICOK = [('I can run.', 'i can run'), ('I can see a bus.', 'I can see a bus'), ('I can jump.', 'i can jump.'), ('I can swim.', 'I can swim'), ('I can draw a sun.', 'i can draw a sun')]
+def ek_ican(r, v):
+    v %= 3
+    if v == 0:
+        s = pick(r, ICAN, 3); return [BK(shuf(r, [re.search(r'\{\{(.*?)\}\}', x).group(1) for x in s])), F('Finish the sentence.', s, 1)]
+    if v == 1: return [F('Put the words in order.', [f'{a} → {B(b)}' for a, b in pick(r, ICJ, 2)], 1)]
+    it = []
+    for a, b in pick(r, ICOK, 3):
+        o, i = opt2(r, a, b); it.append(['', o, i])
+    return [CH('Circle the sentence with a capital letter and a full stop.', it)]
+
+KOPP = [('big', 'small'), ('hot', 'cold'), ('happy', 'sad'), ('tall', 'short'), ('fast', 'slow'), ('up', 'down'), ('wet', 'dry'), ('open', 'shut'), ('day', 'night'), ('in', 'out'), ('old', 'new'), ('full', 'empty')]
+def ek_opp(r, v):
+    v %= 3
+    if v == 0: return [F('Write the opposite.', [f'{a} → {B(b)}' for a, b in pick(r, KOPP, 4)], 2)]
+    if v == 1:
+        it = []
+        for a, b in pick(r, KOPP, 3):
+            wrong = r.choice([x[0] for x in KOPP if x[0] not in (a, b)]); o, i = opt2(r, b, wrong); it.append([f'The opposite of {a} is', o, i])
+        return [CH('Circle the opposite.', it)]
+    k = r.choice([('big', 'small'), ('hot', 'cold'), ('fast', 'slow')]); return [CP('Look at the picture. Circle the word.', pick(r, ADJP[k], 4), list(k))]
+
+KSTO2 = [
+    ('The Lost Ball', 'Bilal has a red ball. He kicks it and it rolls away. He looks under the bed. He looks in the box. At last he finds it in the garden.', [('The ball is red.', 0), ('The ball is in the box.', 1), ('Bilal finds the ball.', 0)], ('Where is the ball?', 'in the garden', 'under the bed')),
+    ('Hop, Frog!', 'A green frog sits on a log. A fly buzzes past. The frog hops up and gets the fly. Then he jumps in the pond.', [('The frog is green.', 0), ('The frog sits on a rock.', 1), ('The frog gets the fly.', 0)], ('Where does the frog jump?', 'in the pond', 'in a bag')),
+    ('Cake for Nani', 'It is Nani\'s birthday. Ammi and I make a cake. We add eggs and milk. Nani says, "Yum! Thank you!"', [('It is Nani\'s birthday.', 0), ('We make a pizza.', 1), ('Nani likes the cake.', 0)], ('Who has a birthday?', 'Nani', 'Abbu')),
+    ('The Snowman', 'It is cold in Murree. Zara and Hamza make a snowman. He has a carrot nose. They give him a red scarf.', [('It is cold.', 0), ('The snowman has a carrot nose.', 0), ('The scarf is blue.', 1)], ('What is the nose?', 'a carrot', 'a stick')),
+    ('The Little Seed', 'Noor puts a seed in a pot. She gives it water and sun. One day a little green shoot comes up. Noor is so happy.', [('Noor puts the seed in a pot.', 0), ('The seed gets no water.', 1), ('A green shoot comes up.', 0)], ('How does Noor feel?', 'happy', 'sad')),
+    ('Duck Goes Swimming', 'Duck wants to swim. She waddles to the pond. Splash! She swims with her three ducklings. Then they all have a nap.', [('Duck wants to swim.', 0), ('Duck goes to the sea.', 1), ('They have a nap.', 0)], ('How many ducklings?', 'three', 'five')),
+]
+def ek_read2(r, v, k=None):
+    t, txt, yn, (q, a, b) = KSTO2[(v if k is None else k) % len(KSTO2)]
+    o, i = opt2(r, a, b)
+    return [PA(f'<b>{t}</b><br>{txt}'), CH('Yes or no? Circle.', [list(x) for x in yn[:2]], ['yes', 'no']), CH('Circle the answer.', [[q, o, i], [yn[2][0], ['yes', 'no'], yn[2][1]]])]
+ek_read2.reads = len(KSTO2)
+
+GK['english'] = {1: ('Short vowel sounds', ek_vowel), 2: ('CVC words', ek_cvc), 3: ('Sight words', ek_sight), 4: ('Position and comparing', ek_pos), 5: ('Sounds sh, ch, th', ek_dig),
+                 6: ('Rhymes and rhyming words', ek_rhyme), 7: ('Read and answer', ek_read), 8: ('Writing words', ek_write), 9: ('Capital and small letters', ek_caps),
+                 10: ('Naming and doing words', ek_nv), 12: ('Long vowel sounds with e', ek_longe), 13: ('Blends bl, cl, fl', ek_blend), 14: ('Sentences with I can', ek_ican),
+                 15: ('Opposites', ek_opp), 16: ('Reading short stories', ek_read2)}
+GK['erev'] = {11: [1, 2, 3, 4, 5, 6, 8, 9, 10], 17: [12, 13, 14, 15]}
+GK['bonus'] = {(4, 0), (4, 2), (4, 4), (6, 4), (9, 3), (10, 4), (12, 3), (14, 1), (16, 0), (16, 4), (17, 1)}
+GK['budget'] = 680  # KG pages use bigger clocks and notes than est() allows for
+
 def heading(n, label, blocks):
     """put the question number and a short label on the first block that has a heading"""
     out = []; done = False
@@ -2049,7 +2486,7 @@ def week_pages(G, w):
             ename = 'term revision'
         blocks = []
         for n, (lab, bl) in enumerate(qs, 1): blocks += heading(n, lab, bl)
-        blocks = fit(blocks)
+        blocks = fit(blocks, G.get('budget', 680))
         EST[(G['sid'], w, d)] = sum(est(b) for b in blocks)
         if (w, d) in G.get('bonus', ()):  # pages the fill check found a little short (render_sheets.py fill)
             blocks.append(WR('Bonus: make up your own sum for a grown-up to solve.' if d % 2 else 'Bonus: write a sentence with a word from today.', ['________________________________________________']))
@@ -2071,7 +2508,7 @@ def grade_js(G):
 if __name__ == '__main__':
     parts = ['/* 5-a-day morning sheets (term plan Q1): one pack per grade per week, weeks 1 to 17. Generated by source/tools/gen_daily.py.\n'
              '   Pages are added after every DEPTH page (data.js), at the very end of the subject. */']
-    for G in (G1, G2, G3):
+    for G in (G1, G2, G3, GK):
         parts.append(grade_js(G))
     open(OUT, 'w').write('\n'.join(parts) + '\n')
     print('wrote', OUT)

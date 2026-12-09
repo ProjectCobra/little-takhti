@@ -295,6 +295,7 @@ Earlier note: Next in sequence if the Classroom task stays paused: Maths Week 15
 - 21 Nov 2026: term plan finished (all batches ticked). Sumbul has been told. The content builder could not switch itself to weekly (changing a scheduled task needs Sumbul's approval in a live chat), so it may still fire every 2 hours; weekly-mode runs simply stop when every subject already has topics up to (current week + 2).
 - 21 Nov 2026 (later run): the Saturday Classroom task is paused, so weekly mode now also keeps Grade 1 Maths, Science, Social Studies and Urdu two weeks ahead with the fallback topics. Switching this task to weekly still needs Sumbul.
 - 23 Nov 2026: Sumbul moved the content builder to weekly, Fridays at 14:49 Pakistan time.
+- 9 Dec 2026 (Week 15): weekly mode check. Every subject except Islamiat already has its plan up to Week 17 (topic 15 is Week 16, Week 17 is the Term 2 revision week with the practice paper), so nothing new was needed. The content builder still fires hourly: switching it to weekly was refused again (a scheduled run cannot change a scheduled task), so Sumbul needs to change it in her scheduled task settings. Note for the next new topics: add them in a hook that runs after POSTERS in data.js (not addTopic inside DEPTH), or the 5-a-day, fun pack and poster page numbers will move.
 
 
 ## Content depth programme (Sumbul, 26 Nov 2026)

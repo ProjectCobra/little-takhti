@@ -172,6 +172,16 @@ if(typeof DEPTH!=='undefined'){const P=(sid,title)=>PAGES[sid].find(p=>p.title==
    obj:[...new Set(t.pages.map(p=>p.obj))]};RES.push(r);RID[r.id]=r};
  DEPTH.forEach(f=>f({P,more,addPages,addPaper,addTopic}))}
 
+/* 5-a-day morning sheets (daily.js, term plan Q1): one pack per grade per week, five pages (Monday to Friday), five quick questions a day.
+   Runs after DEPTH so these pages sit at the very end of their subject. addDaily(sid,week,pages) makes pack <sid>-daily<week>, shown in that week's plan. */
+if(typeof DAILY!=='undefined'){const addDaily=(sid,week,pages)=>{const s=SUB[sid];if(!s||RID[sid+'-daily'+week]){console.warn('daily: skip',sid,week);return}
+  const G=GR[s.grade].name,start=PAGES[sid].length;pages.forEach(p=>PAGES[sid].push({...p,topic:'5-a-day'}));
+  const r={id:sid+'-daily'+week,sub:sid,set:true,daily:true,week,title:'5-a-day: Week '+week,en:'',topic:'5-a-day',pages:pages.map((_,i)=>start+i),
+   desc:`${pages.length} morning sheets of ${G} 5-a-day practice for Week ${week} (${WEEKS[week-1][1]}): five quick questions a day, Monday to Friday, from that week's Maths and English topics, with an answer key.`,
+   obj:['Practise this week\'s Maths and English for five minutes every morning.'],isNew:true};
+  RES.push(r);RID[r.id]=r;const e=(PLAN[sid]||[])[week-1];if(e)e[1]=e[1].concat('daily'+week)};
+ DAILY.forEach(f=>f({addDaily}))}
+
 /* subject colour classes for every subject id */
 (function(){let css='';SUBJECTS.forEach(s=>{const k=KIND[s.kind].sheet;css+=`.s-${s.id}{--sc:var(--k-${s.kind});--st:var(--k-${s.kind}-t)}.sheet.s-${s.id}{--pc:${k[0]};--pt:${k[1]}}`});
  const st=document.createElement('style');st.textContent=css;document.head.appendChild(st)})();

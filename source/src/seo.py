@@ -22,6 +22,8 @@ slug = lambda s: re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', s.lower())).strip
 def topic_en(r):
     if r['id']=='english-write' or r['id'].endswith('-write-warmup'): return 'Warm-up Handwriting Practice'
     if r['id'].endswith('-write'): return 'Handwriting Practice'
+    m = re.search(r'-daily(\d+)$', r['id'])
+    if m: return '5-a-day Week ' + m.group(1)
     if r['set']:
         base = 'Revision Pack' if r['id'].endswith('-set') else 'Term 2 Revision' if r['id'].endswith('-rev2') else 'Term 2 Practice Paper' if r['id'].endswith('-paper2') else 'Revision'
         return ('Warm-up ' + base) if r['sub'] in ('english', 'urdu') else base

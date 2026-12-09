@@ -74,7 +74,7 @@ function writeCard(r){return card(r)}
 
 /* revision and full sets are named by the topics they cover, not "Revision Set" */
 function setTopics(r){return uniq(r.pages.map(i=>(PAGES[r.sub][i]||{}).topic).filter(Boolean))}
-function setLabel(r){if(!r.set||r.write)return null;if(/-paper2$/.test(r.id))return r.title;const s=SUB[r.sub],t=setTopics(r).map(x=>s.rtl?x:(PACK_T[s.id]&&PACK_T[s.id][s.topics.indexOf(x)])||x);if(!t.length)return null;
+function setLabel(r){if(!r.set||r.write)return null;if(/-paper2$/.test(r.id)||r.daily)return r.title;const s=SUB[r.sub],t=setTopics(r).map(x=>s.rtl?x:(PACK_T[s.id]&&PACK_T[s.id][s.topics.indexOf(x)])||x);if(!t.length)return null;
  const ur=!!s.rtl,and=ur?' اور ':' and ',more=n=>ur?` اور ${n} مزید`:` and ${n} more`;
  const list=t.length<=2?t.join(and):t.slice(0,2).join(ur?'، ':', ')+more(t.length-2);
  return (ur?'دہرائی: ':'Revision: ')+list}

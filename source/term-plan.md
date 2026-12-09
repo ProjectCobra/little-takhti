@@ -285,6 +285,7 @@ Earlier note: Next in sequence if the Classroom task stays paused: Maths Week 15
 - 9 Dec 2026: Q3a. Grade 1 Maths Topic Posters (`maths-posters`, 17 A4 display posters, maths p314 to p330, after the fun pack so no page number moves): one per topic from Numbers to 20 to Making 10 and fact families, each with a big idea line, six fact cards with pictures, a picture strip (number bonds, clocks, shapes, coins, 100 square, times table facts, number line), key words and a Remember banner. New `poster` block in render.js, `addPosters` hook in data.js, a Topic posters section on the subject page, no Name/Date line and no answer key on posters. Q3 split into one batch per grade and subject.
 - 9 Dec 2026: Q3b. Grade 1 Science Topic Posters (`science-posters`, 15 A4 display posters, science p177 to p191, after the practice paper and depth pages so no page number moves): one per topic from Energy to The life cycle of a plant, each with a big idea line, six fact cards with pictures, a picture strip (sources, senses, food groups, materials, baby animals, backbone groups, plant parts we eat, hand washing steps, growth stages), key words and a Remember banner. Facts follow the existing Grade 1 Science worksheets and word mats.
 - 9 Dec 2026: Q3c. Grade 2 Maths Topic Posters (`g2-maths-posters`, 15 A4 display posters, g2-maths p267 to p281, after the fun pack so no page number moves): one per topic from Numbers to 1000 to Telling time to 5 minutes, each with a big idea line, six fact cards with pictures, a picture strip (expanded form, column sums, times table groups, rupee sums, clocks to quarter and 5 minutes, units of measure, 2-D shapes, fraction pictures, a pictograph with a tally gate, sharing groups), key words and a Remember banner.
+- 9 Dec 2026: Q3d. Grade 2 Science Topic Posters (`g2-science-posters`, 15 A4 display posters, g2-science p166 to p180, after the practice paper and depth pages so no page number moves): one per topic from Living and non-living to Weather and seasons, each with a big idea line, six fact cards with pictures, a picture strip (living and non-living things, plant life cycle, habitats, food groups, the water cycle, moon shapes, materials, pushes and pulls, light sources, a food chain, tastes and animal senses, key temperatures, magnetic or not, instruments and pitch, seasons), key words and a Remember banner. Facts follow the existing Grade 2 Science worksheets and word mats.
 
 ## Status
 - 21 Nov 2026: term plan finished (all batches ticked). Sumbul has been told. The content builder could not switch itself to weekly (changing a scheduled task needs Sumbul's approval in a live chat), so it may still fire every 2 hours; weekly-mode runs simply stop when every subject already has topics up to (current week + 2).
@@ -471,7 +472,7 @@ Daily practice and fun, after the depth batches:
 - [x] Q3a. Posters, Grade 1 Maths (`maths-posters`, 17 posters)
 - [x] Q3b. Posters, Grade 1 Science (`science-posters`)
 - [x] Q3c. Posters, Grade 2 Maths (`g2-maths-posters`)
-- [ ] Q3d. Posters, Grade 2 Science (`g2-science-posters`)
+- [x] Q3d. Posters, Grade 2 Science (`g2-science-posters`)
 - [ ] Q3e. Posters, Grade 3 Maths (`g3-maths-posters`)
 - [ ] Q3f. Posters, Grade 3 Science (`g3-science-posters`)
 - [ ] Q3g. Posters, KG Maths (`kg-maths-posters`)

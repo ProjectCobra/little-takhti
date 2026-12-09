@@ -154,3 +154,29 @@ ol.fl.wp li{border-left:4px solid var(--pc);background:#fafbfd;border-radius:8px
 .ch.chp img{width:40px;height:40px;vertical-align:middle;margin-right:8px}
 .twgrid td img{display:block;width:40px;height:40px;margin:0 auto 2px}
 .twgrid td{height:84px}
+
+/* display posters (posters.js, term plan Q3) */
+.pst{display:flex;flex-direction:column;gap:10px}
+.pst-hero{display:flex;align-items:center;gap:12px;background:var(--pt);border:3px solid var(--pc);border-radius:20px;padding:9px 16px}
+.pst-hero img{width:58px;height:58px;flex:none}
+.pst-hero p{margin:0 0 0 6px;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:#123B28}
+.pst-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pst-f{display:flex;gap:10px;align-items:flex-start;border-radius:16px;padding:8px 12px}
+.pst-f img{width:46px;height:46px;flex:none}
+.pst-f b{display:block;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:20px;line-height:1.15;color:#123B28}
+.pst-f p{margin:3px 0 0;font-size:16.5px;line-height:1.4}
+.pst-vis{display:flex;flex-wrap:wrap;justify-content:space-around;align-items:flex-end;gap:10px 18px;border:2px dashed var(--pc);border-radius:16px;padding:10px 12px}
+.pst-v{margin:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+.pst-v>svg{width:112px;height:auto}
+.pst-v .pst-sh{width:60px}
+.pst-v figcaption{font-weight:700;font-size:16px;text-align:center}
+.pst-pics{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;max-width:190px}
+.pst-pics img{width:40px;height:40px}
+.pst-big{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:28px;line-height:1.2;background:#FFF3D1;border-radius:12px;padding:4px 14px;white-space:nowrap}
+.pst-nl{border:2px dashed var(--pc);border-radius:16px;padding:6px 10px}
+.pst-w{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pst-wl{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:20px;color:#123B28;margin-inline-end:4px}
+.pst-w span:not(.pst-wl){background:var(--pt);border:2px solid var(--pc);border-radius:20px;padding:1px 12px;font-weight:700;font-size:18px}
+.pst-tip{display:flex;gap:10px;align-items:center;background:#FFD93B;border-radius:16px;padding:10px 14px;font-size:17.5px;color:#123B28}
+.pst-tip img{width:40px;height:40px;flex:none}
+.pst-nl svg.nl{display:block;width:100%;height:auto}

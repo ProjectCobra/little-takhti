@@ -192,6 +192,16 @@ if(typeof FUNP!=='undefined'){const addFun=(sid,pages)=>{const s=SUB[sid];if(!s|
   RES.push(r);RID[r.id]=r};
  FUNP.forEach(f=>f({addFun}))}
 
+/* display posters (posters.js, term plan Q3): one A4 poster per topic, key facts and words, no answers.
+   Runs after FUNP so these pages sit at the very end of their subject. addPosters(sid,pages) makes pack <sid>-posters. */
+if(typeof POSTERS!=='undefined'){const addPosters=(sid,pages)=>{const s=SUB[sid];if(!s||RID[sid+'-posters']){console.warn('posters: skip',sid);return}
+  const G=GR[s.grade].name,start=PAGES[sid].length,tp=s.rtl?'پوسٹر':'Posters';pages.forEach(p=>PAGES[sid].push({...p,topic:tp,poster:true}));
+  const r={id:sid+'-posters',sub:sid,set:true,poster:true,title:s.rtl?'دیوار کے پوسٹر':s.name+' Topic Posters',en:s.rtl?'Urdu topic posters':'',topic:tp,pages:pages.map((_,i)=>start+i),
+   desc:`${pages.length} A4 display posters for ${G} ${s.name}, one for each topic: the key facts, pictures and key words to put up at home or in class and read together.`,
+   obj:['Remember the key facts and words of each topic.'],isNew:true};
+  RES.push(r);RID[r.id]=r};
+ POSTERS.forEach(f=>f({addPosters}))}
+
 /* subject colour classes for every subject id */
 (function(){let css='';SUBJECTS.forEach(s=>{const k=KIND[s.kind].sheet;css+=`.s-${s.id}{--sc:var(--k-${s.kind});--st:var(--k-${s.kind}-t)}.sheet.s-${s.id}{--pc:${k[0]};--pt:${k[1]}}`});
  const st=document.createElement('style');st.textContent=css;document.head.appendChild(st)})();

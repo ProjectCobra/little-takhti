@@ -25,6 +25,7 @@ def topic_en(r):
     m = re.search(r'-daily(\d+)$', r['id'])
     if m: return '5-a-day Week ' + m.group(1)
     if r['id'].endswith('-fun'): return 'Fun Practice Pack'
+    if r['id'].endswith('-posters'): return 'Topic Posters'
     if r['set']:
         base = 'Revision Pack' if r['id'].endswith('-set') else 'Term 2 Revision' if r['id'].endswith('-rev2') else 'Term 2 Practice Paper' if r['id'].endswith('-paper2') else 'Revision'
         return ('Warm-up ' + base) if r['sub'] in ('english', 'urdu') else base

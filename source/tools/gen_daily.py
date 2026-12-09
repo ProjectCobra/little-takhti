@@ -453,6 +453,7 @@ STORIES = [
 def e_read(r, v, k=None):
     t, txt, fills, tfs = STORIES[(v if k is None else k) % len(STORIES)]
     return [PA(f'<b>{t}</b><br>{txt}'), F('Read the story. Fill in.', fills, 1), CH('True or false? Circle.', [list(x) for x in tfs], ['True', 'False'])]
+e_read.reads = len(STORIES)
 
 TOD = [('I wake up and brush my teeth.', 0), ('I eat lunch after school.', 1), ('I put on my pyjamas and go to bed.', 2), ('I eat breakfast.', 0), ('The moon and stars come out.', 2), ('I come home from school.', 1), ('I say good morning to Ammi.', 0), ('I say good night to Abbu.', 2)]
 SEQS = [['dig a hole', 'put in the seed', 'cover it with soil', 'water it'], ['boil the water', 'put in the tea leaves', 'add milk', 'drink the tea'], ['wake up', 'go to school', 'come home', 'go to bed'],
@@ -618,6 +619,657 @@ G1 = {
     'bonus': {(4, 1), (4, 3), (8, 0), (11, 4), (13, 0), (17, 0)},
 }
 
+# =====================================================================================
+# GRADE 2 MATHS (numbers to 1000, tables 2 to 5 and 10, money, time, measures, fractions)
+# =====================================================================================
+def B(x): return '{{' + str(x) + '}}'
+def U(n, f):
+    """n different items from the maker f (no repeated sums on one page)"""
+    out = []
+    for _ in range(200):
+        x = f()
+        if x not in out: out.append(x)
+        if len(out) == n: break
+    return out
+TENSW = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety']
+def words(n):
+    if n == 1000: return 'one thousand'
+    h, t = n // 100, n % 100; out = []
+    if h: out.append(NW[h] + ' hundred')
+    if t:
+        s = NW[t] if t <= 20 else TENSW[t // 10] + ('-' + NW[t % 10] if t % 10 else '')
+        out.append(('and ' if h else '') + s)
+    return ' '.join(out)
+
+def m2_pv(r, v):
+    v %= 6
+    if v == 0:
+        ns = r.sample(range(101, 1000), 2)
+        return [F('Hundreds, tens and ones.', [f'{n} = {B(n//100)} hundreds, {B(n//10%10)} tens and {B(n%10)} ones' for n in ns], 1)]
+    if v == 1:
+        ns = r.sample(range(101, 1000), 4)
+        return [F('Write the number.', [f'{n//100*100} + {n//10%10*10} + {n%10} = {B(n)}' for n in ns], 2)]
+    if v == 2:
+        ns = r.sample(range(101, 1000), 2)
+        return [F('Write the number in figures.', [f'{words(n)} = {B(n)}' for n in ns], 1)]
+    if v == 3:
+        it = []
+        for _ in range(6):
+            a, b = r.sample(range(100, 1000), 2); it.append(f'{a} {B(">" if a > b else "<")} {b}')
+        return [F('Write > or <.', it, 3)]
+    if v == 4:
+        ns = r.sample(range(110, 890), 2)
+        return [F('10 more and 100 less.', [f'10 more than {n} is {B(n+10)}. 100 less is {B(n-100)}.' for n in ns], 1)]
+    ns = [n for n in r.sample(range(111, 1000), 12) if len(set(str(n))) == 3 and '0' not in str(n)][:4]
+    it = []
+    for n in ns:
+        d = r.choice([0, 1]); dig = str(n)[d]; it.append(f'In {n}, the {dig} is worth {B(int(dig) * (100 if d == 0 else 10))}')
+    return [F('What is the digit worth?', it, 2)]
+
+def m2_addA(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        while len(it) < 4:
+            a, b = r.randint(15, 68), r.randint(15, 29)
+            if a % 10 + b % 10 >= 10 and a + b < 100: it.append(f'{a} + {b} = {B(a+b)}')
+        return [F('Add. Carry a ten when you need to.', it, 2)]
+    if v == 1:
+        it = []
+        while len(it) < 4:
+            a, b = r.randint(31, 95), r.randint(12, 29)
+            if a % 10 < b % 10 and a > b: it.append(f'{a} − {b} = {B(a-b)}')
+        return [F('Subtract. Borrow a ten when you need to.', it, 2)]
+    if v == 2:
+        n1, n2 = r.sample(NAMES, 2); a, b = r.randint(25, 58), r.randint(17, 39); c, d = r.randint(60, 95), r.randint(18, 45)
+        return [WP('Word problems.', [f'{n1} has {a} stickers and gets {b} more. Now {n1} has {B(a+b)} stickers.', f'A bus has {c} seats. {d} seats are full. {B(c-d)} seats are empty.'])]
+    it = []
+    for _ in range(4):
+        a, b = r.randint(12, 79), r.randint(11, 19); s = r.choice(['+', '−'])
+        if s == '−' and a < b: a, b = b, a
+        need = (a % 10 + b % 10 >= 10) if s == '+' else (a % 10 < b % 10)
+        it.append([f'{a} {s} {b}', ['yes', 'no'], 0 if need else 1])
+    return [CH('Do you need to regroup (carry or borrow)? Circle.', it)]
+
+def m2_addB(r, v):
+    v %= 6
+    if v == 0:
+        it = []
+        while len(it) < 4:
+            a, b = r.randint(125, 580), r.randint(116, 390)
+            if a % 10 + b % 10 >= 10 or a // 10 % 10 + b // 10 % 10 >= 10: it.append(f'{a} + {b} = {B(a+b)}')
+        return [F('Add. Carry when you need to.', it, 2)]
+    if v == 1:
+        it = []
+        while len(it) < 4:
+            a, b = r.randint(320, 980), r.randint(115, 299)
+            if a % 10 < b % 10 or a // 10 % 10 < b // 10 % 10: it.append(f'{a} − {b} = {B(a-b)}')
+        return [F('Subtract. Borrow when you need to.', it, 2)]
+    if v == 2:
+        n1 = r.choice(NAMES); a, b = r.randint(150, 450), r.randint(120, 380); c, d = r.randint(400, 900), r.randint(125, 350)
+        return [WP('Shop and school problems.', [f'A shop sold {a} pencils on Monday and {b} on Tuesday. It sold {B(a+b)} pencils in all.', f'Our school has {c} children. {d} are in the hall. {B(c-d)} are in class.'])]
+    if v == 3:
+        it = []
+        for _ in range(4):
+            a, b = r.randint(110, 600), r.randint(110, 390); it.append(f'{a+b} − {b} = {B(a)}')
+        return [F('Check it: take away to undo the adding.', it, 2)]
+    if v == 4:
+        it = []
+        for _ in range(3):
+            a, b = r.randint(115, 480), r.randint(115, 480); s = a + b; wrong = s + r.choice([10, -10, 100])
+            sh = r.choice([s, wrong]); it.append([f'{a} + {b} = {sh}', ['right', 'wrong'], 0 if sh == s else 1])
+        return [CH('Spot the mistake. Right or wrong? Circle.', it)]
+    return m2_addA(r, r.choice([0, 1, 3]))
+
+def m2_x2510(r, v):
+    v %= 5
+    if v == 0:
+        def f(): t = r.choice([2, 5, 10]); n = r.randint(2, 12); return f'{n} × {t} = {B(n*t)}'
+        return [F('Multiply.', U(4, f), 2)]
+    if v == 1:
+        rows = []
+        for st in (5, 10):
+            s = st * r.randint(0, 3); seq = [str(s + st * i) for i in range(6)]
+            for i in r.sample(range(1, 6), 3): seq[i] = B(seq[i])
+            rows.append('|'.join(seq))
+        return [BX('Count in 5s and 10s.', rows)]
+    if v == 2:
+        def f(): g, n = r.randint(2, 9), r.choice([2, 5, 10]); return f'{g} groups of {n} = {B(g*n)}'
+        return [F('Groups of. Write the total.', U(4, f), 2)]
+    if v == 3:
+        a, b = r.randint(3, 9), r.randint(3, 9)
+        pool = [f'One hand has 5 fingers. {a} hands have {B(5*a)} fingers.', f'Pencils come in packs of 10. {b} packs have {B(10*b)} pencils.',
+                f'A pair has 2 socks. {a} pairs have {B(2*a)} socks.', f'A Rs 5 coin is worth 5 rupees. {b} coins are worth Rs {B(5*b)}.']
+        return [WP('Word problems.', pick(r, pool, 2))]
+    def f(): t = r.choice([2, 5, 10]); n = r.randint(2, 12); return f'{t} × {B(n)} = {n*t}'
+    return [F('Write the missing number.', U(4, f), 2)]
+
+def m2_money(r, v):
+    v %= 5
+    if v == 0:
+        def f(): a, b = r.choice([10, 20, 50, 100]), r.choice([5, 10, 20, 50]); return f'Rs {a} + Rs {b} = Rs {B(a+b)}'
+        return [F('How much money?', U(4, f), 2)]
+    if v == 1:
+        it = []
+        for p in r.sample([15, 25, 35, 40, 45, 55, 60, 65, 70, 85, 90], 4): it.append(f'Rs 100 − Rs {p} = Rs {B(100-p)}')
+        return [F('Change from Rs 100.', it, 2)]
+    if v == 2:
+        items = [('a kite', 45), ('a book', 120), ('a ball', 80), ('a box of crayons', 150), ('a lunch box', 220), ('a water bottle', 180), ('a cap', 95)]
+        (n1, p1), (n2, p2) = r.sample(items, 2); nm = r.choice(NAMES); (n3, p3) = r.choice(items)
+        return [WP('Bazaar problems.', [f'{nm} buys {n1} for Rs {p1} and {n2} for Rs {p2}. That is Rs {B(p1+p2)} altogether.', f'{n3.capitalize()} costs Rs {p3}. Pay with Rs 500. The change is Rs {B(500-p3)}.'])]
+    if v == 3:
+        it = []
+        while len(it) < 3:
+            k, nt = r.randint(2, 5), r.choice([10, 20, 50]); x = r.choice([50, 75, 100, 150, 200])
+            if k * nt == x: continue
+            o, i = opt2(r, f'{k} × Rs {nt}', f'Rs {x}'); it.append(['', o, i if k * nt > x else 1 - i])
+        return [CH('Which is worth more? Circle.', it)]
+    it = []
+    for t in r.sample([30, 60, 70, 120, 150, 550, 520, 600], 4):
+        big = max(x for x in (10, 20, 50, 100, 500) if x < t); it.append(f'Rs {t} = Rs {big} + Rs {B(t-big)}')
+    return [F('Make the amount with two notes.', it, 2)]
+
+def m2_time(r, v):
+    v %= 5
+    if v == 0:
+        return [CL('What time is it? Write the time.', [[h, r.choice([15, 45, 30, 15, 45])] for h in r.sample(range(1, 13), 3)])]
+    if v == 1:
+        pool = ['1 hour = {{60}} minutes', 'half an hour = {{30}} minutes', 'a quarter of an hour = {{15}} minutes', '2 hours = {{120}} minutes',
+                '1 day = {{24}} hours', '1 week = {{7}} days', '1 year = {{12}} months', '2 weeks = {{14}} days', '1 minute = {{60}} seconds']
+        return [F('Minutes, hours, days.', pick(r, pool, 4), 2)]
+    if v == 2:
+        it = []
+        for _ in range(2):
+            i, k = r.randint(0, 6), r.randint(2, 5); it.append(f'Today is {DAYS_W[i]}. In {k} days it will be {B(DAYS_W[(i+k)%7])}.')
+        return [F('Days later.', it, 1)]
+    if v == 3:
+        pool = [('How many days in April?', '30', '31'), ('How many days in a year (not a leap year)?', '365', '366'), ('Which month can have 29 days?', 'February', 'March'),
+                ('Which is longer?', '70 minutes', '1 hour'), ('Quarter past 4 is ...', '4:15', '4:45'), ('Quarter to 6 is ...', '5:45', '6:15'),
+                ('The month after December is ...', 'January', 'November'), ('How many days in July?', '31', '30')]
+        it = []
+        for q, a, b in pick(r, pool, 4):
+            o, i = opt2(r, a, b); it.append([q, o, i])
+        return [CH('Circle the answer.', it)]
+    pool = [("quarter past 3", '3:15'), ("half past 7", '7:30'), ("quarter to 9", '8:45'), ("quarter past 11", '11:15'), ("quarter to 2", '1:45'), ("half past 10", '10:30'), ("quarter to 12", '11:45')]
+    return [F('Write the time in numbers.', [f'{a} = {B(b)}' for a, b in pick(r, pool, 4)], 2)]
+
+def m2_measure(r, v):
+    v %= 5
+    if v == 0:
+        pool = [('the length of a pencil', 'cm', 'm'), ('the height of a building', 'm', 'cm'), ('the mass of a bag of rice', 'kg', 'g'), ('the mass of a pencil', 'g', 'kg'),
+                ('the water in a bucket', 'litres', 'ml'), ('medicine on a spoon', 'ml', 'litres'), ('the length of a classroom', 'm', 'cm'), ('the mass of an apple', 'g', 'kg'),
+                ('the juice in a glass', 'ml', 'litres'), ('the mass of a goat', 'kg', 'g')]
+        it = []
+        for t, a, b in pick(r, pool, 4):
+            o, i = opt2(r, a, b); it.append([t, o, i])
+        return [CH('Which unit would you use? Circle.', it)]
+    if v == 1:
+        pool = ['1 m = {{100}} cm', '2 m = {{200}} cm', '1 kg = {{1000}} g', '3 kg = {{3000}} g', '1 litre = {{1000}} ml', '2 litres = {{2000}} ml',
+                'half a metre = {{50}} cm', 'half a kilogram = {{500}} g', 'half a litre = {{500}} ml']
+        return [F('Change the units.', pick(r, pool, 4), 2)]
+    if v == 2:
+        it = []
+        while len(it) < 3:
+            m, c = r.randint(1, 3), r.choice([60, 90, 120, 150, 180, 250, 320])
+            if c == 100 * m: continue
+            o, i = opt2(r, f'{m} m', f'{c} cm'); it.append(['', o, i if 100 * m > c else 1 - i])
+        return [CH('Which is longer? Circle.', it)]
+    if v == 3:
+        a, b = r.randint(40, 90), r.randint(10, 35); c, d = r.randint(2, 6), r.randint(2, 5)
+        return [WP('Measuring problems.', [f'A ribbon is {a} cm long. Sara cuts off {b} cm. {B(a-b)} cm is left.', f'A bag of flour has a mass of {c} kg. {d} bags have a mass of {B(c*d)} kg.'])]
+    it = []
+    for u in r.sample(['cm', 'kg', 'ml', 'm', 'g', 'litres'], 4):
+        a, b = (r.randint(120, 450), r.randint(50, 300)) if u in ('ml', 'g') else (r.randint(12, 60), r.randint(5, 30))
+        it.append(f'{a} {u} + {b} {u} = {B(a+b)} {u}')
+    return [F('Add the measures.', it, 2)]
+
+SOL3 = [('cube', 6, 12, 8), ('cuboid', 6, 12, 8), ('square-based pyramid', 5, 8, 5), ('triangular prism', 5, 9, 6)]
+LSYM = [('A', 0), ('B', 0), ('C', 0), ('F', 1), ('G', 1), ('H', 0), ('J', 1), ('L', 1), ('M', 0), ('N', 1), ('P', 1), ('R', 1), ('T', 0), ('U', 0), ('V', 0), ('Z', 1)]
+def m2_shapes(r, v):
+    v %= 5
+    if v == 0:
+        return [F('Faces, edges and corners.', [f'A {n} has {B(f)} faces, {B(e)} edges and {B(c)} corners.' for n, f, e, c in pick(r, SOL3, 2)], 1)]
+    if v == 1:
+        return [CH('Does the capital letter have a line of symmetry? Circle.', [[f'the letter {l}', ['yes', 'no'], k] for l, k in pick(r, LSYM, 4)])]
+    if v == 2:
+        pool = [('a tin of beans', 'cylinder', 'cone'), ('a dice', 'cube', 'sphere'), ('a football', 'sphere', 'cylinder'), ('a cereal box', 'cuboid', 'cone'),
+                ('a party hat', 'cone', 'cube'), ('an orange', 'sphere', 'cuboid'), ('a brick', 'cuboid', 'sphere'), ('an ice cream cone', 'cone', 'cylinder')]
+        it = []
+        for t, a, b in pick(r, pool, 4):
+            o, i = opt2(r, a, b); it.append([t, o, i])
+        return [CH('Name the 3D shape. Circle.', it)]
+    if v == 3:
+        pool = ['I have 6 square faces. I am a {{cube}}.', 'I have 1 curved face and no edges. I am a {{sphere}}.', 'I have a circle face, a curved face and a point. I am a {{cone}}.',
+                'I have 2 circle faces and 1 curved face. I am a {{cylinder}}.', 'I have a square base and 4 triangle faces. I am a {{pyramid}}.']
+        return [F('Shape riddles.', pick(r, pool, 2), 1)]
+    pool = [('A square has 4 lines of symmetry.', 0), ('A rectangle has 4 lines of symmetry.', 1), ('A cube has 8 corners.', 0), ('A cylinder has corners.', 1),
+            ('A sphere can roll.', 0), ('A cone has 2 flat faces.', 1), ('The letter H is symmetrical.', 0), ('A cuboid has 6 faces.', 0)]
+    return [CH('True or false? Circle.', [list(x) for x in pick(r, pool, 4)], ['True', 'False'])]
+
+def m2_half(r, v):
+    v %= 5
+    if v == 0:
+        return [F('Find half.', [f'Half of {2*k} = {B(k)}' for k in r.sample(range(3, 26), 4)], 2)]
+    if v == 1:
+        return [F('Find a quarter.', [f'A quarter of {4*k} = {B(k)}' for k in r.sample(range(2, 11), 4)], 2)]
+    if v == 2:
+        pool = [('A cake is cut into 2 equal parts.', 0), ('A roti is torn into 2 parts, one big and one small.', 1), ('An apple is cut into 2 parts of the same size.', 0),
+                ('A square is cut into 4 equal parts.', 1), ('A ribbon is cut into 2 equal pieces.', 0), ('A pizza is cut into 3 equal slices.', 1)]
+        return [CH('Is it cut into halves? Circle.', [list(x) for x in pick(r, pool, 4)], ['yes', 'no'])]
+    if v == 3:
+        pool = ['2 quarters = {{1}} half', '4 quarters = {{1}} whole', '2 halves = {{1}} whole', '1 half = {{2}} quarters', 'Half of 1 hour = {{30}} minutes',
+                'A quarter of 1 hour = {{15}} minutes', 'Half of Rs 100 = Rs {{50}}', 'A quarter of Rs 100 = Rs {{25}}']
+        return [F('Halves and quarters.', pick(r, pool, 4), 2)]
+    a, b = r.randint(4, 15), r.randint(2, 6); n1 = r.choice(NAMES)
+    return [WP('Word problems.', [f'{n1} has {2*a} sweets and gives half to a friend. {n1} gives away {B(a)} sweets.', f'There are {4*b} children. A quarter of them walk to school. {B(b)} children walk.'])]
+
+def m2_pict(r, v):
+    v %= 5
+    if v == 0:
+        a, b, c = r.sample(range(2, 7), 3)
+        return [F(f'Each ★ stands for 2 children. Mango {"★"*a}, Apple {"★"*b}, Banana {"★"*c}. How many children chose each fruit?',
+                  [f'Mango: {B(2*a)}', f'Apple: {B(2*b)}', f'Banana: {B(2*c)}', f'In all: {B(2*(a+b+c))}'], 2)]
+    if v == 1:
+        def f(): g, x = r.randint(1, 4), r.randint(1, 4); return f'{g} groups of 5 and {x} more = {B(5*g+x)}'
+        return [F('Tally marks come in groups of 5. How many?', U(4, f), 2)]
+    if v == 2:
+        a, b, c = r.sample(range(4, 16), 3)
+        return [WP(f'Class 2 voted: cricket {a}, football {b}, hockey {c}.', [f'How many children voted altogether? {B(a+b+c)}', f'How many more chose cricket than hockey? {B(abs(a-c))}' if a > c else f'How many more chose hockey than cricket? {B(c-a)}'])]
+    if v == 3:
+        d = dict(zip(['red', 'blue', 'green', 'yellow'], r.sample(range(3, 12), 4))); top = max(d, key=d.get); low = min(d, key=d.get)
+        txt = ', '.join(f'{k} {n}' for k, n in d.items())
+        o1, i1 = opt2(r, top, low); o2, i2 = opt2(r, low, top)
+        return [CH(f'Favourite colours: {txt}.', [['Which colour is the most liked?', o1, i1], ['Which colour is the least liked?', o2, i2]])]
+    it = []
+    for k in r.sample(range(2, 7), 4): it.append(f'{"★"*k} = {B(5*k)} books')
+    return [F('Each ★ stands for 5 books. How many books?', it, 2)]
+
+def m2_div(r, v):
+    v %= 5
+    if v == 0:
+        def f(): t = r.choice([2, 5, 10]); n = r.randint(2, 10); return f'{n*t} ÷ {t} = {B(n)}'
+        return [F('Divide.', U(4, f), 2)]
+    if v == 1:
+        it = []
+        for _ in range(2):
+            k = r.choice([2, 5, 10]); n = r.randint(2, 9); t = r.choice(['sweets', 'marbles', 'stickers', 'biscuits'])
+            it.append(f'{n*k} {t} are shared equally by {k} children. Each child gets {B(n)}.')
+        return [F('Share equally.', it, 1)]
+    if v == 2:
+        def f(): k = r.choice([2, 5, 10]); n = r.randint(2, 10); return f'Groups of {k} in {n*k}: {B(n)}'
+        return [F('How many groups?', U(4, f), 2)]
+    if v == 3:
+        a, b = r.randint(2, 9), r.randint(2, 9)
+        return [WP('Word problems.', [f'{5*a} children make teams of 5. There are {B(a)} teams.', f'Rs {10*b} is shared equally by 10 friends. Each friend gets Rs {B(b)}.'])]
+    it = []
+    for _ in range(2):
+        a, b = r.randint(2, 10), r.choice([2, 5, 10]); it.append(f'{a} × {b} = {a*b}, so {a*b} ÷ {b} = {B(a)}')
+    return [F('Fact families.', it, 1)]
+
+def m2_x34(r, v):
+    v %= 6
+    if v == 0: return [F('The 3 times table.', [f'{n} × 3 = {B(3*n)}' for n in r.sample(range(1, 13), 4)], 2)]
+    if v == 1: return [F('The 4 times table.', [f'{n} × 4 = {B(4*n)}' for n in r.sample(range(1, 13), 4)], 2)]
+    if v == 2:
+        rows = []
+        for st in (3, 4):
+            s = st * r.randint(0, 3); seq = [str(s + st * i) for i in range(6)]
+            for i in r.sample(range(1, 6), 3): seq[i] = B(seq[i])
+            rows.append('|'.join(seq))
+        return [BX('Count in 3s and 4s.', rows)]
+    if v == 3:
+        a, b = r.randint(3, 9), r.randint(3, 9)
+        pool = [f'A tricycle has 3 wheels. {a} tricycles have {B(3*a)} wheels.', f'A chair has 4 legs. {b} chairs have {B(4*b)} legs.',
+                f'A triangle has 3 sides. {b} triangles have {B(3*b)} sides.', f'A car has 4 wheels. {a} cars have {B(4*a)} wheels.']
+        return [WP('Word problems.', pick(r, pool, 2))]
+    if v == 4:
+        def f(): t, n = r.choice([3, 4]), r.randint(2, 12); ans = t * n; sh = r.choice([ans, ans + t, ans - 1]); return [f'{n} × {t} = {sh}', ['right', 'wrong'], 0 if sh == ans else 1]
+        return [CH('Right or wrong? Circle.', U(4, f))]
+    def f(): a, b = r.choice([3, 4]), r.randint(5, 12); return f'{a} × {b} = {b} × {B(a)}'
+    return [F('Turn it around.', U(4, f), 2)]
+
+def m2_frac(r, v):
+    v %= 6
+    if v == 0: return [F('Find a third.', [f'1/3 of {3*k} = {B(k)}' for k in r.sample(range(2, 11), 4)], 2)]
+    if v == 1:
+        def mk():
+            f = r.choice(['1/2', '1/4', '1/3', '3/4']); k = r.randint(2, 8)
+            n, a = {'1/2': (2 * k, k), '1/4': (4 * k, k), '1/3': (3 * k, k), '3/4': (4 * k, 3 * k)}[f]; return f'{f} of {n} = {B(a)}'
+        return [F('Find the fraction of the amount.', U(4, mk), 2)]
+    if v == 2:
+        it = []
+        for _ in range(3):
+            n = r.choice([3, 4, 5, 6, 8]); m = r.randint(1, n - 1); t = r.choice(['pizza', 'cake', 'chocolate bar', 'roti'])
+            o, i = opt2(r, f'{m}/{n}', f'{n-m}/{n}' if n - m != m else f'{m}/{n+1}'); it.append([f'A {t} has {n} equal parts. {m} are eaten. What fraction is eaten?', o, i])
+        return [CH('Circle the fraction.', it)]
+    if v == 3:
+        pool = [('A cake is cut into 4 equal slices.', 0), ('A paper is torn into 3 pieces of different sizes.', 1), ('A pizza is cut into 3 slices of the same size.', 0),
+                ('A rope is cut into 4 pieces, two long and two short.', 1), ('A square is folded into 2 equal halves.', 0), ('A chapati is broken into 2 uneven bits.', 1)]
+        return [CH('Are the parts equal? Circle.', [list(x) for x in pick(r, pool, 4)], ['yes', 'no'])]
+    if v == 4:
+        a, b = r.randint(2, 6), r.randint(2, 6); n = r.choice(NAMES)
+        return [WP('Fraction stories.', [f'There are {3*a} mangoes. 1/3 of them are ripe. {B(a)} mangoes are ripe.', f'{n} has Rs {4*b*5}. {n} spends 1/4 of it. {n} spends Rs {B(b*5)}.'])]
+    pool = ['2/4 = {{1}}/2', '1/2 = {{2}}/4', '3 thirds make {{1}} whole', '4 quarters make {{1}} whole', '2 quarters make {{1}} half', '2 halves make {{1}} whole']
+    return [F('Equal fractions.', pick(r, pool, 4), 2)]
+
+def hm(h, m):
+    h = (h + m // 60 - 1) % 12 + 1; return f'{h}:{m % 60:02d}'
+def m2_time5(r, v):
+    v %= 6
+    if v == 0: return [CL('What time is it? Write the time.', [[h, r.choice([5, 10, 20, 25, 35, 40, 50, 55])] for h in r.sample(range(1, 13), 3)])]
+    if v == 1:
+        return [F('The minute hand counts in fives.', [f'Minute hand on {k}: {B(5*k)} minutes past' for k in r.sample(range(1, 12), 4)], 2)]
+    if v == 2:
+        def f():
+            h = r.randint(1, 12); m = r.choice([5, 10, 20, 25])
+            return f'{m} past {h} = {B(hm(h, m))}' if r.random() < .5 else f'{m} to {h % 12 + 1} = {B(hm(h, 60 - m))}'
+        return [F('Write the time in numbers.', U(4, f), 2)]
+    if v == 3:
+        it = []
+        for _ in range(2):
+            h = r.randint(1, 11); a = r.choice([0, 5, 10, 15]); b = a + r.choice([15, 20, 25, 30, 35])
+            it.append(f'From {hm(h, a)} to {hm(h, b)} is {B(b-a)} minutes.')
+        return [F('How long?', it, 1)]
+    if v == 4:
+        it = []
+        for _ in range(2):
+            h = r.randint(1, 12); m = r.choice([20, 35, 45, 50, 55]); k = r.choice([10, 15, 20])
+            it.append(f'{k} minutes after {hm(h, m)} is {B(hm(h, m + k))}.')
+        return [F('Before and after.', it, 1)]
+    n = r.choice(NAMES); h = r.randint(2, 6); a = r.choice([10, 15, 20]); d = r.choice([20, 25, 30])
+    return [WP('Time stories.', [f'{n} starts homework at {hm(h, a)} and works for {d} minutes. {n} finishes at {B(hm(h, a + d))}.', f'Lunch break is from 12:30 to 1:05. It lasts {B(35)} minutes.'])]
+
+# =====================================================================================
+# GRADE 2 ENGLISH (former Grade 3 work: CLAUDE.md "English is one level up")
+# =====================================================================================
+POS4 = [('mountain', 0), ('teacher', 0), ('happiness', 0), ('swim', 1), ('laugh', 1), ('build', 1), ('bright', 2), ('noisy', 2), ('gentle', 2), ('quickly', 3), ('softly', 3), ('yesterday', 3)]
+PRON2 = ['Ali and I → {{we}}', 'the girls → {{they}}', 'my mother → {{she}}', 'the book → {{it}}', 'Bilal → {{he}}', 'the boys and I → {{we}}', 'Grandpa → {{he}}', 'the pencils → {{they}}']
+ADVS = [('The tortoise walked slowly.', 'slowly', 'walked'), ('Sara sang sweetly.', 'sweetly', 'sang'), ('The dog barked loudly.', 'loudly', 'dog'), ('We will play tomorrow.', 'tomorrow', 'play'),
+        ('He finished his work quickly.', 'quickly', 'work'), ('The baby slept peacefully.', 'peacefully', 'baby')]
+ADJS2 = [('The tall boy ran to school.', 'tall', 'ran'), ('A shiny car stopped here.', 'shiny', 'car'), ('We ate juicy mangoes.', 'juicy', 'ate'), ('The old house was empty.', 'old', 'house'),
+         ('My little sister laughed.', 'little', 'sister'), ('Ali wore a woolly hat.', 'woolly', 'hat')]
+def e2_pos(r, v):
+    v %= 4
+    if v == 0: return [CH('Noun, verb, adjective or adverb? Circle.', [list(x) for x in pick(r, POS4, 4)], ['noun', 'verb', 'adjective', 'adverb'])]
+    if v == 1: return [F('Write a pronoun for the words.', pick(r, PRON2, 4), 2)]
+    src = ADVS if v == 2 else ADJS2; it = []
+    for s, a, b in pick(r, src, 4):
+        o, i = opt2(r, a, b); it.append([s, o, i])
+    return [CH('Circle the adverb.' if v == 2 else 'Circle the adjective.', it)]
+
+PRE = ['un + happy = {{unhappy}}', 're + write = {{rewrite}}', 'un + lock = {{unlock}}', 're + fill = {{refill}}', 'un + kind = {{unkind}}', 're + play = {{replay}}', 'dis + agree = {{disagree}}', 'un + tidy = {{untidy}}']
+SUF = ['care + ful = {{careful}}', 'help + less = {{helpless}}', 'teach + er = {{teacher}}', 'hope + ful = {{hopeful}}', 'fear + less = {{fearless}}', 'farm + er = {{farmer}}', 'play + ful = {{playful}}', 'paint + er = {{painter}}', 'use + less = {{useless}}']
+MEAN = [('unkind', 'not kind', 'very kind'), ('redo', 'do again', 'not do'), ('careless', 'without care', 'full of care'), ('joyful', 'full of joy', 'without joy'),
+        ('baker', 'a person who bakes', 'a cake'), ('reread', 'read again', 'not read'), ('painless', 'without pain', 'full of pain'), ('unsafe', 'not safe', 'safe again')]
+FIX = [('___tidy (not tidy)', ['un', 're'], 0), ('___fill (fill again)', ['un', 're'], 1), ('pain___ (with no pain)', ['ful', 'less'], 1), ('colour___ (full of colour)', ['ful', 'less'], 0),
+       ('___agree (not agree)', ['dis', 're'], 0), ('___build (build again)', ['un', 're'], 1), ('sing___ (a person who sings)', ['er', 'less'], 0), ('help___ (giving help)', ['ful', 'less'], 0)]
+def e2_fix(r, v):
+    v %= 4
+    if v == 0: return [F('Add the prefix. Write the new word.', pick(r, PRE, 4), 2)]
+    if v == 1: return [F('Add the suffix. Write the new word.', pick(r, SUF, 4), 2)]
+    if v == 2:
+        it = []
+        for w, a, b in pick(r, MEAN, 4):
+            o, i = opt2(r, a, b); it.append([w, o, i])
+        return [CH('What does it mean? Circle.', it)]
+    return [CH('Which prefix or suffix fits? Circle.', [list(x) for x in pick(r, FIX, 4)])]
+
+TOPS = [('cats', 'Cats make wonderful pets.', 'My cat ate some fish.'), ('the beach', 'A day at the beach is full of fun.', 'The sand was hot.'),
+        ('our school', 'Our school is a happy place to learn.', 'The bell rang at nine.'), ('winter', 'Winter in Lahore is cold and foggy.', 'I have a red scarf.'),
+        ('healthy food', 'Eating healthy food keeps us strong.', 'I ate an apple today.'), ('Eid', 'Eid is a time for family and sharing.', 'We ate sweets.')]
+ODD = [('Our school garden', 'We grow roses there.', 'I like aeroplanes.'), ('Looking after a pet', 'Give your pet fresh water.', 'Lahore is a big city.'),
+       ('A rainy day', 'We splashed in the puddles.', 'My uncle is a pilot.'), ('Making tea', 'Boil the water first.', 'Football is a fun game.'),
+       ('The zoo', 'The lions were sleeping.', 'I lost my pencil at home.')]
+PTF = [('A paragraph is about one main idea.', 0), ('The topic sentence is often the first sentence.', 0), ('Every sentence in a paragraph can be about something different.', 1),
+       ('We start a new paragraph on a new line.', 0), ('A paragraph has only one sentence.', 1), ('Linking words like first and then help the reader.', 0)]
+def e2_para(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for t, a, b in pick(r, TOPS, 3):
+            o, i = opt2(r, a, b); it.append([f'About {t}:', o, i])
+        return [CH('Which is the better topic sentence? Circle.', it)]
+    if v == 1:
+        it = []
+        for t, a, b in pick(r, ODD, 3):
+            o, i = opt2(r, b, a); it.append([f'{t}:', o, i])
+        return [CH('Which sentence does not belong in the paragraph? Circle.', it)]
+    if v == 2:
+        return [BK(['First', 'Next', 'Then', 'Finally']), F('Fill in the linking words from the box.', ['{{First}}, wash your hands. {{Next}}, take two slices of bread.', '{{Then}}, spread the butter. {{Finally}}, eat your sandwich!'], 1)]
+    return [CH('True or false? Circle.', [list(x) for x in pick(r, PTF, 4)], ['True', 'False'])]
+
+CPN = [('Lahore', 1), ('city', 0), ('Monday', 1), ('river', 0), ('Indus', 1), ('teacher', 0), ('Pakistan', 1), ('mountain', 0), ('January', 1), ('school', 0), ('Karachi', 1), ('girl', 0)]
+PLU = [('child', 'children'), ('mouse', 'mice'), ('man', 'men'), ('woman', 'women'), ('tooth', 'teeth'), ('foot', 'feet'), ('sheep', 'sheep'), ('leaf', 'leaves'), ('knife', 'knives'),
+       ('baby', 'babies'), ('box', 'boxes'), ('lady', 'ladies'), ('wolf', 'wolves'), ('bus', 'buses'), ('city', 'cities'), ('dish', 'dishes'), ('potato', 'potatoes')]
+TNS = [('I played cricket yesterday.', 0), ('She is reading a book.', 1), ('We will go to Murree.', 2), ('Ali eats an apple every day.', 1), ('They visited Nani last week.', 0),
+       ('I will help you tomorrow.', 2), ('The baby cried all night.', 0), ('Birds build nests in spring.', 1), ('It will rain soon.', 2)]
+IRR = [('go', 'went'), ('eat', 'ate'), ('see', 'saw'), ('run', 'ran'), ('write', 'wrote'), ('take', 'took'), ('come', 'came'), ('sit', 'sat'), ('drink', 'drank'), ('swim', 'swam'),
+       ('give', 'gave'), ('make', 'made'), ('buy', 'bought'), ('sing', 'sang')]
+def e2_ntense(r, v):
+    v %= 4
+    if v == 0: return [CH('Common or proper noun? Circle.', [list(x) for x in pick(r, CPN, 4)], ['common', 'proper'])]
+    if v == 1: return [F('Write the plural.', [f'{a} → {B(b)}' for a, b in pick(r, PLU, 4)], 2)]
+    if v == 2: return [CH('Past, present or future? Circle.', [list(x) for x in pick(r, TNS, 4)], ['past', 'present', 'future'])]
+    return [F('Write the past tense.', [f'{a} → {B(b)}' for a, b in pick(r, IRR, 4)], 2)]
+
+MAGE = [('cap', 'cape'), ('kit', 'kite'), ('hop', 'hope'), ('cub', 'cube'), ('tap', 'tape'), ('pin', 'pine'), ('not', 'note'), ('man', 'mane'), ('rob', 'robe'), ('tub', 'tube'), ('fin', 'fine'), ('hat', 'hate')]
+SIL = ['{{k}}nife', '{{w}}rite', 'lam{{b}}', 'com{{b}}', '{{k}}nee', '{{w}}rist', 'thum{{b}}', '{{k}}nock', '{{w}}rong', '{{g}}nome', '{{k}}not', 'clim{{b}}']
+EDS = [('jumped', 0), ('played', 1), ('wanted', 2), ('helped', 0), ('called', 1), ('painted', 2), ('looked', 0), ('opened', 1), ('needed', 2), ('kicked', 0), ('cleaned', 1), ('landed', 2), ('washed', 0), ('rained', 1), ('shouted', 2)]
+SPW = [('lamb', 'lam'), ('thumb', 'thum'), ('knee', 'nee'), ('wrist', 'rist'), ('hope', 'hoap'), ('bone', 'boan'), ('flute', 'floot'), ('smile', 'smial'), ('comb', 'coam'), ('knock', 'nock')]
+def e2_spell(r, v):
+    v %= 4
+    if v == 0: return [F('Add magic e. Write the new word.', [f'{a} → {B(b)}' for a, b in pick(r, MAGE, 4)], 2)]
+    if v == 1: return [F('Write the silent letter.', pick(r, SIL, 6), 3)]
+    if v == 2: return [CH('How does the -ed end sound? Circle.', [list(x) for x in pick(r, EDS, 4)], ['t', 'd', 'id'])]
+    it = []
+    for a, b in pick(r, SPW, 4):
+        o, i = opt2(r, a, b); it.append(['', o, i])
+    return [CH('Circle the right spelling.', it)]
+
+RHY2 = [('boat', 'coat', 'boot'), ('shore', 'more', 'share'), ('hill', 'still', 'hall'), ('sea', 'tree', 'say'), ('high', 'sky', 'hay'), ('light', 'bright', 'late'),
+        ('play', 'day', 'pie'), ('wind', 'grinned', 'wound'), ('green', 'seen', 'grin'), ('town', 'down', 'tan')]
+PWORD = [('A verse is ...', 'a group of lines in a poem', 'one word'), ('Rhyming words ...', 'end with the same sound', 'start with the same letter'),
+         ('An acrostic poem ...', 'uses the letters of a word to start each line', 'has no lines'), ('The poet is ...', 'the person who wrote the poem', 'the name of the poem'),
+         ('Rhythm is ...', 'the beat of a poem', 'the colour of a poem'), ('The title is ...', 'the name of the poem', 'the last line')]
+FAM2 = {'-oat': ['boat', 'coat', 'goat', 'float'], '-ight': ['light', 'night', 'bright', 'sight'], '-all': ['ball', 'tall', 'wall', 'small'], '-ing': ['sing', 'ring', 'king', 'swing'], '-ake': ['cake', 'lake', 'make', 'snake']}
+def e2_poems(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for w, a, b in pick(r, RHY2, 4):
+            o, i = opt2(r, a, b); it.append([w, o, i])
+        return [CH('Circle the word that rhymes.', it)]
+    if v == 1:
+        it = []
+        for q, a, b in pick(r, PWORD, 3):
+            o, i = opt2(r, a, b); it.append([q, o, i])
+        return [CH('Poem words. Circle the meaning.', it)]
+    if v == 2: return [F('Clap and count the syllables.', [f'{w}: {B(n)}' for w, n in pick(r, SYL, 6)], 3)]
+    fams = r.sample(list(FAM2), 3); ws = []
+    for k, f in enumerate(fams): ws += [(w, k) for w in r.sample(FAM2[f], 2)]
+    ws = shuf(r, ws); return [SO('Sort the rhyming words.', fams, [w for w, _ in ws], [k for _, k in ws])]
+
+PASS2 = [
+    ('The Markhor', 'The markhor is the national animal of Pakistan. It is a wild goat with long, twisted horns. Markhors live high in the mountains of the north, where they climb steep rocks to find leaves and grass. People now protect them so that their numbers can grow.',
+     ('The markhor is a special wild goat of Pakistan.', 'Goats like to eat grass.'), [('Why must markhors be good climbers?', 'They live on steep mountains.', 'They live near the sea.'), ('Why do people protect markhors?', 'So there will be more of them.', 'So their horns grow longer.')]),
+    ('Crossing the Road', "Hamza and his Abbu wait at the zebra crossing. They look right, then left, then right again. When the road is clear, they walk across. Hamza holds Abbu's hand all the way. Crossing safely takes a minute, but it keeps everyone safe.",
+     ('How to cross the road safely.', "Hamza's new shoes."), [('Why do they look both ways?', 'to check for cars', 'to find a friend'), ('Is Hamza a small boy or a grown-up?', 'a small boy', 'a grown-up')]),
+    ('The School Garden', 'Class 2 has a small garden behind the school. Every Monday the children water the plants and pull out the weeds. In spring the garden is full of marigolds and roses. The children feel proud when visitors stop to look.',
+     ('Class 2 looks after a school garden.', 'Visitors come to school by bus.'), [('How do the children feel about their garden?', 'proud and happy', 'bored'), ('Why do they pull out the weeds?', 'to help the flowers grow', 'to make a mess')]),
+    ('A Cold Morning', 'Zara woke up and saw her breath like smoke in the air. Frost covered the grass outside, and Ammi was making hot tea in the kitchen. Zara put on her thick jumper, a scarf and gloves before she went out.',
+     ('It was a very cold morning.', 'Zara likes tea.'), [('What season is it?', 'winter', 'summer'), ('Why did Zara wear gloves?', 'to keep her hands warm', 'to play cricket')]),
+    ('The Missing Book', 'Usman could not find his maths book anywhere. He looked in his bag, under his bed and on the shelf. At last his little sister came in holding it. She had been drawing pictures inside! Usman laughed and gave her a notebook of her own.',
+     ('Usman finds his missing book.', "Usman's sister goes to school."), [('Was Usman angry at the end?', 'No, he laughed.', 'Yes, he shouted.'), ('Why did Usman give his sister a notebook?', 'so she can draw in her own book', 'because she was hungry')]),
+    ('The Camel', 'Camels live in hot, dry deserts like the Thar Desert in Pakistan. They can walk for days without drinking water. Their wide feet stop them sinking into the soft sand, and long eyelashes keep the sand out of their eyes.',
+     ('Camels are made for life in the desert.', 'The Thar Desert is very big.'), [('Why are wide feet useful in the desert?', 'They help camels walk on sand.', 'They help camels swim.'), ('Why is a camel useful on a long desert trip?', 'It can go for days without water.', 'It can fly.')]),
+    ('Helping Nani', "On Sunday, Mariam went to Nani's house. Nani's knees hurt, so Mariam carried the shopping bags and swept the yard. In the evening Nani made kheer as a thank-you.",
+     ('Mariam helps her grandmother.', 'Nani has a big yard.'), [('Why did Mariam carry the bags?', "Nani's knees hurt.", 'The bags were empty.'), ('How did Nani feel about the help?', 'thankful', 'angry')]),
+]
+def e2_read(r, v, k=None):
+    t, txt, (ma, mb), infs = PASS2[(v if k is None else k) % len(PASS2)]
+    o, i = opt2(r, ma, mb); it = []
+    for q, a, b in infs:
+        o2, i2 = opt2(r, a, b); it.append([q, o2, i2])
+    return [PA(f'<b>{t}</b><br>{txt}'), CH('What is the main idea? Circle.', [['', o, i]]), CH('Think and circle.', it)]
+e2_read.reads = len(PASS2)
+
+TTYPE = [('Please come to my party on Friday at 4 pm.', 0), ('First, cut the lemon. Next, squeeze the juice.', 1), ('Dear Diary, today I went to the zoo.', 2),
+         ('You are invited to our school fun fair!', 0), ('Stir the water until the sugar melts.', 1), ('Today was the best day of my life.', 2)]
+BOSS = [('Mix the flour and water.', 'Mix', 'flour'), ('Pour the juice into a glass.', 'Pour', 'glass'), ('Cut the paper in half.', 'Cut', 'paper'),
+        ('Add a spoon of sugar.', 'Add', 'sugar'), ('Wash your hands first.', 'Wash', 'hands'), ('Fold the card carefully.', 'Fold', 'card')]
+SEQ2 = [['cut the lemons', 'squeeze the juice into a jug', 'add water and sugar', 'stir and serve with ice'], ['fill the pot with soil', 'make a small hole', 'drop in a seed', 'water it every day'],
+        ['write the date at the top', 'write Dear Diary', 'write about your day', 'close your diary'], ['fold the paper in half', 'draw a picture on the front', 'write a message inside', 'give the card to a friend']]
+TXTF = [('An invitation tells you the date, time and place.', 0), ('Instructions have steps in order.', 0), ('A diary is written for the whole school to read.', 1),
+        ('Instructions use bossy verbs like mix and cut.', 0), ('An invitation never says where the party is.', 1), ('A diary is about the writer\'s own day.', 0)]
+def e2_texts(r, v):
+    v %= 4
+    if v == 0: return [CH('What kind of writing is it? Circle.', [list(x) for x in pick(r, TTYPE, 3)], ['invitation', 'instructions', 'diary'])]
+    if v == 1:
+        it = []
+        for s, a, b in pick(r, BOSS, 4):
+            o, i = opt2(r, a, b); it.append([s, o, i])
+        return [CH('Circle the bossy verb (command word).', it)]
+    if v == 2:
+        s = r.choice(SEQ2); o = shuf(r, list(enumerate(s)))
+        return [F('Number the steps 1 to 4 in order.', [f'{w}: {B(i+1)}' for i, w in o], 2)]
+    return [CH('True or false? Circle.', [list(x) for x in pick(r, TXTF, 4)], ['True', 'False'])]
+
+COMMA = ['I bought eggs{{,}} milk{{,}} bread and rice.', 'We saw lions{{,}} tigers{{,}} monkeys and bears.', 'My bag has books{{,}} pencils{{,}} a ruler and a rubber.',
+         'Nani grows mint{{,}} tomatoes{{,}} chillies and roses.', 'Red{{,}} blue{{,}} green and yellow are my favourite colours.', 'Ali{{,}} Sara{{,}} Hira and Zain went to the park.']
+SPCH = [('"Come here," said Ammi.', '"Come here, said Ammi."'), ('"I am hungry," said Bilal.', 'I am hungry, "said Bilal."'), ('Sara asked, "Where is my bag?"', 'Sara "asked, Where is my bag?"'),
+        ('"Well done!" said the teacher.', '"Well done! said" the teacher.'), ('"It is raining," said Dada.', '"It is raining, said Dada".')]
+CONT = [('do not', "don't"), ('I am', "I'm"), ('it is', "it's"), ('we are', "we're"), ('cannot', "can't"), ('she will', "she'll"), ('they have', "they've"), ('is not', "isn't"), ('did not', "didn't"), ('you are', "you're")]
+POSS = [("the dog's bone", 'the dogs bone'), ("Sara's bag", 'Saras bag'), ("the cat's tail", 'the cats tail'), ("Dada's glasses", 'Dadas glasses'), ("the teacher's desk", 'the teachers desk')]
+def e2_punct(r, v):
+    v %= 4
+    if v == 0: return [F('Put the commas in the list.', pick(r, COMMA, 2), 1)]
+    if v == 1:
+        it = []
+        for a, b in pick(r, SPCH, 3):
+            o, i = opt2(r, a, b); it.append(['', o, i])
+        return [CH('Which has the speech marks right? Circle.', it)]
+    if v == 2: return [F('Write the short form with an apostrophe.', [f'{a} → {B(b)}' for a, b in pick(r, CONT, 4)], 2)]
+    it = []
+    for a, b in pick(r, POSS, 4):
+        o, i = opt2(r, a, b); it.append(['', o, i])
+    return [CH('Who owns it? Circle the one with the apostrophe in the right place.', it)]
+
+BME = [('Once upon a time, there was a little fox.', 0), ('Suddenly, the bridge began to shake!', 1), ('And they all lived happily ever after.', 2), ('One sunny morning, Ali set off for the market.', 0),
+       ('At last, everyone was safe at home.', 2), ('Then a loud noise came from the forest.', 1)]
+CSET = [('a brave little girl', 0), ('a dark forest', 1), ('a busy bazaar', 1), ('a kind old farmer', 0), ('a castle on a hill', 1), ('a clever crow', 0), ('a school playground', 1), ('a lost puppy', 0)]
+STF = [('A story has a beginning, a middle and an end.', 0), ('The setting is where and when the story happens.', 0), ('The characters are the people or animals in a story.', 0),
+       ('The problem usually comes at the very end.', 1), ('A story plan helps you write.', 0), ('Every story must start with Once upon a time.', 1)]
+def e2_story(r, v):
+    v %= 4
+    if v == 0: return [CH('Beginning, middle or end? Circle.', [list(x) for x in pick(r, BME, 3)], ['beginning', 'middle', 'end'])]
+    if v == 1: return [CH('Character or setting? Circle.', [list(x) for x in pick(r, CSET, 4)], ['character', 'setting'])]
+    if v == 2:
+        return [BK(['Once upon a time', 'Suddenly', 'Finally']), F('Fill in the story words from the box.', ['{{Once upon a time}}, a tiny mouse lived in a barn.', '{{Suddenly}}, a cat jumped in! {{Finally}}, the mouse ran home safely.'], 1)]
+    return [CH('True or false? Circle.', [list(x) for x in pick(r, STF, 4)], ['True', 'False'])]
+
+LY = [('quick', 'quickly'), ('slow', 'slowly'), ('loud', 'loudly'), ('happy', 'happily'), ('gentle', 'gently'), ('careful', 'carefully'), ('easy', 'easily'), ('brave', 'bravely'),
+      ('soft', 'softly'), ('angry', 'angrily'), ('kind', 'kindly'), ('sad', 'sadly')]
+ADV3 = [('The lion roared loudly.', 'loudly', 'lion'), ('Sara sang sweetly.', 'sweetly', 'sang'), ('We will go tomorrow.', 'tomorrow', 'go'), ('The children played outside.', 'outside', 'children'),
+        ('He always brushes his teeth.', 'always', 'teeth'), ('The old man walked slowly.', 'slowly', 'old')]
+HWW = [('quickly', 0), ('yesterday', 1), ('here', 2), ('carefully', 0), ('soon', 1), ('upstairs', 2), ('loudly', 0), ('today', 1), ('outside', 2)]
+ADVF = [('The baby is asleep, so please talk {{quietly}}.', 'quietly'), ('Carry the eggs {{carefully}} so they do not break.', 'carefully'), ('The cheetah ran {{quickly}}.', 'quickly'), ('The thunder boomed {{loudly}}.', 'loudly')]
+def e2_adverb(r, v):
+    v %= 4
+    if v == 0: return [F('Add -ly to make an adverb. Watch the spelling!', [f'{a} → {B(b)}' for a, b in pick(r, LY, 4)], 2)]
+    if v == 1:
+        it = []
+        for s, a, b in pick(r, ADV3, 4):
+            o, i = opt2(r, a, b); it.append([s, o, i])
+        return [CH('Circle the adverb.', it)]
+    if v == 2: return [CH('Does the adverb tell how, when or where? Circle.', [list(x) for x in pick(r, HWW, 4)], ['how', 'when', 'where'])]
+    s = pick(r, ADVF, 2); return [BK(shuf(r, [x[1] for x in s])), F('Write an adverb from the box.', [x[0] for x in s], 1)]
+
+SIMF = [('as busy as a', 'bee'), ('as light as a', 'feather'), ('as brave as a', 'lion'), ('as quiet as a', 'mouse'), ('as slow as a', 'snail'), ('as tall as a', 'giraffe'), ('as fast as a', 'cheetah'), ('as sweet as', 'honey')]
+ISSIM = [('Her smile was as bright as the sun.', 0), ('The cat sat on the mat.', 1), ('He ran like the wind.', 0), ('The baby slept like a log.', 0), ('I like mangoes.', 1),
+         ('The water was as cold as ice.', 0), ('We went to the park.', 1)]
+LIKEAS = [('He swims ... a fish.', ['like', 'as'], 0), ('She is ... busy as a bee.', ['like', 'as'], 1), ('The snow was ... white as milk.', ['like', 'as'], 1),
+          ('My brother eats ... a horse.', ['like', 'as'], 0), ('The stars shine ... diamonds.', ['like', 'as'], 0), ('The box was ... light as a feather.', ['like', 'as'], 1)]
+CMPD = [('The clouds were like cotton wool.', 'clouds and cotton wool', 'clouds and rain'), ('Ali is as strong as an ox.', 'Ali and an ox', 'Ali and a tree'),
+        ('The road was as straight as a ruler.', 'a road and a ruler', 'a road and a car'), ('Her hands were as cold as ice.', 'hands and ice', 'hands and gloves')]
+def e2_simile(r, v):
+    v %= 4
+    if v == 0:
+        s = pick(r, SIMF, 4); return [BK(shuf(r, [b for _, b in s])), F('Finish the simile with a word from the box.', [f'{a} {B(b)}' for a, b in s], 2)]
+    if v == 1: return [CH('Is it a simile? Circle.', [list(x) for x in pick(r, ISSIM, 4)], ['yes', 'no'])]
+    if v == 2: return [CH('Like or as? Circle.', [list(x) for x in pick(r, LIKEAS, 4)])]
+    it = []
+    for s, a, b in pick(r, CMPD, 3):
+        o, i = opt2(r, a, b); it.append([s, o, i])
+    return [CH('Which two things are compared? Circle.', it)]
+
+FO = [('Lahore is a city in Pakistan.', 0), ('Lahore is the best city in the world.', 1), ('A week has seven days.', 0), ('Maths is the most fun subject.', 1), ('Water freezes when it is very cold.', 0),
+      ('Cats are nicer than dogs.', 1), ('The sun rises in the east.', 0), ('Biryani is the tastiest food.', 1), ('A spider has eight legs.', 0), ('Winter is the best season.', 1)]
+OPW = [('That is a beautiful garden.', 'beautiful', 'garden'), ('Mangoes are delicious.', 'delicious', 'Mangoes'), ('The game was exciting.', 'exciting', 'game'),
+       ('I think it was a lovely day.', 'lovely', 'day'), ('This is the best book ever.', 'best', 'book'), ('The film was boring.', 'boring', 'film')]
+CHK = [('The Indus is a river in Pakistan.', 0), ('Red is the prettiest colour.', 1), ('There are 12 months in a year.', 0), ('Summer holidays are too short.', 1),
+       ('An elephant is bigger than a mouse.', 0), ('Puzzles are fun.', 1)]
+FSUM = ['A spider has 8 legs. 2 spiders have {{16}} legs.', 'A week has 7 days. 2 weeks have {{14}} days.', 'A year has 12 months. Half a year is {{6}} months.', 'An insect has 6 legs. 3 insects have {{18}} legs.']
+def e2_fact(r, v):
+    v %= 4
+    if v == 0: return [CH('Fact or opinion? Circle.', [list(x) for x in pick(r, FO, 4)], ['fact', 'opinion'])]
+    if v == 1:
+        it = []
+        for s, a, b in pick(r, OPW, 4):
+            o, i = opt2(r, a, b); it.append([s, o, i])
+        return [CH('Circle the opinion word.', it)]
+    if v == 2: return [CH('Can you check it is true? Circle.', [list(x) for x in pick(r, CHK, 3)], ['yes, a fact', 'no, an opinion'])]
+    return [F('Fact sums.', pick(r, FSUM, 2), 1)]
+
+BPART = [('the name of the book', 'title', 'author'), ('the person who wrote the book', 'author', 'illustrator'), ('the person who drew the pictures', 'illustrator', 'author'),
+         ('a short piece on the back cover about the book', 'blurb', 'title'), ('a list of chapters at the front', 'contents', 'blurb'), ('the edge of the book you see on a shelf', 'spine', 'title')]
+BFO = [('The book has 20 pages.', 0), ('The story is very funny.', 1), ('The book has a red cover.', 0), ('The ending was the best part.', 1), ('The main character is a girl called Noor.', 0), ('Everyone should read this book.', 1)]
+BTF = [('A book review tells others what you think of a book.', 0), ('A good review gives away the ending.', 1), ('Star ratings show how much you liked a book.', 0),
+       ('A review should give reasons for your opinion.', 0), ('A spoiler tells the reader what happens at the end.', 0), ('The author is the person who drew the pictures.', 1)]
+def e2_review(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for d, a, b in pick(r, BPART, 4):
+            o, i = opt2(r, a, b); it.append([d, o, i])
+        return [CH('Which part of a book is it? Circle.', it)]
+    if v == 1: return [CH('Fact or opinion? Circle.', [list(x) for x in pick(r, BFO, 4)], ['fact', 'opinion'])]
+    if v == 2:
+        return [BK(['characters', 'setting', 'exciting', 'recommend']), F('Fill in the review words from the box.', ['The {{characters}} are the people in the story, and the {{setting}} is where it happens.', 'The story was so {{exciting}} that I {{recommend}} it to everyone.'], 1)]
+    return [CH('True or false? Circle.', [list(x) for x in pick(r, BTF, 4)], ['True', 'False'])]
+
+WRHY = [('snow', 'glow', 'sun'), ('cold', 'gold', 'cloud'), ('frost', 'lost', 'fast'), ('night', 'white', 'note'), ('freeze', 'breeze', 'frozen'), ('ice', 'nice', 'ace'), ('coat', 'boat', 'cot'), ('fog', 'log', 'fig')]
+SENSE = [('the crunch of feet on frost', 1), ('the taste of hot soup', 4), ('the cold wind on my cheeks', 2), ('white fog over the fields', 0), ('the smell of roasting peanuts', 3), ('the crackle of a fire', 1), ('soft woolly gloves', 2)]
+WSYL = [('frost', 1), ('winter', 2), ('snowflake', 2), ('blanket', 2), ('icicle', 3), ('December', 3), ('cold', 1), ('woolly', 2), ('chilly', 2), ('shivering', 3), ('fireside', 2), ('scarf', 1)]
+WSIM = [('The snow was as white as milk.', 'The snow was white.'), ('The wind howled like a wolf.', 'The wind was loud.'), ('The ice was as hard as a rock.', 'The ice was hard.'), ('My hands felt like ice cubes.', 'My hands were cold.')]
+def e2_winter(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for w, a, b in pick(r, WRHY, 4):
+            o, i = opt2(r, a, b); it.append([w, o, i])
+        return [CH('Circle the word that rhymes.', it)]
+    if v == 1: return [CH('Which sense do you use? Circle.', [list(x) for x in pick(r, SENSE, 3)], ['see', 'hear', 'feel', 'smell', 'taste'])]
+    if v == 2: return [F('Clap and count the syllables.', [f'{w}: {B(n)}' for w, n in pick(r, WSYL, 6)], 3)]
+    it = []
+    for a, b in pick(r, WSIM, 3):
+        o, i = opt2(r, a, b); it.append(['', o, i])
+    return [CH('Which line uses a simile? Circle.', it)]
+
+G2 = {
+    'name': 'Grade 2', 'sid': 'g2-maths',
+    'maths': {1: ('Numbers to 1000', m2_pv), 2: ('Adding and subtracting', m2_addA), 3: ('Multiplying by 2, 5 and 10', m2_x2510), 4: ('Money and shopping', m2_money),
+              5: ('Time and calendar', m2_time), 6: ('Length, mass and capacity', m2_measure), 7: ('Shapes and symmetry', m2_shapes), 8: ('Halves and quarters', m2_half),
+              9: ('Pictographs', m2_pict), 10: ('Sharing and division', m2_div), 12: ('Place value to 1000', m2_pv), 13: ('Adding and subtracting with regrouping', m2_addB),
+              14: ('Multiplying by 3 and 4', m2_x34), 15: ('Fractions of shapes and amounts', m2_frac), 16: ('Telling time to 5 minutes', m2_time5)},
+    'mrev': {11: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 17: [12, 13, 14, 15, 16]},
+    'english': {1: ('Parts of speech', e2_pos), 2: ('Prefixes and suffixes', e2_fix), 3: ('Paragraph writing', e2_para), 4: ('Nouns, plurals and tenses', e2_ntense),
+                5: ('Spelling patterns', e2_spell), 6: ('Classic poems', e2_poems), 7: ('Main idea and inference', e2_read), 8: ('Diary, invitation and instructions', e2_texts),
+                9: ('Punctuation', e2_punct), 10: ('Story writing', e2_story), 12: ('Adverbs', e2_adverb), 13: ('Similes', e2_simile), 14: ('Fact and opinion', e2_fact),
+                15: ('Book review', e2_review), 16: ('Poems about winter', e2_winter)},
+    'erev': {11: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 17: [12, 13, 14, 15, 16]},
+    'bonus': {(1, 4), (10, 1), (10, 4), (11, 0), (14, 4), (15, 1), (15, 3)},
+}
+
 def heading(n, label, blocks):
     """put the question number and a short label on the first block that has a heading"""
     out = []; done = False
@@ -693,8 +1345,8 @@ def week_pages(G, w):
         # english: two questions on this week's topic
         if w in E:
             et, ef = E[w]
-            if ef is e_read:
-                bl = ef(r, d, (w * 5 + d) % len(STORIES))  # one short story a day: counts as questions 4 and 5
+            if getattr(ef, 'reads', 0):
+                bl = ef(r, d, (w * 5 + d) % ef.reads)  # one short story a day: counts as questions 4 and 5
                 qs.append(('English', bl[:2])); qs.append(('English', bl[2:]))
             else:
                 qs.append(('English', ef(r, d))); qs.append(('English', ef(r, d + 2)))
@@ -702,7 +1354,7 @@ def week_pages(G, w):
         else:
             ts = G['erev'][w]; a, b = ts[(2 * d) % len(ts)], ts[(2 * d + 1) % len(ts)]
             for k, vv in ((a, d), (b, d + 1)):
-                f = E[k][1]; qs.append(('English', f(r, vv) if f is not e_read else f(r, vv)[:2]))
+                f = E[k][1]; qs.append(('English', f(r, vv) if not getattr(f, 'reads', 0) else f(r, vv)[:2]))
             ename = 'term revision'
         blocks = []
         for n, (lab, bl) in enumerate(qs, 1): blocks += heading(n, lab, bl)
@@ -728,7 +1380,7 @@ def grade_js(G):
 if __name__ == '__main__':
     parts = ['/* 5-a-day morning sheets (term plan Q1): one pack per grade per week, weeks 1 to 17. Generated by source/tools/gen_daily.py.\n'
              '   Pages are added after every DEPTH page (data.js), at the very end of the subject. */']
-    for G in (G1,):
+    for G in (G1, G2):
         parts.append(grade_js(G))
     open(OUT, 'w').write('\n'.join(parts) + '\n')
     print('wrote', OUT)

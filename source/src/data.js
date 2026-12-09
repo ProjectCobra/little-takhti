@@ -182,6 +182,16 @@ if(typeof DAILY!=='undefined'){const addDaily=(sid,week,pages)=>{const s=SUB[sid
   RES.push(r);RID[r.id]=r;const e=(PLAN[sid]||[])[week-1];if(e)e[1]=e[1].concat('daily'+week)};
  DAILY.forEach(f=>f({addDaily}))}
 
+/* fun practice packs (funpack.js, term plan Q2): colour by number, mosaics, cut and stick sorting, tracing strips, challenge cards.
+   Runs after DAILY so these pages sit at the very end of their subject. addFun(sid,pages) makes pack <sid>-fun. */
+if(typeof FUNP!=='undefined'){const addFun=(sid,pages)=>{const s=SUB[sid];if(!s||RID[sid+'-fun']){console.warn('fun: skip',sid);return}
+  const G=GR[s.grade].name,start=PAGES[sid].length;pages.forEach(p=>PAGES[sid].push({...p,topic:'Fun pack'}));
+  const r={id:sid+'-fun',sub:sid,set:true,fun:true,title:s.name+' Fun Pack',en:'',topic:'Fun pack',pages:pages.map((_,i)=>start+i),
+   desc:`${pages.length} pages of ${G} ${s.name} fun practice: colour by number, mosaics, cut and stick sorting, tracing strips and challenge cards, with an answer key.`,
+   obj:[...new Set(pages.map(p=>p.obj))],isNew:true};
+  RES.push(r);RID[r.id]=r};
+ FUNP.forEach(f=>f({addFun}))}
+
 /* subject colour classes for every subject id */
 (function(){let css='';SUBJECTS.forEach(s=>{const k=KIND[s.kind].sheet;css+=`.s-${s.id}{--sc:var(--k-${s.kind});--st:var(--k-${s.kind}-t)}.sheet.s-${s.id}{--pc:${k[0]};--pt:${k[1]}}`});
  const st=document.createElement('style');st.textContent=css;document.head.appendChild(st)})();

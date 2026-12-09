@@ -97,7 +97,7 @@ function optHTML(o){if(o[0]==='@')return `<svg viewBox="0 0 24 24"><g fill="${SH
 /* ---------- shared bits ---------- */
 function acts(r,extra=''){return `<div class="acts"><button class="btn${r.community?' fill':''}" data-print="${r.id}" type="button">${ic.print}Print</button>${r.community?'':`<a class="btn fill" href="${pdf(r)}" target="_blank" rel="noopener">${ic.dl}Download PDF</a>`}${extra}</div>`}
 function card(r){const s=SUB[r.sub],n=r.pages.length,q=hasQuiz(r);
- return `<article class="card s-${r.sub}"><a class="thumb" href="#res-${r.id}" aria-label="${esc(r.en||r.title)}">${r.set?`<span class="badge">${/-paper2$/.test(r.id)?'Practice paper':r.daily?'5-a-day':'Full set'}</span>`:r.community?'<span class="badge">Community</span>':''}${frame(r.sub,r.pages[0],false)}</a>${q?`<a class="qbadge" href="#play-${r.id}" aria-label="Play the quiz">${ic.play}Quiz</a>`:''}
+ return `<article class="card s-${r.sub}"><a class="thumb" href="#res-${r.id}" aria-label="${esc(r.en||r.title)}">${r.set?`<span class="badge">${/-paper2$/.test(r.id)?'Practice paper':r.daily?'5-a-day':r.fun?'Fun pack':'Full set'}</span>`:r.community?'<span class="badge">Community</span>':''}${frame(r.sub,r.pages[0],false)}</a>${q?`<a class="qbadge" href="#play-${r.id}" aria-label="Play the quiz">${ic.play}Quiz</a>`:''}
  <div class="cb">${(()=>{const sl=setLabel(r),tt=sl||r.title;return isUr(tt)?`<h3 class="ur-t" dir="rtl" lang="ur"><a href="#res-${r.id}">${tt}</a></h3>${r.en?`<div class="gloss">${sl?r.en.replace(/revision set/i,'revision'):r.en}</div>`:''}`:`<h3><a href="#res-${r.id}">${tt}</a></h3>`})()}
  <div class="meta"><span class="dot"></span>${GR[s.grade].name} · ${s.name} · ${T(r.topic)}</div>
  <div class="cfoot"><div class="tags"><span class="tag">${n} page${n>1?'s':''}</span>${r.write?'<span class="tag">Copy and practise</span>':`<span class="tag key">${ic.ok}Answer key included</span>`}</div>${acts(r)}</div></div></article>`}
@@ -161,13 +161,14 @@ function subject(id){
  if(s.grade!==grade)setGrade(s.grade,true);
  const packs=s.topics.map((t,k)=>RID[id+'-t'+(k+1)]).filter(Boolean);
  const paper=RID[id+'-paper2'];
- const extra=RES.filter(r=>r.sub===id&&(r.set||r.write)&&r!==paper&&!r.daily),daily=RES.filter(r=>r.sub===id&&r.daily).sort((x,y)=>x.week-y.week);
+ const extra=RES.filter(r=>r.sub===id&&(r.set||r.write)&&r!==paper&&!r.daily&&!r.fun),funp=RES.filter(r=>r.sub===id&&r.fun),daily=RES.filter(r=>r.sub===id&&r.daily).sort((x,y)=>x.week-y.week);
  app.innerHTML=`<div class="crumbs"><a href="#home">Home</a>/<span>${GR[s.grade].name}</span>/<span>${s.name}</span></div>
  <div class="phead s-${id}"><span class="sic">${subIcon(s)}</span><div style="min-width:0;flex:1"><span class="kick">${GR[s.grade].name} · ${GR[s.grade].age}</span><h1>${s.warm?s.name:s.name}${s.rtl?` <span class="ur-t">${s.ur}</span>`:''}</h1>
   <p>${s.topics.length} topics in teaching order. Open a topic for its worksheets, quiz game, parent guide and PowerUps.</p>${levelSwitch(s)}<p class="refs">Topic scope follows the sequence of <b>${REFS[s.kind]}</b>.</p></div><div class="ph-art">${art(s.kind)}</div></div>
  ${paper?`<section class="paperbox"><div class="sec-h"><div><span class="kick">December tests</span><h2>${T(paper.title)}</h2></div></div><div class="cards">${card(paper)}</div></section>`:''}
  <ol class="tlist">${packs.map((r,k)=>topicRow(r,k,s)).join('')}</ol>
  ${daily.length?`<section class="dailybox"><div class="sec-h"><div><span class="kick">Morning practice · Maths and English</span><h2>5-a-day sheets</h2></div></div><p class="muted">One pack for each school week: five quick questions a day, Monday to Friday, from that week's Maths and English topics. Answer key included.</p><div class="dweeks">${daily.map(r=>`<a class="wk${r.week-1===WEEK_NOW?' now':''}" href="#res-${r.id}">${WEEKS[r.week-1][0]}<small>${WEEKS[r.week-1][1]}</small></a>`).join('')}</div></section>`:''}
+ ${funp.length?`<section><div class="sec-h"><div><span class="kick">Colour, cut and stick</span><h2>Fun practice</h2></div></div><p class="muted">Colour by number, mosaics, cut and stick sorting, tracing strips and challenge cards, with an answer key.</p><div class="cards">${funp.map(card).join('')}</div></section>`:''}
  ${extra.length?`<section><div class="sec-h"><div><span class="kick">Also in ${s.name}</span><h2>Revision and handwriting</h2></div></div><div class="cards">${extra.map(card).join('')}</div></section>`:''}
  ${(()=>{const cm=communityRes().filter(r=>SUB[r.sub].grade===s.grade&&SUB[r.sub].kind===s.kind);return cm.length?`<section><div class="sec-h"><div><span class="kick">Community</span><h2>From uploaded material</h2></div><a class="lnk" href="#library">Library →</a></div><div class="cards">${cm.map(card).join('')}</div></section>`:''})()}`;
 }

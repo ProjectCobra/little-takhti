@@ -2,3 +2,5 @@
 const DEPTH=[];
 /* 5-a-day morning sheets register here (daily.js); data.js runs them after DEPTH */
 const DAILY=[];
+/* fun practice packs register here (funpack.js); data.js runs them after DAILY */
+const FUNP=[];

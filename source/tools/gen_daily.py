@@ -2398,6 +2398,468 @@ GK['erev'] = {11: [1, 2, 3, 4, 5, 6, 8, 9, 10], 17: [12, 13, 14, 15]}
 GK['bonus'] = {(4, 0), (4, 2), (4, 4), (6, 4), (9, 3), (10, 4), (12, 3), (14, 1), (16, 0), (16, 4), (17, 1)}
 GK['budget'] = 680  # KG pages use bigger clocks and notes than est() allows for
 
+# =====================================================================================
+# NURSERY MATHS (ages 4 to 5: numbers to 10, then to 20; a grown-up reads every question aloud)
+# =====================================================================================
+def TR(h, rows, n=6): return ('TR', h, rows, n)
+def LN(h, items): return ('LN', h, items)
+
+def n_bigger(r, lo, hi, n=3, word='bigger'):
+    it = []
+    for _ in range(n):
+        a, b = r.sample(range(lo, hi + 1), 2)
+        right, wrong = (max(a, b), min(a, b)) if word == 'bigger' else (min(a, b), max(a, b))
+        o, i = opt2(r, str(right), str(wrong)); it.append([f'{o[0]} or {o[1]}', o, i])
+    return [CH(f'Circle the {word} number.', it)]
+
+def n_rows2(r, lo, hi, gaps=2, gaps2=None):
+    """two different rows of six numbers with gaps"""
+    a = seqrow(r, lo, hi, 6, gaps); b = seqrow(r, lo, hi, 6, gaps2 or gaps)
+    while b == a: b = seqrow(r, lo, hi, 6, gaps2 or gaps)
+    return [a, b]
+
+BODYN = [('How many noses do you have?', 1), ('How many eyes do you have?', 2), ('How many ears do you have?', 2), ('How many legs does a cat have?', 4),
+         ('How many legs does a hen have?', 2), ('How many fingers on one hand?', 5), ('How many wheels on a bicycle?', 2), ('How many wheels on a car?', 4), ('How many tails does a dog have?', 1)]
+def nm_n5(r, v):
+    v %= 5
+    if v == 0: return [CT('Count and write the number.', [[r.randint(1, 5), s] for s in r.sample(['star', 'heart', 'circle', 'square'], 2)])]
+    if v == 1: return [BX('Write the missing numbers.', ['|'.join(B(x) if x in g else str(x) for x in range(1, 6)) for g in r.sample([(2, 4), (3, 5), (2, 5), (3, 4), (4, 5), (2, 3)], 2)])]
+    if v == 2: return n_bigger(r, 1, 5)
+    if v == 3: return [F('Count and answer.', [f'{q} {B(a)}' for q, a in pick(r, BODYN, 2)], 1)]
+    return [F('Write the number that comes next.', [f'{n}, {B(n+1)}' for n in r.sample(range(1, 5), 4)], 2)]
+
+FING = [(5, 1), (5, 2), (5, 3), (5, 4), (5, 5)]
+def nm_n10(r, v):
+    v %= 5
+    if v == 0: return [CT('Count and write the number.', [[r.randint(6, 10), s] for s in r.sample(['star', 'heart', 'circle', 'square', 'tri'], 2)])]
+    if v == 1: return [BX('Write the missing numbers.', n_rows2(r, 1, 10))]
+    if v == 2: return n_bigger(r, 1, 10)
+    if v == 3: return [F('Show me with your fingers.', [f'{a} fingers and {b} more fingers make {B(a+b)}.' for a, b in pick(r, FING, 2)], 1)]
+    return [F('Write the number that comes next.', [f'{n}, {B(n+1)}' for n in r.sample(range(5, 10), 4)], 2)]
+
+SHOBJN = [('A coin is a ...', 'circle', 'square'), ('A slice of pizza is a ...', 'triangle', 'circle'), ('The sun is round like a ...', 'circle', 'triangle'),
+          ('A dice face is a ...', 'square', 'circle'), ('A party hat is a ...', 'triangle', 'square'), ('A roti is a ...', 'circle', 'square'), ('A plate is a ...', 'circle', 'triangle'),
+          ('A sandwich cut corner to corner makes two ...', 'triangles', 'circles')]
+SHPIC = [('coin', 'A coin is a {{circle}}.'), ('full-moon', 'A full moon is a {{circle}}.'), ('star', 'This is a {{star}}.'), ('red-heart', 'This is a {{heart}}.'),
+         ('triangular-flag', 'This flag is a {{triangle}}.'), ('game-die', 'A dice has {{square}} faces.'), ('red-square', 'This is a {{square}}.'), ('red-circle', 'This is a {{circle}}.')]
+def nm_shapes(r, v):
+    v %= 4
+    if v == 0: return [CT('Count the shapes.', [[r.randint(2, 6), s] for s in r.sample(['tri', 'circle', 'square', 'star', 'heart'], 2)])]
+    if v == 1: return [CH('What shape is it? Circle.', chs(r, SHOBJN, 3))]
+    if v == 2: return [BK(['circle', 'square', 'triangle', 'star', 'heart']), FP('Name the shape.', [list(x) for x in pick(r, SHPIC, 4)], 2)]
+    pool = ['I am round. I am a {{circle}}.', 'I have 3 sides. I am a {{triangle}}.', 'I have 4 sides, all the same. I am a {{square}}.', 'I have 5 points. I am a {{star}}.']
+    return [F('Shape riddles.', pick(r, pool, 2), 1)]
+
+def nm_order(r, v):
+    v %= 5
+    if v == 0: return [BX('Write the missing numbers.', n_rows2(r, 1, 10, 2, 3))]
+    if v == 1: return [F('Before and after.', [f'{B(n-1)}, {n}, {B(n+1)}' for n in r.sample(range(2, 10), 4)], 2)]
+    if v == 2: return n_bigger(r, 1, 10, 3, 'smaller')
+    if v == 3:
+        it = []
+        for _ in range(2):
+            s = r.randint(1, 7); xs = [s, s + 1, s + 2]; sh = shuf(r, xs)
+            while sh == xs: sh = shuf(r, xs)
+            it.append(f'{", ".join(map(str, sh))} → {B(", ".join(map(str, xs)))}')
+        return [F('Put the numbers in order, smallest first.', it, 1)]
+    it = []
+    for n in r.sample(range(1, 9), 3):
+        o, i = opt2(r, str(n + 1), str(n - 1 if n > 1 else n + 2)); it.append([f'What comes after {n}?', o, i])
+    return [CH('Circle.', it)]
+
+N_ODD = [('banana, mango, bus', 'bus', 'mango'), ('cat, dog, apple', 'apple', 'dog'), ('car, bus, cow', 'cow', 'bus'), ('red, blue, cake', 'cake', 'blue'),
+       ('sock, shoe, fish', 'fish', 'shoe'), ('pen, pencil, duck', 'duck', 'pen'), ('hen, duck, chair', 'chair', 'hen'), ('milk, juice, kite', 'kite', 'milk')]
+GOES = [('sock', 'shoe'), ('cup', 'saucer'), ('lock', 'key'), ('bat', 'ball'), ('pencil', 'paper'), ('toothbrush', 'toothpaste'), ('bucket', 'spade')]
+ANFO = [('cow', 'a cow', 0), ('red-apple', 'an apple', 1), ('dog', 'a dog', 0), ('banana', 'a banana', 1), ('duck', 'a duck', 0), ('carrot', 'a carrot', 1),
+        ('goat', 'a goat', 0), ('bread', 'bread', 1), ('horse', 'a horse', 0), ('grapes', 'grapes', 1)]
+COLQ = [('A banana is ...', 'yellow', 'blue'), ('Grass is ...', 'green', 'red'), ('The sky is ...', 'blue', 'pink'), ('A tomato is ...', 'red', 'blue'),
+        ('Milk is ...', 'white', 'green'), ('A crow is ...', 'black', 'yellow'), ('An orange is ...', 'orange', 'purple')]
+def nm_sort(r, v):
+    v %= 4
+    if v == 0: return [CH('Which one does not belong? Circle.', chs(r, N_ODD, 3))]
+    if v == 1:
+        p = pick(r, GOES, 3); return [MA('Match the things that go together.', [a for a, b in p], [b for a, b in p])]
+    if v == 2: return [CP('Animal or food? Circle.', pick(r, ANFO, 4), ['animal', 'food'])]
+    return [CH('What colour is it? Circle.', chs(r, COLQ, 3))]
+
+LONGN = [('a pencil', 'a bus'), ('a spoon', 'a bed'), ('an ant', 'a snake'), ('a key', 'a door'), ('a shoe', 'a table'), ('a crayon', 'a ruler')]
+HEAVYN = [('a feather', 'a brick'), ('a balloon', 'a watermelon'), ('a leaf', 'a book'), ('a sock', 'a school bag'), ('a cup', 'a cow')]
+HLPIC = [('elephant', 'an elephant', 0), ('feather', 'a feather', 1), ('watermelon', 'a watermelon', 0), ('balloon', 'a balloon', 1), ('cow', 'a cow', 0),
+         ('leaf-fluttering-in-wind', 'a leaf', 1), ('brick', 'a brick', 0), ('butterfly', 'a butterfly', 1)]
+def nm_measure(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for s, l in pick(r, LONGN, 3):
+            o, i = opt2(r, l, s); it.append(['Longer:', o, i])
+        return [CH('Which is longer? Circle.', it)]
+    if v == 1:
+        it = []
+        for l, h in pick(r, HEAVYN, 3):
+            o, i = opt2(r, h, l); it.append(['Heavier:', o, i])
+        return [CH('Which is heavier? Circle.', it)]
+    if v == 2: return [CP('Heavy or light? Circle.', pick(r, HLPIC, 4), ['heavy', 'light'])]
+    it = []
+    for s, l in pick(r, LONGN, 3):
+        o, i = opt2(r, s, l); it.append(['Shorter:', o, i])
+    return [CH('Which is shorter? Circle.', it)]
+
+THINGS = ['balloons', 'sweets', 'apples', 'cars', 'ducks', 'books']
+def nm_more1(r, v):
+    v %= 4
+    if v == 0: return [F('One more.', [f'One more than {n} is {B(n+1)}.' for n in r.sample(range(1, 10), 2)], 1)]
+    if v == 1: return [F('One less.', [f'One less than {n} is {B(n-1)}.' for n in r.sample(range(2, 11), 2)], 1)]
+    if v == 2:
+        it = []
+        for n in r.sample(range(2, 10), 3):
+            k = r.randint(0, 1)
+            if k: o, i = opt2(r, str(n + 1), str(n - 1)); it.append([f'One more than {n}:', o, i])
+            else: o, i = opt2(r, str(n - 1), str(n + 1)); it.append([f'One less than {n}:', o, i])
+        return [CH('Circle.', it)]
+    n1, n2 = r.sample(NAMES, 2); a, b = r.randint(2, 8), r.randint(3, 9); t1, t2 = r.sample(THINGS, 2)
+    return [WP('Little stories.', [f'{n1} has {a} {t1}. {n1} gets 1 more. Now {n1} has {B(a+1)}.', f'{n2} has {b} {t2}. {n2} gives 1 away. Now {n2} has {B(b-1)}.'])]
+
+PATN = [['red', 'blue'], ['cat', 'dog'], ['up', 'down'], ['sun', 'moon'], ['big', 'small'], ['clap', 'jump']]
+def nm_pat(r, v):
+    v %= 4
+    if v == 0:
+        rows = []
+        for p in pick(r, PAT_BX, 2):
+            seq = [p[i % 2] for i in range(6)]; seq[4] = B(seq[4]); seq[5] = B(seq[5]); rows.append('|'.join(seq))
+        return [BX('Finish the pattern.', rows)]
+    if v == 1:
+        it = []
+        for p in pick(r, PATN, 3):
+            o, i = opt2(r, p[0], p[1]); it.append([', '.join(p * 2) + ', ...', o, i])
+        return [CH('What comes next? Circle.', it)]
+    if v == 2:
+        it = []
+        for p in pick(r, [['circle', 'square'], ['star', 'heart'], ['triangle', 'circle'], ['heart', 'square']], 3):
+            o, i = opt2(r, p[0], p[1]); it.append([', '.join(p * 2) + ', ...', o, i])
+        return [CH('Shape patterns. What comes next?', it)]
+    return [BX('Number patterns. Fill in.', ['|'.join(B(x) if i in (3, 5) else x for i, x in enumerate(['1', '2', '1', '2', '1', '2'])),
+                                             '|'.join(B(x) if i in (4, 5) else x for i, x in enumerate(['5', '6', '5', '6', '5', '6']))])]
+
+FIRSTQ = [('put on socks', 'put on shoes'), ('wake up', 'go to bed'), ('wash hands', 'eat lunch'), ('an egg', 'a chick'), ('a seed', 'a flower'), ('open the door', 'walk in'),
+          ('fill the cup', 'drink'), ('peel the banana', 'eat it')]
+def nm_ord(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for a, b in pick(r, FIRSTQ, 3):
+            o, i = opt2(r, a, b); it.append(['First:', o, i])
+        return [CH('What comes first? Circle.', it)]
+    if v == 1:
+        it = []
+        for a, b in pick(r, FIRSTQ, 3):
+            o, i = opt2(r, b, a); it.append(['Last:', o, i])
+        return [CH('What comes last? Circle.', it)]
+    rc = shuf(r, NAMES[:8])[:3]
+    if v == 2:
+        return [NO(f'Race: {rc[0]} came first. {rc[1]} came next. {rc[2]} came last.'), F('Who came...', [f'first? {B(rc[0])}', f'last? {B(rc[2])}'], 2)]
+    return [NO(f'In the line: {rc[0]} is first, {rc[1]} is next, {rc[2]} is last.'), F('Who is...', [f'next? {B(rc[1])}', f'first? {B(rc[0])}'], 2)]
+
+def nm_back(r, v):
+    v %= 4
+    if v == 0: return [BX('Count back. Fill in.', ['|'.join(B(x) if i in (2, 4) else x for i, x in enumerate([str(s - j) for j in range(6)])) for s in r.sample(range(5, 11), 2)])]
+    if v == 1: return [F('Count back to zero.', [f'3, 2, 1, {B(0)}', f'5, 4, {B(3)}, 2', f'{B(10)}, 9, 8, 7', f'4, 3, {B(2)}, 1'], 2)]
+    if v == 2:
+        pool = [['How many legs does a fish have?', ['0', '2'], 0], ['Which number means none?', ['1', '0'], 1], ['3 birds fly away from 3. How many are left?', ['0', '3'], 0],
+                ['How many wheels does a boat have?', ['0', '4'], 0], ['An empty box has how many toys?', ['0', '5'], 0]]
+        return [CH('Zero. Circle.', pick(r, pool, 3))]
+    a, b = r.randint(2, 5), r.randint(3, 6)
+    return [WP('Little stories.', [f'There are {a} birds on a tree. {a} fly away. Now there are {B(0)} birds.', f'There are {b} sweets. You eat 1. Now there are {B(b-1)} sweets.'])]
+
+def nm_n15(r, v):
+    v %= 5
+    if v == 0: return [CT('Count and write the number.', [[r.randint(10, 15), s] for s in r.sample(['star', 'heart', 'circle', 'square'], 2)])]
+    if v == 1: return [BX('Write the missing numbers.', n_rows2(r, 8, 15))]
+    if v == 2: return [F('Ten and some more.', [f'10 and {n-10} more make {B(n)}.' for n in r.sample(range(11, 16), 2)], 1)]
+    if v == 3: return n_bigger(r, 8, 15)
+    return [F('Write the number that comes next.', [f'{n}, {B(n+1)}' for n in r.sample(range(9, 15), 4)], 2)]
+
+BIGP = [('elephant', 'an elephant', 0), ('ant', 'an ant', 1), ('bus', 'a bus', 0), ('mouse', 'a mouse', 1), ('spouting-whale', 'a whale', 0), ('lady-beetle', 'a ladybird', 1),
+        ('house', 'a house', 0), ('honeybee', 'a bee', 1)]
+TALLN = [('a cat', 'a giraffe'), ('a flower', 'a tree'), ('a baby', 'Abbu'), ('a chair', 'a house'), ('a cup', 'a fridge'), ('a duck', 'a camel')]
+def nm_size(r, v):
+    v %= 4
+    if v == 0: return [CP('Big or small? Circle.', pick(r, BIGP, 4), ['big', 'small'])]
+    if v == 1:
+        it = []
+        for s, t in pick(r, TALLN, 3):
+            o, i = opt2(r, t, s); it.append(['Taller:', o, i])
+        return [CH('Which is taller? Circle.', it)]
+    if v == 2:
+        it = []
+        for s, t in pick(r, TALLN, 3):
+            o, i = opt2(r, s, t); it.append(['Shorter:', o, i])
+        return [CH('Which is shorter? Circle.', it)]
+    pool = ['An elephant is {{big}}.', 'An ant is {{small}}.', 'A giraffe is {{tall}}.', 'A mouse is {{small}}.', 'A tree is {{tall}}.', 'A baby is {{short}}.']
+    return [BK(['big', 'small', 'tall', 'short']), F('Write a word from the box.', pick(r, pool, 2), 1)]
+
+SIDES = ['A triangle has {{3}} sides.', 'A square has {{4}} sides.', 'A circle has {{0}} corners.', 'A triangle has {{3}} corners.', 'A square has {{4}} corners.']
+def nm_shapes2(r, v):
+    v %= 4
+    if v == 0: return [CH('What shape is it? Circle.', chs(r, SHOBJN, 3))]
+    if v == 1: return [F('Sides and corners.', pick(r, SIDES, 2), 1)]
+    if v == 2: return [CT('Count the shapes.', [[r.randint(3, 8), s] for s in r.sample(['tri', 'circle', 'square'], 2)])]
+    return [BK(['circle', 'square', 'triangle', 'star', 'heart']), FP('Name the shape.', [list(x) for x in pick(r, SHPIC, 4)], 2)]
+
+def nm_add(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for _ in range(4):
+            a = r.randint(1, 4); b = r.randint(1, 5 - a); it.append(f'{a} + {b} = {B(a+b)}')
+        return [F('Add.', it, 2)]
+    if v == 1:
+        pool = ['cats', 'ducks', 'balls', 'stars', 'cars']
+        it = []
+        for t in pick(r, pool, 2):
+            a = r.randint(1, 3); b = r.randint(1, 3); one = t[:-1]
+            it.append(f'{a} {one if a == 1 else t} and {b} {one if b == 1 else t} make {B(a+b)} {t}.')
+        return [F('Put them together.', it, 1)]
+    if v == 2:
+        it = []
+        for _ in range(3):
+            a = r.randint(1, 4); b = r.randint(1, 5 - a); o, i = opt2(r, str(a + b), str(a + b + 1)); it.append([f'{a} + {b} =', o, i])
+        return [CH('Circle the answer.', it)]
+    n = r.choice(NAMES); a, b = r.randint(1, 3), r.randint(1, 2); c, d = r.randint(1, 3), r.randint(1, 2)
+    bl = 'balloon' if a == 1 else 'balloons'; dk = '1 duck swims' if c == 1 else f'{c} ducks swim'; mc = '1 more comes' if d == 1 else f'{d} more come'
+    return [WP('Little stories.', [f'{n} has {a} {bl}. Ammi gives {b} more. Now {n} has {B(a+b)} balloons.', f'{dk} in the pond. {mc}. Now there are {B(c+d)} ducks.'])]
+
+def nm_n20(r, v):
+    v %= 5
+    if v == 0: return [CT('Count and write the number.', [[r.randint(14, 20), s] for s in r.sample(['star', 'heart', 'circle', 'square'], 2)])]
+    if v == 1: return [BX('Write the missing numbers.', n_rows2(r, 11, 20))]
+    if v == 2: return [F('Write the number that comes next.', [f'{n}, {B(n+1)}' for n in r.sample(range(12, 20), 4)], 2)]
+    if v == 3: return n_bigger(r, 10, 20)
+    return [F('Before and after.', [f'{B(n-1)}, {n}, {B(n+1)}' for n in r.sample(range(12, 20), 4)], 2)]
+
+GN = {
+    'name': 'Nursery', 'sid': 'nursery-maths',
+    'maths': {1: ('Numbers 1 to 5', nm_n5), 2: ('Numbers 6 to 10', nm_n10), 3: ('Shapes', nm_shapes), 4: ('Numbers in order', nm_order), 5: ('Sorting and matching', nm_sort),
+              6: ('Long, short, heavy, light', nm_measure), 7: ('One more, one less', nm_more1), 8: ('Simple patterns', nm_pat), 9: ('First, next, last', nm_ord),
+              10: ('Counting back and zero', nm_back), 12: ('Numbers to 15', nm_n15), 13: ('Big and small, tall and short', nm_size),
+              14: ('Circles, squares and triangles around us', nm_shapes2), 15: ('Adding with pictures', nm_add), 16: ('Counting to 20 with objects', nm_n20)},
+    'mrev': {11: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 17: [12, 13, 14, 15, 16]},
+}
+
+# =====================================================================================
+# NURSERY ENGLISH (pencil control, letter sounds, talking and listening; a grown-up reads aloud)
+# =====================================================================================
+PENTF = [('We sit up straight to write.', 0), ('We hold the pencil with our fingers, not our fist.', 0), ('We press very, very hard.', 1),
+         ('We start at the dot and go slowly.', 0), ('We write lying on the floor.', 1), ('We keep the paper still with our other hand.', 0)]
+def en_pencil(r, v):
+    v %= 4
+    if v == 0: return [LN('Trace the lines from left to right.', pick(r, ['straight', 'slant', 'steps'], 2))]
+    if v == 1: return [LN('Trace the waves and zigzags.', pick(r, ['wave', 'zigzag', 'bumps'], 2))]
+    if v == 2: return [LN('Trace slowly. Do not lift your pencil.', pick(r, ['wave', 'bumps', 'zigzag', 'straight'], 2))]
+    return [CH('Yes or no? Circle.', tf(r, PENTF, 3), ['yes', 'no'])]
+
+SAM = [('red-apple', '{{a}}pple'), ('ant', '{{a}}nt'), ('banana', '{{b}}anana'), ('bus', '{{b}}us'), ('bear', '{{b}}ear'), ('cat', '{{c}}at'), ('cow', '{{c}}ow'),
+       ('dog', '{{d}}og'), ('duck', '{{d}}uck'), ('egg', '{{e}}gg'), ('elephant', '{{e}}lephant'), ('fish', '{{f}}ish'), ('frog', '{{f}}rog'), ('goat', '{{g}}oat'),
+       ('grapes', '{{g}}rapes'), ('hut', '{{h}}ut'), ('horse', '{{h}}orse'), ('jeans', '{{j}}eans'), ('kite', '{{k}}ite'), ('lion', '{{l}}ion'), ('lemon', '{{l}}emon'),
+       ('mango', '{{m}}ango'), ('monkey', '{{m}}onkey')]
+SNZ = [('nest-with-eggs', '{{n}}est'), ('nose', '{{n}}ose'), ('octopus', '{{o}}ctopus'), ('ox', '{{o}}x'), ('pig', '{{p}}ig'), ('parrot', '{{p}}arrot'), ('rabbit', '{{r}}abbit'),
+       ('rocket', '{{r}}ocket'), ('sun', '{{s}}un'), ('snake', '{{s}}nake'), ('tiger', '{{t}}iger'), ('tomato', '{{t}}omato'), ('umbrella', '{{u}}mbrella'),
+       ('violin', '{{v}}iolin'), ('watermelon', '{{w}}atermelon'), ('window', '{{w}}indow'), ('yellow-circle', '{{y}}ellow'), ('x-ray', '{{x}}-ray')]
+def first_letter_pairs(pool):
+    return [(img, w.replace('{{', '').replace('}}', ''), w[2]) for img, w in pool]
+def startq(r, pool, n=3):
+    fl = first_letter_pairs(pool); it = []
+    for img, word, l in pick(r, fl, n):
+        other = r.choice([x[2] for x in fl if x[2] != l]); o, i = opt2(r, l, other); it.append([f'{word} starts with', o, i])
+    return [CH('Circle the first sound.', it)]
+def en_am(r, v):
+    v %= 4
+    if v == 0: return [FP('Say the word. Write the first sound.', [list(x) for x in pick(r, SAM, 4)], 2)]
+    if v == 1: return startq(r, SAM)
+    if v == 2:
+        ls = r.sample('abcdefghklm', 2); return [TR('Trace the letters.', ls, 6)]
+    k = r.choice([('b', 'd'), ('c', 'g'), ('m', 'l'), ('a', 'e')])
+    pool = [(img, w.replace('{{', '').replace('}}', ''), 0 if w[2] == k[0] else 1) for img, w in SAM if w[2] in k]
+    return [CP(f'Does it start with {k[0]} or {k[1]}? Circle.', pick(r, pool, 4), list(k))]
+
+def en_nz(r, v):
+    v %= 4
+    if v == 0: return [FP('Say the word. Write the first sound.', [list(x) for x in pick(r, SNZ, 4)], 2)]
+    if v == 1: return startq(r, SNZ)
+    if v == 2:
+        ls = r.sample('nprstuvwy', 2); return [TR('Trace the letters.', ls, 6)]
+    k = r.choice([('s', 't'), ('p', 'r'), ('n', 'w'), ('o', 'u')])
+    pool = [(img, w.replace('{{', '').replace('}}', ''), 0 if w[2] == k[0] else 1) for img, w in SNZ if w[2] in k]
+    return [CP(f'Does it start with {k[0]} or {k[1]}? Circle.', pick(r, pool, 4), list(k))]
+
+POSN = [('Fish swim ... the water.', 'in', 'on'), ('The cat hides ... the bed.', 'under', 'on'), ('The cup is ... the table.', 'on', 'under'),
+        ('The pencils are ... the box.', 'in', 'on'), ('We wear a hat ... our head.', 'on', 'in'), ('The ball rolls ... the chair.', 'under', 'in')]
+MAGIC = [('Ammi gives you a sweet. You say ...', 'thank you', 'go away'), ('You want some water. You say ...', 'please', 'no'),
+         ('You bump into a friend. You say ...', 'sorry', 'yes'), ('You meet Nani in the morning. You say ...', 'good morning', 'good night'),
+         ('Your friend gives you a crayon. You say ...', 'thank you', 'sorry'), ('You go to bed. You say ...', 'good night', 'hello')]
+def en_talk(r, v):
+    v %= 4
+    if v == 0: return [CH('In, on or under? Circle.', chs(r, POSN, 3))]
+    if v == 1: return [CH('Magic words. Circle.', chs(r, MAGIC, 3))]
+    if v == 2: return [CP('Big or small? Circle.', pick(r, BIGP, 4), ['big', 'small'])]
+    it = []
+    for a, b in pick(r, [('an ant', 'an elephant'), ('a cat', 'a horse'), ('a mouse', 'a cow'), ('a bee', 'a bus'), ('a duck', 'a camel')], 3):
+        o, i = opt2(r, b, a); it.append(['Bigger:', o, i])
+    return [CH('Which is bigger? Circle.', it)]
+
+SATP = [('sun', '{{s}}un'), ('snake', '{{s}}nake'), ('star', '{{s}}tar'), ('socks', '{{s}}ocks'), ('ant', '{{a}}nt'), ('red-apple', '{{a}}pple'), ('tiger', '{{t}}iger'),
+        ('tomato', '{{t}}omato'), ('turtle', '{{t}}urtle'), ('pig', '{{p}}ig'), ('pencil', '{{p}}encil'), ('parrot', '{{p}}arrot'), ('penguin', '{{p}}enguin')]
+def en_satp(r, v):
+    v %= 4
+    if v == 0: return [FP('Write s, a, t or p.', [list(x) for x in pick(r, SATP, 4)], 2)]
+    if v == 1:
+        k = r.choice([('s', 't'), ('a', 'p'), ('s', 'p'), ('t', 'p')])
+        pool = [(img, w.replace('{{', '').replace('}}', ''), 0 if w[2] == k[0] else 1) for img, w in SATP if w[2] in k]
+        return [CP(f'Does it start with {k[0]} or {k[1]}? Circle.', pick(r, pool, 4), list(k))]
+    if v == 2: return [F('Say the sounds. Write the word.', [f'{w} → {B(w.replace("-", ""))}' for w in pick(r, ['s-a-t', 'p-a-t', 't-a-p', 'a-t'], 4)], 2)]
+    return [TR('Trace the letters.', r.sample('satp', 2), 6)]
+
+RHYQ = [('Twinkle, twinkle, little ...', 'star', 'moon'), ('Humpty Dumpty sat on a ...', 'wall', 'bed'), ('Jack and Jill went up the ...', 'hill', 'tree'),
+        ('Baa, baa, black sheep, have you any ...', 'wool', 'milk'), ('Hickory, dickory, dock, the mouse ran up the ...', 'clock', 'tree'),
+        ('Jack and Jill went to fetch a pail of ...', 'water', 'milk')]
+RHYYNN = [('cat, hat', 0), ('sun, fun', 0), ('pig, dog', 1), ('hen, ten', 0), ('bed, cup', 1), ('star, car', 0), ('fish, ball', 1), ('wall, ball', 0), ('hill, bus', 1)]
+RHYMA = [('cat', 'hat'), ('sun', 'bun'), ('star', 'car'), ('hill', 'mill'), ('wall', 'ball'), ('dock', 'clock'), ('bee', 'tree')]
+def en_rhymes(r, v):
+    v %= 4
+    if v == 0: return [CH('Finish the rhyme. Circle.', chs(r, RHYQ, 3))]
+    if v == 1: return [CH('Do they rhyme? Circle.', tf(r, RHYYNN, 4), ['yes', 'no'])]
+    if v == 2:
+        p = pick(r, RHYMA, 3); return [MA('Match the rhyming words.', [a for a, b in p], [b for a, b in p])]
+    it = []
+    for a, b, c in pick(r, RHYK, 3):
+        o, i = opt2(r, b, c); it.append([f'{a} rhymes with', o, i])
+    return [CH('Circle the rhyming word.', it)]
+
+NSTO = [
+    ('The Red Ball', 'Ali has a red ball. He throws it up high. The ball lands in a tree. Abbu gets it down.', [('The ball is red.', 0), ('The ball lands in a pond.', 1), ('Abbu gets the ball.', 0)], ('What colour is the ball?', 'red', 'blue')),
+    ('Little Duck', 'A little duck goes to the pond. She swims and swims. She sees a fish. Quack, quack!', [('The duck goes to the pond.', 0), ('The duck sees a cat.', 1), ('The duck can swim.', 0)], ('Where does the duck go?', 'the pond', 'the shop')),
+    ('Bath Time', 'Sara has a bath. The water is warm. She plays with bubbles. Then Ammi dries her with a towel.', [('The water is cold.', 1), ('Sara plays with bubbles.', 0), ('Ammi dries Sara.', 0)], ('What does Sara play with?', 'bubbles', 'a kite')),
+    ('My Cat Mano', 'Mano is my cat. She is white and soft. She drinks milk. She sleeps in a basket.', [('Mano is a cat.', 0), ('Mano is black.', 1), ('Mano drinks milk.', 0)], ('Where does Mano sleep?', 'in a basket', 'in a tree')),
+    ('Rain', 'Drip, drop! It is raining. Bilal puts on his boots. He jumps in a puddle. Splash!', [('It is raining.', 0), ('Bilal puts on his boots.', 0), ('Bilal stays in bed.', 1)], ('What does Bilal jump in?', 'a puddle', 'a box')),
+    ('The Picnic', 'We go to the park. We sit on a big mat. We eat sandwiches and mangoes. A bird comes to say hello.', [('We go to the park.', 0), ('We sit on a chair.', 1), ('We eat mangoes.', 0)], ('Who comes to say hello?', 'a bird', 'a lion')),
+]
+def en_listen(r, v, k=None):
+    t, txt, yn, (q, a, b) = NSTO[(v if k is None else k) % len(NSTO)]
+    o, i = opt2(r, a, b)
+    return [PA(f'<b>{t}</b><br>{txt}'), CH('Listen. Yes or no? Circle.', [list(x) for x in yn[:2]], ['yes', 'no']), CH('Circle the answer.', [[q, o, i], [yn[2][0], ['yes', 'no'], yn[2][1]]])]
+en_listen.reads = len(NSTO)
+
+SKY = [('In the sky I see the ...', 'sun', 'shoe'), ('At night I see the ...', 'moon', 'mango'), ('Birds fly in the ...', 'sky', 'cup'), ('A plane flies in the ...', 'sky', 'sea'),
+       ('Fish live in the ...', 'water', 'tree'), ('We sleep in a ...', 'bed', 'bag')]
+FRUITP = [('banana', 'a banana', 0), ('automobile', 'a car', 1), ('grapes', 'grapes', 0), ('red-apple', 'an apple', 0), ('chair', 'a chair', 1), ('mango', 'a mango', 0),
+          ('watermelon', 'a watermelon', 0), ('bus', 'a bus', 1), ('cherries', 'cherries', 0), ('kite', 'a kite', 1)]
+FAMQ = [("Ammi's mother is ...", 'Nani', 'Abbu'), ("Abbu's mother is ...", 'Dadi', 'Nana'), ('Your father is ...', 'Abbu', 'Ammi'), ('Your mother is ...', 'Ammi', 'Dada'),
+        ("Abbu's father is ...", 'Dada', 'Nani')]
+SEEP = [('cat', 'I see a {{cat}}.'), ('dog', 'I see a {{dog}}.'), ('sun', 'I see the {{sun}}.'), ('bus', 'I see a {{bus}}.'), ('kite', 'I see a {{kite}}.'), ('fish', 'I see a {{fish}}.')]
+def en_tell(r, v):
+    v %= 4
+    if v == 0: return [CH('Circle the word.', chs(r, SKY, 3))]
+    if v == 1: return [CP('Fruit or not a fruit? Circle.', pick(r, FRUITP, 4), ['fruit', 'not a fruit'])]
+    if v == 2: return [CH('My family. Circle.', chs(r, FAMQ, 3))]
+    s = pick(r, SEEP, 4); return [BK(shuf(r, [re.search(r'\{\{(.*?)\}\}', w).group(1) for _, w in s])), FP('Look and tell. Write the word.', [list(x) for x in s], 2)]
+
+ACTP = [('person-running', 'I can {{run}}.'), ('person-walking', 'I can {{walk}}.'), ('clapping-hands', 'I can {{clap}}.'), ('sleeping-face', 'I can {{sleep}}.'),
+        ('writing-hand', 'I can {{write}}.'), ('waving-hand', 'I can {{wave}}.')]
+ACTQ = [('What does a fish do?', 'swim', 'fly'), ('What does a bird do?', 'fly', 'swim'), ('What do we do with a ball?', 'kick', 'eat'), ('What do we do with a book?', 'read', 'drink'),
+        ('What does a frog do?', 'hop', 'read'), ('What do we do with a toothbrush?', 'brush', 'kick'), ('What does a dog do?', 'bark', 'sing')]
+ACTTF = [('A fish can swim.', 0), ('A cat can fly.', 1), ('A bird can fly.', 0), ('A frog can hop.', 0), ('A cow can read.', 1), ('A baby can clap.', 0), ('A chair can run.', 1)]
+def en_action(r, v):
+    v %= 4
+    if v == 0:
+        s = pick(r, ACTP, 4); return [BK(shuf(r, [re.search(r'\{\{(.*?)\}\}', w).group(1) for _, w in s])), FP('Write the action word.', [list(x) for x in s], 2)]
+    if v == 1: return [CH('Circle the action word.', chs(r, ACTQ, 3))]
+    if v == 2: return [CH('Yes or no? Circle.', tf(r, ACTTF, 4), ['yes', 'no'])]
+    return [F('Do it, then write it.', pick(r, ['Clap your hands. I {{clap}}.', 'Jump up high. I {{jump}}.', 'Wave hello. I {{wave}}.', 'Hop on one leg. I {{hop}}.'], 2), 1)]
+
+def snd_topic(pool, letters, pairs):
+    def f(r, v):
+        v %= 4
+        if v == 0: return [FP(f'Write {", ".join(letters[:-1])} or {letters[-1]}.', [list(x) for x in pick(r, pool, 4)], 2)]
+        if v == 1:
+            k = r.choice(pairs)
+            pl = [(img, w.replace('{{', '').replace('}}', ''), 0 if w[2] == k[0] else 1) for img, w in pool if w.startswith('{{') and w[2] in k]
+            return [CP(f'Does it start with {k[0]} or {k[1]}? Circle.', pick(r, pl, 4), list(k))]
+        if v == 2: return startq(r, [x for x in pool if x[1].startswith('{{')])
+        return [TR('Trace the letters.', r.sample(letters, 2), 6)]
+    return f
+CMDG = [('cat', '{{c}}at'), ('cow', '{{c}}ow'), ('carrot', '{{c}}arrot'), ('mango', '{{m}}ango'), ('monkey', '{{m}}onkey'), ('mouse', '{{m}}ouse'), ('dog', '{{d}}og'),
+        ('duck', '{{d}}uck'), ('drum', '{{d}}rum'), ('goat', '{{g}}oat'), ('grapes', '{{g}}rapes'), ('guitar', '{{g}}uitar')]
+OGUL = [('octopus', '{{o}}ctopus'), ('ox', '{{o}}x'), ('goat', '{{g}}oat'), ('grapes', '{{g}}rapes'), ('girl', '{{g}}irl'), ('umbrella', '{{u}}mbrella'), ('up-arrow', '{{u}}p'),
+        ('lion', '{{l}}ion'), ('lemon', '{{l}}emon'), ('leaf-fluttering-in-wind', '{{l}}eaf'), ('lizard', '{{l}}izard')]
+FBEH = [('fish', '{{f}}ish'), ('frog', '{{f}}rog'), ('fox', '{{f}}ox'), ('feather', '{{f}}eather'), ('banana', '{{b}}anana'), ('bus', '{{b}}us'), ('bed', '{{b}}ed'),
+        ('bear', '{{b}}ear'), ('egg', '{{e}}gg'), ('elephant', '{{e}}lephant'), ('hut', '{{h}}ut'), ('horse', '{{h}}orse'), ('house', '{{h}}ouse')]
+en_cmdg = snd_topic(CMDG, ['c', 'm', 'd', 'g'], [('c', 'm'), ('d', 'g'), ('c', 'g'), ('m', 'd')])
+_ogul = snd_topic(OGUL, ['o', 'g', 'u', 'l'], [('o', 'u'), ('g', 'l'), ('l', 'o'), ('u', 'g')])
+_fbeh = snd_topic(FBEH, ['f', 'b', 'e', 'h'], [('f', 'b'), ('e', 'h'), ('b', 'h'), ('f', 'e')])
+MIDO = [('dog', 'o', 'u'), ('sun', 'u', 'o'), ('mug', 'u', 'o'), ('log', 'o', 'u'), ('hot', 'o', 'u'), ('cup', 'u', 'o'), ('pot', 'o', 'u'), ('bus', 'u', 'o')]
+def en_ogul(r, v):
+    if v % 5 == 4: return [CH('Which sound is in the middle? Circle.', chs(r, MIDO, 3))]
+    return _ogul(r, v)
+BDQ = [('bed', 'b', 'd'), ('dog', 'd', 'b'), ('bus', 'b', 'd'), ('duck', 'd', 'b'), ('ball', 'b', 'd'), ('doll', 'd', 'b'), ('bat', 'b', 'd'), ('drum', 'd', 'b')]
+def en_fbeh(r, v):
+    if v % 5 == 4: return [CH('b or d? Circle the first sound.', chs(r, BDQ, 3))]
+    return _fbeh(r, v)
+
+CAPL = 'abdefghmnrt'
+def en_caps(r, v):
+    v %= 4
+    if v == 0: return [F('Write the big letter.', [f'{c} → {B(c.upper())}' for c in r.sample(CAPL, 6)], 3)]
+    if v == 1: return [F('Write the small letter.', [f'{c.upper()} → {B(c)}' for c in r.sample(CAPL, 6)], 3)]
+    if v == 2:
+        ls = r.sample(CAPL, 3); return [MA('Match the big letter to the small letter.', [c.upper() for c in ls], ls)]
+    it = []
+    for c in r.sample(CAPL, 3):
+        o, i = opt2(r, c.upper(), c); it.append([f'Big {c.upper()}:', o, i])
+    return [CH('Circle the big letter.', it)]
+
+LAB = [('cat', '{{cat}}'), ('dog', '{{dog}}'), ('sun', '{{sun}}'), ('bus', '{{bus}}'), ('pig', '{{pig}}'), ('bed', '{{bed}}'), ('egg', '{{egg}}'), ('fox', '{{fox}}'),
+       ('hut', '{{hut}}'), ('cow', '{{cow}}'), ('ant', '{{ant}}'), ('ox', '{{ox}}')]
+LABQ = [('A cat says ...', 'meow', 'moo'), ('A cow says ...', 'moo', 'quack'), ('A dog says ...', 'woof', 'meow'), ('A duck says ...', 'quack', 'woof'), ('A hen says ...', 'cluck', 'moo')]
+SAMEW = [('cat', 'cat', 'cot'), ('dog', 'dog', 'dig'), ('sun', 'sun', 'son'), ('bed', 'bed', 'bad'), ('pig', 'pig', 'peg'), ('bus', 'bus', 'bun')]
+def en_labels(r, v):
+    v %= 4
+    if v == 0:
+        s = pick(r, LAB, 4); return [BK(shuf(r, [w[2:-2] for _, w in s])), FP('Label the picture. Write the word.', [list(x) for x in s], 2)]
+    if v == 1:
+        it = []
+        for w, a, b in pick(r, SAMEW, 3):
+            o, i = opt2(r, a, b); it.append([f'Find the word {w}:', o, i])
+        return [CH('Circle the same word.', it)]
+    if v == 2: return [CH('Animal sounds. Circle.', chs(r, LABQ, 3))]
+    return [startq(r, SAMP_ALL, 3)[0]]
+
+N_WRHY = ['Cold wind blows, wiggle your {{toes}}.', 'Hot tea in a cup, drink it all {{up}}.', 'Snow on the hill, sit very {{still}}.',
+        'Warm socks on my feet, a wool hat on my {{head}}.', 'The night is long, sing a winter {{song}}.', 'Rain on the street, cold little {{feet}}.']
+WCLO = [('On a cold day I wear a ...', 'coat', 'swimsuit'), ('On my hands I wear ...', 'gloves', 'shoes'), ('Round my neck I wear a ...', 'scarf', 'belt'),
+        ('On a cold night I drink ...', 'hot milk', 'ice water'), ('In winter the air is ...', 'cold', 'hot'), ('Snow is ...', 'white', 'red')]
+WRYN = [('snow, go', 0), ('cold, old', 0), ('coat, boat', 0), ('hat, cup', 1), ('feet, street', 0), ('wind, sock', 1), ('tea, me', 0), ('hill, bed', 1)]
+def en_wrhyme(r, v):
+    v %= 4
+    if v == 0:
+        s = pick(r, N_WRHY, 2); return [BK(shuf(r, [re.search(r'\{\{(.*?)\}\}', x).group(1) for x in s])), F('Finish the winter rhyme with a word from the box.', s, 1)]
+    if v == 1: return [CH('Winter. Circle.', chs(r, WCLO, 3))]
+    if v == 2: return [CH('Do they rhyme? Circle.', tf(r, WRYN, 4), ['yes', 'no'])]
+    p = pick(r, [('snow', 'go'), ('coat', 'boat'), ('cold', 'old'), ('hat', 'cat'), ('tea', 'bee')], 3)
+    return [MA('Match the rhyming words.', [a for a, b in p], [b for a, b in p])]
+
+SAMP_ALL = SAM + SNZ
+GN['english'] = {1: ('Pencil control', en_pencil), 2: ('Letter sounds a to m', en_am), 3: ('Letter sounds n to z', en_nz), 4: ('Talking words', en_talk),
+                 5: ('First sounds s, a, t, p', en_satp), 6: ('Nursery rhymes', en_rhymes), 7: ('Listen and answer', en_listen), 8: ('Draw and tell', en_tell),
+                 9: ('Action words', en_action), 10: ('Sounds c, m, d, g', en_cmdg), 12: ('Sounds o, g, u, l', en_ogul), 13: ('Sounds f, b, e, h', en_fbeh),
+                 14: ('Big and small letters', en_caps), 15: ('Picture words and labels', en_labels), 16: ('Rhymes and songs about winter', en_wrhyme)}
+GN['erev'] = {11: [1, 2, 3, 4, 5, 6, 8, 9, 10], 17: [12, 13, 14, 15, 16]}
+GN['bonus'] = {(2, 3), (3, 1), (9, 3), (14, 0)}
+GN['bonus_txt'] = 'Bonus: tell a grown-up one thing you learned today. The grown-up writes it here.'
+GN['budget'] = 620
+GN['hard'] = 740
+
+IMGS_USED = [x[0] for pool in (SHPIC, ANFO, HLPIC, BIGP, SAM, SNZ, SATP, FRUITP, SEEP, ACTP, CMDG, OGUL, FBEH, LAB) for x in pool]
+
+
 def heading(n, label, blocks):
     """put the question number and a short label on the first block that has a heading"""
     out = []; done = False
@@ -2426,6 +2888,8 @@ def est(b):
     if k == 'CL': return h + 175
     if k == 'SO': return h + 140
     if k == 'BK': return 56
+    if k == 'TR': return h + 100 * len(b[2])
+    if k == 'LN': return h + 84 * len(b[2])
     if k == 'PA': return 80 + 34 * (len(b[1]) // 60 + 1)
     return h + 50
 
@@ -2487,9 +2951,16 @@ def week_pages(G, w):
         blocks = []
         for n, (lab, bl) in enumerate(qs, 1): blocks += heading(n, lab, bl)
         blocks = fit(blocks, G.get('budget', 680))
+        if G.get('hard'):  # Nursery: counting, tracing and box rows cannot be trimmed by fit(), so drop a row from the tallest one
+            blocks = [list(b) for b in blocks]
+            while sum(est(tuple(b)) for b in blocks) > G['hard']:
+                cand = [b for b in blocks if b[0] in ('LN', 'TR', 'BX') and len(b[2]) > 1]
+                if not cand: break
+                b = max(cand, key=lambda b: est(tuple(b))); b[2] = b[2][:-1]
+            blocks = [tuple(b) for b in blocks]
         EST[(G['sid'], w, d)] = sum(est(b) for b in blocks)
         if (w, d) in G.get('bonus', ()):  # pages the fill check found a little short (render_sheets.py fill)
-            blocks.append(WR('Bonus: make up your own sum for a grown-up to solve.' if d % 2 else 'Bonus: write a sentence with a word from today.', ['________________________________________________']))
+            blocks.append(WR(G.get('bonus_txt') or ('Bonus: make up your own sum for a grown-up to solve.' if d % 2 else 'Bonus: write a sentence with a word from today.'), ['________________________________________________']))
         blocks.append(NO('<b>My score</b>: ______ / 5 questions all right &nbsp; ★★★ for all 5!'))
         title = f'5-a-day Week {w}: {day}'
         instr = 'Five quick questions. Do one at a time, then a grown-up checks with the answer key.'
@@ -2508,7 +2979,7 @@ def grade_js(G):
 if __name__ == '__main__':
     parts = ['/* 5-a-day morning sheets (term plan Q1): one pack per grade per week, weeks 1 to 17. Generated by source/tools/gen_daily.py.\n'
              '   Pages are added after every DEPTH page (data.js), at the very end of the subject. */']
-    for G in (G1, G2, G3, GK):
+    for G in (G1, G2, G3, GK, GN):
         parts.append(grade_js(G))
     open(OUT, 'w').write('\n'.join(parts) + '\n')
     print('wrote', OUT)

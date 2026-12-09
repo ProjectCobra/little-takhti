@@ -3,7 +3,7 @@
 # five quick questions a day from that week's Maths and English topics, plus one "remember" question.
 # Run: python3 source/tools/gen_daily.py   (deterministic: same output every time)
 # Grades are added one batch at a time: add a GRADE entry below with its week plan and generators.
-import json, os, random
+import re, json, os, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', 'src', 'daily.js')
@@ -1270,6 +1270,697 @@ G2 = {
     'bonus': {(1, 4), (10, 1), (10, 4), (11, 0), (14, 4), (15, 1), (15, 3)},
 }
 
+# =====================================================================================
+# GRADE 3 MATHS (tables to 10, numbers to 10,000, fractions, bar models, measures, data, time, money)
+# =====================================================================================
+def tf(r, pool, n=4):
+    return [list(x) for x in pick(r, pool, n)]
+
+def m3_muldiv(r, v):
+    v %= 6
+    if v == 0:
+        def f(): t, n = r.choice([3, 4, 6, 8]), r.randint(2, 12); return f'{n} × {t} = {B(n*t)}'
+        return [F('Multiply.', U(4, f), 2)]
+    if v == 1:
+        def f(): t, n = r.choice([3, 4, 6, 8]), r.randint(2, 12); return f'{n*t} ÷ {t} = {B(n)}'
+        return [F('Divide.', U(4, f), 2)]
+    if v == 2:
+        it = []
+        for _ in range(2):
+            k = r.choice([3, 4, 6, 8]); n = r.randint(3, 9); t = r.choice(['marbles', 'stickers', 'biscuits', 'pencils', 'cards'])
+            it.append(f'{n*k} {t} are shared equally among {k} children. Each child gets {B(n)}.')
+        return [F('Share equally.', it, 1)]
+    if v == 3:
+        a, b = r.randint(4, 9), r.randint(3, 9)
+        pool = [f'A box holds 6 eggs. {a} boxes hold {B(6*a)} eggs.', f'A spider has 8 legs. {b} spiders have {B(8*b)} legs.',
+                f'32 children sit in rows of 4. There are {B(8)} rows.', f'A pack has 3 juice boxes. {a} packs have {B(3*a)} juice boxes.',
+                f'Rs {8*b} is shared equally by 8 friends. Each friend gets Rs {B(b)}.']
+        return [WP('Word problems.', pick(r, pool, 2))]
+    if v == 4:
+        def f(): t, n = r.choice([3, 4, 6, 8]), r.randint(2, 12); return f'{t} × {B(n)} = {n*t}'
+        return [F('Write the missing number.', U(4, f), 2)]
+    def f():
+        t, n = r.choice([3, 4, 6, 8]), r.randint(3, 12); ans = t * n; sh = r.choice([ans, ans + t, ans - 2])
+        return [f'{n} × {t} = {sh}', ['right', 'wrong'], 0 if sh == ans else 1]
+    return [CH('Right or wrong? Circle.', U(3, f))]
+
+def m3_frac(r, v):
+    v %= 6
+    if v == 0:
+        def f():
+            fr = r.choice(['1/2', '1/3', '1/4', '1/5', '1/10']); d = int(fr[2:]); k = r.randint(2, 9); return f'{fr} of {d*k} = {B(k)}'
+        return [F('Find the fraction of the number.', U(4, f), 2)]
+    if v == 1:
+        def f():
+            d = r.choice([3, 4, 5]); m = r.randint(2, d - 1); k = r.randint(2, 6); return f'{m}/{d} of {d*k} = {B(m*k)}'
+        return [F('Find the fraction. Divide, then multiply.', U(4, f), 2)]
+    if v == 2:
+        it = []
+        for _ in range(3):
+            a, b = r.sample([2, 3, 4, 5, 6, 8, 10], 2)
+            o, i = opt2(r, f'1/{min(a,b)}', f'1/{max(a,b)}'); it.append(['', o, i])
+        return [CH('Which fraction is bigger? Circle.', it)]
+    if v == 3:
+        pool = [('1/2 is bigger than 1/4.', 0), ('1/3 is bigger than 1/2.', 1), ('3/4 is more than 1/2.', 0), ('2/4 is the same as 1/2.', 0),
+                ('1/5 of 20 is 5.', 1), ('A whole cut into 3 equal parts gives thirds.', 0), ('1/10 is bigger than 1/8.', 1), ('4 quarters make 1 whole.', 0)]
+        return [CH('True or false? Circle.', tf(r, pool), ['True', 'False'])]
+    if v == 4:
+        a, b = r.randint(2, 6), r.randint(2, 5); n = r.choice(NAMES)
+        return [WP('Fraction stories.', [f'There are {4*a} children in a class. 1/4 of them wear glasses. {B(a)} children wear glasses.',
+                                          f'{n} has {3*b} sweets and eats 2/3 of them. {n} eats {B(2*b)} sweets.'])]
+    it = []
+    for _ in range(3):
+        d = r.choice([3, 4, 5, 6, 8]); m = r.randint(1, d - 1); t = r.choice(['pizza', 'cake', 'chocolate bar', 'pie'])
+        wrong = f'{d-m}/{d}' if d - m != m else f'{m}/{d+1}'
+        o, i = opt2(r, f'{m}/{d}', wrong); it.append([f'A {t} has {d} equal parts. {m} are eaten.', o, i])
+    return [CH('What fraction is eaten? Circle.', it)]
+
+def m3_bar(r, v):
+    v %= 5
+    if v == 0:
+        it = []
+        for _ in range(3):
+            a, b = r.randint(120, 480), r.randint(110, 450); it.append(f'Whole {B(a+b)} | part {a} | part {b}')
+        return [F('Part-whole bar model. Find the whole.', it, 1)]
+    if v == 1:
+        it = []
+        for _ in range(3):
+            a, b = r.randint(110, 450), r.randint(120, 400); it.append(f'Whole {a+b} | part {a} | part {B(b)}')
+        return [F('Part-whole bar model. Find the missing part.', it, 1)]
+    if v == 2:
+        n1, n2 = r.sample(NAMES, 2); a = r.randint(120, 300); d = r.randint(25, 90)
+        return [WP('Comparison bar models.', [f'{n1} has {a} stamps. {n2} has {d} more. {n2} has {B(a+d)} stamps.',
+                                               f'A red ribbon is {a} cm. A blue ribbon is {d} cm shorter. The blue ribbon is {B(a-d)} cm.'])]
+    if v == 3:
+        a, b, c = r.randint(150, 350), r.randint(60, 140), r.randint(40, 90); p = r.randint(4, 9) * 10; k = r.randint(3, 6)
+        return [WP('Two-step problems. Draw a bar model.', [f'A shop has {a} eggs. It sells {b} in the morning and {c} in the afternoon. {B(a-b-c)} eggs are left.',
+                                                              f'{k} books cost Rs {p} each. Pay with Rs 500. The change is Rs {B(500-k*p)}.'])]
+    it = []
+    for _ in range(3):
+        a, b = r.randint(150, 450), r.randint(50, 150); o, i = opt2(r, f'{a} + {b}', f'{a} − {b}')
+        it.append([f'{a} sweets and {b} more. How many in all?', o, i] if r.random() < .5 else [f'{a} sweets, {b} are eaten. How many left?', o, 1 - i])
+    return [CH('Which number sentence matches? Circle.', it)]
+
+def m3_measure(r, v):
+    v %= 5
+    if v == 0:
+        pool = ['1 km = {{1000}} m', '1 m = {{100}} cm', '1 cm = {{10}} mm', '3 m = {{300}} cm', '2 km = {{2000}} m', '5 cm = {{50}} mm',
+                '1 kg = {{1000}} g', '4 kg = {{4000}} g', '1 l = {{1000}} ml', '3 l = {{3000}} ml', '1/2 km = {{500}} m', '1/2 l = {{500}} ml']
+        return [F('Change the units.', pick(r, pool, 4), 2)]
+    if v == 1:
+        pool = [('the distance from Lahore to Karachi', 'km', 'm'), ('the length of an ant', 'mm', 'm'), ('the height of a door', 'm', 'km'),
+                ('the mass of a watermelon', 'kg', 'g'), ('the mass of a coin', 'g', 'kg'), ('the water in a bathtub', 'l', 'ml'),
+                ('a spoon of medicine', 'ml', 'l'), ('the length of a pencil', 'cm', 'km')]
+        it = []
+        for t, a, b in pick(r, pool, 4):
+            o, i = opt2(r, a, b); it.append([t, o, i])
+        return [CH('Which unit would you use? Circle.', it)]
+    if v == 2:
+        it = []
+        while len(it) < 3:
+            a, b = r.randint(1, 4), r.choice([750, 1250, 1500, 2500, 3200, 900, 4500])
+            if 1000 * a == b: continue
+            u = r.choice([('kg', 'g'), ('l', 'ml'), ('km', 'm')])
+            o, i = opt2(r, f'{a} {u[0]}', f'{b} {u[1]}'); it.append(['', o, i if 1000 * a > b else 1 - i])
+        return [CH('Which is more? Circle.', it)]
+    if v == 3:
+        a, b = r.randint(2, 4), r.choice([250, 350, 450, 600]); c, d = r.randint(120, 180), r.randint(25, 60)
+        return [WP('Measurement problems.', [f'A jug holds {a} l. {b} ml is poured out. {B(a*1000-b)} ml is left.',
+                                              f'Sara is {c} cm tall. Her brother is {d} cm shorter. He is {B(c-d)} cm tall.'])]
+    it = []
+    for _ in range(4):
+        m, c = r.randint(1, 5), r.randint(5, 95); it.append(f'{m} m {c} cm = {B(100*m+c)} cm')
+    return [F('Metres and centimetres.', it, 2)]
+
+def m3_data(r, v):
+    v %= 5
+    if v == 0:
+        k = r.choice([2, 4, 5, 10]); a, b, c = r.sample(range(2, 7), 3)
+        return [F(f'Each ★ stands for {k} books read. Class A {"★"*a}, Class B {"★"*b}, Class C {"★"*c}.',
+                  [f'Class A: {B(k*a)}', f'Class B: {B(k*b)}', f'Class C: {B(k*c)}', f'Total: {B(k*(a+b+c))}'], 2)]
+    if v == 1:
+        def f(): g, x = r.randint(1, 6), r.randint(0, 4); return f'{g} groups of 5 tally marks and {x} more = {B(5*g+x)}'
+        return [F('Read the tally marks.', U(2, f), 1)]
+    if v == 2:
+        d = dict(zip(['cricket', 'football', 'hockey', 'squash'], [r.randint(2, 9) * 5 for _ in range(4)]))
+        top = max(d, key=d.get); txt = ', '.join(f'{k} {n}' for k, n in d.items()); s = sorted(d.values())
+        return [F(f'Bar graph: favourite sports. {txt}.', [f'The most popular sport is {B(top)}.', f'Difference between the tallest and shortest bars: {B(s[-1]-s[0])}'], 1)]
+    if v == 3:
+        pool = [('A tally of 5 is drawn as 4 lines and 1 across.', 0), ('A pictograph uses pictures to show data.', 0), ('The tallest bar shows the smallest number.', 1),
+                ('A key tells you what each picture stands for.', 0), ('Bar graphs need a scale on the side.', 0), ('Tally marks are grouped in tens.', 1)]
+        return [CH('True or false? Circle.', tf(r, pool), ['True', 'False'])]
+    a, b, c = [r.randint(3, 12) for _ in range(3)]
+    return [WP(f'Pets in Class 3: cats {a}, birds {b}, fish {c}.', [f'How many pets altogether? {B(a+b+c)}', f'How many more cats than fish? {B(a-c)}' if a >= c else f'How many more fish than cats? {B(c-a)}'])]
+
+def m3_angle(r, v):
+    v %= 5
+    if v == 0:
+        it = []
+        for _ in range(2):
+            a, b = r.randint(4, 15), r.randint(3, 12)
+            it.append(f'A rectangle {a} cm long and {b} cm wide has a perimeter of {B(2*(a+b))} cm.')
+        return [F('Find the perimeter.', it, 1)]
+    if v == 1:
+        def f(): s = r.randint(3, 12); n, k = r.choice([('square', 4), ('equilateral triangle', 3)]); return f'A {n} with sides of {s} cm: {B(k*s)} cm'
+        return [F('Perimeter of regular shapes.', U(2, f), 1)]
+    if v == 2:
+        pool = [('the corner of a book', 'a right angle', 'not a right angle'), ('the hands at 3 o\'clock', 'a right angle', 'not a right angle'),
+                ('the hands at 2 o\'clock', 'smaller than a right angle', 'bigger than a right angle'), ('the hands at 5 o\'clock', 'bigger than a right angle', 'smaller than a right angle'),
+                ('the corner of a door', 'a right angle', 'not a right angle'), ('the hands at 1 o\'clock', 'smaller than a right angle', 'bigger than a right angle')]
+        it = []
+        for t, a, b in pick(r, pool, 3):
+            o, i = opt2(r, a, b); it.append([t, o, i])
+        return [CH('What kind of angle? Circle.', it)]
+    if v == 3:
+        pool = [('Railway tracks are parallel lines.', 0), ('Parallel lines meet at a point.', 1), ('Perpendicular lines meet at a right angle.', 0),
+                ('A square has 4 right angles.', 0), ('A triangle can have 2 right angles.', 1), ('Perimeter is the distance around a shape.', 0),
+                ('A rectangle has 2 pairs of parallel sides.', 0), ('A right angle is half a turn.', 1)]
+        return [CH('True or false? Circle.', tf(r, pool), ['True', 'False'])]
+    a, b = r.randint(10, 30), r.randint(5, 20); s = r.randint(5, 15)
+    return [WP('Perimeter problems.', [f'A garden is {a} m long and {b} m wide. A fence goes all the way round. The fence is {B(2*(a+b))} m long.',
+                                       f'A square tile has sides of {s} cm. Its perimeter is {B(4*s)} cm.'])]
+
+def words4(n):
+    th, rest = n // 1000, n % 1000; out = []
+    if th: out.append(NW[th] + ' thousand')
+    if rest:
+        w = words(rest)
+        if th and rest < 100: w = 'and ' + w
+        out.append(w)
+    return ' '.join(out)
+
+def m3_pv(r, v):
+    v %= 6
+    if v == 0:
+        ns = r.sample(range(1001, 9999), 2)
+        return [F('Thousands, hundreds, tens and ones.', [f'{n} = {B(n//1000)} th, {B(n//100%10)} h, {B(n//10%10)} t, {B(n%10)} o' for n in ns], 1)]
+    if v == 1:
+        ns = r.sample(range(1001, 9999), 4)
+        return [F('Write the number.', [f'{n//1000*1000} + {n//100%10*100} + {n//10%10*10} + {n%10} = {B(n)}' for n in ns], 1)]
+    if v == 2:
+        ns = r.sample(range(1100, 9999), 2)
+        return [F('Write the number in figures.', [f'{words4(n)} = {B(n)}' for n in ns], 1)]
+    if v == 3:
+        it = []
+        for _ in range(6):
+            a = r.randint(1000, 9999); b = a + r.choice([-1, 1]) * r.choice([1, 10, 100, 1000, 90, 900])
+            if b < 1000 or b > 9999: b = a + 10
+            it.append(f'{a} {B(">" if a > b else "<")} {b}')
+        return [F('Write > or <.', it, 3)]
+    if v == 4:
+        ns = r.sample(range(1200, 8800), 2)
+        return [F('1000 more and 100 less.', [f'1000 more than {n} is {B(n+1000)}. 100 less is {B(n-100)}.' for n in ns], 1)]
+    ns = [n for n in r.sample(range(1111, 9999), 20) if len(set(str(n))) == 4 and '0' not in str(n)][:4]
+    it = []
+    for n in ns:
+        d = r.randint(0, 2); dig = str(n)[d]; it.append(f'In {n}, the {dig} is worth {B(int(dig) * [1000, 100, 10][d])}')
+    return [F('What is the digit worth?', it, 2)]
+
+def m3_add(r, v):
+    v %= 5
+    if v == 0:
+        it = []
+        while len(it) < 4:
+            a, b = r.randint(1200, 5800), r.randint(1150, 3900)
+            if a % 10 + b % 10 >= 10 or a // 10 % 10 + b // 10 % 10 >= 10: it.append(f'{a} + {b} = {B(a+b)}')
+        return [F('Add. Carry when you need to.', it, 2)]
+    if v == 1:
+        it = []
+        while len(it) < 4:
+            a, b = r.randint(4000, 9800), r.randint(1150, 3900)
+            if a % 10 < b % 10 or a // 10 % 10 < b // 10 % 10: it.append(f'{a} − {b} = {B(a-b)}')
+        return [F('Subtract. Borrow when you need to.', it, 2)]
+    if v == 2:
+        a, b = r.randint(1500, 4500), r.randint(1200, 3800); c, d = r.randint(5000, 9500), r.randint(1250, 3500)
+        return [WP('Word problems.', [f'A library has {a} English and {b} Urdu books. That is {B(a+b)} books.',
+                                      f'A cricket ground has {c} seats. {d} are empty. {B(c-d)} people are watching.'])]
+    if v == 3:
+        it = []
+        for _ in range(4):
+            a, b = r.randint(1100, 5000), r.randint(1100, 4000); it.append(f'{a+b} − {b} = {B(a)}')
+        return [F('Check it: subtract to undo the adding.', it, 2)]
+    it = []
+    for _ in range(3):
+        a, b = r.randint(1150, 4800), r.randint(1150, 4800); s = a + b; wrong = s + r.choice([10, -10, 100, 1000])
+        sh = r.choice([s, wrong]); it.append([f'{a} + {b} = {sh}', ['right', 'wrong'], 0 if sh == s else 1])
+    return [CH('Spot the mistake. Right or wrong? Circle.', it)]
+
+def h24(h, m):
+    h = (h + m // 60) % 24; m %= 60
+    return f'{(h - 1) % 12 + 1}:{m:02d} {"a.m." if h < 12 else "p.m."}'
+def m3_time(r, v):
+    v %= 5
+    if v == 0:
+        pool = [('breakfast', 'a.m.', 'p.m.'), ('school assembly', 'a.m.', 'p.m.'), ('dinner', 'p.m.', 'a.m.'), ('afternoon tea', 'p.m.', 'a.m.'),
+                ('watching the sunrise', 'a.m.', 'p.m.'), ('bedtime', 'p.m.', 'a.m.'), ('coming home from school', 'p.m.', 'a.m.')]
+        it = []
+        for t, a, b in pick(r, pool, 4):
+            o, i = opt2(r, a, b); it.append([t, o, i])
+        return [CH('a.m. or p.m.? Circle.', it)]
+    if v == 1:
+        it = []
+        for _ in range(2):
+            h = r.randint(7, 15); a = r.choice([0, 10, 15, 20, 30]); d = r.choice([25, 35, 40, 45, 50, 70, 85])
+            it.append(f'From {h24(h, a)} to {h24(h, a + d)} is {B(d)} minutes.')
+        return [F('How long?', it, 1)]
+    if v == 2:
+        st = r.choice([7, 8]); m0 = r.choice([0, 15, 30]); gaps = [r.choice([20, 25, 30, 35]) for _ in range(2)]
+        stops = ['Lahore', 'Gujranwala', 'Wazirabad']; ts = [m0]
+        for g in gaps: ts.append(ts[-1] + g)
+        txt = ', '.join(f'{s} {h24(st, t)}' for s, t in zip(stops, ts))
+        return [F(f'Train times: {txt}', [f'Lahore to Gujranwala takes {B(gaps[0])} minutes.', f'The whole trip takes {B(ts[-1]-m0)} minutes.'], 1)]
+    if v == 3:
+        pool = ['1 hour = {{60}} minutes', '1 day = {{24}} hours', '1 minute = {{60}} seconds', '2 hours = {{120}} minutes', '1 week = {{7}} days',
+                '1 year = {{365}} days', 'half an hour = {{30}} minutes', '3 hours = {{180}} minutes', '1 leap year = {{366}} days']
+        return [F('Units of time.', pick(r, pool, 4), 2)]
+    n = r.choice(NAMES); h = r.randint(3, 5); a = r.choice([10, 20, 40]); d = r.choice([45, 50, 75])
+    return [WP('Time stories.', [f'{n} plays cricket from {h24(12+h, a)} for {d} minutes, until {B(h24(12+h, a+d))}.',
+                                 f'A film starts at 6:30 p.m. and ends at 8:15 p.m. It lasts {B("1 hour 45 minutes")}.'])]
+
+def m3_money(r, v):
+    v %= 5
+    if v == 0:
+        items = [('notebook', 85), ('pencil box', 240), ('school bag', 1250), ('water bottle', 380), ('geometry set', 450), ('storybook', 520), ('glue stick', 65)]
+        (a, p), (b, q), (c, s) = r.sample(items, 3)
+        return [F(f'Read the bill: {a} Rs {p}, {b} Rs {q}, {c} Rs {s}.', [f'Total = Rs {B(p+q+s)}', f'Change from Rs 2000 = Rs {B(2000-p-q-s)}'], 1)]
+    if v == 1:
+        def f(): p, k = r.choice([25, 45, 60, 75, 120, 150, 250]), r.randint(2, 6); return f'{k} × Rs {p} = Rs {B(k*p)}'
+        return [F('Multiply money.', U(4, f), 2)]
+    if v == 2:
+        it = []
+        for _ in range(3):
+            u = r.choice([20, 25, 30, 40, 50]); k = r.choice([3, 4, 5, 6]); big = u * k - r.choice([10, 20, 30])
+            o, i = opt2(r, f'{k} for Rs {big}', f'1 for Rs {u}'); it.append([f'Which is the better buy for {k} pens?', o, i])
+        return [CH('Best buy. Circle.', it)]
+    if v == 3:
+        n = r.choice(NAMES); p, k = r.choice([120, 150, 180, 240]), r.randint(2, 4); q = r.choice([350, 450, 650])
+        return [WP('Shopping problems.', [f'{n} buys {k} T-shirts at Rs {p} each and a cap for Rs {q}. The bill is Rs {B(k*p+q)}.',
+                                          f'A bill is Rs {k*p+q}. {n} pays Rs 2000. The change is Rs {B(2000-k*p-q)}.'])]
+    it = []
+    for t in r.sample([1250, 2750, 3600, 4500, 1850, 5200, 6100], 4):
+        big = 1000 * (t // 1000); it.append(f'Rs {t} = Rs {big} + Rs {B(t-big)}')
+    return [F('Split the amount.', it, 2)]
+
+def m3_mul2(r, v):
+    v %= 6
+    if v == 0:
+        def f(): a = r.randint(12, 99); return f'{a} × 10 = {B(a*10)}'
+        return [F('Multiply by 10.', U(4, f), 2)]
+    if v == 1:
+        def f(): a, b = r.randint(2, 9), r.randint(2, 9) * 10; return f'{a} × {b} = {B(a*b)}'
+        return [F('Multiples of 10.', U(4, f), 2)]
+    if v == 2:
+        it = []
+        for _ in range(2):
+            a, b = r.randint(12, 49), r.randint(3, 9); t, o = a // 10 * 10, a % 10
+            it.append(f'{a} × {b} = {t} × {b} + {o} × {b} = {B(t*b)} + {B(o*b)} = {B(a*b)}')
+        return [F('Split it up.', it, 1)]
+    if v == 3:
+        def f(): a, b = r.randint(13, 99), r.randint(3, 9); return f'{a} × {b} = {B(a*b)}'
+        return [F('Column method. Multiply.', U(4, f), 2)]
+    if v == 4:
+        a, b = r.randint(12, 45), r.randint(4, 9); c, d = r.randint(15, 35), r.randint(12, 25)
+        return [WP('Word problems.', [f'A box has {a} crayons. {b} boxes have {B(a*b)} crayons.', f'There are {d} rows of chairs with {c} chairs in each row. There are {B(c*d)} chairs.'])]
+    it = []
+    for _ in range(3):
+        a, b = r.randint(21, 89), r.randint(3, 9); est_ = round(a, -1) * b
+        o, i = opt2(r, str(est_), str(est_ * 10)); it.append([f'{a} × {b} is about', o, i])
+    return [CH('Estimate first. Circle.', it)]
+
+def m3_div(r, v):
+    v %= 6
+    if v == 0:
+        it = []
+        for _ in range(4):
+            d = r.randint(3, 9); q = r.randint(3, 9); rem = r.randint(1, d - 1); it.append(f'{d*q+rem} ÷ {d} = {B(q)} r {B(rem)}')
+        return [F('Divide. Write the remainder.', it, 2)]
+    if v == 1:
+        def f(): d, q = r.randint(2, 9), r.randint(2, 9) * 10; return f'{d*q} ÷ {d} = {B(q)}'
+        return [F('Divide tens.', U(4, f), 2)]
+    if v == 2:
+        def f(): d, q = r.randint(3, 9), r.randint(11, 25); return f'{d*q} ÷ {d} = {B(q)}'
+        return [F('Short division.', U(4, f), 2)]
+    if v == 3:
+        it = []
+        for _ in range(2):
+            a, b = r.randint(3, 9), r.randint(12, 24); it.append(f'{a} × {b} = {a*b}, so {a*b} ÷ {a} = {B(b)} and {a*b} ÷ {b} = {B(a)}')
+        return [F('Fact families.', it, 1)]
+    if v == 4:
+        k = r.choice([4, 5, 6]); n = k * r.randint(6, 9) + r.randint(1, k - 1); c = r.choice([3, 4]); m = c * r.randint(12, 20)
+        return [WP('Word problems.', [f'{n} children go on a trip. Each van holds {k}. They need {B(-(-n//k))} vans.',
+                                      f'{m} apples are packed in bags of {c}. That makes {B(m//c)} bags.'])]
+    it = []
+    for _ in range(3):
+        d, q = r.randint(3, 9), r.randint(11, 30); sh = r.choice([q, q + 1, q - 1])
+        it.append([f'{d*q} ÷ {d} = {sh}. Check: {sh} × {d} = {sh*d}', ['right', 'wrong'], 0 if sh == q else 1])
+    return [CH('Check by multiplying. Right or wrong?', it)]
+
+def m3_eqfrac(r, v):
+    v %= 6
+    if v == 0:
+        def f():
+            n, d = r.choice([(1, 2), (1, 3), (2, 3), (1, 4), (3, 4), (1, 5), (2, 5)]); k = r.randint(2, 5)
+            return f'{n}/{d} = {B(n*k)}/{d*k}' if r.random() < .5 else f'{n}/{d} = {n*k}/{B(d*k)}'
+        return [F('Make equal fractions. Multiply top and bottom.', U(4, f), 2)]
+    if v == 1:
+        def f():
+            n, d = r.choice([(1, 2), (1, 3), (2, 3), (1, 4), (3, 4), (1, 5), (2, 5), (3, 5)]); k = r.randint(2, 5)
+            return f'{n*k}/{d*k} = {B(n)}/{B(d)}'
+        return [F('Simplify.', U(4, f), 2)]
+    if v == 2:
+        it = []
+        for _ in range(3):
+            n, d = r.choice([(1, 2), (1, 3), (1, 4), (3, 4), (2, 3)]); k = r.randint(2, 4)
+            o, i = opt2(r, f'{n*k}/{d*k}', f'{n*k}/{d*k+1}'); it.append([f'Which is equal to {n}/{d}?', o, i])
+        return [CH('Circle the equal fraction.', it)]
+    if v == 3:
+        pool = [('2/4 = 1/2', 0), ('3/6 = 1/3', 1), ('4/8 = 1/2', 0), ('2/6 = 1/3', 0), ('6/8 = 3/4', 0), ('2/5 = 4/12', 1), ('5/10 = 1/2', 0), ('3/9 = 1/4', 1)]
+        return [CH('True or false? Circle.', tf(r, pool), ['True', 'False'])]
+    if v == 4:
+        n = r.choice(NAMES); m = r.choice(NAMES)
+        return [WP('Fraction stories.', [f'{n} eats 2/8 of a pizza. {m} eats 1/4 of the same size pizza. Did they eat the same amount? {B("yes")}',
+                                          f'A cake has 12 slices. Half of it is {B(6)} slices, so 1/2 = {B(6)}/12.'])]
+    it = []
+    for _ in range(3):
+        a, b = r.choice([(1, 2), (1, 3), (1, 4), (2, 3), (3, 4)]), r.choice([(1, 2), (1, 3), (1, 4), (2, 3), (3, 4)])
+        if a == b: continue
+        x, y = a[0] / a[1], b[0] / b[1]; o, i = opt2(r, f'{a[0]}/{a[1]}', f'{b[0]}/{b[1]}'); it.append(['', o, i if x > y else 1 - i])
+    return [CH('Which fraction is bigger? Use the fraction wall in your head. Circle.', it or [['', ['1/2', '1/4'], 0]])]
+
+def m3_area(r, v):
+    v %= 6
+    if v == 0:
+        def f(): a, b = r.randint(3, 12), r.randint(2, 9); return f'A rectangle {a} cm by {b} cm: area {B(a*b)} square cm'
+        return [F('Find the area: rows × columns.', U(2, f), 1)]
+    if v == 1:
+        def f(): a, b = r.randint(3, 12), r.randint(2, 9); return f'A rectangle {a} cm by {b} cm: perimeter {B(2*(a+b))} cm'
+        return [F('Find the perimeter: add all the sides.', U(2, f), 1)]
+    if v == 2:
+        pool = [('the fence around a field', 'perimeter', 'area'), ('the carpet to cover a floor', 'area', 'perimeter'), ('the lace around a tablecloth', 'perimeter', 'area'),
+                ('the grass to cover a lawn', 'area', 'perimeter'), ('the frame around a photo', 'perimeter', 'area'), ('the paint for a wall', 'area', 'perimeter')]
+        it = []
+        for t, a, b in pick(r, pool, 3):
+            o, i = opt2(r, a, b); it.append([t, o, i])
+        return [CH('Area or perimeter? Circle.', it)]
+    if v == 3:
+        it = []
+        for _ in range(2):
+            a, b = r.randint(3, 10), r.randint(2, 8); it.append(f'Area {a*b} square cm, one side {a} cm. The other side is {B(b)} cm.')
+        return [F('Find the missing side.', it, 1)]
+    if v == 4:
+        a, b = r.randint(5, 12), r.randint(3, 8); s = r.randint(4, 9)
+        return [WP('Word problems.', [f'A room is {a} m long and {b} m wide. Its floor has an area of {B(a*b)} square m.',
+                                      f'A square garden has sides of {s} m. Its perimeter is {B(4*s)} m and its area is {B(s*s)} square m.'])]
+    pool = [('A 4 by 3 rectangle has an area of 12 squares.', 0), ('Area is measured in cm.', 1), ('A 6 by 2 and a 4 by 3 rectangle have the same area.', 0),
+            ('Perimeter is the space inside a shape.', 1), ('A square with sides of 5 cm has a perimeter of 20 cm.', 0), ('A 5 by 5 square has an area of 10 squares.', 1)]
+    return [CH('True or false? Circle.', tf(r, pool), ['True', 'False'])]
+
+ROM = [(10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IV'), (1, 'I')]
+def roman(n):
+    out = ''
+    for k, s in [(50, 'L'), (40, 'XL')] + ROM:
+        while n >= k: out += s; n -= k
+    return out
+def m3_roman(r, v):
+    v %= 5
+    if v == 0:
+        return [F('Write in Roman numerals.', [f'{n} = {B(roman(n))}' for n in r.sample(range(1, 31), 4)], 2)]
+    if v == 1:
+        return [F('Write the number.', [f'{roman(n)} = {B(n)}' for n in r.sample(range(1, 31), 4)], 2)]
+    if v == 2:
+        it = []
+        for _ in range(3):
+            a, b = r.sample(range(1, 31), 2); o, i = opt2(r, roman(max(a, b)), roman(min(a, b))); it.append(['', o, i])
+        return [CH('Which is bigger? Circle.', it)]
+    if v == 3:
+        pool = [('IV means 4.', 0), ('VI means 4.', 1), ('IX means 9.', 0), ('XX means 20.', 0), ('IIII is the usual way to write 4.', 1), ('XV means 15.', 0), ('XI means 9.', 1), ('There is no Roman numeral for zero.', 0)]
+        return [CH('True or false? Circle.', tf(r, pool), ['True', 'False'])]
+    h = r.randint(1, 12); c = r.randint(1, 30)
+    return [WP('Roman numerals around us.', [f'A clock shows the hour hand on {roman(h)}. That is {B(h)} o\'clock.', f'Chapter {roman(c)} of a book is chapter {B(c)}.'])]
+
+# =====================================================================================
+# GRADE 3 ENGLISH (written at Grade 4 level: CLAUDE.md "English is one level up")
+# =====================================================================================
+def chs(r, pool, n=3):
+    """pool of (question, right, wrong) -> CH items"""
+    it = []
+    for q, a, b in pick(r, pool, n):
+        o, i = opt2(r, a, b); it.append([q, o, i])
+    return it
+
+KN = [('Karachi', 1), ('teacher', 0), ('herd', 2), ('kindness', 3), ('Monday', 1), ('river', 0), ('flock', 2), ('courage', 3), ('Indus', 1),
+      ('pencil', 0), ('team', 2), ('honesty', 3), ('Faisal Mosque', 1), ('city', 0), ('bunch', 2), ('friendship', 3)]
+COLL = [('a {{flock}} of sheep', 'flock'), ('a {{herd}} of cows', 'herd'), ('a {{swarm}} of bees', 'swarm'), ('a {{pride}} of lions', 'pride'),
+        ('a {{bunch}} of grapes', 'bunch'), ('a {{school}} of fish', 'school'), ('a {{pack}} of wolves', 'pack'), ('a {{team}} of players', 'team'),
+        ('a {{bouquet}} of flowers', 'bouquet'), ('a {{fleet}} of ships', 'fleet')]
+ABST = [('happy', 'happiness'), ('kind', 'kindness'), ('brave', 'bravery'), ('free', 'freedom'), ('friend', 'friendship'), ('honest', 'honesty'),
+        ('angry', 'anger'), ('wise', 'wisdom'), ('child', 'childhood'), ('dark', 'darkness'), ('sad', 'sadness'), ('strong', 'strength')]
+def e3_nouns(r, v):
+    v %= 4
+    if v == 0: return [CH('What kind of noun? Circle.', [list(x) for x in pick(r, KN, 3)], ['common', 'proper', 'collective', 'abstract'])]
+    if v == 1: return [F('Write the collective noun.', [a for a, _ in pick(r, COLL, 4)], 2)]
+    if v == 2: return [F('Make the abstract noun.', [f'{a} → {B(b)}' for a, b in pick(r, ABST, 4)], 2)]
+    pool = [('An abstract noun is something you can touch.', 1), ('Proper nouns begin with a capital letter.', 0), ('A swarm is a group of bees.', 0),
+            ('Happiness is an abstract noun.', 0), ('Lahore is a common noun.', 1), ('Team is a collective noun.', 0), ('Bravery is a proper noun.', 1)]
+    return [CH('True or false? Circle.', tf(r, pool), ['True', 'False'])]
+
+PASTF = [('Yesterday we (go) to the zoo.', 'went'), ('Last night I (eat) biryani.', 'ate'), ('She (write) a letter to her uncle.', 'wrote'),
+         ('The boys (run) to the park.', 'ran'), ('Ali (catch) the ball.', 'caught'), ('We (see) a rainbow after the rain.', 'saw'),
+         ('Hira (bring) her lunch box.', 'brought'), ('The baby (sleep) all afternoon.', 'slept'), ('I (buy) a new pencil.', 'bought'), ('They (swim) in the sea.', 'swam')]
+PCONT = [('Look! The birds (fly) south.', 'are flying'), ('Ammi (cook) dinner now.', 'is cooking'), ('I (read) a good book at the moment.', 'am reading'),
+         ('The children (play) in the yard.', 'are playing'), ('Listen! Someone (knock) at the door.', 'is knocking'), ('We (wait) for the bus.', 'are waiting'),
+         ('The sun (shine) brightly today.', 'is shining'), ('Bilal (write) his homework.', 'is writing')]
+WTEN = [('We will visit Murree next summer.', 2), ('She is drawing a picture.', 1), ('They played hockey yesterday.', 0), ('I walk to school every day.', 1),
+        ('The train left at six.', 0), ('Dada will tell us a story.', 2), ('He was reading a comic.', 0), ('I am eating a mango.', 1), ('It will rain tomorrow.', 2)]
+def e3_tense(r, v):
+    v %= 3
+    if v == 0: return [F('Write the simple past.', [re.sub(r'\(.*?\)', B(a), s) for s, a in pick(r, PASTF, 2)], 1)]
+    if v == 1: return [F('Write the present continuous.', [re.sub(r'\(.*?\)', B(a), s) for s, a in pick(r, PCONT, 2)], 1)]
+    return [CH('Which tense? Circle.', [list(x) for x in pick(r, WTEN, 3)], ['past', 'present', 'future'])]
+
+AGR = [('The dog ... barking.', ['is', 'are'], 0), ('My friends ... coming.', ['is', 'are'], 1), ('Last year she ... in Grade 2.', ['was', 'were'], 0),
+       ('The mangoes ... sweet yesterday.', ['was', 'were'], 1), ('Everyone ... ready.', ['is', 'are'], 0), ('The children ... tired.', ['is', 'are'], 1),
+       ('Sara ... a new bag.', ['has', 'have'], 0), ('We ... two cats.', ['has', 'have'], 1), ('... your brother play cricket?', ['Do', 'Does'], 1),
+       ('... they live in Lahore?', ['Do', 'Does'], 0), ('Each boy ... a book.', ['has', 'have'], 0), ('The team ... won the match.', ['has', 'have'], 0)]
+SES = [('watch', 'watches'), ('fly', 'flies'), ('play', 'plays'), ('push', 'pushes'), ('cry', 'cries'), ('go', 'goes'), ('fix', 'fixes'), ('carry', 'carries'),
+       ('wash', 'washes'), ('jump', 'jumps'), ('miss', 'misses'), ('study', 'studies')]
+def e3_agree(r, v):
+    v %= 3
+    if v == 2: return [F('Add -s or -es after he, she or it.', [f'he {a} → he {B(b)}' for a, b in pick(r, SES, 4)], 2)]
+    pool = AGR[:6] if v == 0 else AGR[6:]
+    return [CH('Circle the verb that agrees with the subject.', [list(x) for x in pick(r, pool, 3)])]
+
+CMP = [('tall', 'taller', 'tallest'), ('big', 'bigger', 'biggest'), ('happy', 'happier', 'happiest'), ('fast', 'faster', 'fastest'), ('hot', 'hotter', 'hottest'),
+       ('easy', 'easier', 'easiest'), ('small', 'smaller', 'smallest'), ('funny', 'funnier', 'funniest'), ('large', 'larger', 'largest'), ('thin', 'thinner', 'thinnest')]
+MOM = [('This book is ... interesting than that one.', ['more', 'most'], 0), ('She is the ... beautiful singer in the class.', ['more', 'most'], 1),
+       ('A cheetah is ... than a lion.', ['faster', 'more fast'], 0), ('This is the ... delicious mango I have eaten.', ['more', 'most'], 1),
+       ('Maths is ... difficult than art for me.', ['more', 'most'], 0), ('Everest is the ... mountain in the world.', ['highest', 'most high'], 0)]
+GBB = [('good', 'better', 'best'), ('bad', 'worse', 'worst'), ('many', 'more', 'most'), ('little', 'less', 'least')]
+def e3_adj(r, v):
+    v %= 4
+    if v == 0: return [F('Write the comparative and superlative.', [f'{a}, {B(b)}, {B(c)}' for a, b, c in pick(r, CMP, 4)], 2)]
+    if v == 1: return [CH('Circle the right word.', [list(x) for x in pick(r, MOM, 3)])]
+    if v == 2: return [F('Tricky ones.', [f'{a}, {B(b)}, {B(c)}' for a, b, c in pick(r, GBB, 2)], 1)]
+    pool = [('Ali got a ... mark than me.', 'better', 'gooder'), ('Today is the ... day of the year.', 'hottest', 'hotest'), ('My cold is ... than yesterday.', 'worse', 'badder'),
+            ('That was the ... film ever!', 'funniest', 'funnyest'), ('A whale is ... than a shark.', 'bigger', 'biger')]
+    return [CH('Circle the correct spelling.', chs(r, pool))]
+
+PREP = [('The cat is hiding ... the bed.', ['under', 'at'], 0), ('We have a holiday ... December.', ['in', 'on'], 0), ('School starts ... 8 o\'clock.', ['at', 'in'], 0),
+        ('My birthday is ... Friday.', ['on', 'in'], 0), ('The bird flew ... the window.', ['through', 'on'], 0), ('Put the books ... the shelf.', ['on', 'at'], 0),
+        ('He walked ... the river to the shop.', ['along', 'in'], 0), ('The ball rolled ... the table.', ['under', 'during'], 0)]
+CJ = [('I wanted to play, ... it was raining.', ['but', 'and'], 0), ('We stayed inside ... it was very hot.', ['because', 'or'], 0),
+      ('Would you like tea ... juice?', ['or', 'so'], 0), ('I was hungry, ... I ate a sandwich.', ['so', 'but'], 0), ('Wash your hands ... you eat.', ['before', 'or'], 0),
+      ('She smiled ... she saw her friend.', ['when', 'but'], 0), ('He was tired, ... he kept running.', ['but', 'so'], 0)]
+def e3_prep(r, v):
+    v %= 3
+    def mix(pool):
+        it = []
+        for q, o, i in pick(r, pool, 3):
+            if r.random() < .5: o = o[::-1]; i = 1 - i
+            it.append([q, o, i])
+        return it
+    if v == 0: return [CH('Circle the preposition.', mix(PREP))]
+    if v == 1: return [CH('Circle the joining word (conjunction).', mix(CJ))]
+    pool = ['I like tea. I like coffee. → I like tea {{and}} coffee.', 'It was late. We went home. → It was late, {{so}} we went home.',
+            'She is small. She is strong. → She is small {{but}} strong.', 'He was sad. He lost his kite. → He was sad {{because}} he lost his kite.']
+    return [F('Join the sentences.', pick(r, pool, 2), 1)]
+
+SHORT = [('do not', "don't"), ('I am', "I'm"), ('it is', "it's"), ('we are', "we're"), ('cannot', "can't"), ('they will', "they'll"), ('she has', "she's"),
+         ('would not', "wouldn't"), ('I have', "I've"), ('could not', "couldn't"), ('you are', "you're"), ('let us', "let's")]
+BEL = [('the bag of the boy', "the boy's bag", "the boys bag"), ('the toys of the children', "the children's toys", "the childrens toys"),
+       ('the tail of the cat', "the cat's tail", "the cats' tail"), ('the house of my aunt', "my aunt's house", "my aunts house"),
+       ('the books of the girls', "the girls' books", "the girl's books"), ('the car of Dad', "Dad's car", "Dads' car")]
+LISTS = ['We need eggs{{,}} flour{{,}} sugar and milk.', 'I packed a hat{{,}} a scarf{{,}} gloves and a coat.', 'Mangoes{{,}} grapes{{,}} apples and dates are fruits.',
+         'She visited Lahore{{,}} Multan{{,}} Quetta and Karachi.', 'Red{{,}} blue{{,}} green and yellow are my favourite colours.']
+def e3_apos(r, v):
+    v %= 3
+    if v == 0: return [F('Write the short form.', [f'{a} = {B(b)}' for a, b in pick(r, SHORT, 4)], 2)]
+    if v == 1: return [CH('Which shows belonging correctly? Circle.', chs(r, BEL))]
+    return [F('Put in the commas.', pick(r, LISTS, 2), 1)]
+
+SPOK = [('"Where are you going?" asked Ammi.', '"Where are you going? asked Ammi."'), ('"Watch out!" shouted Bilal.', 'Watch out! "shouted Bilal."'),
+        ('Sara said, "I love reading."', 'Sara said, I love "reading."'), ('"Let\'s play cricket," said Zain.', '"Let\'s play cricket, said Zain."'),
+        ('The teacher said, "Open your books."', 'The teacher "said, Open your books."')]
+SAV = [('"Help! I am stuck!" ... Hamza.', 'shouted', 'whispered'), ('"What time is it?" ... Noor.', 'asked', 'laughed'),
+       ('"Shh, the baby is asleep," ... Ammi.', 'whispered', 'shouted'), ('"That joke is so funny!" ... Iqra.', 'laughed', 'cried'),
+       ('"I lost my puppy," ... the little boy sadly.', 'sobbed', 'giggled'), ('"Can I come too?" ... Saad.', 'asked', 'replied')]
+WHO = [('"Your bread is fresh today," said the baker.', 'the baker'), ('Dada smiled and said, "Sit down and I will tell you a story."', 'Dada'),
+       ('"I scored a goal!" cried Usman.', 'Usman'), ('"Please wash your hands," said the nurse.', 'the nurse'), ('Mariam asked, "Is this your pen?"', 'Mariam')]
+def e3_speech(r, v):
+    v %= 3
+    if v == 0: return [CH('Which one uses speech marks correctly? Circle.', chs(r, [('', a, b) for a, b in SPOK]))]
+    if v == 1: return [CH('Choose the best speech verb. Circle.', chs(r, SAV))]
+    return [F('Who is speaking?', [f'{s} Speaker: {B(a)}' for s, a in pick(r, WHO, 2)], 1)]
+
+HOM = [('I can ... the sea.', 'see', 'sea'), ('We ate ... mangoes.', 'eight', 'ate'), ('The wind ... my hat away.', 'blew', 'blue'),
+       ('Put it over ...', 'there', 'their'), ('I ... the answer.', 'know', 'no'), ('She has a ... in her hair.', 'flower', 'flour'),
+       ('The ... is shining.', 'sun', 'son'), ('Can you ... me?', 'hear', 'here'), ('I ... a letter.', 'write', 'right'), ('... is your bag?', 'Where', 'Wear')]
+SYN3 = [('begin', 'start', 'finish'), ('quick', 'fast', 'slow'), ('shout', 'yell', 'whisper'), ('tiny', 'small', 'huge'), ('angry', 'cross', 'calm'),
+        ('look', 'gaze', 'hide'), ('brave', 'fearless', 'scared'), ('clever', 'smart', 'silly')]
+ANT3 = [('ancient', 'modern', 'old'), ('generous', 'selfish', 'kind'), ('arrive', 'leave', 'come'), ('noisy', 'quiet', 'loud'), ('narrow', 'wide', 'thin'),
+        ('heavy', 'light', 'big'), ('remember', 'forget', 'know'), ('early', 'late', 'soon')]
+def e3_syn(r, v):
+    v %= 3
+    if v == 0: return [CH('Circle the right homophone.', chs(r, HOM))]
+    if v == 1: return [CH('Circle the synonym (same meaning).', chs(r, SYN3))]
+    return [CH('Circle the antonym (opposite).', chs(r, ANT3))]
+
+PASS3 = [
+    ('How Mangoes Reach Us', 'In spring, mango trees in Multan are covered in small flowers. By June the fruit is ripe. Farmers pick the mangoes by hand and pack them in wooden boxes with straw. Trucks carry the boxes to markets in big cities. Finally, the shopkeeper sells them to families like yours.',
+     ('Mangoes travel from farms to our homes in several steps.', 'Multan is a city in Punjab.'), ('Farmers pack the mangoes in boxes.', 'The mangoes reach the market.', 'The trees flower.')),
+    ('Making Paper', 'Most paper is made from wood. First, logs are cut into tiny chips. Next, the chips are cooked with water into a soft pulp. Then the pulp is pressed flat. Last of all, it is dried and cut into sheets.',
+     ('Paper is made from wood in a number of steps.', 'Paper is white.'), ('The pulp is pressed flat.', 'The sheets are cut.', 'Logs are cut into chips.')),
+    ('The Lost Kite', 'Zain flew his new kite on the roof. Suddenly a strong wind snapped the string, and the kite floated over the street. Zain ran downstairs and followed it to the park. A kind old man had caught it in a tree. Zain thanked him and walked home smiling.',
+     ('Zain loses his kite and gets it back.', 'Kites are made of paper.'), ('The man caught the kite.', 'Zain walked home.', 'The string snapped.')),
+    ('The Water Cycle', 'The sun heats water in seas and rivers, and it rises into the air as water vapour. High in the sky the vapour cools and turns into tiny drops that make clouds. When the drops get heavy, they fall as rain. The rain flows back into rivers and seas, and the cycle starts again.',
+     ('Water moves in a cycle between the earth and the sky.', 'Clouds are white.'), ('Clouds form.', 'Rain falls.', 'The sun heats the water.')),
+    ('A Visit to the Doctor', 'Hira had a sore throat, so Abbu took her to the clinic. They waited in the waiting room and read a magazine. When the doctor called her name, Hira opened her mouth wide. The doctor gave her some medicine and told her to rest. Two days later she felt much better.',
+     ('Hira visits the doctor and gets better.', 'Clinics have magazines.'), ('The doctor gave her medicine.', 'Hira felt better.', 'They waited in the waiting room.')),
+    ('Planting a Tree', 'Our class planted a neem tree on Earth Day. First, we dug a deep hole. Then we put the young tree in and filled the hole with soil. After that, we watered it well. Now we take turns to water it every week, and it has grown taller than our teacher.',
+     ('The class plants and looks after a tree.', 'Neem trees are green.'), ('We filled the hole with soil.', 'We watered it well.', 'We dug a deep hole.')),
+]
+def e3_read(r, v, k=None):
+    t, txt, (sa, sb), evs = PASS3[(v if k is None else k) % len(PASS3)]
+    o, i = opt2(r, sa, sb)
+    first = evs[2]; o2, i2 = opt2(r, first, evs[r.choice([0, 1])])
+    last = evs[1]; o3, i3 = opt2(r, last, evs[2])
+    return [PA(f'<b>{t}</b><br>{txt}'), CH('Which is the best summary? Circle.', [['', o, i]]),
+            CH('Sequencing. Circle.', [['Which happened first?', o2, i2], ['Which happened last?', o3, i3]])]
+e3_read.reads = len(PASS3)
+
+LPARTS = [('Dear Sir,', 'greeting', 'ending'), ('Yours sincerely, Bilal Khan', 'ending', 'greeting'), ('12 Mall Road, Lahore', 'address', 'ending'),
+          ('I am writing to ask about the library hours.', 'body', 'greeting'), ('Dear Nani,', 'greeting', 'body'), ('Love from, Sara', 'ending', 'address')]
+FORM = [('Dear Principal, I am writing to request...', 0), ('Hi Zara! Guess what happened today?', 1), ('Yours faithfully,', 0), ('See you soon! Lots of love,', 1),
+        ('I would be grateful if you could reply.', 0), ("Can't wait to see you!", 1), ('Dear Sir or Madam,', 0)]
+EM = [('An email needs a subject line.', 0), ('You write the address of the person you send it to.', 0), ('A formal email can start with "Hey dude".', 1),
+      ('Emails can have files attached.', 0), ('You should always check an email before sending it.', 0), ('Emails are sent by post.', 1)]
+def e3_letter(r, v):
+    v %= 3
+    if v == 0: return [CH('Which part of the letter is it? Circle.', chs(r, LPARTS))]
+    if v == 1: return [CH('Formal or informal? Circle.', [list(x) for x in pick(r, FORM, 3)], ['formal', 'informal'])]
+    return [CH('Emails. True or false? Circle.', tf(r, EM, 3), ['True', 'False'])]
+
+ADVQ = [('She visits her cousins every week.', 3), ('The cat slept peacefully.', 0), ('We will leave tomorrow.', 1), ('The children played outside.', 2),
+        ('He always brushes his teeth.', 3), ('The rain fell heavily.', 0), ('I saw her yesterday.', 1), ('Put the box upstairs.', 2), ('They often go to the beach.', 3)]
+FRONT = [('After lunch{{,}} we went to the park.', ''), ('Early in the morning{{,}} the birds began to sing.', ''), ('Slowly and carefully{{,}} she opened the box.', ''),
+         ('Before bedtime{{,}} Dada read us a story.', ''), ('Without a sound{{,}} the cat crept closer.', '')]
+DEG = [('The soup was ... hot that I could not eat it.', 'so', 'very'), ('This puzzle is ... easy.', 'quite', 'quiet'), ('He ran ... fast.', 'extremely', 'extreme'),
+       ('I am ... tired to walk.', 'too', 'to'), ('The film was ... good.', 'really', 'real')]
+def e3_adverb(r, v):
+    v %= 4
+    if v == 0: return [CH('What does the adverb tell us? Circle.', [list(x) for x in pick(r, ADVQ, 3)], ['how', 'when', 'where', 'how often'])]
+    if v == 1: return [F('Fronted adverbials. Put in the comma.', [a for a, _ in pick(r, FRONT, 2)], 1)]
+    if v == 2: return [CH('Adverbs of degree. Circle.', chs(r, DEG))]
+    pool = [('The tortoise moved ...', 'slowly', 'slow'), ('She sang ...', 'beautifully', 'beautiful'), ('Speak ... in the library.', 'quietly', 'quiet'),
+            ('He finished his work ...', 'quickly', 'quick'), ('The lion roared ...', 'fiercely', 'fierce')]
+    return [CH('Circle the adverb that finishes the sentence.', chs(r, pool))]
+
+FIG = [('The stars danced in the sky.', 'personification', 'simile'), ('Her hands were as cold as ice.', 'simile', 'metaphor'),
+       ('The classroom was a zoo.', 'metaphor', 'simile'), ('I have told you a million times!', 'hyperbole', 'simile'),
+       ('Sizzling sausages sat on silver plates.', 'alliteration', 'metaphor'), ('The wind whispered through the trees.', 'personification', 'hyperbole'),
+       ('He runs like a cheetah.', 'simile', 'personification'), ('My bag weighs a ton!', 'hyperbole', 'alliteration'), ('Time is a thief.', 'metaphor', 'simile')]
+IDI = [("It's raining cats and dogs.", 'It is raining very hard.', 'Animals are falling.'), ('That test was a piece of cake.', 'It was very easy.', 'It was about baking.'),
+       ('Break a leg!', 'Good luck!', 'Be careful!'), ('He let the cat out of the bag.', 'He told a secret.', 'He freed a pet.'),
+       ("I'm feeling under the weather.", 'I feel a bit ill.', 'I am standing in the rain.'), ('Hold your horses!', 'Wait a moment.', 'Ride faster.')]
+SIMF3 = [('as brave as a', 'lion'), ('as busy as a', 'bee'), ('as light as a', 'feather'), ('as cold as', 'ice'), ('as quiet as a', 'mouse'), ('as wise as an', 'owl'),
+         ('as slow as a', 'snail'), ('as white as', 'snow')]
+def e3_fig(r, v):
+    v %= 3
+    if v == 0: return [CH('Name the figurative language. Circle.', chs(r, FIG))]
+    if v == 1: return [CH('What does the idiom mean? Circle.', chs(r, IDI, 2))]
+    return [F('Finish the simile.', [f'{a} {B(b)}' for a, b in pick(r, SIMF3, 4)], 2)]
+
+FOP = [('Pakistan has four provinces.', 0), ('Cricket is the best game in the world.', 1), ('Water boils at 100 °C.', 0), ('Everyone should eat more vegetables.', 1),
+       ('The Indus flows into the Arabian Sea.', 0), ('Homework is boring.', 1), ('A week has seven days.', 0), ('Our school has the nicest garden in Lahore.', 1)]
+POW = [('Our juice is ... delicious!', 'amazingly', 'quite'), ('You ... visit our new park.', 'must', 'might'), ('This is the ... offer of the year!', 'best', 'okay'),
+       ('Join us for an ... day out!', 'unforgettable', 'ordinary'), ('Act ... to save water!', 'now', 'later')]
+LINK = ['{{Firstly}}, plastic bags harm animals.', 'Trees give us shade. {{Also}}, they clean the air.', 'Reading is fun. {{Furthermore}}, it helps us learn new words.',
+        '{{Finally}}, everyone should help keep our city clean.', 'Some say homework is useless. {{However}}, it helps us practise.']
+PTRK = [('"9 out of 10 children love Crunchy Cereal!"', 'using numbers', 'a question'), ('"Don\'t you want a cleaner school?"', 'a question', 'using numbers'),
+        ('"Buy now before they are all gone!"', 'making you hurry', 'a fact'), ('"Super, sparkly, smiley toothpaste!"', 'alliteration', 'a question')]
+def e3_pers(r, v):
+    v %= 4
+    if v == 0: return [CH('Fact or opinion? Circle.', [list(x) for x in pick(r, FOP, 3)], ['fact', 'opinion'])]
+    if v == 1: return [CH('Circle the more persuasive word.', chs(r, POW))]
+    if v == 2: return [F('Linking words for an argument.', pick(r, LINK, 2), 1)]
+    return [CH('Which persuasive trick is used? Circle.', chs(r, PTRK))]
+
+RHY3 = [('light', 'night', 'list'), ('stream', 'dream', 'stem'), ('cold', 'gold', 'cloud'), ('rain', 'plain', 'ring'), ('shore', 'roar', 'shoe'),
+        ('bright', 'kite', 'brick'), ('tree', 'free', 'try'), ('away', 'today', 'awake')]
+RPAT = [('Lines 1 and 2 rhyme, then lines 3 and 4 rhyme.', 'AABB', 'ABAB'), ('Lines 1 and 3 rhyme, and lines 2 and 4 rhyme.', 'ABAB', 'AABB'),
+        ('day / play / night / light', 'AABB', 'ABAB'), ('sun / moon / fun / soon', 'ABAB', 'AABB'), ('cat / sun / hat / run', 'ABAB', 'AABB'), ('sea / tree / sky / fly', 'AABB', 'ABAB')]
+SYL3 = [('mountain', 2), ('butterfly', 3), ('rhythm', 2), ('caterpillar', 4), ('poem', 2), ('wonderful', 3), ('star', 1), ('elephant', 3), ('alligator', 4), ('rainbow', 2), ('watermelon', 4), ('cloud', 1)]
+DEV = [('Pitter, patter, pitter, patter, goes the rain.', 'repetition', 'alliteration'), ('Busy bees buzz by.', 'alliteration', 'repetition'),
+       ('Crash! Bang! The thunder roared.', 'sound words', 'alliteration'), ('Row, row, row your boat.', 'repetition', 'sound words'), ('Six slippery snails slid slowly.', 'alliteration', 'repetition')]
+def e3_poetry(r, v):
+    v %= 4
+    if v == 0:
+        it = []
+        for a, b, c in pick(r, RHY3, 3):
+            o, i = opt2(r, b, c); it.append([a, o, i])
+        return [CH('Circle the word that rhymes.', it)]
+    if v == 1: return [CH('What is the rhyme pattern? Circle.', chs(r, RPAT))]
+    if v == 2: return [F('Clap and count the syllables.', [f'{w}: {B(n)}' for w, n in pick(r, SYL3, 6)], 3)]
+    return [CH('Which sound device is used? Circle.', chs(r, DEV))]
+
+NF = [
+    ('The Snow Leopard', 'Snow leopards live in the high mountains of northern Pakistan, such as the Karakoram. Their thick grey fur keeps them warm, and their long tail helps them balance on rocky cliffs. A snow leopard can leap up to 15 metres in one jump. Sadly, there are very few left, so people are working hard to protect them.',
+     [('Where do snow leopards live?', 'in high mountains', 'in deserts'), ('What helps them balance?', 'their long tail', 'their whiskers'), ('How far can one leap?', 'up to 15 metres', 'up to 50 metres')]),
+    ('Honey Bees', 'Honey bees live together in a hive. Each hive has one queen, who lays the eggs. Worker bees collect nectar from flowers and turn it into honey. While they visit flowers, they carry pollen from one plant to another, which helps new fruit and seeds to grow.',
+     [('Who lays the eggs?', 'the queen', 'the workers'), ('What do bees make honey from?', 'nectar', 'leaves'), ('How do bees help plants?', 'They carry pollen.', 'They water them.')]),
+    ('The Badshahi Mosque', 'The Badshahi Mosque in Lahore was built in 1673 by the Mughal emperor Aurangzeb. It is made of red sandstone with white marble domes. For over 300 years it has been one of the largest mosques in the world. Every year thousands of visitors come to see its beautiful courtyard.',
+     [('In which city is it?', 'Lahore', 'Karachi'), ('Who built it?', 'Aurangzeb', 'Akbar'), ('What is it made of?', 'red sandstone and marble', 'wood and glass')]),
+    ('Keeping Teeth Healthy', 'Children have 20 milk teeth, and adults have 32 teeth. To keep teeth healthy, brush them twice a day for two minutes. Eating too many sweets can cause holes, called cavities. A visit to the dentist every six months helps catch problems early.',
+     [('How many teeth do adults have?', '32', '20'), ('How often should you brush?', 'twice a day', 'once a week'), ('What are cavities?', 'holes in teeth', 'new teeth')]),
+    ('K2', 'K2 is the second highest mountain in the world. It stands 8,611 metres tall on the border of Pakistan and China, in the Karakoram range. It is very hard to climb because of its steep slopes and sudden storms. Climbers often call it the "Savage Mountain".',
+     [('How tall is K2?', '8,611 metres', '8,848 metres'), ('Which mountain range is it in?', 'the Karakoram', 'the Alps'), ('Why is it hard to climb?', 'steep slopes and storms', 'it is very flat')]),
+]
+NFF = [('the list at the front of a book showing chapters', 'contents page', 'glossary'), ('a list of hard words and their meanings', 'glossary', 'contents page'),
+       ('words under a picture that explain it', 'caption', 'heading'), ('the title at the top of a section', 'heading', 'caption'), ('an alphabetical list of topics at the back', 'index', 'heading')]
+def e3_nonfic(r, v, k=None):
+    t, txt, qs = NF[(v if k is None else k) % len(NF)]
+    it = []
+    for q, a, b in pick(r, qs, 2):
+        o, i = opt2(r, a, b); it.append([q, o, i])
+    return [PA(f'<b>{t}</b><br>{txt}'), CH('Read and find. Circle.', it[:1]), CH('Look closer. Circle.', it[1:] + chs(r, NFF, 1))]
+e3_nonfic.reads = len(NF)
+
+G3 = {
+    'name': 'Grade 3', 'sid': 'g3-maths',
+    'maths': {1: ('Multiplication and division', m3_muldiv), 2: ('Fractions', m3_frac), 3: ('Bar models', m3_bar), 4: ('Measurement', m3_measure),
+              5: ('Data handling', m3_data), 6: ('Angles and perimeter', m3_angle), 7: ('Place value to 10,000', m3_pv), 8: ('Adding and subtracting big numbers', m3_add),
+              9: ('Time and timetables', m3_time), 10: ('Money and bills', m3_money), 12: ('Multiplying 2-digit numbers', m3_mul2), 13: ('Long division basics', m3_div),
+              14: ('Equivalent fractions', m3_eqfrac), 15: ('Area and perimeter', m3_area), 16: ('Roman numerals', m3_roman)},
+    'mrev': {11: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 17: [12, 13, 14, 15, 16]},
+    'english': {1: ('Kinds of nouns', e3_nouns), 2: ('Tenses', e3_tense), 3: ('Subject and verb agreement', e3_agree), 4: ('Comparing adjectives', e3_adj),
+                5: ('Prepositions and conjunctions', e3_prep), 6: ('Apostrophes and commas', e3_apos), 7: ('Direct speech', e3_speech),
+                8: ('Synonyms, antonyms and homophones', e3_syn), 9: ('Reading: sequencing and summarising', e3_read), 10: ('Letters and emails', e3_letter),
+                12: ('Adverbs and adverbials', e3_adverb), 13: ('Figurative language', e3_fig), 14: ('Persuasive writing', e3_pers),
+                15: ('Poetry: rhyme and rhythm', e3_poetry), 16: ('Reading comprehension: non-fiction', e3_nonfic)},
+    'erev': {11: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 17: [12, 13, 14, 15, 16]},
+    'bonus': {(2, 0), (2, 1), (5, 1), (5, 2), (5, 3), (5, 4), (6, 0), (6, 1), (6, 3), (7, 2), (10, 2), (12, 0), (12, 2), (12, 4), (13, 0), (13, 3), (15, 1), (17, 1)},
+}
+
 def heading(n, label, blocks):
     """put the question number and a short label on the first block that has a heading"""
     out = []; done = False
@@ -1380,7 +2071,7 @@ def grade_js(G):
 if __name__ == '__main__':
     parts = ['/* 5-a-day morning sheets (term plan Q1): one pack per grade per week, weeks 1 to 17. Generated by source/tools/gen_daily.py.\n'
              '   Pages are added after every DEPTH page (data.js), at the very end of the subject. */']
-    for G in (G1, G2):
+    for G in (G1, G2, G3):
         parts.append(grade_js(G))
     open(OUT, 'w').write('\n'.join(parts) + '\n')
     print('wrote', OUT)

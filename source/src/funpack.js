@@ -71,3 +71,59 @@ FUNP.push(({addFun})=>{
    NO("<b>My fun pack stars</b>: colour a star for each page you finished. ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆"))
  ]);
 });
+
+/* Grade 2 question makers: 2-digit adding and taking away, tables of 2, 3, 4, 5 and 10, sharing */
+const QADD2=(n,rnd)=>{const a=RI(rnd,11,n-11);return `${a} + ${n-a}`};
+const QSUB2=(n,rnd)=>{const a=RI(rnd,n+11,Math.min(99,n+50));return `${a} − ${a-n}`};
+const QTAB2=(n,rnd)=>{const f=[];[2,3,4,5,10].forEach(a=>{if(n%a===0&&n/a<=10){f.push(`${a} × ${n/a}`,`${n/a} × ${a}`)}});const u=[...new Set(f)];return u[RI(rnd,0,u.length-1)]};
+const QDIV=(n,rnd)=>{const d=[2,3,4,5,10][RI(rnd,0,4)];return `${n*d} ÷ ${d}`};
+
+FUNP.push(({addFun})=>{
+ const MOSN="Work out each question. Then colour the square in the colour that matches the answer. A picture will appear!";
+ addFun("g2-maths",[
+  pg("Colour by number: Blast off!","Add the two numbers in each square, then colour it by the key.","Add two 2-digit numbers and use the answer to colour a picture.",
+   NO(MOSN),
+   MOS("Adding 2-digit numbers",["bbbbrrbbbb","bbbggggbbb","bbbgllgbbb","bbbgllgbbb","bbbggggbbb","bbbggggbbb","bbrggggrbb","brrggggrrb","bbbyyyybbb","bbbbyybbbb"],
+    {b:[64,'blue'],r:[45,'red'],g:[81,'grey'],l:[37,'light blue'],y:[92,'yellow']},QADD2,13),
+   NO("<b>What did you find?</b> It is a ______________________. &nbsp; Squares coloured: ______ / 100")),
+  pg("Colour by number: In the garden","Take away in each square, then colour it by the key.","Subtract 2-digit numbers and use the answer to colour a picture.",
+   NO(MOSN),
+   MOS("Taking away 2-digit numbers",["lllnllnlll","llllnnllll","pppunnuppp","ppuunnuupp","pppunnuppp","lppunnuppl","llpunnupll","lllpnnplll","llllllllll","gggggggggg"],
+    {l:[26,'light blue'],n:[15,'brown'],p:[34,'pink'],u:[48,'purple'],g:[52,'green']},QSUB2,29),
+   NO("<b>What did you find?</b> A ______________________ resting in the sun. &nbsp; Squares coloured: ______ / 100")),
+  pg("Mosaic: Basant kite","Times tables of 2, 3, 4, 5 and 10: work out each square, then colour by the key.","Use the 2, 3, 4, 5 and 10 times tables to colour a mosaic.",
+   NO("× means <b>groups of</b>. 4 × 6 is 4 groups of 6, so it is 24. 6 × 4 gives the same answer. Colour each square to match its answer."),
+   MOS("Times tables mosaic",["llllryllll","lllrryylll","llrrryyyll","lrrrryyyyl","lggggooool","llgggoooll","lllggoolll","llllgollll","lllllnllll","llllllnlll"],
+    {l:[40,'light blue'],r:[12,'red'],y:[18,'yellow'],g:[20,'green'],o:[24,'orange'],n:[30,'brown']},QTAB2,43),
+   NO("<b>Look again:</b> Write two times facts for 24: ____ × ____ = 24 &nbsp; and &nbsp; ____ × ____ = 24")),
+  pg("Mosaic: Ice cream treat","Sharing: work out each division, then colour by the key.","Divide by 2, 3, 4, 5 and 10 to colour a mosaic.",
+   NO("÷ means <b>share equally</b>. 20 ÷ 4 means share 20 into 4 equal groups: each group gets 5. Use your times tables to help: 4 × 5 = 20."),
+   MOS("Division mosaic",["lllpppplll","llpprpppll","lpppppprpl","pppppppppp","looooooool","llooooooll","llooooooll","llloooolll","lllloollll","lllloollll"],
+    {l:[9,'light blue'],p:[6,'pink'],r:[4,'red'],o:[7,'orange']},QDIV,53),
+   NO("<b>Count it:</b> How many red sprinkles? ______ &nbsp; Write a division fact with the answer 7: ______ ÷ ______ = 7")),
+  pg("Cut and stick: Tables and big numbers","Cut out the number cards. Sort them and stick each one in the right column.","Sort numbers by times table and compare 3-digit numbers with 500.",
+   NO("Count in 4s: 4, 8, 12, 16, 20 ... Count in 5s: 5, 10, 15, 20, 25 ... No card here is in both tables."),
+   SO("1. Is it in the 4 times table or the 5 times table?",["4 times table","5 times table"],["8","15","24","35","12","45","32","25","16","50","28","5"],[0,1,0,1,0,1,0,1,0,1,0,1]),
+   SO("2. Less than 500 or more than 500?",["Less than 500","More than 500"],["385","612","499","501","250","908","147","730","455","566"],[0,1,0,1,0,1,0,1,0,1])),
+  pg("Cut and stick: Bonds and odd or even","Cut out the cards and stick each one in the right column. For odd or even, look only at the ones digit.","Sort sums that make 50 or 100, and sort 3-digit numbers into odd and even.",
+   SO("1. Does it make 50 or 100?",["Makes 50","Makes 100"],["60 + 40","25 + 25","30 + 20","75 + 25","45 + 5","55 + 45","10 + 40","80 + 20","35 + 15","90 + 10"],[1,0,0,1,0,1,0,1,0,1]),
+   SO("2. Odd or even?",["Odd","Even"],["347","520","118","999","206","433","785","642","150","271","804","169"],[0,1,1,0,1,0,0,1,1,0,1,0])),
+  pg("Number tracing strips: 3-digit numbers","Trace the grey numbers. Start at the dark one and copy it neatly.","Write 3-digit numbers neatly and count in 100s, 50s and 10s.",
+   TR("Trace each number",["125","250","375","500","750"],6),
+   BX("Fill in the counting strips",["100|200|{{300}}|400|{{500}}|600|{{700}}|800|{{900}}|1000","50|100|{{150}}|200|{{250}}|300|{{350}}|400|{{450}}|500","460|450|{{440}}|430|{{420}}|410|{{400}}|390|{{380}}|370"])),
+  pg("Number tracing strips: words and tables","Trace the number words, then fill in the counting strips.","Write number words and count in 3s, 4s and 5s.",
+   TR("Trace the number words",["hundred","thousand","seventy","ninety","forty"],3),
+   BX("Count in 3s, 4s and 5s",["3|6|{{9}}|12|{{15}}|18|{{21}}|24|{{27}}|30","4|8|{{12}}|16|{{20}}|24|{{28}}|32|{{36}}|40","105|110|{{115}}|120|{{125}}|130|{{135}}|140|{{145}}|150"])),
+  pg("Challenge cards ★★★: Number riddles","Cut out the cards or do them on the sheet. Read each riddle and write the number.","Solve number riddles using place value, times tables, sharing and adding.",
+   F("Who am I?",["I have 3 hundreds, 4 tens and 7 ones. I am {{347}}.","I am 100 more than 256. I am {{356}}.","I am 10 less than 500. I am {{490}}.","I have 6 hundreds, 5 tens and 0 ones. I am {{650}}.",
+    "Double me and you get 50. I am {{25}}.","I am 4 groups of 6. I am {{24}}.","Share me equally between 5 and each gets 7. I am {{35}}.","I am 1 more than 999. I am {{1000}}.",
+    "Add me to 45 and you get 100. I am {{55}}.","I am half of 90. I am {{45}}.","I am the sum of 38 and 27. I am {{65}}.","Take 19 away from me and you get 40. I am {{59}}.",
+    "I am in the 4 times table and I am between 29 and 33. I am {{32}}.","I am a quarter of 20. I am {{5}}.","I come just before 700. I am {{699}}.","I have 8 hundreds and no tens or ones. I am {{800}}."],2),
+   NO("<b>Make your own:</b> Write a riddle for a friend. &nbsp; I am ____________________________________. I am ______.")),
+  pg("Challenge cards ★★★: Think it through","Read each card. Think, then answer. Explain to a grown-up how you know.","Reason about numbers: true or false, spot the mistake and missing numbers.",
+   CH("1. True or false? Circle.",[["4 × 6 = 6 × 4",0],["35 ÷ 5 = 6",1],["300 + 40 + 5 = 345",0],["605 is more than 650",1],["A quarter of 12 is 3",0]],TF),
+   F("2. Spot the mistake. Write the right answer.",["Hamza says 47 + 36 = 73. It is {{83}}.","Mina says 6 hundreds and 8 ones is 68. It is {{608}}.","Zain says 52 − 27 = 35. It is {{25}}.","Hiba says 3 × 8 = 21. It is {{24}}."],1),
+   BX("3. The middle box is the total of the two outside numbers. Fill in the blank.",["35|{{80}}|45","{{26}}|70|44","120|{{350}}|230"]),
+   NO("<b>My fun pack stars</b>: colour a star for each page you finished. ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆"))
+ ]);
+});

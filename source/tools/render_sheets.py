@@ -89,10 +89,10 @@ if mode == 'zoom':
     with sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page()
         pg.goto('file://' + local); pg.wait_for_timeout(1000)
-        z = pg.evaluate('''()=>{const box=document.createElement('div');document.body.appendChild(box);const out={};
-          for(const k in ZOOM)delete ZOOM[k];const fits=(sid,i,zz)=>[false,true].every(k=>{ZOOM[sid+'-'+(i+1)]=zz;box.innerHTML=sheetHTML(sid,i,k);const b=box.querySelector('.sh-body'),c=box.querySelector('.sh-in');const br=b.getBoundingClientRect();if(c.getBoundingClientRect().height>b.clientHeight-8)return false;for(const el of c.querySelectorAll('*')){const r=el.getBoundingClientRect();if(r.width&&(r.right>br.right+1||r.left<br.left-1))return false}return true});
-          for(const s of SUBJECTS)PAGES[s.id].forEach((p,i)=>{let lo=1,hi=1.45;if(!fits(s.id,i,1)){out[s.id+'-'+(i+1)]=1;return}
-            for(let n=0;n<10;n++){const m=(lo+hi)/2;fits(s.id,i,m)?lo=m:hi=m}out[s.id+'-'+(i+1)]=Math.floor(lo*100)/100});box.remove();return out}''')
+        z = pg.evaluate('''(only)=>{const box=document.createElement('div');document.body.appendChild(box);const out=only?{...ZOOM}:{};
+          if(!only)for(const k in ZOOM)delete ZOOM[k];const fits=(sid,i,zz)=>[false,true].every(k=>{ZOOM[sid+'-'+(i+1)]=zz;box.innerHTML=sheetHTML(sid,i,k);const b=box.querySelector('.sh-body'),c=box.querySelector('.sh-in');const br=b.getBoundingClientRect();if(c.getBoundingClientRect().height>b.clientHeight-8)return false;for(const el of c.querySelectorAll('*')){const r=el.getBoundingClientRect();if(r.width&&(r.right>br.right+1||r.left<br.left-1))return false}return true});
+          for(const s of SUBJECTS)if(!only||only.includes(s.id))PAGES[s.id].forEach((p,i)=>{let lo=1,hi=1.45;if(!fits(s.id,i,1)){out[s.id+'-'+(i+1)]=1;return}
+            for(let n=0;n<10;n++){const m=(lo+hi)/2;fits(s.id,i,m)?lo=m:hi=m}out[s.id+'-'+(i+1)]=Math.floor(lo*100)/100});box.remove();return out}''', os.environ['ZOOM_SUB'].split(',') if os.environ.get('ZOOM_SUB') else None)
         b.close()
     print(z)
     h = open(SITE + '/src/render.js').read()

@@ -185,3 +185,63 @@ FUNP.push(({addFun})=>{
    NO("<b>My fun pack stars</b>: colour a star for each page you finished. ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆"))
  ]);
 });
+
+/* KG question makers: adding and taking away within 10, tens and ones to 50, doubles and halves */
+const QADDK=(n,rnd)=>{const a=RI(rnd,1,n-1);return `${a} + ${n-a}`};
+const QSUBK=(n,rnd)=>{const a=RI(rnd,n+1,10);return `${a} − ${a-n}`};
+const QPVK=(n,rnd)=>{const t=Math.floor(n/10)*10,o=n%10,k=RI(rnd,0,3);
+ if(o===0)return [`${t-10} + 10`,`10 + ${t-10}`,`${n-1} + 1`,`${n/10} tens`][k];
+ return [`${t} + ${o}`,`${o} + ${t}`,`${n-1} + 1`,`${n+1} − 1`][k]};
+const QDHK=(n,rnd)=>{const f=[`½ of ${2*n}`];if(n%2===0)f.push(`${n/2} + ${n/2}`);return f[RI(rnd,0,f.length-1)]};
+const MOSK=(...a)=>({...MOS(...a),size:66});
+
+FUNP.push(({addFun})=>{
+ const MOSN="A grown-up can read the key. Work out each square, then colour it in the colour that matches the answer. A picture will appear!";
+ addFun("kg-maths",[
+  pg("Colour by number: A big flower","Add the two numbers in each square, then colour it by the key.","Add within 10 and use the answer to colour a picture.",
+   NO(MOSN+" Use your fingers or draw dots to help you add."),
+   MOSK("Adding within 10",["bbbrrbbb","bbrrrrbb","brryyrrb","brryyrrb","bbrrrrbb","bbbggbbb","bggggggb","nnnnnnnn"],
+    {b:[5,'light blue'],r:[7,'red'],y:[9,'yellow'],g:[6,'green'],n:[10,'brown']},QADDK,13),
+   NO("<b>What did you find?</b> A ______________________. &nbsp; How many yellow squares? ______")),
+  pg("Colour by number: Little fish","Take away in each square, then colour it by the key.","Take away within 10 and use the answer to colour a picture.",
+   NO(MOSN+" Start with the big number and count back."),
+   MOSK("Taking away within 10",["bbbbbbbb","bbooobbo","bopoooob","boooooob","bbooobbo","gbbbbbbg","gbbgbbgg","yyyyyyyy"],
+    {b:[4,'blue'],o:[6,'orange'],p:[2,'purple'],g:[3,'green'],y:[5,'yellow']},QSUBK,29),
+   NO("<b>What did you find?</b> A ______________________. &nbsp; How many orange squares? ______")),
+  pg("Mosaic: Beep beep, red car","Tens and ones: work out each number, then colour by the key.","Use tens and ones to 50 to colour a mosaic.",
+   NO("Every square hides a number. 20 + 4 is 2 tens and 4 ones, so it is 24. 49 + 1 is one more than 49, so it is 50."),
+   MOSK("Tens and ones mosaic",["llllllll","llllllll","llrrrrll","lrryyrrl","rrrrrrrr","rrrrrrrr","lnnllnnl","kkkkkkkk"],
+    {l:[24,'light blue'],r:[41,'red'],y:[35,'yellow'],n:[18,'brown'],k:[50,'grey']},QPVK,43),
+   NO("<b>Count it:</b> How many red squares? ______ &nbsp; How many wheels? ______")),
+  pg("Mosaic: The sunny tree","Doubles and halves: work out each square, then colour by the key.","Use doubles and halves to colour a mosaic.",
+   NO("A <b>double</b> is the same number twice: 3 + 3 = 6. <b>½</b> means half: share into 2 equal groups. ½ of 8 is 4."),
+   MOSK("Doubles and halves mosaic",["lllllyyl","llgglyyl","lgggglll","ggggggll","lgggglll","lllnllll","lllnllll","gggggggg"],
+    {l:[4,'light blue'],y:[5,'yellow'],g:[3,'green'],n:[1,'brown']},QDHK,53),
+   NO("<b>Look again:</b> What is up in the sky? ______________ &nbsp; Draw 6 dots and share them into 2 equal groups.")),
+  pg("Cut and stick: Number sort","Cut out the cards. Sort them and stick each one in the right column.","Sort sums that make 5 or 10, and numbers less or more than 20.",
+   NO("Two numbers that make 10 are <b>friends of 10</b>: 6 + 4, 7 + 3, 8 + 2. Count on with your fingers to check."),
+   SO("1. Does it make 5 or 10?",["Makes 5","Makes 10"],["3 + 2","6 + 4","4 + 1","7 + 3","2 + 3","5 + 5","1 + 4","8 + 2","0 + 5","9 + 1"],[0,1,0,1,0,1,0,1,0,1]),
+   SO("2. Less than 20 or more than 20?",["Less than 20","More than 20"],["12","35","19","21","8","44","15","30","17","26"],[0,1,0,1,0,1,0,1,0,1])),
+  pg("Cut and stick: Money and time","Cut out the cards. Sort them and stick each one in the right column.","Sort coins and notes, and things we do in the morning or at night.",
+   NO("Pakistan has coins of 1, 2, 5 and 10 rupees. Notes are paper money: 10, 20, 50, 100 rupees and more."),
+   SO("1. Coin or note?",["Coin","Note"],["Rs 1","Rs 20","Rs 2","Rs 50","Rs 5","Rs 100","Rs 500","Rs 1000"],[0,1,0,1,0,1,1,1]),
+   SO("2. Morning or night?",["Morning","Night"],["eat breakfast","see the moon","go to school","go to bed","the sun comes up","put on pyjamas","say good morning","say good night"],[0,1,0,1,0,1,0,1])),
+  pg("Number tracing strips: 21 to 50","Trace the grey numbers. Start at the dark one and copy it neatly.","Write the numbers 21 to 50 neatly.",
+   TR("Trace each number",["21","25","30","38","44"],6),
+   BX("Write the missing numbers on the strip",["21|22|{{23}}|24|{{25}}|26|{{27}}|28|{{29}}|30","31|{{32}}|33|{{34}}|35|{{36}}|37|{{38}}|39|{{40}}","41|42|{{43}}|44|{{45}}|46|{{47}}|48|{{49}}|50"])),
+  pg("Number tracing strips: words and counting","Trace the number words, then fill in the counting strips.","Write number words and count in 2s, 5s and 10s.",
+   TR("Trace the number words",["one","two","three","four","five"],4),
+   BX("Count in 2s, 5s and 10s",["2|4|{{6}}|8|{{10}}|12|{{14}}|16|{{18}}|20","5|10|{{15}}|20|{{25}}|30|{{35}}|40|{{45}}|50","10|20|{{30}}|40|{{50}}"])),
+  pg("Challenge cards ★★★: Number riddles","A grown-up reads each riddle. Think, then write the number.","Solve number riddles using numbers to 50, adding and halves.",
+   F("Who am I?",["I come just after 9. I am {{10}}.","I am 1 more than 24. I am {{25}}.","I am 1 less than 40. I am {{39}}.","I have 3 tens and 2 ones. I am {{32}}.",
+    "Double me and you get 8. I am {{4}}.","I am half of 10. I am {{5}}.","Add me to 3 and you get 7. I am {{4}}.","Take 2 away from me and you get 6. I am {{8}}.",
+    "I am between 19 and 21. I am {{20}}.","I make 10 with 6. I am {{4}}.","I come just before 50. I am {{49}}.","I have 4 tens and 0 ones. I am {{40}}."],2),
+   {t:'pics',h:'Count and circle how many.',items:[[7,'star',[6,7,8]],[9,'heart',[8,9,10]],[5,'circle',[4,5,6]]]},
+   NO("<b>Make your own:</b> Say a riddle to a grown-up. &nbsp; I am ______________________. I am ______.")),
+  pg("Challenge cards ★★★: Think it through","Read each card. Think, then answer. Tell a grown-up how you know.","Reason about numbers: true or false, spot the mistake and part, part, whole.",
+   CH("1. True or false? Circle.",[["3 + 4 = 4 + 3",0],["9 − 5 = 3",1],["Half of 6 is 3",0],["28 is more than 32",1],["5 + 5 = 10",0]],TF),
+   F("2. Spot the mistake. Write the right answer.",["Ali says 6 + 3 = 8. It is {{9}}.","Sara says 2 tens and 7 ones is 72. It is {{27}}.","Bilal says one less than 30 is 31. It is {{29}}."],1),
+   BX("3. The middle box is the whole. The outside boxes are the parts. Fill in the blank.",["4|{{7}}|3","{{2}}|8|6","5|{{10}}|5"]),
+   NO("<b>My fun pack stars</b>: colour a star for each page you finished. ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆"))
+ ]);
+});

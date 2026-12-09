@@ -127,3 +127,61 @@ FUNP.push(({addFun})=>{
    NO("<b>My fun pack stars</b>: colour a star for each page you finished. ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆"))
  ]);
 });
+
+/* Grade 3 question makers: mixed tables 2 to 10, division facts, adding and taking away tens across hundreds, fractions of amounts */
+const QTAB3=(n,rnd)=>{const f=[];for(let a=2;a<=10;a++){if(n%a===0&&n/a>=2&&n/a<=10)f.push(`${a} × ${n/a}`)}return f[RI(rnd,0,f.length-1)]};
+const QDIV3=(n,rnd)=>{const d=RI(rnd,2,10);return `${n*d} ÷ ${d}`};
+const QTEN=(n,rnd)=>{const k=RI(rnd,2,9)*10;return rnd()<.5?`${n-k} + ${k}`:`${n+k} − ${k}`};
+const QFR=(n,rnd)=>{const d=RI(rnd,2,5);return `1/${d} of ${n*d}`};
+
+FUNP.push(({addFun})=>{
+ const MOSN="Work out each question. Then colour the square in the colour that matches the answer. A picture will appear!";
+ const M3=(...a)=>({...MOS(...a),size:64,w:76});
+ addFun("g3-maths",[
+  pg("Colour by number: Mountain morning","Mixed times tables: work out each square, then colour it by the key.","Use the times tables up to 10 × 10 to colour a picture.",
+   NO("Work out each question, then colour the square to match the answer. Tip: 4&nbsp;×&nbsp;6 and 6&nbsp;×&nbsp;4 give the same answer."),
+   M3("Times tables mosaic",["lllllllyyl","lllglllyyl","llggglllll","lgggggllgl","gggggggggg","gggggggggg","eeeeeeeeee","eeoeeeeoee","eeeeeoeeee","bbbbbbbbbb"],
+    {l:[24,'light blue'],y:[72,'yellow'],g:[36,'grey'],e:[18,'green'],o:[63,'orange'],b:[40,'blue']},QTAB3,17),
+   NO("<b>What did you find?</b> It is a ______________________. &nbsp; Write all the times facts you used for 36: ______________________")),
+  pg("Colour by number: Butterfly garden","Division facts: work out each square, then colour it by the key.","Divide using the times tables up to 10 to colour a picture.",
+   NO("Work out each question, then colour the square to match the answer. Use a times fact: 7 × 8 = 56, so 56 ÷ 8 = 7."),
+   M3("Division mosaic",["llnllllnll","lllnllnlll","ppppnnpppp","poppnnppop","ppppnnpppp","lpppnnpppl","llyynnyyll","lyyynnyyyl","llyyllyyll","llllllllll"],
+    {l:[9,'light blue'],n:[3,'brown'],p:[7,'purple'],o:[4,'orange'],y:[8,'yellow']},QDIV3,31),
+   NO("<b>Count it:</b> How many orange spots? ______ &nbsp; Write a division fact with the answer 8: ______ ÷ ______ = 8")),
+  pg("Mosaic: Flower pot","Add or take away tens: work out each square, then colour by the key.","Add and subtract multiples of 10, crossing the hundreds, to colour a mosaic.",
+   NO("Count on or back in tens. 470 + 50: make 500 first, then 20 more is <b>520</b>. 610&nbsp;−&nbsp;40: back to 600 first, then 30 less is <b>570</b>."),
+   M3("Tens across hundreds",["llllrrllll","lllryyrlll","lllryyrlll","llllrrllll","lllllgllll","llgglgllll","lllllgglll","llnnnnnnll","lllnnnnlll","eeeeeeeeee"],
+    {l:[350,'light blue'],r:[420,'red'],y:[500,'yellow'],g:[280,'green'],n:[610,'brown'],e:[730,'grey']},QTEN,47),
+   NO("<b>Look again:</b> Which number did you colour the most? ______ &nbsp; Make 500 in two ways: ______ + ______ &nbsp; ______ − ______")),
+  pg("Mosaic: Watermelon slice","Fractions of amounts: work out each square, then colour by the key.","Find a half, a third, a quarter and a fifth of an amount to colour a mosaic.",
+   NO("To find a fraction of an amount, divide by the bottom number. 1/4 of 20 means share 20 into 4 equal groups: 20 ÷ 4 = 5."),
+   M3("Fractions mosaic",["llllllllll","gggggggggg","grrnrrnrrg","lgrrrrrrgl","lgrnrrnrgl","llgrrrrgll","llgrnrrgll","lllgrrglll","llllggllll","llllllllll"],
+    {l:[8,'light blue'],g:[6,'green'],r:[9,'red'],n:[4,'brown']},QFR,59),
+   NO("<b>Count it:</b> How many seeds? ______ &nbsp; How many green squares make the skin? ______")),
+  pg("Cut and stick: Multiples and rounding","Cut out the number cards. Sort them and stick each one in the right column.","Sort multiples of 6 and 7, and round 3-digit numbers to the nearest 100.",
+   NO("Count in 6s: 6, 12, 18, 24 ... Count in 7s: 7, 14, 21, 28 ... No card here is in both tables. To round to the nearest 100, look at the tens digit: 5 or more rounds up."),
+   SO("1. Is it a multiple of 6 or of 7?",["Multiple of 6","Multiple of 7"],["12","14","18","21","24","28","30","35","36","49","54","56"],[0,1,0,1,0,1,0,1,0,1,0,1]),
+   SO("2. Does it round to 300 or 400?",["Rounds to 300","Rounds to 400"],["340","361","285","350","312","399","251","375","349","449"],[0,1,0,1,0,1,0,1,0,1])),
+  pg("Cut and stick: Fractions and Roman numerals","Cut out the cards and stick each one in the right column.","Sort fractions equal to a half or a quarter, and Roman numerals below or above 20.",
+   NO("Equal to <b>1/2</b>: the top number is half the bottom number. Equal to <b>1/4</b>: the top number is a quarter of the bottom number. I = 1, V = 5, X = 10."),
+   SO("1. Is it the same as 1/2 or 1/4?",["Same as 1/2","Same as 1/4"],["2/4","3/12","4/8","2/8","5/10","4/16","6/12","5/20","10/20","25/100"],[0,1,0,1,0,1,0,1,0,1]),
+   SO("2. Less than 20 or 20 and more?",["Less than 20","20 and more"],["XIV","XXIII","IX","XXX","XVIII","XL","VII","XXVI","XIX","XXI"],[0,1,0,1,0,1,0,1,0,1])),
+  pg("Number tracing strips: 4-digit numbers","Trace the grey numbers. Start at the dark one and copy it neatly.","Write 4-digit numbers neatly and count in 1000s, 25s and 100s.",
+   TR("Trace each number",["1000","2500","4321","7050","9999"],6),
+   BX("Fill in the counting strips",["1000|2000|{{3000}}|4000|{{5000}}|6000|{{7000}}|8000|{{9000}}|10000","25|50|{{75}}|100|{{125}}|150|{{175}}|200|{{225}}|250","1300|1200|{{1100}}|1000|{{900}}|800|{{700}}|600|{{500}}|400"])),
+  pg("Number tracing strips: Roman numerals and tables","Trace the Roman numerals, then fill in the counting strips.","Write Roman numerals and count in 6s, 7s and 9s.",
+   TR("Trace the Roman numerals",["VI","IX","XII","XIX","XXIV"],4),
+   BX("Count in 6s, 7s and 9s",["6|12|{{18}}|24|{{30}}|36|{{42}}|48|{{54}}|60","7|14|{{21}}|28|{{35}}|42|{{49}}|56|{{63}}|70","9|18|{{27}}|36|{{45}}|54|{{63}}|72|{{81}}|90"])),
+  pg("Challenge cards ★★★: Number riddles","Cut out the cards or do them on the sheet. Read each riddle and write the number.","Solve number riddles using place value, tables, fractions, area and Roman numerals.",
+   F("Who am I?",["I have 4 thousands, 2 hundreds, 0 tens and 6 ones. I am {{4206}}.","I am 1000 more than 3450. I am {{4450}}.","I am 100 less than 2030. I am {{1930}}.","I am 7 groups of 8. I am {{56}}.",
+    "Share me equally between 9 and each gets 6. I am {{54}}.","I am a quarter of 36. I am {{9}}.","Double me and you get 150. I am {{75}}.","I am XIV in Roman numerals. I am {{14}}.",
+    "I am 345 rounded to the nearest 10. I am {{350}}.","Add me to 275 and you get 500. I am {{225}}.","I am 23 × 3. I am {{69}}.","Take 48 away from me and you get 152. I am {{200}}.",
+    "I am a rectangle 6 cm long and 4 cm wide. My area is {{24}} square cm.","I am 84 shared equally between 4. I am {{21}}.","I come just before 5000. I am {{4999}}.","I am a square with sides of 5 cm. My perimeter is {{20}} cm."],2),
+   NO("<b>Make your own:</b> Write a riddle for a friend. &nbsp; I am ____________________________________. I am ______.")),
+  pg("Challenge cards ★★★: Think it through","Read each card. Think, then answer. Explain to a grown-up how you know.","Reason about numbers: true or false, spot the mistake and missing numbers.",
+   CH("1. True or false? Circle.",[["6 × 7 = 7 × 6",0],["72 ÷ 8 = 8",1],["2 quarters is the same as 1 half",0],["4050 is more than 4500",1],["XL means 40",0]],TF),
+   F("2. Spot the mistake. Write the right answer.",["Ahmed says 36 × 2 = 62. It is {{72}}.","Noor says 4 thousands and 7 ones is 47. It is {{4007}}.","Usman says 500 − 136 = 474. It is {{364}}.","Fiza says a 3 cm by 2 cm rectangle has a perimeter of 6 cm. It is {{10}} cm."],1),
+   BX("3. The middle box is the total of the two outside numbers. Fill in the blank.",["250|{{600}}|350","{{475}}|1000|525","1200|{{2000}}|800"]),
+   NO("<b>My fun pack stars</b>: colour a star for each page you finished. ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆"))
+ ]);
+});

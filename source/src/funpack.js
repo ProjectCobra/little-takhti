@@ -245,3 +245,61 @@ FUNP.push(({addFun})=>{
    NO("<b>My fun pack stars</b>: colour a star for each page you finished. ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆"))
  ]);
 });
+
+/* Nursery question makers: numbers 1 to 10 as numerals, dots to count, adding with 0 to 6 */
+const QNUM=n=>String(n);
+const QDOT=n=>'●'.repeat(n);
+const QADDN=(n,rnd)=>{const a=RI(rnd,0,n);return `${a} + ${n-a}`};
+const MOSN6=(h,pic,legend,gen,seed,fs)=>({...MOS(h,pic,legend,gen,seed),size:84,fs:fs||1.5});
+const PC=(n,w)=>`<img src="img/${n}.svg" alt="" style="height:34px;width:34px;vertical-align:middle;margin-right:4px">${w}`;
+
+FUNP.push(({addFun})=>{
+ const MOSN="A grown-up reads the key. Look at the number in each square, then colour it in the colour that matches. A picture will appear!";
+ addFun("nursery-maths",[
+  pg("Colour by number: A red apple","Find the number in each square, then colour it by the key.","Know the numbers 1 to 4 and use them to colour a picture.",
+   NO(MOSN+" Say each number out loud as you colour."),
+   MOSN6("Numbers 1 to 4",["bbbnbb","bbbngb","brrrrb","brrrrb","brrrrb","bbrrbb"],
+    {b:[1,'light blue'],r:[2,'red'],n:[3,'brown'],g:[4,'green']},QNUM,61),
+   NO("<b>What did you find?</b> An ______________. &nbsp; How many green squares? ______")),
+  pg("Colour by number: My little house","Count the dots in each square, then colour it by the key.","Count up to 5 dots and use the number to colour a picture.",
+   NO("Touch each dot with your finger and count: 1, 2, 3. The last number you say is how many. Then find that number in the key."),
+   MOSN6("Count the dots",["bbrrbb","brrrrb","rrrrrr","byyyyb","bynnyb","gynnyg"],
+    {b:[1,'light blue'],r:[2,'red'],y:[3,'yellow'],n:[4,'brown'],g:[5,'green']},QDOT,67,1.2),
+   NO("<b>What did you find?</b> A ______________. &nbsp; What colour is the roof? ______________")),
+  pg("Mosaic: Sail away","Add the two numbers in each square, then colour it by the key.","Add small numbers to 6 and use the answer to colour a mosaic.",
+   NO("<b>+</b> means put together. 2 + 1: hold up 2 fingers, then 1 more. Count them all: 3. Adding 0 means adding nothing, so 4 + 0 is still 4."),
+   MOSN6("Adding to 6",["llwlll","llwwll","llwwwl","llnlll","nnnnnn","bbbbbb"],
+    {l:[6,'light blue'],w:[5,'red'],n:[4,'brown'],b:[3,'blue']},QADDN,71),
+   NO("<b>What did you find?</b> A ______________ on the sea. &nbsp; How many red squares? ______")),
+  pg("Mosaic: The pink tree","Find the number in each square, then colour it by the key.","Know the numbers 6 to 10 and use them to colour a mosaic.",
+   NO("These are big numbers! 6, 7, 8, 9, 10. A grown-up can point to each number on the key and say it with you."),
+   MOSN6("Numbers 6 to 10",["lllyyl","lppyyl","pppppl","lpppll","llnlll","gggggg"],
+    {l:[6,'light blue'],y:[7,'yellow'],p:[8,'pink'],n:[9,'brown'],g:[10,'green']},QNUM,73),
+   NO("<b>Count it:</b> How many yellow squares? ______ &nbsp; How many brown squares? ______")),
+  pg("Cut and stick: Big or small?","Cut out the cards. Sort them and stick each one in the right column.","Sort things by size, and numbers up to 5 or more than 5.",
+   NO("A grown-up reads each card. Think: is it <b>big</b> like an elephant, or <b>small</b> like an ant?"),
+   SO("1. Big or small?",["Big","Small"],[PC('elephant','elephant'),PC('ant','ant'),PC('bus','bus'),PC('mouse','mouse'),PC('spouting-whale','whale'),PC('lady-beetle','ladybird'),PC('house','house'),PC('cherries','cherries')],[0,1,0,1,0,1,0,1]),
+   SO("2. Up to 5, or more than 5?",["1 to 5","6 to 10"],["3","8","1","7","5","10","2","6","4","9"],[0,1,0,1,0,1,0,1,0,1])),
+  pg("Cut and stick: Round or corners?","Cut out the cards. Sort them and stick each one in the right column.","Sort shapes around us, and things that are heavy or light.",
+   NO("A <b>circle</b> is round and has no corners. A <b>square</b> and a <b>triangle</b> have corners. Run your finger round each picture to feel it."),
+   SO("1. Round, or has corners?",["Round","Has corners"],[PC('coin','coin'),PC('window','window'),PC('full-moon','full moon'),PC('triangular-flag','flag'),PC('cookie','biscuit'),PC('framed-picture','picture frame'),PC('soccer-ball','ball'),PC('pizza','pizza slice')],[0,1,0,1,0,1,0,1]),
+   SO("2. Heavy or light?",["Heavy","Light"],[PC('cow','cow'),PC('feather','feather'),PC('rock','big rock'),PC('balloon','balloon'),PC('tractor','tractor'),PC('leaf-fluttering-in-wind','leaf')],[0,1,0,1,0,1])),
+  pg("Number tracing strips: 1 to 5","Trace the grey numbers. Start at the dark one and go slowly.","Write the numbers 1 to 5 neatly.",
+   TR("Trace each number",["1","2","3","4","5"],6),
+   BX("Write the missing numbers on the strip",["1|2|{{3}}|4|{{5}}|6|{{7}}|8|{{9}}|10"])),
+  pg("Number tracing strips: 6 to 10 and counting","Trace the grey numbers, then fill in the counting strips.","Write the numbers 6 to 10 neatly, and count forwards and back.",
+   TR("Trace each number",["6","7","8","9","10"],6),
+   BX("Count on and count back",["11|12|{{13}}|14|{{15}}|16|{{17}}|18|{{19}}|20","10|9|{{8}}|7|{{6}}|5|{{4}}|3|{{2}}|1"])),
+  pg("Challenge cards ★★★: Number riddles","A grown-up reads each riddle. Think, then write or say the number.","Solve number riddles with numbers to 10 and one more or one less.",
+   F("Who am I?",["I come just after 4. I am {{5}}.","I come just before 3. I am {{2}}.","I am one more than 6. I am {{7}}.","I am one less than 10. I am {{9}}.",
+    "I come between 7 and 9. I am {{8}}.","I am the number of fingers on one hand. I am {{5}}.","I am how many sides a triangle has. I am {{3}}.","I am how many sides a square has. I am {{4}}.",
+    "1 + 1 makes me. I am {{2}}.","3 + 3 makes me. I am {{6}}."],2),
+   PI("Count and circle how many.",[[6,'star',[5,6,7]],[9,'heart',[8,9,10]],[4,'circle',[3,4,5]],[7,'square',[6,7,8]]]),
+   NO("<b>Make your own:</b> Say a riddle to a grown-up. &nbsp; I come just after ______. I am ______.")),
+  pg("Challenge cards ★★★: Think it through","Read each card. Think, then answer. Tell a grown-up how you know.","Reason about numbers, groups and patterns: true or false, more and what comes next.",
+   CH("1. True or false? Circle.",[["5 is more than 3",0],["2 + 1 = 4",1],["A circle has no corners",0],["9 comes after 10",1],["4 + 0 = 4",0]],TF),
+   CM("2. Circle the group with more.",[[5,3,'star'],[4,7,'heart']]),
+   PT("3. What comes next? Draw it in the box.",[[['circle','square','circle','square','circle'],'square'],[['star','star','heart','star','star'],'heart'],[['tri','circle','tri','circle','tri'],'circle']]),
+   NO("<b>My fun pack stars</b>: colour a star for each page you finished. ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆"))
+ ]);
+});

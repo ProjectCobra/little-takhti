@@ -7,3 +7,4 @@ One line per post: date, format, topic, cover colour, link.
 - 2026-11-26 | carousel, screen-free activity how-to (4 slides) | Make a clay tablet (Mesopotamia, Grade 3 History) | yellow | social/2026-11-26-clay-tablet | posted | https://www.instagram.com/p/DgMVovNkXhF/
 - 2026-11-30 | carousel, routine chart to save (4 slides) | Body care routine: morning, hand washing, bedtime (Nursery GK My body) | green | social/2026-11-30-body-care-chart | posted | https://www.instagram.com/p/DgZb_SfEbIQ/
 - 2026-12-08 | carousel, odd one out quiz cards (4 slides) | Winter odd one out: winter clothes (KG GK Clothes for each season) | yellow | social/2026-12-08-winter-odd-one-out | ready
+- 2026-12-10 | carousel, this or that game (4 slides) | Which plate has more? snack-time maths game (KG Maths More and less) | green | social/2026-12-10-which-has-more | ready

@@ -494,3 +494,4 @@ Daily practice and fun, after the depth batches:
 - 10 Dec 2026 (17:20 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Switch to weekly refused again; Sumbul already notified.
 - 10 Dec 2026 (18:20 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Switch to weekly refused again; Sumbul already notified.
 - 10 Dec 2026 (20:15 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Content builder still fires hourly; Sumbul already notified.
+- 10 Dec 2026 (21:15 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Content builder still fires hourly; Sumbul already notified.

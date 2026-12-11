@@ -8206,3 +8206,6 @@ DEPTH.push(({addPages})=>{const S='g1-islamiat';
    BK(['kind','love','gentle','food','water','sunlight','plant','care']),
    DR('Draw yourself caring for an animal or a plant.',175))]);
 });
+
+/* December tests revision topics (Classroom revision packs, 4 and 5 Dec 2026): appended last so no page number moves */
+DEPTH.push(({addTopic})=>CLASSROOM_DEC_REV.forEach(([sid,t])=>addTopic(sid,t)));

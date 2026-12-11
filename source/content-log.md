@@ -201,3 +201,4 @@ New content added to Little Takhti, newest last.
 - 10 Dec 2026 (12:20 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Switch to weekly refused again; Sumbul already notified.
 - 10 Dec 2026 (14:15 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Switch to weekly refused again; Sumbul already notified.
 - 10 Dec 2026 (17:20 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Switch to weekly refused again; Sumbul already notified.
+- 11 Dec 2026: weekly check (Week 15), nothing new needed; every subject already reaches Week 17.

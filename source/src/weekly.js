@@ -697,3 +697,107 @@ WEEKLY.push(()=>{
  mo(U,'میری گنتی',F('لکھیں۔',['۵ = {{پانچ}}','۸ = {{آٹھ}}'],2,1));
  mo(U,'الفاظ کی تختی: گنتی',CN(['red-apple','red-apple','red-apple','red-apple','red-apple'],'یہاں پانچ سیب ہیں: ایک، دو، تین، چار، پانچ۔','گنیں'),DR('اپنی پسند کا عدد لکھیں اور اتنی چیزیں بنائیں۔',110));
 });
+
+/* ===================== Grade 1 ICT, Week 18 (topic 16) =====================
+   Grade 1 English, Maths, Science, Social Studies and Urdu already reach Week 18 (Classroom and revision topics were appended),
+   so W18c only needs Grade 1 ICT. */
+WEEKLY.push(({addTopic,addPages})=>{
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const L='______________________________________________';
+ const S='g1-computer',T='Saving and finding my work';
+ addTopic(S,TP(T,"",[
+  pg("What Is a File?","Read the big idea. Then circle true or false.","Know that each piece of work on a computer is a file with a name.",
+   CN(["page-with-curl","framed-picture","memo"],"Everything we make on a computer is kept as a <b>file</b>. A drawing is a file. A story is a file. A photo is a file. Each file has a <b>name</b>, so we can find it again.","Files"),
+   CH("",[["A drawing on the computer is a file.",0],["Every file has a name.",0],["A file is a kind of fruit.",1],["A photo can be a file.",0]],TF),
+   BK(["drawing","story","photo","song"]),
+   FP("What kind of file is it? Use the words in the box.",[["artist-palette","a {{drawing}}"],["memo","a {{story}}"],["camera","a {{photo}}"],["musical-note","a {{song}}"]],2)),
+  pg("Folders Keep Files Tidy","Read the big idea. Then sort the files.","Know that a folder holds files of the same kind.",
+   CN(["file-folder","backpack"],"A <b>folder</b> holds files, like a school bag holds books. We keep files of the same kind together in one folder. Then our work is tidy and easy to find.","Folders"),
+   SO("Write each file in the right folder.",["Drawings","Stories"],["cat drawing","my holiday story","rainbow drawing","the lost kite story","flower drawing","a story about Eid"],[0,1,0,1,0,1]),
+   CH("True or false? Circle.",[["A folder can hold many files.",0],["A folder keeps work tidy.",0],["A folder can only hold one file.",1]],TF)),
+  pg("Saving My Work","Read the big idea. Then fill in the steps.","Know the steps to save work on a computer.",
+   CN(["floppy-disk","desktop-computer"],"When we <b>save</b>, the computer keeps our work, so it is still there next time. Click <b>Save</b>, type a good name, choose a folder and click OK. Save often, so no work is lost.","Save"),
+   BK(["drawing","Save","name","folder"]),
+   CY("",[["artist-palette","Make my {{drawing}}"],["floppy-disk","Click {{Save}}"],["keyboard","Type a {{name}}"],["file-folder","Choose a {{folder}}"],["check-mark-button","Click OK"]]),
+   CH("Circle yes or no.",[["The power goes off before we save. Can the work be lost?",0],["Should we save our work often?",0],["Can we find work again if we never saved it?",1]],YN)),
+  pg("Good File Names","Read the big idea. Then choose the better name.","Choose a file name that tells us what is inside.",
+   CN(["label","memo"],"A good file name tells us what is inside. <b>cat drawing</b> is a good name. <b>xyzq</b> is not, because nobody can tell what it is.","Good names"),
+   CH("Which name is better? Circle.",[["a picture of a house",["house drawing","aaa"],0],["a story about a dog",["zzz","dog story"],1],["a photo of Grandma",["Grandma photo","pic pic pic"],0],["a song about rain",["rain song","qwerty"],0]]),
+   WR("Write a good name for each file.",["a drawing of the sun: ______________________","a story about my cat: ______________________","a photo of my school: ______________________"])),
+  pg("Opening My Work","Read the big idea. Then fill in the steps.","Find a folder and open a saved file.",
+   CN(["open-file-folder","computer-mouse"],"To open saved work, find its folder and open it. Then <b>double click</b> the file. Double click means press the mouse button two times, quickly.","Open"),
+   BK(["folder","Open","click","back"]),
+   CY("",[["desktop-computer","Find the {{folder}}"],["open-file-folder","{{Open}} the folder"],["computer-mouse","Double {{click}} the file"],["framed-picture","My work is {{back}}!"]]),
+   CH("True or false? Circle.",[["Double click means press two times quickly.",0],["We open a file with the printer.",1],["A file is kept inside a folder.",0]],TF)),
+  pg("Oops! Undo and Delete","Read the big idea. Then circle yes or no.","Know what undo and delete do, and ask before deleting.",
+   CN(["counterclockwise-arrows-button","wastebasket"],"<b>Undo</b> takes back the last thing we did. <b>Delete</b> removes a file and sends it to the <b>bin</b>. Always ask a grown-up before you delete, because the work may be gone for good.","Undo and delete"),
+   CH("",[["I made a wrong line in my drawing. Can undo take it back?",0],["Should I delete my brother's files to make space?",1],["Should I ask a grown-up before I delete a file?",0],["Does undo send a file to the bin?",1]],YN),
+   BK(["undo","delete","bin"]),
+   F("Use the words in the box.",["To take back my last step, I use {{undo}}.","To remove a file, I {{delete}} it.","A deleted file goes to the {{bin}}."],1)),
+  pg("Where Does It Go?","Write each file in the right folder.","Sort files into folders by kind.",
+   SO("",["Drawings","Photos","Songs"],["tree drawing","photo of my school","birthday song","sun drawing","photo of my cat","rain song","star drawing","photo at the park","ABC song"],[0,1,2,0,1,2,0,1,2]),
+   CH("Which folder? Circle.",[["a photo of the sea",["Photos","Songs"],0],["a drawing of a car",["Drawings","Songs"],0],["a song about stars",["Photos","Songs"],1],["a drawing of a kite",["Drawings","Photos"],0]])),
+  pg("File Words","Match each word to what it means.","Know the words we use for saving and finding work.",
+   MA("Write the letter in the box.",["file","folder","save","open","delete","undo"],["holds many files","keep work for next time","one piece of work with a name","remove a file","take back the last step","look at saved work again"]),
+   BK(["file","folder","save","open"]),
+   F("Use the words in the box.",["My story is a {{file}}.","I keep my drawings in a {{folder}}.","I {{save}} my work before I switch off.","I {{open}} my story to read it again."],1)),
+  pg("Folder Sums","Read and solve.","Use maths with files and folders.",
+   WP("",["Zain has 3 drawings and 2 stories. He has {{5}} files.","Hira saved 4 photos. She deleted 1. She has {{3}} photos left.","The Drawings folder has 6 files. Omar adds 2 more. Now it has {{8}} files.","There are 10 files. 5 are songs. {{5}} files are not songs."]),
+   CH("Circle the answer.",[["2 folders with 3 files in each. How many files?",["6","5"],0],["7 files, then 2 go to the bin. How many are left?",["5","9"],0]])),
+  pg("My Folders","Plan your own folders. Draw them and write the names.","Plan folders and file names for your own work.",
+   CN(["file-folder","file-folder","page-with-curl"],"Think about the work you make: drawings, stories, photos or songs. Give each folder a name, then put the right files inside.","Plan your folders"),
+   DR("Draw two folders. Write a name on each. Draw one file inside each folder.",200),
+   WR("",["My folders are called __________ and __________.","I will save my __________ in the __________ folder."]))],
+  "Saving and finding my work: every drawing, story, photo or song on a computer is a file with a name. Children learn that folders keep files tidy, follow the steps to save and open work, choose good file names, use undo, and ask a grown-up before deleting anything.",
+  ["Make something together on a computer or tablet and save it with a good name.","Close it, then find the folder and open it again.","Talk about why we ask before deleting."],
+  ["Sort paper drawings into labelled paper folders, like computer folders.","Play: I say a file, you say which folder it goes in."],
+  "Children often think work stays on the screen by itself. Show what happens when an app is closed without saving (on something unimportant).",
+  ["Bilal's Lost Rocket","Bilal drew a big red rocket on the computer. 'Dinner!' called Ammi, and he ran off. When he came back, the computer had switched off and the rocket was gone. The next day Bilal drew a new rocket, clicked Save and named it 'red rocket'. Now he can open it any time. Ask: What did Bilal forget to do the first time?"]));
+ addPages(S,T,[
+  pg("Files Warm-up ★","Start here if this topic is new. Look at a computer or tablet with a grown-up.","Know the words file, folder and save.",
+   CN(["page-with-curl","file-folder","floppy-disk"],"A <b>file</b> is one piece of work. A <b>folder</b> holds files. <b>Save</b> keeps work for next time.","Look and say"),
+   FP("A. Write the word.",[["page-with-curl","a {{file}}"],["file-folder","a {{folder}}"],["floppy-disk","{{save}}"],["wastebasket","the {{bin}}"]],2),
+   MA("B. Match. Write the letter in the box.",["file","folder","save"],["holds files","one piece of work","keep work for next time"]),
+   CH("C. Circle yes or no.",[["Is a drawing on the computer a file?",0],["Should we save our work?",0],["Is a folder a kind of food?",1]],YN),
+   DR("D. Draw a folder with your name on it.",90)),
+  pg("Files Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about saving, naming and finding files.",
+   CH("A. True or false? Circle.",[["If we close a drawing without saving, it may be lost.",0],["Two folders can have different names.",0],["Undo can bring back work we never saved.",1],["A good file name tells what is inside.",0]],TF),
+   CH("B. Spot the mistake. Which one is wrong? Circle it.",[["",["a photo in the Photos folder","a song in the Drawings folder"],1],["",["ask before deleting","delete a friend's work"],1]]),
+   WP("C. Think and solve.",["Sara has 3 folders. Each folder has 2 files. She has {{6}} files.","Ali saved 8 drawings and deleted 3. Then he made 1 new drawing. He has {{6}} drawings."]),
+   WR("D. Hira wants to find her story about Eid next week. What should she do now?",[L])),
+  pg("Topic Test: Saving and Finding My Work (1)","A grown-up reads the instructions and marks the test out of 20.","Check file words and saving.",
+   SC(20,10,16),
+   FP("1. Write the word. (4 marks)",[["page-with-curl","a {{file}}"],["file-folder","a {{folder}}"],["floppy-disk","{{save}}"],["wastebasket","the {{bin}}"]],2),
+   CH("2. True or false? Circle. (3 marks)",[["Every file has a name.",0],["A folder can hold many files.",0],["We never need to save.",1]],TF),
+   CH("3. Which name is better? Circle. (3 marks)",[["a drawing of a tree",["tree drawing","xxx"],0],["a story about a cat",["abc","cat story"],1],["a photo of the beach",["beach photo","123123"],0]])),
+  pg("Topic Test: Saving and Finding My Work (2)","Add up your marks from both pages.","Check opening, undo, delete and sorting files.",
+   BK(["folder","click","Save","name"]),
+   F("4. Fill in the steps. Use the words in the box. (4 marks)",["To save: click {{Save}}, then type a {{name}}.","To open: find the {{folder}}, then double {{click}} the file."],1),
+   SO("5. Write each file in the right folder. (4 marks)",["Drawings","Photos"],["moon drawing","photo of my family","flower drawing","photo of the zoo"],[0,1,0,1]),
+   CH("6. Circle yes or no. (2 marks)",[["Does undo take back the last step?",0],["Should I delete files without asking?",1]],YN),
+   HOW),
+  pg("Word Mat: Saving and Finding My Work","Keep this mat on the table. Read the words together.","Know the words for files, folders and saving.",
+   CN(["page-with-curl","framed-picture","musical-note"],"<b>file</b>: one piece of work with a name, like a drawing, story, photo or song","Files"),
+   CN(["file-folder","open-file-folder"],"<b>folder</b>: holds files of the same kind and keeps work tidy","Folders"),
+   CY("To save",[["floppy-disk","click Save"],["keyboard","type a name"],["file-folder","choose a folder"],["check-mark-button","click OK"]]),
+   CN(["counterclockwise-arrows-button","wastebasket"],"<b>undo</b>: take back the last step · <b>delete</b>: remove a file to the bin · ask a grown-up first","Undo and delete"),
+   BK(["file","folder","save","open","name","double click","undo","delete","bin","tidy"]))]);
+});
+
+/* Grade 1 ICT Week 18: top-ups after the fill check (pages to 0.75 or more) */
+WEEKLY.push(()=>{
+ const mo=(sid,title,...b)=>{const p=PAGES[sid].findLast(x=>x.title===title);if(p)p.blocks=p.blocks.concat(b);else console.warn('weekly: no page',sid,title)};
+ const S='g1-computer';
+ mo(S,'What Is a File?',WR('Write the name of one file you would like to make.',['______________________________']));
+ mo(S,'Folders Keep Files Tidy',WR('Name a folder for your photos.',['______________________________']));
+ mo(S,'Good File Names',CH('Good name or not a good name? Circle.',[['moon drawing',['good','not good'],0],['jjjjjj',['good','not good'],1],['my school story',['good','not good'],0],['111',['good','not good'],1]]));
+ mo(S,'Oops! Undo and Delete',CY('Before I delete',[['page-with-curl','Is it my file?'],['person','Ask a grown-up'],['wastebasket','Then delete']]));
+ mo(S,'Where Does It Go?',CN(['file-folder','artist-palette','camera','musical-note'],'Look at what is inside the file. A picture we drew goes in <b>Drawings</b>, a picture from a camera goes in <b>Photos</b> and music goes in <b>Songs</b>.','How to sort'),
+  WR('Make a new folder for your stories. What will you call it?',['______________________________']));
+ mo(S,'File Words',CH('Circle the right word.',[['To keep my work for next time, I ...',['save','delete'],0],['To take back my last step, I use ...',['undo','open'],0],['To see my saved story again, I ...',['open','delete'],0]]));
+ mo(S,'Folder Sums',CN(['file-folder','page-with-curl'],'Count the files in each folder, then add or take away. Adding files makes more. Deleting files makes fewer.','Counting files'),
+  F('Fill in the number.',['3 files + 3 files = {{6}} files','9 files - 4 files = {{5}} files','A folder with 5 files and 5 more: {{10}} files'],1),
+  CH('Circle the answer.',[['Which folder has more files: 4 files or 7 files?',['4 files','7 files'],1]]));
+ mo(S,'My Folders',CH('Circle yes or no.',[['Should every folder have a name?',0],['Can I put a song in my Drawings folder to keep it tidy?',1],['Should I save my work before I switch off?',0]],YN));
+});

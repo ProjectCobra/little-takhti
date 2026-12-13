@@ -175,7 +175,7 @@ WEEKLY.push(({addTopic,addPages})=>{
    CP("",[["mango","mango",0],["carrot","carrot",1],["banana","banana",0],["potato","potato",1],["red-apple","apple",0],["onion","onion",1]],["fruit","vegetable"])),
   pg("Plants Help Us","Listen to the big idea. Then draw a line.","Know that plants give us food, wood, shade and clean air.",
    CN(["wood","t-shirt","deciduous-tree"],"Plants help us in many ways. They give us food to eat, wood for tables and doors, cotton for our clothes, shade on a hot day and clean air to breathe.","Plants help"),
-   MA("Draw a line.",["wood","cotton","tree","mango"],["food","shade","clothes","a table"]),
+   MA("Draw a line.",["wood","cotton","tree","mango"],["a table","clothes","shade","food"]),
    CH("Circle yes or no.",[["Plants give us clean air.",0],["Cotton clothes come from a plant.",0]],YN)),
   pg("Caring for Plants","Circle yes for a good thing to do. Then listen and count.","Know how to look after plants.",
    CH("",[["Water the plants.",0],["Pull the flowers off.",1],["Put the plant in the sun.",0],["Step on the little plants.",1],["Plant a seed and water it.",0]],YN),
@@ -242,8 +242,8 @@ WEEKLY.push(({addTopic,addPages})=>{
    {t:"choice",h:"",img:["lion","duck","red-apple","ear","ox","owl"],items:[["",["شیر","مور"],0],["",["بلی","بطخ"],1],["",["سیب","قلم"],0],["",["ناک","کان"],1],["",["بیل","ریل"],0],["",["کتا","الو"],1]]},
    CH("کون سا لفظ جانور ہے؟ دائرہ لگائیں۔",[["",["ہرن","قلم"],0],["",["کار","بیل"],1],["",["الو","سیب"],0],["",["برف","مور"],1]])),
   pg("ملائیں|Match","اردو لفظ کو انگریزی سے ملائیں۔","Match three letter Urdu words to English.",
-   MA("لکیر کھینچیں۔",["کتا","سیب","کار","کان","مور"],["apple","ear","dog","peacock","car"]),
-   MA("لکیر کھینچیں۔",["شیر","قلم","برف","ناک"],["pen","nose","lion","snow"])),
+   MA("لکیر کھینچیں۔",["کتا","سیب","کار","کان","مور"],["dog","apple","car","ear","peacock"]),
+   MA("لکیر کھینچیں۔",["شیر","قلم","برف","ناک"],["lion","pen","snow","nose"])),
   pg("گنتی|Count","سنیں اور جواب لکھیں۔","Count in short stories with three letter words.",
    WP("",["باغ میں ۲ مور ہیں۔ ۱ اور آیا۔ اب {{۳}} مور ہیں۔","پلیٹ میں ۴ سیب ہیں۔ علی نے ۱ کھایا۔ اب {{۳}} سیب ہیں۔","سڑک پر ۳ کاریں ہیں۔ ۲ اور آئیں۔ اب {{۵}} کاریں ہیں۔","تالاب میں ۵ بطخیں ہیں۔ ۲ چلی گئیں۔ اب {{۳}} بطخیں ہیں۔"]),
    CH("دائرہ لگائیں۔",[["کتنے کان؟",["۲","۳"],0],["کتنی ناک؟",["۱","۲"],0]])),
@@ -257,7 +257,7 @@ WEEKLY.push(({addTopic,addPages})=>{
   pg("آسان مشق ★: تین حرفی الفاظ|Three Letter Words Warm-up ★","یہاں سے شروع کریں اگر یہ لفظ نئے ہیں۔ بڑوں کے ساتھ بولیں۔","Read and trace three letter words with help.",
    CN(["dog-face","cat","red-apple"],"کتا · بلی · سیب","دیکھیں اور بولیں"),
    TR("الف۔ لکھیں۔",["کتا","سیب"],4),
-   MA("ب۔ لکیر کھینچیں۔",["کتا","بلی","سیب"],["apple","dog","cat"]),
+   MA("ب۔ لکیر کھینچیں۔",["کتا","بلی","سیب"],["dog","cat","apple"]),
    DR("ج۔ ایک سیب بنائیں۔",120)),
   pg("مشکل مشق ★★★: تین حرفی الفاظ|Three Letter Words Challenge ★★★","بڑے سوال پڑھ کر سنائیں۔ غور سے سوچیں۔","Join and break words and spot the odd one out.",
    CH("الف۔ کون سا لفظ الگ ہے؟ دائرہ لگائیں۔",[["",["کتا","بلی","کار"],2],["",["ناک","کان","ریل"],2],["",["سیب","شہد","شیر"],2]]),
@@ -270,7 +270,7 @@ WEEKLY.push(({addTopic,addPages})=>{
    F("۲۔ حرف جوڑیں۔ (۳ نمبر)",["م + و + ر = {{مور}}","ن + ا + ک = {{ناک}}","ق + ل + م = {{قلم}}"],1,1)),
   pg("جانچ: تین حرفی الفاظ (۲)|Topic Test: Three Letter Words (2)","دونوں صفحوں کے نمبر جمع کریں۔","Check breaking words, matching and reading.",
    F("۳۔ حرف الگ لکھیں۔ (۴ نمبر)",["سیب = س + {{ی}} + ب","کان = ک + {{ا}} + ن","برف = {{ب}} + ر + ف","ریل = ر + ی + {{ل}}"],2,1),
-   MA("۴۔ لکیر کھینچیں۔ (۳ نمبر)",["شیر","کان","برف"],["ear","snow","lion"]),
+   MA("۴۔ لکیر کھینچیں۔ (۳ نمبر)",["شیر","کان","برف"],["lion","ear","snow"]),
    CH("۵۔ دائرہ لگائیں۔ (۴ نمبر)",[["کون بھونکتا ہے؟",["کتا","مور"],0],["ہم کس سے سنتے ہیں؟",["کان","ناک"],0],["کون پانی میں تیرتی ہے؟",["بطخ","بلی"],0],["ہم کس سے لکھتے ہیں؟",["قلم","سیب"],0]]),
    WR('میں نے کیسا کیا؟ ایک بات لکھیں جو اب مجھے آتی ہے۔',['مجھے ______________ آتا ہے۔'])),
   pg("الفاظ کی تختی: تین حرفی الفاظ|Word Mat: Three Letter Words","یہ چٹائی میز پر رکھیں۔ ہر تصویر پر انگلی رکھ کر لفظ بولیں۔","Know three letter Urdu words.",
@@ -310,7 +310,7 @@ WEEKLY.push(({addTopic,addPages})=>{
  mo(M,'Take Away Challenge ★★★',F('E. Write the missing number.',['5 − {{2}} = 3','4 − {{4}} = 0','6 − {{1}} = 5'],3));
  mo(M,'Word Mat: Taking Away',CN(['hand-with-fingers-splayed'],'Hold up 5 fingers. Fold down 2. 3 are up. 5 − 2 = 3','Fingers'),DR('Draw your own take away picture.',120));
 
- mo(G,'Parts of a Plant',MA('Draw a line.',['roots','stem','leaves','flower'],['hold the plant up','are green','drink water','is the pretty part']),DR('Draw a plant. Point to each part.',130));
+ mo(G,'Parts of a Plant',MA('Draw a line.',['roots','stem','leaves','flower'],['drink water','hold the plant up','are green','is the pretty part']),DR('Draw a plant. Point to each part.',130));
  mo(G,'What Plants Need',CH('Circle yes or no.',[['A plant needs water.',0],['A plant needs sweets.',1],['A plant needs sunlight.',0],['A plant grows well in a dark cupboard.',1]],YN));
  mo(G,'Trees',CH('What grows on it? Circle.',[['a mango tree',['mangoes','carrots'],0],['a palm tree',['dates','potatoes'],0],['an apple tree',['apples','onions'],0]]),DR('Draw a big tree with a trunk and leaves.',130));
  mo(G,'Flowers',CN(['honeybee','butterfly','blossom'],'Bees and butterflies visit flowers to drink sweet nectar. Flowers then make seeds for new plants.','Flowers and bees'),DR('Draw your favourite flower.',110));
@@ -515,7 +515,7 @@ WEEKLY.push(({addTopic,addPages})=>{
    SO("Write each word in the right box.",["land","water","air"],["bus","ship","rocket","bicycle","boat","aeroplane"],[0,1,2,0,1,2])),
   pg("Who Drives It?","Read the big idea. Then draw a line.","Know the people who drive transport.",
    CN(["pilot","man-medium","ship"],"A driver drives a car, bus or rickshaw. A pilot flies an aeroplane. A captain is in charge of a ship. They keep us safe on our journey.","Drivers"),
-   MA("Draw a line.",["pilot","driver","captain","train driver"],["ship","train","aeroplane","bus"]),
+   MA("Draw a line.",["pilot","driver","captain","train driver"],["aeroplane","bus","ship","train"]),
    F("Write the word.",["A {{pilot}} flies an aeroplane.","A {{driver}} drives a bus.","A {{captain}} sails a ship."],1),
    BK(["pilot","driver","captain"])),
   pg("Animals That Carry Us","Read the big idea. Then circle yes or no.","Know that some animals carry people and things.",
@@ -543,7 +543,7 @@ WEEKLY.push(({addTopic,addPages})=>{
   pg("Transport Warm-up ★","Start here if transport is new. Look at toy cars or pictures first.","Name transport with help.",
    CN(["automobile","ship","airplane"],"car · ship · aeroplane","Look and say"),
    FP("A. Say the word. Write the first letter.",[["bus","{{b}}us"],["train","{{t}}rain"],["ship","{{s}}hip"],["automobile","{{c}}ar"]],2),
-   MA("B. Draw a line.",["car","ship","aeroplane"],["air","land","water"]),
+   MA("B. Draw a line.",["car","ship","aeroplane"],["land","water","air"]),
    DR("C. Draw a bus.",120)),
   pg("Transport Challenge ★★★","Read each question carefully. Think hard.","Reason about transport and road safety.",
    CH("A. Which one does not belong? Circle it.",[["",["car","bus","ship"],2],["",["aeroplane","helicopter","train"],2],["",["camel","horse","rocket"],2]]),
@@ -558,7 +558,7 @@ WEEKLY.push(({addTopic,addPages})=>{
   pg("Topic Test: Ways We Travel (2)","Add up your marks from both pages.","Check road safety and helping vehicles.",
    CH("3. Traffic lights. Circle. (3 marks)",[["Red means ...",["stop","go"],0],["Green means ...",["go","stop"],0],["Yellow means ...",["get ready","run"],0]]),
    CH("4. Safe or not safe? Circle. (4 marks)",[["Wear a seat belt.",["safe","not safe"],0],["Play on the road.",["safe","not safe"],1],["Cross at a zebra crossing.",["safe","not safe"],0],["Lean out of the window.",["safe","not safe"],1]]),
-   MA("5. Draw a line. (3 marks)",["ambulance","fire engine","camel"],["puts out fires","walks in the desert","takes sick people to hospital"]),
+   MA("5. Draw a line. (3 marks)",["ambulance","fire engine","camel"],["takes sick people to hospital","puts out fires","walks in the desert"]),
    WR("6. How do you come to school? (1 mark)",["I come by ______________________."]),
    HOW),
   pg("Word Mat: Ways We Travel","Keep this mat on the table. Point to each picture and say the word.","Know transport words and road safety.",
@@ -585,10 +585,10 @@ WEEKLY.push(({addTopic,addPages})=>{
    CH("دائرہ لگائیں۔",[["دونوں ہاتھوں میں کتنی انگلیاں ہیں؟",["دس","چھ"],0],["ہفتے میں کتنے دن ہیں؟",["سات","نو"],0],["مکڑی کی کتنی ٹانگیں ہیں؟",["آٹھ","دو"],0]])),
   pg("لکھیں: ایک سے پانچ|Trace one to five","لفظوں پر لکھیں۔ ہر لفظ بولیں۔","Trace number words one to five.",
    TR("",["ایک","دو","تین","چار","پانچ"],2),
-   MA("لکیر کھینچیں۔",["ایک","دو","تین","چار"],["۳","۱","۴","۲"])),
+   MA("لکیر کھینچیں۔",["ایک","دو","تین","چار"],["۱","۲","۳","۴"])),
   pg("لکھیں: چھ سے دس|Trace six to ten","لفظوں پر لکھیں۔ ہر لفظ بولیں۔","Trace number words six to ten.",
    TR("",["چھ","سات","آٹھ","نو","دس"],2),
-   MA("لکیر کھینچیں۔",["چھ","سات","آٹھ","نو"],["۹","۶","۷","۸"])),
+   MA("لکیر کھینچیں۔",["چھ","سات","آٹھ","نو"],["۶","۷","۸","۹"])),
   pg("گنیں اور لکھیں|Count and write","تصویر میں چیزیں گنیں۔ گنتی کا لفظ لکھیں۔","Count pictures and write the number word.",
    CN(["star","star","star","star"],"ستارے گنیں: ایک، دو، تین، چار۔ یہاں چار ستارے ہیں۔","گنیں"),
    FP("",[["red-apple","۲ سیب: {{دو}} سیب"],["banana","۵ کیلے: {{پانچ}} کیلے"],["cookie","۳ بسکٹ: {{تین}} بسکٹ"],["egg","۶ انڈے: {{چھ}} انڈے"],["kite","۸ پتنگیں: {{آٹھ}} پتنگیں"],["star","۱۰ ستارے: {{دس}} ستارے"]],2)),
@@ -617,7 +617,7 @@ WEEKLY.push(({addTopic,addPages})=>{
   pg("آسان مشق ★: گنتی|Counting Warm-up ★","یہاں سے شروع کریں اگر گنتی نئی ہے۔ بڑوں کے ساتھ انگلیوں پر گنیں۔","Say and trace number words one to five with help.",
    CN(["hand-with-fingers-splayed"],"ایک · دو · تین · چار · پانچ","دیکھیں اور بولیں"),
    TR("الف۔ لکھیں۔",["ایک","دو","تین"],3),
-   MA("ب۔ لکیر کھینچیں۔",["ایک","دو","تین"],["۲","۳","۱"])),
+   MA("ب۔ لکیر کھینچیں۔",["ایک","دو","تین"],["۱","۲","۳"])),
   pg("مشکل مشق ★★★: گنتی|Counting Challenge ★★★","سوال غور سے پڑھیں اور سوچیں۔","Reason with number words to ten.",
    CH("الف۔ صحیح یا غلط؟ دائرہ لگائیں۔",[["سات کے بعد آٹھ آتا ہے۔",["صحیح","غلط"],0],["پانچ، چار سے چھوٹا ہے۔",["صحیح","غلط"],1],["دو اور تین مل کر پانچ ہوتے ہیں۔",["صحیح","غلط"],0],["نو سے پہلے دس آتا ہے۔",["صحیح","غلط"],1]]),
    CH("ب۔ غلطی پکڑیں۔ کون سی ترتیب غلط ہے؟",[["",["ایک، دو، تین","چار، چھ، پانچ"],1],["",["سات، آٹھ، نو","نو، سات، دس"],1]]),
@@ -626,7 +626,7 @@ WEEKLY.push(({addTopic,addPages})=>{
    SC(22,11,18),
    BK(NUMS),
    F("۱۔ گنتی کا لفظ لکھیں۔ (۶ نمبر)",["۲ = {{دو}}","۴ = {{چار}}","۵ = {{پانچ}}","۷ = {{سات}}","۹ = {{نو}}","۱۰ = {{دس}}"],2,1),
-   MA("۲۔ لکیر کھینچیں۔ (۴ نمبر)",["تین","چھ","آٹھ","ایک"],["۸","۱","۳","۶"]),
+   MA("۲۔ لکیر کھینچیں۔ (۴ نمبر)",["تین","چھ","آٹھ","ایک"],["۳","۶","۸","۱"]),
    CH("۳۔ دائرہ لگائیں۔ (۲ نمبر)",[["ہماری کتنی آنکھیں ہیں؟",["دو","چار"],0],["دونوں ہاتھوں میں کتنی انگلیاں ہیں؟",["دس","آٹھ"],0]])),
   pg("جانچ: گنتی (۲)|Topic Test: Counting (2)","دونوں صفحوں کے نمبر جمع کریں۔","Check order, before and after, and number stories.",
    F("۴۔ خالی جگہ پُر کریں۔ (۴ نمبر)",["ایک، دو، {{تین}}","پانچ، {{چھ}}، سات","آٹھ، {{نو}}، دس","نو کے بعد {{دس}}"],2,1),
@@ -739,7 +739,7 @@ WEEKLY.push(({addTopic,addPages})=>{
    SO("",["Drawings","Photos","Songs"],["tree drawing","photo of my school","birthday song","sun drawing","photo of my cat","rain song","star drawing","photo at the park","ABC song"],[0,1,2,0,1,2,0,1,2]),
    CH("Which folder? Circle.",[["a photo of the sea",["Photos","Songs"],0],["a drawing of a car",["Drawings","Songs"],0],["a song about stars",["Photos","Songs"],1],["a drawing of a kite",["Drawings","Photos"],0]])),
   pg("File Words","Match each word to what it means.","Know the words we use for saving and finding work.",
-   MA("Write the letter in the box.",["file","folder","save","open","delete","undo"],["holds many files","keep work for next time","one piece of work with a name","remove a file","take back the last step","look at saved work again"]),
+   MA("Write the letter in the box.",["file","folder","save","open","delete","undo"],["one piece of work with a name","holds many files","keep work for next time","look at saved work again","remove a file","take back the last step"]),
    BK(["file","folder","save","open"]),
    F("Use the words in the box.",["My story is a {{file}}.","I keep my drawings in a {{folder}}.","I {{save}} my work before I switch off.","I {{open}} my story to read it again."],1)),
   pg("Folder Sums","Read and solve.","Use maths with files and folders.",
@@ -758,7 +758,7 @@ WEEKLY.push(({addTopic,addPages})=>{
   pg("Files Warm-up ★","Start here if this topic is new. Look at a computer or tablet with a grown-up.","Know the words file, folder and save.",
    CN(["page-with-curl","file-folder","floppy-disk"],"A <b>file</b> is one piece of work. A <b>folder</b> holds files. <b>Save</b> keeps work for next time.","Look and say"),
    FP("A. Write the word.",[["page-with-curl","a {{file}}"],["file-folder","a {{folder}}"],["floppy-disk","{{save}}"],["wastebasket","the {{bin}}"]],2),
-   MA("B. Match. Write the letter in the box.",["file","folder","save"],["holds files","one piece of work","keep work for next time"]),
+   MA("B. Match. Write the letter in the box.",["file","folder","save"],["one piece of work","holds files","keep work for next time"]),
    CH("C. Circle yes or no.",[["Is a drawing on the computer a file?",0],["Should we save our work?",0],["Is a folder a kind of food?",1]],YN),
    DR("D. Draw a folder with your name on it.",90)),
   pg("Files Challenge ★★★","Read each question on your own first. A grown-up can help.","Reason about saving, naming and finding files.",
@@ -800,4 +800,377 @@ WEEKLY.push(()=>{
   F('Fill in the number.',['3 files + 3 files = {{6}} files','9 files - 4 files = {{5}} files','A folder with 5 files and 5 more: {{10}} files'],1),
   CH('Circle the answer.',[['Which folder has more files: 4 files or 7 files?',['4 files','7 files'],1]]));
  mo(S,'My Folders',CH('Circle yes or no.',[['Should every folder have a name?',0],['Can I put a song in my Drawings folder to keep it tidy?',1],['Should I save my work before I switch off?',0]],YN));
+});
+
+/* ===================== Grade 2, Week 18 (topic 16): English, Maths, Science, Urdu ===================== */
+WEEKLY.push(({addTopic,addPages})=>{
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const L='______________________________________________';
+
+ /* ---------- English: Conjunctions (joining words) ---------- */
+ const E='g2-english',ET='Conjunctions: joining words';
+ const CJ=['and','but','or','so','because','when','if','before','after'];
+ addTopic(E,TP(ET,"",[
+  pg("What Is a Conjunction?","Read the big idea. Then circle the conjunction in each sentence.","Know that a conjunction joins words or parts of a sentence.",
+   CN(["link","puzzle-piece"],"A <b>conjunction</b> is a joining word. It joins two words or two parts of a sentence, like a link in a chain. <b>and</b>, <b>but</b>, <b>or</b>, <b>so</b> and <b>because</b> are conjunctions. I like tea <b>and</b> biscuits. It was cold, <b>so</b> I wore a coat.","Conjunctions"),
+   CH("",[["Ali has a bat and a ball.",["Ali","and","ball"],1],["I wanted to play, but it was raining.",["but","play","raining"],0],["Do you want milk or juice?",["want","milk","or"],2],["We ran because the bus was coming.",["ran","because","bus"],1],["Hira was tired, so she went to bed.",["tired","went","so"],2],["Zain washed his hands before he ate.",["before","washed","hands"],0]]),
+   F("Write and or but.",["I have a cat {{and}} a dog.","The tea was hot, {{but}} I drank it.","Sara sings {{and}} dances.","The bag is small, {{but}} it is heavy."],2)),
+  pg("And, But, Or","Read the big idea. Then choose a conjunction from the box.","Use and, but and or correctly.",
+   CN(["link"],"<b>and</b> adds more: rice <b>and</b> daal. <b>but</b> shows something different or surprising: small <b>but</b> strong. <b>or</b> gives a choice: red <b>or</b> blue?","Three joining words"),
+   BK(["and","but","or"]),
+   F("",["Would you like a mango {{or}} a banana?","Bilal is short, {{but}} he jumps very high.","We bought eggs {{and}} bread.","Shall we play cricket {{or}} football?","The sun was out, {{but}} it was still cold.","Omar brushed his teeth {{and}} went to bed.","You can walk {{or}} take the bus.","The box was big, {{but}} it was light."],1)),
+  pg("Because and So","Read the big idea. Then match each start to its ending.","Use because to give a reason and so to give a result.",
+   CN(["umbrella-with-rain-drops","cloud-with-rain"],"<b>because</b> tells us <b>why</b>: I took my umbrella <b>because</b> it was raining. <b>so</b> tells us <b>what happened next</b>: It was raining, <b>so</b> I took my umbrella. The same idea can be joined both ways.","Why and what next"),
+   MA("Write the letter in the box.",["I drank some water because","The shop was closed, so","We wore coats because","Ali was hungry, so","The baby cried because"],["I was thirsty.","we went home.","it was cold.","he ate a sandwich.","she was sleepy."]),
+   F("Write because or so.",["I wore a hat {{because}} the sun was hot.","It got dark, {{so}} we switched on the light.","Hira smiled {{because}} she won the race.","The road was wet, {{so}} we walked slowly."],1)),
+  pg("When, If, Before, After","Read the big idea. Then finish each sentence with a word from the box.","Use conjunctions that tell when or on what condition.",
+   CN(["alarm-clock","sunrise"],"Some conjunctions tell us <b>when</b> something happens: <b>when</b>, <b>before</b>, <b>after</b>. <b>if</b> tells us what must happen first: You will get wet <b>if</b> you go out in the rain.","Time and if"),
+   BK(["when","if","before","after"]),
+   F("",["Wash your hands {{before}} you eat.","We can play outside {{after}} we finish our homework.","Call me {{when}} you get home.","You will feel better {{if}} you rest.","The birds sing {{when}} the sun comes up.","Put on your shoes {{before}} you go out."],1),
+   CH("Which word fits? Circle.",[["Plants grow tall ... they get water and sunlight.",["if","but"],0],["We had lunch ... we came back from the park.",["after","or"],0],["Look both ways ... you cross the road.",["before","so"],0]])),
+  pg("Join Two Sentences","Read the example. Then join each pair of sentences.","Join two short sentences into one with a conjunction.",
+   CN(["link","pencil"],"Two short sentences can become one longer sentence. Take away the full stop, add a conjunction, and start the second part with a small letter.<br><b>It was late. We went home.</b> → It was late, <b>so</b> we went home.","Joining sentences"),
+   WR("Join with and.",["I like reading. I like drawing. → "+L,"Sara picked flowers. She put them in a vase. → "+L]),
+   WR("Join with but.",["The puppy is small. It is very brave. → "+L,"I looked for my pen. I could not find it. → "+L]),
+   WR("Join with because.",["We stayed inside. It was very windy. → "+L,"Omar was happy. He got a new kite. → "+L])),
+  pg("Match the Halves","Match each start to the best ending. Then circle the conjunction in each.","Choose an ending that makes sense with the conjunction.",
+   MA("Write the letter in the box.",["Zain wanted to fly his kite, but","Hira fed the cat and","I will help you if","We went to the beach when","Bilal ate quickly because"],["there was no wind.","gave it some milk.","you ask me.","the weather was warm.","he was late for school."]),
+   CH("Does the sentence make sense? Circle.",[["I was cold, so I put on a sweater.",["makes sense","silly"],0],["The ice cream melted because it was very cold.",["makes sense","silly"],1],["I was thirsty, so I drank some water.",["makes sense","silly"],0],["The fish swam fast, but it was in water.",["makes sense","silly"],1]])),
+  pg("Picture Sentences","Look at each picture. Finish the sentence with a conjunction.","Use conjunctions in sentences about pictures.",
+   BK(["and","but","or","so","because","when"]),
+   FP("",[["umbrella-with-rain-drops","Take an umbrella {{because}} it may rain."],["sun","It was sunny, {{so}} we went to the park."],["snowman","We built a snowman {{when}} it snowed."],["teacup-without-handle","Would you like tea {{or}} milk?"],["elephant","An elephant is big {{and}} strong."],["snail","The snail is slow, {{but}} it keeps going."]],2)),
+  pg("Choose the Best Conjunction","Read each sentence. Circle the conjunction that makes the best sense.","Pick the conjunction that fits the meaning.",
+   CH("",[["I can't go out ... I have a cold.",["because","or"],0],["Do you want to draw ... paint?",["or","so"],0],["The cake smelled good, ... it tasted bad.",["but","and"],0],["Ahmed missed the bus, ... he walked to school.",["so","or"],0],["Brush your teeth ... you go to bed.",["before","but"],0],["We will go to the zoo ... it does not rain.",["if","or"],0],["The lion roared ... everyone jumped.",["and","or"],0],["Sara read a book ... she finished her homework.",["after","but"],0]])),
+  pg("Conjunctions in a Story","Read the story. Then answer the questions.","Find conjunctions in a story and understand what they show.",
+   PA("<b>The Lost Kite</b><br>Bilal and his sister Hira took their new kite to the park. The wind was strong, so the kite flew very high. Bilal held the string tightly, but a big gust pulled it out of his hand. The kite floated away and got stuck in a tree. Hira wanted to climb the tree, but Bilal said it was not safe. They asked the park keeper because he had a long ladder. He climbed up carefully and brought the kite down. The children thanked him and went home happily when the sun began to set."),
+   F("",["The kite flew high {{because}} the wind was strong.","Bilal held the string tightly, {{but}} a gust pulled it away.","They asked the park keeper {{because}} he had a long ladder.","They went home {{when}} the sun began to set."],1),
+   CH("Circle.",[["Why did Bilal not climb the tree?",["it was not safe","it was too small"],0],["Which conjunction gives a reason?",["because","and"],0]])),
+  pg("Write Your Own","Finish each sentence in your own words. Then draw a picture for one of them.","Write sentences that use conjunctions.",
+   WR("",["I like winter because ______________________________.","I wanted to play outside, but ______________________________.","It started to rain, so ______________________________.","When I get home from school, ______________________________.","I will be happy if ______________________________.","After I eat dinner, ______________________________."]),
+   DR("Draw a picture for one of your sentences.",120))],
+  "Conjunctions are joining words. Children use and, but, or, so and because to join ideas, and when, if, before and after to say when or on what condition something happens. They join two short sentences into one and check that the joined sentence makes sense.",
+  ["Say a short sentence and ask your child to add because ... to give a reason.","Read a story together and hunt for joining words.","Play: I start a sentence with but or so and your child finishes it."],
+  ["Write and, but, so, because on cards. Pick one and make up a sentence about your day.","Join two family sentences: Abbu came home. We had dinner. → When Abbu came home, we had dinner."],
+  "Children often start every sentence with And or join too many ideas in a row with and, and, and. Show them how to use a full stop or a different conjunction.",
+  ["The Rainy Picnic","Sara and Omar wanted a picnic, but dark clouds filled the sky. 'We can stay at home or have the picnic inside,' said Ammi. So they spread a mat on the floor and ate sandwiches and mangoes. When the rain stopped, they ran outside because a rainbow was shining. Ask: What did they do when the rain stopped?"]));
+ addPages(E,ET,[
+  pg("Conjunctions Warm-up ★","Start here if joining words are new. Read each sentence aloud with a grown-up.","Use and, but and because with help.",
+   CN(["link"],"<b>and</b> adds more · <b>but</b> shows something different · <b>because</b> gives a reason","Joining words"),
+   CH("A. Circle the joining word.",[["I like apples and pears.",["like","and"],1],["It is sunny but cold.",["but","cold"],0],["I smiled because I was happy.",["because","smiled"],0],["The dog barked and ran.",["dog","and"],1]]),
+   BK(["and","but","because"]),
+   F("B. Finish each sentence with a word from the box.",["I have a pen {{and}} a pencil.","I was sad {{because}} my toy broke.","The bag is old, {{but}} it is still strong.","Hira {{and}} Sara are friends."],1),
+   MA("C. Match each start to its ending.",["I am wearing a coat because","We have rice and","The water is cold, but"],["it is cold.","daal for lunch.","I will swim."])),
+  pg("Conjunctions Challenge ★★★","Read each question carefully. Think about the meaning.","Reason about conjunctions, spot mistakes and write longer sentences.",
+   CH("A. True or false? Circle.",[["because tells us why something happened.",0],["or gives a choice.",0],["so tells us the reason.",1],["but can show a surprise.",0]],TF),
+   F("B. Spot the mistake. Write the correct conjunction.",["I took a coat so it was cold. → {{because}}","I like cats because I do not like dogs. → {{but}}","Do you want rice and roti? (a choice) → {{or}}","It was late, because we went to bed. → {{so}}"],1),
+   WR("C. Turn each sentence round. Use so instead of because.",["We stayed in because it was raining. → "+L,"Ali was tired because he ran a long way. → "+L]),
+   WR("D. Write one sentence that uses two conjunctions.",[L,L])),
+  pg("Topic Test: Conjunctions (1)","Answer every question. Ask a grown-up to mark the test out of 28.","Check finding and choosing conjunctions.",
+   SC(28,14,22),
+   CH("1. Circle the conjunction. (4 marks)",[["Sara reads and writes.",["reads","and"],1],["It was hot, so we swam.",["so","swam"],0],["Tea or milk?",["Tea","or"],1],["I laughed because it was funny.",["because","funny"],0]]),
+   BK(["and","but","or","so","because"]),
+   F("2. Fill in a word from the box. (4 marks)",["I was tired, {{so}} I had a nap.","The house is old, {{but}} it is lovely.","I washed my hands {{because}} they were dirty.","Bilal {{and}} Zain played cricket."],1),
+   CH("3. Circle the best word. (4 marks)",[["We will win ... we try hard.",["if","or"],0],["I read a book ... I went to bed.",["before","or"],0],["The bell rang ... we went inside.",["and","or"],0],["She was cold ... she had no coat.",["because","or"],0]])),
+  pg("Topic Test: Conjunctions (2)","Answer every question. Add up your marks from both pages.","Check joining sentences and writing with conjunctions.",
+   MA("4. Match the halves. (4 marks)",["The road was busy, so","I can't play now because","Plants die if","We clapped when"],["we crossed carefully.","I am doing my homework.","they get no water.","the show ended."]),
+   WR("5. Join the two sentences. Use the word in brackets. (6 marks: 2 each)",["The baby was hungry. She cried. (so) → "+L,"I wanted a mango. There were none left. (but) → "+L,"We went inside. It was raining. (because) → "+L]),
+   WR("6. Finish the sentences. (6 marks: 2 each)",["I love my school because ______________________.","It was very windy, so ______________________.","When it gets dark, ______________________."]),
+   HOW),
+  pg("Word Mat: Conjunctions","Keep this mat on the table while you write. Choose a joining word from here.","Know the common conjunctions and what each one shows.",
+   CN(["link","puzzle-piece"],"A <b>conjunction</b> is a joining word. It joins words or two parts of a sentence.","What is a conjunction?"),
+   NO('<table style="border-collapse:collapse;margin:0 auto;font-size:15px"><tr><th style="border:1px solid #9aa;padding:4px 10px;background:#FFF3D1">Word</th><th style="border:1px solid #9aa;padding:4px 10px;background:#FFF3D1">It shows</th><th style="border:1px solid #9aa;padding:4px 10px;background:#FFF3D1">Example</th></tr>'+[['and','more','rice and daal'],['but','something different','small but strong'],['or','a choice','tea or milk?'],['so','what happened next','It rained, so we stayed in.'],['because','why','I smiled because I won.'],['when','a time','Call me when you are ready.'],['if','what must happen first','You will win if you try.'],['before / after','order in time','Wash before you eat.']].map(r=>'<tr>'+r.map((c,i)=>`<td style="border:1px solid #9aa;padding:4px 10px${i?'':';font-weight:700'}">${c}</td>`).join('')+'</tr>').join('')+'</table>'),
+   NO("<b>Joining two sentences</b>: It was late. We went home. → It was late, <b>so</b> we went home."),
+   BK(CJ))]);
+
+ /* ---------- Maths: Tally charts and bar graphs ---------- */
+ const M='g2-maths',MT='Tally charts and bar graphs';
+ const TL=n=>{let s='';for(let i=0;i<Math.floor(n/5);i++)s+='<span style="display:inline-block;font-weight:800;letter-spacing:2px;padding:0 3px;margin-right:6px;background:linear-gradient(to top right,transparent 45%,#123B28 45%,#123B28 57%,transparent 57%)">||||</span>';if(n%5)s+='<b style="letter-spacing:2px">'+'|'.repeat(n%5)+'</b>';return s};
+ const TB=(rows,head)=>{let s='<table style="border-collapse:collapse;margin:0 auto;font-size:16px">';if(head)s+='<tr>'+head.map(h=>`<th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">${h}</th>`).join('')+'</tr>';rows.forEach(r=>{s+='<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:3px 10px;text-align:center">${c}</td>`).join('')+'</tr>'});return NO(s+'</table>')};
+ const PGT=(cap,rows)=>NO(`<b>${cap}</b><table style="border-collapse:collapse;margin:6px auto 0;font-size:16px">${rows.map(([l,ic,n])=>`<tr><td style="border:1px solid #9aa;padding:3px 10px;font-weight:700;text-align:left">${l}</td><td style="border:1px solid #9aa;padding:2px 8px;min-width:300px;text-align:left">${Array(n).fill(`<img src="img/${ic}.svg" alt="" style="width:26px;height:26px;vertical-align:middle;margin:1px 2px">`).join('')}</td></tr>`).join('')}</table>`);
+ const BG=(cap,rows,max,step)=>{const W=480,H=176,Lf=40,T=10,B=28,ph=H-T-B,sw=(W-Lf-10)/rows.length;let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="display:block;margin:4px auto;font-family:Lexend,sans-serif">`;
+  for(let v=0;v<=max;v+=step){const y=T+ph*(1-v/max);s+=`<line x1="${Lf}" y1="${y}" x2="${W-10}" y2="${y}" stroke="#cfd8d3" stroke-width="1"/><text x="${Lf-6}" y="${y+4}" font-size="12" text-anchor="end" fill="#123B28">${v}</text>`}
+  rows.forEach(([l,v],i)=>{const x=Lf+sw*i+sw*0.2,w=sw*0.6,h=ph*v/max;s+=`<rect x="${x}" y="${T+ph-h}" width="${w}" height="${h}" fill="#1F7A4C" rx="2"/><text x="${x+w/2}" y="${H-10}" font-size="13" text-anchor="middle" fill="#123B28">${l}</text>`});
+  s+=`<line x1="${Lf}" y1="${T}" x2="${Lf}" y2="${T+ph}" stroke="#123B28" stroke-width="2"/><line x1="${Lf}" y1="${T+ph}" x2="${W-10}" y2="${T+ph}" stroke="#123B28" stroke-width="2"/></svg>`;return NO(`<b>${cap}</b>${s}`)};
+ /* empty grid to draw a bar graph on: labels along the bottom, scale up the side */
+ const GRID=(cap,labels,max,step)=>{const W=480,H=200,Lf=40,T=10,B=28,ph=H-T-B,sw=(W-Lf-10)/labels.length;let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="display:block;margin:4px auto;font-family:Lexend,sans-serif">`;
+  for(let v=0;v<=max;v+=step){const y=T+ph*(1-v/max);s+=`<line x1="${Lf}" y1="${y}" x2="${W-10}" y2="${y}" stroke="#9fb3a8" stroke-width="1"/><text x="${Lf-6}" y="${y+4}" font-size="12" text-anchor="end" fill="#123B28">${v}</text>`}
+  labels.forEach((l,i)=>{s+=`<text x="${Lf+sw*i+sw/2}" y="${H-10}" font-size="13" text-anchor="middle" fill="#123B28">${l}</text>`});
+  s+=`<line x1="${Lf}" y1="${T}" x2="${Lf}" y2="${T+ph}" stroke="#123B28" stroke-width="2"/><line x1="${Lf}" y1="${T+ph}" x2="${W-10}" y2="${T+ph}" stroke="#123B28" stroke-width="2"/></svg>`;return NO(`<b>${cap}</b>${s}`)};
+ addTopic(M,TP(MT,"",[
+  pg("Collecting Data","Read the big idea. Then use the tally chart to answer.","Know that we collect data by asking a question and keeping a tally.",
+   CN(["clipboard","pencil"],"<b>Data</b> is information we collect. First we ask a question, like <b>What is your favourite fruit?</b> Then we keep a <b>tally</b>: one line for each answer, with every fifth line going across. Last, we count each row to find the <b>total</b>.","Collecting data"),
+   TB([['Mango',TL(9),'9'],['Banana',TL(6),'6'],['Apple',TL(4),'4'],['Grapes',TL(7),'7']],['Favourite fruit','Tally','Total']),
+   F("",["{{9}} children chose mango.","{{7}} children chose grapes.","The favourite fruit is {{mango}}.","The least favourite fruit is {{apple}}.","{{3}} more children chose mango than banana.","{{26}} children were asked altogether."],2),
+   CH("Circle the best question for a survey about pets.",[["",["What pet do you have?","Is the sky blue?"],0]])),
+  pg("Tally Marks to 30","Count the tally marks. Then draw tally marks for each number.","Read and draw tally marks in groups of five.",
+   CN(["clipboard"],"Count tally marks in fives first: 5, 10, 15 ... Then add the single lines. "+TL(13)+" is 5, 10, then 11, 12, 13.","Counting in fives"),
+   F("A. How many?",[TL(8)+" = {{8}}",TL(12)+" = {{12}}",TL(15)+" = {{15}}",TL(19)+" = {{19}}",TL(21)+" = {{21}}",TL(26)+" = {{26}}"],2),
+   WR("B. Draw tally marks.",["7: ______________________     14: ______________________","18: ______________________     23: ______________________","30: ______________________     11: ______________________"])),
+  pg("Make a Tally Chart","Read the list of answers. Make a tally chart and find the totals.","Turn a list of answers into a tally chart.",
+   NO("<b>How did you come to school today?</b> Answers from Class 2:<br>bus, car, walk, bus, van, walk, bus, car, bus, walk, van, bus, car, walk, bus, bus, van, walk, car, bus"),
+   TB([['Bus','',''],['Car','',''],['Walk','',''],['Van','','']],['Way to school','Tally','Total']),
+   F("Use your tally chart.",["{{8}} children came by bus.","{{4}} children came by car.","{{5}} children walked.","{{3}} children came by van.","The most popular way is by {{bus}}.","{{20}} children answered."],2),
+   CH("Circle.",[["Which two ways have a total of 9?",["car and walk","bus and van"],0]])),
+  pg("Reading a Bar Graph","Read the big idea. Then answer from the bar graph.","Read a bar graph where each line on the scale is 1.",
+   CN(["bar-chart"],"A <b>bar graph</b> shows data with bars. The taller the bar, the more there are. Read the number at the top of each bar from the <b>scale</b> up the side.","Bar graphs"),
+   BG("Favourite colours in Class 2",[['Red',6],['Blue',8],['Green',3],['Yellow',5],['Pink',4]],9,1),
+   F("",["{{8}} children like blue.","{{3}} children like green.","The most popular colour is {{blue}}.","The least popular colour is {{green}}.","{{2}} more children like red than pink.","{{26}} children voted."],2)),
+  pg("Bar Graphs in 2s","Read the big idea. Then answer from the bar graph.","Read a bar graph with a scale that goes up in 2s.",
+   CN(["bar-chart","straight-ruler"],"Look at the scale before you read a bar graph. On this graph the numbers go up in <b>2s</b>: 0, 2, 4, 6. A bar that ends halfway between 6 and 8 shows <b>7</b>.","Check the scale"),
+   BG("Kites sold at a shop",[['Mon',6],['Tue',10],['Wed',4],['Thu',12],['Fri',8]],14,2),
+   F("",["On Monday {{6}} kites were sold.","On Thursday {{12}} kites were sold.","The best day was {{Thursday}}.","{{6}} more kites were sold on Tuesday than Wednesday.","{{40}} kites were sold in five days.","On {{Monday}} and {{Wednesday}} together, 10 kites were sold."],2)),
+  pg("Bar Graphs in 5s","Answer from the bar graph. Check the scale first.","Read a bar graph with a scale that goes up in 5s.",
+   BG("Books borrowed from the school library",[['Grade 1',15],['Grade 2',25],['Grade 3',20],['Grade 4',35],['Grade 5',30]],40,5),
+   F("",["Grade 2 borrowed {{25}} books.","Grade 4 borrowed {{35}} books.","{{Grade 1}} borrowed the fewest books.","Grade 4 borrowed {{20}} more books than Grade 1.","Grade 2 and Grade 3 borrowed {{45}} books together.","{{125}} books were borrowed altogether."],2),
+   CH("True or false? Circle.",[["Grade 5 borrowed more books than Grade 2.",0],["Grade 3 borrowed 25 books.",1],["The tallest bar shows the most books.",0]],TF)),
+  pg("How Many More?","Answer from the bar graph. Then solve the word problems.","Compare bars to find how many more or fewer, and totals.",
+   CN(["bar-chart","thinking-face"],"To find <b>how many more</b>, take the smaller number from the bigger number. To find the <b>total</b>, add all the bars.","Comparing bars"),
+   BG("Birds seen in the garden",[['Crows',12],['Sparrows',18],['Parrots',6],['Pigeons',10]],20,2),
+   WP("",["How many more sparrows than parrots were seen? {{12}}","How many fewer pigeons than sparrows? {{8}}","How many crows and pigeons altogether? {{22}}","How many birds were seen in all? {{46}}"]),
+   CH("Circle.",[["Which bird was seen twice as often as parrots?",["crows","pigeons"],0]])),
+  pg("Draw a Bar Graph","Use the tally chart to draw a bar graph on the grid. Then answer.","Draw a bar graph from a tally chart.",
+   TB([['Cricket',TL(10),'10'],['Football',TL(6),'6'],['Hockey',TL(4),'4'],['Badminton',TL(8),'8']],['Favourite sport','Tally','Total']),
+   GRID("Favourite sports. Colour a bar for each sport.",['Cricket','Football','Hockey','Badminton'],12,2),
+   F("",["The tallest bar is {{cricket}}.","Hockey's bar stops at {{4}}.","{{28}} children voted.","{{4}} more children like cricket than football."],2)),
+  pg("Pictograph or Bar Graph?","The pictograph and the bar graph show the same data. Answer the questions.","Compare a pictograph with a key of 2 and a bar graph.",
+   PGT("Mangoes picked. Key: each picture = 2 mangoes.",[['Hira','mango',4],['Omar','mango',6],['Sara','mango',3],['Zain','mango',5]]),
+   BG("Mangoes picked",[['Hira',8],['Omar',12],['Sara',6],['Zain',10]],14,2),
+   F("",["Hira picked {{8}} mangoes.","Sara picked {{6}} mangoes.","Omar picked {{6}} more than Sara.","They picked {{36}} mangoes altogether."],2),
+   CH("Circle.",[["In the pictograph, half a picture would mean",["1 mango","2 mangoes"],0],["Which graph uses a scale?",["the bar graph","the pictograph"],0]])),
+  pg("Data Word Problems","Read each problem. Show your working.","Solve problems using tally charts and bar graphs.",
+   WP("",["A tally chart shows 14 boys and 13 girls. {{27}} children were asked.","In a vote, cats got 9 votes and dogs got 15 votes. Dogs got {{6}} more votes.","A bar for Monday shows 20 and a bar for Tuesday shows 35. Together they show {{55}}.","Each picture stands for 2 children. A row has 7 pictures. That is {{14}} children."]),
+   WP("",["A class asked 30 children. 12 said football and 9 said cricket. The rest said hockey. {{9}} said hockey.","A shop sold 18 red kites and twice as many blue kites. It sold {{36}} blue kites."]),
+   WR("Write your own survey question for your family.",[L]))],
+  "Tally charts and bar graphs: children collect data with tally marks, make a tally chart from a list, read bar graphs with scales in 1s, 2s and 5s, compare bars to find how many more or fewer, find totals, draw their own bar graph and compare a pictograph with a bar graph.",
+  ["Do a family survey together: favourite fruit, colour or game. Keep a tally.","Count tally marks in fives: 5, 10, 15, then the single lines.","Always read the scale on a bar graph before reading the bars."],
+  ["Count cars by colour from a window for five minutes and make a tally chart.","Draw a bar graph of the shoes in your house: school shoes, sandals, slippers."],
+  "Children often read a bar graph as if every line were 1. Ask: what does each line on the scale stand for?",
+  ["The Class Vote","Class 2 wanted to choose a class pet. Miss Amna made a tally chart on the board: fish got 9 votes, rabbit got 12 and parrot got 7. Then Bilal drew a bar graph with a scale going up in 2s. The rabbit bar was the tallest, so the class chose a rabbit called Snowy. Ask: How many children voted?"]));
+ addPages(M,MT,[
+  pg("Tally and Bar Graph Warm-up ★","Start here if tally charts are new. Count with a grown-up.","Count tally marks and read a simple bar graph.",
+   CN(["clipboard"],"Each tally line stands for 1. The fifth line goes across: "+TL(5)+" = 5.","Tally marks"),
+   F("A. How many?",[TL(3)+" = {{3}}",TL(5)+" = {{5}}",TL(7)+" = {{7}}",TL(10)+" = {{10}}"],2),
+   BG("B. Pets in our street",[['Cats',4],['Dogs',2],['Fish',5],['Birds',3]],6,1),
+   F("",["There are {{4}} cats.","There are {{5}} fish.","The tallest bar is {{fish}}.","There are {{2}} dogs."],2),
+   CH("C. Circle.",[["The tallest bar shows the",["most","fewest"],0],["One tally line stands for",["1","5"],0]])),
+  pg("Tally and Bar Graph Challenge ★★★","Think carefully. Show your thinking.","Reason about scales, spot mistakes and solve data puzzles.",
+   BG("A. Visitors to a museum",[['Mon',25],['Tue',40],['Wed',15],['Thu',35],['Fri',45]],50,5),
+   F("",["{{160}} people visited in five days.","{{30}} more people came on Friday than Wednesday.","Two days together made 75: {{Tuesday}} and {{Thursday}}.","If Saturday had double Wednesday, it had {{30}} visitors."],2),
+   F("B. Spot the mistake. Write it right.",["Ali says "+TL(17)+" is 15. It is {{17}}.","Sara says a bar halfway between 20 and 30 (scale in 10s) shows 22. It shows {{25}}."],1),
+   CH("C. True or false? Circle.",[["Every bar graph scale goes up in 1s.",1],["A tally chart and a bar graph can show the same data.",0],["To find how many more, we add.",1]],TF),
+   WP("D. Puzzle.",["30 children voted for 3 games. Cricket got 14. Football got 4 more than hide and seek. Hide and seek got {{6}} votes."])),
+  pg("Topic Test: Tally Charts and Bar Graphs (1)","Answer every question. Ask a grown-up to mark the test out of 24.","Check tally marks and reading a bar graph.",
+   SC(24,12,19),
+   F("1. How many? (4 marks)",[TL(9)+" = {{9}}",TL(13)+" = {{13}}",TL(20)+" = {{20}}",TL(24)+" = {{24}}"],2),
+   WR("2. Draw tally marks. (2 marks)",["12: ______________________     16: ______________________"]),
+   BG("3. Juice sold at the tuck shop",[['Mango',14],['Orange',8],['Apple',10],['Guava',6]],16,2),
+   F("(6 marks)",["{{14}} mango juices were sold.","{{6}} guava juices were sold.","The most sold was {{mango}}.","{{2}} more apple than orange.","{{8}} fewer guava than mango.","{{38}} juices were sold in all."],2)),
+  pg("Topic Test: Tally Charts and Bar Graphs (2)","Answer every question. Add up your marks from both pages.","Check making a tally chart, scales in 5s and word problems.",
+   NO("<b>4. Make a tally chart from these answers.</b> (4 marks)<br>Favourite season: winter, summer, spring, winter, winter, autumn, summer, winter, spring, winter, summer, winter"),
+   TB([['Winter','',''],['Summer','',''],['Spring','',''],['Autumn','','']],['Season','Tally','Total']),
+   WP("5. Word problems. (8 marks: 2 each)",["A bar graph scale goes up in 5s. A bar stops halfway between 20 and 30, so it shows {{25}}.","A tally chart shows 11 red cars and 9 blue cars. There are {{20}} cars.","Each picture = 2 books. 6 pictures show {{12}} books.","Tea got 17 votes and milk got 25. Milk got {{8}} more."]),
+   HOW),
+  pg("Word Mat: Tally Charts and Bar Graphs","Keep this mat on the table. Read the words together.","Know tally marks, bar graphs, scales and data words.",
+   CN(["clipboard","bar-chart"],"Ask a question → keep a tally → count the totals → draw a bar graph → answer questions.","Data steps"),
+   TB([['1',TL(1)],['3',TL(3)],['5',TL(5)],['8',TL(8)],['10',TL(10)],['15',TL(15)],['20',TL(20)]],['Number','Tally']),
+   BG("Example: scale in 2s",[['A',4],['B',7],['C',10]],12,2),
+   NO("Bar A = 4, bar B = 7 (halfway between 6 and 8), bar C = 10. C has 6 more than A. Total = 21."),
+   BK(['data','survey','tally','total','bar graph','scale','most','fewest','how many more','altogether']))]);
+
+ /* ---------- Science: Electricity around us ---------- */
+ const S='g2-science',ST='Electricity around us';
+ addTopic(S,TP(ST,"",[
+  pg("What Is Electricity?","Read the big idea. Then circle true or false.","Know that electricity is a kind of energy that makes many things work.",
+   CN(["high-voltage","light-bulb","television"],"<b>Electricity</b> is a kind of energy. It makes lights shine, fans turn, fridges keep food cold and phones work. Electricity cannot be seen, but we can see what it does. It can be very <b>dangerous</b>, so we must be careful.","Electricity"),
+   CH("",[["Electricity makes a bulb light up.",0],["We can see electricity in the wires.",1],["A television needs electricity to work.",0],["A book needs electricity.",1],["Electricity can be dangerous.",0]],TF),
+   FP("Does it need electricity? Write yes or no.",[["light-bulb","light bulb: {{yes}}"],["kite","kite: {{no}}"],["laptop","laptop: {{yes}}"],["bicycle","bicycle: {{no}}"],["mobile-phone","phone: {{yes}}"],["candle","candle: {{no}}"]],2)),
+  pg("Mains or Battery?","Read the big idea. Then sort the things.","Know that electricity comes from the mains or from batteries.",
+   CN(["electric-plug","battery"],"Some things use <b>mains electricity</b>. They have a plug that goes into a socket in the wall. The electricity comes along wires from a power station. Other things use <b>batteries</b>. A battery stores a small amount of electricity, so the thing can be carried around.","Two kinds"),
+   SO("Write each thing in the right box.",["Mains (plug)","Battery"],["fridge","torch","washing machine","TV remote","oven","toy car","air conditioner","wall clock"],[0,1,0,1,0,1,0,1]),
+   CH("Circle.",[["Why does a torch use batteries?",["so we can carry it","so it can cook"],0],["Where does mains electricity come from?",["a power station","the sky"],0],["Which is safer for a small toy?",["a battery","the mains"],0]])),
+  pg("What Electricity Does","Read the big idea. Then sort the things by what electricity makes them do.","Know that electricity can make light, heat, sound and movement.",
+   CN(["light-bulb","fire","loudspeaker","gear"],"Electricity can make <b>light</b> (a lamp), <b>heat</b> (an iron or a heater), <b>sound</b> (a radio or a doorbell) and <b>movement</b> (a fan or a washing machine). Some things do more than one: a TV makes light and sound.","Light, heat, sound, movement"),
+   SO("",["Light","Heat","Sound","Movement"],["lamp","heater","radio","fan","torch","iron","doorbell","mixer"],[0,1,2,3,0,1,2,3]),
+   CP("What does it mainly make? Circle.",[["flashlight","torch",0],["radio","radio",2],["television","TV screen",0],["alarm-clock","alarm clock bell",2]],["light","heat","sound","movement"])),
+  pg("Parts of a Circuit","Read the big idea. Then label the parts.","Name the parts of a simple circuit: battery, wires and bulb.",
+   CN(["battery","link","light-bulb"],"A <b>circuit</b> is a path that electricity flows around. A simple circuit has a <b>battery</b>, <b>wires</b> and a <b>bulb</b>. The electricity flows from the battery, along a wire, through the bulb and back to the battery. The circuit must be a complete loop.","A simple circuit"),
+   BK(["battery","wires","bulb","switch","loop"]),
+   F("",["The {{battery}} pushes electricity around the circuit.","The {{wires}} carry electricity from one part to the next.","The {{bulb}} lights up when electricity flows through it.","A {{switch}} opens and closes the circuit.","A circuit must be a complete {{loop}}."],1),
+   CY("How the bulb lights",[["battery","battery"],["link","wire"],["light-bulb","bulb"],["link","wire"],["battery","back to the battery"]],1)),
+  pg("Will the Bulb Light?","Read each circuit. Circle yes if the bulb will light.","Know that a bulb lights only in a complete circuit with a battery.",
+   CN(["light-bulb","battery"],"A bulb lights only if there is a <b>battery</b> and the wires make a <b>complete loop</b> with no gaps. If a wire is loose or broken, or the switch is off, the circuit is <b>open</b> and the bulb stays off.","Complete or not?"),
+   CH("",[["A battery, a bulb and two wires joined in a full loop.",0],["A bulb and two wires, but no battery.",1],["A full loop, but one wire has come loose.",1],["A full loop with a switch that is on.",0],["A full loop with a switch that is off.",1],["A battery and a bulb with one wire missing.",1]],YN),
+   DR("Draw a simple circuit with a battery, two wires and a bulb that lights.",160)),
+  pg("Conductors and Insulators","Read the big idea. Then sort the objects.","Know that metals let electricity through and plastic, wood and rubber do not.",
+   CN(["nut-and-bolt","spoon","wood"],"A <b>conductor</b> lets electricity flow through it. Most metals are good conductors, like copper, iron and steel. An <b>insulator</b> does not let electricity through. Plastic, rubber, wood, glass and cloth are insulators. Wires are made of metal inside and covered with plastic to keep us safe.","Conductor or insulator?"),
+   SO("",["Conductor","Insulator"],["steel spoon","plastic ruler","iron nail","rubber band","copper wire","wooden stick","metal key","cloth"],[0,1,0,1,0,1,0,1]),
+   CH("Circle.",[["Why are wires covered in plastic?",["to keep us safe","to make them heavy"],0],["Which would light the bulb if put in the gap?",["a metal key","an eraser"],0]])),
+  pg("Staying Safe with Electricity","Read the big idea. Then circle safe or not safe.","Know the rules for staying safe near electricity.",
+   CN(["warning","electric-plug","kite"],"Mains electricity is strong enough to hurt or kill. <b>Never</b> put fingers or objects into a socket. Keep water away from plugs and switches. Never touch wires that are broken. Never fly kites or climb near power lines. Ask a grown-up to plug things in.","Be safe"),
+   CH("",[["Touching a switch with wet hands",["safe","not safe"],1],["Asking a grown-up to plug in the TV",["safe","not safe"],0],["Flying a kite near electric wires",["safe","not safe"],1],["Pushing a pencil into a socket",["safe","not safe"],1],["Using a battery torch in the dark",["safe","not safe"],0],["Telling a grown-up about a broken wire",["safe","not safe"],0]]),
+   WR("Write one safety rule for your home.",[L])),
+  pg("Saving Electricity","Read the big idea. Then circle yes or no.","Know simple ways to save electricity and why it matters.",
+   CN(["light-bulb","sun","recycling-symbol"],"Making electricity costs money and often burns fuel, which makes the air dirty. When we <b>save electricity</b>, we save money and help the Earth. Switch off lights and fans when you leave a room, use daylight, and close the fridge door quickly.","Save it"),
+   CH("Is this a good way to save electricity?",[["Switching off the fan when you leave the room",0],["Keeping the fridge door open",1],["Opening curtains to use daylight",0],["Leaving the TV on when no one is watching",1],["Unplugging the phone charger when it is full",0]],YN),
+   BK(["off","daylight","close","money"]),
+   F("",["Switch the lights {{off}} when you leave.","Use {{daylight}} in the day.","{{close}} the fridge door quickly.","Saving electricity saves {{money}}."],2)),
+  pg("Electricity Sums","Read and solve.","Use maths with electricity facts.",
+   WP("",["A torch needs 2 batteries. Ammi has 3 torches. She needs {{6}} batteries.","There are 8 lights in the house. 5 are switched off. {{3}} lights are on.","A toy car needs 4 batteries. A pack has 12 batteries. It is enough for {{3}} toy cars.","Bilal switched off 2 fans and 4 lights. He switched off {{6}} things.","A bulb is on for 5 hours a day. In 2 days it is on for {{10}} hours."]),
+   CH("Circle the answer.",[["Each room has 2 lights. How many lights in 4 rooms?",["8","6"],0],["10 batteries, 4 used. How many left?",["6","14"],0]])),
+  pg("My Electricity Hunt","Look around your home with a grown-up. Fill in the table. Then draw.","Find things at home that use electricity and say what they do.",
+   TB([['','',''],['','',''],['','',''],['','','']],['Thing I found','Mains or battery?','Light, heat, sound or movement?']),
+   WR("",["The thing I use most is ______________________.","One way my family can save electricity is ______________________."]),
+   DR("Draw a safety poster: Keep water away from electricity!",170))],
+  "Electricity around us: children learn that electricity is energy that makes things work, sort mains and battery things, see that electricity makes light, heat, sound and movement, name the parts of a simple circuit, learn which materials are conductors and insulators, and learn the safety rules and ways to save electricity.",
+  ["Walk round the house and name things that use electricity.","Look at a torch: show where the batteries go.","Talk about the safety rules: no wet hands, no fingers in sockets, no kites near wires."],
+  ["Switch off lights in empty rooms together and keep a tally for a week.","Test with a torch: open the battery cover and see how the batteries line up."],
+  "Never let children test mains sockets or wires. Circuits at this age use only small batteries, with a grown-up watching.",
+  ["The Dark Room","One evening the lights went out in Hira's house. 'Load shedding!' said Abbu. Hira found the battery torch, but it would not work. Bilal opened it: one battery was the wrong way round. He turned it and the torch shone brightly. Then Hira switched off all the fans, so they would not all start at once when the electricity came back. Ask: Why did the torch not work at first?"]));
+ addPages(S,ST,[
+  pg("Electricity Warm-up ★","Start here if this topic is new. Look at things in your home with a grown-up.","Know things that use electricity and one safety rule.",
+   CN(["light-bulb","electric-plug","battery"],"Electricity makes things work. Some things use a <b>plug</b>, some use a <b>battery</b>.","Look and say"),
+   FP("A. Plug or battery? Write.",[["television","TV: {{plug}}"],["flashlight","torch: {{battery}}"],["desktop-computer","computer: {{plug}}"],["alarm-clock","small clock: {{battery}}"]],2),
+   CH("B. Does it need electricity? Circle yes or no.",[["a fan",0],["a ball",1],["a fridge",0],["a book",1]],YN),
+   CH("C. Safe or not safe? Circle.",[["Wet hands on a switch",["safe","not safe"],1],["Asking a grown-up for help",["safe","not safe"],0]])),
+  pg("Electricity Challenge ★★★","Read each question carefully and explain your thinking.","Reason about circuits, materials and safety.",
+   CH("A. True or false? Circle.",[["A circuit with a gap will not light the bulb.",0],["Plastic is a good conductor.",1],["A switch opens and closes a circuit.",0],["Batteries are as strong as mains electricity.",1]],TF),
+   F("B. Spot the mistake. Write the right word.",["Ali says a wooden spoon will light the bulb in a circuit. It needs a {{metal}} spoon.","Sara says wires are covered in metal to keep us safe. They are covered in {{plastic}}."],1),
+   WR("C. Bilal made a circuit with a battery, a bulb and two wires, but the bulb did not light. Write two things that could be wrong.",["1. "+L,"2. "+L]),
+   WP("D. Think and solve.",["A house uses 3 lights for 4 hours each evening. That is {{12}} light hours. If one light is switched off, it is {{8}} light hours."])),
+  pg("Topic Test: Electricity (1)","Answer every question. Ask a grown-up to mark the test out of 24.","Check what electricity does, mains and battery, and circuits.",
+   SC(24,12,19),
+   SO("1. Sort. (4 marks)",["Mains","Battery"],["fridge","torch","oven","TV remote"],[0,1,0,1]),
+   SO("2. What does electricity make it do? (4 marks)",["Light","Heat","Sound","Movement"],["lamp","heater","doorbell","fan"],[0,1,2,3]),
+   BK(["battery","wires","bulb","loop"]),
+   F("3. Fill in. (4 marks)",["The {{battery}} pushes the electricity.","The {{wires}} carry the electricity.","The {{bulb}} lights up.","A circuit must be a complete {{loop}}."],1)),
+  pg("Topic Test: Electricity (2)","Answer every question. Add up your marks from both pages.","Check conductors, insulators, safety and saving electricity.",
+   SO("4. Conductor or insulator? (4 marks)",["Conductor","Insulator"],["iron nail","rubber","copper wire","wood"],[0,1,0,1]),
+   CH("5. Safe or not safe? (4 marks)",[["Flying a kite near power lines",["safe","not safe"],1],["Keeping drinks away from the computer",["safe","not safe"],0],["Touching a broken wire",["safe","not safe"],1],["Telling a grown-up about a sparking plug",["safe","not safe"],0]]),
+   WR("6. Write two ways to save electricity. (4 marks)",["1. "+L,"2. "+L]),
+   HOW),
+  pg("Word Mat: Electricity","Keep this mat on the table. Read the words together.","Know the key words and facts about electricity.",
+   CN(["high-voltage","electric-plug","battery"],"<b>Electricity</b> is energy. <b>Mains</b> electricity comes from a power station through wires to a socket. A <b>battery</b> stores a little electricity.","Where it comes from"),
+   CY("A simple circuit",[["battery","battery"],["link","wire"],["light-bulb","bulb"],["link","wire"]],1),
+   CN(["nut-and-bolt","wood"],"<b>Conductors</b> let electricity through: metals like copper and iron. <b>Insulators</b> do not: plastic, rubber, wood, glass, cloth.","Materials"),
+   CN(["warning","prohibited"],"No fingers or objects in sockets · no wet hands · no kites near power lines · tell a grown-up about broken wires","Safety rules"),
+   BK(['electricity','mains','battery','circuit','bulb','switch','conductor','insulator','socket','energy']))]);
+
+ /* ---------- Urdu: اسم (nouns) ---------- */
+ const U='g2-urdu',UT='اسم';
+ const USC=(tot,a,b,t,u,v)=>NO(`نمبر: ______ / ${tot} &nbsp; ★ ۰ سے ${a}: اور مشق کریں &nbsp; ★★ ${b} سے ${t}: اچھا کام &nbsp; ★★★ ${u} سے ${v}: شاباش!`);
+ const UHOW=WR('میں نے کیسا کیا؟ ایک بات لکھیں جو اب مجھے آتی ہے۔',['مجھے ______________________ آتا ہے۔']);
+ const UL='______________________________________';
+ addTopic(U,TP(UT,"Nouns",[
+  pg("اسم کیا ہے؟|What is a noun?","بڑا خیال پڑھیں۔ پھر ہر جملے میں اسم پر دائرہ لگائیں۔","Know that a noun is the name of a person, place, animal or thing.",
+   CN(["boy","school","cat","pencil"],"کسی شخص، جگہ، جانور یا چیز کے نام کو <b>اسم</b> کہتے ہیں۔ جیسے: علی، سکول، بلی، پنسل۔","اسم"),
+   CH("",[["علی کھیلتا ہے۔",["علی","کھیلتا"],0],["بلی دودھ پیتی ہے۔",["پیتی","بلی"],1],["سارہ سکول جاتی ہے۔",["جاتی","سکول"],1],["پنسل میز پر ہے۔",["پنسل","ہے"],0],["گھوڑا تیز دوڑتا ہے۔",["تیز","گھوڑا"],1],["امی کھانا پکاتی ہیں۔",["امی","پکاتی"],0]])),
+  pg("تصویر اور اسم|Picture nouns","تصویر دیکھیں اور خانے سے اس کا نام لکھیں۔","Write the noun for each picture.",
+   BK(["سیب","کرسی","ہاتھی","کتاب","درخت","گھر","پتنگ","مچھلی"]),
+   FP("",[["red-apple","یہ {{سیب}} ہے۔"],["chair","یہ {{کرسی}} ہے۔"],["elephant","یہ {{ہاتھی}} ہے۔"],["open-book","یہ {{کتاب}} ہے۔"],["deciduous-tree","یہ {{درخت}} ہے۔"],["house","یہ {{گھر}} ہے۔"],["kite","یہ {{پتنگ}} ہے۔"],["fish","یہ {{مچھلی}} ہے۔"]],2)),
+  pg("شخص، جگہ، جانور، چیز|Person, place, animal, thing","بڑا خیال پڑھیں۔ پھر ہر اسم کو صحیح خانے میں لکھیں۔","Sort nouns into people, places, animals and things.",
+   CN(["teacher","mosque","lion","scissors"],"اسم چار طرح کے نام ہو سکتے ہیں: <b>شخص</b> (استاد، ڈاکٹر)، <b>جگہ</b> (بازار، مسجد)، <b>جانور</b> (شیر، طوطا) اور <b>چیز</b> (قینچی، گھڑی)۔","چار طرح کے نام"),
+   SO("",["شخص","جگہ","جانور","چیز"],["ڈاکٹر","بازار","طوطا","گھڑی","کسان","باغ","بکری","قلم"],[0,1,2,3,0,1,2,3]),
+   CH("کون سا اسم جگہ کا نام ہے؟ دائرہ لگائیں۔",[["",["ہسپتال","گائے","بستہ"],0],["",["چمچ","پارک","چڑیا"],1]])),
+  pg("جانور اور ان کے گھر|Animals and their homes","جانور کو اس کے گھر سے ملائیں۔","Match animal nouns to the nouns for their homes.",
+   MA("خانے میں حرف لکھیں۔",["شیر","گھوڑا","چڑیا","مچھلی","گائے"],["کچھار","اصطبل","گھونسلا","پانی","باڑا"]),
+   FP("تصویر دیکھیں اور جانور کا نام لکھیں۔",[["lion","{{شیر}}"],["horse","{{گھوڑا}}"],["bird","{{چڑیا}}"],["cow","{{گائے}}"]],2),
+   F("خالی جگہ پُر کریں۔",["چڑیا {{گھونسلے}} میں رہتی ہے۔","مچھلی {{پانی}} میں رہتی ہے۔"],1,1)),
+  pg("خاص نام اور عام نام|Special and common names","بڑا خیال پڑھیں۔ پھر لفظوں کو صحیح خانے میں لکھیں۔","Tell special names (proper nouns) from common names.",
+   CN(["cityscape","boy"],"<b>شہر</b> ہر شہر کے لیے بولا جاتا ہے، یہ <b>عام نام</b> ہے۔ <b>لاہور</b> ایک خاص شہر کا نام ہے، یہ <b>خاص نام</b> ہے۔ اسی طرح <b>لڑکا</b> عام نام ہے اور <b>علی</b> خاص نام ہے۔","خاص اور عام"),
+   SO("",["خاص نام","عام نام"],["کراچی","شہر","حمزہ","لڑکا","راوی","دریا","پاکستان","ملک"],[0,1,0,1,0,1,0,1]),
+   MA("خاص نام کو اس کے عام نام سے ملائیں۔",["کراچی","راوی","زینب","پاکستان"],["شہر","دریا","لڑکی","ملک"])),
+  pg("اسم یا فعل؟|Noun or verb?","لفظوں کو صحیح خانے میں لکھیں۔ پھر جملے میں اسم اور فعل لکھیں۔","Tell nouns and verbs apart.",
+   NO("اسم کسی کا <b>نام</b> ہے: گیند۔ فعل کسی <b>کام</b> کو بتاتا ہے: پھینکنا۔"),
+   SO("",["اسم","فعل"],["پانی","پینا","کتاب","پڑھنا","پتنگ","اڑانا","روٹی","کھانا پکانا"],[0,1,0,1,0,1,0,1]),
+   F("ہر جملے کا اسم اور فعل لکھیں۔",["بچہ ہنستا ہے۔ اسم: {{بچہ}} فعل: {{ہنستا}}","مرغا بانگ دیتا ہے۔ اسم: {{مرغا}} فعل: {{بانگ دیتا}}","چڑیا اڑتی ہے۔ اسم: {{چڑیا}} فعل: {{اڑتی}}"],1,1)),
+  pg("جملے میں اسم|Nouns in sentences","خانے سے صحیح اسم چن کر جملہ پورا کریں۔","Complete sentences with the right noun.",
+   BK(["بستہ","ڈاکٹر","بارش","دودھ","چھتری","بازار","استاد","کھیت"]),
+   F("",["میرا {{بستہ}} نیا ہے۔","{{ڈاکٹر}} بیماروں کا علاج کرتا ہے۔","{{بارش}} میں ہم {{چھتری}} لے کر جاتے ہیں۔","گائے ہمیں {{دودھ}} دیتی ہے۔","امی سبزی لینے {{بازار}} گئیں۔","{{استاد}} ہمیں پڑھاتے ہیں۔","کسان {{کھیت}} میں کام کرتا ہے۔"],1,1)),
+  pg("گنتی کے سوال|Number stories","پڑھیں اور جواب لکھیں۔ پھر ہر سوال کا ایک اسم لکھیں۔","Read Urdu number stories and find the nouns.",
+   WP("",["باغ میں ۵ آم کے درخت اور ۳ امرود کے درخت ہیں۔ کل {{۸}} درخت ہیں۔","حنا کے پاس ۱۰ پنسلیں تھیں۔ اس نے ۴ پنسلیں بھائی کو دیں۔ اب اس کے پاس {{۶}} پنسلیں ہیں۔","ایک ڈبے میں ۶ انڈے ہیں۔ دو ڈبوں میں {{۱۲}} انڈے ہوں گے۔","تالاب میں ۹ بطخیں تھیں۔ ۲ اور آ گئیں۔ اب {{۱۱}} بطخیں ہیں۔","کلاس میں ۱۲ لڑکے اور ۱۰ لڑکیاں ہیں۔ کل {{۲۲}} بچے ہیں۔"]),
+   WR("ان سوالوں سے تین اسم لکھیں۔",["۱۔ __________ &nbsp; ۲۔ __________ &nbsp; ۳۔ __________"])),
+  pg("کہانی میں اسم|Nouns in a story","کہانی پڑھیں۔ پھر سوالوں کے جواب دیں۔","Find nouns in a short story.",
+   PA("<b>بازار کی سیر</b><br>اتوار کو عمر اپنے ابو کے ساتھ بازار گیا۔ بازار میں بہت رونق تھی۔ ایک دکان پر رنگ برنگے کھلونے تھے۔ دوسری دکان پر آم، کیلے اور سیب رکھے تھے۔ ابو نے سبزی والے سے آلو اور ٹماٹر خریدے۔ عمر نے اپنی بہن کے لیے ایک غبارہ لیا۔ گھر آ کر امی نے مزے دار کھانا پکایا۔"),
+   F("",["عمر اپنے {{ابو}} کے ساتھ بازار گیا۔","ایک دکان پر رنگ برنگے {{کھلونے}} تھے۔","ابو نے آلو اور {{ٹماٹر}} خریدے۔","عمر نے بہن کے لیے ایک {{غبارہ}} لیا۔"],1,1),
+   SO("کہانی کے ان اسموں کو خانوں میں لکھیں۔",["شخص","جگہ","چیز"],["عمر","بازار","غبارہ","امی","دکان","آلو"],[0,1,2,0,1,2])),
+  pg("میرے جملے|My sentences","ہر اسم سے ایک جملہ بنائیں۔ پھر تصویر بنائیں۔","Write sentences using nouns.",
+   WR("",["سکول: ______________________________۔","کتاب: ______________________________۔","بلی: ______________________________۔","پاکستان: ______________________________۔","امی: ______________________________۔"]),
+   WR("اپنے کمرے کی چار چیزوں کے نام لکھیں۔",["۱۔ __________ &nbsp; ۲۔ __________ &nbsp; ۳۔ __________ &nbsp; ۴۔ __________"]),
+   DR("اپنی پسندیدہ جگہ کی تصویر بنائیں اور اس کا نام لکھیں۔",90))],
+  "Nouns (اسم) in Urdu: the names of people, places, animals and things, like علی، سکول، بلی، پنسل. Children find nouns in sentences, sort them, tell special names (لاہور، علی) from common names (شہر، لڑکا), and tell nouns from verbs.",
+  ["Point to things at home and ask: اس کا نام کیا ہے؟","Read a short Urdu story and underline the nouns.","Play: I say شہر, you say a city name like کراچی."],
+  ["Make four boxes: شخص، جگہ، جانور، چیز. Write family words in each.","Go on a noun walk outside and say the Urdu name of everything you see."],
+  "Some words can be a noun or a verb, like کھانا (food, to eat). Read the whole sentence to decide.",
+  ["نام کا کھیل","بارش کی وجہ سے زینب اور حمزہ گھر میں تھے۔ دادی نے کہا: آؤ نام کا کھیل کھیلیں۔ میں ایک حرف بولوں گی، تم اس سے ایک شخص، ایک جگہ، ایک جانور اور ایک چیز کا نام بتاؤ۔ دادی نے کہا: ب۔ حمزہ بولا: بھائی، بازار، بکری، بستہ! سب نے تالیاں بجائیں۔ سوال: حمزہ نے کون سی جگہ کا نام لیا؟"]));
+ addPages(U,UT,[
+  pg("آسان مشق ★: اسم|Nouns Warm-up ★","یہاں سے شروع کریں اگر اسم نیا ہے۔ بڑوں کے ساتھ تصویروں کے نام بولیں۔","Name pictures and find nouns with help.",
+   CN(["girl","house","dog","soccer-ball"],"لڑکی · گھر · کتا · گیند: یہ سب <b>نام</b> ہیں، یعنی <b>اسم</b>۔","دیکھیں اور بولیں"),
+   BK(["کتا","گھر","گیند","لڑکی"]),
+   FP("الف۔ تصویر کا نام لکھیں۔",[["dog","{{کتا}}"],["house","{{گھر}}"],["soccer-ball","{{گیند}}"],["girl","{{لڑکی}}"]],2),
+   CH("ب۔ اسم پر دائرہ لگائیں۔",[["",["بلی","ہنسنا"],0],["",["کھیلنا","پھول"],1],["",["قلم","سونا"],0]])),
+  pg("مشکل مشق ★★★: اسم|Nouns Challenge ★★★","غور سے پڑھیں اور سوچ کر جواب دیں۔","Reason about nouns, special names and spot mistakes.",
+   CH("الف۔ صحیح یا غلط؟ دائرہ لگائیں۔",[["لاہور خاص نام ہے۔",["صحیح","غلط"],0],["دوڑنا ایک اسم ہے۔",["صحیح","غلط"],1],["دریا عام نام ہے۔",["صحیح","غلط"],0],["طوطا ایک جانور کا نام ہے۔",["صحیح","غلط"],0]]),
+   CH("ب۔ غلطی پکڑیں۔ کون سا لفظ باقیوں جیسا نہیں؟",[["",["شیر","بکری","مسجد","طوطا"],2],["",["کراچی","پشاور","کوئٹہ","شہر"],3]]),
+   F("ج۔ ہر عام نام کے لیے ایک خاص نام لکھیں۔",["شہر: {{لاہور}}","دریا: {{راوی}}","ملک: {{پاکستان}}"],1,1)),
+  pg("جانچ: اسم (۱)|Topic Test: Nouns (1)","بڑے سوال پڑھ کر سنائیں اور ۱۶ میں سے نمبر دیں۔","Check finding nouns and naming pictures.",
+   USC('۱۶','۷','۸','۱۲','۱۳','۱۶'),
+   CH("۱۔ اسم پر دائرہ لگائیں۔ (۴ نمبر)",[["کتا بھونکتا ہے۔",["کتا","بھونکتا"],0],["سارہ لکھتی ہے۔",["لکھتی","سارہ"],1],["گاڑی چلتی ہے۔",["گاڑی","چلتی"],0],["پھول کھلتا ہے۔",["کھلتا","پھول"],1]]),
+   BK(["سیب","ہاتھی","کرسی","پتنگ"]),
+   FP("۲۔ تصویر کا نام لکھیں۔ (۴ نمبر)",[["red-apple","{{سیب}}"],["elephant","{{ہاتھی}}"],["chair","{{کرسی}}"],["kite","{{پتنگ}}"]],2)),
+  pg("جانچ: اسم (۲)|Topic Test: Nouns (2)","دونوں صفحوں کے نمبر جمع کریں۔","Check special and common names, nouns and verbs, and sentences.",
+   SO("۳۔ خاص نام یا عام نام؟ (۴ نمبر)",["خاص نام","عام نام"],["اسلام آباد","شہر","احمد","لڑکا"],[0,1,0,1]),
+   SO("۴۔ اسم یا فعل؟ (۴ نمبر)",["اسم","فعل"],["روٹی","سونا","بستہ","لکھنا"],[0,1,0,1]),
+   UHOW),
+  pg("الفاظ کی تختی: اسم|Word Mat: Nouns","یہ تختی سامنے رکھیں۔ جملے لکھتے وقت یہاں سے اسم چنیں۔","Know what a noun is and words for people, places, animals and things.",
+   CN(["boy","school","cat","pencil"],"کسی شخص، جگہ، جانور یا چیز کے نام کو <b>اسم</b> کہتے ہیں۔","اسم"),
+   NO('<table style="border-collapse:collapse;margin:0 auto;font-size:18px" dir="rtl"><tr>'+['شخص','جگہ','جانور','چیز'].map(h=>`<th style="border:1px solid #9aa;padding:4px 12px;background:#FFF3D1">${h}</th>`).join('')+'</tr>'+[['امی','سکول','بلی','کتاب'],['استاد','بازار','گھوڑا','قلم'],['ڈاکٹر','مسجد','طوطا','کرسی'],['کسان','باغ','شیر','گھڑی']].map(r=>'<tr>'+r.map(c=>`<td style="border:1px solid #9aa;padding:4px 12px;text-align:center">${c}</td>`).join('')+'</tr>').join('')+'</table>'),
+   NO("<b>خاص نام</b>: لاہور، راوی، علی &nbsp; · &nbsp; <b>عام نام</b>: شہر، دریا، لڑکا"),
+   NO("<b>اسم</b> نام ہے: گیند &nbsp; · &nbsp; <b>فعل</b> کام ہے: پھینکنا"),
+   BK(["اسم","شخص","جگہ","جانور","چیز","خاص نام","عام نام"]))]);
+});
+
+/* Grade 2 Week 18: top-ups after the fill check (pages to 0.75 or more) */
+WEEKLY.push(()=>{
+ const mo=(sid,title,...b)=>{const p=PAGES[sid].findLast(x=>x.title===title);if(p)p.blocks=p.blocks.concat(b);else console.warn('weekly: no page',sid,title)};
+ const E='g2-english',M='g2-maths',S='g2-science',U='g2-urdu',L='______________________________________________';
+ const TL=n=>{let s='';for(let i=0;i<Math.floor(n/5);i++)s+='<span style="display:inline-block;font-weight:800;letter-spacing:2px;padding:0 3px;margin-right:6px;background:linear-gradient(to top right,transparent 45%,#123B28 45%,#123B28 57%,transparent 57%)">||||</span>';if(n%5)s+='<b style="letter-spacing:2px">'+'|'.repeat(n%5)+'</b>';return s};
+ mo(E,'What Is a Conjunction?',CH('Is it a conjunction? Circle yes or no.',[['because',0],['garden',1],['but',0]],YN));
+ mo(E,'And, But, Or',CH('Circle the best word.',[['Is the cat black ... white?',['or','so'],0],['I like rice ... I like roti too.',['and','but'],0],['He was ill, ... he went to school.',['but','or'],0],['Shall we draw ... read?',['or','because'],0]]));
+ mo(E,'Join Two Sentences',WR('Join with so.',['The tea was hot. I waited. → '+L,'It was dark. Ammi switched on the lamp. → '+L]));
+ mo(E,'Match the Halves',BK(['and','but','so','because']),F('Finish each sentence with a word from the box.',['The baby laughed {{because}} the puppy licked her.','We were late, {{so}} we ran.','Zain has a red kite {{and}} a blue kite.','The test was hard, {{but}} Sara did well.'],1));
+ mo(E,'Picture Sentences',CN(['link'],'Before you choose, ask: Am I adding more (<b>and</b>)? Showing something different (<b>but</b>)? Giving a choice (<b>or</b>)? Giving a reason (<b>because</b>)? Saying what happened next (<b>so</b>)?','Choosing a conjunction'),
+  F('Write a conjunction.',['The giraffe is tall {{and}} its neck is long.','I can swim, {{but}} I cannot dive.','Close the window {{because}} it is cold.','The bell rang, {{so}} we lined up.','Is it Monday {{or}} Tuesday?','We had a picnic {{when}} the sun came out.'],1));
+ mo(E,'Choose the Best Conjunction',WR('Write a sentence with each conjunction.',['because: '+L,'or: '+L,'after: '+L,'if: '+L]),
+  CH('True or false? Circle.',[['after tells us about time.',0],['or tells us why.',1],['if tells us what must happen first.',0]],TF));
+ mo(E,'Conjunctions in a Story',WR('Write one more sentence for the story. Use so.',[L]));
+ mo(E,'Write Your Own',CH('Circle the sentence that makes sense.',[['',['I was hungry, so I ate a mango.','I was hungry, so I went to sleep in a tree.'],0],['',['The road was wet because it rained.','The road was wet because it was sunny.'],0],['',['Do you want tea or milk?','Do you want tea but milk?'],0]]));
+ mo(E,'Topic Test: Conjunctions (2)',NO('<b>Joining words</b>: and · but · or · so · because · when · if · before · after'));
+ mo(E,'Word Mat: Conjunctions',NO('<b>Sentence starters</b>: <b>When</b> I get home, ... &nbsp; <b>If</b> it rains, ... &nbsp; <b>Before</b> I sleep, ... &nbsp; <b>After</b> school, ... &nbsp; <b>Because</b> it was cold, ...'),
+  CN(['puzzle-piece','puzzle-piece'],'Two short sentences + one joining word = one longer sentence.','Remember'));
+
+ mo(M,'Tally Marks to 30',NO('<table style="border-collapse:collapse;margin:0 auto;font-size:16px"><tr><th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">Fruit at the stall</th><th style="border:1px solid #9aa;padding:3px 10px;background:#FFF3D1">Tally</th></tr>'+[['Oranges',TL(22)],['Bananas',TL(16)],['Guavas',TL(9)]].map(r=>`<tr><td style="border:1px solid #9aa;padding:3px 10px">${r[0]}</td><td style="border:1px solid #9aa;padding:3px 10px">${r[1]}</td></tr>`).join('')+'</table>'),
+  F('C. Use the tally chart.',['There are {{22}} oranges.','There are {{16}} bananas.','There are {{13}} more oranges than guavas.','There are {{47}} fruits altogether.'],2));
+ mo(M,'Make a Tally Chart',CH('True or false? Circle.',[['More children came by car than walked.',1],['Bus and van together make 11.',0]],TF),
+  WR('Write a question you could ask your class.',[L]));
+ mo(M,'Reading a Bar Graph',CH('True or false? Circle.',[['Yellow got 5 votes.',0],['Pink got more votes than red.',1],['Blue and green together got 11 votes.',0]],TF));
+ mo(M,'Bar Graphs in 2s',CH('Circle.',[['Which day sold 2 fewer kites than Friday?',['Monday','Tuesday'],0],['How many more kites on Thursday than Monday?',['6','8'],0]]));
+ mo(M,'Bar Graphs in 5s',WP('',['Grade 3 wants to borrow 10 more books next week. Then it will borrow {{30}} books.']));
+ mo(M,'Draw a Bar Graph',CH('True or false? Circle.',[['The football bar should stop at 6.',0],['Badminton got fewer votes than hockey.',1],['Cricket and hockey together got 14 votes.',0]],TF));
+
+ mo(S,'Will the Bulb Light?',F('Fill in.',['A bulb needs a {{battery}} and a complete loop.','If there is a gap, the circuit is {{open}}.'],1));
+ mo(S,'Staying Safe with Electricity',BK(['socket','water','power lines']),
+  F('Use the words in the box.',['Never put fingers into a {{socket}}.','Keep {{water}} away from plugs and switches.','Fly kites far away from {{power lines}}.'],1));
+ mo(S,'Electricity Sums',CN(['battery','light-bulb'],'Find the numbers, decide whether to add, take away, multiply or share, then write the answer with its unit.','Solving'),
+  F('Fill in.',['2 torches × 2 batteries = {{4}} batteries','6 lights on, 2 switched off = {{4}} lights on','3 fans + 3 lights = {{6}} things'],1));
+ mo(S,'My Electricity Hunt',CH('Circle yes or no.',[['Did you find something that makes light?',0],['Did you find something that uses a battery?',0],['Is it safe to touch a plug with wet hands?',1],['Can you switch something off to save electricity?',0]],YN),
+  CY('Before I use something electric',[['raised-hand','Dry hands'],['electric-plug','Grown-up plugs in'],['light-bulb','Use it'],['check-mark-button','Switch off after']]));
+ mo(S,'Topic Test: Electricity (2)',NO('<b>Remember</b>: circuit · battery · bulb · wires · conductor · insulator · switch off · stay safe'));
+
+ mo(U,'اسم کیا ہے؟',CH('کیا یہ اسم ہے؟ دائرہ لگائیں۔',[['کتاب',['ہاں','نہیں'],0],['دوڑنا',['ہاں','نہیں'],1]]));
+ mo(U,'تصویر اور اسم',CH('صحیح نام پر دائرہ لگائیں۔',[['جو ہمیں دودھ دیتی ہے',['گائے','کرسی'],0],['جس پر ہم بیٹھتے ہیں',['کرسی','مچھلی'],0],['جو پانی میں تیرتی ہے',['مچھلی','پتنگ'],0],['جو ہوا میں اڑتی ہے',['پتنگ','سیب'],0]]));
+ mo(U,'شخص، جگہ، جانور، چیز',F('ہر خانے کے لیے ایک اور نام لکھیں۔',['شخص: {{درزی}}','جانور: {{اونٹ}}'],2,1));
+ mo(U,'جملے میں اسم',CH('اسم پر دائرہ لگائیں۔',[['استاد ہمیں پڑھاتے ہیں۔',['استاد','پڑھاتے'],0],['کسان کھیت میں ہے۔',['ہے','کھیت'],1],['بارش ہو رہی ہے۔',['بارش','رہی'],0]]));
+ mo(U,'گنتی کے سوال',CH('ان میں سے جانور کا نام کون سا ہے؟',[['',['بطخ','انڈا','ڈبا'],0],['',['پنسل','درخت','گائے'],2],['',['لڑکا','طوطا','کلاس'],1]]));
+ mo(U,'میرے جملے',CH('دائرہ لگائیں۔',[['پاکستان کیا ہے؟',['خاص نام','عام نام'],0],['کتاب کیا ہے؟',['خاص نام','عام نام'],1]]));
 });

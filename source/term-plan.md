@@ -309,6 +309,7 @@ Weekly mode run on Sunday 13 Dec 2026: Week 16 starts tomorrow (14 Dec), the win
 - 23 Nov 2026: Sumbul moved the content builder to weekly, Fridays at 14:49 Pakistan time.
 - 9 Dec 2026 (Week 15): weekly mode check. Every subject except Islamiat already has its plan up to Week 17 (topic 15 is Week 16, Week 17 is the Term 2 revision week with the practice paper), so nothing new was needed. The content builder still fires hourly: switching it to weekly was refused again (a scheduled run cannot change a scheduled task), so Sumbul needs to change it in her scheduled task settings. Note for the next new topics: add them in a hook that runs after POSTERS in data.js (not addTopic inside DEPTH), or the 5-a-day, fun pack and poster page numbers will move.
 
+- 13 Dec 2026 (W18b run): the content builder still fires hourly. Left it hourly so W18c to W18h get built before Monday; the run that ticks W18h should switch it to weekly (CRON_TZ=Asia/Karachi 49 14 * * 5), or tell Sumbul if that is refused.
 
 ## Content depth programme (Sumbul, 26 Nov 2026)
 Sumbul asked for fuller worksheets, benchmarked on Twinkl's numeracy range (breadth only, never copy their content). The content builder works through these batches, one per run, every 2 hours, before going back to weekly mode. Rules are in CLAUDE.md, "Content depth". Pilot done: Grade 1 Maths, Numbers to 20 (`source/src/depth_g1.js`).

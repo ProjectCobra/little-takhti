@@ -91,6 +91,17 @@ Nursery, KG, Grades 2 and 3, Grade 1 English and ICT, and AI already reach Week 
 Still to come for Week 16 if the Classroom task stays paused: Maths Shapes: sides and corners; Science Weather and seasons; Social Studies Good citizens; Urdu کہانی اور سوالات (story with questions). Everything else already reaches Week 16.
 Earlier note: Next in sequence if the Classroom task stays paused: Maths Week 15 Ordering numbers to 100, Week 16 Shapes: sides and corners; Science Week 15 Healthy habits and germs, Week 16 Weather and seasons; Social Studies Week 15 Saving water and electricity, Week 16 Good citizens; Urdu Week 15 واحد جمع (singular and plural), Week 16 کہانی اور سوالات (story with questions).
 
+## Weekly topics: Week 18 (added 13 Dec 2026)
+Weekly mode run on Sunday 13 Dec 2026: Week 16 starts tomorrow (14 Dec), the winter break follows, Week 17 (early January) is the Term 2 revision week, so the target is Week 18 (about 11 to 15 Jan 2027): topic 16 for every subject except Islamiat. One batch per run. Write new topics in `source/src/weekly.js` (WEEKLY hook runs after POSTERS in data.js, so no page number moves): `addTopic(sid,TP(...))` for the 10 pages, then `addPages` for Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat, then top-ups to 0.75. Refit zoom with ZOOM_SUB and keep new keys only for the new pages.
+- [x] W18a. Nursery: English Sounds i, n, r, k · Maths Taking away with pictures · GK Plants around us · Urdu تین حرفی الفاظ (three letter words)
+- [ ] W18b. KG: English, Maths, GK, Urdu (topic 16 each, next step after topic 15)
+- [ ] W18c. Grade 1: ICT, plus fallbacks while the Classroom task is off: Maths 3D shapes around us (sequence 17), Science, Social Studies, Urdu, English (check PLAN length first: Classroom topics were appended, so the week index may differ)
+- [ ] W18d. Grade 2: English, Maths, Science, Urdu
+- [ ] W18e. Grade 2: History, Geography, Social Studies, ICT
+- [ ] W18f. Grade 3: English, Maths, Science, Urdu
+- [ ] W18g. Grade 3: History, Geography, Social Studies, ICT
+- [ ] W18h. AI Grades 1 to 3: topic 16
+
 ## Progress
 (add a line per batch: date, what was built, commit)
 - 19 Nov 2026: batch 1 (Group A, Week 12). Nursery: Sounds o, g, u, l; Numbers to 15; My family; نقطے والے حروف. KG: Long vowel sounds with e; Numbers to 50; Our solar system; چار حرفی الفاظ. Grade 1: Our neighbourhood; سردی کے الفاظ (Motia lessons 11+ not in references, used fallback); Typing my name. Grade 1 Maths and Science already reach Week 13. Files: term2_nursery.js, term2_kg.js, term2_g1.js.
@@ -506,3 +517,4 @@ Daily practice and fun, after the depth batches:
 - 11 Dec 2026 (10:15 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Switch to weekly refused again; Sumbul already notified.
 - 11 Dec 2026 (11:15 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Switch to weekly refused again; Sumbul already notified.
 - 11 Dec 2026 (14:15 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Switch to weekly refused again; Sumbul already notified.
+- 13 Dec 2026 (06:10 UTC): weekly mode, Week 16 starting, target Week 18. Added the "Weekly topics: Week 18" batches and built W18a, Nursery topic 16 (15 pages each, all at 0.75 or more): English Sounds i, n, r, k; Maths Taking away with pictures; GK Plants around us; Urdu تین حرفی الفاظ. New WEEKLY hook (weekly.js) after POSTERS. Also remade the Grade 1 December revision PDFs with the browser (render_sheets check passes). Switch to weekly refused again; Sumbul already notified.

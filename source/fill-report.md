@@ -17,6 +17,19 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p44 0.74 Angels / Topic Test: Angels (2)
 - p45 0.66 Angels / Word Mat: Angels
 
+## g1-english (11 pages)
+- p116 0.69 Writing practice / Story: The Thirsty Crow
+- p117 0.69 Writing practice / Story: A Trip to the Zoo
+- p229 0.74 December revision / Read and Answer: Ben's Big Truck
+- p231 0.66 December revision / Yes or No? Make Sentences
+- p232 0.65 December revision / Statement or Question?
+- p233 0.73 December revision / Verbs: Add -ing
+- p234 0.61 December revision / Names and Initials
+- p235 0.62 December revision / Capital Letters
+- p236 0.56 December revision / Ending Sounds: d, m, n, t
+- p237 0.65 December revision / Ending Sounds: Write and Sort
+- p238 0.57 December revision / Creative Writing: Gogo's Lost Bell
+
 ## g3-english (11 pages)
 - p40 0.68 Adverbs and adverbials / Write with Adverbials
 - p50 0.48 Figurative language / Write with Figurative Language
@@ -29,6 +42,39 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p154 0.65 Adverbs and adverbials / Topic Test: Adverbs and Adverbials (2)
 - p159 0.74 Figurative language / Topic Test: Figurative Language (2)
 - p160 0.72 Figurative language / Word Mat: Figurative Language
+
+## g1-urdu (10 pages)
+- p170 0.60 دسمبر کی دہرائی / و کے ساتھ حروف
+- p171 0.60 دسمبر کی دہرائی / ے کے ساتھ حروف
+- p172 0.36 دسمبر کی دہرائی / جوڑ
+- p173 0.36 دسمبر کی دہرائی / توڑ
+- p174 0.73 دسمبر کی دہرائی / ھ کا جدول
+- p175 0.60 دسمبر کی دہرائی / گنتی ایک تا پانچ
+- p176 0.62 دسمبر کی دہرائی / بھاری الفاظ
+- p177 0.46 دسمبر کی دہرائی / تصویر دیکھ کر نام لکھیں
+- p178 0.70 دسمبر کی دہرائی / تفہیم: اچھے دوست
+- p179 0.74 دسمبر کی دہرائی / آزمائش
+
+## maths (9 pages)
+- p219 0.65 December revision / Count On and Count Back
+- p220 0.54 December revision / Add by Making 10
+- p221 0.65 December revision / Add by Counting On and by Ones
+- p222 0.52 December revision / Subtract
+- p223 0.57 December revision / Fact Families
+- p225 0.60 December revision / Picture Problems
+- p226 0.67 December revision / Numbers to 100: Tens and Ones
+- p227 0.73 December revision / Number Patterns, Compare and Order to 100
+- p228 0.53 December revision / Number Names and Times Tables
+
+## science (8 pages)
+- p178 0.70 December revision: plants and animals / Three Groups of Living Things
+- p179 0.69 December revision: plants and animals / Living or Not?
+- p180 0.63 December revision: plants and animals / Groups of Animals
+- p181 0.63 December revision: plants and animals / Match and Draw
+- p183 0.72 December revision: plants and animals / Babies and Grown-ups
+- p184 0.67 December revision: plants and animals / Parts of a Plant
+- p185 0.54 December revision: plants and animals / What Plants Need
+- p186 0.59 December revision: plants and animals / How Plants Grow
 
 ## g3-science (7 pages)
 - p73 0.74 Earth and the Moon / Light or Reflected Light?
@@ -61,10 +107,6 @@ Share of each page body used at zoom 1. Target: 0.75 or more (CLAUDE.md, Content
 - p154 0.65 Practice paper / AI Practice Paper (4)
 - p183 0.72 Predictions / Topic Test: Predictions (1)
 - p198 0.68 Checking answers / Topic Test: Checking (1)
-
-## g1-english (2 pages)
-- p116 0.69 Writing practice / Story: The Thirsty Crow
-- p117 0.69 Writing practice / Story: A Trip to the Zoo
 
 ## english (2 pages)
 - p33 0.69 Writing practice / Story: The Red Kite

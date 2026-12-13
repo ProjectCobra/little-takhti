@@ -202,6 +202,19 @@ if(typeof POSTERS!=='undefined'){const addPosters=(sid,pages)=>{const s=SUB[sid]
   RES.push(r);RID[r.id]=r};
  POSTERS.forEach(f=>f({addPosters}))}
 
+/* weekly topics after the depth programme (weekly.js, term plan "Weekly topics: Week 18"): whole new topics plus their depth pages.
+   Runs after POSTERS so new pages sit at the very end of their subject and no page number moves. */
+if(typeof WEEKLY!=='undefined'){
+ const addTopic=(sid,t)=>{const s=SUB[sid];if(!s){console.warn('weekly: no subject',sid);return}const k=s.topics.length,start=PAGES[sid].length;s.topics.push(t.t);
+  if(PACK_T[sid])PACK_T[sid][k]=t.t;if(t.en)UR_EN[t.t]=t.en;PAGES[sid].push(...t.pages.map(p=>({...p,topic:t.t})));(GUIDE[sid]=GUIDE[sid]||[]).push(t.g);
+  (PLAN[sid]=PLAN[sid]||[]).push([t.t,['t'+(k+1)],t.g[0],t.g[2],t.story]);const idx=t.pages.map((_,i)=>start+i),G=GR[s.grade].name;
+  const r={id:sid+'-t'+(k+1),sub:sid,title:s.rtl?t.t+' کی مشق':t.t+' Practice',en:s.rtl?(t.en||'')+' practice':'',topic:t.t,pages:idx,isNew:true,
+   desc:s.rtl?`${idx.length} pages of ${G} Urdu practice on ${(t.en||'').toLowerCase()} (${t.t}), with an answer key for every page.`:`${idx.length} pages of ${G} ${s.name} practice on ${t.t.toLowerCase()}, from "${t.pages[0].title}" to "${t.pages[t.pages.length-1].title}". An answer key for every page is at the back.`,
+   obj:[...new Set(t.pages.map(p=>p.obj))]};RES.push(r);RID[r.id]=r},
+  addPages=(sid,topic,pages)=>{const r=RES.find(x=>x.sub===sid&&!x.set&&x.topic===topic);if(!r){console.warn('weekly: no pack',sid,topic);return}
+  pages.forEach(p=>{PAGES[sid].push({...p,topic});r.pages.push(PAGES[sid].length-1)});r.desc=r.desc.replace(/^\d+ pages/,r.pages.length+' pages')};
+ WEEKLY.forEach(f=>f({addTopic,addPages}))}
+
 /* subject colour classes for every subject id */
 (function(){let css='';SUBJECTS.forEach(s=>{const k=KIND[s.kind].sheet;css+=`.s-${s.id}{--sc:var(--k-${s.kind});--st:var(--k-${s.kind}-t)}.sheet.s-${s.id}{--pc:${k[0]};--pt:${k[1]}}`});
  const st=document.createElement('style');st.textContent=css;document.head.appendChild(st)})();

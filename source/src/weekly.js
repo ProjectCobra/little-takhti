@@ -332,3 +332,368 @@ WEEKLY.push(({addTopic,addPages})=>{
  mo(U,'الفاظ کی تختی: تین حرفی الفاظ',DR('اپنا پسندیدہ لفظ لکھیں اور اس کی تصویر بنائیں۔',110));
 });
 
+
+/* ===================== KG, Week 18 (topic 16) ===================== */
+WEEKLY.push(({addTopic,addPages})=>{
+ const SC=(tot,a,b)=>NO(`Score: ______ / ${tot} &nbsp; ★ 0 to ${a-1} keep practising &nbsp; ★★ ${a} to ${b-1} good work &nbsp; ★★★ ${b} to ${tot} super!`);
+ const HOW=WR('How did I do? Write one thing you can do now.',['I can ______________________________.']);
+ const RB=['br','cr','dr','tr'],HL=['heavy','light'],HL2=['heavier','lighter'],FE=['full','half full','empty'],LWA=['land','water','air'];
+
+ /* ---------- English: Blends br, cr, dr, tr ---------- */
+ const E='kg-english';
+ addTopic(E,TP("Blends br, cr, dr, tr","",[
+  pg("What Is an r Blend?","Read the big idea. Then circle the blend each word starts with.","Hear the blends br, cr, dr and tr at the start of words.",
+   CN(["bread","crab","drum","train"],"An r blend is a sound and r said together quickly. b and r make br as in bread. c and r make cr as in crab. d and r make dr as in drum. t and r make tr as in train. We can still hear both sounds.","r blends"),
+   CP("",[["bread","bread",0],["crab","crab",1],["drum","drum",2],["train","train",3],["crown","crown",1],["dress","dress",2],["brick","brick",0],["tractor","tractor",3]],RB),
+   CH("Do you hear an r blend at the start? Circle yes or no.",[["bring",0],["bag",1],["trip",0],["tap",1]],YN)),
+  pg("Words with br","Say b and r together fast: br, br, br. Write br to finish each word.","Read and write br words.",
+   CN(["bread","brick","broom"],"br says /br/ as in bread, brick and broom. Your lips start the b, then your tongue makes the r.","br"),
+   FP("",[["bread","{{br}}ead"],["brick","{{br}}ick"],["broom","{{br}}oom"],["brown-circle","{{br}}own"]],2),
+   F("Write br. Read the word.",["{{br}}ing","{{br}}ush","{{br}}ave","{{br}}eak"],4),
+   CH("Circle the br word.",[["",["brick","trick"],0],["",["crush","brush"],1],["",["bring","ring"],0]])),
+  pg("Words with cr","Say c and r together fast: cr, cr, cr. Write cr to finish each word.","Read and write cr words.",
+   CN(["crab","crown","crayon"],"cr says /cr/ as in crab, crown and crayon. The c is a hard /k/ sound at the back of your mouth.","cr"),
+   FP("",[["crab","{{cr}}ab"],["crown","{{cr}}own"],["crayon","{{cr}}ayon"],["crocodile","{{cr}}ocodile"]],2),
+   F("Write cr. Read the word.",["{{cr}}y","{{cr}}op","{{cr}}ack","{{cr}}ib"],4),
+   CH("Circle the cr word.",[["",["crab","grab"],0],["",["clown","crown"],1],["",["cry","dry"],0]])),
+  pg("Words with dr","Say d and r together fast: dr, dr, dr. Write dr to finish each word.","Read and write dr words.",
+   CN(["drum","dress","dragon"],"dr says /dr/ as in drum, dress and dragon. Tap your tongue for d, then growl the r.","dr"),
+   FP("",[["drum","{{dr}}um"],["dress","{{dr}}ess"],["dragon","{{dr}}agon"],["droplet","{{dr}}op"]],2),
+   F("Write dr. Read the word.",["{{dr}}ip","{{dr}}aw","{{dr}}ink","{{dr}}y"],4),
+   CH("Circle the dr word.",[["",["drum","rum"],0],["",["trip","drip"],1],["",["dress","press"],0]])),
+  pg("Words with tr","Say t and r together fast: tr, tr, tr. Write tr to finish each word.","Read and write tr words.",
+   CN(["train","deciduous-tree","tractor"],"tr says /tr/ as in train, tree and tractor. Tap your tongue for t, then say r.","tr"),
+   FP("",[["train","{{tr}}ain"],["deciduous-tree","{{tr}}ee"],["tractor","{{tr}}actor"],["trophy","{{tr}}ophy"],["delivery-truck","{{tr}}uck"],["droplet","{{dr}}op"]],2),
+   F("Write tr. Read the word.",["{{tr}}ip","{{tr}}ap","{{tr}}y","{{tr}}ick"],4)),
+  pg("Build the Words","Join the blend and the ending. Write the word. Read it aloud.","Blend sounds to read new words.",
+   F("",["cr + ab = {{crab}}","dr + um = {{drum}}","tr + ip = {{trip}}","br + ick = {{brick}}","dr + ip = {{drip}}","tr + ap = {{trap}}","cr + op = {{crop}}","dr + op = {{drop}}"],2),
+   CH("Which blend makes a real word? Circle.",[["___ain (a long vehicle on rails)",["tr","cr"],0],["___ead (we eat it)",["dr","br"],1],["___own (a king wears it)",["cr","tr"],0],["___ess (a girl may wear it)",["br","dr"],1]])),
+  pg("Sort the Blends","Read each word. Write it under br, cr, dr or tr.","Sort words by their blend.",
+   SO("",["br","cr","dr","tr"],["bread","crab","drum","train","brick","crown","dress","tree","brush","cry","drop","trip"],[0,1,2,3,0,1,2,3,0,1,2,3]),
+   CH("Which word does not belong? Circle it.",[["",["bread","brick","crab"],2],["",["drum","train","dress"],1],["",["tree","crown","trip"],1]])),
+  pg("Choose the Word","Circle the word that finishes the sentence.","Use r blend words in sentences.",
+   CH("",[["The king has a gold ___.",["crown","clown"],0],["I ___ a picture.",["draw","straw"],0],["The ___ goes on the track.",["train","rain"],0],["Ammi makes ___ for breakfast.",["bread","bead"],0],["The ___ walks sideways on the sand.",["crab","cab"],0],["Bang the ___!",["drum","drop"],0],["A bird sits in the ___.",["tree","free"],0]]),
+   F("Write the missing blend.",["The baby can {{cr}}y.","A {{tr}}actor is on the farm.","I {{dr}}ink milk."],1)),
+  pg("Read and Answer","Read the story. Circle yes or no. Then answer.","Read a short text with r blend words.",
+   PA("Bilal went on a trip by train. He took his drum and a box of crayons. Out of the window he saw a brown tractor and a big green tree. At the beach, a little crab ran into a drop of water. Bilal drew the crab with his red crayon."),
+   CH("",[["Bilal went by bus.",1],["He took his drum.",0],["The tractor was brown.",0],["He saw a crocodile at the beach.",1],["He drew the crab.",0]],YN),
+   F("Find a word in the story that starts with:",["tr: {{train}}","cr: {{crab}}","dr: {{drum}}","br: {{brown}}"],2)),
+  pg("My Blend Sentences","Write a sentence with a br, cr, dr or tr word. Draw a picture of one sentence.","Write sentences using r blend words.",
+   BK(["train","crab","drum","bread","tree","crown","dress","brick"]),
+   WR("",["I can see a ______________________.","I like to eat ______________________.","The ______________ is big."]),
+   DR("My picture",200))],
+  "An r blend is a consonant and r said together quickly, where we can still hear both sounds: br as in bread, cr as in crab, dr as in drum and tr as in train.",
+  ["Say the two sounds slowly, then faster until they blend.","Growl the r a little so it is not lost: d-rrr-um.","Point out br, cr, dr and tr words on signs and packets."],
+  ["Make an r blend word wall on the fridge.","Play I spy with blends: I spy a tr... tree!"],
+  "Some children drop the r and say 'tain' for train or 'dum' for drum. Stretch the r sound to help.",
+  ["The Brave Little Crab","A little crab lived under a brown rock. One day a big wave came. 'I am brave!' said the crab, and he ran to a tree by the beach. A boy with a drum played tap, tap, tap. The crab danced and danced. Ask: Where did the crab live?"]));
+ addPages(E,"Blends br, cr, dr, tr",[
+  pg("r Blends Warm-up ★","Start here if blends are new. Say each word with a grown-up.","Hear and write br, cr, dr and tr with help.",
+   CN(["bread","crab","drum","train"],"br bread · cr crab · dr drum · tr train","Look and say"),
+   TR("A. Trace.",["br","cr","dr","tr"],5),
+   FP("B. Write the blend.",[["bread","{{br}}ead"],["crab","{{cr}}ab"],["drum","{{dr}}um"],["train","{{tr}}ain"]],2)),
+  pg("r Blends Challenge ★★★","Read each question carefully. Think hard.","Use r blends to solve word puzzles.",
+   CH("A. Which word is spelt right? Circle.",[["",["tran","train"],1],["",["crab","carb"],0],["",["drum","dum"],0],["",["bred","bread"],1]]),
+   CH("B. What am I? Circle.",[["I am long and run on a track.",["train","tree"],0],["A king wears me on his head.",["crown","crayon"],0],["You bang me to make music.",["drum","dress"],0],["I have big claws and walk sideways.",["crab","brick"],0]]),
+   CH("C. True or false? Circle.",[["tree starts with tr.",0],["dress starts with br.",1],["crayon starts with cr.",0],["brick starts with dr.",1]],TF),
+   F("D. Change the blend to make a new word.",["trip → dr: {{drip}}","crop → dr: {{drop}}","brick → tr: {{trick}}"],1)),
+  pg("Topic Test: Blends br, cr, dr, tr (1)","Do your best. A grown-up marks the test out of 24.","Check the r blends br, cr, dr and tr.",
+   SC(24,12,19),
+   CP("1. Circle the blend. (6 marks)",[["bread","bread",0],["crown","crown",1],["drum","drum",2],["train","train",3],["crab","crab",1],["dress","dress",2]],RB),
+   FP("2. Write the blend. (4 marks)",[["brick","{{br}}ick"],["tractor","{{tr}}actor"],["crayon","{{cr}}ayon"],["dragon","{{dr}}agon"]],2)),
+  pg("Topic Test: Blends br, cr, dr, tr (2)","Add up your marks from both pages.","Read and use r blend words.",
+   F("3. Build the word. (4 marks)",["dr + ip = {{drip}}","tr + ap = {{trap}}","cr + op = {{crop}}","br + ush = {{brush}}"],2),
+   CH("4. Circle the word that fits. (4 marks)",[["The king has a ___.",["crown","drum"],0],["The ___ is on the track.",["train","crab"],0],["I eat ___ and butter.",["bread","dress"],0],["I ___ a picture.",["draw","trap"],0]]),
+   WR("5. Write a sentence with an r blend word. (2 marks)",["______________________________________."]),
+   SO("6. Write each word in the right box. (4 marks)",["br","cr","dr","tr"],["brush","cry","drip","trap"],[0,1,2,3]),
+   HOW),
+  pg("Word Mat: Blends br, cr, dr, tr","Keep this mat on the table. Read each word and point to the picture.","Know the r blends and words that start with them.",
+   CN(["bread","brick","broom"],"br · bread · brick · broom · brown · brush","br"),
+   CN(["crab","crown","crayon"],"cr · crab · crown · crayon · crocodile · cry","cr"),
+   CN(["drum","dress","dragon"],"dr · drum · dress · dragon · drop · draw","dr"),
+   CN(["train","deciduous-tree","tractor"],"tr · train · tree · tractor · trophy · trip","tr"),
+   NO("<b>Blend</b>: say both sounds quickly together. You can still hear the r."),
+   BK(["bread","brush","crab","crown","drum","dress","train","tree","trip","drop"]))]);
+
+ /* ---------- Maths: Heavy and light, full and empty ---------- */
+ const M='kg-maths';
+ addTopic(M,TP("Heavy and light, full and empty","",[
+  pg("Heavy or Light?","Read the big idea. Then circle heavy or light.","Know the words heavy and light.",
+   CN(["elephant","feather"],"Some things are hard to lift. They are heavy. Some things are easy to lift. They are light. An elephant is heavy. A feather is light.","Heavy and light"),
+   CP("",[["elephant","an elephant",0],["feather","a feather",1],["rock","a big rock",0],["balloon","a balloon",1],["watermelon","a watermelon",0],["pencil","a pencil",1],["bathtub","a bathtub",0],["leaf-fluttering-in-wind","a leaf",1]],HL),
+   CH("Circle yes or no.",[["A feather is easy to lift.",0],["An elephant is light.",1],["A school bag full of books is heavy.",0]],YN)),
+  pg("The Balance","Read the big idea. Then circle the side of the balance that goes down.","Use a balance to find the heavier thing.",
+   CN(["balance-scale"],"A balance helps us compare weights. The heavier side goes down. The lighter side goes up. If both sides are level, they weigh the same.","Balance"),
+   CH("Which side goes down? Circle.",[["a watermelon and a grape",["watermelon","grape"],0],["a book and a feather",["book","feather"],0],["a balloon and a rock",["balloon","rock"],1],["a pencil and a chair",["pencil","chair"],1],["a teddy and a brick",["teddy","brick"],1]]),
+   CH("Up or down? Circle.",[["The heavier side goes ...",["up","down"],1],["The lighter side goes ...",["up","down"],0]])),
+  pg("Heavier or Lighter?","Read each sentence. Circle heavier or lighter.","Compare two things by weight.",
+   CH("",[["An apple is ... than a watermelon.",HL2,1],["A brick is ... than a feather.",HL2,0],["A cow is ... than a cat.",HL2,0],["A pencil is ... than a school bag.",HL2,1],["A balloon is ... than a ball of clay.",HL2,1],["A car is ... than a bicycle.",HL2,0]]),
+   CP("Circle the heavier one.",[["elephant","elephant or ant?",0],["books","books or a feather?",0],["balloon","balloon or rock?",1],["watermelon","grape or watermelon?",1]],["first","second"])),
+  pg("Heaviest and Lightest","Read and circle.","Order three things by weight.",
+   CN(["elephant","dog","mouse"],"The elephant is the heaviest. The mouse is the lightest. The dog is in the middle.","Heaviest and lightest"),
+   CH("",[["Heaviest: cat, cow, chick",["cat","cow","chick"],1],["Lightest: book, feather, chair",["book","feather","chair"],1],["Heaviest: apple, pencil, watermelon",["apple","pencil","watermelon"],2],["Lightest: car, bicycle, balloon",["car","bicycle","balloon"],2],["Heaviest: brick, leaf, sock",["brick","leaf","sock"],0]]),
+   F("Put in order, lightest first.",["feather, apple, brick: {{feather}}, {{apple}}, {{brick}}"],1)),
+  pg("Weighing with Cubes","Read the big idea. Write how many cubes balance each thing.","Measure weight in cubes.",
+   CN(["balance-scale"],"We can put cubes on one side of a balance until it is level. Then we count the cubes. More cubes means heavier.","Cubes"),
+   FP("",[["red-apple","The apple balances {{5}} cubes."],["banana","The banana balances {{4}} cubes."],["books","The book balances {{9}} cubes."],["pencil","The pencil balances {{1}} cube."]],2),
+   CH("Circle.",[["Apple 5 cubes, banana 4 cubes. Heavier:",["apple","banana"],0],["Book 9 cubes, pencil 1 cube. Lighter:",["book","pencil"],1]]),
+   WP("",["The book is 9 cubes. The apple is 5 cubes. The book is {{4}} cubes heavier."])),
+  pg("Full, Half Full, Empty","Read the big idea. Then circle full, half full or empty.","Know full, half full and empty.",
+   CN(["glass-of-milk","cup-with-straw"],"A glass is full when it holds all it can. It is half full when it is filled to the middle. It is empty when there is nothing in it.","Full and empty"),
+   CH("",[["The glass has milk to the top.",FE,0],["The jug has water to the middle.",FE,1],["The bottle has no water.",FE,2],["The bucket has sand to the top.",FE,0],["Ali drank all his juice.",FE,2],["The cup is filled to the middle.",FE,1]]),
+   DR("Draw a full glass, a half full glass and an empty glass.",120)),
+  pg("Holds More, Holds Less","Read the big idea. Circle the one that holds more.","Compare how much things hold.",
+   CN(["bucket","teacup-without-handle"],"A bucket holds more water than a cup. A cup holds less water than a bucket. Big containers usually hold more.","Holds more"),
+   CH("Which holds more? Circle.",[["a bucket or a cup",["bucket","cup"],0],["a spoon or a bowl",["spoon","bowl"],1],["a bathtub or a glass",["bathtub","glass"],0],["a teapot or a teacup",["teapot","teacup"],0],["a bottle cap or a jug",["bottle cap","jug"],1]]),
+   CH("Which holds less? Circle.",[["a bathtub or a bucket",["bathtub","bucket"],1],["a glass or a spoon",["glass","spoon"],1]])),
+  pg("Filling with Cups","Read how many cups of water fill each thing. Write the answer.","Measure how much a container holds in cups.",
+   FP("",[["teapot","The teapot holds {{4}} cups."],["bucket","The bucket holds {{10}} cups."],["glass-of-milk","The glass holds {{1}} cup."],["bowl-with-spoon","The bowl holds {{2}} cups."]],2),
+   CH("Circle.",[["The bucket holds more than the teapot.",0],["The glass holds more than the bowl.",1]],TF),
+   WP("",["The teapot holds 4 cups. The bowl holds 2 cups. Together they hold {{6}} cups.","The bucket holds 10 cups. Hira pours in 3 cups. She needs {{7}} more cups to fill it."])),
+  pg("Measuring Stories","Read and solve. Use cubes or draw to help.","Solve number stories about weight and capacity.",
+   WP("",["A ball balances 3 cubes. A toy car balances 5 cubes. The car is {{2}} cubes heavier.","Sara's bag is 6 cubes. Ali's bag is 4 cubes. Together they are {{10}} cubes.","A jug holds 5 cups. Ammi fills 2 jugs. That is {{10}} cups.","A glass holds 1 cup. Ali drinks 3 glasses. He drinks {{3}} cups.","The pot holds 8 cups. It has 5 cups now. It needs {{3}} more cups."]),
+   CH("Circle.",[["Which word means hard to lift?",["heavy","light"],0],["Which word means nothing inside?",["full","empty"],1]])),
+  pg("My Heavy and Light Hunt","Find things at home. Hold them. Write and draw.","Compare real things by weight and capacity.",
+   WR("",["Something heavy at home: ______________________.","Something light at home: ______________________.","Something that holds a lot of water: ______________.","Something that holds a little water: ______________."]),
+   DR("Draw a heavy thing and a light thing on a balance.",200))],
+  "Comparing weight and capacity: heavy and light, heavier and lighter, using a balance (the heavier side goes down), weighing with cubes, full, half full and empty, and holding more or less.",
+  ["Let your child hold two things, one in each hand, and say which is heavier.","Use a coat hanger with two bags as a home balance.","Fill cups at bath time: which holds more?"],
+  ["Weigh fruit with a toy balance or a kitchen scale.","Count how many cups of water fill a jug, then a bowl."],
+  "Children often think big things are always heavy. Show a big balloon and a small stone: the small stone is heavier.",
+  ["The Big Light Balloon","Omar had a big red balloon and a tiny stone. 'The balloon is bigger, so it is heavier!' he said. Baji put them on a balance. Down went the stone! Up went the balloon! 'Big is not always heavy,' smiled Baji. Ask: Which side of the balance went down?"]));
+ addPages(M,"Heavy and light, full and empty",[
+  pg("Heavy and Light Warm-up ★","Start here if these words are new. Lift real things first.","Say heavy, light, full and empty with help.",
+   CN(["elephant","feather"],"elephant: heavy · feather: light","Look and say"),
+   CP("A. Circle heavy or light.",[["rock","rock",0],["feather","feather",1],["watermelon","watermelon",0],["balloon","balloon",1]],HL),
+   CP("B. Full or empty? Circle.",[["glass-of-milk","milk to the top",0],["teacup-without-handle","no tea in it",2]],FE)),
+  pg("Heavy and Light Challenge ★★★","Read each question carefully. Think hard.","Reason about weight and capacity.",
+   CH("A. True or false? Circle.",[["Big things are always heavy.",1],["The heavier side of a balance goes down.",0],["A bucket holds more than a cup.",0],["An empty glass has water in it.",1]],TF),
+   CH("B. Spot the mistake. Circle the wrong sentence.",[["",["A brick is heavier than a feather.","A balloon is heavier than a rock."],1],["",["A spoon holds less than a bowl.","A cup holds more than a bathtub."],1]]),
+   WP("C. Think and solve.",["An apple balances 5 cubes. Two apples balance {{10}} cubes.","A ball is heavier than a cup. A cup is heavier than a feather. The lightest is the {{feather}}."]),
+   CH("D. A balance is level. What does it mean?",[["",["both sides weigh the same","one side is heavier"],0]])),
+  pg("Topic Test: Heavy and Light (1)","Do your best. A grown-up marks the test out of 20.","Check heavy, light and the balance.",
+   SC(20,10,16),
+   CP("1. Heavy or light? Circle. (4 marks)",[["elephant","elephant",0],["feather","feather",1],["rock","rock",0],["pencil","pencil",1]],HL),
+   CH("2. Which side goes down? Circle. (3 marks)",[["a book and a feather",["book","feather"],0],["a balloon and a brick",["balloon","brick"],1],["a cat and a cow",["cat","cow"],1]]),
+   CH("3. Heaviest? Circle. (3 marks)",[["mouse, dog, elephant",["mouse","dog","elephant"],2],["leaf, apple, chair",["leaf","apple","chair"],2],["car, bicycle, ball",["car","bicycle","ball"],0]])),
+  pg("Topic Test: Heavy and Light (2)","Add up your marks from both pages.","Check full, empty, holding more and measuring stories.",
+   CH("4. Full, half full or empty? Circle. (3 marks)",[["Water to the top.",FE,0],["Nothing inside.",FE,2],["Water to the middle.",FE,1]]),
+   CH("5. Which holds more? Circle. (3 marks)",[["a bucket or a cup",["bucket","cup"],0],["a spoon or a bowl",["spoon","bowl"],1],["a glass or a bathtub",["glass","bathtub"],1]]),
+   WP("6. Solve. (4 marks)",["A pear is 4 cubes. A mango is 6 cubes. The mango is {{2}} cubes heavier.","A jug holds 5 cups. A bowl holds 2 cups. Together they hold {{7}} cups.","The pot holds 6 cups. It has 4 cups. It needs {{2}} more.","A bag is 3 cubes. Two bags are {{6}} cubes."]),
+   HOW),
+  pg("Word Mat: Heavy and Light, Full and Empty","Keep this mat on the table. Say each word and point to the picture.","Know the words for weight and capacity.",
+   CN(["elephant","feather"],"heavy: hard to lift · light: easy to lift","Weight"),
+   CN(["balance-scale"],"The heavier side goes down. The lighter side goes up. Level means the same weight.","Balance"),
+   CN(["glass-of-milk","teacup-without-handle"],"full: to the top · half full: to the middle · empty: nothing inside","Full and empty"),
+   CN(["bucket","spoon"],"A bucket holds more. A spoon holds less.","Holds more, holds less"),
+   BK(["heavy","light","heavier","lighter","heaviest","lightest","balance","full","half full","empty"]))]);
+
+ /* ---------- General Knowledge: Ways we travel ---------- */
+ const G='kg-gk';
+ addTopic(G,TP("Ways we travel","",[
+  pg("What Is Transport?","Read the big idea. Then circle yes or no.","Know that transport takes people and things from place to place.",
+   CN(["bus","train","airplane","ship"],"Transport is how we go from one place to another. We travel by bus, car, rickshaw, train, ship and aeroplane. Trucks and trains also carry things like food and letters.","Transport"),
+   CP("Is it transport? Circle yes or no.",[["bus","a bus",0],["teddy-bear","a teddy",1],["bicycle","a bicycle",0],["chair","a chair",1],["auto-rickshaw","a rickshaw",0],["ship","a ship",0]],YN),
+   CH("Circle yes or no.",[["We can go to school by bus.",0],["A train carries people and things.",0],["A pencil is a kind of transport.",1]],YN)),
+  pg("On Land","Read the big idea. Then write the name from the box.","Name transport that moves on land.",
+   CN(["automobile","motorcycle","train"],"Some transport moves on land. Cars, buses, rickshaws, motorbikes and bicycles go on roads. Trains go on railway tracks.","On land"),
+   BK(["car","bus","rickshaw","motorbike","bicycle","train"]),
+   FP("",[["automobile","a {{car}}"],["bus","a {{bus}}"],["auto-rickshaw","a {{rickshaw}}"],["motorcycle","a {{motorbike}}"],["bicycle","a {{bicycle}}"],["train","a {{train}}"]],2),
+   CH("Circle.",[["Which has two wheels?",["bicycle","bus"],0],["Which goes on a railway track?",["train","car"],0],["Which has three wheels?",["rickshaw","bicycle"],0]])),
+  pg("On Water","Read the big idea. Then write the name from the box.","Name transport that moves on water.",
+   CN(["ship","sailboat","canoe"],"Some transport moves on water. A big ship carries many people and goods across the sea. A sailboat uses the wind. A small boat is pushed with oars.","On water"),
+   BK(["ship","sailboat","boat"]),
+   FP("",[["ship","a big {{ship}}"],["sailboat","a {{sailboat}}"],["canoe","a small {{boat}}"]],3),
+   CH("Circle yes or no.",[["A ship can cross the sea.",0],["A sailboat uses the wind.",0],["A boat can go on a road.",1],["Ships carry goods to other countries.",0]],YN)),
+  pg("In the Air","Read the big idea. Then write the name from the box.","Name transport that moves in the air.",
+   CN(["airplane","helicopter","rocket"],"Some transport moves in the air. An aeroplane flies people to faraway places. A helicopter can go straight up and down. A rocket goes up into space.","In the air"),
+   BK(["aeroplane","helicopter","rocket"]),
+   FP("",[["airplane","an {{aeroplane}}"],["helicopter","a {{helicopter}}"],["rocket","a {{rocket}}"]],2),
+   CH("Circle.",[["Which flies to space?",["rocket","bus"],0],["Which can go straight up?",["helicopter","ship"],0],["Where does an aeroplane land?",["airport","station"],0],["Where does a train stop?",["station","airport"],0]])),
+  pg("Land, Water or Air?","Look at each picture. Circle land, water or air.","Sort transport by where it moves.",
+   CP("",[["automobile","car",0],["ship","ship",1],["airplane","aeroplane",2],["train","train",0],["sailboat","sailboat",1],["helicopter","helicopter",2],["auto-rickshaw","rickshaw",0],["canoe","boat",1]],LWA),
+   SO("Write each word in the right box.",["land","water","air"],["bus","ship","rocket","bicycle","boat","aeroplane"],[0,1,2,0,1,2])),
+  pg("Who Drives It?","Read the big idea. Then draw a line.","Know the people who drive transport.",
+   CN(["pilot","man-medium","ship"],"A driver drives a car, bus or rickshaw. A pilot flies an aeroplane. A captain is in charge of a ship. They keep us safe on our journey.","Drivers"),
+   MA("Draw a line.",["pilot","driver","captain","train driver"],["ship","train","aeroplane","bus"]),
+   F("Write the word.",["A {{pilot}} flies an aeroplane.","A {{driver}} drives a bus.","A {{captain}} sails a ship."],1),
+   BK(["pilot","driver","captain"])),
+  pg("Animals That Carry Us","Read the big idea. Then circle yes or no.","Know that some animals carry people and things.",
+   CN(["camel","horse","ox"],"Long ago, and still in some villages, animals carry people and things. A camel walks across the hot desert. A horse can pull a cart. An ox pulls a cart in the fields.","Animal transport"),
+   CP("Does it carry people or things? Circle.",[["camel","camel",0],["horse","horse",0],["ox","ox",0],["cat","cat",1],["fish","fish",1],["ant","ant",1]],YN),
+   CH("Circle.",[["Which animal walks in the desert?",["camel","fish"],0],["Which animal pulls a cart in the fields?",["ox","cat"],0]])),
+  pg("Safe on the Road","Read the big idea. Then circle the right answer.","Know traffic lights and road safety rules.",
+   CN(["vertical-traffic-light","person-walking"],"Traffic lights keep us safe. Red means stop. Yellow means get ready. Green means go. Cross the road at a zebra crossing, hold a grown-up's hand and look both ways.","Road safety"),
+   CH("",[["Red light means ...",["stop","go"],0],["Green light means ...",["go","stop"],0],["Yellow light means ...",["get ready","run"],0],["Before crossing, look ...",["both ways","at the sky"],0]]),
+   CH("Safe or not safe? Circle.",[["Wear a seat belt in the car.",["safe","not safe"],0],["Play on the road.",["safe","not safe"],1],["Hold a grown-up's hand.",["safe","not safe"],0],["Lean out of the bus window.",["safe","not safe"],1]])),
+  pg("Helping Vehicles","Read the big idea. Then write the name from the box.","Know the vehicles that help in an emergency.",
+   CN(["ambulance","fire-engine","police-car"],"Some vehicles help us when there is trouble. An ambulance takes sick people to hospital. A fire engine brings water to put out fires. A police car helps keep us safe. Move out of their way when you hear the siren!","Helping vehicles"),
+   BK(["ambulance","fire engine","police car"]),
+   FP("",[["ambulance","an {{ambulance}}"],["fire-engine","a {{fire engine}}"],["police-car","a {{police car}}"]],2),
+   CH("Circle.",[["Which takes sick people to hospital?",["ambulance","taxi"],0],["Which puts out fires?",["fire engine","bus"],0],["What should cars do when they hear a siren?",["move aside","go faster"],0]])),
+  pg("My Journey","Draw how you come to school. Then finish the sentences.","Describe your own way of travelling.",
+   DR("How I come to school",230),
+   WR("",["I come to school by ______________________.","I would like to go on a ______________________.","It moves on land / water / air: ______________."]))],
+  "Ways we travel: transport moves people and goods on land (car, bus, rickshaw, bicycle, train), on water (ship, sailboat, boat) and in the air (aeroplane, helicopter, rocket); drivers, pilots and captains; animals that carry us; traffic lights and road safety; and helping vehicles like the ambulance and fire engine.",
+  ["Name the transport you see on the way to school.","Talk about red, yellow and green at every traffic light.","Always hold hands and look both ways before crossing."],
+  ["Sort toy vehicles into land, water and air.","Make a traffic light from paper and play stop and go."],
+  "Children may think a boat or ship can go anywhere. Talk about where each vehicle moves: roads, rails, water or sky.",
+  ["Zara's Big Trip","Zara went to visit Nani. First she rode in a rickshaw to the station. Then she took a long train ride past fields and villages. From the window she saw a camel and an aeroplane high in the sky! At the station, Nani was waiting with a big hug. Ask: How did Zara get to the station?"]));
+ addPages(G,"Ways we travel",[
+  pg("Transport Warm-up ★","Start here if transport is new. Look at toy cars or pictures first.","Name transport with help.",
+   CN(["automobile","ship","airplane"],"car · ship · aeroplane","Look and say"),
+   FP("A. Say the word. Write the first letter.",[["bus","{{b}}us"],["train","{{t}}rain"],["ship","{{s}}hip"],["automobile","{{c}}ar"]],2),
+   MA("B. Draw a line.",["car","ship","aeroplane"],["air","land","water"]),
+   DR("C. Draw a bus.",120)),
+  pg("Transport Challenge ★★★","Read each question carefully. Think hard.","Reason about transport and road safety.",
+   CH("A. Which one does not belong? Circle it.",[["",["car","bus","ship"],2],["",["aeroplane","helicopter","train"],2],["",["camel","horse","rocket"],2]]),
+   CH("B. What am I? Circle.",[["I fly people far away. I land at the airport.",["aeroplane","train"],0],["I have three wheels and carry a few people.",["rickshaw","ship"],0],["I bring water to put out fires.",["fire engine","ambulance"],0],["I walk across the desert.",["camel","boat"],0]]),
+   CH("C. True or false? Circle.",[["A train runs on a railway track.",0],["Red means go.",1],["A pilot sails a ship.",1],["A ship can carry cars and food.",0]],TF),
+   WP("D. Think and count.",["A car has 4 wheels. Two cars have {{8}} wheels.","A bicycle has 2 wheels. A rickshaw has 3 wheels. Together they have {{5}} wheels."])),
+  pg("Topic Test: Ways We Travel (1)","Do your best. A grown-up marks the test out of 20.","Check land, water and air transport.",
+   SC(20,10,16),
+   CP("1. Land, water or air? Circle. (6 marks)",[["bus","bus",0],["ship","ship",1],["airplane","aeroplane",2],["bicycle","bicycle",0],["helicopter","helicopter",2],["sailboat","sailboat",1]],LWA),
+   BK(["pilot","driver","captain"]),
+   F("2. Write. (3 marks)",["A {{pilot}} flies an aeroplane.","A {{driver}} drives a car.","A {{captain}} sails a ship."],1)),
+  pg("Topic Test: Ways We Travel (2)","Add up your marks from both pages.","Check road safety and helping vehicles.",
+   CH("3. Traffic lights. Circle. (3 marks)",[["Red means ...",["stop","go"],0],["Green means ...",["go","stop"],0],["Yellow means ...",["get ready","run"],0]]),
+   CH("4. Safe or not safe? Circle. (4 marks)",[["Wear a seat belt.",["safe","not safe"],0],["Play on the road.",["safe","not safe"],1],["Cross at a zebra crossing.",["safe","not safe"],0],["Lean out of the window.",["safe","not safe"],1]]),
+   MA("5. Draw a line. (3 marks)",["ambulance","fire engine","camel"],["puts out fires","walks in the desert","takes sick people to hospital"]),
+   WR("6. How do you come to school? (1 mark)",["I come by ______________________."]),
+   HOW),
+  pg("Word Mat: Ways We Travel","Keep this mat on the table. Point to each picture and say the word.","Know transport words and road safety.",
+   CN(["automobile","bus","auto-rickshaw","bicycle","train"],"car · bus · rickshaw · bicycle · train","On land"),
+   CN(["ship","sailboat","canoe"],"ship · sailboat · boat","On water"),
+   CN(["airplane","helicopter","rocket"],"aeroplane · helicopter · rocket","In the air"),
+   CN(["vertical-traffic-light"],"red: stop · yellow: get ready · green: go","Traffic lights"),
+   CN(["ambulance","fire-engine","police-car"],"ambulance · fire engine · police car","Helping vehicles"),
+   BK(["transport","land","water","air","driver","pilot","captain","station","airport","seat belt"]))]);
+
+ /* ---------- Urdu: گنتی ایک سے دس ---------- */
+ const U='kg-urdu';
+ const NUMS=['ایک','دو','تین','چار','پانچ','چھ','سات','آٹھ','نو','دس'];
+ addTopic(U,TP("گنتی: ایک سے دس","Counting one to ten",[
+  pg("ایک سے پانچ|One to five","سنیں اور دیکھیں۔ پھر ڈبے سے گنتی کا لفظ لکھیں۔","Read and write number words one to five.",
+   CN(["red-apple","red-apple","red-apple"],"۱ ایک · ۲ دو · ۳ تین · ۴ چار · ۵ پانچ۔ ہم چیزیں گن کر گنتی کے لفظ بولتے ہیں۔ یہاں تین سیب ہیں۔","گنتی"),
+   BK(NUMS.slice(0,5)),
+   F("",["۱ = {{ایک}}","۲ = {{دو}}","۳ = {{تین}}","۴ = {{چار}}","۵ = {{پانچ}}"],1,1),
+   CH("دائرہ لگائیں۔",[["ہمارے ایک ہاتھ میں کتنی انگلیاں ہیں؟",["پانچ","تین"],0],["ہماری کتنی آنکھیں ہیں؟",["دو","چار"],0],["ہماری کتنی ناک ہے؟",["ایک","دو"],0]])),
+  pg("چھ سے دس|Six to ten","سنیں اور دیکھیں۔ پھر ڈبے سے گنتی کا لفظ لکھیں۔","Read and write number words six to ten.",
+   CN(["hand-with-fingers-splayed","hand-with-fingers-splayed"],"۶ چھ · ۷ سات · ۸ آٹھ · ۹ نو · ۱۰ دس۔ دونوں ہاتھوں میں دس انگلیاں ہیں۔","چھ سے دس"),
+   BK(NUMS.slice(5)),
+   F("",["۶ = {{چھ}}","۷ = {{سات}}","۸ = {{آٹھ}}","۹ = {{نو}}","۱۰ = {{دس}}"],1,1),
+   CH("دائرہ لگائیں۔",[["دونوں ہاتھوں میں کتنی انگلیاں ہیں؟",["دس","چھ"],0],["ہفتے میں کتنے دن ہیں؟",["سات","نو"],0],["مکڑی کی کتنی ٹانگیں ہیں؟",["آٹھ","دو"],0]])),
+  pg("لکھیں: ایک سے پانچ|Trace one to five","لفظوں پر لکھیں۔ ہر لفظ بولیں۔","Trace number words one to five.",
+   TR("",["ایک","دو","تین","چار","پانچ"],2),
+   MA("لکیر کھینچیں۔",["ایک","دو","تین","چار"],["۳","۱","۴","۲"])),
+  pg("لکھیں: چھ سے دس|Trace six to ten","لفظوں پر لکھیں۔ ہر لفظ بولیں۔","Trace number words six to ten.",
+   TR("",["چھ","سات","آٹھ","نو","دس"],2),
+   MA("لکیر کھینچیں۔",["چھ","سات","آٹھ","نو"],["۹","۶","۷","۸"])),
+  pg("گنیں اور لکھیں|Count and write","تصویر میں چیزیں گنیں۔ گنتی کا لفظ لکھیں۔","Count pictures and write the number word.",
+   CN(["star","star","star","star"],"ستارے گنیں: ایک، دو، تین، چار۔ یہاں چار ستارے ہیں۔","گنیں"),
+   FP("",[["red-apple","۲ سیب: {{دو}} سیب"],["banana","۵ کیلے: {{پانچ}} کیلے"],["cookie","۳ بسکٹ: {{تین}} بسکٹ"],["egg","۶ انڈے: {{چھ}} انڈے"],["kite","۸ پتنگیں: {{آٹھ}} پتنگیں"],["star","۱۰ ستارے: {{دس}} ستارے"]],2)),
+  pg("پہلے اور بعد|Before and after","سوچیں اور لکھیں۔","Find the number word before and after.",
+   CN(["input-numbers"],"تین سے پہلے دو آتا ہے۔ تین کے بعد چار آتا ہے۔","پہلے اور بعد"),
+   F("",["چار کے بعد {{پانچ}}","چھ کے بعد {{سات}}","نو کے بعد {{دس}}","ایک کے بعد {{دو}}","تین سے پہلے {{دو}}","آٹھ سے پہلے {{سات}}","دس سے پہلے {{نو}}","چھ سے پہلے {{پانچ}}"],2,1)),
+  pg("درست ترتیب|In order","خالی جگہ میں گنتی کا لفظ لکھیں۔","Put number words in order.",
+   F("",["ایک، دو، {{تین}}، چار","چار، {{پانچ}}، چھ، سات","سات، آٹھ، {{نو}}، دس","{{ایک}}، دو، تین","پانچ، چھ، {{سات}}، آٹھ","دس، نو، {{آٹھ}}، سات"],1,1),
+   CH("بڑا کون؟ دائرہ لگائیں۔",[["",["سات","چار"],0],["",["دو","نو"],1],["",["دس","چھ"],0],["",["تین","پانچ"],1]])),
+  pg("جمع کی کہانیاں|Adding stories","سنیں اور گنتی کا لفظ لکھیں۔","Solve short adding stories with number words.",
+   WP("",["باغ میں دو مور ہیں۔ ایک اور آیا۔ اب {{تین}} مور ہیں۔","علی کے پاس تین قلم ہیں۔ دو اور ملے۔ اب {{پانچ}} قلم ہیں۔","تالاب میں چار بطخیں ہیں۔ دو اور آئیں۔ اب {{چھ}} بطخیں ہیں۔","پلیٹ میں پانچ سیب ہیں۔ پانچ اور رکھے۔ اب {{دس}} سیب ہیں۔","درخت پر سات چڑیاں ہیں۔ ایک اور آئی۔ اب {{آٹھ}} چڑیاں ہیں۔"]),
+   CH("دائرہ لگائیں۔",[["دو اور دو",["چار","تین"],0],["پانچ اور ایک",["چھ","سات"],0]])),
+  pg("کم کرنے کی کہانیاں|Taking away stories","سنیں اور گنتی کا لفظ لکھیں۔","Solve short take away stories with number words.",
+   WP("",["پانچ بسکٹ تھے۔ سارہ نے ایک کھایا۔ اب {{چار}} بسکٹ ہیں۔","چھ پتنگیں اڑ رہی تھیں۔ دو کٹ گئیں۔ اب {{چار}} پتنگیں ہیں۔","دس انڈے تھے۔ امی نے تین استعمال کیے۔ اب {{سات}} انڈے ہیں۔","آٹھ غبارے تھے۔ ایک پھٹ گیا۔ اب {{سات}} غبارے ہیں۔"]),
+   CH("دائرہ لگائیں۔",[["تین میں سے ایک گیا",["دو","چار"],0],["دس میں سے پانچ گئے",["پانچ","چھ"],0]]),
+   DR("پانچ گیندیں بنائیں۔ دو کاٹ دیں۔",110)),
+  pg("میری گنتی|My counting","اپنی پسند کی چیزیں بنائیں اور گنتی لکھیں۔","Draw and count your own things.",
+   DR("چھ پھول بنائیں",160),
+   WR("",["میرے گھر میں ______ لوگ ہیں۔","میری کلاس میں ______ کھڑکیاں ہیں۔","مجھے ______ تک گنتی آتی ہے۔"]))],
+  "Counting in Urdu from one to ten: children read and write the number words ایک، دو، تین، چار، پانچ، چھ، سات، آٹھ، نو، دس, match them to Urdu digits ۱ to ۱۰, count pictures, find the number before and after, put words in order and solve short adding and take away stories in Urdu.",
+  ["Count stairs, spoons and shoes in Urdu every day.","Say the digit and the word together: ۳، تین.","Count backwards from دس at bedtime."],
+  ["Make number word cards ایک to دس and put them in order.","Play: I hold up fingers, you say the Urdu word."],
+  "چھ and چار both start with چ, and سات and آٹھ sound alike to some children. Say each word slowly and point to the digit.",
+  ["دس چڑیاں","صبح صبح ایک چڑیا درخت پر آئی۔ پھر دو اور آئیں۔ پھر تین اور۔ پھر چار اور! زینب نے گنا: ایک، دو، تین … دس! دس چڑیاں مل کر چوں چوں گانے لگیں۔ سوال: درخت پر کل کتنی چڑیاں آئیں؟"]));
+ addPages(U,"گنتی: ایک سے دس",[
+  pg("آسان مشق ★: گنتی|Counting Warm-up ★","یہاں سے شروع کریں اگر گنتی نئی ہے۔ بڑوں کے ساتھ انگلیوں پر گنیں۔","Say and trace number words one to five with help.",
+   CN(["hand-with-fingers-splayed"],"ایک · دو · تین · چار · پانچ","دیکھیں اور بولیں"),
+   TR("الف۔ لکھیں۔",["ایک","دو","تین"],3),
+   MA("ب۔ لکیر کھینچیں۔",["ایک","دو","تین"],["۲","۳","۱"])),
+  pg("مشکل مشق ★★★: گنتی|Counting Challenge ★★★","سوال غور سے پڑھیں اور سوچیں۔","Reason with number words to ten.",
+   CH("الف۔ صحیح یا غلط؟ دائرہ لگائیں۔",[["سات کے بعد آٹھ آتا ہے۔",["صحیح","غلط"],0],["پانچ، چار سے چھوٹا ہے۔",["صحیح","غلط"],1],["دو اور تین مل کر پانچ ہوتے ہیں۔",["صحیح","غلط"],0],["نو سے پہلے دس آتا ہے۔",["صحیح","غلط"],1]]),
+   CH("ب۔ غلطی پکڑیں۔ کون سی ترتیب غلط ہے؟",[["",["ایک، دو، تین","چار، چھ، پانچ"],1],["",["سات، آٹھ، نو","نو، سات، دس"],1]]),
+   WP("ج۔ سوچیں اور لکھیں۔",["میں چار کے بعد اور چھ سے پہلے آتا ہوں۔ میں {{پانچ}} ہوں۔","میں سب سے بڑا ہوں: ایک سے دس تک۔ میں {{دس}} ہوں۔","علی کے پاس دو ہاتھ ہیں۔ ہر ہاتھ میں پانچ انگلیاں۔ کل {{دس}} انگلیاں۔"])),
+  pg("جانچ: گنتی (۱)|Topic Test: Counting (1)","پوری کوشش کریں۔ بڑے ۲۲ میں سے نمبر دیں۔","Check number words one to ten.",
+   SC(22,11,18),
+   BK(NUMS),
+   F("۱۔ گنتی کا لفظ لکھیں۔ (۶ نمبر)",["۲ = {{دو}}","۴ = {{چار}}","۵ = {{پانچ}}","۷ = {{سات}}","۹ = {{نو}}","۱۰ = {{دس}}"],2,1),
+   MA("۲۔ لکیر کھینچیں۔ (۴ نمبر)",["تین","چھ","آٹھ","ایک"],["۸","۱","۳","۶"]),
+   CH("۳۔ دائرہ لگائیں۔ (۲ نمبر)",[["ہماری کتنی آنکھیں ہیں؟",["دو","چار"],0],["دونوں ہاتھوں میں کتنی انگلیاں ہیں؟",["دس","آٹھ"],0]])),
+  pg("جانچ: گنتی (۲)|Topic Test: Counting (2)","دونوں صفحوں کے نمبر جمع کریں۔","Check order, before and after, and number stories.",
+   F("۴۔ خالی جگہ پُر کریں۔ (۴ نمبر)",["ایک، دو، {{تین}}","پانچ، {{چھ}}، سات","آٹھ، {{نو}}، دس","نو کے بعد {{دس}}"],2,1),
+   WP("۵۔ سنیں اور لکھیں۔ (۴ نمبر)",["دو مور اور دو مور: {{چار}} مور","تین سیب اور ایک سیب: {{چار}} سیب","پانچ بسکٹ میں سے ایک کھایا: {{چار}} بسکٹ","چھ پتنگوں میں سے دو کٹیں: {{چار}} پتنگیں"]),
+   CH("۶۔ بڑا کون؟ دائرہ لگائیں۔ (۲ نمبر)",[["",["سات","تین"],0],["",["دو","دس"],1]]),
+   WR('میں نے کیسا کیا؟ ایک بات لکھیں جو اب مجھے آتی ہے۔',['مجھے ______________ آتا ہے۔'])),
+  pg("الفاظ کی تختی: گنتی|Word Mat: Counting","یہ چٹائی میز پر رکھیں۔ ہر عدد پر انگلی رکھ کر لفظ بولیں۔","Know Urdu number words one to ten.",
+   CN(["hand-with-fingers-splayed"],"۱ ایک · ۲ دو · ۳ تین · ۴ چار · ۵ پانچ","ایک سے پانچ"),
+   CN(["hand-with-fingers-splayed","hand-with-fingers-splayed"],"۶ چھ · ۷ سات · ۸ آٹھ · ۹ نو · ۱۰ دس","چھ سے دس"),
+   NO("<b>پہلے اور بعد</b>: تین سے پہلے دو، تین کے بعد چار۔"),
+   NO("<b>جمع</b>: دو اور تین = پانچ &nbsp; <b>کم</b>: پانچ میں سے ایک گیا = چار"),
+   BK(NUMS))]);
+});
+
+/* KG Week 18: top-ups after the fill check (pages to 0.75 or more) */
+WEEKLY.push(()=>{
+ const mo=(sid,title,...b)=>{const p=PAGES[sid].findLast(x=>x.title===title);if(p)p.blocks=p.blocks.concat(b);else console.warn('weekly: no page',sid,title)};
+ const E='kg-english',M='kg-maths',G='kg-gk',U='kg-urdu',FE=['full','half full','empty'],LWA=['land','water','air'];
+ mo(E,'Words with br',CH('Does it start with br? Circle yes or no.',[['brick',0],['rick',1],['bring',0],['ring',1]],YN));
+ mo(E,'Words with cr',CH('Does it start with cr? Circle yes or no.',[['crab',0],['cab',1],['crib',0],['rib',1]],YN));
+ mo(E,'Words with dr',CH('Does it start with dr? Circle yes or no.',[['drip',0],['rip',1],['dress',0],['less',1]],YN));
+ mo(E,'Words with tr',CH('Circle the tr word.',[['',['trip','drip'],0],['',['cap','trap'],1],['',['tree','free'],0],['',['brick','trick'],1]]));
+ mo(E,'Build the Words',CN(['train'],'To read a blend word, say the blend, then the ending, then push them together: tr ... ain ... train!','How to blend'),
+  F('Now build these.',['br + ush = {{brush}}','dr + ess = {{dress}}','tr + ee = {{tree}}','br + ing = {{bring}}','cr + y = {{cry}}','tr + ick = {{trick}}'],3),
+  DR('Draw one word you built.',110));
+ mo(E,'Sort the Blends',CN(['crown','drum'],'Look at the first two letters of each word. They tell you the blend: crown starts with cr, drum starts with dr.','Look at the start'),
+  F('Write the blend.',['{{br}}own','{{cr}}ayon','{{dr}}agon','{{tr}}ophy','{{br}}oom','{{cr}}ocodile'],3));
+ mo(E,'Choose the Word',FP('Write the word for the picture.',[['crown','a gold {{crown}}'],['tractor','a red {{tractor}}'],['broom','a long {{broom}}'],['dress','a pink {{dress}}']],2));
+ mo(E,'Read and Answer',CH('Circle the answer.',[['How did Bilal travel?',['by train','by bus'],0],['What colour was the tractor?',['brown','blue'],0],['What did Bilal draw?',['the crab','the tree'],0]]),
+  DR('Draw the crab at the beach.',80));
+ mo(E,'My Blend Sentences',CH('Circle the blend.',[['dress',['dr','tr'],0],['brick',['br','cr'],0],['tree',['tr','dr'],0]]));
+ mo(E,'My Blend Sentences',F('Write the blend.',['{{tr}}ain','{{dr}}um','{{cr}}ab','{{br}}ead'],4));
+ mo(E,'Word Mat: Blends br, cr, dr, tr',DR('Draw your favourite r blend word.',110));
+
+ mo(M,'The Balance',CH('Level or not level? Circle.',[['a book and the same book',['level','not level'],0],['a rock and a feather',['level','not level'],1],['an apple and a melon',['level','not level'],1],['2 cubes and 2 cubes',['level','not level'],0]]));
+ mo(M,'Heavier or Lighter?',CH('Circle yes or no.',[['A brick is heavier than a pencil.',0],['A leaf is heavier than a chair.',1]],YN),
+  WP('',['A melon balances 8 cubes. An apple balances 5 cubes. The melon is {{3}} cubes heavier.']));
+ mo(M,'Heaviest and Lightest',CH('Lightest? Circle.',[['rock, feather, book',['rock','feather','book'],1],['cow, hen, horse',['cow','hen','horse'],1],['bag, pencil, chair',['bag','pencil','chair'],1]]),
+  F('Put in order, heaviest first.',['ant, dog, elephant: {{elephant}}, {{dog}}, {{ant}}','pencil, brick, book: {{brick}}, {{book}}, {{pencil}}'],1));
+ mo(M,'Weighing with Cubes',FP('',[['cookie','The biscuit balances {{2}} cubes.'],['teddy-bear','The teddy balances {{7}} cubes.']],2),
+  CH('Circle.',[['Which is heaviest: apple 5, book 9, biscuit 2?',['apple','book','biscuit'],1]]));
+ mo(M,'Full, Half Full, Empty',CP('Look and circle.',[['glass-of-milk','a glass of milk to the top',0],['bucket','a bucket with no water',2],['teapot','a teapot filled to the middle',1],['bathtub','a bath full of water',0]],FE));
+ mo(M,'Holds More, Holds Less',CH('True or false? Circle.',[['A bathtub holds more than a cup.',0],['A spoon holds more than a bucket.',1]],TF),
+  WP('',['A bucket holds 10 cups. A jug holds 4 cups. The bucket holds {{6}} more cups.']));
+ mo(M,'Filling with Cups',CH('Which holds the most? Circle.',[['glass 1 cup, bowl 2 cups, teapot 4 cups',['glass','bowl','teapot'],2],['jug 5 cups, bucket 10 cups, cup 1 cup',['jug','bucket','cup'],1]]),
+  F('Write.',['The teapot holds {{4}} cups.','The glass holds {{1}} cup.','The bucket holds {{10}} cups.'],1));
+ mo(M,'Measuring Stories',CH('Circle.',[['Which word means filled to the top?',['full','empty'],0],['Which goes down on a balance?',['the heavier side','the lighter side'],0],['Which holds more?',['a bucket','a spoon'],0]]),
+  WP('',['A glass holds 1 cup. Ammi fills 4 glasses. She uses {{4}} cups.']));
+ mo(M,'My Heavy and Light Hunt',CH('Which is heavier? Circle.',[['your shoe or your sock',['shoe','sock'],0],['a spoon or a pot',['spoon','pot'],1],['a pillow or a book bag',['pillow','book bag'],1],['a pencil or a chair',['pencil','chair'],1]]));
+ mo(M,'My Heavy and Light Hunt',CH('Circle yes or no.',[['A full bucket is heavier than an empty bucket.',0],['An empty glass has milk in it.',1]],YN));
+ mo(M,'Heavy and Light Warm-up ★',CH('C. Circle yes or no.',[['An elephant is heavy.',0],['A feather is heavy.',1],['A full glass has milk in it.',0]],YN));
+ mo(M,'Word Mat: Heavy and Light, Full and Empty',NO('<b>Heaviest</b>: weighs the most. <b>Lightest</b>: weighs the least. Elephant, dog, mouse: heaviest to lightest.'),DR('Draw something full and something empty.',110));
+
+ mo(G,'On Water',WP('Read and count.',['A boat has 3 people. 2 more get in. Now there are {{5}} people.','There are 4 ships in the port. 1 sails away. {{3}} ships are left.']),DR('Draw a boat on the water.',80));
+ mo(G,'In the Air',CH('Circle yes or no.',[['A helicopter flies.',0],['A rocket goes on the road.',1]],YN));
+ mo(G,'Who Drives It?',CH('Circle.',[['Who flies a helicopter?',['pilot','captain'],0],['Who drives a rickshaw?',['driver','pilot'],0],['Who is in charge of a ship?',['captain','driver'],0]]));
+ mo(G,'Safe on the Road',DR('Draw a traffic light. Colour red, yellow and green.',120));
+ mo(G,'Helping Vehicles',CH('Circle yes or no.',[['A fire engine carries water.',0],['We play near an ambulance.',1]],YN));
+ mo(G,'My Journey',CP('Land, water or air? Circle.',[['bus','bus',0],['airplane','aeroplane',2],['ship','ship',1],['bicycle','bicycle',0]],LWA),
+  CH('Circle the safe thing to do.',[['',['wear a seat belt','stand on the seat'],0]]));
+
+ mo(U,'گنیں اور لکھیں',CH('کتنے؟ دائرہ لگائیں۔',[['ہماری کتنی آنکھیں ہیں؟',['دو','تین'],0],['بلی کی کتنی ٹانگیں ہیں؟',['چار','چھ'],0],['ہمارے کتنے کان ہیں؟',['دو','پانچ'],0],['ہمارا کتنا منہ ہے؟',['ایک','دو'],0]]));
+ mo(U,'پہلے اور بعد',F('درمیان میں کیا آتا ہے؟',['دو اور چار کے درمیان {{تین}}','پانچ اور سات کے درمیان {{چھ}}','آٹھ اور دس کے درمیان {{نو}}','ایک اور تین کے درمیان {{دو}}'],2,1),
+  CH('دائرہ لگائیں۔',[['سات کے بعد',['آٹھ','چھ'],0],['پانچ سے پہلے',['چار','چھ'],0],['دو کے بعد',['تین','ایک'],0]]));
+ mo(U,'جمع کی کہانیاں',F('لکھیں۔',['دو اور دو = {{چار}}','تین اور تین = {{چھ}}','چار اور ایک = {{پانچ}}','پانچ اور تین = {{آٹھ}}'],2,1));
+ mo(U,'کم کرنے کی کہانیاں',CH('دائرہ لگائیں۔',[['چار میں سے دو گئے',['دو','تین'],0]]));
+ mo(U,'میری گنتی',CH('دائرہ لگائیں۔',[['ہفتے میں کتنے دن ہیں؟',['سات','دس'],0],['ایک ہاتھ میں کتنی انگلیاں ہیں؟',['پانچ','آٹھ'],0],['سب سے بڑا عدد کون سا ہے؟',['دس','نو'],0]]));
+ mo(U,'میری گنتی',F('لکھیں۔',['۵ = {{پانچ}}','۸ = {{آٹھ}}'],2,1));
+ mo(U,'الفاظ کی تختی: گنتی',CN(['red-apple','red-apple','red-apple','red-apple','red-apple'],'یہاں پانچ سیب ہیں: ایک، دو، تین، چار، پانچ۔','گنیں'),DR('اپنی پسند کا عدد لکھیں اور اتنی چیزیں بنائیں۔',110));
+});

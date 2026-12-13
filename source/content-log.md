@@ -203,3 +203,4 @@ New content added to Little Takhti, newest last.
 - 10 Dec 2026 (17:20 UTC): weekly check, Week 15, nothing needed (all subjects reach Week 17). Switch to weekly refused again; Sumbul already notified.
 - 11 Dec 2026: weekly check (Week 15), nothing new needed; every subject already reaches Week 17.
 - 13 Dec 2026: Nursery Week 18 topics (topic 16, 15 pages each with Warm-up, Challenge, Topic Test and Word Mat): English "Sounds i, n, r, k", Maths "Taking away with pictures", GK "Plants around us", Urdu "تین حرفی الفاظ". 7 quiz questions each, new words in the Nursery word list. Grade 1 December revision PDFs remade with the browser.
+- 13 Dec 2026: KG Week 18 topics (topic 16, 15 pages each with Warm-up, Challenge, Topic Test and Word Mat): English "Blends br, cr, dr, tr", Maths "Heavy and light, full and empty", GK "Ways we travel", Urdu "گنتی: ایک سے دس". 7 quiz questions each, new words in the KG word list.

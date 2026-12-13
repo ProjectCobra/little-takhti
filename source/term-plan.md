@@ -94,7 +94,7 @@ Earlier note: Next in sequence if the Classroom task stays paused: Maths Week 15
 ## Weekly topics: Week 18 (added 13 Dec 2026)
 Weekly mode run on Sunday 13 Dec 2026: Week 16 starts tomorrow (14 Dec), the winter break follows, Week 17 (early January) is the Term 2 revision week, so the target is Week 18 (about 11 to 15 Jan 2027): topic 16 for every subject except Islamiat. One batch per run. Write new topics in `source/src/weekly.js` (WEEKLY hook runs after POSTERS in data.js, so no page number moves): `addTopic(sid,TP(...))` for the 10 pages, then `addPages` for Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat, then top-ups to 0.75. Refit zoom with ZOOM_SUB and keep new keys only for the new pages.
 - [x] W18a. Nursery: English Sounds i, n, r, k · Maths Taking away with pictures · GK Plants around us · Urdu تین حرفی الفاظ (three letter words)
-- [ ] W18b. KG: English, Maths, GK, Urdu (topic 16 each, next step after topic 15)
+- [x] W18b. KG: English Blends br, cr, dr, tr · Maths Heavy and light, full and empty · GK Ways we travel · Urdu گنتی: ایک سے دس (counting one to ten)
 - [ ] W18c. Grade 1: ICT, plus fallbacks while the Classroom task is off: Maths 3D shapes around us (sequence 17), Science, Social Studies, Urdu, English (check PLAN length first: Classroom topics were appended, so the week index may differ)
 - [ ] W18d. Grade 2: English, Maths, Science, Urdu
 - [ ] W18e. Grade 2: History, Geography, Social Studies, ICT
@@ -103,6 +103,7 @@ Weekly mode run on Sunday 13 Dec 2026: Week 16 starts tomorrow (14 Dec), the win
 - [ ] W18h. AI Grades 1 to 3: topic 16
 
 ## Progress
+- 13 Dec 2026: W18b. KG Week 18 topics (topic 16, 15 pages each with Warm-up ★, Challenge ★★★, 2-page Topic Test and Word Mat, in `weekly.js`): English "Blends br, cr, dr, tr" (kg-english p176 to p190), Maths "Heavy and light, full and empty" (balance, weighing with cubes, full, half full, empty, holds more or less; kg-maths p282 to p296), GK "Ways we travel" (land, water and air transport, drivers, pilots and captains, animals that carry us, traffic lights and road safety, helping vehicles; kg-gk p166 to p180), Urdu "گنتی: ایک سے دس" (number words ۱ to ۱۰, before and after, order, adding and take away stories; kg-urdu p170 to p184). 7 quiz questions each, new words in the KG word list. Every page 0.75 full or more, no overflow (answer keys too), PDFs built. New icons: helicopter, delivery-truck.
 (add a line per batch: date, what was built, commit)
 - 19 Nov 2026: batch 1 (Group A, Week 12). Nursery: Sounds o, g, u, l; Numbers to 15; My family; نقطے والے حروف. KG: Long vowel sounds with e; Numbers to 50; Our solar system; چار حرفی الفاظ. Grade 1: Our neighbourhood; سردی کے الفاظ (Motia lessons 11+ not in references, used fallback); Typing my name. Grade 1 Maths and Science already reach Week 13. Files: term2_nursery.js, term2_kg.js, term2_g1.js.
 - 19 Nov 2026: batch 2 (Group B, Week 12). Grade 2: Adverbs (English); Place value to 1000; Our senses; The Harappan city; Weather maps; Our local government; فعل (Urdu); Typing practice (ICT). File: term2_g2.js. New pictures: eye, nose, tongue, thermometer, weather symbols, ballot box and more.

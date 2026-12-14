@@ -274,5 +274,55 @@
     "Sing along"
    ]
   ]
+ },
+ {
+  "id": "g2-geography-maps-and-directions-song",
+  "res": "g2-geography-t1",
+  "title": "Maps and Directions Song",
+  "desc": "Sing along with Takhti and learn north, east, south and west, going round like a clock with Naughty Elephants Squirt Water. Find out that the sun rises in the east and sets in the west, that north is at the top of a map, that small pictures on a map are symbols and that the key tells us what they mean. Then shout the answers in the quiz.",
+  "dur": "3:10",
+  "secs": 190,
+  "mp4": "videos/g2-geography-maps-and-directions-song.mp4",
+  "poster": "videos/g2-geography-maps-and-directions-song.jpg",
+  "yt": "",
+  "added": "2026-12-14",
+  "chapters": [
+   [
+    "0:00",
+    "The song"
+   ],
+   [
+    "0:10",
+    "North, east, south, west"
+   ],
+   [
+    "0:25",
+    "Sunrise and sunset"
+   ],
+   [
+    "0:41",
+    "Compass and opposites"
+   ],
+   [
+    "0:55",
+    "Sing along"
+   ],
+   [
+    "1:05",
+    "Maps and symbols"
+   ],
+   [
+    "1:27",
+    "The map key"
+   ],
+   [
+    "1:44",
+    "Quiz"
+   ],
+   [
+    "2:55",
+    "Sing along"
+   ]
+  ]
  }
 ]

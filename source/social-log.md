@@ -8,4 +8,4 @@ One line per post: date, format, topic, cover colour, link.
 - 2026-11-30 | carousel, routine chart to save (4 slides) | Body care routine: morning, hand washing, bedtime (Nursery GK My body) | green | social/2026-11-30-body-care-chart | posted | https://www.instagram.com/p/DgZb_SfEbIQ/
 - 2026-12-08 | carousel, odd one out quiz cards (4 slides) | Winter odd one out: winter clothes (KG GK Clothes for each season) | yellow | social/2026-12-08-winter-odd-one-out | posted | https://www.instagram.com/p/Dg7EqRElu13/
 - 2026-12-10 | carousel, this or that game (4 slides) | Which plate has more? snack-time maths game (KG Maths More and less) | green | social/2026-12-10-which-has-more | posted | https://www.instagram.com/p/Dg7EuKQkeNe/
-- 2026-12-14 | carousel, step-by-step how-to (4 slides) | Draw a treasure map of your room (Grade 2 Geography Maps and directions) | yellow | social/2026-12-14-room-treasure-map | ready
+- 2026-12-14 | carousel, step-by-step how-to (4 slides) | Draw a treasure map of your room (Grade 2 Geography Maps and directions) | yellow | social/2026-12-14-room-treasure-map | posted | https://www.instagram.com/p/Dg7EvNOlioC/

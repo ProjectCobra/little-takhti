@@ -6,3 +6,4 @@ kg-english-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/
 social-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/94f7d322-d522-46a0-be96-e08d42d9ee47.m4a
 kg-english-t1-v2.m4a https://storage.googleapis.com/producer-app-public/clips/dc474545-ac5a-40c6-b5b2-0dbba21b29a3.m4a
 social-t1-v2.m4a https://storage.googleapis.com/producer-app-public/clips/2885c591-b72c-4a28-8430-c2073dcc6f65.m4a
+g2-geography-t1-song.m4a https://storage.googleapis.com/producer-app-public/clips/86845af7-fc07-4203-82ad-3d7969d3d9ec.m4a

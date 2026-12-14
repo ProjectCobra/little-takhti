@@ -414,7 +414,7 @@ Status: todo, lyrics, song, rendered, review, posted.
 
 | Topic | Id | Status | Site | YouTube | Short | Instagram |
 |---|---|---|---|---|---|---|
-| Maps and directions | g2-geography-t1 | review (flow 86845af7-fc07-4203-82ad-3d7969d3d9ec, hilltop setting) | littletakhti.com/learning-songs (on dev) |  |  |  |  |
+| Maps and directions | g2-geography-t1 | review (flow 86845af7-fc07-4203-82ad-3d7969d3d9ec, hilltop setting) | littletakhti.com/learning-songs (on dev) |  |  |  |
 | Continents and oceans | g2-geography-t2 | todo |  |  |  |  |
 | Provinces of Pakistan | g2-geography-t3 | todo |  |  |  |  |
 | Cities and landmarks | g2-geography-t4 | todo |  |  |  |  |

@@ -560,3 +560,4 @@ Daily practice and fun, after the depth batches:
 - 14 Dec 2026 (21:10 UTC): weekly check, Week 16, nothing needed (every subject except Islamiat reaches Week 18). Switch to weekly refused again.
 - 14 Dec 2026 (22:10 UTC): weekly check, Week 16, nothing needed (every subject except Islamiat reaches Week 18). Switch to weekly refused again.
 - 14 Dec 2026 (23:10 UTC): weekly check, Week 16, nothing needed (every subject except Islamiat reaches Week 18). Switch to weekly refused again.
+- 15 Dec 2026 (00:10 UTC): weekly check, Week 16, nothing needed (every subject except Islamiat reaches Week 18). Switch to weekly refused again.

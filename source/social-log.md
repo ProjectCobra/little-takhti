@@ -11,3 +11,4 @@ One line per post: date, format, topic, cover colour, link.
 - 2026-12-14 | carousel, step-by-step how-to (4 slides) | Draw a treasure map of your room (Grade 2 Geography Maps and directions) | yellow | social/2026-12-14-room-treasure-map | posted | https://www.instagram.com/p/Dg7EvNOlioC/
 - 2026-12-16 | carousel, Urdu words chart to save (4 slides) | Days of the week in Urdu, plus the two meanings of کل (Grade 1 Urdu ہفتے کے دن) | green | social/2026-12-16-urdu-days-chart | ready
 - 2026-12-18 | carousel, myth or fact (6 slides) | Is a whale a fish? 4 animal mix-ups and an animal groups chart (Grade 1 Science Animal groups) | yellow | social/2026-12-18-animal-myths | ready
+- 2026-12-20 | carousel, bingo card to save (4 slides) | Winter break bingo: 9 screen-free activities (mixed Maths, Science, English, Urdu) | green | social/2026-12-20-winter-bingo | ready

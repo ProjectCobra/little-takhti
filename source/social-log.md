@@ -13,3 +13,4 @@ One line per post: date, format, topic, cover colour, link.
 - 2026-12-18 | carousel, myth or fact (6 slides) | Is a whale a fish? 4 animal mix-ups and an animal groups chart (Grade 1 Science Animal groups) | yellow | social/2026-12-18-animal-myths | ready
 - 2026-12-20 | carousel, bingo card to save (4 slides) | Winter break bingo: 9 screen-free activities (mixed Maths, Science, English, Urdu) | green | social/2026-12-20-winter-bingo | ready
 - 2026-12-22 | carousel, spot the mistake puzzles (4 slides) | Spot the mistake: adding, counting in 5s, halves, tens and ones (Grade 1 and 2 Maths) | yellow | social/2026-12-22-spot-the-mistake | ready
+- 2026-12-24 | carousel, spot the difference (4 slides) | Shape spot the difference plus a shape hunt at home (Nursery Maths Shapes) | green | social/2026-12-24-shape-spot-difference | ready

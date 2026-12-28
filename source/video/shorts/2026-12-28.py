@@ -65,7 +65,7 @@ SHORTS = [
               hook('The Moon has <em>no light</em> of its own!', 'Did you know? The Moon does not make its own light!', ['full-moon']),
               fact('The Sun makes its own light. The Sun is a star.', 'The Sun makes <em>its own light</em>', ['sun']),
               fact('The Moon shines because sunlight falls on it, and bounces back to us.', 'Sunlight falls on the Moon, so it <em>shines</em>', ['sun', 'full-moon']),
-              quiz(1, 'True or false? The Moon makes its own light.', 'full-moon', ['true', 'false'], 'false', 'False! It shines with sunlight.'),
+              quiz(1, 'True or false? The Moon makes its own light.', 'full-moon', ['True', 'False'], 'False', 'False! It shines with sunlight.'),
               quiz(2, 'Which one makes its own light?', ['sun', 'full-moon'], ['Sun', 'Moon'], 'Sun', 'The Sun!'),
               outro('Look at the Moon tonight, and remember: that is sunlight!'),
           ]),

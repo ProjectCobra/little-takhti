@@ -89,7 +89,7 @@ def _row(props, y, w, gap=None, at=None, step=0.25):
 
 def build(sh):
     script, scenes = [], []
-    mascot_side = {'x': 150, 'y': 330, 's': 0.5}
+    mascot_side = {'x': 150, 'y': 330, 's': 0.5, 'wave': True}
     grade_chip = {'k': 'chip', 'text': f"{sh['grade']} · {sh['subject']}", 'x': W // 2, 'y': 150, 'size': 44, 'fix': True, 'snd': None}
     for bi, (kind, b) in enumerate(sh['beats']):
         mark = f'{kind}{bi}'

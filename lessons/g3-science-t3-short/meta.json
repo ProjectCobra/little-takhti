@@ -1,0 +1,42 @@
+{
+ "id": "g3-science-t3-short",
+ "title": "Solid, Liquid or Gas? 3 Second Science Quiz for Kids #shorts",
+ "description": "Solid, liquid or gas? Three seconds for each one! A quick states of matter quiz with Takhti: a brick, a glass of milk, the air in a balloon, and a bonus question about melting ice.\nFree worksheets, quiz and games for grown-ups to print: littletakhti.com (tap the website link on the Little Takhti channel page)\nSubscribe for a new learning video every day: youtube.com/@LittleTakhti\n#LittleTakhti #KidsLearning #Shorts\n\nFree printable worksheets, quizzes and games for this topic: https://littletakhti.com/class-3-science-states-of-matter-worksheets/\n\nLittle Takhti makes free learning for children in Pakistan, Nursery to Grade 3. https://littletakhti.com",
+ "tags": [
+  "solid liquid gas",
+  "states of matter for kids",
+  "grade 3 science",
+  "science quiz for kids",
+  "melting and freezing",
+  "matter for kids",
+  "learning shorts",
+  "Little Takhti",
+  "kids learning",
+  "Grade 3 Science",
+  "States of matter",
+  "Pakistan",
+  "learning video for kids"
+ ],
+ "madeForKids": true,
+ "language": "en",
+ "categoryId": "27",
+ "duration": 55.795,
+ "chapters": [],
+ "gemini_log": [
+  "models/gemini-3.8-flash-tts:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
+  "models/gemini-3.8-flash-lite-tts:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
+  "models/gemini-3.1-flash-tts-preview:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
+  "tts fallback h0: tts failed: HTTP Error 403: Forbidden",
+  "tts fallback t1: gemini tts off",
+  "tts fallback q1: gemini tts off",
+  "tts fallback a1: gemini tts off",
+  "tts fallback q2: gemini tts off",
+  "tts fallback a2: gemini tts off",
+  "tts fallback q3: gemini tts off",
+  "tts fallback a3: gemini tts off",
+  "tts fallback q4: gemini tts off",
+  "tts fallback a4: gemini tts off",
+  "tts fallback o6: gemini tts off",
+  "flow music ok 176.6s"
+ ]
+}

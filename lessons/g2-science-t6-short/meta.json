@@ -1,0 +1,39 @@
+{
+ "id": "g2-science-t6-short",
+ "title": "Why Does the Moon Shine? Earth and Sky for Kids #shorts",
+ "description": "Did you know the Moon does not make its own light? The Sun does, and the Moon shines because sunlight falls on it. Learn it with Takhti, then try the quiz.\nFree worksheets, quiz and games for grown-ups to print: littletakhti.com (tap the website link on the Little Takhti channel page)\nSubscribe for a new learning video every day: youtube.com/@LittleTakhti\n#LittleTakhti #KidsLearning #Shorts\n\nFree printable worksheets, quizzes and games for this topic: https://littletakhti.com/class-2-science-earth-and-sky-worksheets/\n\nLittle Takhti makes free learning for children in Pakistan, Nursery to Grade 3. https://littletakhti.com",
+ "tags": [
+  "why does the moon shine",
+  "moon facts for kids",
+  "earth and sky",
+  "grade 2 science",
+  "sun and moon for kids",
+  "science facts for kids",
+  "learning shorts",
+  "Little Takhti",
+  "kids learning",
+  "Grade 2 Science",
+  "Earth and sky",
+  "Pakistan",
+  "learning video for kids"
+ ],
+ "madeForKids": true,
+ "language": "en",
+ "categoryId": "27",
+ "duration": 39.965,
+ "chapters": [],
+ "gemini_log": [
+  "models/gemini-3.8-flash-tts:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
+  "models/gemini-3.8-flash-lite-tts:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
+  "models/gemini-3.1-flash-tts-preview:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
+  "tts fallback h0: tts failed: HTTP Error 403: Forbidden",
+  "tts fallback f1: gemini tts off",
+  "tts fallback f2: gemini tts off",
+  "tts fallback q1: gemini tts off",
+  "tts fallback a1: gemini tts off",
+  "tts fallback q2: gemini tts off",
+  "tts fallback a2: gemini tts off",
+  "tts fallback o5: gemini tts off",
+  "flow music ok 176.6s"
+ ]
+}

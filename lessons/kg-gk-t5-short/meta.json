@@ -1,0 +1,41 @@
+{
+ "id": "kg-gk-t5-short",
+ "title": "Baby Animal Names for Kids: Calf, Lamb, Chick, Cub #shorts",
+ "description": "What is a baby cow called? Learn baby animal names with Takhti: calf, lamb, chick, cub, then try the quick quiz.\nFree worksheets, quiz and games for grown-ups to print: littletakhti.com (tap the website link on the Little Takhti channel page)\nSubscribe for a new learning video every day: youtube.com/@LittleTakhti\n#LittleTakhti #KidsLearning #Shorts\n\nFree printable worksheets, quizzes and games for this topic: https://littletakhti.com/kg-general-knowledge-animals-and-their-young-worksheets/\n\nLittle Takhti makes free learning for children in Pakistan, Nursery to Grade 3. https://littletakhti.com",
+ "tags": [
+  "baby animal names",
+  "animals and their young",
+  "baby animals for kids",
+  "KG general knowledge",
+  "calf lamb chick cub",
+  "kindergarten science",
+  "learning shorts",
+  "Little Takhti",
+  "kids learning",
+  "KG General Knowledge",
+  "Animals and their young",
+  "Pakistan",
+  "learning video for kids"
+ ],
+ "madeForKids": true,
+ "language": "en",
+ "categoryId": "27",
+ "duration": 35.181,
+ "chapters": [],
+ "gemini_log": [
+  "models/gemini-3.8-flash-tts:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
+  "models/gemini-3.8-flash-lite-tts:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
+  "models/gemini-3.1-flash-tts-preview:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
+  "tts fallback h0: tts failed: HTTP Error 403: Forbidden",
+  "tts fallback t1: gemini tts off",
+  "tts fallback t2: gemini tts off",
+  "tts fallback t3: gemini tts off",
+  "tts fallback t4: gemini tts off",
+  "tts fallback q1: gemini tts off",
+  "tts fallback a1: gemini tts off",
+  "tts fallback q2: gemini tts off",
+  "tts fallback a2: gemini tts off",
+  "tts fallback o7: gemini tts off",
+  "flow music ok 176.6s"
+ ]
+}

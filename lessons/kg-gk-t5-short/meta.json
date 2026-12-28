@@ -20,7 +20,7 @@
  "madeForKids": true,
  "language": "en",
  "categoryId": "27",
- "duration": 35.181,
+ "duration": 35.176,
  "chapters": [],
  "gemini_log": [
   "models/gemini-3.8-flash-tts:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",

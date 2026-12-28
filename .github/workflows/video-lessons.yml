@@ -69,7 +69,10 @@ jobs:
         continue-on-error: true
         run: |
           if grep -q '"tts": "kokoro"' source/video/lessons/${{ matrix.id }}.json; then
-            sudo apt-get install -y -qq espeak-ng && pip install -q kokoro soundfile
+            sudo apt-get install -y -qq espeak-ng
+            pip install -q "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
+            pip install -q "kokoro==0.9.4" soundfile
+            python -c "from kokoro import KPipeline; r=next(iter(KPipeline(lang_code='a')('Hello friends!', voice='af_heart'))); print('kokoro test ok', len(r.audio))"
           fi
       - name: Scenery clips
         run: git fetch -q --depth=1 origin videos:refs/remotes/origin/videos || true

@@ -64,6 +64,13 @@ jobs:
           pip install -q playwright edge-tts numpy scipy pillow
           python -m playwright install --with-deps chromium
           cd source/tools && mkdir -p fonts && cd fonts && npm init -y >/dev/null && npm i -s @fontsource/baloo-2 @fontsource/lexend
+      - name: Kokoro voices (only for specs that use them)
+        timeout-minutes: 15
+        continue-on-error: true
+        run: |
+          if grep -q '"tts": "kokoro"' source/video/lessons/${{ matrix.id }}.json; then
+            sudo apt-get install -y -qq espeak-ng && pip install -q kokoro soundfile
+          fi
       - name: Scenery clips
         run: git fetch -q --depth=1 origin videos:refs/remotes/origin/videos || true
       - name: Render

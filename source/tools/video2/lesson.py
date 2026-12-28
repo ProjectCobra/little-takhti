@@ -8,7 +8,7 @@ Output: source/tools/video2/out/<id>/{lesson.mp4,thumb.jpg,meta.json}
 Spec: source/video/lessons/<id>.json
   id, grade, subject, topic, page (the topic's worksheet page slug on the site), meta {title, description, tags},
   thumb_at [mark, seconds after it],
-  tts: "edge" skips Gemini; edge_voices: {"N": [voice, rate, pitch], "T": [...]} picks Edge voices for this spec (Shorts use the natural Ava narrator and the child voice Ana for Takhti)
+  tts: "edge" skips Gemini, "kokoro" uses Kokoro (kokoro_voices {"N": [voice, speed]}) with Edge as fallback; edge_voices: {"N": [voice, rate, pitch], "T": [...]} picks Edge voices for this spec (Shorts use the natural Ava narrator and the child voice Ana for Takhti)
   script: list of ["mark", name] | ["wait", seconds] | ["say", "T" (Takhti) or "N" (narrator), key, text]
   scenes: one per mark, drawn by lesson.html. Types:
     intro      title card over a Canva clip (clip, shrink, chip, title, card_at, row of props)
@@ -148,7 +148,44 @@ def loop_to(a, n, xf=2.0):
     return out[:n]
 
 
+_KP = {}
+def speak_kokoro(key, spk, text):
+    """Kokoro (open-source, Apache 2.0) voices: spec "kokoro_voices": {"N": [voice, speed], "T": [...]}"""
+    from kokoro import KPipeline
+    from scipy.signal import resample_poly
+    v, speed = SPEC.get('kokoro_voices', {}).get(spk, ['af_heart', 1.0])
+    lang = v[0]
+    if lang not in _KP: _KP[lang] = KPipeline(lang_code=lang)
+    parts, words, t = [], [], 0.0
+    for r in _KP[lang](text, voice=v, speed=speed):
+        au = r.audio.numpy() if hasattr(r.audio, 'numpy') else np.asarray(r.audio)
+        for tk in (getattr(r, 'tokens', None) or []):
+            if getattr(tk, 'start_ts', None) is not None and re.search(r'[A-Za-z0-9]', tk.text):
+                words.append({'w': tk.text, 't': t + tk.start_ts, 'd': max(0.1, (tk.end_ts or tk.start_ts + 0.3) - tk.start_ts)})
+        parts.append(au); t += len(au) / 24000
+    a = resample_poly(np.concatenate(parts).astype(np.float64), 147, 80)
+    a, off = trim_silence(a)
+    dur = len(a) / SR
+    toks = text.split()
+    if len(words) >= len(toks) * 0.6:
+        out, bi = [], 0
+        for tok in toks:
+            n = re.sub(r'[^a-z0-9]', '', tok.lower()); hit = None
+            for j in range(bi, min(bi + 3, len(words))):
+                if re.sub(r'[^a-z0-9]', '', words[j]['w'].lower()) == n: hit = j; break
+            if hit is None and bi < len(words): hit = bi
+            if hit is not None: out.append({'w': tok, 't': max(0, words[hit]['t'] - off), 'd': words[hit]['d']}); bi = hit + 1
+            else: out.append({'w': tok, 't': out[-1]['t'] + 0.3 if out else 0, 'd': 0.3})
+        return a, out, dur
+    return a, even(toks, dur), dur
+
+
 def speak(key, spk, text):
+    if VOICE and (SPEC or {}).get('tts') == 'kokoro':
+        try:
+            r = speak_kokoro(key, spk, text); G_LOG.append(f'kokoro ok {key}'); return r
+        except Exception as e:
+            G_LOG.append(f'kokoro fallback {key}: {e}')
     if VOICE and GKEY and (SPEC or {}).get('tts') != 'edge':
         try:
             a, _ = trim_silence(gemini_tts(text, spk))

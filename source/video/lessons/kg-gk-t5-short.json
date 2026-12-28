@@ -4,7 +4,17 @@
  "portrait": true,
  "cap": "reel",
  "short": true,
- "tts": "edge",
+ "tts": "kokoro",
+ "kokoro_voices": {
+  "N": [
+   "af_heart",
+   0.95
+  ],
+  "T": [
+   "af_bella",
+   1.05
+  ]
+ },
  "edge_voices": {
   "N": [
    "en-US-AvaMultilingualNeural",

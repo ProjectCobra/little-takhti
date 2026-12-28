@@ -20,20 +20,9 @@
  "madeForKids": true,
  "language": "en",
  "categoryId": "27",
- "duration": 39.965,
+ "duration": 38.386,
  "chapters": [],
  "gemini_log": [
-  "models/gemini-3.8-flash-tts:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
-  "models/gemini-3.8-flash-lite-tts:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
-  "models/gemini-3.1-flash-tts-preview:generateContent: HTTP Error 403: Forbidden {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#proj",
-  "tts fallback h0: tts failed: HTTP Error 403: Forbidden",
-  "tts fallback f1: gemini tts off",
-  "tts fallback f2: gemini tts off",
-  "tts fallback q1: gemini tts off",
-  "tts fallback a1: gemini tts off",
-  "tts fallback q2: gemini tts off",
-  "tts fallback a2: gemini tts off",
-  "tts fallback o5: gemini tts off",
   "flow music ok 176.6s"
  ]
 }

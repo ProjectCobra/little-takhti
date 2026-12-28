@@ -15,3 +15,4 @@ One line per post: date, format, topic, cover colour, link.
 - 2026-12-22 | carousel, spot the mistake puzzles (4 slides) | Spot the mistake: adding, counting in 5s, halves, tens and ones (Grade 1 and 2 Maths) | yellow | social/2026-12-22-spot-the-mistake | ready
 - 2026-12-24 | carousel, spot the difference (4 slides) | Shape spot the difference plus a shape hunt at home (Nursery Maths Shapes) | green | social/2026-12-24-shape-spot-difference | ready
 - 2026-12-26 | carousel, seasonal nature activity, how-to with answers (4 slides) | Shadow trace on a sunny winter day: 9 am, noon, 3 pm (Grade 2 Science Light and shadows) | yellow | social/2026-12-26-shadow-trace | ready
+- 2026-12-28 | carousel, riddle cards with a senses hunt (4 slides) | Which sense is it? 5 riddles and a 5-minute senses hunt (KG GK My five senses) | green | social/2026-12-28-senses-riddles | ready

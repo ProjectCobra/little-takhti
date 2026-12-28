@@ -1,0 +1,609 @@
+{
+ "id": "g2-science-t6-short",
+ "theme": "glow",
+ "portrait": true,
+ "cap": "reel",
+ "short": true,
+ "grade": "Grade 2",
+ "subject": "Science",
+ "topic": "Earth and sky",
+ "page": "class-2-science-earth-and-sky-worksheets",
+ "scene_bg": "hilltop",
+ "tint": "rgba(16,22,64,.58)",
+ "bg_fx": {
+  "rays": true,
+  "fireflies": false
+ },
+ "meta": {
+  "title": "Why Does the Moon Shine? Earth and Sky for Kids #shorts",
+  "description": "Did you know the Moon does not make its own light? The Sun does, and the Moon shines because sunlight falls on it. Learn it with Takhti, then try the quiz.\nFree worksheets, quiz and games for grown-ups to print: littletakhti.com (tap the website link on the Little Takhti channel page)\nSubscribe for a new learning video every day: youtube.com/@LittleTakhti\n#LittleTakhti #KidsLearning #Shorts",
+  "tags": [
+   "why does the moon shine",
+   "moon facts for kids",
+   "earth and sky",
+   "grade 2 science",
+   "sun and moon for kids",
+   "science facts for kids",
+   "learning shorts"
+  ]
+ },
+ "thumb_at": [
+  "hook0",
+  1.2
+ ],
+ "script": [
+  [
+   "mark",
+   "hook0"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "T",
+   "h0",
+   "Did you know? The Moon does not make its own light!"
+  ],
+  [
+   "wait",
+   0.4
+  ],
+  [
+   "mark",
+   "fact1"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "N",
+   "f1",
+   "The Sun makes its own light. The Sun is a star."
+  ],
+  [
+   "wait",
+   0.6
+  ],
+  [
+   "mark",
+   "fact2"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "N",
+   "f2",
+   "The Moon shines because sunlight falls on it, and bounces back to us."
+  ],
+  [
+   "wait",
+   0.6
+  ],
+  [
+   "mark",
+   "quiz3"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "N",
+   "q1",
+   "True or false? The Moon makes its own light."
+  ],
+  [
+   "wait",
+   3.5
+  ],
+  [
+   "say",
+   "T",
+   "a1",
+   "False! It shines with sunlight."
+  ],
+  [
+   "wait",
+   0.7
+  ],
+  [
+   "mark",
+   "quiz4"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "N",
+   "q2",
+   "Which one makes its own light?"
+  ],
+  [
+   "wait",
+   3.5
+  ],
+  [
+   "say",
+   "T",
+   "a2",
+   "The Sun!"
+  ],
+  [
+   "wait",
+   0.7
+  ],
+  [
+   "mark",
+   "outro5"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "T",
+   "o5",
+   "Look at the Moon tonight, and remember: that is sunlight!"
+  ],
+  [
+   "wait",
+   0.8
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "free",
+   "mark": "hook0",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 2 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@hook0"
+    },
+    {
+     "k": "html",
+     "html": "<div class=\"hook\" style=\"font-size:140px;width:980px\">The Moon has <em>no light</em> of its own!</div>",
+     "x": 540,
+     "y": 680,
+     "at": "@hook0+0.05",
+     "pd": 0.4
+    },
+    {
+     "k": "prop",
+     "p": "full-moon",
+     "w": 300,
+     "x": 540,
+     "y": 1110,
+     "wob": 3,
+     "at": "h0+0.3",
+     "atOff": 0.0
+    }
+   ],
+   "mascot": {
+    "x": 150,
+    "y": 330,
+    "s": 0.5
+   },
+   "bg": "rgba(16,22,64,.58)"
+  },
+  {
+   "type": "free",
+   "mark": "fact1",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 2 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@fact1"
+    },
+    {
+     "k": "chip",
+     "text": "Did you know?",
+     "x": 540,
+     "y": 320,
+     "size": 64,
+     "at": "@fact1+0.1"
+    },
+    {
+     "k": "prop",
+     "p": "sun",
+     "w": 320,
+     "x": 540,
+     "y": 640,
+     "wob": 3,
+     "at": "f1+0.2",
+     "atOff": 0.0
+    },
+    {
+     "k": "html",
+     "html": "<div class=\"hook\" style=\"font-size:96px;width:980px\">The Sun makes <em>its own light</em></div>",
+     "x": 540,
+     "y": 1040,
+     "at": "f1+0.6"
+    }
+   ],
+   "mascot": {
+    "x": 150,
+    "y": 330,
+    "s": 0.5
+   },
+   "bg": "rgba(16,22,64,.58)"
+  },
+  {
+   "type": "free",
+   "mark": "fact2",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 2 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@fact2"
+    },
+    {
+     "k": "chip",
+     "text": "Did you know?",
+     "x": 540,
+     "y": 320,
+     "size": 64,
+     "at": "@fact2+0.1"
+    },
+    {
+     "k": "prop",
+     "p": "sun",
+     "w": 320,
+     "x": 350,
+     "y": 640,
+     "wob": 3,
+     "at": "f2+0.2",
+     "atOff": 0.0
+    },
+    {
+     "k": "prop",
+     "p": "full-moon",
+     "w": 320,
+     "x": 730,
+     "y": 640,
+     "wob": 3,
+     "at": "f2+0.2",
+     "atOff": 0.4
+    },
+    {
+     "k": "html",
+     "html": "<div class=\"hook\" style=\"font-size:96px;width:980px\">Sunlight falls on the Moon, so it <em>shines</em></div>",
+     "x": 540,
+     "y": 1040,
+     "at": "f2+0.6"
+    }
+   ],
+   "mascot": {
+    "x": 150,
+    "y": 330,
+    "s": 0.5
+   },
+   "bg": "rgba(16,22,64,.58)"
+  },
+  {
+   "type": "free",
+   "mark": "quiz3",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 2 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@quiz3"
+    },
+    {
+     "k": "chip",
+     "text": "Question 1",
+     "x": 540,
+     "y": 280,
+     "size": 58,
+     "at": "@quiz3+0.1"
+    },
+    {
+     "k": "html",
+     "html": "<div style=\"width:820px;height:580px;background:#fff;border:5px solid #123B28;border-bottom-width:14px;border-radius:36px\"></div>",
+     "x": 540,
+     "y": 730,
+     "at": "@quiz3",
+     "snd": null
+    },
+    {
+     "k": "prop",
+     "p": "full-moon",
+     "w": 440,
+     "x": 540,
+     "y": 730,
+     "wob": 3,
+     "at": "@quiz3+0.2",
+     "atOff": 0.0
+    },
+    {
+     "k": "timer",
+     "n": 3,
+     "d": 190,
+     "x": 935,
+     "y": 290,
+     "at": "q1$+0.15",
+     "out": "a1-0.1",
+     "snd": null
+    },
+    {
+     "k": "card",
+     "html": "true",
+     "size": 80,
+     "x": 315,
+     "y": 1205,
+     "style": "width:420px;height:170px;padding:14px 10px 0",
+     "at": "q1$-0.3",
+     "atOff": 0.0,
+     "snd": {
+      "n": "pop",
+      "g": 0.3,
+      "p": 1.3
+     },
+     "moves": [
+      {
+       "at": "a1",
+       "o": 0.3,
+       "s": 0.9,
+       "d": 0.35
+      }
+     ]
+    },
+    {
+     "k": "card",
+     "html": "false",
+     "size": 80,
+     "x": 765,
+     "y": 1205,
+     "style": "width:420px;height:170px;padding:14px 10px 0",
+     "at": "q1$-0.3",
+     "atOff": 0.12,
+     "snd": {
+      "n": "pop",
+      "g": 0.3,
+      "p": 1.3
+     },
+     "on": [
+      {
+       "at": "a1",
+       "css": "background:#1F7A4C!important;color:#fff"
+      }
+     ],
+     "moves": [
+      {
+       "at": "a1",
+       "s": 1.12,
+       "d": 0.35,
+       "ease": "back"
+      }
+     ]
+    }
+   ],
+   "mascot": {
+    "x": 150,
+    "y": 330,
+    "s": 0.5
+   },
+   "bg": "rgba(16,22,64,.58)",
+   "confetti": [
+    {
+     "at": "a1",
+     "x": 765,
+     "y": 1150,
+     "n": 70
+    }
+   ]
+  },
+  {
+   "type": "free",
+   "mark": "quiz4",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 2 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@quiz4"
+    },
+    {
+     "k": "chip",
+     "text": "Question 2",
+     "x": 540,
+     "y": 280,
+     "size": 58,
+     "at": "@quiz4+0.1"
+    },
+    {
+     "k": "html",
+     "html": "<div style=\"width:820px;height:580px;background:#fff;border:5px solid #123B28;border-bottom-width:14px;border-radius:36px\"></div>",
+     "x": 540,
+     "y": 730,
+     "at": "@quiz4",
+     "snd": null
+    },
+    {
+     "k": "prop",
+     "p": "sun",
+     "w": 280,
+     "x": 370,
+     "y": 730,
+     "wob": 3,
+     "at": "@quiz4+0.2",
+     "atOff": 0.0
+    },
+    {
+     "k": "prop",
+     "p": "full-moon",
+     "w": 280,
+     "x": 710,
+     "y": 730,
+     "wob": 3,
+     "at": "@quiz4+0.2",
+     "atOff": 0.15
+    },
+    {
+     "k": "timer",
+     "n": 3,
+     "d": 190,
+     "x": 935,
+     "y": 290,
+     "at": "q2$+0.15",
+     "out": "a2-0.1",
+     "snd": null
+    },
+    {
+     "k": "card",
+     "html": "Sun",
+     "size": 80,
+     "x": 315,
+     "y": 1205,
+     "style": "width:420px;height:170px;padding:14px 10px 0",
+     "at": "q2$-0.3",
+     "atOff": 0.0,
+     "snd": {
+      "n": "pop",
+      "g": 0.3,
+      "p": 1.3
+     },
+     "on": [
+      {
+       "at": "a2",
+       "css": "background:#1F7A4C!important;color:#fff"
+      }
+     ],
+     "moves": [
+      {
+       "at": "a2",
+       "s": 1.12,
+       "d": 0.35,
+       "ease": "back"
+      }
+     ]
+    },
+    {
+     "k": "card",
+     "html": "Moon",
+     "size": 80,
+     "x": 765,
+     "y": 1205,
+     "style": "width:420px;height:170px;padding:14px 10px 0",
+     "at": "q2$-0.3",
+     "atOff": 0.12,
+     "snd": {
+      "n": "pop",
+      "g": 0.3,
+      "p": 1.3
+     },
+     "moves": [
+      {
+       "at": "a2",
+       "o": 0.3,
+       "s": 0.9,
+       "d": 0.35
+      }
+     ]
+    }
+   ],
+   "mascot": {
+    "x": 150,
+    "y": 330,
+    "s": 0.5
+   },
+   "bg": "rgba(16,22,64,.58)",
+   "confetti": [
+    {
+     "at": "a2",
+     "x": 315,
+     "y": 1150,
+     "n": 70
+    }
+   ]
+  },
+  {
+   "type": "free",
+   "mark": "outro5",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 2 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@outro5"
+    },
+    {
+     "k": "html",
+     "html": "<div class=\"hook\" style=\"font-size:120px;width:980px\">Well <em>done!</em></div>",
+     "x": 540,
+     "y": 520,
+     "at": "@outro5+0.1"
+    },
+    {
+     "k": "chip",
+     "text": "littletakhti.com",
+     "x": 540,
+     "y": 760,
+     "size": 64,
+     "bg": "#FFD93B",
+     "fg": "#123B28",
+     "at": "o5+0.4"
+    }
+   ],
+   "mascot": {
+    "x": 540,
+    "y": 1080,
+    "s": 0.9,
+    "cheer": [
+     [
+      "@outro5",
+      "o5$+1"
+     ]
+    ]
+   },
+   "bg": "rgba(16,22,64,.58)",
+   "confetti": [
+    {
+     "at": "@outro5+0.2",
+     "x": 540,
+     "y": 500,
+     "n": 90
+    }
+   ]
+  }
+ ]
+}

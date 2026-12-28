@@ -44,6 +44,14 @@ body.sing .card{box-shadow:0 10px 0 rgba(0,0,0,.12),0 16px 30px rgba(40,10,70,.3
 body.sing .qi{color:#FFE14D!important;-webkit-text-stroke:20px #7B3FE4;paint-order:stroke fill;filter:drop-shadow(0 10px 6px rgba(40,10,70,.35))}
 body.sing .sg{color:#fff!important;-webkit-text-stroke:12px #1F7A4C;paint-order:stroke fill}
 body.sing .sgs{color:#fff!important;-webkit-text-stroke:8px #7B3FE4;paint-order:stroke fill;font-family:'baloo-2';font-weight:800;font-size:50px!important}
+/* ---------- reel captions (Shorts): big bold words, a few at a time ---------- */
+body.reelcap #cap{background:none!important;border:none!important;box-shadow:none!important;backdrop-filter:none!important;padding:0;width:980px;max-width:980px!important;font-family:'baloo-2';font-weight:800;font-size:82px!important;line-height:1.1;text-align:center}
+body.reelcap #cap .w{display:inline-block;color:#fff;-webkit-text-stroke:16px #123B28;paint-order:stroke fill;filter:drop-shadow(0 6px 6px rgba(10,30,20,.45));margin:0 .07em;transform-origin:50% 80%}
+body.reelcap #cap .w.on{color:#FFD93B;background:none}
+body.reelcap #cap .w.s{color:#fff}
+body.reelcap #cap img{display:none}
+.hook{font-family:'baloo-2';font-weight:800;color:#fff;-webkit-text-stroke:18px #123B28;paint-order:stroke fill;text-align:center;line-height:1.02;filter:drop-shadow(0 10px 8px rgba(10,30,20,.45))}
+.hook em{font-style:normal;color:#FFD93B}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
 <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD93B"/><stop offset="1" stop-color="#FF9F1C"/></linearGradient>
@@ -57,6 +65,7 @@ const AS = __ASSETS__;
 const SPEC = __SPEC__;
 const GLOW=SPEC.theme==='glow';if(GLOW)document.body.classList.add('glow');
 const SING=SPEC.theme==='singalong';if(SING)document.body.classList.add('sing');
+const RCAP=SPEC.cap==='reel';if(RCAP)document.body.classList.add('reelcap');
 const GL=GLOW||SING; // the cream-face Takhti and the glow cutout props
 const LOGO='__LOGO__';
 const PORT=!!SPEC.portrait; // vertical 1080x1920 reels, laid out natively
@@ -418,6 +427,7 @@ function mkEl(parent,e,i,t0){
  else if(e.k==='tag')html=`<div class="tag" style="font-size:${e.size||50}px;${e.bg?`background:${e.bg};`:''}${e.fg?`color:${e.fg};`:''}">${e.text}</div>`;
  else if(e.k==='ring')html=`<div style="width:${e.d||200}px;height:${e.d||200}px;border-radius:50%;border:10px solid ${e.c||'#FFD93B'};box-shadow:0 0 0 6px rgba(255,255,255,.7),0 0 30px ${e.c||'#FFD93B'}"></div>`;
  else if(e.k==='html')html=e.html;
+ else if(e.k==='timer')html=`<svg width="${e.d||220}" height="${e.d||220}" viewBox="0 0 200 200"><circle cx="100" cy="100" r="84" fill="#fff" stroke="#E3ECE6" stroke-width="22"/><circle class="arc" cx="100" cy="100" r="84" fill="none" stroke="#FF7A45" stroke-width="22" stroke-linecap="round" transform="rotate(-90 100 100)" stroke-dasharray="528" stroke-dashoffset="0"/><text class="num" x="100" y="130" text-anchor="middle" font-family="baloo-2" font-weight="800" font-size="96" fill="#123B28">${e.n||3}</text></svg>`;
  else html=PROP(e.p,e.w);
  let line=null;
  if(e.to){line=el(parent,`<svg width="1" height="1" style="overflow:visible;display:block"><line x1="0" y1="0" x2="0" y2="0" stroke="#123B28" stroke-width="7" stroke-linecap="round"/><circle r="13" fill="#FFD93B" stroke="#123B28" stroke-width="6"/></svg>`,'a','transform-origin:0 0')}
@@ -432,6 +442,7 @@ function mkEl(parent,e,i,t0){
  const rv=e.reveal?{t:T(e.reveal.at??e.at),d:e.reveal.d||.6}:null;
  if(e.snd!==null&&!rv){const sn=e.snd||{};sfx(at,sn.n||'pop',sn.g??.3,(sn.p??1)+(e.pitchStep||0)*i)}
  if(rv)sfx(rv.t,'whoosh',.25);
+ if(e.k==='timer'&&e.ticks!==false){const n=e.n||3;for(let j=0;j<n;j++)sfx(at+j,'tick',.5,j===n-1?1.3:1)}
  if(cr!=null)sfx(cr,'pop',.35,.8);if(bu!=null)sfx(bu,'burst',.7);
  moves.forEach(m=>{if(m.snd)sfx(m.t,m.snd,m.g??.35,m.p??1)});hops.forEach(h=>{for(let j=0;j<h.n;j++)sfx(h.t+j*h.d/h.n,'boing',.3,1.1)});
  const u=t=>{
@@ -452,6 +463,7 @@ function mkEl(parent,e,i,t0){
   if(line){const tx=e.to[0],ty=e.to[1],q=k>0?eo(lin(t,at,.5)):0;P(line,x,y,1,0,k>0?o:0);line.style.transform=`translate(${x}px,${y}px)`;
    const ln=line.querySelector('line'),c=line.querySelector('circle');ln.setAttribute('x2',(tx-x)*q);ln.setAttribute('y2',(ty-y)*q);c.setAttribute('cx',(tx-x)*q);c.setAttribute('cy',(ty-y)*q);c.setAttribute('r',q>0?13:0)}
   for(const on of ons){const want=t>=on.t&&t<on.u;if(on.st!==want){on.n.style.cssText=want?on.orig+';'+on.css:on.orig;on.st=want}}
+  if(e.k==='timer'){const n=e.n||3,q=lin(t,at,n);d.querySelector('.arc').setAttribute('stroke-dashoffset',528*q);d.querySelector('.num').textContent=Math.min(n,Math.max(1,n-Math.floor(t-at)))}
   if(cross){const q=cr!=null?pop(t,cr,.35):0;P(cross,x,y,q*(e.crossS||1)*(k>0?1:0),0,o)}
  };
  return {u,e};
@@ -549,6 +561,7 @@ SPEC.scenes.forEach(s=>{if(!SCN[s.type])throw new Error('no scene type '+s.type)
 
 // ---------- captions + wipe ----------
 const cap=document.getElementById('cap');if(PORT){cap.style.left=W_/2+'px';cap.style.maxWidth='960px';cap.style.bottom='70px';cap.style.fontSize='46px'}
+if(RCAP){cap.style.bottom=(SPEC.cap_bottom||400)+'px'}
 const wipe=document.getElementById('wipe'),wipe2=document.getElementById('wipe2');
 const bounds=S.map(s=>s.t0).filter(x=>x>0);
 bounds.forEach(b=>sfx(b-.3,'whoosh',.35));
@@ -560,6 +573,13 @@ function capU(t){if(SING){let cur=null;for(const k in TL.lines){const l=TL.lines
   const sp=cap.querySelectorAll('.w');l.words.forEach((w,i)=>{const on=t>=w.t&&t<w.t+Math.max(w.d,.25),dn=t>=w.t;sp[i].className='w'+(on?' on':dn?' s':'');
    const k=t-w.t;const b=k>=0&&k<.45?Math.sin(k/.45*Math.PI):0;sp[i].style.transform=`translateY(${-b*22}px) scale(${1+b*.16}) rotate(${b*(i%2?3:-3)}deg)`;sp[i].style.opacity=dn?1:.88});
   cap.style.display='block';const k=pop(t,l.start-.25,.3);cap.style.transform=`translateX(-50%) scale(${k})`;return}
+if(RCAP){let cur=null;for(const k in TL.lines){const l=TL.lines[k];if(l.nocap)continue;if(t>=l.start-.05&&t<=l.end+.3)cur=k}
+  if(!cur){cap.style.display='none';lastKey=null;return}const l=TL.lines[cur];
+  const ch=l.__ch||(l.__ch=(()=>{const out=[];let g=[];l.words.forEach((w,i)=>{g.push(i);const p=/[,.!?:;]$/.test(w.w);if(g.length>=(SPEC.cap_words||4)||(p&&g.length>=2)||(p&&/[.!?]$/.test(w.w))){out.push(g);g=[]}});if(g.length){if(g.length===1&&out.length&&out[out.length-1].length<=5)out[out.length-1].push(g[0]);else out.push(g)}return out})());
+  let ci=0;ch.forEach((g,j)=>{if(t>=l.words[g[0]].t-.05)ci=j});const key=cur+'#'+ci;
+  if(lastKey!==key){cap.innerHTML=ch[ci].map(i=>`<span class="w">${l.words[i].w}</span>`).join(' ');cap.__t0=l.words[ch[ci][0]].t-.05;lastKey=key}
+  const sp=cap.querySelectorAll('.w');ch[ci].forEach((wi,i)=>{const w=l.words[wi];sp[i].className='w'+(t>=w.t?(t<w.t+Math.max(w.d,.25)?' on':' s'):'');const k=t-w.t;const b=k>=0&&k<.35?Math.sin(k/.35*Math.PI):0;sp[i].style.transform=`translateY(${-b*14}px) scale(${1+b*.1})`});
+  cap.style.display='block';const k=pop(t,cap.__t0,.25);cap.style.transform=`translateX(-50%) scale(${.6+.4*k})`;return}
  let cur=null;for(const k in TL.lines){const l=TL.lines[k];if(t>=l.start-.05&&t<=l.end+.35)cur=k}
  if(!cur){cap.style.display='none';lastKey=null;return}
  const l=TL.lines[cur];if(lastKey!==cur){cap.innerHTML=(l.speaker==='T'?`<img src="${LOGO}">`:l.speaker==='S'?'<span style="color:#FF7A45;margin-right:12px">♪</span>':'')+l.words.map(w=>`<span class="w">${w.w}</span>`).join(' ');lastKey=cur}

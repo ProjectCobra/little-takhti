@@ -1,0 +1,483 @@
+{
+ "id": "science-t11-short",
+ "theme": "glow",
+ "portrait": true,
+ "cap": "reel",
+ "short": true,
+ "grade": "Grade 1",
+ "subject": "Science",
+ "topic": "Animal groups",
+ "page": "class-1-science-animal-groups-worksheets",
+ "scene_bg": "garden",
+ "bg_fx": {
+  "rays": true,
+  "fireflies": true
+ },
+ "meta": {
+  "title": "Is a Bat a Bird? Animal Groups for Kids #shorts",
+  "description": "A bat can fly, so is it a bird? And can every bird fly? Find out with Takhti: bats and whales are mammals, and a penguin is a bird that cannot fly.\nFree worksheets, quiz and games for grown-ups to print: littletakhti.com (tap the website link on the Little Takhti channel page)\nSubscribe for a new learning video every day: youtube.com/@LittleTakhti\n#LittleTakhti #KidsLearning #Shorts",
+  "tags": [
+   "is a bat a bird",
+   "animal groups for kids",
+   "mammals and birds",
+   "grade 1 science",
+   "animal classification",
+   "science facts for kids",
+   "learning shorts"
+  ]
+ },
+ "thumb_at": [
+  "hook0",
+  1.2
+ ],
+ "script": [
+  [
+   "mark",
+   "hook0"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "T",
+   "h0",
+   "A bat can fly. So is a bat a bird?"
+  ],
+  [
+   "wait",
+   0.4
+  ],
+  [
+   "mark",
+   "myth1"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "N",
+   "m1",
+   "Lots of people think a bat is a bird, because it flies."
+  ],
+  [
+   "wait",
+   0.5
+  ],
+  [
+   "say",
+   "N",
+   "mt1",
+   "But a bat is a mammal! It has fur, and it feeds its babies milk."
+  ],
+  [
+   "wait",
+   0.6
+  ],
+  [
+   "mark",
+   "myth2"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "N",
+   "m2",
+   "And can every bird fly?"
+  ],
+  [
+   "wait",
+   0.5
+  ],
+  [
+   "say",
+   "N",
+   "mt2",
+   "No! A penguin cannot fly, but it is a bird. It has feathers and lays eggs."
+  ],
+  [
+   "wait",
+   0.6
+  ],
+  [
+   "mark",
+   "quiz3"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "N",
+   "q1",
+   "A whale lives in the sea. Is it a fish or a mammal?"
+  ],
+  [
+   "wait",
+   3.5
+  ],
+  [
+   "say",
+   "T",
+   "a1",
+   "A mammal, just like a bat!"
+  ],
+  [
+   "wait",
+   0.7
+  ],
+  [
+   "mark",
+   "outro4"
+  ],
+  [
+   "wait",
+   0.25
+  ],
+  [
+   "say",
+   "T",
+   "o4",
+   "Now you know! Bats and whales are mammals."
+  ],
+  [
+   "wait",
+   0.8
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "free",
+   "mark": "hook0",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 1 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@hook0"
+    },
+    {
+     "k": "html",
+     "html": "<div class=\"hook\" style=\"font-size:140px;width:980px\">Is a bat a <em>bird?</em></div>",
+     "x": 540,
+     "y": 680,
+     "at": "@hook0+0.05",
+     "pd": 0.4
+    },
+    {
+     "k": "prop",
+     "p": "bat",
+     "w": 300,
+     "x": 540,
+     "y": 1110,
+     "wob": 3,
+     "at": "h0+0.3",
+     "atOff": 0.0
+    }
+   ],
+   "mascot": {
+    "x": 150,
+    "y": 330,
+    "s": 0.5
+   }
+  },
+  {
+   "type": "free",
+   "mark": "myth1",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 1 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@myth1"
+    },
+    {
+     "k": "prop",
+     "p": "bat",
+     "w": 420,
+     "x": 540,
+     "y": 580,
+     "wob": 3,
+     "at": "m1+0.1",
+     "atOff": 0.0
+    },
+    {
+     "k": "tag",
+     "text": "Myth: A bat is a bird",
+     "x": 540,
+     "y": 880,
+     "size": 66,
+     "at": "m1+0.4",
+     "cross": "mt1-0.1",
+     "crossS": 0.9,
+     "moves": [
+      {
+       "at": "mt1",
+       "o": 0.45,
+       "d": 0.4
+      }
+     ]
+    },
+    {
+     "k": "html",
+     "html": "<div style=\"background:#1F7A4C;color:#fff;border:5px solid #fff;border-radius:36px;padding:18px 40px 12px;width:940px;text-align:center\" class=\"big\"><span style=\"font-size:46px;color:#FFD93B\">FACT</span><br><span style=\"font-size:64px;line-height:1.1\">A bat is a mammal.</span></div>",
+     "x": 540,
+     "y": 1110,
+     "at": "mt1+0.2",
+     "snd": {
+      "n": "ding",
+      "g": 0.4
+     }
+    }
+   ],
+   "mascot": {
+    "x": 150,
+    "y": 330,
+    "s": 0.5
+   }
+  },
+  {
+   "type": "free",
+   "mark": "myth2",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 1 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@myth2"
+    },
+    {
+     "k": "prop",
+     "p": "penguin",
+     "w": 420,
+     "x": 540,
+     "y": 580,
+     "wob": 3,
+     "at": "m2+0.1",
+     "atOff": 0.0
+    },
+    {
+     "k": "tag",
+     "text": "Myth: Every bird can fly",
+     "x": 540,
+     "y": 880,
+     "size": 66,
+     "at": "m2+0.4",
+     "cross": "mt2-0.1",
+     "crossS": 0.9,
+     "moves": [
+      {
+       "at": "mt2",
+       "o": 0.45,
+       "d": 0.4
+      }
+     ]
+    },
+    {
+     "k": "html",
+     "html": "<div style=\"background:#1F7A4C;color:#fff;border:5px solid #fff;border-radius:36px;padding:18px 40px 12px;width:940px;text-align:center\" class=\"big\"><span style=\"font-size:46px;color:#FFD93B\">FACT</span><br><span style=\"font-size:64px;line-height:1.1\">A penguin is a bird. It cannot fly!</span></div>",
+     "x": 540,
+     "y": 1110,
+     "at": "mt2+0.2",
+     "snd": {
+      "n": "ding",
+      "g": 0.4
+     }
+    }
+   ],
+   "mascot": {
+    "x": 150,
+    "y": 330,
+    "s": 0.5
+   }
+  },
+  {
+   "type": "free",
+   "mark": "quiz3",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 1 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@quiz3"
+    },
+    {
+     "k": "chip",
+     "text": "Question 1",
+     "x": 540,
+     "y": 280,
+     "size": 58,
+     "at": "@quiz3+0.1"
+    },
+    {
+     "k": "html",
+     "html": "<div style=\"width:820px;height:580px;background:#fff;border:5px solid #123B28;border-bottom-width:14px;border-radius:36px\"></div>",
+     "x": 540,
+     "y": 730,
+     "at": "@quiz3",
+     "snd": null
+    },
+    {
+     "k": "prop",
+     "p": "spouting-whale",
+     "w": 440,
+     "x": 540,
+     "y": 730,
+     "wob": 3,
+     "at": "@quiz3+0.2",
+     "atOff": 0.0
+    },
+    {
+     "k": "timer",
+     "n": 3,
+     "d": 190,
+     "x": 935,
+     "y": 290,
+     "at": "q1$+0.15",
+     "out": "a1-0.1",
+     "snd": null
+    },
+    {
+     "k": "card",
+     "html": "fish",
+     "size": 80,
+     "x": 315,
+     "y": 1205,
+     "style": "width:420px;height:170px;padding:14px 10px 0",
+     "at": "q1$-0.3",
+     "atOff": 0.0,
+     "snd": {
+      "n": "pop",
+      "g": 0.3,
+      "p": 1.3
+     },
+     "moves": [
+      {
+       "at": "a1",
+       "o": 0.3,
+       "s": 0.9,
+       "d": 0.35
+      }
+     ]
+    },
+    {
+     "k": "card",
+     "html": "mammal",
+     "size": 80,
+     "x": 765,
+     "y": 1205,
+     "style": "width:420px;height:170px;padding:14px 10px 0",
+     "at": "q1$-0.3",
+     "atOff": 0.12,
+     "snd": {
+      "n": "pop",
+      "g": 0.3,
+      "p": 1.3
+     },
+     "on": [
+      {
+       "at": "a1",
+       "css": "background:#1F7A4C!important;color:#fff"
+      }
+     ],
+     "moves": [
+      {
+       "at": "a1",
+       "s": 1.12,
+       "d": 0.35,
+       "ease": "back"
+      }
+     ]
+    }
+   ],
+   "mascot": {
+    "x": 150,
+    "y": 330,
+    "s": 0.5
+   },
+   "confetti": [
+    {
+     "at": "a1",
+     "x": 765,
+     "y": 1150,
+     "n": 70
+    }
+   ]
+  },
+  {
+   "type": "free",
+   "mark": "outro4",
+   "els": [
+    {
+     "k": "chip",
+     "text": "Grade 1 · Science",
+     "x": 540,
+     "y": 150,
+     "size": 44,
+     "fix": true,
+     "snd": null,
+     "at": "@outro4"
+    },
+    {
+     "k": "html",
+     "html": "<div class=\"hook\" style=\"font-size:120px;width:980px\">Well <em>done!</em></div>",
+     "x": 540,
+     "y": 520,
+     "at": "@outro4+0.1"
+    },
+    {
+     "k": "chip",
+     "text": "littletakhti.com",
+     "x": 540,
+     "y": 760,
+     "size": 64,
+     "bg": "#FFD93B",
+     "fg": "#123B28",
+     "at": "o4+0.4"
+    }
+   ],
+   "mascot": {
+    "x": 540,
+    "y": 1080,
+    "s": 0.9,
+    "cheer": [
+     [
+      "@outro4",
+      "o4$+1"
+     ]
+    ]
+   },
+   "confetti": [
+    {
+     "at": "@outro4+0.2",
+     "x": 540,
+     "y": 500,
+     "n": 90
+    }
+   ]
+  }
+ ]
+}

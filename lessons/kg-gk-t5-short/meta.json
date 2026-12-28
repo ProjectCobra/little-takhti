@@ -23,6 +23,25 @@
  "duration": 35.247,
  "chapters": [],
  "gemini_log": [
+  "tts fallback h0: tts failed: HTTP Error 403: Forbidden",
+  "kokoro fallback t1: module 'torch.jit' has no attribute 'script'",
+  "tts fallback t1: gemini tts off",
+  "kokoro fallback t2: module 'torch.jit' has no attribute 'script'",
+  "tts fallback t2: gemini tts off",
+  "kokoro fallback t3: module 'torch.jit' has no attribute 'script'",
+  "tts fallback t3: gemini tts off",
+  "kokoro fallback t4: module 'torch.jit' has no attribute 'script'",
+  "tts fallback t4: gemini tts off",
+  "kokoro fallback q1: module 'torch.jit' has no attribute 'script'",
+  "tts fallback q1: gemini tts off",
+  "kokoro fallback a1: module 'torch.jit' has no attribute 'script'",
+  "tts fallback a1: gemini tts off",
+  "kokoro fallback q2: module 'torch.jit' has no attribute 'script'",
+  "tts fallback q2: gemini tts off",
+  "kokoro fallback a2: module 'torch.jit' has no attribute 'script'",
+  "tts fallback a2: gemini tts off",
+  "kokoro fallback o7: module 'torch.jit' has no attribute 'script'",
+  "tts fallback o7: gemini tts off",
   "flow music ok 176.6s"
  ]
 }

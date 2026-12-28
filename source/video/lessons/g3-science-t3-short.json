@@ -4,6 +4,19 @@
  "portrait": true,
  "cap": "reel",
  "short": true,
+ "tts": "edge",
+ "edge_voices": {
+  "N": [
+   "en-US-AvaMultilingualNeural",
+   "-2%",
+   "+0Hz"
+  ],
+  "T": [
+   "en-US-AnaNeural",
+   "+0%",
+   "+0Hz"
+  ]
+ },
  "grade": "Grade 3",
  "subject": "Science",
  "topic": "States of matter",

@@ -171,6 +171,7 @@ def build(sh):
     first = scenes[0]['mark']
     spec = {
         'id': sh['id'], 'theme': 'glow', 'portrait': True, 'cap': 'reel', 'short': True,
+        'tts': 'edge', 'edge_voices': {'N': ['en-US-AvaMultilingualNeural', '-2%', '+0Hz'], 'T': ['en-US-AnaNeural', '+0%', '+0Hz']},
         'grade': sh['grade'], 'subject': sh['subject'], 'topic': sh['topic'], 'page': sh['page'],
         'scene_bg': sh['bg'],
         **({'tint': sh['tint']} if sh.get('tint') else {}), 'bg_fx': {'rays': True, 'fireflies': False, **sh['fx']},

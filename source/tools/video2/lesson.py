@@ -8,6 +8,7 @@ Output: source/tools/video2/out/<id>/{lesson.mp4,thumb.jpg,meta.json}
 Spec: source/video/lessons/<id>.json
   id, grade, subject, topic, page (the topic's worksheet page slug on the site), meta {title, description, tags},
   thumb_at [mark, seconds after it],
+  tts: "edge" skips Gemini; edge_voices: {"N": [voice, rate, pitch], "T": [...]} picks Edge voices for this spec (Shorts use the natural Ava narrator and the child voice Ana for Takhti)
   script: list of ["mark", name] | ["wait", seconds] | ["say", "T" (Takhti) or "N" (narrator), key, text]
   scenes: one per mark, drawn by lesson.html. Types:
     intro      title card over a Canva clip (clip, shrink, chip, title, card_at, row of props)
@@ -148,7 +149,7 @@ def loop_to(a, n, xf=2.0):
 
 
 def speak(key, spk, text):
-    if VOICE and GKEY:
+    if VOICE and GKEY and (SPEC or {}).get('tts') != 'edge':
         try:
             a, _ = trim_silence(gemini_tts(text, spk))
             dur = len(a) / SR
@@ -165,7 +166,8 @@ def speak_edge(key, spk, text):
         helper = TMP / 'tts_helper.py'; helper.write_text(TTS_HELPER)
         mp3, js = TMP / f'{key}.mp3', TMP / f'{key}.json'
         for attempt in range(3):
-            for v in [VOICES[spk]] + ([VOICE_FALLBACK[spk]] if spk in VOICE_FALLBACK else []):
+            ev = (SPEC or {}).get('edge_voices', {}).get(spk)
+            for v in ([tuple(ev)] if ev else []) + [VOICES[spk]] + ([VOICE_FALLBACK[spk]] if spk in VOICE_FALLBACK else []):
                 r = subprocess.run([sys.executable, str(helper), text, *v, str(mp3), str(js)], capture_output=True, text=True)
                 if r.returncode == 0 and mp3.exists() and mp3.stat().st_size > 2000: break
                 print('tts fail', key, v[0], r.stderr[-300:])

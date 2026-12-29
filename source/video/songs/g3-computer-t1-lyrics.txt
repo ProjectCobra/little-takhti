@@ -1,0 +1,98 @@
+# Hardware and Software Song (Little Takhti), Grade 3 Computer, topic g3-computer-t1
+# Lyrics draft for Google Flow Music. Facts match the worksheets, word mat and parent guide: hardware is every part of a computer we can touch (monitor, keyboard, mouse, printer, speakers, the parts inside the case); software is programs, sets of instructions that tell the hardware what to do; we see software on the screen but cannot touch it; an app is a program; the CPU (processor) follows the instructions and is called the brain of the computer; memory holds what the computer is working on right now; the operating system is the main software that runs the computer and opens other programs (Windows, Android); word processor for writing, spreadsheet for tables of numbers, web browser for websites, presentation program for slides, paint program for drawing; hardware without software cannot do any work.
+# SOUND prompt (same as the approved Parts of a Plant song):
+# upbeat cheerful kids educational pop, acoustic guitar, ukulele, handclaps, bouncy bass, warm female lead with a light South Asian accent, small children choir on chorus, clear diction, extended song structure, spacious 7-second instrumental tick-tock clock percussion timer breaks before every answer, 120 bpm
+# Intro says "learning time", never "Takhti time" (Flow mispronounces Takhti).
+# Say clearly: HARD-ware, SOFT-ware, C-P-U (three letters), op-er-AY-ting SYS-tem.
+# Setting suggestion: computer lab (new bg-computerlab needed: bright school computer room with desks, monitors, keyboards, a printer and a window; no rays or fireflies).
+
+[Intro]
+Hello friends, it's learning time!
+Let's look inside a computer,
+Two big parts that work as one. Ready? Let's go!
+
+[Verse 1]
+Tap the keyboard, click the mouse,
+Look at the screen, it's a busy house!
+The printer, the speakers, the case so square,
+Hardware is the part you can touch right there!
+
+[Verse 2]
+But what tells the hardware what to do?
+Software! The programs, the instructions too!
+You see it on the screen, but you can't hold it tight,
+An app is a program that makes things work right!
+
+[Chorus]
+Hardware, hardware, the parts that you can touch!
+Software, software, the programs help so much!
+Instructions in, and the work comes out,
+Hardware and software, that's what it's all about!
+One you can touch, and one you can't,
+Working together, yes they can!
+
+[Verse 3]
+Deep inside the case, the CPU,
+It follows every instruction through.
+It's the brain of the computer, super quick,
+And memory holds the work it's doing now, click click!
+
+[Verse 4]
+The operating system runs the show,
+It opens every program, so off we go!
+Windows on a laptop, Android on a phone,
+The big main software that the computer runs on!
+
+[Chorus]
+Hardware, hardware, the parts that you can touch!
+Software, software, the programs help so much!
+Instructions in, and the work comes out,
+Hardware and software, that's what it's all about!
+One you can touch, and one you can't,
+Working together, yes they can!
+
+[Bridge]
+Writing a story? Word processor's the one!
+Adding up numbers? A spreadsheet gets it done!
+Visit a website with a web browser, click,
+Slides for a talk, a presentation, quick!
+Drawing a parrot? A paint program's fun,
+The right program for every job, everyone!
+
+[Quiz intro]
+Quiz time! Can you guess? Shout it out loud!
+
+[Question 1]
+A keyboard, a mouse, a printer too. Hardware or software?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 1]
+Hardware! You can touch them, so they're hardware!
+
+[Question 2]
+Which part is the brain of the computer?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 2]
+The CPU! It follows the instructions!
+
+[Question 3]
+You want to type a letter. Which program do you use?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 3]
+A word processor! Word processors are for writing!
+
+[Final chorus]
+Hardware, hardware, the parts that you can touch!
+Software, software, the programs help so much!
+Instructions in, and the work comes out,
+Hardware and software, that's what it's all about!
+One you can touch, and one you can't,
+Working together, yes they can!
+
+[Outro]
+Find more fun worksheets and games, on the website and the app! Bye bye, friends!

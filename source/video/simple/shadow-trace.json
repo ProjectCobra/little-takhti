@@ -1,7 +1,66 @@
-{"beats": [
- {"bg": "yellow", "d": 4, "chip": "Winter sun science", "text": "Is your shadow longer at *breakfast* or at *lunch?*", "art": {"sun": 0, "to": 0.5}},
- {"bg": "green", "d": 3.6, "chip": "9 am", "text": "The Sun is low. *Long shadow!*", "art": {"sun": 0}},
- {"bg": "yellow", "d": 3.6, "chip": "Around noon", "text": "The Sun is at its highest. *Shortest shadow!*", "art": {"sun": 0.5}},
- {"bg": "green", "d": 4, "chip": "3 pm", "text": "Long again, but it points *the other way!*", "art": {"sun": 1}},
- {"bg": "yellow", "d": 6.5, "chip": "Try it at home", "text": "Trace *your shadow*", "steps": ["Stand on a sunny path. Draw round your feet.", "A grown-up traces your shadow with chalk.", "Do it again at 12 noon and 3 pm.", "Which one is the longest?"], "note": "Safety: never look straight at the Sun."}
-]}
+{
+ "beats": [
+  {
+   "bg": "yellow",
+   "d": 4,
+   "chip": "Winter sun science",
+   "text": "Is your shadow longer at *breakfast* or at *lunch?*",
+   "art": {
+    "sun": 0,
+    "to": 0.5
+   },
+   "say": "Is your shadow longer at breakfast, or at lunch?"
+  },
+  {
+   "bg": "green",
+   "d": 3.6,
+   "chip": "9 am",
+   "text": "The Sun is low. *Long shadow!*",
+   "art": {
+    "sun": 0
+   },
+   "say": "At nine in the morning, the Sun is low. So your shadow is long!"
+  },
+  {
+   "bg": "yellow",
+   "d": 3.6,
+   "chip": "Around noon",
+   "text": "The Sun is at its highest. *Shortest shadow!*",
+   "art": {
+    "sun": 0.5
+   },
+   "say": "Around noon, the Sun is at its highest. So your shadow is the shortest!"
+  },
+  {
+   "bg": "green",
+   "d": 4,
+   "chip": "3 pm",
+   "text": "Long again, but it points *the other way!*",
+   "art": {
+    "sun": 1
+   },
+   "say": "At three o'clock, it is long again. But now it points the other way!"
+  },
+  {
+   "bg": "yellow",
+   "d": 6.5,
+   "chip": "Try it at home",
+   "text": "Trace *your shadow*",
+   "steps": [
+    "Stand on a sunny path. Draw round your feet.",
+    "A grown-up traces your shadow with chalk.",
+    "Do it again at 12 noon and 3 pm.",
+    "Which one is the longest?"
+   ],
+   "note": "Safety: never look straight at the Sun.",
+   "say": [
+    "Try it! Trace your shadow.",
+    "Stand on a sunny path, and draw round your feet.",
+    "A grown-up traces your shadow with chalk.",
+    "Do it again at twelve noon, and at three o'clock.",
+    "Which one is the longest?",
+    "And remember: never look straight at the Sun."
+   ]
+  }
+ ]
+}

@@ -3,6 +3,9 @@
 Usage: python3 source/tools/video2/simple_reel.py source/video/simple/<id>.json out.mp4 [music file] [--frames 1,5,9]
 Spec: {"beats": [{"bg": "yellow|green|cream", "d": seconds, "chip": "..", "text": "words with *yellow or green highlight*",
        "sub": "..", "art": {"sun": 0..1} or {"img": ["rose", ..]} or null, "steps": ["..", ..], "note": ".."}, ..]}
+Voice: add "say" to a beat (a string, or a list: title line, one line per step, then the note). Beat lengths and the step
+timing follow the voice. Uses the Kokoro narrator af_heart through kokoro-onnx (pip install kokoro-onnx soundfile; model files
+kokoro-v1.0.onnx and voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx releases, folder in KOKORO_DIR).
 Adds the end screen (reel_end.html). Without a music file the reel uses the built-in soft tune from lesson.py.
 """
 import sys, json, subprocess, tempfile, base64
@@ -47,10 +50,29 @@ window.render=t=>{let i=S.beats.findIndex(b=>t<b.t+b.d);if(i<0)i=S.beats.length-
   else inn='<div class=img>'+b.art.img.map((m,j)=>`<img src="${IMG[m]}" style="width:${b.art.img.length>2?230:330}px;transform:scale(${back((u-.4-j*.2)/.4)}) rotate(${Math.sin(t*2+j)*3}deg)">`).join('')+'</div>';
   h+=`<div class=art style="transform:scale(${k})">${inn}</div>`}
  if(b.sub)h+=`<div class=sub style="color:${c[1]};top:${b.art?1620:760}px;opacity:${cl((u-td)/.3)};transform:translateY(${(1-ease((u-td)/.3))*30}px)">${b.sub}</div>`;
- (b.steps||[]).forEach((s,j)=>{const x=(u-.7-j*.7)/.35;h+=`<div class=step style="top:${720+j*190}px;opacity:${cl(x*2)};transform:translateX(${(1-back(x))*140}px)"><i>${j+1}</i>${s}</div>`});
- if(b.note)h+=`<div class=note style="opacity:${cl((u-.7-(b.steps||[]).length*.7)/.3)}">${b.note}</div>`;
+ (b.steps||[]).forEach((s,j)=>{const x=(u-(b.at?b.at[j]:.7+j*.7))/.35;h+=`<div class=step style="top:${720+j*190}px;opacity:${cl(x*2)};transform:translateX(${(1-back(x))*140}px)"><i>${j+1}</i>${s}</div>`});
+ if(b.note)h+=`<div class=note style="opacity:${cl((u-(b.at?b.at[(b.steps||[]).length]:.7+(b.steps||[]).length*.7))/.3)}">${b.note}</div>`;
  h+=`<img id=tk src="source/tools/video2/assets/glow/tk-${i==S.beats.length-1?'cheer':'wave'}.webp" style="transform:translateY(${Math.sin(t*2.4)*8}px)">`;
  wrap.innerHTML=h};window.total=T;for(let i=0;i<S.beats.length;i++)render(S.beats[i].t+.01);render(0)</script></body></html>'''
+
+
+def voice(spec, wav):
+    """speak every beat's "say", set beat lengths and step times, and write one voice track"""
+    import os, numpy as np, soundfile as sf
+    from kokoro_onnx import Kokoro
+    kd = Path(os.environ.get('KOKORO_DIR', '.')); k = Kokoro(str(kd / 'kokoro-v1.0.onnx'), str(kd / 'voices-v1.0.bin'))
+    parts, sr = [], 24000
+    for b in spec['beats']:
+        lines = b.get('say') or []; lines = [lines] if isinstance(lines, str) else lines
+        a = [np.zeros(int(.3 * sr))]; n = len(a[0]); starts = []
+        for ln in lines:
+            x, sr = k.create(ln, voice=spec.get('voice', 'af_heart'), speed=spec.get('speed', .95), lang='en-us')
+            ix = np.flatnonzero(np.abs(x) > .01); x = x[ix[0]:ix[-1] + int(.08 * sr)]
+            starts.append(n / sr); gap = np.zeros(int(.35 * sr)); a += [x, gap]; n += len(x) + len(gap)
+        if len(starts) > 1: b['at'] = [round(t, 2) for t in starts[1:]]
+        if lines: b['d'] = round(max(n / sr + .35, 2.5), 2)
+        x = np.concatenate(a); L = int(b['d'] * sr); parts.append(np.pad(x, (0, max(0, L - len(x))))[:L])
+    x = np.concatenate(parts); sf.write(str(wav), x / max(1e-6, np.abs(x).max()) * .9, sr)
 
 
 def main():
@@ -58,13 +80,14 @@ def main():
     a = [x for x in sys.argv[1:] if not x.startswith('--')]; spec = json.loads(Path(a[0]).read_text()); out = Path(a[1])
     fr = None
     if '--frames' in sys.argv: v = sys.argv[sys.argv.index('--frames') + 1]; fr = [float(x) for x in v.split(',')]; a = [x for x in a if x != v]
+    d = Path(tempfile.mkdtemp()); vo = None
+    if any(b.get('say') for b in spec['beats']): vo = d / 'v.wav'; voice(spec, vo)
     names = {m for b in spec['beats'] for m in ((b.get('art') or {}).get('img') or [])}
     img = {m: 'data:image/svg+xml;base64,' + base64.b64encode((SRC / 'img' / f'{m}.svg').read_bytes()).decode() for m in names}
     logo = (SRC / 'src' / 'favicon.svg').read_text(); logo = logo[logo.index('<svg'):].replace('<svg', '<svg style="width:64px;height:64px"', 1)
     tmp = ROOT / 'simple_reel_tmp.html'
     tmp.write_text(HTML.replace('__SPEC__', json.dumps(spec)).replace('__IMG__', json.dumps(img)).replace('__LOGO__', logo))
     end = ROOT / 'simple_end_tmp.html'; end.write_text((HERE / 'reel_end.html').read_text().replace('Watch more learning songs', 'Watch more learning videos'))
-    d = Path(tempfile.mkdtemp())
     try:
         with sync_playwright() as p:
             br = p.chromium.launch(); pg = br.new_page(viewport={'width': 1080, 'height': 1920})
@@ -85,8 +108,8 @@ def main():
         sys.argv = ['lesson.py']; s = importlib.util.spec_from_file_location('lesson', HERE / 'lesson.py'); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
         x = np.asarray(m.music(total)); x = x / max(1e-6, np.abs(x).max()) * .7; mus = d / 'm.wav'
         with wave.open(str(mus), 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(m.SR); w.writeframes((x * 32767).astype('<i2').tobytes())
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(d / 'm.mp4'), '-loop', '1', '-t', str(END + .4), '-i', str(d / 'end.png'), '-stream_loop', '-1', '-i', str(mus), '-filter_complex',
-        f'[0:v]fps={FPS},format=yuv420p,setsar=1[a];[1:v]scale=1080:1920,fps={FPS},format=yuv420p,setsar=1[b];[a][b]xfade=duration=0.4:offset={T - .4:.3f}[v];[2:a]afade=t=out:st={total - 1.6:.2f}:d=1.6,volume=.8[au]',
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(d / 'm.mp4'), '-loop', '1', '-t', str(END + .4), '-i', str(d / 'end.png'), '-stream_loop', '-1', '-i', str(mus), *(['-i', str(vo)] if vo else []), '-filter_complex',
+        f'[0:v]fps={FPS},format=yuv420p,setsar=1[a];[1:v]scale=1080:1920,fps={FPS},format=yuv420p,setsar=1[b];[a][b]xfade=duration=0.4:offset={T - .4:.3f}[v];[2:a]afade=t=out:st={total - 1.6:.2f}:d=1.6,volume={.16 if vo else .8}' + ('[mu];[3:a]aresample=44100,volume=1.3,apad[vv];[mu][vv]amix=inputs=2:duration=first:normalize=0,alimiter=limit=.95[au]' if vo else '[au]'),
         '-map', '[v]', '-map', '[au]', '-t', f'{total:.2f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', str(out)], check=True)
     print('ok', out, total)
 

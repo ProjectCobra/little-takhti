@@ -9,7 +9,16 @@
     "sun": 0,
     "to": 0.5
    },
-   "say": "Is your shadow longer at breakfast, or at lunch?"
+   "say": [
+    "[excited] Is your shadow longer at breakfast, or at lunch? Let's find out!"
+   ],
+   "vo": [
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/fa5e5475-0545-4dd5-85a8-1ef5f9fe933f.mp3",
+     "d": 4.284,
+     "s": 0
+    }
+   ]
   },
   {
    "bg": "green",
@@ -19,7 +28,16 @@
    "art": {
     "sun": 0
    },
-   "say": "At nine in the morning, the Sun is low. So your shadow is long!"
+   "say": [
+    "At nine in the morning, the Sun is low. So your shadow is super long!"
+   ],
+   "vo": [
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/850cd37f-52e4-4613-a547-50a4a7bebeaf.mp3",
+     "d": 5.146,
+     "s": 4.284082
+    }
+   ]
   },
   {
    "bg": "yellow",
@@ -29,7 +47,16 @@
    "art": {
     "sun": 0.5
    },
-   "say": "Around noon, the Sun is at its highest. So your shadow is the shortest!"
+   "say": [
+    "Around noon, the Sun is at its highest. Now your shadow is the shortest!"
+   ],
+   "vo": [
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/d90df454-f9b2-415d-911c-ee4ce7f226b1.mp3",
+     "d": 4.989,
+     "s": 9.430204
+    }
+   ]
   },
   {
    "bg": "green",
@@ -39,7 +66,16 @@
    "art": {
     "sun": 1
    },
-   "say": "At three o'clock, it is long again. But now it points the other way!"
+   "say": [
+    "[curious] By three o'clock it's long again, but look! It points the other way!"
+   ],
+   "vo": [
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/e5371658-0836-4221-a111-0ba8d868e6ce.mp3",
+     "d": 4.441,
+     "s": 14.419592
+    }
+   ]
   },
   {
    "bg": "yellow",
@@ -54,12 +90,44 @@
    ],
    "note": "Safety: never look straight at the Sun.",
    "say": [
-    "Try it! Trace your shadow.",
-    "Stand on a sunny path, and draw round your feet.",
+    "[excited] Now you try!",
+    "Stand on a sunny path and draw round your feet.",
     "A grown-up traces your shadow with chalk.",
-    "Do it again at twelve noon, and at three o'clock.",
-    "Which one is the longest?",
-    "And remember: never look straight at the Sun."
+    "Do it again at twelve noon and three o'clock.",
+    "[curious] Which one is the longest?",
+    "And never look straight at the Sun!"
+   ],
+   "vo": [
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/b06c5f51-773c-4a6f-a166-54c742d2ac59.mp3",
+     "d": 1.567,
+     "s": 18.860408
+    },
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/b95c7a42-b709-47fa-b34a-25a3b01d9971.mp3",
+     "d": 3.318,
+     "s": 20.427755
+    },
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/2cc5e5ee-34fd-45c7-a4db-dd99785ae2aa.mp3",
+     "d": 2.926,
+     "s": 23.745306
+    },
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/d900a39b-552a-4dad-b8d3-d1e61112c481.mp3",
+     "d": 2.926,
+     "s": 26.67102
+    },
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/8c7231ca-84af-49db-8421-c04b6acf08b9.mp3",
+     "d": 2.116,
+     "s": 29.596735
+    },
+    {
+     "url": "https://assets.vidiq.com/voiceovers/2b589ce9-3a41-47d5-b104-d762b54a0ac1/d03ff885-1074-434f-a960-eff2fa272415.mp3",
+     "d": 2.429,
+     "s": 31.712653
+    }
    ]
   }
  ]

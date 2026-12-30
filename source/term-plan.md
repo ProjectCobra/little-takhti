@@ -730,3 +730,4 @@ Daily practice and fun, after the depth batches:
 - 30 Dec 2026 (01:10 UTC): weekly check during the winter break, nothing needed (every subject except Islamiat reaches Week 18; next batch is Week 19, once school is back). Weekly switch refused again.
 - 30 Dec 2026 (02:10 UTC): weekly check during the winter break, nothing needed (every subject except Islamiat reaches Week 18; next batch is Week 19, once school is back). Weekly switch not retried.
 - 30 Dec 2026 (04:10 UTC): weekly check during the winter break, nothing needed (every subject except Islamiat reaches Week 18; next batch is Week 19, once school is back). Weekly switch not retried.
+- 30 Dec 2026 (05:15 UTC): weekly check during the winter break, nothing needed (every subject except Islamiat reaches Week 18; next batch is Week 19, once school is back). Weekly switch refused again.

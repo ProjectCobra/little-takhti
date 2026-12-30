@@ -1,0 +1,3 @@
+# Hardware and Software Song (Little Takhti), Google Flow Music, Grade 3 Computer, topic g3-computer-t1
+https://storage.googleapis.com/producer-app-public/clips/90441255-8709-430f-bee6-be8b0c7eb147.m4a
+topic: A cheerful Grade 3 song about hardware and software: hardware is the parts of a computer we can touch (keyboard, mouse, monitor, printer, speakers, the case); software is programs, instructions that tell the hardware what to do; we see software on the screen but cannot touch it; an app is a program; the CPU follows the instructions and is the brain of the computer; memory holds the work it is doing now; the operating system runs the computer and opens programs (Windows, Android); word processor, spreadsheet, web browser, presentation and paint programs; quiz time.

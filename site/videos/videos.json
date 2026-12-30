@@ -324,5 +324,51 @@
     "Sing along"
    ]
   ]
+ },
+ {
+  "id": "g3-computer-hardware-and-software-song",
+  "res": "g3-computer-t1",
+  "title": "Hardware and Software Song",
+  "desc": "Sing along with Takhti and learn the two big parts of every computer. Hardware is the parts we can touch, like the keyboard, mouse, screen and printer. Software is the programs that tell the hardware what to do. Meet the CPU, the brain of the computer, find out what memory and the operating system do, and pick the right program for each job. Then shout the answers in the quiz.",
+  "dur": "3:22",
+  "secs": 202,
+  "mp4": "videos/g3-computer-hardware-and-software-song.mp4",
+  "poster": "videos/g3-computer-hardware-and-software-song.jpg",
+  "yt": "",
+  "added": "2026-12-30",
+  "chapters": [
+   [
+    "0:00",
+    "Hardware"
+   ],
+   [
+    "0:24",
+    "Software"
+   ],
+   [
+    "0:40",
+    "Sing along"
+   ],
+   [
+    "0:58",
+    "CPU and memory"
+   ],
+   [
+    "1:14",
+    "The operating system"
+   ],
+   [
+    "1:40",
+    "Programs for each job"
+   ],
+   [
+    "2:04",
+    "Quiz"
+   ],
+   [
+    "3:01",
+    "Sing along"
+   ]
+  ]
  }
 ]

@@ -662,7 +662,7 @@ Status: todo, lyrics, song, rendered, review, posted.
 
 | Topic | Id | Status | Site | YouTube | Short | Instagram |
 |---|---|---|---|---|---|---|
-| Hardware and software | g3-computer-t1 | approved (flow 90441255-8709-430f-bee6-be8b0c7eb147, computer lab setting, reel cover 14000 ms; Sumbul said post 31 Dec; Instagram reel posted from Chrome by the task thread) |  |  |  |  |
+| Hardware and software | g3-computer-t1 | approved (flow 90441255-8709-430f-bee6-be8b0c7eb147, computer lab setting, reel cover 14000 ms; Sumbul said post 31 Dec; Instagram reel posted from Chrome 31 Dec: https://www.instagram.com/littletakhti/reel/DhmlTCaSSs2/) |  |  |  |  |
 | Typing and documents | g3-computer-t2 | todo |  |  |  |  |
 | The internet | g3-computer-t3 | todo |  |  |  |  |
 | Making slides | g3-computer-t4 | todo |  |  |  |  |

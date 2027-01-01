@@ -1,0 +1,97 @@
+# Numbers 1 to 5 Song (Little Takhti), Nursery Maths, topic nursery-maths-t1
+# Lyrics draft for Google Flow Music. Facts match the worksheets, word mat and parent guide: say one number for each thing you touch; the last number you say tells how many; the numbers 1 to 5 and their names (one, two, three, four, five); show numbers on fingers (5 fingers on one hand); 2 comes before 3, 4 comes after 3; one more than 3 is 4; count back 5, 4, 3, 2, 1; the bigger group has more.
+# Nursery level: short lines, lots of repetition, finger actions so children can count along.
+# SOUND prompt (same as the approved Parts of a Plant song):
+# upbeat cheerful kids educational pop, acoustic guitar, ukulele, handclaps, bouncy bass, warm female lead with a light South Asian accent, small children choir on chorus, clear diction, extended song structure, spacious 7-second instrumental tick-tock clock percussion timer breaks before every answer, 120 bpm
+# Intro says "learning time", never "Takhti time" (Flow mispronounces Takhti).
+# Quiz: after each question there must be a 7-second instrumental tick-tock break with NO singing, then the answer.
+# Setting suggestion: pond (new bg-pond needed: sunny duck pond with lily pads, reeds, a little wooden jetty, stepping stones and flowers; rays on, no fireflies). Props: ducks, stars, apples, fingers, number cards 1 to 5.
+
+[Intro]
+Hello friends, it's learning time!
+Let's count from one to five!
+Ready? Let's go!
+
+[Verse 1]
+Touch one duck and say "one",
+Touch the next and say "two".
+One number for each duck,
+That's what counters do!
+
+[Verse 2]
+One, two, three, four, five,
+Five little ducks by the pond.
+The last number that we say
+Tells us how many, everyone!
+
+[Chorus]
+One, two, three, four, five,
+Hold up your hand, let's count with me!
+One, two, three, four, five,
+Five fingers on one hand, you see!
+Count it slow and count it right,
+One to five, we shine so bright!
+
+[Verse 3]
+Two comes before three,
+Four comes after three.
+Three and one more makes four,
+Count it on your hand with me!
+
+[Verse 4]
+Two red apples, four red apples,
+Which group has more?
+Count them both and look again,
+Four is more, for sure!
+
+[Chorus]
+One, two, three, four, five,
+Hold up your hand, let's count with me!
+One, two, three, four, five,
+Five fingers on one hand, you see!
+Count it slow and count it right,
+One to five, we shine so bright!
+
+[Bridge]
+Now let's count back, nice and slow,
+Five, four, three, two, one,
+Fold your fingers, down they go,
+Five, four, three, two, one!
+
+[Quiz intro]
+Quiz time! Can you guess? Shout it out loud!
+
+[Question 1]
+Count the stars with me. How many stars?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 1]
+Three stars! One, two, three!
+
+[Question 2]
+What number comes after four?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 2]
+Five! Five comes after four!
+
+[Question 3]
+I am one more than one. What number am I?
+
+[7-second extended instrumental tick-tock timer break, no singing]
+
+[Answer 3]
+Two! One and one more makes two!
+
+[Final chorus]
+One, two, three, four, five,
+Hold up your hand, let's count with me!
+One, two, three, four, five,
+Five fingers on one hand, you see!
+Count it slow and count it right,
+One to five, we shine so bright!
+
+[Outro]
+Find more fun worksheets and games, on the website and the app! Bye bye, friends!

@@ -41,8 +41,9 @@ if SEGS:
     for a, b in SEGS:
         seg = out / f'seg_{a}.wav'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(a), '-t', str(b - a), '-i', str(wav), str(seg)], check=True)
+        aud, _ = librosa.load(str(seg), sr=16000, mono=True)
         for vad in (False, True):
-            segs, _ = model.transcribe(str(seg), language='en', word_timestamps=True, vad_filter=vad, beam_size=5,
+            segs, _ = model.transcribe(aud.astype(np.float32), language='en', word_timestamps=True, vad_filter=vad, beam_size=5,
                                        initial_prompt=PROMPT or None, condition_on_previous_text=False)
             ws = [{'w': w.word.strip(), 's': round(a + w.start, 2), 'e': round(a + w.end, 2), 'p': round(w.probability, 2)} for sg in segs for w in (sg.words or [])]
             res['segments'].append({'from': a, 'to': b, 'vad': vad, 'words': ws})
@@ -71,7 +72,9 @@ from faster_whisper import WhisperModel
 model = WhisperModel('medium.en', device='cpu', compute_type='int8')
 prompt = TOPIC or 'A cheerful children\'s song about the parts of a plant: roots, stem, leaves, flower, seeds, sunlight, water, air, soil.'
 def run(path):
-    segs, _ = model.transcribe(str(path), language='en', word_timestamps=True, vad_filter=False, beam_size=5,
+    # pass decoded samples, not a path: newer PyAV releases broke faster-whisper's own decoder
+    aud, _ = librosa.load(str(path), sr=16000, mono=True)
+    segs, _ = model.transcribe(aud.astype(np.float32), language='en', word_timestamps=True, vad_filter=False, beam_size=5,
                                initial_prompt=prompt, condition_on_previous_text=False)
     return [{'start': round(s.start, 2), 'end': round(s.end, 2), 'text': s.text.strip(),
              'words': [{'w': w.word.strip(), 's': round(w.start, 2), 'e': round(w.end, 2), 'p': round(w.probability, 2)} for w in (s.words or [])]} for s in segs]

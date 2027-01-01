@@ -370,5 +370,55 @@
     "Sing along"
    ]
   ]
+ },
+ {
+  "id": "nursery-maths-numbers-1-to-5-song",
+  "res": "nursery-maths-t1",
+  "title": "Numbers 1 to 5 Song",
+  "desc": "Count from one to five with Takhti. Touch each duck and say one number, and the last number you say tells you how many. Hold up five fingers, learn which numbers come before and after, find the group with more and count back from five to one. Then shout the answers in the quiz.",
+  "dur": "3:28",
+  "secs": 208,
+  "mp4": "videos/nursery-maths-numbers-1-to-5-song.mp4",
+  "poster": "videos/nursery-maths-numbers-1-to-5-song.jpg",
+  "yt": "",
+  "added": "2027-01-01",
+  "chapters": [
+   [
+    "0:00",
+    "Count one by one"
+   ],
+   [
+    "0:22",
+    "How many?"
+   ],
+   [
+    "0:32",
+    "Sing along"
+   ],
+   [
+    "0:55",
+    "Numbers in order"
+   ],
+   [
+    "1:11",
+    "Which has more?"
+   ],
+   [
+    "1:20",
+    "Sing it again"
+   ],
+   [
+    "1:40",
+    "Count back"
+   ],
+   [
+    "1:56",
+    "Quiz"
+   ],
+   [
+    "2:54",
+    "Sing along"
+   ]
+  ]
  }
 ]
